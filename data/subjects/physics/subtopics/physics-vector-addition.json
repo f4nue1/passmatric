@@ -1,0 +1,470 @@
+{
+  "id": "physics-vector-addition",
+  "summary": "Finding the resultant of vectors by drawing (triangle, parallelogram and polygon methods) and subtracting vectors.",
+  "keyPoints": [
+    "The resultant is the single vector with the same effect as all the vectors together.",
+    "Triangle (head-to-tail) method: draw B starting from the head of A; the resultant goes from the tail of A to the head of B.",
+    "Parallelogram method: draw A and B from the same point; the diagonal is the resultant.",
+    "Vector addition is commutative: A + B = B + A.",
+    "Subtraction: A − B = A + (−B).",
+    "The resultant of two vectors lies between |A − B| and A + B."
+  ],
+  "notes": [
+    {
+      "heading": "Same line and right angles",
+      "body": "Same direction: add the magnitudes. 3 N east + 4 N east = 7 N east.\nOpposite directions: subtract, and the resultant points the way of the larger. 7 N east + 4 N west = 3 N east.\nAt right angles: use Pythagoras. R = √(A² + B²), and the direction is given by tan θ = B/A.\n\nSo the resultant of two vectors is largest (A + B) when they point the same way, smallest (|A − B|) when they point opposite ways, and somewhere between for other angles."
+    },
+    {
+      "heading": "Graphical methods",
+      "body": "Triangle (head-to-tail) method:\n1. Choose a scale and draw A as an arrow.\n2. From the head of A, draw B with its correct direction.\n3. The resultant R is the arrow from the tail of A to the head of B. Measure its length (convert with the scale) and its angle with a protractor.\n\nPolygon method: for three or more vectors, keep joining head to tail. The resultant goes from the first tail to the last head. If the last head lands on the first tail, the resultant is zero (the vectors are balanced).\n\nParallelogram method: draw A and B from the same point and complete the parallelogram. The diagonal from that point is R.\n\nThe order does not matter: A + B = B + A."
+    },
+    {
+      "heading": "Subtracting vectors",
+      "body": "To find A − B, reverse B and add: A − B = A + (−B).\n\nExample: velocity changes from 10 m/s east to 10 m/s north. Change in velocity = v₂ − v₁ = 10 m/s north + 10 m/s west, which is about 14.1 m/s towards the north-west. Even though the speed is unchanged, the velocity has changed."
+    },
+    {
+      "heading": "Any angle: the cosine rule",
+      "body": "For two vectors A and B with angle θ between them (tail to tail):\nR² = A² + B² + 2AB cos θ\n\nChecks: θ = 0° gives R = A + B; θ = 90° gives R = √(A² + B²); θ = 180° gives R = |A − B|.\n\nThe angle α between R and A comes from: tan α = B sin θ ÷ (A + B cos θ)."
+    },
+    {
+      "heading": "Parallelogram and polygon methods",
+      "body": "**Triangle (head-to-tail) method**: draw the first vector to scale; draw the second starting from the **head** of the first; the **resultant** goes from the **tail** of the first to the **head** of the second. Measure its length and angle.\n\n**Parallelogram method**: draw both vectors from the **same point**, complete the parallelogram, and draw the **diagonal** from that point — this diagonal is the resultant. It gives the same answer as the triangle method.\n\n**Polygon method** (three or more vectors): place all the vectors head to tail in any order; the resultant joins the first tail to the last head. If the vectors form a **closed polygon**, the resultant is **zero** — the forces are in **equilibrium**.\n\n**Example (scale drawing)**: a boat sails 30 km east then 40 km on a bearing of 030° (30° east of north). Draw 3 cm east, then 4 cm at 30° east of north; the resultant measures about 6.1 cm at a bearing of about 055° → **about 61 km on a bearing of 055°**. Check by calculation: east component = 30 + 40 sin 30° = 50 km, north component = 40 cos 30° ≈ 34.6 km → R = √(50² + 34.6²) ≈ 60.8 km, bearing = tan⁻¹(50/34.6) ≈ 55°.\n\n**Tips**: use a sharp pencil, ruler and protractor; choose a scale giving a large diagram; state the scale; give direction clearly (angle from a stated reference or a bearing)."
+    },
+    {
+      "heading": "Applications: forces, displacement and velocity",
+      "body": "**Resultant force**: two people pull a cart with forces of 300 N east and 400 N north. Resultant = √(300² + 400²) = **500 N** at tan⁻¹(400/300) ≈ **53° north of east**.\n\n**Two forces at an angle**: R² = A² + B² + 2AB cos θ (θ = angle between the forces when drawn tail to tail).\n- 10 N and 10 N at 60°: R² = 100 + 100 + 100 = 300 → R ≈ **17.3 N**.\n- At 120°: R² = 100 + 100 − 100 = 100 → R = **10 N**.\n- At 180°: R = 0.\n\n**Direction of the resultant** (sine rule): sin α / B = sin(180° − θ)/R.\n\n**Displacement**: walking 5 km north, 3 km east, then 1 km south gives a net 4 km north and 3 km east → **5 km at bearing 037°**.\n\n**Velocity**: an aircraft flies at 250 km/h due north in a 50 km/h wind blowing from the west (towards the east). Ground velocity = √(250² + 50²) ≈ **255 km/h** at about 11° east of north.\n\n**Equilibrant**: the single force that balances the others — equal in size and **opposite** in direction to the resultant. For the cart above, 500 N at 53° south of west.\n\n**Range of possible resultants** for two vectors A and B: from |A − B| (opposite) to A + B (same direction)."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Perpendicular vectors",
+      "formula": "R = √(A² + B²),  tan θ = B / A",
+      "where": "θ = angle of R measured from A"
+    },
+    {
+      "name": "Any angle (cosine rule)",
+      "formula": "R² = A² + B² + 2AB cos θ",
+      "where": "θ = angle between A and B, placed tail to tail"
+    },
+    {
+      "name": "Range of the resultant",
+      "formula": "|A − B| ≤ R ≤ A + B",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "A boat heads north at 4 m/s across a river that flows east at 3 m/s. Find the boat's resultant velocity.",
+      "solution": "The velocities are at right angles.\nR = √(4² + 3²) = √25 = 5 m/s.\ntan θ = 3/4, so θ ≈ 37°.\nThe boat moves at 5 m/s, 37° east of north."
+    },
+    {
+      "question": "Two forces of 3 N and 5 N act at 60° to each other. Find the resultant.",
+      "solution": "R² = 3² + 5² + 2(3)(5)cos 60° = 9 + 25 + 15 = 49.\nR = 7 N."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-vector-addition-fc1",
+      "front": "Resultant",
+      "back": "The single vector with the same effect as all the vectors acting together."
+    },
+    {
+      "id": "physics-vector-addition-fc2",
+      "front": "Triangle (head-to-tail) method",
+      "back": "Place the tail of B on the head of A; R goes from the tail of A to the head of B."
+    },
+    {
+      "id": "physics-vector-addition-fc3",
+      "front": "Parallelogram method",
+      "back": "Draw A and B from the same point, complete the parallelogram; the diagonal is R."
+    },
+    {
+      "id": "physics-vector-addition-fc4",
+      "front": "Maximum and minimum resultant of A and B",
+      "back": "Max = A + B (same direction); min = |A − B| (opposite directions)."
+    },
+    {
+      "id": "physics-vector-addition-fc5",
+      "front": "Resultant of perpendicular vectors",
+      "back": "R = √(A² + B²), tan θ = B/A."
+    },
+    {
+      "id": "physics-vector-addition-fc6",
+      "front": "How do you find A − B?",
+      "back": "Add the negative of B: A + (−B)."
+    },
+    {
+      "id": "physics-vector-addition-fc7",
+      "front": "Resultant of two vectors at angle θ",
+      "back": "R² = A² + B² + 2AB cos θ"
+    },
+    {
+      "id": "physics-vector-addition-fc8",
+      "front": "If the vector polygon closes, the resultant is…",
+      "back": "Zero."
+    },
+    {
+      "id": "physics-vector-addition-fc9",
+      "front": "Resultant of perpendicular vectors A and B",
+      "back": "√(A² + B²)."
+    },
+    {
+      "id": "physics-vector-addition-fc10",
+      "front": "Triangle law",
+      "back": "Place vectors head-to-tail; resultant from start to end."
+    },
+    {
+      "id": "physics-vector-addition-fc11",
+      "front": "Cosine rule for resultant",
+      "back": "R² = A² + B² + 2AB cos θ (θ between vectors)."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Forces of 6 N and 8 N act on an object at right angles. The resultant is:",
+      "options": {
+        "A": "2 N",
+        "B": "14 N",
+        "C": "10 N",
+        "D": "48 N"
+      },
+      "answer": "C",
+      "explanation": "R = √(6² + 8²) = √100 = 10 N.",
+      "id": "physics-vector-addition-q1"
+    },
+    {
+      "text": "Which of these CANNOT be the resultant of a 5 N and a 3 N force?",
+      "options": {
+        "A": "9 N",
+        "B": "2 N",
+        "C": "5 N",
+        "D": "8 N"
+      },
+      "answer": "A",
+      "explanation": "The resultant must be between 5 − 3 = 2 N and 5 + 3 = 8 N.",
+      "id": "physics-vector-addition-q2"
+    },
+    {
+      "text": "A girl walks 4 km east and then 3 km west. Her displacement is:",
+      "options": {
+        "A": "7 km east",
+        "B": "1 km east",
+        "C": "1 km west",
+        "D": "5 km north-east"
+      },
+      "answer": "B",
+      "explanation": "Opposite directions: 4 − 3 = 1 km, in the direction of the larger (east).",
+      "id": "physics-vector-addition-q3"
+    },
+    {
+      "text": "In the head-to-tail method, the resultant is drawn from:",
+      "options": {
+        "A": "the head of the last vector to the tail of the first",
+        "B": "the midpoint of the first vector",
+        "C": "the origin to the head of the first vector",
+        "D": "the tail of the first vector to the head of the last"
+      },
+      "answer": "D",
+      "explanation": "The resultant joins the starting tail to the final head.",
+      "id": "physics-vector-addition-q4"
+    },
+    {
+      "text": "Two equal forces of 10 N act at 120° to each other. The resultant is:",
+      "options": {
+        "A": "0 N",
+        "B": "17.3 N",
+        "C": "10 N",
+        "D": "20 N"
+      },
+      "answer": "C",
+      "explanation": "R² = 100 + 100 + 2(10)(10)cos 120° = 200 − 100 = 100, so R = 10 N.",
+      "id": "physics-vector-addition-q5"
+    },
+    {
+      "text": "Vector A is 5 m north and vector B is 5 m south. A − B is:",
+      "options": {
+        "A": "0",
+        "B": "10 m north",
+        "C": "10 m south",
+        "D": "5 m north"
+      },
+      "answer": "B",
+      "explanation": "A − B = A + (−B) = 5 m north + 5 m north = 10 m north.",
+      "id": "physics-vector-addition-q6"
+    },
+    {
+      "text": "Three forces drawn head to tail form a closed triangle. The resultant force is:",
+      "options": {
+        "A": "the largest of the three",
+        "B": "the sum of the magnitudes",
+        "C": "the smallest of the three",
+        "D": "zero"
+      },
+      "answer": "D",
+      "explanation": "If the polygon closes, the last head meets the first tail, so the resultant is zero (equilibrium).",
+      "id": "physics-vector-addition-q7"
+    },
+    {
+      "text": "A walk of 6 km north then 8 km east gives a displacement of:",
+      "options": {
+        "A": "14 km",
+        "B": "2 km",
+        "C": "48 km",
+        "D": "10 km"
+      },
+      "answer": "D",
+      "explanation": "√100.",
+      "id": "physics-vector-addition-q8"
+    },
+    {
+      "text": "Two 5 N forces at 120° to each other have a resultant of:",
+      "options": {
+        "A": "10 N",
+        "B": "0 N",
+        "C": "5 N",
+        "D": "8.7 N"
+      },
+      "answer": "C",
+      "explanation": "R² = 25 + 25 − 25.",
+      "id": "physics-vector-addition-q9"
+    },
+    {
+      "text": "Two 10 N forces at 60° have a resultant of about:",
+      "options": {
+        "A": "17.3 N",
+        "B": "10 N",
+        "C": "20 N",
+        "D": "14.1 N"
+      },
+      "answer": "A",
+      "explanation": "√300.",
+      "id": "physics-vector-addition-q10"
+    },
+    {
+      "text": "A − B is found by adding A and:",
+      "options": {
+        "A": "B",
+        "B": "2B",
+        "C": "−B",
+        "D": "B/2"
+      },
+      "answer": "C",
+      "explanation": "Reverse B.",
+      "id": "physics-vector-addition-q11"
+    },
+    {
+      "text": "Adding vectors in any order gives the same resultant. This is the:",
+      "options": {
+        "A": "distributive property",
+        "B": "associative property",
+        "C": "inverse property",
+        "D": "commutative property"
+      },
+      "answer": "D",
+      "explanation": "A + B = B + A.",
+      "id": "physics-vector-addition-q12"
+    },
+    {
+      "id": "physics-vector-addition-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-esslce-2006-neaea-q23.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-vector-addition-q14",
+      "text": "You walk 3 km due east to your school and then 4 km northward. What is the magnitude of your displacement?",
+      "options": {
+        "A": "8 km",
+        "B": "2 km",
+        "C": "5 km",
+        "D": "10 km"
+      },
+      "answer": "C",
+      "explanation": "√(3² + 4²) = 5 km.",
+      "source": "Physics Grade 10 Practice Questions, First Semester 2016 E.C. (Chercher Secondary School)"
+    },
+    {
+      "id": "physics-vector-addition-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q9.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "The resultant of 12 and 5 units lies between 12 − 5 = 7 and 12 + 5 = 17 units, so 5 units is impossible.",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-vector-addition-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q11.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "a = b − c means c + a = b: placing c then a tip-to-tail gives b, as in diagram D.",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-vector-addition-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q13.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "|A + B|² = A² + B² + 2A·B and |A − B|² = A² + B² − 2A·B; they are equal only when A·B = 0.",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-vector-addition-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q43.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "10 m/s NE = (7.07, 7.07); add 8 m/s south: (7.07, −0.93), magnitude ≈ 7.13 m/s.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-vector-addition-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q45.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "F₁ = (8.66, 5), F₂ = (10, 17.32): sum = (18.66, 22.32) N.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-vector-addition-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q92.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "Fx = −50 cos 53° + 20 cos 37° = −30 + 16 = −14 N, i.e. 14 N west.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-vector-addition-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q2.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "|A + B| = |A − B| means A·B = 0, so the vectors are perpendicular.",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-vector-addition-q22",
+      "text": "Vector P is 6 m in the x-direction and vector q is 8 m in the y-direction. What is P + q?",
+      "options": {
+        "A": "10 m at 53° from the x-axis",
+        "B": "√136 m at 45° from the x-axis",
+        "C": "10 m at 37° from the x-axis",
+        "D": "√136 m at 30° from the x-axis"
+      },
+      "answer": "A",
+      "explanation": "|P + q| = √(36 + 64) = 10 m; tan θ = 8/6, θ = 53°.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-vector-addition-q23",
+      "text": "A = 3î − 2ĵ and B = −î − aĵ are vectors in the xy-plane. What value of a makes A + B = 2î?",
+      "options": {
+        "A": "3",
+        "B": "2",
+        "C": "−2",
+        "D": "−3"
+      },
+      "answer": "C",
+      "explanation": "The ĵ components must cancel: −2 − a = 0, so a = −2.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-vector-addition-q24",
+      "text": "The sum and the difference of two vectors A and B have equal, non-zero magnitudes. What can be said about the vectors?",
+      "options": {
+        "A": "They make an angle of 45° with each other.",
+        "B": "They are perpendicular, so they can form the sides of a rectangle.",
+        "C": "The angle between them is less than 90°.",
+        "D": "They are parallel or antiparallel."
+      },
+      "answer": "B",
+      "explanation": "|A + B|² − |A − B|² = 4A · B = 0, so A ⟂ B.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-vector-addition-q25",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q3.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "|u + v| = √(4² + 8² + 2·4·8·cos 60°) = √112 = 4√7 m/s.",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-vector-addition-q26",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q1.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

@@ -1,0 +1,1123 @@
+{
+  "id": "chemistry-chemical-equilibrium",
+  "summary": "Reversible reactions, dynamic equilibrium, the equilibrium constant Kc and Kp, the reaction quotient, and Le Chatelier's principle.",
+  "keyPoints": [
+    "In a closed system a reversible reaction reaches dynamic equilibrium: forward and reverse rates are equal and concentrations stay constant.",
+    "For aA + bB ⇌ cC + dD, Kc = [C]ᶜ[D]ᵈ ÷ [A]ᵃ[B]ᵇ (pure solids and liquids are left out).",
+    "Large K (> 1) means products are favoured; small K means reactants are favoured.",
+    "Le Chatelier: if a system at equilibrium is disturbed, it shifts to oppose the change.",
+    "Only temperature changes the value of K; catalysts do not change the equilibrium position."
+  ],
+  "notes": [
+    {
+      "heading": "Equilibrium constant",
+      "body": "N₂ + 3H₂ ⇌ 2NH₃: Kc = [NH₃]² ÷ [N₂][H₂]³.\nKp uses partial pressures: Kp = Kc(RT)^Δn, where Δn = moles of gas products − reactants.\nReaction quotient Q has the same form with current concentrations: Q < K → shifts right; Q > K → shifts left; Q = K → at equilibrium."
+    },
+    {
+      "heading": "Le Chatelier's principle",
+      "body": "• Add reactant / remove product → shifts right.\n• Increase pressure (decrease volume) → shifts to the side with fewer gas moles.\n• Increase temperature → shifts in the endothermic direction (K changes).\n• Catalyst → reaches equilibrium faster, no shift."
+    },
+    {
+      "heading": "Haber process example",
+      "body": "N₂ + 3H₂ ⇌ 2NH₃, ΔH = −92 kJ. High pressure (about 200 atm) favours NH₃ (4 moles gas → 2). Low temperature favours NH₃ but is too slow, so a compromise of about 450 °C with an iron catalyst is used."
+    },
+    {
+      "heading": "Writing and calculating Kc and Kp",
+      "body": "**Dynamic equilibrium**: in a closed system, the **forward and reverse rates are equal**; concentrations remain **constant** (but not necessarily equal); both reactions continue.\n\nFor aA + bB ⇌ cC + dD:\n**Kc = [C]ᶜ[D]ᵈ / ([A]ᵃ[B]ᵇ)** (equilibrium concentrations in mol/L).\n- **Pure solids and liquids are omitted** (e.g. CaCO₃(s) ⇌ CaO(s) + CO₂(g): Kc = [CO₂]).\n- For gases: **Kp** uses partial pressures; Kp = Kc(RT)^Δn (Δn = moles gas products − reactants).\n\n**Magnitude of K**:\n- K >> 1 → products favoured (reaction goes nearly to completion).\n- K << 1 → reactants favoured.\n- K depends **only on temperature**.\n\n**Reaction quotient Q** (same expression with current concentrations):\n- Q < K → reaction moves **forward**.\n- Q > K → moves **backward**.\n- Q = K → at equilibrium.\n\nReversing a reaction: K' = 1/K. Doubling coefficients: K' = K²."
+    },
+    {
+      "heading": "Le Chatelier's principle in detail",
+      "body": "**Le Chatelier's principle**: if a system at equilibrium is disturbed, the equilibrium shifts to **oppose the change**.\n\nUsing N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = −92 kJ/mol:\n- **Add N₂ or H₂** → shifts **right** (more NH₃). Remove NH₃ → shifts right.\n- **Increase pressure** → shifts to the side with **fewer gas moles** (4 → 2) → **right**.\n- **Increase temperature** → shifts in the **endothermic** direction → **left** (less NH₃) and **K decreases**.\n- **Catalyst** → no shift; equilibrium reached faster.\n- **Adding an inert gas** at constant volume → no shift.\n\nFor H₂(g) + I₂(g) ⇌ 2HI(g), pressure has **no effect** (2 moles each side).\n\n**Colour example**: 2NO₂(g, brown) ⇌ N₂O₄(g, colourless), ΔH negative — cooling makes the mixture paler (shifts right).\n\n**Industrial compromise**: low temperature gives a high yield but a slow rate, so the Haber process uses a moderate **~450°C**, **~200 atm** and an iron catalyst, removing NH₃ by liquefaction and recycling unreacted gases."
+    },
+    {
+      "heading": "Kc calculations with ICE tables",
+      "body": "**ICE table method** (Initial, Change, Equilibrium) — use **concentrations** (mol/L).\n\n**Example 1 — finding Kc**: 1.00 mol H₂ and 1.00 mol I₂ are placed in a 1.00 L flask at 450°C. At equilibrium, 1.56 mol HI is present. H₂ + I₂ ⇌ 2HI.\n- Change: HI +1.56 → H₂ and I₂ each −0.78.\n- Equilibrium: [H₂] = [I₂] = 0.22 M; [HI] = 1.56 M.\n- Kc = [HI]²/([H₂][I₂]) = 2.434/0.0484 ≈ **50**.\n\n**Example 2 — finding an equilibrium concentration**: for N₂O₄ ⇌ 2NO₂, Kc = 0.0050 at a certain temperature. If [N₂O₄] = 0.10 M at equilibrium, [NO₂]² = 0.0050 × 0.10 = 5.0 × 10⁻⁴ → [NO₂] ≈ **0.022 M**.\n\n**Example 3 — reaction quotient Q**: compare Q (calculated with current concentrations) with K:\n- **Q < K**: too few products → reaction shifts **forward** (right).\n- **Q > K**: too many products → shifts **backward** (left).\n- **Q = K**: at equilibrium.\n\n**Meaning of K's size**: K ≫ 1 (e.g. 10¹⁰) → mostly products at equilibrium; K ≪ 1 → mostly reactants. K says nothing about **how fast** equilibrium is reached.\n\n**Rules**:\n- **Pure solids and liquids are left out** of K: CaCO₃(s) ⇌ CaO(s) + CO₂(g) has Kc = [CO₂].\n- Reversing the equation gives **1/K**; doubling the coefficients gives **K²**.\n- K changes **only with temperature**: for an exothermic forward reaction, raising the temperature decreases K; for an endothermic one, K increases.\n- **Catalysts** don't change K or the position of equilibrium — they just help reach it faster.\n\n**Kp** uses partial pressures of gases: for N₂ + 3H₂ ⇌ 2NH₃, Kp = p(NH₃)²/(p(N₂) p(H₂)³).\n\n**Dynamic equilibrium in nature**: CO₂ dissolving in oceans; O₂ binding to haemoglobin in the lungs and releasing in tissues; stalactites forming in limestone caves (like Sof Omar in Bale) as CaCO₃ ⇌ Ca²⁺ + 2HCO₃⁻ shifts when CO₂ escapes."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Equilibrium constant",
+      "formula": "Kc = [C]ᶜ[D]ᵈ ÷ [A]ᵃ[B]ᵇ",
+      "where": ""
+    },
+    {
+      "name": "Kp and Kc",
+      "formula": "Kp = Kc(RT)^Δn",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "For H₂(g) + I₂(g) ⇌ 2HI(g), equilibrium concentrations are [H₂] = 0.10 M, [I₂] = 0.10 M, [HI] = 0.70 M. Calculate Kc.",
+      "solution": "Kc = [HI]²/([H₂][I₂]) = 0.49/(0.10 × 0.10) = 49."
+    },
+    {
+      "question": "1.0 mol of PCl₅ is placed in a 1.0 L flask. At equilibrium, 0.40 mol of Cl₂ is present. PCl₅ ⇌ PCl₃ + Cl₂. Find Kc.",
+      "solution": "Change: PCl₅ −0.40, PCl₃ +0.40, Cl₂ +0.40. Equilibrium: [PCl₅] = 0.60, [PCl₃] = 0.40, [Cl₂] = 0.40.\nKc = (0.40 × 0.40)/0.60 ≈ 0.27."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-chemical-equilibrium-fc1",
+      "front": "Dynamic equilibrium",
+      "back": "Forward and reverse rates are equal; concentrations remain constant."
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-fc2",
+      "front": "Kc for aA + bB ⇌ cC + dD",
+      "back": "[C]ᶜ[D]ᵈ ÷ [A]ᵃ[B]ᵇ."
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-fc3",
+      "front": "Large K means",
+      "back": "Products are favoured at equilibrium."
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-fc4",
+      "front": "Le Chatelier's principle",
+      "back": "A system at equilibrium shifts to oppose any change imposed on it."
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-fc5",
+      "front": "Effect of increasing pressure",
+      "back": "Shifts towards the side with fewer gas molecules."
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-fc6",
+      "front": "What changes the value of K?",
+      "back": "Only temperature."
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-fc7",
+      "front": "Effect of a catalyst on equilibrium",
+      "back": "No shift; equilibrium is reached faster."
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-fc8",
+      "front": "If Q < K",
+      "back": "The reaction shifts forward (to the right)."
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-fc9",
+      "front": "What K depends on",
+      "back": "Temperature only."
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-fc10",
+      "front": "Q < K means",
+      "back": "Reaction proceeds forward."
+    }
+  ],
+  "questions": [
+    {
+      "text": "For 2SO₂ + O₂ ⇌ 2SO₃, the expression for Kc is:",
+      "options": {
+        "A": "[SO₃]²/[SO₂]²[O₂]",
+        "B": "[SO₂]²[O₂]/[SO₃]²",
+        "C": "[SO₃]/[SO₂][O₂]",
+        "D": "2[SO₃]/2[SO₂][O₂]"
+      },
+      "answer": "A",
+      "explanation": "Products over reactants, each raised to its coefficient.",
+      "id": "chemistry-chemical-equilibrium-q1"
+    },
+    {
+      "text": "For N₂ + 3H₂ ⇌ 2NH₃ (exothermic), which increases the yield of NH₃?",
+      "options": {
+        "A": "Raising temperature",
+        "B": "Increasing pressure",
+        "C": "Lowering pressure",
+        "D": "Removing N₂"
+      },
+      "answer": "B",
+      "explanation": "Fewer gas moles on the right.",
+      "id": "chemistry-chemical-equilibrium-q2"
+    },
+    {
+      "text": "Adding a catalyst to a system at equilibrium:",
+      "options": {
+        "A": "shifts it to the right",
+        "B": "shifts it to the left",
+        "C": "changes K",
+        "D": "does not shift it"
+      },
+      "answer": "D",
+      "explanation": "Both rates are increased equally.",
+      "id": "chemistry-chemical-equilibrium-q3"
+    },
+    {
+      "text": "For H₂ + I₂ ⇌ 2HI, changing the pressure:",
+      "options": {
+        "A": "shifts it right",
+        "B": "has no effect on position",
+        "C": "shifts it left",
+        "D": "changes K"
+      },
+      "answer": "B",
+      "explanation": "Equal moles of gas on each side.",
+      "id": "chemistry-chemical-equilibrium-q4"
+    },
+    {
+      "text": "A reaction has K = 1 × 10⁻⁸. At equilibrium:",
+      "options": {
+        "A": "mostly reactants",
+        "B": "mostly products",
+        "C": "equal amounts",
+        "D": "no reaction is possible"
+      },
+      "answer": "A",
+      "explanation": "Very small K favours reactants.",
+      "id": "chemistry-chemical-equilibrium-q5"
+    },
+    {
+      "text": "For an endothermic reaction, raising the temperature:",
+      "options": {
+        "A": "decreases K",
+        "B": "does not change K",
+        "C": "increases K",
+        "D": "stops the reaction"
+      },
+      "answer": "C",
+      "explanation": "Equilibrium shifts in the endothermic (forward) direction.",
+      "id": "chemistry-chemical-equilibrium-q6"
+    },
+    {
+      "text": "For an exothermic reaction, increasing temperature:",
+      "options": {
+        "A": "shifts right",
+        "B": "has no effect",
+        "C": "shifts left",
+        "D": "increases K"
+      },
+      "answer": "C",
+      "explanation": "Endothermic direction.",
+      "id": "chemistry-chemical-equilibrium-q7"
+    },
+    {
+      "text": "In 2SO₂ + O₂ ⇌ 2SO₃, increasing pressure:",
+      "options": {
+        "A": "shifts left",
+        "B": "shifts right",
+        "C": "has no effect",
+        "D": "stops the reaction"
+      },
+      "answer": "B",
+      "explanation": "3 → 2 moles.",
+      "id": "chemistry-chemical-equilibrium-q8"
+    },
+    {
+      "text": "Kc for CaCO₃(s) ⇌ CaO(s) + CO₂(g) is:",
+      "options": {
+        "A": "[CaO][CO₂]/[CaCO₃]",
+        "B": "1/[CO₂]",
+        "C": "[CaO]",
+        "D": "[CO₂]"
+      },
+      "answer": "D",
+      "explanation": "Omit solids.",
+      "id": "chemistry-chemical-equilibrium-q9"
+    },
+    {
+      "text": "If K for a reaction is 4, K for the reverse reaction is:",
+      "options": {
+        "A": "0.25",
+        "B": "4",
+        "C": "−4",
+        "D": "16"
+      },
+      "answer": "A",
+      "explanation": "1/K.",
+      "id": "chemistry-chemical-equilibrium-q10"
+    },
+    {
+      "text": "A very large K indicates that at equilibrium:",
+      "options": {
+        "A": "reactants dominate",
+        "B": "the reaction is fast",
+        "C": "products dominate",
+        "D": "no reaction occurs"
+      },
+      "answer": "C",
+      "explanation": "Products.",
+      "id": "chemistry-chemical-equilibrium-q11"
+    },
+    {
+      "text": "Which change does NOT shift the H₂ + I₂ ⇌ 2HI equilibrium?",
+      "options": {
+        "A": "Adding H₂",
+        "B": "Changing pressure",
+        "C": "Removing HI",
+        "D": "Changing temperature"
+      },
+      "answer": "B",
+      "explanation": "Equal moles.",
+      "id": "chemistry-chemical-equilibrium-q12"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q16.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q26.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q76.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q1.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q2.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q3.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q4.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q5.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q6.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q9.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q23",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q10.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q24",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q11.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q25",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q13.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q26",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q14.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q27",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q15.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q28",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q16.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q29",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q17.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q30",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q18.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q31",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q19.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q32",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q20.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q33",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q21.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q34",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q22.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q35",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q23.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q36",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q27.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q37",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q29.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q38",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q30.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q39",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q31.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q40",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q32.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q41",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q33.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q42",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q34.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q43",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q35.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q44",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q36.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q45",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q38.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q46",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q39.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q47",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q40.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q48",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q41.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q49",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q43.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q50",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q44.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q51",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q46.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q52",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q47.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q53",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q48.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q54",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q49.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q55",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q50.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q56",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q51.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q57",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q52.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q58",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q53.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q59",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q54.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q60",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q55.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q61",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q56.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q62",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q57.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q63",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q58.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q64",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q59.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q65",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q60.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q66",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q62.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q67",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q63.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q68",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q65.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q69",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q67.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q70",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q68.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q71",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q70.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q72",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q71.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q73",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q73.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q74",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q74.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q75",
+      "text": "Which of the following is TRUE regarding the concentration of products, for a chemical reaction that is already at equilibrium, assuming no disruptions to the equilibrium?",
+      "options": {
+        "A": "The concentrations of product and reactant are equal",
+        "B": "The rate of forward and backward reaction are equal at equilibrium",
+        "C": "The rate of forward and backward reaction are constant but may not be equal",
+        "D": "The concentrations of products will change continually because of reversibility."
+      },
+      "answer": "B",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q76",
+      "text": "If the reaction quotient Qc has a smaller value than the related equilibrium constant, Kc:",
+      "options": {
+        "A": "The reaction is at equilibrium.",
+        "B": "The reaction is not at equilibrium, and will make more products at the expense of reactants.",
+        "C": "The reaction is not at equilibrium, and will make more reactants at the expense of products.",
+        "D": "The value of Kc will decrease until it is equal to Qc"
+      },
+      "answer": "B",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q77",
+      "text": "What does Le chaterlier's principle state about equilibrium?",
+      "options": {
+        "A": "A system at equilibrium will always remain unchanged at any condition",
+        "B": "If a system at equilibrium is disturbed, it will shift to oppose the disturbance.",
+        "C": "Equilibrium is only affected by temperature changes.",
+        "D": "The addition of a catalyst will change the equilibrium position"
+      },
+      "answer": "B",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q78",
+      "text": "For the reaction CO (g) + H2O (l) ⇌ CO2 (g) + H2 (g), how does adding CO2 affect equilibrium?",
+      "options": {
+        "A": "The reaction shift to toward products",
+        "B": "The reaction shift toward the reactants",
+        "C": "No change occur",
+        "D": "The reaction stop"
+      },
+      "answer": "B",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-chemical-equilibrium-q79",
+      "text": "Which of the following cause the greatest shift in equilibrium to the left for the hypothetical reaction given: A(g) ⇌ B (g) + C(g).",
+      "options": {
+        "A": "Increases pressure",
+        "B": "Adding catalyst",
+        "C": "Decrease temperature",
+        "D": "Adding more PCl5"
+      },
+      "answer": "A",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

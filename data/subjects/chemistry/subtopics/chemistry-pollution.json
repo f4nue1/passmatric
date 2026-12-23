@@ -1,0 +1,259 @@
+{
+  "id": "chemistry-pollution",
+  "summary": "Air, water and land pollution: main pollutants, their sources and effects, acid rain, ozone depletion, and control methods.",
+  "keyPoints": [
+    "Air pollutants: CO, SO₂, NOₓ, particulates, CFCs and unburnt hydrocarbons, mainly from vehicles, industry and burning.",
+    "Acid rain forms when SO₂ and NOₓ dissolve in rain to make H₂SO₄ and HNO₃; it damages buildings, forests and lakes.",
+    "CFCs release chlorine radicals in the stratosphere that destroy ozone, letting more UV reach Earth.",
+    "Water pollution: sewage, industrial effluent (heavy metals such as Pb, Hg, Cr), fertiliser run-off causing eutrophication, and oil.",
+    "Land pollution: solid waste, plastics, pesticides and mining waste."
+  ],
+  "notes": [
+    {
+      "heading": "Air pollution",
+      "body": "CO binds to haemoglobin and stops oxygen transport. Particulates cause lung disease. Indoor smoke from wood and charcoal fires is a serious health problem.\nControls: catalytic converters (turn CO and NOₓ into CO₂ and N₂), scrubbers that remove SO₂ with lime, cleaner fuels, and public transport."
+    },
+    {
+      "heading": "Ozone depletion",
+      "body": "Cl· + O₃ → ClO· + O₂; ClO· + O → Cl· + O₂. One chlorine radical can destroy thousands of ozone molecules. The Montreal Protocol (1987) phased out CFCs."
+    },
+    {
+      "heading": "Water pollution",
+      "body": "Eutrophication: excess nitrate and phosphate cause algal blooms; when algae die, bacteria use up the oxygen and fish die. Biological oxygen demand (BOD) measures organic pollution. Heavy metals accumulate along food chains (biomagnification).\nTreatment: screening, sedimentation, filtration, biological treatment and chlorination."
+    },
+    {
+      "heading": "Major air pollutants and their effects",
+      "body": "- **Carbon monoxide (CO)**: incomplete combustion (vehicles, charcoal stoves) → binds to haemoglobin → headaches, death in closed rooms.\n- **Sulfur dioxide (SO₂)**: burning fossil fuels containing sulfur, smelting → respiratory problems; **acid rain** (SO₂ + H₂O → H₂SO₃; 2SO₂ + O₂ + 2H₂O → 2H₂SO₄).\n- **Nitrogen oxides (NOₓ)**: high-temperature engines (N₂ + O₂ → 2NO) → acid rain (HNO₃), photochemical **smog**, ground-level ozone.\n- **Particulate matter (PM₂.₅, PM₁₀)**: soot, dust, smoke from biomass cooking → lung and heart disease (indoor air pollution is a major killer in Ethiopia).\n- **Unburnt hydrocarbons** and **VOCs**: smog, some carcinogenic.\n- **Lead** (from old leaded petrol, batteries): damages the nervous system, especially in children.\n- **CFCs**: ozone depletion.\n\n**Acid rain effects**: kills trees and aquatic life, corrodes buildings (CaCO₃ + H₂SO₄ → CaSO₄ + H₂O + CO₂), leaches nutrients from soil.\n**Controls**: **catalytic converters** (2CO + 2NO → 2CO₂ + N₂), **flue-gas desulfurisation** (SO₂ + CaO → CaSO₃), low-sulfur fuels, improved cookstoves, public transport, electric vehicles."
+    },
+    {
+      "heading": "Water and soil pollution and treatment",
+      "body": "**Water pollutants**:\n- **Sewage** → pathogens (cholera, typhoid) and oxygen depletion.\n- **Fertiliser run-off** (nitrates, phosphates) → **eutrophication**; nitrates in drinking water cause 'blue baby syndrome'.\n- **Industrial effluents**: chromium from **tanneries**, dyes from textile factories, heavy metals (Pb, Hg, Cd) — toxic and bioaccumulate. Rivers around Addis Ababa (Akaki) and Modjo are heavily polluted.\n- **Pesticides** (DDT) and **oil spills**.\n- **Natural fluoride** in Rift Valley groundwater → dental and skeletal fluorosis (removed by bone char or the Nalgonda technique).\n\n**Measuring water quality**: pH, dissolved oxygen (DO), **BOD** (biochemical oxygen demand — high BOD = heavily polluted), turbidity, nitrate/phosphate levels, coliform bacteria.\n\n**Drinking water treatment**: screening → **coagulation/flocculation** (alum, Al₂(SO₄)₃) → sedimentation → **filtration** (sand beds) → **disinfection** (chlorine; or boiling, solar disinfection, water guard at home) → storage.\n\n**Soil pollution**: excess fertilisers and pesticides, plastic waste, heavy metals from mining and e-waste, salinisation from poor irrigation."
+    },
+    {
+      "heading": "Water treatment and testing water quality",
+      "body": "**Drinking-water treatment** (e.g. the Legadadi, Gefersa and Dire dam plants for Addis Ababa):\n1. **Screening**: removes large debris.\n2. **Coagulation and flocculation**: **aluminium sulfate (alum)** is added; Al³⁺ forms a sticky Al(OH)₃ floc that traps fine suspended particles and some bacteria.\n3. **Sedimentation**: the floc settles out.\n4. **Filtration**: through sand and gravel beds (sometimes activated carbon to remove tastes and odours).\n5. **Disinfection**: **chlorine** (or hypochlorite) kills bacteria and viruses; a small residual protects the water in pipes. Ozone or UV may also be used.\n6. **pH adjustment** with lime; fluoride removal where natural levels are too high (Rift Valley).\n\n**Household treatment**: boiling; household chlorine solutions (e.g. *WuhaAgar*); ceramic and sand filters; solar disinfection (SODIS — clear bottles in sunlight for 6 hours); keeping water in clean, covered containers.\n\n**Sewage treatment**: screening, settling (primary), **aerobic bacteria** breaking down organic matter (secondary — activated sludge or trickling filters), sometimes nutrient removal (tertiary); sludge digested to produce biogas.\n\n**Measuring water quality**:\n- **pH** (6.5–8.5 for drinking water).\n- **Dissolved oxygen (DO)**: high in clean water; low in polluted water.\n- **BOD (biochemical oxygen demand)**: oxygen used by microbes in 5 days — high BOD means lots of organic pollution (sewage, brewery or sugar-factory waste).\n- **Turbidity** (cloudiness), **nitrate**, **phosphate**, **fluoride**, **heavy metals** (lead, chromium, mercury, arsenic) and **coliform bacteria** (indicate faecal contamination).\n- **Indicator species**: mayfly and stonefly larvae live only in clean water; sludge worms and rat-tailed maggots tolerate pollution.\n\n**Heavy metal pollution**: lead (old paints, batteries, leaded petrol) damages the brain and nervous system, especially in children; mercury (used in small-scale gold mining) accumulates in fish (Minamata disease); chromium(VI) from tanneries is carcinogenic.\n\n**Soil pollution**: pesticide residues, heavy metals, salinisation from poor irrigation (Awash valley), plastic waste and oil spills."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-pollution-fc1",
+      "front": "Two causes of acid rain",
+      "back": "SO₂ and nitrogen oxides."
+    },
+    {
+      "id": "chemistry-pollution-fc2",
+      "front": "Why is CO dangerous?",
+      "back": "It binds to haemoglobin and prevents oxygen transport."
+    },
+    {
+      "id": "chemistry-pollution-fc3",
+      "front": "Function of a catalytic converter",
+      "back": "Converts CO, NOₓ and hydrocarbons into CO₂, N₂ and H₂O."
+    },
+    {
+      "id": "chemistry-pollution-fc4",
+      "front": "Chemicals that destroy the ozone layer",
+      "back": "CFCs (chlorofluorocarbons)."
+    },
+    {
+      "id": "chemistry-pollution-fc5",
+      "front": "Eutrophication",
+      "back": "Excess nutrients cause algal growth, oxygen depletion and death of aquatic life."
+    },
+    {
+      "id": "chemistry-pollution-fc6",
+      "front": "Biomagnification",
+      "back": "Increasing concentration of a toxin up a food chain."
+    },
+    {
+      "id": "chemistry-pollution-fc7",
+      "front": "International agreement on CFCs",
+      "back": "The Montreal Protocol (1987)."
+    },
+    {
+      "id": "chemistry-pollution-fc8",
+      "front": "Gas causing acid rain from coal burning",
+      "back": "Sulfur dioxide."
+    },
+    {
+      "id": "chemistry-pollution-fc9",
+      "front": "Catalytic converter reaction",
+      "back": "2CO + 2NO → 2CO₂ + N₂."
+    },
+    {
+      "id": "chemistry-pollution-fc10",
+      "front": "High BOD indicates",
+      "back": "Heavily polluted water (lots of organic matter)."
+    },
+    {
+      "id": "chemistry-pollution-fc11",
+      "front": "Coagulant in water treatment",
+      "back": "Alum (aluminium sulfate)."
+    },
+    {
+      "id": "chemistry-pollution-fc12",
+      "front": "Pollutant from tanneries",
+      "back": "Chromium compounds."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Acid rain is mainly caused by:",
+      "options": {
+        "A": "CO and CO₂",
+        "B": "O₂ and N₂",
+        "C": "CH₄ and H₂O",
+        "D": "SO₂ and NOₓ"
+      },
+      "answer": "D",
+      "explanation": "These form sulphuric and nitric acids in rain.",
+      "id": "chemistry-pollution-q1"
+    },
+    {
+      "text": "Which pollutant destroys stratospheric ozone?",
+      "options": {
+        "A": "CO₂",
+        "B": "Methane",
+        "C": "CFCs",
+        "D": "Water vapour"
+      },
+      "answer": "C",
+      "explanation": "CFCs release chlorine radicals.",
+      "id": "chemistry-pollution-q2"
+    },
+    {
+      "text": "Algal blooms in lakes are usually caused by:",
+      "options": {
+        "A": "heavy metals",
+        "B": "fertiliser run-off containing nitrates and phosphates",
+        "C": "oil spills",
+        "D": "plastic waste"
+      },
+      "answer": "B",
+      "explanation": "Excess nutrients cause eutrophication.",
+      "id": "chemistry-pollution-q3"
+    },
+    {
+      "text": "A catalytic converter changes carbon monoxide into:",
+      "options": {
+        "A": "carbon dioxide",
+        "B": "carbon",
+        "C": "methane",
+        "D": "oxygen"
+      },
+      "answer": "A",
+      "explanation": "2CO + O₂ → 2CO₂.",
+      "id": "chemistry-pollution-q4"
+    },
+    {
+      "text": "Which heavy metal is often found in tannery effluent?",
+      "options": {
+        "A": "Sodium",
+        "B": "Calcium",
+        "C": "Potassium",
+        "D": "Chromium"
+      },
+      "answer": "D",
+      "explanation": "From chrome tanning salts.",
+      "id": "chemistry-pollution-q5"
+    },
+    {
+      "text": "Which pollutant binds to haemoglobin?",
+      "options": {
+        "A": "SO₂",
+        "B": "NO₂",
+        "C": "CO₂",
+        "D": "CO"
+      },
+      "answer": "D",
+      "explanation": "Carbon monoxide.",
+      "id": "chemistry-pollution-q6"
+    },
+    {
+      "text": "Acid rain damages limestone buildings by forming:",
+      "options": {
+        "A": "CaSO₄ and CO₂",
+        "B": "CaO",
+        "C": "CaCO₃",
+        "D": "Ca(OH)₂"
+      },
+      "answer": "A",
+      "explanation": "Acid + carbonate.",
+      "id": "chemistry-pollution-q7"
+    },
+    {
+      "text": "Chlorine is added to drinking water to:",
+      "options": {
+        "A": "remove colour",
+        "B": "add minerals",
+        "C": "kill pathogens",
+        "D": "soften it"
+      },
+      "answer": "C",
+      "explanation": "Disinfection.",
+      "id": "chemistry-pollution-q8"
+    },
+    {
+      "text": "A river with a very high BOD is:",
+      "options": {
+        "A": "clean",
+        "B": "heavily polluted",
+        "C": "acidic only",
+        "D": "frozen"
+      },
+      "answer": "B",
+      "explanation": "Organic load.",
+      "id": "chemistry-pollution-q9"
+    },
+    {
+      "text": "Flue-gas desulfurisation removes SO₂ using:",
+      "options": {
+        "A": "NaCl",
+        "B": "H₂SO₄",
+        "C": "chlorine",
+        "D": "CaO or CaCO₃"
+      },
+      "answer": "D",
+      "explanation": "Basic.",
+      "id": "chemistry-pollution-q10"
+    },
+    {
+      "text": "Nitrogen oxides form in car engines because:",
+      "options": {
+        "A": "high temperatures make N₂ react with O₂",
+        "B": "fuel contains nitrogen",
+        "C": "of lead additives",
+        "D": "of CO₂"
+      },
+      "answer": "A",
+      "explanation": "N₂ + O₂.",
+      "id": "chemistry-pollution-q11"
+    },
+    {
+      "id": "chemistry-pollution-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q88.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-pollution-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q89.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    }
+  ]
+}

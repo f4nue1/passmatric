@@ -1,0 +1,243 @@
+{
+  "id": "biology-plant-reproduction",
+  "summary": "Asexual and sexual reproduction in plants: pollination, fertilisation, seeds and fruits, dispersal and germination.",
+  "keyPoints": [
+    "Asexual (vegetative) propagation: cuttings, grafting, layering, tubers, runners, bulbs, tissue culture.",
+    "Pollination is the transfer of pollen from anther to stigma (self- or cross-pollination).",
+    "Double fertilisation in flowering plants: one sperm + egg → zygote (embryo); another sperm + two polar nuclei → endosperm.",
+    "After fertilisation the ovule becomes the seed and the ovary becomes the fruit.",
+    "Seeds are dispersed by wind, water, animals and explosion; germination needs water, oxygen and a suitable temperature."
+  ],
+  "notes": [
+    {
+      "heading": "Pollination and fertilisation",
+      "body": "Cross-pollination increases variation. After pollination a pollen tube grows down the style to the ovule through the micropyle and delivers two male nuclei."
+    },
+    {
+      "heading": "Seeds and germination",
+      "body": "Seed parts: testa (coat), micropyle, embryo (radicle, plumule, cotyledons), food store. Epigeal germination: cotyledons come above ground (bean). Hypogeal: cotyledons stay below (maize, pea).\nGermination conditions: water (activates enzymes), oxygen (respiration), warmth. Light is usually not needed."
+    },
+    {
+      "heading": "Dispersal",
+      "body": "Wind: winged or hairy seeds (eucalyptus, Acacia pods, dandelion). Animals: fleshy fruits eaten (coffee berries, figs) or hooked fruits. Water: coconut. Explosive: pea and bean pods. Dispersal reduces competition and colonises new areas."
+    },
+    {
+      "heading": "Structure of a flower",
+      "body": "- **Sepals**: protect the flower bud (collectively the **calyx**).\n- **Petals**: often coloured and scented to attract insects (the **corolla**).\n- **Stamen** (male): **anther** (makes pollen) + **filament** (stalk).\n- **Carpel / pistil** (female): **stigma** (receives pollen), **style**, **ovary** containing **ovules**.\n- **Nectaries**: produce sugary nectar.\n\n**Insect-pollinated vs wind-pollinated flowers**:\n- Insect: large, bright, scented petals; nectar; sticky/spiky pollen; anthers and stigma inside the flower (e.g. coffee, *meskel* daisy/adey abeba, sunflower).\n- Wind: small, dull, no scent or nectar; large amounts of light, smooth pollen; feathery stigmas and anthers hanging outside (e.g. teff, maize, wheat, grasses).",
+      "image": "assets/images/notes/biology/flower-structure.svg"
+    },
+    {
+      "heading": "Fertilisation, seeds and fruits",
+      "body": "**Pollination**: transfer of pollen from anther to stigma — **self** (same flower/plant) or **cross** (different plant; more variation).\n\n**Fertilisation** (**double fertilisation** in flowering plants):\n1. Pollen grain lands on the stigma and grows a **pollen tube** down the style.\n2. Two male nuclei travel down the tube into the ovule.\n3. One fuses with the egg → **zygote** (embryo).\n4. The other fuses with two polar nuclei → **endosperm** (food store, 3n).\n\nAfter fertilisation:\n- **Ovule → seed**; **ovary → fruit**; **integuments → seed coat (testa)**.\n\n**Germination** needs **water, oxygen and a suitable temperature** (not light for most seeds). Water activates enzymes that break down stored food (starch → sugars) for the growing embryo.\n\n**Seed dispersal**: wind (dandelion), animals (hooks, fleshy fruits), water (coconut), self/explosive (bean pods) — reduces competition with the parent."
+    },
+    {
+      "heading": "Pollination types and their consequences",
+      "body": "**Pollination** is the transfer of pollen from an anther to a stigma.\n- **Self-pollination**: pollen reaches the stigma of the same flower or another flower on the same plant (teff, wheat, peas, barley). Advantages: reliable, needs no pollinators, keeps good varieties uniform. Disadvantage: less genetic variation.\n- **Cross-pollination**: pollen from a different plant of the same species (maize, coffee is partly, many fruit trees, sunflower). Advantages: genetic variation and vigour; disadvantage: depends on pollinators or wind, and pollen is wasted.\n- Plants encourage cross-pollination by having stamens and stigmas ripen at different times, or separate male and female flowers (maize: tassel and silks) or plants.\n\n**Pollinators**: bees (the most important — honeybees pollinate many crops, so beekeeping raises yields), butterflies, moths, birds (sunbirds), bats, and wind.\n\n**After pollination**:\n1. The pollen grain germinates and grows a **pollen tube** down the style.\n2. The tube enters the ovule through the **micropyle**.\n3. **Double fertilisation**: one male nucleus fuses with the egg → **zygote** (becomes the embryo); another fuses with two polar nuclei → **endosperm** (food store).\n4. The **ovule** becomes the **seed**; the **ovary** becomes the **fruit**; petals, stamens and stigma wither.\n\n**Parthenocarpy**: fruits without fertilisation and seeds (seedless bananas, some grapes)."
+    },
+    {
+      "heading": "Germination conditions and seed dispersal methods",
+      "body": "**Seed structure**: **testa** (seed coat, protects), **micropyle** (water entry), **embryo** (radicle → root; plumule → shoot), **cotyledons** or **endosperm** (food store).\n\n**Conditions for germination**: **water** (activates enzymes, softens the testa, makes the seed swell), **oxygen** (for aerobic respiration), and a **suitable temperature** (for enzymes). Light is not usually needed (some small seeds need it). Experiment: seeds in four tubes — with all three conditions; without water (dry); without oxygen (boiled, cooled water with an oil layer); and in a fridge — only the first germinates well.\n\n**What happens**: water is absorbed (**imbibition**); enzymes such as **amylase** break stored starch into sugars, proteases break proteins into amino acids; these feed the growing embryo; the radicle emerges first, then the plumule.\n- **Epigeal** germination: cotyledons are carried above ground (beans).\n- **Hypogeal**: cotyledons stay below ground (maize, peas).\n**Dormancy**: some seeds won't germinate even in good conditions until the testa breaks down or a cold/dry period passes.\n\n**Seed and fruit dispersal** (reduces competition with the parent and colonises new areas):\n- **Wind**: light seeds with wings (*Terminalia*, jacaranda) or parachutes (dandelion).\n- **Animals**: fleshy fruits eaten and seeds passed in droppings (figs, mango, coffee cherries eaten by birds and monkeys); hooked fruits that stick to fur and clothes (*Bidens*, 'chegogot').\n- **Water**: buoyant fruits (coconut).\n- **Self/explosive**: pods dry and split, flinging seeds (beans, castor)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-plant-reproduction-fc1",
+      "front": "Pollination",
+      "back": "Transfer of pollen from anther to stigma."
+    },
+    {
+      "id": "biology-plant-reproduction-fc2",
+      "front": "Fertilisation in plants",
+      "back": "Fusion of a male nucleus with the egg cell in the ovule."
+    },
+    {
+      "id": "biology-plant-reproduction-fc3",
+      "front": "After fertilisation the ovule becomes",
+      "back": "The seed."
+    },
+    {
+      "id": "biology-plant-reproduction-fc4",
+      "front": "After fertilisation the ovary becomes",
+      "back": "The fruit."
+    },
+    {
+      "id": "biology-plant-reproduction-fc5",
+      "front": "Double fertilisation",
+      "back": "One sperm fertilises the egg; another fuses with polar nuclei to form endosperm."
+    },
+    {
+      "id": "biology-plant-reproduction-fc6",
+      "front": "Three conditions for germination",
+      "back": "Water, oxygen, suitable temperature."
+    },
+    {
+      "id": "biology-plant-reproduction-fc7",
+      "front": "Vegetative propagation examples",
+      "back": "Cuttings, grafting, tubers, runners, bulbs."
+    },
+    {
+      "id": "biology-plant-reproduction-fc8",
+      "front": "Why is seed dispersal important?",
+      "back": "It reduces competition and spreads plants to new areas."
+    },
+    {
+      "id": "biology-plant-reproduction-fc9",
+      "front": "Male part of a flower",
+      "back": "Stamen (anther + filament)."
+    },
+    {
+      "id": "biology-plant-reproduction-fc10",
+      "front": "Ovary develops into",
+      "back": "Fruit."
+    },
+    {
+      "id": "biology-plant-reproduction-fc11",
+      "front": "Ovule develops into",
+      "back": "Seed."
+    },
+    {
+      "id": "biology-plant-reproduction-fc12",
+      "front": "Conditions for germination",
+      "back": "Water, oxygen, suitable temperature."
+    },
+    {
+      "id": "biology-plant-reproduction-fc13",
+      "front": "Double fertilisation products",
+      "back": "Zygote and endosperm."
+    }
+  ],
+  "questions": [
+    {
+      "text": "After fertilisation, the ovary develops into the:",
+      "options": {
+        "A": "seed",
+        "B": "fruit",
+        "C": "petal",
+        "D": "embryo"
+      },
+      "answer": "B",
+      "explanation": "Ovary → fruit; ovule → seed.",
+      "id": "biology-plant-reproduction-q1"
+    },
+    {
+      "text": "Which condition is NOT needed for germination of most seeds?",
+      "options": {
+        "A": "Water",
+        "B": "Oxygen",
+        "C": "Warmth",
+        "D": "Light"
+      },
+      "answer": "D",
+      "explanation": "Seeds use stored food until leaves form.",
+      "id": "biology-plant-reproduction-q2"
+    },
+    {
+      "text": "Coffee seeds are dispersed mainly by:",
+      "options": {
+        "A": "wind",
+        "B": "animals eating the berries",
+        "C": "explosion",
+        "D": "water"
+      },
+      "answer": "B",
+      "explanation": "Fleshy fruits attract animals.",
+      "id": "biology-plant-reproduction-q3"
+    },
+    {
+      "text": "The endosperm is formed when a male nucleus fuses with:",
+      "options": {
+        "A": "two polar nuclei",
+        "B": "the egg",
+        "C": "the anther",
+        "D": "the testa"
+      },
+      "answer": "A",
+      "explanation": "This gives a triploid food store.",
+      "id": "biology-plant-reproduction-q4"
+    },
+    {
+      "text": "Grafting is a type of:",
+      "options": {
+        "A": "sexual reproduction",
+        "B": "pollination",
+        "C": "vegetative propagation",
+        "D": "fertilisation"
+      },
+      "answer": "C",
+      "explanation": "It joins parts of plants asexually.",
+      "id": "biology-plant-reproduction-q5"
+    },
+    {
+      "text": "Pollen is produced in the:",
+      "options": {
+        "A": "stigma",
+        "B": "ovary",
+        "C": "anther",
+        "D": "sepal"
+      },
+      "answer": "C",
+      "explanation": "Anther.",
+      "id": "biology-plant-reproduction-q6"
+    },
+    {
+      "text": "Wind-pollinated flowers usually have:",
+      "options": {
+        "A": "bright petals and nectar",
+        "B": "strong scent",
+        "C": "sticky pollen",
+        "D": "feathery stigmas and lots of light pollen"
+      },
+      "answer": "D",
+      "explanation": "Wind.",
+      "id": "biology-plant-reproduction-q7"
+    },
+    {
+      "text": "After fertilisation, the ovary becomes the:",
+      "options": {
+        "A": "seed",
+        "B": "fruit",
+        "C": "petal",
+        "D": "pollen tube"
+      },
+      "answer": "B",
+      "explanation": "Fruit.",
+      "id": "biology-plant-reproduction-q8"
+    },
+    {
+      "text": "Which is NOT needed for germination of most seeds?",
+      "options": {
+        "A": "Water",
+        "B": "Oxygen",
+        "C": "Light",
+        "D": "Warmth"
+      },
+      "answer": "C",
+      "explanation": "Stored food is used.",
+      "id": "biology-plant-reproduction-q9"
+    },
+    {
+      "text": "The endosperm forms when a male nucleus fuses with:",
+      "options": {
+        "A": "the egg",
+        "B": "the stigma",
+        "C": "the pollen tube",
+        "D": "two polar nuclei"
+      },
+      "answer": "D",
+      "explanation": "Triploid.",
+      "id": "biology-plant-reproduction-q10"
+    },
+    {
+      "text": "Teff is pollinated mainly by:",
+      "options": {
+        "A": "wind (and self-pollination)",
+        "B": "insects",
+        "C": "birds",
+        "D": "water"
+      },
+      "answer": "A",
+      "explanation": "Grass.",
+      "id": "biology-plant-reproduction-q11"
+    }
+  ]
+}

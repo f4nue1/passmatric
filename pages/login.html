@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0e5a40">
+  <title>Sign in · PassMatric</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <script type="module" src="../js/login.js"></script>
+</head>
+<body class="auth-page">
+  <div class="auth">
+
+    <!-- Left: brand panel (hidden on phones) -->
+    <aside class="auth__brand">
+      <span class="brand brand--light">
+        <span class="brand__mark brand__mark--intro" aria-hidden="true"><svg class="logo" viewBox="0 0 40 40" aria-hidden="true">  <g class="logo__book">    <path class="logo__page logo__page--l" d="M20 30C15.5 27 11.5 26.3 8 26.8V14.5C11.5 14 15.5 14.8 20 18Z"/>    <path class="logo__page logo__page--r" d="M20 30C24.5 27 28.5 26.3 32 26.8V14.5C28.5 14 24.5 14.8 20 18Z"/>  </g>  <g class="logo__star-wrap"><path class="logo__star" d="M20 5.5L21.3 8.7L24.5 10L21.3 11.3L20 14.5L18.7 11.3L15.5 10L18.7 8.7Z"/></g></svg></span>
+        PassMatric
+      </span>
+
+      <div class="auth__pitch">
+        <h1>Get ready for the Grade 12 national exam.</h1>
+        <p>Everything from Grade 9 to Grade 12, organised by subject and topic, so you always know what to study next.</p>
+        <ul class="auth__features">
+          <li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5V5a2 2 0 0 1 2-2h14v14H6.5A2.5 2.5 0 0 0 4 19.5Zm0 0A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span>Clear notes for every topic</li>
+          <li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/></svg></span>Flashcards that bring back what you forget</li>
+          <li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>Exam-style practice questions with explanations</li>
+          <li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M6 17v-5M11 17V6M16 17v-8M20 17v-3"/></svg></span>Progress tracking that shows your weak spots</li>
+        </ul>
+      </div>
+
+      <p class="auth__foot">For Natural and Social Science students.</p>
+      <div class="auth__stripe" aria-hidden="true"></div>
+    </aside>
+
+    <!-- Right: forms -->
+    <main class="auth__main">
+      <div class="auth__card">
+
+        <div class="auth__mobile-brand">
+          <span class="brand brand--light">
+            <span class="brand__mark brand__mark--intro" aria-hidden="true"><svg class="logo" viewBox="0 0 40 40" aria-hidden="true">  <g class="logo__book">    <path class="logo__page logo__page--l" d="M20 30C15.5 27 11.5 26.3 8 26.8V14.5C11.5 14 15.5 14.8 20 18Z"/>    <path class="logo__page logo__page--r" d="M20 30C24.5 27 28.5 26.3 32 26.8V14.5C28.5 14 24.5 14.8 20 18Z"/>  </g>  <g class="logo__star-wrap"><path class="logo__star" d="M20 5.5L21.3 8.7L24.5 10L21.3 11.3L20 14.5L18.7 11.3L15.5 10L18.7 8.7Z"/></g></svg></span>
+            PassMatric
+          </span>
+          <p>Get ready for the Grade 12 national exam.</p>
+          <div class="auth__stripe" aria-hidden="true"></div>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Sign in or create an account">
+          <button type="button" role="tab" id="tab-signin" aria-controls="signin-form" aria-selected="true" data-tab="signin">Sign in</button>
+          <button type="button" role="tab" id="tab-signup" aria-controls="signup-form" aria-selected="false" data-tab="signup" tabindex="-1">Create account</button>
+        </div>
+
+        <!-- Sign in -->
+        <form id="signin-form" role="tabpanel" aria-labelledby="tab-signin" novalidate>
+          <h2>Welcome back</h2>
+          <p class="auth__sub">Sign in to continue where you left off.</p>
+          <div class="alert alert--error" role="alert" data-alert hidden></div>
+
+          <div class="field" data-login-field>
+            <div class="method-switch" role="radiogroup" aria-label="Use your phone number or email">
+              <label><input type="radio" name="method" value="phone" checked><span>Phone number</span></label>
+              <label><input type="radio" name="method" value="email"><span>Email</span></label>
+            </div>
+            <label class="label" for="signin-login">Phone number</label>
+            <input class="input" id="signin-login" name="login" type="tel" inputmode="tel" autocomplete="username" placeholder="0911 234 567" aria-describedby="signin-login-error">
+            <p class="field-error" id="signin-login-error" data-error-for="login"></p>
+          </div>
+
+          <div class="field">
+            <label class="label" for="signin-password">Password</label>
+            <div class="input-wrap">
+              <input class="input" id="signin-password" name="password" type="password" autocomplete="current-password" aria-describedby="signin-password-error">
+              <button class="input-toggle" type="button" data-toggle-password aria-controls="signin-password" aria-pressed="false">Show</button>
+            </div>
+            <p class="field-error" id="signin-password-error" data-error-for="password"></p>
+            <p class="auth__forgot"><button type="button" data-show="reset">Forgot password?</button></p>
+          </div>
+
+          <button class="btn btn--primary btn--lg btn--block" type="submit">Sign in</button>
+          <p class="auth__switch">New to PassMatric? <button type="button" data-switch="signup">Create an account</button></p>
+        </form>
+
+        <!-- Create account -->
+        <form id="signup-form" role="tabpanel" aria-labelledby="tab-signup" novalidate hidden>
+          <h2>Create your account</h2>
+          <p class="auth__sub">It takes less than a minute.</p>
+          <div class="alert alert--error" role="alert" data-alert hidden></div>
+
+          <div class="field">
+            <label class="label" for="signup-name">Full name</label>
+            <input class="input" id="signup-name" name="name" type="text" autocomplete="name" placeholder="e.g. Hana Tesfaye" aria-describedby="signup-name-error">
+            <p class="field-error" id="signup-name-error" data-error-for="name"></p>
+          </div>
+
+          <div class="field" data-login-field>
+            <div class="method-switch" role="radiogroup" aria-label="Use your phone number or email">
+              <label><input type="radio" name="method" value="phone" checked><span>Phone number</span></label>
+              <label><input type="radio" name="method" value="email"><span>Email</span></label>
+            </div>
+            <label class="label" for="signup-login">Phone number</label>
+            <input class="input" id="signup-login" name="login" type="tel" inputmode="tel" autocomplete="username" placeholder="0911 234 567" aria-describedby="signup-login-error">
+            <p class="field-error" id="signup-login-error" data-error-for="login"></p>
+          </div>
+
+          <div class="field">
+            <label class="label" for="signup-password">Password</label>
+            <div class="input-wrap">
+              <input class="input" id="signup-password" name="password" type="password" autocomplete="new-password" aria-describedby="signup-password-hint signup-password-error">
+              <button class="input-toggle" type="button" data-toggle-password aria-controls="signup-password" aria-pressed="false">Show</button>
+            </div>
+            <p class="hint" id="signup-password-hint">At least 6 characters.</p>
+            <p class="field-error" id="signup-password-error" data-error-for="password"></p>
+          </div>
+
+          <div class="field">
+            <fieldset class="choice-group" data-group="stream" aria-describedby="signup-stream-error">
+              <legend>Your stream</legend>
+              <label class="choice">
+                <input type="radio" name="stream" value="natural">
+                <span>Natural Science<small>Physics, Chemistry, Biology</small></span>
+              </label>
+              <label class="choice">
+                <input type="radio" name="stream" value="social">
+                <span>Social Science<small>Geography, History, Economics</small></span>
+              </label>
+            </fieldset>
+            <p class="field-error" id="signup-stream-error" data-error-for="stream"></p>
+          </div>
+
+          <button class="btn btn--primary btn--lg btn--block" type="submit">Create account</button>
+          <p class="auth__switch">Already have an account? <button type="button" data-switch="signin">Sign in</button></p>
+        </form>
+
+        <!-- Reset a forgotten password with the recovery code -->
+        <form id="reset-form" aria-labelledby="reset-title" novalidate hidden>
+          <h2 id="reset-title">Reset your password</h2>
+          <p class="auth__sub">Use the recovery code you saved when you created your account.</p>
+          <div class="alert alert--error" role="alert" data-alert hidden></div>
+
+          <div class="field" data-login-field>
+            <div class="method-switch" role="radiogroup" aria-label="Use your phone number or email">
+              <label><input type="radio" name="method" value="phone" checked><span>Phone number</span></label>
+              <label><input type="radio" name="method" value="email"><span>Email</span></label>
+            </div>
+            <label class="label" for="reset-login">Phone number</label>
+            <input class="input" id="reset-login" name="login" type="tel" inputmode="tel" autocomplete="username" placeholder="0911 234 567" aria-describedby="reset-login-error">
+            <p class="field-error" id="reset-login-error" data-error-for="login"></p>
+          </div>
+
+          <div class="field">
+            <label class="label" for="reset-code">Recovery code</label>
+            <input class="input input--code" id="reset-code" name="code" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX" aria-describedby="reset-code-error">
+            <p class="field-error" id="reset-code-error" data-error-for="code"></p>
+          </div>
+
+          <div class="field">
+            <label class="label" for="reset-password">New password</label>
+            <div class="input-wrap">
+              <input class="input" id="reset-password" name="password" type="password" autocomplete="new-password" aria-describedby="reset-password-hint reset-password-error">
+              <button class="input-toggle" type="button" data-toggle-password aria-controls="reset-password" aria-pressed="false">Show</button>
+            </div>
+            <p class="hint" id="reset-password-hint">At least 6 characters.</p>
+            <p class="field-error" id="reset-password-error" data-error-for="password"></p>
+          </div>
+
+          <button class="btn btn--primary btn--lg btn--block" type="submit">Set new password</button>
+          <p class="auth__note">Lost your recovery code too? Use the contact email at the bottom of this page.</p>
+          <p class="auth__switch"><button type="button" data-switch="signin">Back to sign in</button></p>
+        </form>
+
+        <!-- Shown once after creating an account or resetting a password -->
+        <section id="code-panel" aria-labelledby="code-title" hidden>
+          <h2 id="code-title">Save your recovery code</h2>
+          <p class="auth__sub" data-code-intro>If you ever forget your password, this code lets you set a new one. Write it down and keep it somewhere safe. You won’t see it again.</p>
+          <div class="recovery-code">
+            <output class="recovery-code__value" data-code></output>
+            <button class="btn btn--secondary btn--sm" type="button" data-copy-code>Copy</button>
+          </div>
+          <p class="hint" data-copy-status role="status"></p>
+          <label class="check">
+            <input type="checkbox" data-code-saved>
+            <span>I’ve written down my recovery code</span>
+          </label>
+          <button class="btn btn--primary btn--lg btn--block" type="button" data-code-continue disabled>Continue</button>
+        </section>
+
+        <p class="auth__contact">Contact: <a href="mailto:fanuelmarkos1@gmail.com">fanuelmarkos1@gmail.com</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

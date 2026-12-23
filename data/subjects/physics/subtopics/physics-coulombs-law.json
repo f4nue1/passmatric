@@ -1,0 +1,590 @@
+{
+  "id": "physics-coulombs-law",
+  "summary": "The force between two point charges and how it depends on charge and distance.",
+  "keyPoints": [
+    "Coulomb's law: F = kq₁q₂ ÷ r², with k = 9 × 10⁹ N·m²/C².",
+    "The force is along the line joining the charges: repulsive for like charges, attractive for unlike.",
+    "It is an inverse-square law, like gravity, but electric forces can repel and are far stronger.",
+    "k = 1 ÷ (4πε₀), where ε₀ = 8.85 × 10⁻¹² C²/N·m² is the permittivity of free space.",
+    "For several charges, add the forces as vectors (superposition)."
+  ],
+  "notes": [
+    {
+      "heading": "Using Coulomb's law",
+      "body": "F = kq₁q₂ ÷ r².\nExample: two charges of 2 μC each, 0.3 m apart: F = 9 × 10⁹ × (2 × 10⁻⁶)² ÷ 0.09 = 0.4 N (repulsive).\n\nDoubling one charge doubles F; doubling the distance makes F a quarter."
+    },
+    {
+      "heading": "Comparing with gravity",
+      "body": "Both follow 1/r². Gravity only attracts and is very weak; the electric force between a proton and an electron is about 10³⁹ times stronger than the gravitational force between them."
+    },
+    {
+      "heading": "Several charges",
+      "body": "Find the force from each charge separately, then add them as vectors, paying attention to direction."
+    },
+    {
+      "heading": "Coulomb's law problems",
+      "body": "**Coulomb's law**: F = **kq₁q₂/r²**, k = 9 × 10⁹ N·m²/C² (= 1/4πε₀). Attractive for unlike charges, repulsive for like.\n\n**Effects of changes**:\n- Double one charge → F doubles. Double both → F × 4.\n- Double distance → F ÷ 4. Halve distance → F × 4.\n- In a medium with dielectric constant (relative permittivity) εᵣ, F is reduced by εᵣ (water εᵣ ≈ 80 — why salts dissolve).\n\nExample: two charges of +2 µC and −3 µC are 0.3 m apart:\nF = 9 × 10⁹ × 2 × 10⁻⁶ × 3 × 10⁻⁶ / 0.09 = 54 × 10⁻³/0.09 = **0.6 N** (attractive).\n\n**Several charges (superposition)**: find each force separately, then add as **vectors**.\n- Charges in a line: add with signs.\n- Charges at right angles: use Pythagoras.\n\n**Comparison with gravity**: both are inverse-square laws, but the electric force is **~10³⁹ times stronger** between a proton and electron; gravity is only attractive, electric force can attract or repel.\n\n**Neutral point**: for two like charges, there is a point between them where the forces on a test charge cancel: q₁/x² = q₂/(d − x)²."
+    },
+    {
+      "heading": "Coulomb's law worked examples with directions",
+      "body": "**Coulomb's law**: F = **kq₁q₂/r²**, with **k = 9 × 10⁹ N·m²/C²** (= 1/4πε₀; ε₀ = 8.85 × 10⁻¹² C²/(N·m²)). Like charges repel; unlike charges attract. The force acts along the line joining the charges.\n\n**Example 1**: two charges of +2 µC and −3 µC are 0.3 m apart.\nF = 9 × 10⁹ × 2 × 10⁻⁶ × 3 × 10⁻⁶/0.09 = 54 × 10⁻³/0.09 = **0.6 N**, attractive.\n\n**Example 2 — changing distance and charge**: if the distance is halved, F increases **4 times**; if tripled, F becomes **1/9**; if both charges are doubled, F increases **4 times**; if one charge doubles and the distance doubles, F **halves**.\n\n**Example 3 — finding the distance**: two equal charges of 5 µC repel with a force of 2.5 N. r² = kq²/F = 9 × 10⁹ × 25 × 10⁻¹²/2.5 = 0.09 → **r = 0.3 m**.\n\n**Example 4 — finding the charge**: two identical charges 10 cm apart repel with 9 × 10⁻³ N. q² = Fr²/k = 9 × 10⁻³ × 0.01/9 × 10⁹ = 10⁻¹⁴ → **q = 10⁻⁷ C (0.1 µC)**.\n\n**Example 5 — touching spheres**: identical conducting spheres with +6 µC and −2 µC touch and are separated. The total charge (+4 µC) shares equally → **+2 µC each**; the force changes from attraction to repulsion.\n\n**Exam tip**: convert µC (10⁻⁶), nC (10⁻⁹) and cm to SI units before substituting; calculate the magnitude first, then decide the direction from the signs."
+    },
+    {
+      "heading": "Electric field strength from point charges",
+      "body": "**Electric field strength** E = F/q (N/C or V/m) — the force per unit positive test charge.\n\n**Field of a point charge**: **E = kQ/r²**, directed **away** from a positive charge and **towards** a negative charge.\n- Example: field 0.2 m from a +4 µC charge: E = 9 × 10⁹ × 4 × 10⁻⁶/0.04 = **9 × 10⁵ N/C**, pointing away from the charge.\n- A −2 nC charge placed there feels F = qE = 2 × 10⁻⁹ × 9 × 10⁵ = **1.8 × 10⁻³ N**, towards the +4 µC charge.\n\n**Two charges — finding the zero-field point**: +4 µC at x = 0 and +1 µC at x = 0.3 m. Between them the fields oppose. E = 0 where 4/x² = 1/(0.3 − x)² → 2/x = 1/(0.3 − x) → **x = 0.2 m** (closer to the smaller charge).\n- For **unlike** charges, the zero-field point lies **outside** the pair, beyond the smaller charge.\n\n**Uniform field between parallel plates**: E = V/d. Plates 2 cm apart with 400 V across them: E = **2 × 10⁴ V/m**. An electron (charge 1.6 × 10⁻¹⁹ C, mass 9.1 × 10⁻³¹ kg) between them feels F = 3.2 × 10⁻¹⁵ N and accelerates at about 3.5 × 10¹⁵ m/s² towards the positive plate.\n\n**Field lines**: start on positive and end on negative charges; never cross; closer lines mean a stronger field; they meet conductor surfaces at right angles.\n\n**Uses**: inkjet printers and electrostatic precipitators steer charged particles; photocopiers and laser printers use charged drums; cathode-ray tubes and particle accelerators use electric fields to accelerate electrons and ions."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Coulomb's law",
+      "formula": "F = k q₁ q₂ ÷ r²",
+      "where": "k = 9 × 10⁹ N·m²/C²"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Charges of +4 µC and +1 µC are 0.6 m apart. Where between them is the net force on a third charge zero?",
+      "solution": "4/x² = 1/(0.6 − x)² → 2/x = 1/(0.6 − x) → 1.2 − 2x = x → x = 0.4 m from the 4 µC charge."
+    },
+    {
+      "question": "Three charges lie on a line: A = +2 µC at x = 0, B = +2 µC at x = 0.1 m, C = −2 µC at x = 0.2 m. Find the net force on B.",
+      "solution": "F from A on B: 9e9 × 4e-12/0.01 = 3.6 N to the right (repulsion). F from C on B: 3.6 N to the right (attraction). Net = 7.2 N to the right."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-coulombs-law-fc1",
+      "front": "Coulomb's law",
+      "back": "F = kq₁q₂ ÷ r²."
+    },
+    {
+      "id": "physics-coulombs-law-fc2",
+      "front": "Value of k",
+      "back": "9 × 10⁹ N·m²/C²."
+    },
+    {
+      "id": "physics-coulombs-law-fc3",
+      "front": "Effect of doubling the distance",
+      "back": "Force becomes one quarter."
+    },
+    {
+      "id": "physics-coulombs-law-fc4",
+      "front": "Effect of doubling both charges",
+      "back": "Force becomes four times larger."
+    },
+    {
+      "id": "physics-coulombs-law-fc5",
+      "front": "Permittivity of free space",
+      "back": "ε₀ = 8.85 × 10⁻¹² C²/N·m²."
+    },
+    {
+      "id": "physics-coulombs-law-fc6",
+      "front": "One difference between electric and gravitational force",
+      "back": "Electric force can repel; gravity only attracts."
+    },
+    {
+      "id": "physics-coulombs-law-fc7",
+      "front": "Coulomb's constant",
+      "back": "9 × 10⁹ N·m²/C²."
+    },
+    {
+      "id": "physics-coulombs-law-fc8",
+      "front": "Effect of halving distance on Coulomb force",
+      "back": "Force × 4."
+    },
+    {
+      "id": "physics-coulombs-law-fc9",
+      "front": "Superposition principle",
+      "back": "Net force = vector sum of individual forces."
+    },
+    {
+      "id": "physics-coulombs-law-fc10",
+      "front": "Electric vs gravitational force strength",
+      "back": "Electric is vastly stronger (~10³⁹ for p–e)."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Two charges repel with a force F. If the distance between them is halved, the force becomes:",
+      "options": {
+        "A": "F/2",
+        "B": "2F",
+        "C": "F/4",
+        "D": "4F"
+      },
+      "answer": "D",
+      "explanation": "F ∝ 1/r²; halving r gives 4 times the force.",
+      "id": "physics-coulombs-law-q1"
+    },
+    {
+      "text": "Two 1 μC charges are 1 m apart. What is the force? (k = 9 × 10⁹)",
+      "options": {
+        "A": "9 × 10³ N",
+        "B": "9 × 10⁻³ N",
+        "C": "9 × 10⁻¹² N",
+        "D": "1 N"
+      },
+      "answer": "B",
+      "explanation": "F = 9 × 10⁹ × 10⁻⁶ × 10⁻⁶ ÷ 1 = 9 × 10⁻³ N.",
+      "id": "physics-coulombs-law-q2"
+    },
+    {
+      "text": "A positive charge and a negative charge:",
+      "options": {
+        "A": "attract",
+        "B": "repel",
+        "C": "feel no force",
+        "D": "repel only when close"
+      },
+      "answer": "A",
+      "explanation": "Unlike charges attract.",
+      "id": "physics-coulombs-law-q3"
+    },
+    {
+      "text": "If one charge is tripled and the distance stays the same, the force:",
+      "options": {
+        "A": "is 9 times larger",
+        "B": "triples",
+        "C": "is a third",
+        "D": "is unchanged"
+      },
+      "answer": "B",
+      "explanation": "F ∝ q₁q₂.",
+      "id": "physics-coulombs-law-q4"
+    },
+    {
+      "text": "Which statement is true?",
+      "options": {
+        "A": "Both follow an inverse-square law",
+        "B": "Electric forces are always attractive",
+        "C": "Gravity can repel",
+        "D": "Electric force does not depend on distance"
+      },
+      "answer": "A",
+      "explanation": "Both forces fall off as 1/r².",
+      "id": "physics-coulombs-law-q5"
+    },
+    {
+      "text": "If the distance between two charges is doubled, the force becomes:",
+      "options": {
+        "A": "half",
+        "B": "a quarter",
+        "C": "double",
+        "D": "four times"
+      },
+      "answer": "B",
+      "explanation": "Inverse square.",
+      "id": "physics-coulombs-law-q6"
+    },
+    {
+      "text": "Two 1 µC charges 1 m apart experience a force of:",
+      "options": {
+        "A": "9 × 10⁹ N",
+        "B": "1 N",
+        "C": "9 × 10⁻³ N",
+        "D": "9 × 10⁻⁶ N"
+      },
+      "answer": "C",
+      "explanation": "9e9 × 1e-12.",
+      "id": "physics-coulombs-law-q7"
+    },
+    {
+      "text": "If both charges are tripled (same distance), the force becomes:",
+      "options": {
+        "A": "3 times",
+        "B": "9 times",
+        "C": "6 times",
+        "D": "unchanged"
+      },
+      "answer": "B",
+      "explanation": "3 × 3.",
+      "id": "physics-coulombs-law-q8"
+    },
+    {
+      "text": "Unlike charges:",
+      "options": {
+        "A": "attract",
+        "B": "repel",
+        "C": "have no force",
+        "D": "cancel"
+      },
+      "answer": "A",
+      "explanation": "Attract.",
+      "id": "physics-coulombs-law-q9"
+    },
+    {
+      "text": "Coulomb's law is similar to Newton's gravitation because both are:",
+      "options": {
+        "A": "always attractive",
+        "B": "independent of distance",
+        "C": "inverse-square laws",
+        "D": "very weak"
+      },
+      "answer": "C",
+      "explanation": "1/r².",
+      "id": "physics-coulombs-law-q10"
+    },
+    {
+      "text": "Putting two charges in water (εᵣ = 80) makes the force between them:",
+      "options": {
+        "A": "80 times larger",
+        "B": "unchanged",
+        "C": "zero",
+        "D": "80 times smaller"
+      },
+      "answer": "D",
+      "explanation": "Divided by εᵣ.",
+      "id": "physics-coulombs-law-q11"
+    },
+    {
+      "id": "physics-coulombs-law-q12",
+      "text": "A long cylinder of radius R has uniform charge density ρ. What is the field at distance r < R from the axis?",
+      "options": {
+        "A": "ρr/(3ε₀)",
+        "B": "ρr/(2ε₀)",
+        "C": "ρr/(7ε₀)",
+        "D": "ρr/(5ε₀)"
+      },
+      "answer": "B",
+      "explanation": "Gauss's law: E × 2πrL = ρπr²L/ε₀.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-coulombs-law-q13",
+      "text": "Three point charges lie on a straight line and the force on the middle one is zero. What can be concluded?",
+      "options": {
+        "A": "The two end charges have the same sign.",
+        "B": "All three have the same sign.",
+        "C": "The middle charge is exactly halfway.",
+        "D": "The middle and left-hand charges have the same sign."
+      },
+      "answer": "A",
+      "explanation": "The two forces on the middle charge must point opposite ways, which needs like end charges.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-coulombs-law-q14",
+      "text": "q₁ = −10 × 10⁻⁹ C is at the origin, q₂ = +10 × 10⁻⁹ C at (0, 6 m) and q₃ = −2.5 × 10⁻⁸ C at (4 m, 3 m). What is the force on q₃?",
+      "options": {
+        "A": "1.08 × 10⁻⁷ N in the +y direction",
+        "B": "9 × 10⁻⁷ N in the −y direction",
+        "C": "1.42 × 10⁻⁷ N in the +x direction",
+        "D": "1.42 × 10⁻⁷ N in the −x direction"
+      },
+      "answer": "A",
+      "explanation": "Each charge is 5 m away and gives 9 × 10⁻⁸ N. The x-parts cancel; the y-parts add to 2 × 9 × 10⁻⁸ × 0.6 = 1.08 × 10⁻⁷ N upwards.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-coulombs-law-q15",
+      "text": "Positive charges Q₁ = 4Q₂ are a distance a apart on the x-axis. How far from Q₁, between them, is the field zero?",
+      "options": {
+        "A": "2a",
+        "B": "2a/3",
+        "C": "a/3",
+        "D": "Both 2a and a/3"
+      },
+      "answer": "B",
+      "explanation": "4/x² = 1/(a − x)² gives x = 2a/3.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-coulombs-law-q16",
+      "text": "Two like charges repel with force F₀. If Q₁ is doubled and Q₂ halved, the force becomes:",
+      "options": {
+        "A": "F₀/3",
+        "B": "F₀/2",
+        "C": "F₀",
+        "D": "2F₀"
+      },
+      "answer": "C",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-coulombs-law-q17",
+      "text": "A uniformly charged insulating spherical shell has inner radius R₁ and outer radius R₂. What are the fields for r > R₂ and r < R₁?",
+      "options": {
+        "A": "q/(4πε₀r²), 0",
+        "B": "q/(4πε₀R²), 0",
+        "C": "q/(4πε₀R₁²), 0",
+        "D": "q/(4πε₀(R₁² − R₂²)), 0"
+      },
+      "answer": "A",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-coulombs-law-q18",
+      "text": "A conducting spherical shell (radii R₁ and R₂) carries charge −q, and a point charge +q is at its centre. What are the fields for r < R₁, R₁ < r < R₂ and r > R₂?",
+      "options": {
+        "A": "q/(4πε₀r²), 0, q/(4πε₀(R₂² − R₁²))",
+        "B": "q/(4πε₀R₂²), 0, q/(4πε₀r²)",
+        "C": "q/(4πε₀r²), 0, 0",
+        "D": "q/(4πε₀(R₂² − R₁²)), 0, 0"
+      },
+      "answer": "C",
+      "explanation": "Outside, the net enclosed charge is zero.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-coulombs-law-q19",
+      "text": "Two negative point charges 2 m apart repel with 2 N. If the distance is doubled, the force becomes:",
+      "options": {
+        "A": "One quarter as great",
+        "B": "One half as great",
+        "C": "Twice as great",
+        "D": "Four times as great"
+      },
+      "answer": "A",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-coulombs-law-q20",
+      "text": "An object with a charge of 24 μC floats in a vertical field of 610 N/C. What is its mass? (g = 10 m/s²)",
+      "options": {
+        "A": "14.640 kg",
+        "B": "1.464 g",
+        "C": "14.460 g",
+        "D": "14.460 kg"
+      },
+      "answer": "B",
+      "explanation": "m = qE/g = 1.464 × 10⁻³ kg. (The printed question says 24 C; PassMatric has made it 24 μC to fit the options.)",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-coulombs-law-q21",
+      "text": "Coulomb's law most closely resembles:",
+      "options": {
+        "A": "Conservation of energy",
+        "B": "Newton's second law",
+        "C": "Newton's law of gravitation",
+        "D": "Conservation of mass"
+      },
+      "answer": "C",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-coulombs-law-q22",
+      "text": "What is the electric force between two protons 2 × 10⁻¹⁵ m apart?",
+      "options": {
+        "A": "67.5 N",
+        "B": "115.0 N",
+        "C": "57.5 N",
+        "D": "83.4 N"
+      },
+      "answer": "C",
+      "explanation": "9 × 10⁹ × (1.6 × 10⁻¹⁹)²/(4 × 10⁻³⁰) ≈ 57.6 N.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-coulombs-law-q23",
+      "text": "If the distance between two point charges is doubled, the force between them:",
+      "options": {
+        "A": "Doubles",
+        "B": "Halves",
+        "C": "Becomes one quarter",
+        "D": "Is unchanged"
+      },
+      "answer": "C",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-coulombs-law-q24",
+      "text": "Like charges q are fixed at x = a and x = −a. A test charge q₀ is released at (0, b). Which path does it follow?",
+      "options": {
+        "A": "Along the y-axis",
+        "B": "Along y = −(b/a)x + b",
+        "C": "Along y = (b/a)x + b",
+        "D": "It stays at y = b"
+      },
+      "answer": "A",
+      "explanation": "The x-components of the two forces cancel.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-coulombs-law-q25",
+      "text": "Five particles enter a uniform electric field from the left; the lines show their paths. A particle of charge −3Q follows path 2. Which way does the field point? (Ignore gravity.)",
+      "image": "assets/images/questions/physics/physics-entrance-2000-2011-optics-electrostatics-q61.png",
+      "options": {
+        "A": "Towards the top of the page",
+        "B": "Towards the left",
+        "C": "Towards the right",
+        "D": "Towards the bottom of the page",
+        "E": "Out of the page"
+      },
+      "answer": "D",
+      "explanation": "Path 2 bends upwards, so the force on the negative charge is upward and the field points down.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-coulombs-law-q26",
+      "text": "In the same field, which path would a charge of +6Q follow (same mass and speed)?",
+      "image": "assets/images/questions/physics/physics-entrance-2000-2011-optics-electrostatics-q61.png",
+      "options": {
+        "A": "Path 1",
+        "B": "Path 2",
+        "C": "Path 3",
+        "D": "Path 4",
+        "E": "Path 5"
+      },
+      "answer": "E",
+      "explanation": "The force is now downward and twice as large as on −3Q, so it bends down more sharply than path 4.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-coulombs-law-q27",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q19.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "F ∝ 1/r². Doubling r makes the force 40/4 = 10 N.",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-coulombs-law-q28",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q20.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "qE = mg: m = (40 × 10⁻⁶ × 20)/10 = 8 × 10⁻⁵ kg = 80 mg.",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-coulombs-law-q29",
+      "text": "The force between two charges is 120 N. If their separation is doubled, the force becomes:",
+      "options": {
+        "A": "60 N",
+        "B": "30 N",
+        "C": "40 N",
+        "D": "15 N"
+      },
+      "answer": "B",
+      "explanation": "F ∝ 1/r².",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-coulombs-law-q30",
+      "text": "The field 4 m from a point charge is 200 N/C. What is it 2 m from the charge?",
+      "options": {
+        "A": "400 N/C",
+        "B": "600 N/C",
+        "C": "800 N/C",
+        "D": "1200 N/C"
+      },
+      "answer": "C",
+      "explanation": "E ∝ 1/r², so it is 4 times larger.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-coulombs-law-q31",
+      "text": "'The total electric flux through any closed surface is proportional to the charge enclosed.' This is:",
+      "options": {
+        "A": "Coulomb's law",
+        "B": "Gauss's law",
+        "C": "Young's law",
+        "D": "Faraday's law"
+      },
+      "answer": "B",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-coulombs-law-q32",
+      "text": "An electron enters a uniform electric field of 5 × 10³ N/C. What force acts on it? (e = 1.6 × 10⁻¹⁹ C)",
+      "options": {
+        "A": "8 × 10⁻²² N",
+        "B": "5.3 × 10⁻²² N",
+        "C": "8 × 10⁻¹⁶ N",
+        "D": "1.88 × 10²² N"
+      },
+      "answer": "C",
+      "explanation": "F = eE = 8 × 10⁻¹⁶ N.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-coulombs-law-q33",
+      "text": "An object with a net charge of 24 μC floats in a uniform vertical electric field of 610 N/C. What is its mass? (g = 10 m/s²)",
+      "options": {
+        "A": "14.640 kg",
+        "B": "1.464 × 10⁻³ kg",
+        "C": "14.460 kg",
+        "D": "144.60 kg"
+      },
+      "answer": "B",
+      "explanation": "mg = qE: m = 24 × 10⁻⁶ × 610/10 = 1.464 × 10⁻³ kg. (The printed option B reads 1.464 kg; PassMatric has corrected the power of ten.)",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-coulombs-law-q34",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q45.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-coulombs-law-q35",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q48.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "a = qE/m = 8 × 10⁻⁶ × 250/(2 × 10⁻⁴) = 10 m/s².",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-coulombs-law-q36",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q27.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

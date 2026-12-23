@@ -1,0 +1,280 @@
+{
+  "id": "economics-schools-of-thought",
+  "summary": "Schools of thought in macroeconomics: classical, Keynesian, monetarist, new classical and new Keynesian views.",
+  "keyPoints": [
+    "Classical economists (Smith, Say, Ricardo) believed markets self-correct; wages and prices are flexible; Say's law: supply creates its own demand.",
+    "Keynes (General Theory, 1936) argued that aggregate demand determines output in the short run; economies can be stuck in unemployment; government spending can help.",
+    "Monetarists (Milton Friedman) stressed the role of money supply in causing inflation and favoured stable money growth rules.",
+    "New classical economists stressed rational expectations and doubted the effectiveness of policy.",
+    "New Keynesians accept rational expectations but argue that sticky prices and wages justify active policy."
+  ],
+  "notes": [
+    {
+      "heading": "Comparison",
+      "body": "Classical: long run, laissez-faire, flexible prices. Keynesian: short run, active fiscal policy, sticky wages. Monetarist: 'inflation is always and everywhere a monetary phenomenon'."
+    },
+    {
+      "heading": "Quantity theory of money",
+      "body": "MV = PY: if velocity (V) and output (Y) are stable, an increase in money supply (M) raises the price level (P)."
+    },
+    {
+      "heading": "Classical economics",
+      "body": "Key thinkers: **Adam Smith, David Ricardo, J.B. Say, Thomas Malthus, J.S. Mill**.\n\nBeliefs:\n- Markets clear: wages and prices are **flexible**.\n- **Say's law**: supply creates its own demand — no general overproduction.\n- The economy naturally tends to **full employment**.\n- Money is 'neutral' (affects only prices — quantity theory).\n- Government should follow **laissez-faire** and balance its budget.\n\nThe **Great Depression** (1929–33), with long mass unemployment, challenged these views."
+    },
+    {
+      "heading": "Keynesian economics",
+      "body": "**John Maynard Keynes** (*General Theory*, 1936):\n- Output and employment are determined by **aggregate demand**.\n- Wages and prices are **sticky**; the economy can stay in **underemployment equilibrium**.\n- Saving and investment are made by different people for different reasons.\n- In a recession, governments should **increase spending/cut taxes** (deficit spending) — the **multiplier** magnifies the effect.\n- 'In the long run we are all dead.'\n\nKeynesian ideas dominated policy from 1945 to the 1970s."
+    },
+    {
+      "heading": "Monetarism and newer schools",
+      "body": "**Monetarism** (Milton Friedman, 1960s–70s):\n- Inflation is caused by excess money growth.\n- Fiscal policy is weak; markets are fairly stable.\n- Central banks should follow a **steady money growth rule**.\n- Natural rate of unemployment; no long-run Phillips curve trade-off.\n\n**New Classical** (Lucas): rational expectations — anticipated policy has no real effect.\n\n**Supply-side economics**: lower taxes and regulation to boost incentives and aggregate supply.\n\n**New Keynesian**: rational expectations + sticky prices → policy can still stabilise the economy.\n\nThe **1970s stagflation** (inflation + unemployment) weakened Keynesian dominance."
+    },
+    {
+      "heading": "Mercantilists, physiocrats and Marxian economics",
+      "body": "**Mercantilism** (about 16th–18th centuries, Europe):\n- Believed national wealth and power depended on accumulating **gold and silver** (bullion).\n- Aimed for a **trade surplus** — exports greater than imports — using **tariffs, import restrictions, export subsidies** and colonies as sources of raw materials and markets.\n- Supported strong state intervention and regulation of trade; saw trade as a **zero-sum game** (one country's gain is another's loss).\n- Thinkers: Thomas Mun, Jean-Baptiste Colbert (France).\n- **Criticism**: Adam Smith argued that wealth is the **productive capacity** of a nation, not its stock of gold, and that free trade benefits all countries.\n\n**Physiocrats** (18th-century France — **François Quesnay**, author of the *Tableau Économique*, 1758; Turgot):\n- Believed **land (agriculture)** was the only source of real wealth and 'net product' (surplus); manufacturing and trade were 'sterile'.\n- Supported ***laissez-faire, laissez-passer*** — minimal government interference and free trade — and a single tax on land.\n- Contributed the idea of the **circular flow** of income and the economy as a natural system.\n\n**Marxian economics** — **Karl Marx** (*Das Kapital*, 1867):\n- **Labour theory of value**: the value of a good depends on the socially necessary labour time used to produce it.\n- **Surplus value**: capitalists pay workers less than the value they produce, keeping the difference as profit — **exploitation**.\n- Capitalism has internal contradictions: accumulation of capital, falling rate of profit, recurring crises, concentration of wealth, and growing class conflict.\n- Predicted that capitalism would be replaced by **socialism** and eventually **communism**, with collective ownership of the means of production and central planning.\n- Influenced the economic systems of the USSR, China, and Ethiopia under the Derg (1974–1991)."
+    },
+    {
+      "heading": "Comparing classical, Keynesian and monetarist views",
+      "body": "**Classical economics** (**Adam Smith** — *The Wealth of Nations*, 1776; **David Ricardo**, **J. B. Say**, **Thomas Malthus**, **J. S. Mill**):\n- Markets are **self-regulating** — the '**invisible hand**' of self-interest and competition guides resources to their best uses.\n- **Say's Law**: '**supply creates its own demand**' — production generates income that is spent, so general over-production is impossible.\n- **Flexible wages, prices and interest rates** ensure **full employment** automatically; unemployment is temporary or voluntary.\n- **Laissez-faire**: government should be limited (defence, justice, public works); balanced budgets.\n- **Quantity theory of money**: money is **neutral** — changes in money supply affect only prices, not real output.\n- Ricardo's **comparative advantage** supported free trade.\n\n**Keynesian economics** — **John Maynard Keynes** (*The General Theory of Employment, Interest and Money*, **1936**), written during the **Great Depression**:\n- Markets do **not** automatically ensure full employment; the economy can be stuck in an **underemployment equilibrium**.\n- Output and employment are determined by **aggregate (effective) demand**: C + I + G + (X – M).\n- Wages and prices are **sticky (rigid) downward**.\n- **Investment** is volatile, driven by '**animal spirits**' (business expectations).\n- **Government intervention** is needed: in a recession, use **expansionary fiscal policy** (higher spending, lower taxes, even with budget deficits); the **multiplier** amplifies the effect.\n- **Liquidity preference** theory of interest; the **liquidity trap**, where monetary policy becomes ineffective.\n- 'In the long run we are all dead' — governments should not wait for markets to self-correct.\n\n**Monetarism** — **Milton Friedman** (1960s–1980s):\n- Revived the quantity theory: **inflation is caused by excessive money supply growth**.\n- Recommended a **fixed rule** of steady money supply growth in line with real output growth.\n- Doubted the effectiveness of discretionary fiscal policy; emphasised the **natural rate of unemployment** — no long-run trade-off between inflation and unemployment.\n- Favoured free markets, deregulation and smaller government.\n\n**Newer schools**: **New Classical** (rational expectations — Robert Lucas), **supply-side economics** (lower taxes to boost incentives — the Laffer curve), **New Keynesian** (explains price stickiness with microeconomic foundations), **development economics**, and **behavioural economics** (psychology of decision-making — e.g. Daniel Kahneman, Richard Thaler)."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Quantity theory of money",
+      "formula": "MV = PY",
+      "where": "M money, V velocity, P price level, Y real output"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "economics-schools-of-thought-fc1",
+      "front": "Say's law",
+      "back": "Supply creates its own demand."
+    },
+    {
+      "id": "economics-schools-of-thought-fc2",
+      "front": "Author of the General Theory (1936)",
+      "back": "John Maynard Keynes."
+    },
+    {
+      "id": "economics-schools-of-thought-fc3",
+      "front": "Leading monetarist",
+      "back": "Milton Friedman."
+    },
+    {
+      "id": "economics-schools-of-thought-fc4",
+      "front": "Quantity theory of money",
+      "back": "MV = PY."
+    },
+    {
+      "id": "economics-schools-of-thought-fc5",
+      "front": "Keynesian view of recession",
+      "back": "Government should increase demand."
+    },
+    {
+      "id": "economics-schools-of-thought-fc6",
+      "front": "Classical view of markets",
+      "back": "Self-correcting with flexible prices."
+    },
+    {
+      "id": "economics-schools-of-thought-fc7",
+      "front": "Thinkers of classical economics",
+      "back": "Smith, Ricardo, Say, Malthus, Mill."
+    },
+    {
+      "id": "economics-schools-of-thought-fc8",
+      "front": "Keynes's view of wages",
+      "back": "Sticky (not flexible downward)."
+    },
+    {
+      "id": "economics-schools-of-thought-fc9",
+      "front": "Underemployment equilibrium",
+      "back": "Equilibrium with unemployment (Keynes)."
+    },
+    {
+      "id": "economics-schools-of-thought-fc10",
+      "front": "Monetarist policy rule",
+      "back": "Steady growth of the money supply."
+    },
+    {
+      "id": "economics-schools-of-thought-fc11",
+      "front": "Event that challenged Keynesian economics",
+      "back": "1970s stagflation."
+    },
+    {
+      "id": "economics-schools-of-thought-fc12",
+      "front": "Supply-side policy example",
+      "back": "Cutting taxes to boost work incentives."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Who wrote 'The General Theory of Employment, Interest and Money'?",
+      "options": {
+        "A": "J. M. Keynes",
+        "B": "Adam Smith",
+        "C": "Milton Friedman",
+        "D": "David Ricardo"
+      },
+      "answer": "A",
+      "explanation": "1936.",
+      "id": "economics-schools-of-thought-q1"
+    },
+    {
+      "text": "'Supply creates its own demand' is:",
+      "options": {
+        "A": "Keynes's law",
+        "B": "Okun's law",
+        "C": "Gresham's law",
+        "D": "Say's law"
+      },
+      "answer": "D",
+      "explanation": "Say's law.",
+      "id": "economics-schools-of-thought-q2"
+    },
+    {
+      "text": "Monetarists believe inflation is mainly caused by:",
+      "options": {
+        "A": "excess growth in money supply",
+        "B": "trade unions",
+        "C": "taxes",
+        "D": "foreign trade"
+      },
+      "answer": "A",
+      "explanation": "Money supply.",
+      "id": "economics-schools-of-thought-q3"
+    },
+    {
+      "text": "Keynesians recommend during a recession:",
+      "options": {
+        "A": "cutting government spending",
+        "B": "raising taxes",
+        "C": "increasing government spending",
+        "D": "doing nothing"
+      },
+      "answer": "C",
+      "explanation": "Boost demand.",
+      "id": "economics-schools-of-thought-q4"
+    },
+    {
+      "text": "In MV = PY, if M doubles while V and Y are constant, P:",
+      "options": {
+        "A": "halves",
+        "B": "doubles",
+        "C": "stays the same",
+        "D": "falls to zero"
+      },
+      "answer": "B",
+      "explanation": "Proportional.",
+      "id": "economics-schools-of-thought-q5"
+    },
+    {
+      "text": "Classical economists believed wages and prices are:",
+      "options": {
+        "A": "sticky",
+        "B": "fixed by law",
+        "C": "irrelevant",
+        "D": "flexible"
+      },
+      "answer": "D",
+      "explanation": "Flexible.",
+      "id": "economics-schools-of-thought-q6"
+    },
+    {
+      "text": "Which event challenged classical economics?",
+      "options": {
+        "A": "Great Depression",
+        "B": "Industrial Revolution",
+        "C": "1970s stagflation",
+        "D": "Fall of the USSR"
+      },
+      "answer": "A",
+      "explanation": "Mass unemployment.",
+      "id": "economics-schools-of-thought-q7"
+    },
+    {
+      "text": "Rational expectations are associated with:",
+      "options": {
+        "A": "Keynes",
+        "B": "New Classical economists like Lucas",
+        "C": "Adam Smith",
+        "D": "Marx"
+      },
+      "answer": "B",
+      "explanation": "Lucas.",
+      "id": "economics-schools-of-thought-q8"
+    },
+    {
+      "text": "Keynesians argue the economy can be stuck in:",
+      "options": {
+        "A": "permanent boom",
+        "B": "hyperinflation always",
+        "C": "underemployment equilibrium",
+        "D": "perfect competition"
+      },
+      "answer": "C",
+      "explanation": "Demand deficiency.",
+      "id": "economics-schools-of-thought-q9"
+    },
+    {
+      "text": "Supply-side economists favour:",
+      "options": {
+        "A": "higher taxes",
+        "B": "lower taxes and deregulation",
+        "C": "price controls",
+        "D": "nationalisation"
+      },
+      "answer": "B",
+      "explanation": "Incentives.",
+      "id": "economics-schools-of-thought-q10"
+    },
+    {
+      "id": "economics-schools-of-thought-q11",
+      "text": "Which school of thought argued that government spending should be used to fight unemployment in a depression?",
+      "options": {
+        "A": "Keynesian",
+        "B": "Classical",
+        "C": "Mercantilist",
+        "D": "Physiocrat"
+      },
+      "answer": "A",
+      "explanation": "Keynes argued that low aggregate demand causes unemployment and that governments can raise demand."
+    },
+    {
+      "id": "economics-schools-of-thought-q12",
+      "text": "Say's Law, \"supply creates its own demand\", is associated with the",
+      "options": {
+        "A": "Keynesian school",
+        "B": "Classical school",
+        "C": "Monetarist school",
+        "D": "Marxist school"
+      },
+      "answer": "B",
+      "explanation": "Classical economists believed markets clear on their own, so general overproduction cannot last."
+    },
+    {
+      "id": "economics-schools-of-thought-q13",
+      "text": "Economists from which of the following schools of thought are most likely to favour activist government poli- cies?",
+      "options": {
+        "A": "Keynesian",
+        "B": "Classical",
+        "C": "Monetarist",
+        "D": "New classical"
+      },
+      "answer": "A",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-schools-of-thought-q14",
+      "text": "A group of modern economists who believe that price and wage rigidities do not provide the only rationale for macroeconomic policy activism are called:",
+      "options": {
+        "A": "New-Keynesians",
+        "B": "Keynesians.",
+        "C": "Monetarists",
+        "D": "The Classical School."
+      },
+      "answer": "A",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

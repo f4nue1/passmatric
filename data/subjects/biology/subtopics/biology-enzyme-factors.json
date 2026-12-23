@@ -1,0 +1,281 @@
+{
+  "id": "biology-enzyme-factors",
+  "summary": "Factors affecting enzyme activity (temperature, pH, substrate and enzyme concentration, inhibitors) and uses of enzymes.",
+  "keyPoints": [
+    "Activity rises with temperature up to an optimum (about 37 °C for human enzymes), then falls as the enzyme denatures.",
+    "Each enzyme has an optimum pH: pepsin about 2, salivary amylase about 7, trypsin about 8.",
+    "More substrate increases the rate until all active sites are occupied (saturation).",
+    "Competitive inhibitors block the active site; non-competitive inhibitors bind elsewhere and change its shape.",
+    "Enzymes are used in washing powders, food processing, brewing, leather, medicine and diagnosis."
+  ],
+  "notes": [
+    {
+      "heading": "Temperature and pH",
+      "body": "At low temperature molecules move slowly and collide less. Above the optimum, bonds holding the protein's shape break, the active site changes shape and the enzyme is denatured (permanent). Low temperature only inactivates (reversible).\nExtreme pH also changes the charges in the active site and denatures the enzyme."
+    },
+    {
+      "heading": "Inhibitors",
+      "body": "Competitive: similar shape to the substrate, competes for the active site; overcome by more substrate.\nNon-competitive: binds to another site and distorts the active site; more substrate does not help. Some poisons (cyanide) and many drugs work as inhibitors."
+    },
+    {
+      "heading": "Uses",
+      "body": "Biological detergents (proteases and lipases work at low temperatures), lactase for lactose-free milk, pectinase for fruit juice, rennin in cheese making, glucose oxidase in blood-sugar test strips."
+    },
+    {
+      "heading": "Effect of temperature, pH and concentration",
+      "body": "**Temperature**:\n- Rate increases as temperature rises (more kinetic energy, more collisions) up to the **optimum** (about **37°C** for human enzymes).\n- Above the optimum, the enzyme **denatures** (active site shape changes permanently) and the rate falls sharply.\n- At low temperatures, enzymes are inactive but **not denatured** (activity returns on warming).\n\n**pH**:\n- Each enzyme has an **optimum pH**: pepsin ~**pH 2** (stomach), salivary amylase ~**pH 7**, trypsin ~**pH 8** (small intestine).\n- Extreme pH changes the active site → denaturation.\n\n**Substrate concentration**: rate increases until all active sites are occupied (**saturation**); then enzyme concentration is the limiting factor.\n**Enzyme concentration**: more enzyme → faster rate (if substrate is plentiful)."
+    },
+    {
+      "heading": "Inhibitors and industrial uses",
+      "body": "- **Competitive inhibitors**: similar shape to the substrate; compete for the active site; overcome by adding more substrate.\n- **Non-competitive inhibitors**: bind elsewhere, changing the active site shape; not overcome by more substrate.\n- Poisons such as **cyanide** inhibit respiration enzymes; some drugs are enzyme inhibitors.\n\n**Uses of enzymes**:\n- **Biological washing powders**: proteases and lipases remove stains at low temperatures.\n- **Food industry**: pectinase (clear fruit juice), lactase (lactose-free milk), rennin (cheese making), amylase (syrups, brewing).\n- **Baking and brewing**: yeast enzymes (e.g. in making *tella* and *tej*).\n- **Medicine**: diagnostic test strips (glucose oxidase for blood sugar)."
+    },
+    {
+      "heading": "Explaining the shapes of enzyme graphs",
+      "body": "**Temperature**:\n- At low temperatures molecules move slowly, so there are few **collisions** between enzyme and substrate → slow rate.\n- Rate roughly **doubles for every 10°C** rise (Q₁₀ ≈ 2) up to the **optimum** — about **37°C** for most human enzymes.\n- Above the optimum, vibrations break the hydrogen and ionic bonds holding the tertiary structure; the **active site changes shape** and the substrate no longer fits → the enzyme is **denatured**. Denaturation is permanent.\n- Low temperature **inactivates** enzymes but does not denature them — activity returns on warming (this is why refrigeration preserves food).\n- Enzymes from **thermophilic** bacteria in hot springs (e.g. *Taq* polymerase, optimum about 72°C) are used in PCR and biological washing powders.\n\n**pH**: changes in H⁺ concentration alter the charges on amino acids in the active site, changing its shape. Each enzyme has an **optimum pH**:\n- **Pepsin** (stomach) ≈ pH **2**.\n- **Salivary amylase** ≈ pH **7**.\n- **Trypsin** and pancreatic lipase ≈ pH **8** (small intestine, alkaline due to bile and pancreatic juice).\nExtreme pH denatures the enzyme."
+    },
+    {
+      "heading": "Substrate and enzyme concentration; inhibition",
+      "body": "**Substrate concentration**: as it increases, the rate rises because more active sites are occupied — until all active sites are busy (**saturation**). The graph then **plateaus**: enzyme concentration is now the **limiting factor**. Adding more enzyme would raise the plateau.\n\n**Enzyme concentration**: with plenty of substrate, rate is **directly proportional** to enzyme concentration (straight line). If substrate runs short, the line levels off.\n\n**Inhibitors**:\n- **Competitive inhibitors** have a shape similar to the substrate and compete for the **active site**. Their effect can be **overcome** by adding more substrate. Example: **methanol poisoning** is treated with ethanol, which competes for the same enzyme (alcohol dehydrogenase); some antibiotics like sulfonamides compete with substrates in bacteria.\n- **Non-competitive inhibitors** bind elsewhere (an **allosteric site**), changing the active site's shape; adding more substrate does **not** overcome them. Examples: heavy metals (lead, mercury), cyanide (inhibits a respiratory enzyme, cytochrome oxidase).\n- **End-product inhibition**: the final product of a pathway inhibits an early enzyme, preventing over-production — a form of negative feedback.\n\n**Medical uses**: many drugs are enzyme inhibitors — aspirin, ACE inhibitors for high blood pressure, HIV protease inhibitors, and penicillin (inhibits bacterial cell-wall enzymes)."
+    },
+    {
+      "heading": "Industrial and everyday uses of enzymes",
+      "body": "- **Biological washing powders**: proteases and lipases remove protein (blood, egg) and grease stains at low temperatures, saving energy.\n- **Food industry**: amylases convert starch to sugar syrups; **pectinase** increases juice yield and clears fruit juices; **lactase** makes lactose-free milk; **rennin (chymosin)** clots milk for cheese; **invertase** (sucrase) makes soft-centred sweets; proteases tenderise meat and make baby food 'pre-digested'.\n- **Brewing**: enzymes in germinating barley (malting) convert starch to sugars that yeast then ferments — the basis of making *tella* and beer.\n- **Textiles and leather**: enzymes remove starch from cloth and hair from hides (important for Ethiopia's leather industry).\n- **Medicine**: enzymes in diagnostic test strips (glucose oxidase in blood-sugar strips for diabetics), and in clearing blood clots.\n- **Biofuels**: cellulases and amylases break down plant material for bioethanol.\n\n**Immobilised enzymes** (fixed in beads or on surfaces) can be reused, don't contaminate the product, and are often more stable.\n\n**Advantages of enzymes in industry**: work at moderate temperatures and pressures (cheap), are specific (few by-products), and are biodegradable. **Disadvantages**: can be denatured, may be expensive to purify, and some people are allergic to them."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-enzyme-factors-fc1",
+      "front": "Optimum temperature for human enzymes",
+      "back": "About 37 °C."
+    },
+    {
+      "id": "biology-enzyme-factors-fc2",
+      "front": "Denaturation",
+      "back": "Permanent change in an enzyme's shape so the active site no longer fits."
+    },
+    {
+      "id": "biology-enzyme-factors-fc3",
+      "front": "Optimum pH of pepsin",
+      "back": "About 2 (acidic, in the stomach)."
+    },
+    {
+      "id": "biology-enzyme-factors-fc4",
+      "front": "Effect of very high substrate concentration",
+      "back": "Rate levels off: all active sites are occupied."
+    },
+    {
+      "id": "biology-enzyme-factors-fc5",
+      "front": "Competitive inhibitor",
+      "back": "Competes with the substrate for the active site."
+    },
+    {
+      "id": "biology-enzyme-factors-fc6",
+      "front": "Non-competitive inhibitor",
+      "back": "Binds elsewhere and changes the active site's shape."
+    },
+    {
+      "id": "biology-enzyme-factors-fc7",
+      "front": "Enzymes in biological washing powders",
+      "back": "Proteases and lipases."
+    },
+    {
+      "id": "biology-enzyme-factors-fc8",
+      "front": "Why do cold temperatures not denature enzymes?",
+      "back": "They only slow molecular movement; shape is not destroyed."
+    },
+    {
+      "id": "biology-enzyme-factors-fc9",
+      "front": "Optimum temperature of human enzymes",
+      "back": "About 37°C."
+    },
+    {
+      "id": "biology-enzyme-factors-fc10",
+      "front": "Enzyme for lactose-free milk",
+      "back": "Lactase."
+    }
+  ],
+  "questions": [
+    {
+      "text": "What happens to most human enzymes at 60 °C?",
+      "options": {
+        "A": "They work fastest",
+        "B": "They are inactivated reversibly",
+        "C": "Nothing",
+        "D": "They are denatured"
+      },
+      "answer": "D",
+      "explanation": "High temperature permanently changes their shape.",
+      "id": "biology-enzyme-factors-q1"
+    },
+    {
+      "text": "Pepsin works best in the:",
+      "options": {
+        "A": "mouth (pH 7)",
+        "B": "stomach (pH 2)",
+        "C": "small intestine (pH 8)",
+        "D": "blood (pH 7.4)"
+      },
+      "answer": "B",
+      "explanation": "Pepsin's optimum is acidic.",
+      "id": "biology-enzyme-factors-q2"
+    },
+    {
+      "text": "Increasing the substrate concentration does NOT increase the rate when:",
+      "options": {
+        "A": "temperature is low",
+        "B": "pH is optimal",
+        "C": "the enzyme is saturated",
+        "D": "there is no inhibitor"
+      },
+      "answer": "C",
+      "explanation": "All active sites are already busy.",
+      "id": "biology-enzyme-factors-q3"
+    },
+    {
+      "text": "A competitive inhibitor can be overcome by:",
+      "options": {
+        "A": "adding more substrate",
+        "B": "boiling",
+        "C": "adding acid",
+        "D": "removing water"
+      },
+      "answer": "A",
+      "explanation": "More substrate outcompetes the inhibitor.",
+      "id": "biology-enzyme-factors-q4"
+    },
+    {
+      "text": "Which enzyme is used in cheese making?",
+      "options": {
+        "A": "Amylase",
+        "B": "Lipase",
+        "C": "Catalase",
+        "D": "Rennin"
+      },
+      "answer": "D",
+      "explanation": "Rennin clots milk protein.",
+      "id": "biology-enzyme-factors-q5"
+    },
+    {
+      "text": "Above the optimum temperature, enzyme activity falls because the enzyme:",
+      "options": {
+        "A": "freezes",
+        "B": "multiplies",
+        "C": "denatures",
+        "D": "becomes a substrate"
+      },
+      "answer": "C",
+      "explanation": "Shape change.",
+      "id": "biology-enzyme-factors-q6"
+    },
+    {
+      "text": "Pepsin works best at:",
+      "options": {
+        "A": "pH 7",
+        "B": "pH 2",
+        "C": "pH 8",
+        "D": "pH 12"
+      },
+      "answer": "B",
+      "explanation": "Stomach acid.",
+      "id": "biology-enzyme-factors-q7"
+    },
+    {
+      "text": "At 5°C, enzyme activity is low because:",
+      "options": {
+        "A": "molecules have less kinetic energy",
+        "B": "the enzyme is denatured",
+        "C": "there is no substrate",
+        "D": "pH is high"
+      },
+      "answer": "A",
+      "explanation": "Fewer collisions.",
+      "id": "biology-enzyme-factors-q8"
+    },
+    {
+      "text": "The effect of a competitive inhibitor can be reduced by:",
+      "options": {
+        "A": "heating strongly",
+        "B": "lowering pH",
+        "C": "adding more substrate",
+        "D": "removing the substrate"
+      },
+      "answer": "C",
+      "explanation": "Out-compete.",
+      "id": "biology-enzyme-factors-q9"
+    },
+    {
+      "text": "Biological washing powders contain:",
+      "options": {
+        "A": "hormones",
+        "B": "enzymes",
+        "C": "antibiotics",
+        "D": "vitamins"
+      },
+      "answer": "B",
+      "explanation": "Proteases, lipases.",
+      "id": "biology-enzyme-factors-q10"
+    },
+    {
+      "text": "When all active sites are occupied, increasing substrate concentration:",
+      "options": {
+        "A": "has no further effect",
+        "B": "increases the rate further",
+        "C": "denatures the enzyme",
+        "D": "stops the reaction"
+      },
+      "answer": "A",
+      "explanation": "Saturation.",
+      "id": "biology-enzyme-factors-q11"
+    },
+    {
+      "id": "biology-enzyme-factors-q12",
+      "text": "Which type of inhibition is likely occurring if a molecule that inhibits an enzyme's activity binds to an enzyme active site?",
+      "options": {
+        "A": "Non-competitive inhibition",
+        "B": "Activator inhibition",
+        "C": "Competitive inhibition",
+        "D": "Substrate inhibition"
+      },
+      "answer": "C",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-enzyme-factors-q13",
+      "context": "Based on the above chemical reactions \"A' and \"B', in which classes of enzymes does enzyme \"E\" and \"F\" can be grouped respectively? A. Oxidoreductases and Transferase C. Hydrolases and Lyases B. Lyases and Hydrolases D. Transferases and Oxidoreductases",
+      "text": "Which of the following factors can lead to increased catalytic efficiency of an enzyme?",
+      "options": {
+        "A": "presence of inhibitory compounds",
+        "B": "presence of cofactors",
+        "C": "increase in temperature beyond optimal range",
+        "D": "increase in substrate concentration beyond saturation point"
+      },
+      "answer": "B",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-enzyme-factors-q14",
+      "text": "What role do betaglucanase enzymes play in industrial process?",
+      "options": {
+        "A": "In biofuel industry, breakdown cellulose into sugars and ferment to produce cellulosic ethanol.",
+        "B": "In dairy industry, hydrolyses protein in the manufacture of cheese.",
+        "C": "In food processing, clarify fruit juices.",
+        "D": "In brewing industry, improve beer filtration."
+      },
+      "answer": "D",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-enzyme-factors-q15",
+      "text": "A thermophilic Archaean like Thermus aquaticus is commercially valuable because it is a source of:",
+      "options": {
+        "A": "Antibiotics resistant to high temperatures.",
+        "B": "Enzymes stable at high temperatures for use in PCR.",
+        "C": "Detergents that function in acidic conditions.",
+        "D": "Methane gas for alternative energy."
+      },
+      "answer": "B",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

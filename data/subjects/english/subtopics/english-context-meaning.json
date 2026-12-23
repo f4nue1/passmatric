@@ -1,0 +1,438 @@
+{
+  "id": "english-context-meaning",
+  "summary": "Guessing the meaning of unfamiliar words from context clues: definition, synonym, antonym/contrast, example and general sense.",
+  "keyPoints": [
+    "Context clues are hints in the surrounding text that reveal a word's meaning.",
+    "Definition clues: 'is', 'means', 'refers to', or a phrase in commas/dashes.",
+    "Synonym clues: 'or', 'that is', 'in other words', 'also'.",
+    "Antonym/contrast clues: 'but', 'however', 'unlike', 'whereas', 'instead of'.",
+    "Example clues: 'such as', 'for example', 'including'; also use word parts (prefixes, roots, suffixes)."
+  ],
+  "notes": [
+    {
+      "heading": "Strategy",
+      "body": "1. Read the whole sentence and the ones around it. 2. Decide the part of speech. 3. Look for clue words. 4. Guess a meaning. 5. Replace the word with your guess and check if the sentence still makes sense."
+    },
+    {
+      "heading": "Examples",
+      "body": "'The drought made the land arid, unlike the green, wet highlands.' → arid = dry (contrast).\n'He was frugal, or careful with money.' → frugal = thrifty (synonym)."
+    },
+    {
+      "heading": "Types of context clues",
+      "body": "1. **Definition**: the meaning is given directly: *An **archipelago**, a group of islands, ...* Signal words: *is, means, refers to, that is, or*.\n2. **Synonym / restatement**: *The weather was **frigid**; it was extremely cold.*\n3. **Antonym / contrast**: *Unlike his **garrulous** sister, Abebe is quiet.* Signals: *but, unlike, however, whereas, although*.\n4. **Example**: *Many **legumes**, such as beans, lentils and chickpeas, grow in Ethiopia.* Signals: *such as, for example, including, like*.\n5. **Cause–effect**: *Because the bridge was **dilapidated**, it was closed for repair.*\n6. **General sense / inference**: use the whole sentence and your logic."
+    },
+    {
+      "heading": "Using word parts",
+      "body": "Break unknown words into **prefix + root + suffix**:\n- **Roots**: *bio* (life), *geo* (earth), *graph/scrib* (write), *tele* (far), *phon* (sound), *port* (carry), *spect* (look), *dict* (say), *aud* (hear), *vis/vid* (see), *chron* (time), *aqua/hydr* (water), *ped/pod* (foot), *manu* (hand), *cred* (believe), *mal* (bad), *bene* (good), *omni* (all), *pan* (all), *phil* (love), *poly* (many), *ject* (throw), *rupt* (break), *voc* (call).\n\nExample: *incredible* = in (not) + cred (believe) + ible (able) → *not able to be believed*.\n*Malnutrition* = mal (bad) + nutrition → poor nourishment."
+    },
+    {
+      "heading": "Strategy for vocabulary-in-context questions",
+      "body": "1. Read the **whole sentence** and the sentences before and after.\n2. Decide if the word is **positive or negative** and what **word class** it is.\n3. **Predict** a simple word that could replace it.\n4. Compare with the options and **substitute** each one into the sentence.\n5. Beware of options that are a **common meaning** of the word but don't fit **this** context: e.g. *The **bank** of the river was muddy* — *bank* means the side of a river, not a financial institution.\n\nExample: *The new policy had a **detrimental** effect; many farmers lost money.* → negative → *harmful*."
+    },
+    {
+      "heading": "Practice: working out meaning from context",
+      "body": "**Use the context to find the meaning of the word in bold** (answers below):\n\n1. *The desert climate is **arid**; it rarely rains, and few plants survive.*\n   (a) wet (b) dry (c) cold (d) windy\n2. *Unlike his **gregarious** sister, who loves parties, Dawit prefers to spend time alone.*\n   (a) shy (b) sociable (c) intelligent (d) lazy\n3. *The medicine **alleviated** her pain; she felt much better within an hour.*\n   (a) increased (b) caused (c) relieved (d) ignored\n4. *Farmers in the area are **impoverished**; most cannot afford basic necessities.*\n   (a) wealthy (b) very poor (c) educated (d) hardworking\n5. *The two reports were **contradictory** — one said profits rose, the other said they fell.*\n   (a) similar (b) opposing (c) detailed (d) official\n6. *He was so **meticulous** that he checked every figure three times.*\n   (a) careless (b) very careful (c) quick (d) nervous\n7. *After the long drought, the rains were a **boon** to farmers, saving their crops.*\n   (a) disaster (b) benefit (c) surprise (d) warning\n8. *Her explanation was **lucid**, so everyone understood it immediately.*\n   (a) confusing (b) long (c) clear (d) boring\n\n**Answers and clue types**:\n1. **(b) dry** — **definition/explanation** clue (*it rarely rains*).\n2. **(b) sociable** — **contrast** clue (*unlike … prefers to spend time alone*).\n3. **(c) relieved** — **cause–effect** clue (*she felt much better*).\n4. **(b) very poor** — **explanation** clue (*cannot afford basic necessities*).\n5. **(b) opposing** — **example** clue (*one said rose, the other fell*).\n6. **(b) very careful** — **example/result** clue (*checked every figure three times*).\n7. **(b) benefit** — **result** clue (*saving their crops*).\n8. **(c) clear** — **result** clue (*everyone understood*).\n\n**Signal words for context clues**:\n- **Definition**: *is, means, refers to, that is, in other words, or*, dashes, commas, brackets.\n- **Synonym/restatement**: *also, like, similarly, as well*.\n- **Contrast (antonym)**: *but, however, unlike, although, whereas, on the other hand, instead*.\n- **Example**: *for example, such as, including, for instance*.\n- **Cause–effect**: *because, since, so, therefore, as a result*."
+    },
+    {
+      "heading": "Using roots, prefixes and suffixes to guess meaning",
+      "body": "When context is not enough, **break the word into parts**: **prefix + root + suffix**.\n\n**Common Latin and Greek roots**:\n- ***aud*** (hear): *audience, audible, audio*.\n- ***bene*** (good): *benefit, beneficial, benevolent*.\n- ***bio*** (life): *biology, biography, antibiotic*.\n- ***chron*** (time): *chronological, chronic, synchronise*.\n- ***dict*** (say): *dictate, predict, contradict, verdict*.\n- ***duc/duct*** (lead): *conduct, educate, introduce*.\n- ***geo*** (earth): *geography, geology*.\n- ***graph/gram*** (write): *autograph, paragraph, telegram*.\n- ***ject*** (throw): *reject, project, inject, eject*.\n- ***mal*** (bad): *malnutrition, malfunction, malicious*.\n- ***manu*** (hand): *manual, manufacture, manuscript*.\n- ***mit/miss*** (send): *transmit, mission, emit, dismiss*.\n- ***port*** (carry): *transport, export, portable*.\n- ***scrib/script*** (write): *describe, manuscript, prescription*.\n- ***spect*** (look): *inspect, spectator, perspective*.\n- ***tele*** (far): *telephone, telescope, television*.\n- ***vid/vis*** (see): *video, visible, vision, evidence*.\n- ***voc/vok*** (call/voice): *vocal, vocabulary, advocate, provoke*.\n\n**Common prefixes**: *un-, in-, im-, il-, ir-, dis-, non-* (not); *mis-* (wrongly); *re-* (again); *pre-* (before); *post-* (after); *anti-* (against); *inter-* (between); *sub-* (under); *super-* (above); *trans-* (across); *co-/con-* (together); *over-* (too much); *under-* (too little); *multi-* (many); *mono-* (one); *bi-* (two).\n\n**Common suffixes** tell you the **word class**: nouns (*-tion, -ment, -ness, -ity, -er/-or, -ist, -ism, -ance/-ence*), adjectives (*-able/-ible, -ful, -less, -ous, -ive, -al, -ic*), verbs (*-ise/-ize, -ify, -en, -ate*), adverbs (*-ly*).\n\n**Example**: ***irreversible*** = *ir-* (not) + *revers(e)* (turn back) + *-ible* (able to be) → **cannot be turned back or undone**.\n***Inaudible*** = *in-* (not) + *aud* (hear) + *-ible* → **cannot be heard**.\n***Malnutrition*** = *mal-* (bad) + *nutrition* (feeding) → **poor nourishment**.\n\n**Exam strategy for vocabulary-in-context questions**: (1) read the whole sentence and the sentences around it; (2) predict the meaning in your own words; (3) look for clue words; (4) analyse word parts; (5) **substitute** each option into the sentence and choose the one that keeps the meaning; (6) beware of options that are correct meanings of the word in **other** contexts."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "english-context-meaning-fc1",
+      "front": "Context clue",
+      "back": "A hint in the text that helps explain a word."
+    },
+    {
+      "id": "english-context-meaning-fc2",
+      "front": "Signal words for contrast clues",
+      "back": "but, however, unlike, whereas."
+    },
+    {
+      "id": "english-context-meaning-fc3",
+      "front": "Signal words for synonym clues",
+      "back": "or, that is, in other words."
+    },
+    {
+      "id": "english-context-meaning-fc4",
+      "front": "Signal words for example clues",
+      "back": "such as, for example, including."
+    },
+    {
+      "id": "english-context-meaning-fc5",
+      "front": "Final check of a guessed meaning",
+      "back": "Substitute it into the sentence."
+    },
+    {
+      "id": "english-context-meaning-fc6",
+      "front": "Contrast signal words",
+      "back": "but, unlike, however, whereas."
+    },
+    {
+      "id": "english-context-meaning-fc7",
+      "front": "Example signal words",
+      "back": "such as, for example, including."
+    },
+    {
+      "id": "english-context-meaning-fc8",
+      "front": "Root 'cred'",
+      "back": "Believe."
+    },
+    {
+      "id": "english-context-meaning-fc9",
+      "front": "Root 'chron'",
+      "back": "Time."
+    },
+    {
+      "id": "english-context-meaning-fc10",
+      "front": "Prefix 'mal-'",
+      "back": "Bad."
+    },
+    {
+      "id": "english-context-meaning-fc11",
+      "front": "Detrimental",
+      "back": "Harmful."
+    }
+  ],
+  "questions": [
+    {
+      "text": "'The medicine alleviated his pain, so he felt much better.' 'Alleviated' means:",
+      "options": {
+        "A": "increased",
+        "B": "caused",
+        "C": "reduced",
+        "D": "ignored"
+      },
+      "answer": "C",
+      "explanation": "He felt better.",
+      "id": "english-context-meaning-q1"
+    },
+    {
+      "text": "'Unlike her gregarious sister, Meron prefers to be alone.' 'Gregarious' means:",
+      "options": {
+        "A": "sociable",
+        "B": "shy",
+        "C": "angry",
+        "D": "lazy"
+      },
+      "answer": "A",
+      "explanation": "Contrast with preferring to be alone.",
+      "id": "english-context-meaning-q2"
+    },
+    {
+      "text": "'The trip was arduous; we climbed steep hills for ten hours.' 'Arduous' means:",
+      "options": {
+        "A": "easy",
+        "B": "difficult and tiring",
+        "C": "short",
+        "D": "boring"
+      },
+      "answer": "B",
+      "explanation": "Ten hours of steep climbing.",
+      "id": "english-context-meaning-q3"
+    },
+    {
+      "text": "'Many herbivores, such as zebras, goats and cattle, graze here.' 'Herbivores' are:",
+      "options": {
+        "A": "meat-eaters",
+        "B": "birds",
+        "C": "insects",
+        "D": "plant-eaters"
+      },
+      "answer": "D",
+      "explanation": "Example clue.",
+      "id": "english-context-meaning-q4"
+    },
+    {
+      "text": "'He was candid, that is, honest and direct.' 'Candid' means:",
+      "options": {
+        "A": "secretive",
+        "B": "rude",
+        "C": "careful",
+        "D": "frank"
+      },
+      "answer": "D",
+      "explanation": "Synonym clue: 'that is'.",
+      "id": "english-context-meaning-q5"
+    },
+    {
+      "text": "'Unlike his loquacious brother, Dawit rarely speaks.' Loquacious means:",
+      "options": {
+        "A": "silent",
+        "B": "angry",
+        "C": "talkative",
+        "D": "tall"
+      },
+      "answer": "C",
+      "explanation": "Contrast.",
+      "id": "english-context-meaning-q6"
+    },
+    {
+      "text": "'The soil was arid; no rain had fallen for months.' Arid means:",
+      "options": {
+        "A": "wet",
+        "B": "dry",
+        "C": "fertile",
+        "D": "cold"
+      },
+      "answer": "B",
+      "explanation": "Cause.",
+      "id": "english-context-meaning-q7"
+    },
+    {
+      "text": "The root 'spect' (as in inspect) means:",
+      "options": {
+        "A": "hear",
+        "B": "carry",
+        "C": "write",
+        "D": "look"
+      },
+      "answer": "D",
+      "explanation": "Look.",
+      "id": "english-context-meaning-q8"
+    },
+    {
+      "text": "'Her benevolent actions helped many poor families.' Benevolent means:",
+      "options": {
+        "A": "cruel",
+        "B": "lazy",
+        "C": "rich",
+        "D": "kind"
+      },
+      "answer": "D",
+      "explanation": "bene = good.",
+      "id": "english-context-meaning-q9"
+    },
+    {
+      "text": "'The meeting was postponed; that is, it was moved to a later date.' The clue type is:",
+      "options": {
+        "A": "antonym",
+        "B": "example",
+        "C": "definition/restatement",
+        "D": "contrast"
+      },
+      "answer": "C",
+      "explanation": "That is.",
+      "id": "english-context-meaning-q10"
+    },
+    {
+      "text": "'Many cereals, such as teff, wheat and barley, grow here.' Cereals are:",
+      "options": {
+        "A": "fruits",
+        "B": "grain crops",
+        "C": "trees",
+        "D": "animals"
+      },
+      "answer": "B",
+      "explanation": "Example clue.",
+      "id": "english-context-meaning-q11"
+    },
+    {
+      "id": "english-context-meaning-q12",
+      "text": "After the accident, the victim was __________ and could not respond to the doctors' questions.",
+      "options": {
+        "A": "contentedly",
+        "B": "insensible",
+        "C": "attainable",
+        "D": "gloated"
+      },
+      "answer": "B",
+      "explanation": "'Insensible' here means unconscious, unable to feel or respond.",
+      "source": "English Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "english-context-meaning-q13",
+      "text": "The detective tried to __________ the meaning of the mysterious message, but it was difficult to understand",
+      "options": {
+        "A": "induced",
+        "B": "curtail",
+        "C": "grapple",
+        "D": "descry"
+      },
+      "answer": "D",
+      "explanation": "'Descry' means to catch sight of or make out; the other words do not fit 'the meaning of the message'.",
+      "source": "English Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "english-context-meaning-q14",
+      "text": "The __________ wilderness was full of wild animals and treacherous paths, making it dangerous for explorers.",
+      "options": {
+        "A": "savage",
+        "B": "precocious",
+        "C": "invigorating",
+        "D": "sustained"
+      },
+      "answer": "A",
+      "source": "English Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "english-context-meaning-q15",
+      "text": "The cool morning air and the fresh smell of pine trees were __________, making the hike feel less tiring.",
+      "options": {
+        "A": "draining",
+        "B": "invigorating",
+        "C": "exhausting",
+        "D": "unpleasant"
+      },
+      "answer": "B",
+      "source": "English Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "english-context-meaning-q16",
+      "text": "The city planners hoped that the new park and clean streets would __________ the area, attracting new residents and businesses.",
+      "options": {
+        "A": "revitalize",
+        "B": "destroy",
+        "C": "deteriorate",
+        "D": "ignore"
+      },
+      "answer": "A",
+      "source": "English Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "english-context-meaning-q17",
+      "text": "The feeling of warmth and comfort in her home was __________, something that couldn't be measured but was deeply felt.",
+      "options": {
+        "A": "tangible",
+        "B": "material",
+        "C": "obvious",
+        "D": "intangible"
+      },
+      "answer": "D",
+      "source": "English Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "english-context-meaning-q18",
+      "context": "Substitution: choose the word that best keeps the meaning of the sentence if it replaces the word in quotation marks.",
+      "text": "The success of the project depended on the close collaboration and 'synergy' between all team members.",
+      "options": {
+        "A": "competition",
+        "B": "cooperation",
+        "C": "misperception",
+        "D": "interruption"
+      },
+      "answer": "B",
+      "source": "English Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "english-context-meaning-q19",
+      "text": "The museum features traditional designs instead of 'contemporary' styles commonly seen in new buildings.",
+      "options": {
+        "A": "impermanent",
+        "B": "long lasting",
+        "C": "modern",
+        "D": "ancient"
+      },
+      "answer": "C",
+      "source": "English Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "english-context-meaning-q20",
+      "text": "The excitement of the celebration felt 'ephemeral', disappearing almost as quickly as it began.",
+      "options": {
+        "A": "everlasting",
+        "B": "momentary",
+        "C": "joyful",
+        "D": "fuming"
+      },
+      "answer": "B",
+      "source": "English Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "english-context-meaning-q21",
+      "text": "Many households rely on natural 'remedies' like herbs and garlic to prevent seasonal sicknesses.",
+      "options": {
+        "A": "medicines",
+        "B": "conservation",
+        "C": "resources",
+        "D": "income"
+      },
+      "answer": "A",
+      "source": "English Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "english-context-meaning-q22",
+      "text": "The school organized an 'inclusive' program where students of all backgrounds could participate equally.",
+      "options": {
+        "A": "exclusive",
+        "B": "comprehensive",
+        "C": "selective",
+        "D": "limited"
+      },
+      "answer": "B",
+      "source": "English Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "english-context-meaning-q23",
+      "context": "DIRECTIONS: The following questions are incomplete sentences. There are four alternative words, A-D, given below each question. Choose the word that best completes the sentence.",
+      "text": "Many researchers agree that __________ insecurity can lead to malnutrition and long-term health problems globally.",
+      "options": {
+        "A": "economic",
+        "B": "financial",
+        "C": "food",
+        "D": "emotional"
+      },
+      "answer": "C",
+      "source": "English Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "english-context-meaning-q24",
+      "text": "Communities must build climate _________ to reduce damage from extreme weather and adapt to environmental changes.",
+      "options": {
+        "A": "resilience",
+        "B": "change",
+        "C": "harsh",
+        "D": "state"
+      },
+      "answer": "A",
+      "source": "English Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "english-context-meaning-q25",
+      "text": "The council decided to ____________ the old bridge to make space for a new highway.",
+      "options": {
+        "A": "tear down",
+        "B": "tear off",
+        "C": "tear away",
+        "D": "tear apart"
+      },
+      "answer": "A",
+      "source": "English Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "english-context-meaning-q26",
+      "text": "Special care should be given to the________ during natural disasters and health emergencies.",
+      "options": {
+        "A": "pedestrians",
+        "B": "vulnerable",
+        "C": "integration",
+        "D": "occupant"
+      },
+      "answer": "B",
+      "source": "English Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "english-context-meaning-q27",
+      "text": "The twins dress differently, so their teachers can __________ them more easily.",
+      "options": {
+        "A": "come apart",
+        "B": "tell apart",
+        "C": "take apart",
+        "D": "fall apart"
+      },
+      "answer": "B",
+      "source": "English Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

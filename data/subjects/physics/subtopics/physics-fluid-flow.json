@@ -1,0 +1,536 @@
+{
+  "id": "physics-fluid-flow",
+  "summary": "Moving fluids: streamline and turbulent flow, the continuity equation, Bernoulli's principle and viscosity.",
+  "keyPoints": [
+    "In streamline (laminar) flow, layers of fluid move smoothly; turbulent flow is irregular with eddies.",
+    "Continuity equation: A₁v₁ = A₂v₂, so fluid speeds up where a pipe narrows.",
+    "Bernoulli's principle: where a fluid moves faster, its pressure is lower.",
+    "Bernoulli explains aircraft lift, spray guns, chimney draught and roofs lifted by storms.",
+    "Viscosity is a fluid's internal friction: honey is more viscous than water."
+  ],
+  "notes": [
+    {
+      "heading": "Continuity",
+      "body": "For an incompressible fluid the volume flowing past any point per second is the same: A₁v₁ = A₂v₂. Squeezing the end of a garden hose makes the water come out faster."
+    },
+    {
+      "heading": "Bernoulli's principle",
+      "body": "P + ½ρv² + ρgh = constant along a streamline. Faster flow means lower pressure.\n\nExamples:\n• Aeroplane wing: air moves faster over the curved top, so pressure above is lower, giving lift.\n• Strong wind over a roof lowers the pressure above it; the higher pressure inside can lift the roof off.\n• Two buses passing close: the fast air between them pulls them together.\n• Paint sprayer and Bunsen burner: fast-moving gas sucks in liquid or air."
+    },
+    {
+      "heading": "Viscosity",
+      "body": "Viscosity resists flow. It decreases when liquids are heated (warm oil flows easily). Engine oil grades are chosen for their viscosity."
+    },
+    {
+      "heading": "Applying continuity and Bernoulli",
+      "body": "**Continuity equation** (incompressible fluid): **A₁v₁ = A₂v₂** (volume flow rate Q = Av is constant).\n- Narrower pipe → **faster** flow. Putting your thumb over a hose makes water spray faster.\n- Example: water flows at 2 m/s in a pipe of area 10 cm² that narrows to 4 cm² → v₂ = 2 × 10/4 = **5 m/s**.\n\n**Bernoulli's principle**: where a fluid flows **faster**, its **pressure is lower**.\nBernoulli's equation: P + ½ρv² + ρgh = constant.\n\n**Applications**:\n- **Aeroplane wings (aerofoil)**: air moves faster over the curved upper surface → lower pressure above → **lift**.\n- **Spinning balls** curve (Magnus effect) in football and table tennis.\n- **Bunsen burner and carburettor**: fast gas jet draws in air.\n- **Atomisers/spray guns**: fast air across a tube lowers pressure, drawing liquid up.\n- Roofs lifted off in strong winds; two buses passing close are pushed together.\n- **Venturi meter** measures flow speed from pressure differences.\n\n**Viscosity**: internal friction of a fluid (honey > oil > water). Decreases with temperature for liquids. **Streamline (laminar)** flow vs **turbulent** flow at high speeds. **Stokes' law**: drag on a small sphere F = 6πηrv → terminal velocity in viscous liquids."
+    },
+    {
+      "heading": "Continuity and Bernoulli calculations",
+      "body": "**Equation of continuity** (incompressible fluid): what goes in must come out: **A₁v₁ = A₂v₂** (volume flow rate Q = Av, in m³/s).\n- Narrow sections → faster flow. Putting your thumb over a hose end makes the water squirt faster and further.\n- Example: water flows at 2 m/s in a pipe of cross-sectional area 0.01 m² that narrows to 0.004 m². v₂ = 0.01 × 2/0.004 = **5 m/s**; flow rate = 0.02 m³/s = **20 L/s**.\n- Rivers flow faster where they are narrow or shallow, and slow down where they widen (depositing sediment).\n\n**Bernoulli's equation** (along a streamline, no friction): P + ½ρv² + ρgh = constant.\n- For a horizontal pipe: **P₁ + ½ρv₁² = P₂ + ½ρv₂²** — where the speed is higher, the pressure is lower.\n- Example: in the pipe above (horizontal), the pressure difference P₁ − P₂ = ½ × 1 000 × (25 − 4) = **10 500 Pa**.\n\n**Torricelli's theorem**: water flows out of a hole a depth h below the surface of an open tank at **v = √(2gh)** (like falling freely from height h). A hole 1.25 m below the surface gives v = √25 = **5 m/s**.\n\n**Venturi meter**: a pipe with a narrow throat; measuring the pressure drop at the throat gives the flow speed — used to measure flow rates in water supplies and in carburettors."
+    },
+    {
+      "heading": "Applications of fluid flow and viscosity in practice",
+      "body": "**Aircraft wings (aerofoils)**: the curved upper surface and angle of attack make air flow **faster over the top** → lower pressure above than below → **lift**. Lift increases with speed and wing area — aircraft at high-altitude airports like Bole (2 334 m) need longer runways and higher take-off speeds because thinner air gives less lift.\n\n**Other Bernoulli effects**:\n- **Spinning balls** curve (the Magnus effect) — a footballer's 'banana kick'.\n- **Strong winds lift roofs**: fast wind over the roof lowers the pressure above it, while the air inside stays at normal pressure.\n- A **paper strip** rises when you blow over it.\n- Two buses or trucks passing close together are pulled towards each other; standing too close to the edge of a railway platform when a fast train passes is dangerous.\n- **Spray guns, perfume atomisers and Bunsen burners** draw in fluid or air through a low-pressure region.\n- **Chimneys** draw better when wind blows across the top.\n\n**Viscosity**: a fluid's internal friction (resistance to flow). Honey, motor oil and molasses are highly viscous; water and petrol have low viscosity. Viscosity of liquids **decreases** as temperature rises (warm honey and engine oil flow more easily), while that of gases increases slightly.\n- **Engine oils** are graded by viscosity (e.g. SAE 20W-50) so they lubricate well both when the engine is cold and hot.\n- **Streamline (laminar) flow**: smooth layers, at low speeds. **Turbulent flow**: chaotic eddies at high speeds, causing more drag and energy loss.\n- **Stokes' law**: drag on a small sphere F = 6πηrv; falling-ball viscometers measure η by timing steel balls falling through a liquid at terminal velocity.\n- In the body, **blood viscosity** and narrowed arteries increase the work the heart must do."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Continuity",
+      "formula": "A₁v₁ = A₂v₂",
+      "where": ""
+    },
+    {
+      "name": "Bernoulli's equation",
+      "formula": "P + ½ρv² + ρgh = constant",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "Blood flows at 0.3 m/s in an artery of radius 4 mm. A narrowing reduces the radius to 2 mm. Find the speed in the narrow section.",
+      "solution": "A ∝ r², so the area falls to ¼ → v₂ = 0.3 × 4 = 1.2 m/s."
+    },
+    {
+      "question": "Air flows over an aeroplane wing at 70 m/s above and 60 m/s below. Find the pressure difference (ρ_air = 1.2 kg/m³).",
+      "solution": "ΔP = ½ρ(v₁² − v₂²) = 0.6 × (4 900 − 3 600) = 0.6 × 1 300 = 780 Pa."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-fluid-flow-fc1",
+      "front": "Continuity equation",
+      "back": "A₁v₁ = A₂v₂."
+    },
+    {
+      "id": "physics-fluid-flow-fc2",
+      "front": "Bernoulli's principle",
+      "back": "Where fluid speed is higher, pressure is lower."
+    },
+    {
+      "id": "physics-fluid-flow-fc3",
+      "front": "Streamline flow",
+      "back": "Smooth flow in layers with no eddies."
+    },
+    {
+      "id": "physics-fluid-flow-fc4",
+      "front": "How does an aircraft wing produce lift?",
+      "back": "Air flows faster over the top, so pressure there is lower than below."
+    },
+    {
+      "id": "physics-fluid-flow-fc5",
+      "front": "Viscosity",
+      "back": "Internal friction of a fluid; resistance to flow."
+    },
+    {
+      "id": "physics-fluid-flow-fc6",
+      "front": "Effect of heating on a liquid's viscosity",
+      "back": "Viscosity decreases."
+    },
+    {
+      "id": "physics-fluid-flow-fc7",
+      "front": "Cause of lift on a wing",
+      "back": "Lower pressure above due to faster airflow."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Water flows at 2 m/s in a pipe of area 0.04 m². The pipe narrows to 0.01 m². New speed?",
+      "options": {
+        "A": "0.5 m/s",
+        "B": "8 m/s",
+        "C": "2 m/s",
+        "D": "4 m/s"
+      },
+      "answer": "B",
+      "explanation": "v₂ = A₁v₁ ÷ A₂ = 0.04 × 2 ÷ 0.01 = 8 m/s.",
+      "id": "physics-fluid-flow-q1"
+    },
+    {
+      "text": "According to Bernoulli, where fluid speed increases, the pressure:",
+      "options": {
+        "A": "increases",
+        "B": "stays constant",
+        "C": "becomes zero",
+        "D": "decreases"
+      },
+      "answer": "D",
+      "explanation": "Faster flow means lower pressure.",
+      "id": "physics-fluid-flow-q2"
+    },
+    {
+      "text": "During a storm a roof is lifted off. Why?",
+      "options": {
+        "A": "The roof becomes heavier",
+        "B": "Air inside cools",
+        "C": "Air pressure above the roof is lower than inside",
+        "D": "Gravity reverses"
+      },
+      "answer": "C",
+      "explanation": "Fast wind over the roof lowers the pressure there.",
+      "id": "physics-fluid-flow-q3"
+    },
+    {
+      "text": "Which liquid has the highest viscosity?",
+      "options": {
+        "A": "Honey",
+        "B": "Water",
+        "C": "Petrol",
+        "D": "Alcohol"
+      },
+      "answer": "A",
+      "explanation": "Honey flows very slowly: high internal friction.",
+      "id": "physics-fluid-flow-q4"
+    },
+    {
+      "text": "Putting your thumb over a hose end makes the water spray further because:",
+      "options": {
+        "A": "the area is smaller so the speed is larger",
+        "B": "pressure in the pipe drops",
+        "C": "the water gets denser",
+        "D": "gravity is reduced"
+      },
+      "answer": "A",
+      "explanation": "Continuity: smaller A means larger v.",
+      "id": "physics-fluid-flow-q5"
+    },
+    {
+      "text": "When a pipe narrows, the speed of water:",
+      "options": {
+        "A": "decreases",
+        "B": "increases",
+        "C": "stays the same",
+        "D": "becomes zero"
+      },
+      "answer": "B",
+      "explanation": "Continuity.",
+      "id": "physics-fluid-flow-q6"
+    },
+    {
+      "text": "According to Bernoulli, where speed is higher, pressure is:",
+      "options": {
+        "A": "lower",
+        "B": "higher",
+        "C": "unchanged",
+        "D": "zero"
+      },
+      "answer": "A",
+      "explanation": "Inverse.",
+      "id": "physics-fluid-flow-q7"
+    },
+    {
+      "text": "Water at 3 m/s in a 6 cm² pipe enters a 2 cm² pipe. New speed:",
+      "options": {
+        "A": "1 m/s",
+        "B": "3 m/s",
+        "C": "18 m/s",
+        "D": "9 m/s"
+      },
+      "answer": "D",
+      "explanation": "3 × 3.",
+      "id": "physics-fluid-flow-q8"
+    },
+    {
+      "text": "Lift on an aeroplane wing is mainly explained by:",
+      "options": {
+        "A": "Archimedes' principle",
+        "B": "Pascal's principle",
+        "C": "Bernoulli's principle",
+        "D": "Hooke's law"
+      },
+      "answer": "C",
+      "explanation": "Pressure difference.",
+      "id": "physics-fluid-flow-q9"
+    },
+    {
+      "text": "The viscosity of a liquid when heated:",
+      "options": {
+        "A": "decreases",
+        "B": "increases",
+        "C": "stays the same",
+        "D": "doubles"
+      },
+      "answer": "A",
+      "explanation": "Weaker cohesion.",
+      "id": "physics-fluid-flow-q10"
+    },
+    {
+      "id": "physics-fluid-flow-q11",
+      "text": "Suppose a stream of fluid flows past a solid object, which one of the following does NOT affect the laminar flow of the fluid?",
+      "options": {
+        "A": "Viscosity of the fluid",
+        "B": "The density of the solid object",
+        "C": "The shape of the solid object",
+        "D": "The speed of the solid object"
+      },
+      "answer": "B",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-fluid-flow-q12",
+      "text": "Water enters a tube of non-uniform diameter. The speed at the entry, of area A₁, is 12 m/s and the speed becomes 4 m/s at the exit, of area A₂. What is the ratio A₁/A₂?",
+      "options": {
+        "A": "1/4",
+        "B": "4",
+        "C": "3",
+        "D": "1/3"
+      },
+      "answer": "D",
+      "explanation": "A₁v₁ = A₂v₂ → A₁/A₂ = v₂/v₁ = 4/12 = 1/3.",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-fluid-flow-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q22.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "v₂ = v₁(d₁/d₂)² = 1 × (10/4)² = 6.25 m/s.",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-fluid-flow-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q38.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-fluid-flow-q15",
+      "text": "An incompressible fluid flows through a horizontal pipe of varying diameter. The sum of the pressure and the kinetic energy per unit volume:",
+      "options": {
+        "A": "Depends on the length of the pipe",
+        "B": "Increases as the diameter increases",
+        "C": "Increases as the diameter decreases",
+        "D": "Stays the same as the diameter changes"
+      },
+      "answer": "D",
+      "explanation": "Bernoulli's equation for a horizontal pipe.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-fluid-flow-q16",
+      "text": "Streamline flow is more likely for a liquid with:",
+      "options": {
+        "A": "Low density and low viscosity",
+        "B": "High viscosity and high density",
+        "C": "High viscosity and low density",
+        "D": "Low viscosity and high density"
+      },
+      "answer": "C",
+      "explanation": "A low Reynolds number (ρvd/η) favours laminar flow.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-fluid-flow-q17",
+      "text": "Bernoulli's equation for steady, non-viscous, incompressible flow expresses conservation of:",
+      "options": {
+        "A": "Angular momentum",
+        "B": "Momentum",
+        "C": "Density",
+        "D": "Energy"
+      },
+      "answer": "D",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-fluid-flow-q18",
+      "text": "'The mass flow rate into a system equals the mass flow rate out of it.' This statement is:",
+      "options": {
+        "A": "The equation of continuity",
+        "B": "Archimedes' principle",
+        "C": "Pascal's law",
+        "D": "Bernoulli's principle"
+      },
+      "answer": "A",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-fluid-flow-q19",
+      "text": "Which expression is Stokes' law?",
+      "options": {
+        "A": "F = P/r + gh + v²/2",
+        "B": "F = ηA Δv/Δy",
+        "C": "F = 6πηrv",
+        "D": "F = kA Δθ/x"
+      },
+      "answer": "C",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-fluid-flow-q20",
+      "text": "What does the value of the Reynolds number tell you?",
+      "options": {
+        "A": "Whether the flow is vertical or horizontal",
+        "B": "Whether the flow is laminar or turbulent",
+        "C": "The viscosity of the liquid",
+        "D": "The surface tension of the liquid"
+      },
+      "answer": "B",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-fluid-flow-q21",
+      "text": "Water flows through a horizontal pipe at 15 m/s where the pressure is 1.5 × 10⁵ Pa and the area is 4 cm². What is the pressure where the area is 12 cm²?",
+      "options": {
+        "A": "2.25 × 10⁵ Pa",
+        "B": "1.5 × 10⁵ Pa",
+        "C": "2.5 × 10⁵ Pa",
+        "D": "0.5 × 10⁵ Pa"
+      },
+      "answer": "C",
+      "explanation": "v₂ = 5 m/s. P₂ = 1.5 × 10⁵ + ½ × 1000 × (225 − 25) = 2.5 × 10⁵ Pa.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-fluid-flow-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q26.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-fluid-flow-q23",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q30.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "A₁v₁ = A₂v₂ → v₂ = 0.9 × 4/12 = 0.3 m/s.",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-fluid-flow-q24",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q57.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "physics-fluid-flow-q25",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q58.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "physics-fluid-flow-q26",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q60.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "physics-fluid-flow-q27",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q34.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-fluid-flow-q28",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q38.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "Continuity: A(3) = A(1.5) + 1.5A·v → v = 1 m/s.",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-fluid-flow-q29",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q45.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-fluid-flow-q30",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q49.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-fluid-flow-q31",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q54.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-fluid-flow-q32",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q55.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "A₁v₁ = A₂v₂ and the area ratio is (10/5)² = 4, so v₂ = 4 × 2 = 8 m/s.",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-fluid-flow-q33",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q59.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

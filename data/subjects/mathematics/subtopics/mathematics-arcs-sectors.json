@@ -1,0 +1,256 @@
+{
+  "id": "mathematics-arcs-sectors",
+  "summary": "Arc length, area of a sector, area of a segment, and circumference and area of circles.",
+  "keyPoints": [
+    "Circumference C = 2πr; area A = πr².",
+    "Arc length = (θ/360°) × 2πr.",
+    "Sector area = (θ/360°) × πr² = ½ × arc length × r.",
+    "Segment area = sector area − triangle area = (θ/360°)πr² − ½r² sin θ.",
+    "Annulus (ring) area = π(R² − r²)."
+  ],
+  "notes": [
+    {
+      "heading": "Example",
+      "body": "r = 6 cm, θ = 60°: arc = (60/360)(12π) = 2π cm; sector = (60/360)(36π) = 6π cm²; triangle = ½ × 36 × sin 60° = 9√3; segment = 6π − 9√3 ≈ 3.26 cm²."
+    },
+    {
+      "heading": "Arc length and sector area",
+      "body": "For a circle of radius r and central angle θ:\n\n**In degrees**:\n- Arc length l = (θ/360°) × 2πr\n- Sector area A = (θ/360°) × πr²\n\n**In radians**:\n- l = rθ\n- A = ½r²θ = ½lr\n\nExample: r = 6 cm, θ = 60°: l = (60/360) × 12π = **2π ≈ 6.28 cm**; A = (60/360) × 36π = **6π ≈ 18.85 cm²**."
+    },
+    {
+      "heading": "Segment area and perimeter",
+      "body": "**Area of a segment** = sector area − triangle area = ½r²(θ − sin θ) (θ in radians), or (θ/360)πr² − ½r² sin θ (degrees).\n\nExample: r = 10, θ = 90°: sector = 25π ≈ 78.54; triangle = ½ × 100 × 1 = 50; segment ≈ **28.54 cm²**.\n\n**Perimeter of a sector** = 2r + l.\n\n**Unit conversions**: 1 revolution = 360° = 2π rad; a wheel of radius r travels 2πr per revolution."
+    },
+    {
+      "heading": "Arc length and sector area in degrees and radians",
+      "body": "For a circle of radius r and a central angle θ:\n\n**In degrees**:\n- Arc length **s = (θ/360) × 2πr**\n- Sector area **A = (θ/360) × πr²**\n\n**In radians**:\n- **s = rθ**\n- **A = ½r²θ = ½rs**\n\n**Examples**:\n1. r = 9 cm, θ = 40°: s = (40/360) × 18π = 2π ≈ **6.28 cm**; A = (40/360) × 81π = 9π ≈ **28.3 cm²**.\n2. r = 5, θ = 1.2 rad: s = 6; A = ½ × 25 × 1.2 = **15**.\n3. A sector has area 24π cm² and radius 12 cm. (θ/360) × 144π = 24π → θ = **60°**.\n4. An arc of length 10 cm subtends 2.5 rad. r = s/θ = **4 cm**.\n\n**Perimeter of a sector** = 2r + s. For r = 9, θ = 40°: 18 + 2π ≈ 24.3 cm.\n\n**Finding the angle from arc length and radius** (degrees): θ = 360s/(2πr). Arc 11 cm on radius 7 cm: θ = 360 × 11/(14π) ≈ **90°** (with π ≈ 22/7, exactly 90°).\n\n**Proportional reasoning**: the arc length, sector area and central angle are all the same fraction of the whole circle. A 90° sector is ¼ of the circle; a 72° sector is ⅕.\n\n**Pie charts** use exactly this idea: a category with 15% of the data gets 0.15 × 360° = 54°."
+    },
+    {
+      "heading": "Segments, rolling wheels and applied problems",
+      "body": "**Area of a segment** (between a chord and its arc) = sector area − triangle area.\n- In radians: **A = ½r²(θ − sin θ)**.\n- Example: r = 10 cm, θ = 60° (π/3): sector = ½ × 100 × π/3 ≈ 52.36; triangle = ½ × 100 × sin 60° ≈ 43.30 → segment ≈ **9.06 cm²**.\n- With θ = 90° and r = 6: sector 9π ≈ 28.27, triangle 18 → segment ≈ 10.27.\n\n**Perimeter of a segment** = arc length + chord length, with chord = 2r sin(θ/2). For r = 10, θ = 60°: chord = 10, arc ≈ 10.47 → perimeter ≈ 20.47 cm.\n\n**Rolling wheels**: distance travelled in one revolution = circumference = 2πr.\n- A bicycle wheel of diameter 70 cm turns 500 times: distance = 500 × 70π ≈ 110 000 cm = **1.1 km**.\n- How many revolutions for 2.2 km? 220 000/(70π) ≈ 1 000.\n\n**Clock hands**: the minute hand (length 14 cm) sweeps 360° in an hour. In 20 minutes it sweeps 120°: tip travels (1/3)(28π) ≈ 29.3 cm; area swept = (1/3)(196π) ≈ 205 cm².\n\n**Belts and pulleys**: the length of a belt round two equal wheels of radius r with centres d apart = 2d + 2πr.\n\n**Annulus (ring)** area = π(R² − r²). A path 1 m wide around a circular pond of radius 5 m has area π(36 − 25) = 11π ≈ 34.6 m².\n\n**Exam tip**: check whether the question wants the **minor** or **major** arc/segment. Major sector area = πr² − minor sector area."
+    },
+    {
+      "heading": "Quick formula summary",
+      "body": "- Fraction of circle = θ/360 (degrees) or θ/2π (radians).\n- Arc = fraction × 2πr; sector = fraction × πr².\n- Segment = sector − ½r² sin θ.\n- Sector perimeter = 2r + arc.\n- Revolutions = distance ÷ circumference.\nAlways state units: lengths in cm, areas in cm²."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Arc length",
+      "formula": "(θ/360°) × 2πr",
+      "where": ""
+    },
+    {
+      "name": "Sector area",
+      "formula": "(θ/360°) × πr²",
+      "where": ""
+    },
+    {
+      "name": "Segment area",
+      "formula": "(θ/360°)πr² − ½r² sin θ",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "A sector has radius 7 cm and angle 72°. Find its arc length, area and perimeter (π = 22/7).",
+      "solution": "l = (72/360) × 2 × 22/7 × 7 = 0.2 × 44 = 8.8 cm.\nA = 0.2 × 22/7 × 49 = 0.2 × 154 = 30.8 cm².\nPerimeter = 7 + 7 + 8.8 = 22.8 cm."
+    },
+    {
+      "question": "A sector of radius 4 cm has area 8 cm². Find the angle in radians.",
+      "solution": "½r²θ = 8 → 8θ = 8 → θ = 1 rad."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-arcs-sectors-fc1",
+      "front": "Circumference",
+      "back": "2πr."
+    },
+    {
+      "id": "mathematics-arcs-sectors-fc2",
+      "front": "Area of a circle",
+      "back": "πr²."
+    },
+    {
+      "id": "mathematics-arcs-sectors-fc3",
+      "front": "Arc length (degrees)",
+      "back": "(θ/360) × 2πr."
+    },
+    {
+      "id": "mathematics-arcs-sectors-fc4",
+      "front": "Sector area (degrees)",
+      "back": "(θ/360) × πr²."
+    },
+    {
+      "id": "mathematics-arcs-sectors-fc5",
+      "front": "Segment area",
+      "back": "Sector area minus triangle area."
+    },
+    {
+      "id": "mathematics-arcs-sectors-fc6",
+      "front": "Annulus area",
+      "back": "π(R² − r²)."
+    },
+    {
+      "id": "mathematics-arcs-sectors-fc7",
+      "front": "Sector area (radians)",
+      "back": "½r²θ."
+    },
+    {
+      "id": "mathematics-arcs-sectors-fc8",
+      "front": "Perimeter of a sector",
+      "back": "2r + arc length."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Arc length of a 90° arc of radius 8 cm:",
+      "options": {
+        "A": "8π cm",
+        "B": "4π cm",
+        "C": "2π cm",
+        "D": "16π cm"
+      },
+      "answer": "B",
+      "explanation": "¼ × 16π.",
+      "id": "mathematics-arcs-sectors-q1"
+    },
+    {
+      "text": "Area of a sector of radius 10 cm and angle 72°:",
+      "options": {
+        "A": "10π cm²",
+        "B": "40π cm²",
+        "C": "20π cm²",
+        "D": "72π cm²"
+      },
+      "answer": "C",
+      "explanation": "(72/360) × 100π.",
+      "id": "mathematics-arcs-sectors-q2"
+    },
+    {
+      "text": "A sector has arc length 6π and radius 9. Its area is:",
+      "options": {
+        "A": "54π",
+        "B": "81π",
+        "C": "18π",
+        "D": "27π"
+      },
+      "answer": "D",
+      "explanation": "½ × 6π × 9.",
+      "id": "mathematics-arcs-sectors-q3"
+    },
+    {
+      "text": "Area of a ring with outer radius 5 and inner radius 3:",
+      "options": {
+        "A": "16π",
+        "B": "4π",
+        "C": "8π",
+        "D": "34π"
+      },
+      "answer": "A",
+      "explanation": "π(25 − 9).",
+      "id": "mathematics-arcs-sectors-q4"
+    },
+    {
+      "text": "Segment area for r = 4, θ = 90°:",
+      "options": {
+        "A": "4π − 8",
+        "B": "4π",
+        "C": "16π − 8",
+        "D": "8 − 4π"
+      },
+      "answer": "A",
+      "explanation": "Sector 4π minus triangle ½ × 16 = 8.",
+      "id": "mathematics-arcs-sectors-q5"
+    },
+    {
+      "text": "Arc length for r = 9 cm, θ = 40°:",
+      "options": {
+        "A": "4π cm",
+        "B": "π cm",
+        "C": "2π cm",
+        "D": "9π cm"
+      },
+      "answer": "C",
+      "explanation": "(40/360) × 18π.",
+      "id": "mathematics-arcs-sectors-q6"
+    },
+    {
+      "text": "Sector area for r = 6, θ = 2 rad:",
+      "options": {
+        "A": "12",
+        "B": "18",
+        "C": "72",
+        "D": "36"
+      },
+      "answer": "D",
+      "explanation": "½ × 36 × 2.",
+      "id": "mathematics-arcs-sectors-q7"
+    },
+    {
+      "text": "Arc length for r = 5, θ = 1.2 rad:",
+      "options": {
+        "A": "12",
+        "B": "3",
+        "C": "6",
+        "D": "15"
+      },
+      "answer": "C",
+      "explanation": "rθ.",
+      "id": "mathematics-arcs-sectors-q8"
+    },
+    {
+      "text": "A semicircle of radius 14 cm has area (π = 22/7):",
+      "options": {
+        "A": "308 cm²",
+        "B": "616 cm²",
+        "C": "154 cm²",
+        "D": "44 cm²"
+      },
+      "answer": "A",
+      "explanation": "½ × 616.",
+      "id": "mathematics-arcs-sectors-q9"
+    },
+    {
+      "text": "The perimeter of a sector with r = 10 and arc 15 is:",
+      "options": {
+        "A": "25",
+        "B": "35",
+        "C": "30",
+        "D": "150"
+      },
+      "answer": "B",
+      "explanation": "20 + 15.",
+      "id": "mathematics-arcs-sectors-q10"
+    },
+    {
+      "id": "mathematics-arcs-sectors-q11",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q47.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-arcs-sectors-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q51.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "The shaded region is the segment cut off by chord AB. Arc AB = (90/360) × 2π × 6 = 3π cm and chord AB = 6√2 cm, so the perimeter is (3π + 6√2) cm.",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    }
+  ]
+}

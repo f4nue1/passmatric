@@ -1,0 +1,234 @@
+{
+  "id": "mathematics-determinants",
+  "summary": "Determinants of 2 × 2 and 3 × 3 matrices, minors and cofactors, expansion along a row or column, and properties of determinants.",
+  "keyPoints": [
+    "det [a b; c d] = ad − bc.",
+    "The minor Mᵢⱼ is the determinant left after deleting row i and column j; cofactor Cᵢⱼ = (−1)^(i+j) Mᵢⱼ.",
+    "A 3 × 3 determinant is found by cofactor expansion along any row or column.",
+    "Swapping two rows changes the sign; a row of zeros or two equal rows gives det = 0.",
+    "det(AB) = det A · det B; det(kA) = kⁿ det A for an n × n matrix; det Aᵀ = det A."
+  ],
+  "notes": [
+    {
+      "heading": "3 × 3 example",
+      "body": ""
+    },
+    {
+      "heading": "Uses",
+      "body": "Area of a triangle with vertices (x₁, y₁), (x₂, y₂), (x₃, y₃) = ½|x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)|. The determinant of a triangular matrix is the product of its diagonal entries."
+    },
+    {
+      "heading": "2 × 2 and 3 × 3 determinants",
+      "body": "**2 × 2**: det[[a, b], [c, d]] = **ad − bc**.\n\n**3 × 3** (expansion along the first row):\ndet[[a, b, c], [d, e, f], [g, h, i]] = a(ei − fh) − b(di − fg) + c(dh − eg).\n\nSign pattern for cofactors: [[+, −, +], [−, +, −], [+, −, +]].\n\nExample: det[[2, 1, 3], [0, 4, −1], [1, 0, 2]] = 2(8 − 0) − 1(0 + 1) + 3(0 − 4) = 16 − 1 − 12 = **3**."
+    },
+    {
+      "heading": "Properties of determinants",
+      "body": "- det(Aᵀ) = det A.\n- Swapping two rows changes the **sign**.\n- A row of zeros, or two equal/proportional rows → det = **0**.\n- Multiplying one row by k multiplies det by k; det(kA) = kⁿ det A for n × n.\n- Adding a multiple of one row to another does **not** change det.\n- det(AB) = det A × det B.\n- det of a triangular matrix = product of the diagonal entries.\n\n**Area of a triangle** with vertices (x₁, y₁), (x₂, y₂), (x₃, y₃) = ½|det[[x₁, y₁, 1], [x₂, y₂, 1], [x₃, y₃, 1]]|."
+    },
+    {
+      "heading": "Computing determinants: 2 × 2 and 3 × 3",
+      "body": "The **determinant** is a number associated with a square matrix, written det A or |A|.\n\n**2 × 2**: |a b; c d| = **ad − bc**. |3 5; 2 4| = 12 − 10 = 2.\n\n**Minors and cofactors** (3 × 3):\n- The **minor** Mᵢⱼ is the determinant of the 2 × 2 matrix left after deleting row i and column j.\n- The **cofactor** Cᵢⱼ = (−1)^(i+j) Mᵢⱼ. Sign pattern: [[+, −, +], [−, +, −], [+, −, +]].\n\n**Expansion along the first row**: det A = a₁₁C₁₁ + a₁₂C₁₂ + a₁₃C₁₃.\n\n**Example**: A = [[2, 1, 3], [0, −1, 4], [1, 2, 0]].\ndet = 2|−1 4; 2 0| − 1|0 4; 1 0| + 3|0 −1; 1 2|\n= 2(0 − 8) − 1(0 − 4) + 3(0 + 1) = −16 + 4 + 3 = **−9**.\n\n**Choose the easiest row or column**: expand along the one with the most zeros. In the example, expanding down column 1 (entries 2, 0, 1) also gives 2(−8) − 0 + 1(4 + 3) = −9 ✓.\n\n**Sarrus' rule** (3 × 3 only): copy the first two columns to the right, add the three down-right diagonal products and subtract the three up-right products.\n\n**Triangular matrices**: the determinant is the **product of the diagonal**. |2 5 7; 0 3 1; 0 0 4| = 24.\n\n**Solving for x**: |x 2; 3 x| = 10 → x² − 6 = 10 → x = ±4."
+    },
+    {
+      "heading": "Properties and geometric meaning",
+      "body": "**Properties** (for square matrices):\n1. det(Aᵀ) = det A.\n2. Swapping two rows (or columns) **changes the sign**.\n3. Multiplying one row by k multiplies the determinant by k; for an n × n matrix, **det(kA) = kⁿ det A**.\n4. Adding a multiple of one row to another **does not change** the determinant (useful for creating zeros).\n5. Two equal or proportional rows, or a row of zeros → det = 0.\n6. **det(AB) = det A × det B**.\n7. det(A⁻¹) = 1/det A; det I = 1.\n\n**Examples**: if det A = 5 for a 3 × 3 matrix: det(2A) = 8 × 5 = 40; det(A²) = 25; det(A⁻¹) = 1/5; det(Aᵀ) = 5.\n\n**Using property 4 to simplify**: |1 2 3; 2 5 7; 3 8 11| → R₂ − 2R₁, R₃ − 3R₁ → |1 2 3; 0 1 1; 0 2 2| → the last two rows are proportional → **det = 0**.\n\n**Geometric meaning**:\n- |det| of a 2 × 2 matrix = the **area scale factor** of the transformation. [[3, 0], [0, 2]] multiplies areas by 6.\n- **Area of a triangle** with vertices (x₁, y₁), (x₂, y₂), (x₃, y₃) = ½ |x₁ y₁ 1; x₂ y₂ 1; x₃ y₃ 1|. Zero area means the points are **collinear**.\n- In 3D, |det| of three vectors = volume of the parallelepiped they span.\n- A negative determinant means the transformation **reverses orientation** (e.g. a reflection has det −1; a rotation has det +1).\n\n**Uses**: deciding invertibility (det ≠ 0), Cramer's rule, finding inverses with the adjoint, testing whether a system has a unique solution."
+    }
+  ],
+  "examples": [
+    {
+      "question": "Find x if det[[x, 3], [2, x − 1]] = 0.",
+      "solution": "x(x − 1) − 6 = 0 → x² − x − 6 = 0 → (x − 3)(x + 2) = 0 → x = 3 or −2."
+    },
+    {
+      "question": "If det A = 4 for a 3 × 3 matrix A, find det(2A) and det(Aᵀ).",
+      "solution": "det(2A) = 2³ × 4 = 32. det(Aᵀ) = 4."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-determinants-fc1",
+      "front": "det [a b; c d]",
+      "back": "ad − bc."
+    },
+    {
+      "id": "mathematics-determinants-fc2",
+      "front": "Minor Mᵢⱼ",
+      "back": "Determinant after removing row i and column j."
+    },
+    {
+      "id": "mathematics-determinants-fc3",
+      "front": "Cofactor Cᵢⱼ",
+      "back": "(−1)^(i+j) Mᵢⱼ."
+    },
+    {
+      "id": "mathematics-determinants-fc4",
+      "front": "Effect of swapping two rows",
+      "back": "Changes the sign of the determinant."
+    },
+    {
+      "id": "mathematics-determinants-fc5",
+      "front": "det(AB)",
+      "back": "det A × det B."
+    },
+    {
+      "id": "mathematics-determinants-fc6",
+      "front": "det(kA) for 3 × 3",
+      "back": "k³ det A."
+    },
+    {
+      "id": "mathematics-determinants-fc7",
+      "front": "Determinant of a triangular matrix",
+      "back": "Product of the diagonal entries."
+    },
+    {
+      "id": "mathematics-determinants-fc8",
+      "front": "det of [[a, b], [c, d]]",
+      "back": "ad − bc."
+    },
+    {
+      "id": "mathematics-determinants-fc9",
+      "front": "Swapping two rows",
+      "back": "Changes the sign of det."
+    },
+    {
+      "id": "mathematics-determinants-fc10",
+      "front": "det(kA) for n × n",
+      "back": "kⁿ det A."
+    }
+  ],
+  "questions": [
+    {
+      "text": "det [3 −2; 4 5] =",
+      "options": {
+        "A": "7",
+        "B": "23",
+        "C": "−7",
+        "D": "15"
+      },
+      "answer": "B",
+      "explanation": "15 + 8.",
+      "id": "mathematics-determinants-q1"
+    },
+    {
+      "text": "det [2 0 0; 0 3 0; 0 0 4] =",
+      "options": {
+        "A": "9",
+        "B": "0",
+        "C": "24",
+        "D": "10"
+      },
+      "answer": "C",
+      "explanation": "Product of the diagonal.",
+      "id": "mathematics-determinants-q2"
+    },
+    {
+      "text": "If det A = 5 for a 2 × 2 matrix, det(3A) =",
+      "options": {
+        "A": "15",
+        "B": "125",
+        "C": "8",
+        "D": "45"
+      },
+      "answer": "D",
+      "explanation": "3² × 5.",
+      "id": "mathematics-determinants-q3"
+    },
+    {
+      "text": "|1 2 3; 4 5 6; 1 2 3| =",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "6",
+        "D": "−3"
+      },
+      "answer": "A",
+      "explanation": "Two equal rows.",
+      "id": "mathematics-determinants-q4"
+    },
+    {
+      "text": "If det A = 2 and det B = −3, then det(AB) =",
+      "options": {
+        "A": "−1",
+        "B": "−6",
+        "C": "6",
+        "D": "5"
+      },
+      "answer": "B",
+      "explanation": "Product.",
+      "id": "mathematics-determinants-q5"
+    },
+    {
+      "text": "det[[3, 2], [1, 4]] =",
+      "options": {
+        "A": "10",
+        "B": "14",
+        "C": "12",
+        "D": "2"
+      },
+      "answer": "A",
+      "explanation": "12 − 2.",
+      "id": "mathematics-determinants-q6"
+    },
+    {
+      "text": "det[[2, 4], [1, 2]] =",
+      "options": {
+        "A": "8",
+        "B": "4",
+        "C": "−8",
+        "D": "0"
+      },
+      "answer": "D",
+      "explanation": "Proportional rows.",
+      "id": "mathematics-determinants-q7"
+    },
+    {
+      "text": "det[[2, 0, 0], [5, 3, 0], [1, 7, 4]] =",
+      "options": {
+        "A": "9",
+        "B": "0",
+        "C": "24",
+        "D": "30"
+      },
+      "answer": "C",
+      "explanation": "Triangular: 2×3×4.",
+      "id": "mathematics-determinants-q8"
+    },
+    {
+      "text": "If det A = 5 (2 × 2), det(3A) =",
+      "options": {
+        "A": "45",
+        "B": "15",
+        "C": "30",
+        "D": "125"
+      },
+      "answer": "A",
+      "explanation": "3² × 5.",
+      "id": "mathematics-determinants-q9"
+    },
+    {
+      "text": "If two rows of a matrix are equal, its determinant is:",
+      "options": {
+        "A": "1",
+        "B": "0",
+        "C": "−1",
+        "D": "undefined"
+      },
+      "answer": "B",
+      "explanation": "Property.",
+      "id": "mathematics-determinants-q10"
+    },
+    {
+      "id": "mathematics-determinants-q11",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q25.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "id": "physics-nuclear-energy",
+  "summary": "Energy from the nucleus: fission, chain reactions, nuclear reactors, fusion in stars, and the benefits and risks.",
+  "keyPoints": [
+    "Nuclear fission: a heavy nucleus (e.g. uranium-235) absorbs a neutron and splits into two smaller nuclei, releasing energy and 2–3 neutrons.",
+    "The released neutrons can cause a chain reaction; in a reactor it is controlled, in a bomb it is not.",
+    "Reactor parts: fuel rods, moderator (slows neutrons), control rods (absorb neutrons), coolant, and shielding.",
+    "Nuclear fusion joins light nuclei (hydrogen isotopes) to make helium; it powers the Sun and stars.",
+    "Nuclear power produces no CO₂ but creates long-lived radioactive waste and risks accidents."
+  ],
+  "notes": [
+    {
+      "heading": "Fission",
+      "body": "¹n + ²³⁵U → ¹⁴¹Ba + ⁹²Kr + 3¹n + energy. The products have less total mass than the reactants; the mass defect becomes energy (E = mc²). One fission releases about 200 MeV.\n\nA chain reaction needs a critical mass of fuel."
+    },
+    {
+      "heading": "Nuclear reactors",
+      "body": "• Fuel rods: enriched uranium.\n• Moderator (water or graphite): slows neutrons so they are more likely to cause fission.\n• Control rods (boron or cadmium): absorb neutrons; lowering them slows the reaction.\n• Coolant: carries heat to make steam to turn turbines and generators.\n• Thick concrete shielding."
+    },
+    {
+      "heading": "Fusion",
+      "body": "²H + ³H → ⁴He + ¹n + energy. It needs extremely high temperatures (millions of degrees) so the nuclei can overcome their electric repulsion. Fusion gives more energy per kilogram than fission and little long-lived waste, but controlled fusion on Earth is still experimental."
+    },
+    {
+      "heading": "Advantages and disadvantages",
+      "body": "Advantages: huge energy from little fuel; no greenhouse gases while running.\nDisadvantages: radioactive waste lasting thousands of years, risk of accidents (Chernobyl 1986, Fukushima 2011), high cost, and weapons risks."
+    },
+    {
+      "heading": "Fission chain reactions and energy calculation",
+      "body": "**Nuclear fission**: a heavy nucleus (uranium-235, plutonium-239) absorbs a **slow (thermal) neutron**, becomes unstable and splits into two medium-sized nuclei, releasing **2–3 neutrons** and ~**200 MeV** of energy.\n²³⁵₉₂U + ¹₀n → ¹⁴¹₅₆Ba + ⁹²₃₆Kr + 3¹₀n + energy.\n\n**Chain reaction**: the released neutrons cause further fissions.\n- **Controlled** (each fission causes on average one more) → nuclear reactor.\n- **Uncontrolled** (growing) → atomic bomb.\n- **Critical mass**: minimum mass of fissile material needed to sustain a chain reaction.\n\n**Energy comparison**: fission of 1 kg of U-235 releases ~8 × 10¹³ J — about **3 million times** more than burning 1 kg of coal (~3 × 10⁷ J).\n\nCalculating energy from mass defect: if Δm = 0.2 u per fission → E = 0.2 × 931.5 ≈ **186 MeV**."
+    },
+    {
+      "heading": "Reactors, fusion and the debate",
+      "body": "**Parts of a fission reactor**:\n- **Fuel rods**: enriched uranium (3–5% U-235).\n- **Moderator** (water, heavy water or graphite): **slows neutrons** so they are captured more easily by U-235.\n- **Control rods** (boron or cadmium): **absorb neutrons**; lowered to slow or stop the reaction.\n- **Coolant** (water, CO₂): carries heat to a heat exchanger → steam → turbine → generator.\n- **Concrete and steel shielding**: absorbs radiation.\n\n**Nuclear fusion**: light nuclei join to form a heavier nucleus: ²₁H + ³₁H → ⁴₂He + ¹₀n + 17.6 MeV.\n- Powers the **Sun** and stars (hydrogen → helium; ~4 million tonnes of mass converted to energy every second).\n- Needs extremely **high temperatures** (~100 million K) and pressures to overcome proton repulsion — a **plasma** confined magnetically (tokamaks, e.g. the international ITER project).\n- Advantages: abundant fuel (deuterium from water), no long-lived radioactive waste, no CO₂, no runaway chain reaction. Not yet commercially viable.\n\n**Nuclear power — pros**: huge energy from little fuel, no CO₂ during operation, reliable baseload.\n**Cons**: long-lived **radioactive waste**, risk of accidents (Chernobyl 1986, Fukushima 2011), high building and decommissioning costs, weapons proliferation. Ethiopia signed a cooperation agreement with Russia (2023) to explore building a nuclear power plant for peaceful energy use."
+    },
+    {
+      "heading": "Nuclear energy in context: Africa, Ethiopia and safety",
+      "body": "**Nuclear power worldwide**: about 400+ reactors supply roughly 9–10% of the world's electricity with very low CO₂ emissions. **South Africa** (Koeberg) is currently the only African country with a commercial nuclear power plant; **Egypt** is building El Dabaa.\n\n**Ethiopia and nuclear technology**:\n- Ethiopia signed an agreement with **Russia (Rosatom)** on peaceful uses of nuclear energy (2019) and announced plans for a nuclear power plant (2025), alongside its large hydro, wind, geothermal and solar resources.\n- The **Ethiopian Radiation Protection Authority** regulates radiation sources; Ethiopia is a member of the **International Atomic Energy Agency (IAEA)**.\n- **Peaceful uses already common**: radiotherapy for cancer (Tikur Anbessa Specialized Hospital and others), diagnostic imaging, the **sterile insect technique** against tsetse flies in the southern Rift Valley (sterilising male flies with radiation to reduce populations that carry sleeping sickness to cattle), and soil and water studies using isotopes.\n\n**Comparing energy sources**:\n- Energy density: 1 kg of uranium-235 fully fissioned releases about 8 × 10¹³ J — about **2–3 million times** more than burning 1 kg of coal.\n- Nuclear: reliable base-load, low CO₂, small fuel volumes — but high construction cost, long building time, radioactive waste and accident risk.\n- Hydro (GERD): renewable and cheap to run, but affected by drought and silting.\n\n**Major accidents**: **Chernobyl** (Ukraine, 1986 — reactor explosion and fire spread radioactive material across Europe) and **Fukushima** (Japan, 2011 — earthquake and tsunami caused meltdowns). They led to stricter safety designs.\n\n**Waste management**: low-level waste is compacted and buried; high-level waste (spent fuel) is stored in cooling ponds, then in sealed casks, with deep geological disposal planned — it stays dangerous for thousands of years.\n\n**Nuclear weapons**: uncontrolled fission (atomic bomb) or fusion (hydrogen bomb) chain reactions. The **Treaty on the Non-Proliferation of Nuclear Weapons (NPT)** and the **Pelindaba Treaty** (1996, making Africa a nuclear-weapon-free zone) limit their spread; Ethiopia is a party to both."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Mass–energy",
+      "formula": "E = Δm c²",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "In a fission reaction, the total mass of the products is 0.186 u less than the reactants. Find the energy released in MeV and joules.",
+      "solution": "E = 0.186 × 931.5 ≈ 173 MeV = 173 × 1.6 × 10⁻¹³ ≈ 2.8 × 10⁻¹¹ J."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-nuclear-energy-fc1",
+      "front": "Nuclear fission",
+      "back": "Splitting of a heavy nucleus into smaller nuclei, releasing energy and neutrons."
+    },
+    {
+      "id": "physics-nuclear-energy-fc2",
+      "front": "Nuclear fusion",
+      "back": "Joining of light nuclei to form a heavier nucleus, releasing energy."
+    },
+    {
+      "id": "physics-nuclear-energy-fc3",
+      "front": "Chain reaction",
+      "back": "Neutrons from one fission cause further fissions."
+    },
+    {
+      "id": "physics-nuclear-energy-fc4",
+      "front": "Role of the moderator",
+      "back": "Slows down neutrons."
+    },
+    {
+      "id": "physics-nuclear-energy-fc5",
+      "front": "Role of control rods",
+      "back": "Absorb neutrons to control the rate of reaction."
+    },
+    {
+      "id": "physics-nuclear-energy-fc6",
+      "front": "Source of the Sun's energy",
+      "back": "Fusion of hydrogen into helium."
+    },
+    {
+      "id": "physics-nuclear-energy-fc7",
+      "front": "Why does fusion need very high temperatures?",
+      "back": "So nuclei move fast enough to overcome their electric repulsion."
+    },
+    {
+      "id": "physics-nuclear-energy-fc8",
+      "front": "Main disadvantage of nuclear power",
+      "back": "Long-lived radioactive waste (and accident risk)."
+    },
+    {
+      "id": "physics-nuclear-energy-fc9",
+      "front": "Function of the moderator",
+      "back": "Slows down neutrons."
+    },
+    {
+      "id": "physics-nuclear-energy-fc10",
+      "front": "Function of control rods",
+      "back": "Absorb neutrons to control the reaction rate."
+    },
+    {
+      "id": "physics-nuclear-energy-fc11",
+      "front": "Energy per U-235 fission",
+      "back": "About 200 MeV."
+    },
+    {
+      "id": "physics-nuclear-energy-fc12",
+      "front": "Fusion powers",
+      "back": "The Sun and stars."
+    },
+    {
+      "id": "physics-nuclear-energy-fc13",
+      "front": "Main disadvantage of fission power",
+      "back": "Long-lived radioactive waste (and accident risk)."
+    }
+  ],
+  "questions": [
+    {
+      "text": "In a nuclear reactor, the control rods:",
+      "options": {
+        "A": "absorb neutrons",
+        "B": "slow down neutrons",
+        "C": "produce steam",
+        "D": "provide fuel"
+      },
+      "answer": "A",
+      "explanation": "Boron or cadmium rods absorb neutrons to control the chain reaction.",
+      "id": "physics-nuclear-energy-q1"
+    },
+    {
+      "text": "The Sun produces energy mainly by:",
+      "options": {
+        "A": "fission of uranium",
+        "B": "chemical burning",
+        "C": "fusion of hydrogen nuclei",
+        "D": "radioactive decay"
+      },
+      "answer": "C",
+      "explanation": "Hydrogen nuclei fuse into helium in the core.",
+      "id": "physics-nuclear-energy-q2"
+    },
+    {
+      "text": "The moderator in a reactor is used to:",
+      "options": {
+        "A": "absorb all neutrons",
+        "B": "slow down fast neutrons",
+        "C": "cool the reactor walls",
+        "D": "block gamma rays"
+      },
+      "answer": "B",
+      "explanation": "Slow neutrons are captured by U-235 more easily.",
+      "id": "physics-nuclear-energy-q3"
+    },
+    {
+      "text": "In fission, where does the released energy come from?",
+      "options": {
+        "A": "A small loss of mass (E = mc²)",
+        "B": "Burning of uranium",
+        "C": "Electrons leaving atoms",
+        "D": "Friction"
+      },
+      "answer": "A",
+      "explanation": "The products have slightly less mass than the reactants.",
+      "id": "physics-nuclear-energy-q4"
+    },
+    {
+      "text": "Which is an advantage of nuclear power?",
+      "options": {
+        "A": "It produces no waste",
+        "B": "It has no risk",
+        "C": "It releases no CO₂ while generating",
+        "D": "It is cheap to build"
+      },
+      "answer": "C",
+      "explanation": "But it produces radioactive waste and is costly.",
+      "id": "physics-nuclear-energy-q5"
+    },
+    {
+      "text": "In a nuclear reactor, control rods are made of:",
+      "options": {
+        "A": "graphite",
+        "B": "uranium",
+        "C": "boron or cadmium",
+        "D": "lead"
+      },
+      "answer": "C",
+      "explanation": "Absorb neutrons.",
+      "id": "physics-nuclear-energy-q6"
+    },
+    {
+      "text": "Fission is caused in U-235 by absorbing a:",
+      "options": {
+        "A": "slow neutron",
+        "B": "proton",
+        "C": "electron",
+        "D": "alpha particle"
+      },
+      "answer": "A",
+      "explanation": "Thermal neutron.",
+      "id": "physics-nuclear-energy-q7"
+    },
+    {
+      "text": "Fusion requires very high temperatures because:",
+      "options": {
+        "A": "neutrons are slow",
+        "B": "it is endothermic",
+        "C": "uranium melts",
+        "D": "nuclei must overcome electrostatic repulsion"
+      },
+      "answer": "D",
+      "explanation": "Coulomb barrier.",
+      "id": "physics-nuclear-energy-q8"
+    },
+    {
+      "text": "The moderator in a reactor:",
+      "options": {
+        "A": "absorbs all neutrons",
+        "B": "slows neutrons down",
+        "C": "speeds neutrons up",
+        "D": "cools the turbine"
+      },
+      "answer": "B",
+      "explanation": "Moderation.",
+      "id": "physics-nuclear-energy-q9"
+    },
+    {
+      "text": "Energy from the Sun is produced mainly by:",
+      "options": {
+        "A": "fission of uranium",
+        "B": "burning gases",
+        "C": "fusion of hydrogen into helium",
+        "D": "radioactive decay"
+      },
+      "answer": "C",
+      "explanation": "Fusion.",
+      "id": "physics-nuclear-energy-q10"
+    },
+    {
+      "text": "The minimum mass needed to sustain a chain reaction is the:",
+      "options": {
+        "A": "mass defect",
+        "B": "critical mass",
+        "C": "half-life mass",
+        "D": "binding mass"
+      },
+      "answer": "B",
+      "explanation": "Critical.",
+      "id": "physics-nuclear-energy-q11"
+    },
+    {
+      "id": "physics-nuclear-energy-q12",
+      "text": "In the fission reaction ²³⁵U + ¹n → Rb + ¹³⁹Cs + 2X + energy, what is X?",
+      "options": {
+        "A": "Electron",
+        "B": "Neutron",
+        "C": "Proton",
+        "D": "Alpha particle"
+      },
+      "answer": "B",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-nuclear-energy-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q33.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

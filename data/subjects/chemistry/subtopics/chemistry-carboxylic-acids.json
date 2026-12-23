@@ -1,0 +1,227 @@
+{
+  "id": "chemistry-carboxylic-acids",
+  "summary": "Carboxylic acids (–COOH): naming, acidity, preparation and reactions, and important examples.",
+  "keyPoints": [
+    "Carboxylic acids contain the carboxyl group –COOH; names end in -oic acid (methanoic, ethanoic).",
+    "They are weak acids: CH₃COOH ⇌ CH₃COO⁻ + H⁺.",
+    "They show typical acid reactions: with metals (H₂), bases (salt + water) and carbonates (CO₂).",
+    "They react with alcohols (acid catalyst) to form esters (esterification).",
+    "Examples: methanoic acid (ant stings), ethanoic acid (vinegar), citric acid (citrus fruits), fatty acids (fats)."
+  ],
+  "notes": [
+    {
+      "heading": "Properties",
+      "body": "Strong hydrogen bonding (dimers) gives high boiling points. Small acids are soluble in water. Acidity is increased by electron-withdrawing groups such as Cl (trichloroethanoic acid is much stronger than ethanoic acid)."
+    },
+    {
+      "heading": "Preparation",
+      "body": "Oxidation of primary alcohols or aldehydes with acidified KMnO₄ or K₂Cr₂O₇. Vinegar is made by bacterial oxidation of ethanol."
+    },
+    {
+      "heading": "Reactions",
+      "body": "• 2CH₃COOH + Mg → (CH₃COO)₂Mg + H₂.\n• CH₃COOH + NaOH → CH₃COONa + H₂O.\n• 2CH₃COOH + Na₂CO₃ → 2CH₃COONa + H₂O + CO₂ (fizzing distinguishes acids from alcohols and phenols).\n• Esterification: CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O (conc. H₂SO₄)."
+    },
+    {
+      "heading": "Naming, acidity and preparation",
+      "body": "**Carboxylic acids** contain the **carboxyl group –COOH**; general formula CₙH₂ₙ₊₁COOH; names end in **-oic acid**.\n- Methanoic acid HCOOH (**formic acid** — ant and nettle stings).\n- Ethanoic acid CH₃COOH (**acetic acid** — vinegar is ~4–5%).\n- Propanoic, butanoic (rancid butter smell); benzoic acid (food preservative).\n- Long-chain **fatty acids**: stearic (C₁₇H₃₅COOH), palmitic, oleic (unsaturated).\n- Others: citric (citrus fruits), lactic (sour milk, muscles), oxalic, tartaric, ascorbic (vitamin C).\n\n**Acidity**: weak acids, partially ionised: CH₃COOH ⇌ CH₃COO⁻ + H⁺ (Ka 1.8 × 10⁻⁵). The **carboxylate ion** is stabilised by resonance (charge spread over two O atoms) → more acidic than alcohols. Electron-withdrawing groups (Cl) increase acidity: ClCH₂COOH is stronger than CH₃COOH.\n\n**Boiling points**: very high for their mass — molecules form **hydrogen-bonded dimers**.\n\n**Preparation**: oxidation of 1° alcohols or aldehydes with acidified K₂Cr₂O₇/KMnO₄ (reflux); vinegar by bacterial (*Acetobacter*) oxidation of ethanol."
+    },
+    {
+      "heading": "Reactions of carboxylic acids",
+      "body": "Typical **acid reactions** (weaker/slower than mineral acids):\n- With **reactive metals** → salt + H₂: 2CH₃COOH + Mg → (CH₃COO)₂Mg + H₂.\n- With **bases** → salt + water: CH₃COOH + NaOH → CH₃COONa + H₂O (sodium ethanoate).\n- With **carbonates/hydrogencarbonates** → salt + water + **CO₂** (effervescence): CH₃COOH + NaHCO₃ → CH₃COONa + H₂O + CO₂. This **distinguishes acids from phenols and alcohols**.\n\n**Esterification** (condensation): acid + alcohol ⇌ ester + water, with conc. H₂SO₄ catalyst and heat:\nCH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O (ethyl ethanoate — fruity smell).\n\n**Reduction** (LiAlH₄) → primary alcohol.\n**Formation of acid derivatives**: acyl chlorides (with PCl₅ or SOCl₂), amides (with NH₃), anhydrides.\n\n**Uses**: vinegar (food, preservation), citric acid (flavouring, descaling), benzoic acid and sorbic acid (preservatives), fatty acids (soap), ethanoic acid (making cellulose acetate, aspirin, solvents), terephthalic acid (polyester)."
+    },
+    {
+      "heading": "Carboxylic acids around us and their acid strength",
+      "body": "**Carboxylic acids** contain the **–COOH** (carboxyl) group. General formula CₙH₂ₙ₊₁COOH (for saturated acids).\n\n**Common examples**:\n- **Methanoic acid** (HCOOH): in ant and nettle stings; descaling kettles.\n- **Ethanoic acid** (CH₃COOH): **vinegar** (about 4–6%); pure 'glacial' ethanoic acid freezes at 17°C.\n- **Propanoic acid**: preservative in bread (prevents mould).\n- **Butanoic acid**: smell of rancid butter and sweat.\n- **Benzoic acid**: food preservative.\n- **Citric acid**: citrus fruits, soft drinks; **lactic acid**: sour milk (*ergo*), muscle cramps after exercise; **tartaric acid**: grapes, baking powder; **ascorbic acid**: vitamin C; **oxalic (ethanedioic) acid**: spinach, rhubarb.\n- **Fatty acids** (stearic C₁₇H₃₅COOH, palmitic, oleic) make up fats and oils.\n- **Amino acids** contain both –COOH and –NH₂ and build proteins.\n\n**Acid strength**: carboxylic acids are **weak acids** — partly ionised: CH₃COOH ⇌ CH₃COO⁻ + H⁺ (Ka ≈ 1.8 × 10⁻⁵).\n- They are stronger than alcohols and water because the negative charge in the **carboxylate ion** is **delocalised** over both oxygen atoms, stabilising it.\n- **Electron-withdrawing groups** (Cl) near the COOH make the acid **stronger**: chloroethanoic acid > ethanoic acid; trichloroethanoic acid is much stronger still.\n- Longer alkyl chains make the acid slightly **weaker**: methanoic > ethanoic > propanoic.\n\n**Physical properties**: high boiling points (ethanoic acid 118°C) because molecules form **hydrogen-bonded dimers**; small acids mix with water; sharp, sour smells."
+    },
+    {
+      "heading": "Typical acid reactions and derivatives",
+      "body": "**Reactions as acids** (like mineral acids, but slower):\n- **With reactive metals**: 2CH₃COOH + Mg → (CH₃COO)₂Mg + H₂ (magnesium ethanoate; steady fizzing).\n- **With bases**: CH₃COOH + NaOH → CH₃COONa + H₂O (sodium ethanoate).\n- **With carbonates and hydrogencarbonates**: 2CH₃COOH + Na₂CO₃ → 2CH₃COONa + H₂O + CO₂ — **effervescence**. This distinguishes carboxylic acids from phenols and alcohols (which don't release CO₂ from NaHCO₃). Vinegar + baking soda is the classic fizzing reaction.\n\n**Esterification**: acid + alcohol ⇌ ester + water (concentrated H₂SO₄ catalyst, heat under reflux): CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O (**ethyl ethanoate** — fruity smell; used as a solvent in nail-varnish remover and glues).\n\n**Reduction**: LiAlH₄ reduces carboxylic acids to primary alcohols.\n\n**Acid derivatives** (the –OH of the COOH is replaced):\n- **Acyl chlorides** (CH₃COCl): very reactive — react vigorously with water, alcohols and amines (used to make esters and amides quickly).\n- **Acid anhydrides** ((CH₃CO)₂O): used to make **aspirin** from salicylic acid.\n- **Esters** (–COOR): flavours, fragrances, fats.\n- **Amides** (–CONH₂): the **peptide bond** (–CO–NH–) links amino acids in proteins; nylon is a polyamide.\n\n**Preparation**:\n- Oxidation of primary alcohols or aldehydes with excess acidified K₂Cr₂O₇ (or KMnO₄) under **reflux**.\n- Natural fermentation: *Acetobacter* bacteria oxidise ethanol in wine or *tella* to vinegar when exposed to air — why opened drinks turn sour.\n- Hydrolysis of nitriles or esters.\n\n**Industrial uses of ethanoic acid**: making vinyl ethanoate (for paints and adhesives), cellulose ethanoate (photographic film, fibres), esters, and as a food acidity regulator (E260)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-carboxylic-acids-fc1",
+      "front": "Carboxyl group",
+      "back": "–COOH."
+    },
+    {
+      "id": "chemistry-carboxylic-acids-fc2",
+      "front": "Vinegar contains",
+      "back": "Ethanoic (acetic) acid."
+    },
+    {
+      "id": "chemistry-carboxylic-acids-fc3",
+      "front": "Acid in ant stings",
+      "back": "Methanoic (formic) acid."
+    },
+    {
+      "id": "chemistry-carboxylic-acids-fc4",
+      "front": "Are carboxylic acids strong or weak?",
+      "back": "Weak; they partially ionize."
+    },
+    {
+      "id": "chemistry-carboxylic-acids-fc5",
+      "front": "Carboxylic acid + carbonate →",
+      "back": "Salt + water + CO₂."
+    },
+    {
+      "id": "chemistry-carboxylic-acids-fc6",
+      "front": "Esterification",
+      "back": "Acid + alcohol ⇌ ester + water (conc. H₂SO₄ catalyst)."
+    },
+    {
+      "id": "chemistry-carboxylic-acids-fc7",
+      "front": "Effect of Cl atoms on acidity",
+      "back": "They increase acidity (electron-withdrawing)."
+    },
+    {
+      "id": "chemistry-carboxylic-acids-fc8",
+      "front": "Acid in vinegar",
+      "back": "Ethanoic (acetic) acid."
+    },
+    {
+      "id": "chemistry-carboxylic-acids-fc9",
+      "front": "Test distinguishing carboxylic acids",
+      "back": "Effervescence (CO₂) with NaHCO₃."
+    },
+    {
+      "id": "chemistry-carboxylic-acids-fc10",
+      "front": "Esterification products",
+      "back": "Ester + water."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which gas is released when ethanoic acid reacts with sodium carbonate?",
+      "options": {
+        "A": "Hydrogen",
+        "B": "Oxygen",
+        "C": "Methane",
+        "D": "Carbon dioxide"
+      },
+      "answer": "D",
+      "explanation": "Acid + carbonate gives CO₂.",
+      "id": "chemistry-carboxylic-acids-q1"
+    },
+    {
+      "text": "The IUPAC name of CH₃CH₂COOH is:",
+      "options": {
+        "A": "ethanoic acid",
+        "B": "propanal",
+        "C": "butanoic acid",
+        "D": "propanoic acid"
+      },
+      "answer": "D",
+      "explanation": "Three carbons including the COOH carbon.",
+      "id": "chemistry-carboxylic-acids-q2"
+    },
+    {
+      "text": "Which is the strongest acid?",
+      "options": {
+        "A": "CH₃COOH",
+        "B": "Cl₃CCOOH",
+        "C": "ClCH₂COOH",
+        "D": "CH₃CH₂COOH"
+      },
+      "answer": "B",
+      "explanation": "Three Cl atoms withdraw the most electron density.",
+      "id": "chemistry-carboxylic-acids-q3"
+    },
+    {
+      "text": "Ethanoic acid + ethanol (acid catalyst) gives:",
+      "options": {
+        "A": "ethanal",
+        "B": "diethyl ether",
+        "C": "ethyl ethanoate",
+        "D": "ethene"
+      },
+      "answer": "C",
+      "explanation": "Esterification.",
+      "id": "chemistry-carboxylic-acids-q4"
+    },
+    {
+      "text": "Which reaction distinguishes ethanoic acid from ethanol?",
+      "options": {
+        "A": "Fizzing with sodium carbonate",
+        "B": "Burning in air",
+        "C": "Dissolving in water",
+        "D": "Smelling"
+      },
+      "answer": "A",
+      "explanation": "Only the acid releases CO₂ with carbonate.",
+      "id": "chemistry-carboxylic-acids-q5"
+    },
+    {
+      "text": "Ethanoic acid + sodium carbonate produces a gas that:",
+      "options": {
+        "A": "pops with a lit splint",
+        "B": "relights a glowing splint",
+        "C": "bleaches litmus",
+        "D": "turns limewater milky"
+      },
+      "answer": "D",
+      "explanation": "CO₂.",
+      "id": "chemistry-carboxylic-acids-q6"
+    },
+    {
+      "text": "Carboxylic acids have high boiling points because they form:",
+      "options": {
+        "A": "ionic lattices",
+        "B": "hydrogen-bonded dimers",
+        "C": "metallic bonds",
+        "D": "covalent networks"
+      },
+      "answer": "B",
+      "explanation": "Dimers.",
+      "id": "chemistry-carboxylic-acids-q7"
+    },
+    {
+      "text": "CH₃COOH + C₂H₅OH → ? (H₂SO₄)",
+      "options": {
+        "A": "Ethanal + water",
+        "B": "Ethene + acid",
+        "C": "Ethyl ethanoate + water",
+        "D": "Sodium ethanoate"
+      },
+      "answer": "C",
+      "explanation": "Esterification.",
+      "id": "chemistry-carboxylic-acids-q8"
+    },
+    {
+      "text": "Lactic acid is found in:",
+      "options": {
+        "A": "sour milk",
+        "B": "vinegar",
+        "C": "citrus fruits",
+        "D": "ant stings"
+      },
+      "answer": "A",
+      "explanation": "Lactic.",
+      "id": "chemistry-carboxylic-acids-q9"
+    },
+    {
+      "id": "chemistry-carboxylic-acids-q10",
+      "text": "Which of the following is NOT a physical property of saturated monocarboxylic acids?",
+      "options": {
+        "A": "High boiling point",
+        "B": "Weakest intermolecular force",
+        "C": "Soluble in water (lower members)",
+        "D": "Oily or waxy nature (higher members)"
+      },
+      "answer": "B",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-carboxylic-acids-q11",
+      "text": "Given the following set of compounds, alcohol and carboxylic acids. Select which one is correctly arranged in increasing order of their boiling points.  CH3CH2CH2 CH2OH, CH3CH(CH3)CH3 , CH3(CH2)5COOH, CH3C(CH3)2COOH",
+      "options": {
+        "A": "CH3C(CH3)2COOH < CH3CH2CH2 CH2OH < CH3(CH2)5COOH < CH3CH(CH3)CH3",
+        "B": "CH3(CH2)5COOH < CH3CH(CH3)CH3 < CH3C(CH3)2COOH < CH3CH2CH2CH2OH",
+        "C": "CH3CH(CH3)CH3 < CH3CH2CH2CH2OH < CH3(CH2)5COOH CH3C(CH3)2COOH",
+        "D": "CH3CH(CH3)CH3 < CH3CH2CH2CH2OH < CH3C(CH3)2COOH < CH3(CH2)5COOH"
+      },
+      "answer": "D",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

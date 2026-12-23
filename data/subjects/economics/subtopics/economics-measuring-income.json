@@ -1,0 +1,320 @@
+{
+  "id": "economics-measuring-income",
+  "summary": "The three approaches to measuring national income — output (value added), income and expenditure — and the problems of measurement.",
+  "keyPoints": [
+    "Output (product/value added) approach: sum the value added at each stage of production across sectors.",
+    "Income approach: sum factor incomes — wages, rent, interest and profits.",
+    "Expenditure approach: sum spending on final goods: C + I + G + (X − M).",
+    "In theory all three give the same result: output = income = expenditure.",
+    "Problems: non-market and subsistence production, the informal sector, double counting, poor data, inflation, and changes in quality."
+  ],
+  "notes": [
+    {
+      "heading": "Value added",
+      "body": "Value added = value of output − cost of intermediate inputs.\nExample: a farmer sells wheat for 100 to a miller; the miller sells flour for 160 to a baker; the baker sells bread for 250. Value added = 100 + 60 + 90 = 250 = final good value."
+    },
+    {
+      "heading": "Problems in developing countries",
+      "body": "Large subsistence agriculture and informal sector, illiteracy and poor record keeping, and limited statistical capacity make GDP harder to measure in countries like Ethiopia."
+    },
+    {
+      "heading": "Output (value added) approach in practice",
+      "body": "GDP = sum of **value added** by all sectors:\n- **Agriculture** (crops, livestock, forestry, fishing)\n- **Industry** (mining, manufacturing, construction, electricity and water)\n- **Services** (trade, transport, finance, education, health, public administration)\n\nValue added = output − intermediate consumption. Example: a textile factory sells cloth for 800 000 birr and buys cotton and dye for 500 000 birr → value added = 300 000 birr."
+    },
+    {
+      "heading": "Income approach in practice",
+      "body": "National income = **compensation of employees** (wages, salaries) + **rent** + **interest** + **profits** (including mixed income of self-employed farmers and traders).\n\nTo reach GDP at market prices from factor incomes: add **depreciation** and **indirect taxes minus subsidies**, and adjust for net factor income from abroad."
+    },
+    {
+      "heading": "Expenditure approach and problems",
+      "body": "GDP = C + I + G + (X − M), where:\n- **C**: household consumption\n- **I**: gross fixed capital formation + change in inventories\n- **G**: government purchases (not transfers)\n- **X − M**: net exports\n\n**Problems of measurement**:\n- double counting\n- subsistence output and informal sector\n- valuing government services and inventories\n- illegal and hidden activities\n- poor records and **price changes**\n\n**Uses of national income data**: measure growth and living standards, compare countries, plan policy, attract investment."
+    },
+    {
+      "heading": "Three approaches with a worked example",
+      "body": "National income can be measured in **three ways**, which in theory give the **same result**, because every birr spent on output becomes income for someone: **Output = Income = Expenditure**.\n\n**1. Output (product / value-added) approach**: add the **value added** by each sector (agriculture, industry, services). Value added = value of output – value of **intermediate goods** (inputs bought from other firms). This avoids **double counting**.\n- **Example — bread**: a farmer grows wheat sold for 100 birr (value added 100, assuming no inputs); the miller sells flour for 160 (value added 60); the baker sells bread for 250 (value added 90); the shop sells it for 300 (value added 50). Total value added = 100 + 60 + 90 + 50 = **300 birr** = the value of the **final** good. Adding all sales (100 + 160 + 250 + 300 = 810) would be double counting.\n\n**2. Income approach**: add all **factor incomes** earned in production:\n- **Wages and salaries** (compensation of employees) + **rent** + **interest** + **profits** (including the income of self-employed people, called mixed income).\n- This gives national income at **factor cost**; adding indirect taxes minus subsidies gives the market-price value, and adding depreciation gives the gross figure.\n- **Transfer payments** (pensions, scholarships, safety-net payments, gifts) are **excluded** because they are not payments for current production.\n\n**3. Expenditure approach**: add all spending on **final** goods and services:\n\n**GDP = C + I + G + (X – M)**\n\n- **C** — private consumption expenditure by households.\n- **I** — gross investment (fixed capital formation: machinery, buildings, infrastructure + changes in inventories).\n- **G** — government consumption expenditure (wages of civil servants, goods purchased; transfer payments excluded).\n- **X – M** — net exports.\n- **Example**: C = 3 500, I = 1 300, G = 600, X = 400, M = 900 (billion birr) → GDP = 3 500 + 1 300 + 600 + (400 – 900) = **4 900 billion birr**.\n- Ethiopia typically has a large **negative net export** figure, as imports greatly exceed exports.\n\n**What is excluded**: second-hand goods sales (only the dealer's margin counts), purely financial transactions (buying shares, bank deposits), transfer payments, illegal activities (in principle), and intermediate goods."
+    },
+    {
+      "heading": "Problems of measuring national income in Ethiopia",
+      "body": "**General difficulties**:\n- **Double counting** — must count only final goods or value added.\n- **Valuation of government services** (education, defence) that are not sold in markets — measured at cost (wages paid).\n- **Changes in prices** — nominal values must be converted to real values.\n- **Depreciation** is difficult to estimate.\n- **Non-market activities**: household work (cooking, childcare, fetching water and firewood — mostly done by women) is not counted, though it has economic value.\n- **Informal and illegal activities** (the 'shadow economy') are hard to record.\n\n**Special problems in developing countries like Ethiopia**:\n- **Large subsistence sector**: many farm households consume much of what they produce instead of selling it in markets. Statisticians must **impute** (estimate) a value for this output using market prices — a source of error.\n- **Large informal sector**: street vendors, small traders, daily labourers and small workshops often keep no records and do not register.\n- **Illiteracy and poor record-keeping** among many producers.\n- **Inadequate statistical data** and limited resources for surveys; difficulties reaching remote areas.\n- **Barter** and payment in kind still occur in some rural areas.\n- **Lack of occupational specialisation**: one person may farm, trade and work as a labourer in the same year, making classification difficult.\n- **Rebasing**: national accounts must periodically update their base year to reflect the structure of the economy (Ethiopia's national accounts have been rebased, e.g. using 2010/11 and later base years); rebasing can change estimates of GDP substantially.\n\n**Who measures it**: in Ethiopia, the **Ministry of Planning and Development** (national accounts) and the **Ethiopian Statistics Service** (surveys, CPI), with the **National Bank**; international organisations (World Bank, IMF) also publish estimates.\n\n**Uses of national income statistics**:\n- Measuring **economic growth** and comparing living standards over time and across countries.\n- Showing the **structure of the economy** — the shares of agriculture, industry and services (in Ethiopia, agriculture's share has declined while services and industry have grown).\n- **Economic planning** and policy-making (setting targets in development plans).\n- Calculating tax capacity and allocating budgets (e.g. to regions).\n- Attracting **investment** and informing businesses."
+    }
+  ],
+  "examples": [
+    {
+      "question": "Compensation of employees 2400, rent 300, interest 200, profit 900, depreciation 250, indirect taxes 400, subsidies 50, NFIA = 0. Find national income and GDP at market prices.",
+      "solution": "National income = 2400 + 300 + 200 + 900 = 3800.\nNNP at market prices = 3800 + 400 − 50 = 4150.\nGDP at market prices = 4150 + 250 = 4400 (NFIA = 0)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "economics-measuring-income-fc1",
+      "front": "Three approaches to measuring national income",
+      "back": "Output, income, expenditure."
+    },
+    {
+      "id": "economics-measuring-income-fc2",
+      "front": "Value added",
+      "back": "Output value minus intermediate input cost."
+    },
+    {
+      "id": "economics-measuring-income-fc3",
+      "front": "Income approach sums",
+      "back": "Wages, rent, interest, profits."
+    },
+    {
+      "id": "economics-measuring-income-fc4",
+      "front": "Identity of national accounts",
+      "back": "Output = income = expenditure."
+    },
+    {
+      "id": "economics-measuring-income-fc5",
+      "front": "Problem of measurement in Ethiopia",
+      "back": "Subsistence production and the informal sector."
+    },
+    {
+      "id": "economics-measuring-income-fc6",
+      "front": "Value added formula",
+      "back": "Output − intermediate consumption."
+    },
+    {
+      "id": "economics-measuring-income-fc7",
+      "front": "Three sectors in output approach",
+      "back": "Agriculture, industry, services."
+    },
+    {
+      "id": "economics-measuring-income-fc8",
+      "front": "Mixed income",
+      "back": "Income of self-employed people (both wage and profit)."
+    },
+    {
+      "id": "economics-measuring-income-fc9",
+      "front": "Gross fixed capital formation",
+      "back": "Investment in buildings, machines, infrastructure."
+    },
+    {
+      "id": "economics-measuring-income-fc10",
+      "front": "A use of national income data",
+      "back": "Measuring growth and planning policy."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Wheat sold for 100, flour for 160, bread for 250. Total value added is:",
+      "options": {
+        "A": "510",
+        "B": "160",
+        "C": "100",
+        "D": "250"
+      },
+      "answer": "D",
+      "explanation": "Equals final value.",
+      "id": "economics-measuring-income-q1"
+    },
+    {
+      "text": "Adding wages, rent, interest and profit is the ___ approach.",
+      "options": {
+        "A": "output",
+        "B": "expenditure",
+        "C": "income",
+        "D": "value added"
+      },
+      "answer": "C",
+      "explanation": "Income approach.",
+      "id": "economics-measuring-income-q2"
+    },
+    {
+      "text": "A problem in measuring national income in developing countries is:",
+      "options": {
+        "A": "subsistence production not sold in markets",
+        "B": "too much data",
+        "C": "no inflation",
+        "D": "no government"
+      },
+      "answer": "A",
+      "explanation": "Non-market output.",
+      "id": "economics-measuring-income-q3"
+    },
+    {
+      "text": "The value added approach is also called the ___ approach.",
+      "options": {
+        "A": "income",
+        "B": "expenditure",
+        "C": "consumption",
+        "D": "output (product)"
+      },
+      "answer": "D",
+      "explanation": "Product approach.",
+      "id": "economics-measuring-income-q4"
+    },
+    {
+      "text": "In theory, the three approaches give:",
+      "options": {
+        "A": "different results",
+        "B": "the same result",
+        "C": "only GNP",
+        "D": "only real GDP"
+      },
+      "answer": "B",
+      "explanation": "Identity.",
+      "id": "economics-measuring-income-q5"
+    },
+    {
+      "text": "A firm sells output worth 500 and buys inputs worth 320. Value added is:",
+      "options": {
+        "A": "820",
+        "B": "180",
+        "C": "500",
+        "D": "320"
+      },
+      "answer": "B",
+      "explanation": "500 − 320.",
+      "id": "economics-measuring-income-q6"
+    },
+    {
+      "text": "Wages 600, rent 50, interest 70, profit 280. National income is:",
+      "options": {
+        "A": "900",
+        "B": "1050",
+        "C": "880",
+        "D": "1000"
+      },
+      "answer": "D",
+      "explanation": "Sum.",
+      "id": "economics-measuring-income-q7"
+    },
+    {
+      "text": "In the expenditure approach, G includes:",
+      "options": {
+        "A": "pensions",
+        "B": "scholarships",
+        "C": "unemployment benefits",
+        "D": "government purchases of goods and services"
+      },
+      "answer": "D",
+      "explanation": "Not transfers.",
+      "id": "economics-measuring-income-q8"
+    },
+    {
+      "text": "Change in inventories is part of:",
+      "options": {
+        "A": "investment",
+        "B": "consumption",
+        "C": "government spending",
+        "D": "net exports"
+      },
+      "answer": "A",
+      "explanation": "I.",
+      "id": "economics-measuring-income-q9"
+    },
+    {
+      "text": "Which is a use of national income statistics?",
+      "options": {
+        "A": "Predicting rainfall",
+        "B": "Setting football rules",
+        "C": "Comparing living standards",
+        "D": "Measuring land area"
+      },
+      "answer": "C",
+      "explanation": "Welfare comparisons.",
+      "id": "economics-measuring-income-q10"
+    },
+    {
+      "id": "economics-measuring-income-q11",
+      "text": "Under the expenditure approach, GDP equals",
+      "options": {
+        "A": "C + I + G + (X − M)",
+        "B": "C + S + T",
+        "C": "C + I − G",
+        "D": "W + R + I + P − X"
+      },
+      "answer": "A",
+      "explanation": "GDP is the sum of consumption, investment, government purchases and net exports."
+    },
+    {
+      "id": "economics-measuring-income-q12",
+      "text": "Which of the following is NOT included in GDP?",
+      "options": {
+        "A": "A newly built house",
+        "B": "A pension (transfer) payment",
+        "C": "Government spending on roads",
+        "D": "Exports of coffee"
+      },
+      "answer": "B",
+      "explanation": "Transfer payments are not payments for new production."
+    },
+    {
+      "id": "economics-measuring-income-q13",
+      "text": "When calculating GDP using the product approach, why are only final goods and services considered?",
+      "options": {
+        "A": "To avoid inflationary effects",
+        "B": "To measure government spending accurately",
+        "C": "To prevent double counting",
+        "D": "To focus on consumer behaviour"
+      },
+      "answer": "C",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-measuring-income-q14",
+      "text": "Which approach would you recommend to measure GDP if you want to focus on consumer spending?",
+      "options": {
+        "A": "Product approach",
+        "B": "Net exports approach",
+        "C": "Income approach",
+        "D": "Expenditure approach"
+      },
+      "answer": "D",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-measuring-income-q15",
+      "text": "Which one of the following is constitutes GDP in income approach?",
+      "options": {
+        "A": "Consumption, investment, government spending and net export",
+        "B": "Wage and salary, depreciation, rental income, profit and indirect business tax.",
+        "C": "Export, investment, rental income, and compensation of employee.",
+        "D": "Compensation of employee, Investment, interest, and net factor income."
+      },
+      "answer": "B",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-measuring-income-q16",
+      "text": "Which of the following is NOT an economic activity and hence not included while estimating national income?",
+      "options": {
+        "A": "medical services rendered by a dispensary",
+        "B": "a housewife doing household work",
+        "C": "a lawyer doing his practice",
+        "D": "a maid working full time with a family"
+      },
+      "answer": "B",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-measuring-income-q17",
+      "text": "Expenditure method focuses on measurement of National income at:",
+      "options": {
+        "A": "Phases of production of goods and services",
+        "B": "phase of income distribution",
+        "C": "phase of income disposition",
+        "D": "phases of distribution of goods and services"
+      },
+      "answer": "C",
+      "explanation": "The official answer key gives D, which looks like a mistake; PassMatric worked out this answer. National income can be measured at three phases: the production phase (product/value-added method), the distribution phase (income method) and the disposition phase, when income is spent (expenditure method).",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "economics-measuring-income-q18",
+      "text": "If a farmer sells Wheat to miller for birr.1000 and miller sells flour to baker for birr.1200 and baker sells bread to consumer for birr.1500, then total value added by Miller and baker is:",
+      "options": {
+        "A": "500",
+        "B": "1000",
+        "C": "1200",
+        "D": "1500"
+      },
+      "answer": "A",
+      "explanation": "Value added by the miller = 1200 − 1000 = 200 birr; by the baker = 1500 − 1200 = 300 birr. Together = 500 birr.",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

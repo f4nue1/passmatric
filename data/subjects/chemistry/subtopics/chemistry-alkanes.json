@@ -1,0 +1,237 @@
+{
+  "id": "chemistry-alkanes",
+  "summary": "Introduction to organic chemistry: carbon's bonding, functional groups, homologous series, IUPAC naming and isomerism, and the alkanes.",
+  "keyPoints": [
+    "Carbon forms four covalent bonds and can form long chains, branches and rings (catenation).",
+    "A homologous series has the same general formula and functional group; members differ by CH₂.",
+    "Alkanes are saturated hydrocarbons, CₙH₂ₙ₊₂: methane, ethane, propane, butane…",
+    "IUPAC naming: find the longest chain, number from the end nearest a branch, name and locate substituents (2-methylbutane).",
+    "Alkanes are fairly unreactive; they burn (combustion) and react with halogens in UV light (substitution)."
+  ],
+  "notes": [
+    {
+      "heading": "Organic basics",
+      "body": "Prefixes for chain length: meth (1), eth (2), prop (3), but (4), pent (5), hex (6), hept (7), oct (8), non (9), dec (10).\nStructural isomers have the same molecular formula but different structures: C₄H₁₀ is butane or 2-methylpropane. Isomers appear from butane onwards."
+    },
+    {
+      "heading": "Properties of alkanes",
+      "body": "Boiling point rises with chain length (stronger London forces). Branched isomers boil lower than straight chains. Alkanes are non-polar and insoluble in water.\nMethane: natural gas, biogas. Propane and butane: LPG cooking gas."
+    },
+    {
+      "heading": "Reactions",
+      "body": "Complete combustion: CH₄ + 2O₂ → CO₂ + 2H₂O. Incomplete combustion (limited air) gives poisonous CO and soot.\nSubstitution (free radical, UV light): CH₄ + Cl₂ → CH₃Cl + HCl, and further to CH₂Cl₂, CHCl₃, CCl₄.\nCycloalkanes (CₙH₂ₙ): cyclohexane."
+    },
+    {
+      "heading": "IUPAC naming and isomerism",
+      "body": "**Alkanes**: saturated hydrocarbons, general formula **CₙH₂ₙ₊₂**; only C–C single bonds.\nPrefixes: meth (1), eth (2), prop (3), but (4), pent (5), hex (6), hept (7), oct (8), non (9), dec (10).\n\n**IUPAC naming steps**:\n1. Find the **longest continuous carbon chain** → parent name.\n2. Number from the end **nearest a branch**.\n3. Name substituents (methyl –CH₃, ethyl –C₂H₅; chloro, bromo) with their position numbers.\n4. Use di-, tri- for repeated groups; list substituents **alphabetically**.\n\nExamples:\n- CH₃CH(CH₃)CH₃ → **2-methylpropane**\n- CH₃C(CH₃)₂CH₃ → **2,2-dimethylpropane**\n- CH₃CH(CH₃)CH(C₂H₅)CH₂CH₃ → 3-ethyl-2-methylpentane\n\n**Structural (chain) isomers**: same molecular formula, different structures. C₄H₁₀ has 2 (butane, 2-methylpropane); **C₅H₁₂ has 3** (pentane, 2-methylbutane, 2,2-dimethylpropane). More branching → **lower boiling point** (less surface contact, weaker London forces).\n\n**Cycloalkanes**: rings, CₙH₂ₙ (cyclohexane C₆H₁₂)."
+    },
+    {
+      "heading": "Reactions and sources of alkanes",
+      "body": "Alkanes are fairly **unreactive** (strong, non-polar C–C and C–H bonds) — sometimes called paraffins ('little affinity').\n\n**1. Combustion**:\n- Complete (plenty of O₂): CH₄ + 2O₂ → CO₂ + 2H₂O (+ heat). Blue flame.\n- Incomplete (limited O₂): produces **CO** (toxic) and/or **C (soot)**: 2CH₄ + 3O₂ → 2CO + 4H₂O. Yellow, smoky flame.\n\n**2. Substitution with halogens** (in **UV light**) — free-radical mechanism:\n- CH₄ + Cl₂ → CH₃Cl + HCl (then CH₂Cl₂, CHCl₃, CCl₄ with more chlorine).\n- Steps: **initiation** (Cl₂ → 2Cl•), **propagation**, **termination**.\n\n**3. Cracking** (thermal or catalytic): long-chain alkanes → shorter alkanes + alkenes.\n\n**Physical properties**: non-polar, insoluble in water, less dense than water; boiling point increases with chain length (C₁–C₄ gases, C₅–C₁₇ liquids, C₁₈+ waxy solids).\n\n**Sources/uses**: natural gas (methane — fuel, biogas), LPG (propane/butane for cooking), petrol, kerosene (*nech gas* for lamps and stoves), diesel, paraffin wax (candles), bitumen (roads)."
+    },
+    {
+      "heading": "Homologous series and functional groups overview",
+      "body": "**Organic chemistry** is the chemistry of carbon compounds (except simple ones like CO, CO₂ and carbonates). Carbon forms so many compounds because it makes **four strong covalent bonds**, bonds to itself in **chains and rings** (catenation), and forms single, double and triple bonds.\n\n**Homologous series**: a family of compounds with:\n- the same **general formula** (alkanes CₙH₂ₙ₊₂);\n- the same **functional group** and similar **chemical properties**;\n- successive members differing by **–CH₂–**;\n- a gradual change in **physical properties** (boiling point rises with chain length).\n\n**Main functional groups**:\n- Alkanes: C–C single bonds only (–ane).\n- Alkenes: C=C (–ene); alkynes: C≡C (–yne).\n- Haloalkanes: –X (chloro-, bromo-).\n- Alcohols: –OH (–ol).\n- Aldehydes: –CHO (–al); ketones: C=O within the chain (–one).\n- Carboxylic acids: –COOH (–oic acid).\n- Esters: –COO– (–yl –oate).\n- Amines: –NH₂ (–amine); amides: –CONH₂.\n\n**Naming prefixes (number of carbons)**: meth (1), eth (2), prop (3), but (4), pent (5), hex (6), hept (7), oct (8), non (9), dec (10).\n\n**Formulas for butane**: molecular C₄H₁₀; structural CH₃CH₂CH₂CH₃; displayed (all bonds drawn); skeletal (zig-zag line). **Isomers**: butane and 2-methylpropane (CH₃CH(CH₃)CH₃) — same molecular formula, different structures; the branched isomer has a **lower boiling point** (−12°C vs −1°C) because branched molecules have less surface contact, weaker dispersion forces."
+    },
+    {
+      "heading": "Alkane properties, halogenation mechanism and combustion",
+      "body": "**Physical trends** (methane → decane): gases (C1–C4), liquids (C5–C16), waxy solids (C17+); boiling point increases with chain length (stronger London forces); insoluble in water; less dense than water (floats); non-polar.\n\n**Chemical properties**: alkanes are **saturated** and fairly unreactive (strong C–C and C–H bonds, non-polar). Their two main reactions are:\n\n**1. Combustion** (fuels):\n- Complete (plenty of O₂): CH₄ + 2O₂ → CO₂ + 2H₂O; C₈H₁₈ + 12½O₂ → 8CO₂ + 9H₂O. Blue flame, lots of energy.\n- Incomplete (limited O₂): produces **CO** (toxic) and **soot (C)** — yellow, smoky flames; blackens pots; harmful indoor smoke.\n- Butane/propane (LPG) cylinders are used for cooking in towns; methane is the main component of **biogas** from cattle dung digesters in rural Ethiopia.\n\n**2. Substitution with halogens** (free-radical substitution, needs **UV light**):\n- CH₄ + Cl₂ → CH₃Cl + HCl (in sunlight/UV).\n- Further substitution gives CH₂Cl₂, CHCl₃ (chloroform), CCl₄.\n- **Mechanism**:\n  1. **Initiation**: UV light splits Cl₂ into two Cl• **radicals**.\n  2. **Propagation**: Cl• + CH₄ → HCl + CH₃•; CH₃• + Cl₂ → CH₃Cl + Cl• (the radical is regenerated — a chain reaction).\n  3. **Termination**: two radicals combine (Cl• + Cl• → Cl₂; CH₃• + Cl• → CH₃Cl; CH₃• + CH₃• → C₂H₆).\n- Bromine water/solution is **not decolourised** by alkanes in the dark — distinguishing them from alkenes.\n\n**Cracking** (see petroleum) breaks long alkanes into shorter alkanes and alkenes.\n\n**Environmental note**: methane is a potent greenhouse gas released by livestock, landfills and gas leaks; CFCs (chlorofluoroalkanes) once used in fridges and aerosols destroy the ozone layer."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-alkanes-fc1",
+      "front": "General formula of alkanes",
+      "back": "CₙH₂ₙ₊₂."
+    },
+    {
+      "id": "chemistry-alkanes-fc2",
+      "front": "Saturated hydrocarbon",
+      "back": "Contains only C–C single bonds."
+    },
+    {
+      "id": "chemistry-alkanes-fc3",
+      "front": "Homologous series",
+      "back": "Same general formula and functional group, successive members differ by CH₂."
+    },
+    {
+      "id": "chemistry-alkanes-fc4",
+      "front": "Structural isomers",
+      "back": "Same molecular formula, different structural formulas."
+    },
+    {
+      "id": "chemistry-alkanes-fc5",
+      "front": "Alkane with 5 carbons",
+      "back": "Pentane, C₅H₁₂."
+    },
+    {
+      "id": "chemistry-alkanes-fc6",
+      "front": "Reaction of methane with chlorine in UV light",
+      "back": "Substitution: CH₄ + Cl₂ → CH₃Cl + HCl."
+    },
+    {
+      "id": "chemistry-alkanes-fc7",
+      "front": "Product of incomplete combustion",
+      "back": "Carbon monoxide (and soot)."
+    },
+    {
+      "id": "chemistry-alkanes-fc8",
+      "front": "Main component of natural gas and biogas",
+      "back": "Methane."
+    },
+    {
+      "id": "chemistry-alkanes-fc9",
+      "front": "Number of isomers of C₅H₁₂",
+      "back": "3."
+    },
+    {
+      "id": "chemistry-alkanes-fc10",
+      "front": "Alkane + Cl₂ in UV light",
+      "back": "Substitution reaction."
+    },
+    {
+      "id": "chemistry-alkanes-fc11",
+      "front": "Products of incomplete combustion",
+      "back": "Carbon monoxide and/or soot."
+    },
+    {
+      "id": "chemistry-alkanes-fc12",
+      "front": "Effect of branching on boiling point",
+      "back": "Lowers it."
+    }
+  ],
+  "questions": [
+    {
+      "text": "What is the molecular formula of hexane?",
+      "options": {
+        "A": "C₆H₁₂",
+        "B": "C₆H₁₀",
+        "C": "C₆H₆",
+        "D": "C₆H₁₄"
+      },
+      "answer": "D",
+      "explanation": "CₙH₂ₙ₊₂ with n = 6.",
+      "id": "chemistry-alkanes-q1"
+    },
+    {
+      "text": "How many structural isomers does C₄H₁₀ have?",
+      "options": {
+        "A": "2",
+        "B": "1",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "A",
+      "explanation": "Butane and 2-methylpropane.",
+      "id": "chemistry-alkanes-q2"
+    },
+    {
+      "text": "The IUPAC name of CH₃–CH(CH₃)–CH₂–CH₃ is:",
+      "options": {
+        "A": "pentane",
+        "B": "3-methylbutane",
+        "C": "2-methylbutane",
+        "D": "isopentene"
+      },
+      "answer": "C",
+      "explanation": "Longest chain 4 carbons; methyl on carbon 2.",
+      "id": "chemistry-alkanes-q3"
+    },
+    {
+      "text": "Alkanes react with chlorine in sunlight by:",
+      "options": {
+        "A": "addition",
+        "B": "substitution",
+        "C": "polymerisation",
+        "D": "neutralisation"
+      },
+      "answer": "B",
+      "explanation": "H atoms are replaced by Cl.",
+      "id": "chemistry-alkanes-q4"
+    },
+    {
+      "text": "Which has the highest boiling point?",
+      "options": {
+        "A": "Methane",
+        "B": "Ethane",
+        "C": "Propane",
+        "D": "Octane"
+      },
+      "answer": "D",
+      "explanation": "Longest chain has the strongest London forces.",
+      "id": "chemistry-alkanes-q5"
+    },
+    {
+      "text": "The molecular formula of hexane is:",
+      "options": {
+        "A": "C₆H₁₄",
+        "B": "C₆H₁₂",
+        "C": "C₆H₁₀",
+        "D": "C₆H₆"
+      },
+      "answer": "A",
+      "explanation": "2(6) + 2.",
+      "id": "chemistry-alkanes-q6"
+    },
+    {
+      "text": "Methane reacts with chlorine in UV light by:",
+      "options": {
+        "A": "addition",
+        "B": "polymerisation",
+        "C": "elimination",
+        "D": "substitution"
+      },
+      "answer": "D",
+      "explanation": "Free radical.",
+      "id": "chemistry-alkanes-q7"
+    },
+    {
+      "text": "The IUPAC name of CH₃CH(CH₃)CH₂CH₃ is:",
+      "options": {
+        "A": "pentane",
+        "B": "2-methylbutane",
+        "C": "3-methylbutane",
+        "D": "2-ethylpropane"
+      },
+      "answer": "B",
+      "explanation": "Longest chain 4.",
+      "id": "chemistry-alkanes-q8"
+    },
+    {
+      "text": "Which has the lowest boiling point?",
+      "options": {
+        "A": "Pentane",
+        "B": "2-methylbutane",
+        "C": "2,2-dimethylpropane",
+        "D": "Hexane"
+      },
+      "answer": "C",
+      "explanation": "Most branched.",
+      "id": "chemistry-alkanes-q9"
+    },
+    {
+      "text": "A yellow, sooty flame indicates:",
+      "options": {
+        "A": "complete combustion",
+        "B": "no combustion",
+        "C": "hydrogen burning",
+        "D": "incomplete combustion"
+      },
+      "answer": "D",
+      "explanation": "Limited O₂.",
+      "id": "chemistry-alkanes-q10"
+    },
+    {
+      "text": "LPG used for cooking is mainly:",
+      "options": {
+        "A": "methane and ethane",
+        "B": "propane and butane",
+        "C": "octane",
+        "D": "ethene"
+      },
+      "answer": "B",
+      "explanation": "LPG.",
+      "id": "chemistry-alkanes-q11"
+    }
+  ]
+}

@@ -1,0 +1,645 @@
+{
+  "id": "chemistry-periodic-trends",
+  "summary": "How atomic radius, ionization energy, electron affinity, electronegativity and metallic character change across periods and down groups.",
+  "keyPoints": [
+    "Atomic radius decreases across a period (more nuclear charge) and increases down a group (more shells).",
+    "Ionization energy increases across a period and decreases down a group.",
+    "Electronegativity increases across a period and decreases down a group; fluorine is the most electronegative element.",
+    "Metallic character decreases across a period and increases down a group.",
+    "Cations are smaller than their atoms; anions are larger."
+  ],
+  "notes": [
+    {
+      "heading": "Why the trends happen",
+      "body": "Across a period, protons are added but electrons go into the same shell, so the effective nuclear charge rises and electrons are pulled closer. Down a group, new shells are added and inner electrons shield the outer ones."
+    },
+    {
+      "heading": "Ionization energy",
+      "body": "The energy to remove an electron from a gaseous atom: X(g) → X⁺(g) + e⁻. Successive ionization energies rise, with a big jump when an inner shell is reached, which tells the group number. Small dips appear at groups 13 and 16 because of subshell effects."
+    },
+    {
+      "heading": "Electron affinity and electronegativity",
+      "body": "Electron affinity: energy change when a gaseous atom gains an electron. Electronegativity (Pauling scale): ability of an atom in a bond to attract shared electrons. F (4.0) > O > N ≈ Cl; Cs and Fr are least electronegative."
+    },
+    {
+      "heading": "Atomic and ionic radius",
+      "body": "**Atomic radius**:\n- **Decreases across a period** (left → right): the number of protons (nuclear charge) increases while electrons are added to the **same shell** → stronger attraction pulls electrons closer. Na (186 pm) > Mg > Al > Si > P > S > Cl (99 pm).\n- **Increases down a group**: more electron shells; increased **shielding** by inner electrons. Li < Na < K < Rb < Cs.\n\n**Ionic radius**:\n- **Cations are smaller** than their atoms (lose the outer shell; fewer electrons for the same nuclear charge): Na⁺ < Na.\n- **Anions are larger** than their atoms (extra electron–electron repulsion): Cl⁻ > Cl.\n- **Isoelectronic species** (same number of electrons): the more protons, the smaller. O²⁻ > F⁻ > Na⁺ > Mg²⁺ > Al³⁺ (all have 10 electrons).\n\n**Effective nuclear charge (Z_eff)** ≈ Z − shielding electrons; increases across a period."
+    },
+    {
+      "heading": "Ionisation energy, electronegativity and metallic character",
+      "body": "**First ionisation energy (IE₁)**: energy needed to remove one electron from each atom in 1 mol of gaseous atoms: X(g) → X⁺(g) + e⁻.\n- **Increases across a period**, **decreases down a group** (opposite to atomic radius).\n- Noble gases have the highest IE in each period; alkali metals the lowest.\n- **Anomalies**: Be > B (B's electron is in a higher-energy 2p orbital); N > O (O's 2p⁴ has a paired electron that repels).\n- Successive IEs increase; a **big jump** shows a new, inner shell is being entered — Mg: IE₂ → IE₃ big jump → Mg has **2 valence electrons**.\n\n**Electronegativity** (Pauling scale): ability of an atom to attract the shared electrons in a bond. Increases across a period, decreases down a group. **F = 4.0** (highest), O 3.5, N 3.0, Cl 3.0.\n\n**Metallic character**: decreases across a period and increases down a group. Metals lose electrons easily (low IE); non-metals gain electrons (high electron affinity).\n\n**Oxides across period 3**: Na₂O, MgO (basic) → Al₂O₃ (**amphoteric**) → SiO₂, P₄O₁₀, SO₃ (acidic)."
+    },
+    {
+      "heading": "Successive ionisation energies and what they reveal",
+      "body": "**Successive ionisation energies**: the energies needed to remove electrons one at a time.\n- 1st IE: X(g) → X⁺(g) + e⁻; 2nd IE: X⁺(g) → X²⁺(g) + e⁻; and so on.\n- Each successive IE is **larger** — removing an electron from an increasingly positive ion is harder (less shielding repulsion, the same nuclear charge holds fewer electrons more tightly).\n- A **very large jump** appears when an electron is removed from a **new, inner shell** closer to the nucleus.\n\n**Example — magnesium** (kJ/mol): 1st 738, 2nd 1 451, **3rd 7 733**, 4th 10 540... The big jump between the 2nd and 3rd shows Mg has **2 outer electrons** → Group 2.\n\n**Example — aluminium**: 578, 1 817, 2 745, **11 577** → big jump after the 3rd → **Group 13** (3 valence electrons).\n\n**Example — sodium**: 496, **4 562** → Group 1.\n\n**Using data to identify an element**: an element in period 3 has IEs 1 012, 1 907, 2 914, 4 964, 6 274, **21 268** kJ/mol → the jump comes after the 5th electron → 5 valence electrons → **phosphorus** (Group 15).\n\n**Irregularities in 1st IE across a period**:\n- **Group 2 → 13 dip** (Mg 738 > Al 578; Be > B): the electron removed from Al is in a **3p** orbital, higher in energy and better shielded than 3s.\n- **Group 15 → 16 dip** (P 1 012 > S 1 000; N > O): in S, the electron is removed from a 3p orbital that holds a **pair**; repulsion between the paired electrons makes it easier to remove.\n- **Noble gases** have the highest 1st IE in each period (full, stable shells); **alkali metals** the lowest."
+    },
+    {
+      "heading": "Trends down groups and the reasons behind them",
+      "body": "**Three factors control all trends**:\n1. **Nuclear charge** (number of protons) — more pull on electrons.\n2. **Distance** of outer electrons from the nucleus (number of shells).\n3. **Shielding** by inner electrons — reduces the pull felt by outer electrons. Together, (1) and (3) give the **effective nuclear charge**.\n\n**Across a period** (left to right): nuclear charge rises, the same shell is being filled, shielding hardly changes → outer electrons are pulled in more strongly:\n- Atomic radius **decreases**; ionisation energy and electronegativity **increase**; metallic character **decreases**; elements change from metals to non-metals.\n\n**Down a group**: more shells are added; extra shielding largely cancels the extra nuclear charge → outer electrons are further away and held less tightly:\n- Atomic radius **increases**; ionisation energy and electronegativity **decrease**; metallic character **increases**.\n\n**Reactivity trends**:\n- **Metals** react by **losing** electrons, so reactivity **increases down a group** (Li < Na < K < Rb < Cs) and **decreases across a period** (Na > Mg > Al).\n- **Non-metals** react by **gaining** electrons, so reactivity **decreases down a group** (F > Cl > Br > I) and generally increases across a period (towards the halogens).\n\n**Ionic radii**: cations are **smaller** than their atoms (lose a whole shell, and the remaining electrons are pulled in more); anions are **larger** than their atoms (extra electrons repel and spread out). Na (186 pm) → Na⁺ (102 pm); Cl (99 pm) → Cl⁻ (181 pm).\n\n**Melting points across period 3**: rise from Na to Si (giant covalent silicon is highest, about 1 410°C), then fall sharply for the simple molecular P₄, S₈, Cl₂ and Ar.\n\n**Electronegativity extremes**: fluorine is the most electronegative (4.0 on Pauling's scale); caesium and francium are the least (about 0.7–0.8)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-periodic-trends-fc1",
+      "front": "Atomic radius across a period",
+      "back": "Decreases."
+    },
+    {
+      "id": "chemistry-periodic-trends-fc2",
+      "front": "Atomic radius down a group",
+      "back": "Increases."
+    },
+    {
+      "id": "chemistry-periodic-trends-fc3",
+      "front": "First ionization energy",
+      "back": "Energy to remove one electron from a gaseous atom."
+    },
+    {
+      "id": "chemistry-periodic-trends-fc4",
+      "front": "Most electronegative element",
+      "back": "Fluorine."
+    },
+    {
+      "id": "chemistry-periodic-trends-fc5",
+      "front": "Metallic character down a group",
+      "back": "Increases."
+    },
+    {
+      "id": "chemistry-periodic-trends-fc6",
+      "front": "Size of a cation compared with its atom",
+      "back": "Smaller."
+    },
+    {
+      "id": "chemistry-periodic-trends-fc7",
+      "front": "Size of an anion compared with its atom",
+      "back": "Larger."
+    },
+    {
+      "id": "chemistry-periodic-trends-fc8",
+      "front": "What a big jump in successive ionization energies shows",
+      "back": "An inner shell has been reached (tells the number of valence electrons)."
+    },
+    {
+      "id": "chemistry-periodic-trends-fc9",
+      "front": "Atomic radius trend across a period",
+      "back": "Decreases."
+    },
+    {
+      "id": "chemistry-periodic-trends-fc10",
+      "front": "Atomic radius trend down a group",
+      "back": "Increases."
+    },
+    {
+      "id": "chemistry-periodic-trends-fc11",
+      "front": "Cation size vs atom",
+      "back": "Cation is smaller."
+    },
+    {
+      "id": "chemistry-periodic-trends-fc12",
+      "front": "Big jump in successive IEs indicates",
+      "back": "Removing an electron from an inner shell."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which atom is the largest?",
+      "options": {
+        "A": "Li",
+        "B": "Cs",
+        "C": "Na",
+        "D": "K"
+      },
+      "answer": "B",
+      "explanation": "Radius increases down group 1.",
+      "id": "chemistry-periodic-trends-q1"
+    },
+    {
+      "text": "Which element has the highest first ionization energy?",
+      "options": {
+        "A": "Ar",
+        "B": "Na",
+        "C": "Mg",
+        "D": "Cl"
+      },
+      "answer": "A",
+      "explanation": "Ionization energy increases across period 3; argon is a noble gas.",
+      "id": "chemistry-periodic-trends-q2"
+    },
+    {
+      "text": "Across a period from left to right, metallic character:",
+      "options": {
+        "A": "increases",
+        "B": "stays the same",
+        "C": "decreases",
+        "D": "first increases then decreases"
+      },
+      "answer": "C",
+      "explanation": "Elements become less metallic towards the right.",
+      "id": "chemistry-periodic-trends-q3"
+    },
+    {
+      "text": "Which is the smallest particle?",
+      "options": {
+        "A": "Na",
+        "B": "Na⁺",
+        "C": "Cl",
+        "D": "Cl⁻"
+      },
+      "answer": "B",
+      "explanation": "Na⁺ has lost its outer shell.",
+      "id": "chemistry-periodic-trends-q4"
+    },
+    {
+      "text": "An element's successive ionization energies (kJ/mol) are 738, 1451, 7733, 10 543. Its group is:",
+      "options": {
+        "A": "2",
+        "B": "1",
+        "C": "3",
+        "D": "13"
+      },
+      "answer": "A",
+      "explanation": "The big jump after the 2nd electron shows 2 valence electrons.",
+      "id": "chemistry-periodic-trends-q5"
+    },
+    {
+      "text": "Electronegativity increases:",
+      "options": {
+        "A": "down a group",
+        "B": "with more shells",
+        "C": "with metallic character",
+        "D": "across a period"
+      },
+      "answer": "D",
+      "explanation": "Greater nuclear charge attracts bonding electrons more.",
+      "id": "chemistry-periodic-trends-q6"
+    },
+    {
+      "text": "Which has the largest atomic radius?",
+      "options": {
+        "A": "Mg",
+        "B": "Na",
+        "C": "Cl",
+        "D": "Ar"
+      },
+      "answer": "B",
+      "explanation": "Left of period 3.",
+      "id": "chemistry-periodic-trends-q7"
+    },
+    {
+      "text": "Which has the highest first ionisation energy?",
+      "options": {
+        "A": "Na",
+        "B": "Mg",
+        "C": "Ne",
+        "D": "K"
+      },
+      "answer": "C",
+      "explanation": "Noble gas.",
+      "id": "chemistry-periodic-trends-q8"
+    },
+    {
+      "text": "Among the isoelectronic ions O²⁻, F⁻, Na⁺, Mg²⁺, the smallest is:",
+      "options": {
+        "A": "O²⁻",
+        "B": "F⁻",
+        "C": "Na⁺",
+        "D": "Mg²⁺"
+      },
+      "answer": "D",
+      "explanation": "Most protons.",
+      "id": "chemistry-periodic-trends-q9"
+    },
+    {
+      "text": "Electronegativity decreases:",
+      "options": {
+        "A": "down a group",
+        "B": "across a period",
+        "C": "with more protons",
+        "D": "for non-metals"
+      },
+      "answer": "A",
+      "explanation": "More shielding.",
+      "id": "chemistry-periodic-trends-q10"
+    },
+    {
+      "text": "An element's successive IEs (kJ/mol): 578, 1817, 2745, 11577. It is in group:",
+      "options": {
+        "A": "1",
+        "B": "13",
+        "C": "2",
+        "D": "14"
+      },
+      "answer": "B",
+      "explanation": "Jump after the 3rd.",
+      "id": "chemistry-periodic-trends-q11"
+    },
+    {
+      "text": "Aluminium oxide is:",
+      "options": {
+        "A": "acidic",
+        "B": "basic",
+        "C": "neutral",
+        "D": "amphoteric"
+      },
+      "answer": "D",
+      "explanation": "Reacts with acids and bases.",
+      "id": "chemistry-periodic-trends-q12"
+    },
+    {
+      "id": "chemistry-periodic-trends-q13",
+      "text": "Across a period from left to right, atomic radius generally:",
+      "options": {
+        "A": "Increases",
+        "B": "Decreases",
+        "C": "Remains constant",
+        "D": "Becomes zero"
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-periodic-trends-q14",
+      "text": "Down a group, atomic radius generally:",
+      "options": {
+        "A": "Decreases",
+        "B": "Increases",
+        "C": "Remains constant",
+        "D": "Disappears"
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-periodic-trends-q15",
+      "text": "Which element has the highest electronegativity?",
+      "options": {
+        "A": "Sodium",
+        "B": "Fluorine",
+        "C": "Potassium",
+        "D": "Calcium"
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-periodic-trends-q16",
+      "text": "Ionization energy is the energy required to:",
+      "options": {
+        "A": "Add an electron to an atom",
+        "B": "Remove an electron from an isolated gaseous atom",
+        "C": "Form a neutron",
+        "D": "Break the nucleus"
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-periodic-trends-q17",
+      "text": "Electron affinity is associated with:",
+      "options": {
+        "A": "Addition of an electron to an isolated gaseous atom",
+        "B": "Removal of a proton",
+        "C": "Removal of a neutron",
+        "D": "Formation of the nucleus"
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-periodic-trends-q18",
+      "text": "Atomic radius generally increases across a period from left to right.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": "B",
+      "explanation": "Atomic radius decreases across a period because nuclear charge increases while electrons enter the same shell.",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-periodic-trends-q19",
+      "text": "Electronegativity generally increases across a period from left to right.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-periodic-trends-q20",
+      "text": "Noble gases are generally chemically unreactive because of their stable valence-shell configurations.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-periodic-trends-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q38.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-periodic-trends-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q73.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-periodic-trends-q23",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q84.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-periodic-trends-q24",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q85.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-periodic-trends-q25",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q86.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-periodic-trends-q26",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q87.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-periodic-trends-q27",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q88.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-periodic-trends-q28",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q89.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-periodic-trends-q29",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q90.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-periodic-trends-q30",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q91.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-periodic-trends-q31",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q92.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-periodic-trends-q32",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q93.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-periodic-trends-q33",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q97.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-periodic-trends-q34",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q99.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-periodic-trends-q35",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q100.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-periodic-trends-q36",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q10.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-periodic-trends-q37",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q15.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-periodic-trends-q38",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q23.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-periodic-trends-q39",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q34.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-periodic-trends-q40",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q85.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-periodic-trends-q41",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q86.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-periodic-trends-q42",
+      "text": "Which of the following is TRUE about periodic trend of elements",
+      "options": {
+        "A": "Ionization energy increases down a group",
+        "B": "Atomic size decreases across a period",
+        "C": "Both atomic size and electron affinity have the same periodic trend.",
+        "D": "Effective nuclear charge increase down a group."
+      },
+      "answer": "B",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-periodic-trends-q43",
+      "text": "How does atomic radius change as you move down a group in the periodic table, and why",
+      "options": {
+        "A": "It decreases due to stronger nuclear attraction.",
+        "B": "It remains constant because electron shielding has no effect.",
+        "C": "It increases due to available of more number of shell",
+        "D": "It decreases because valence electrons experience more attraction from the nucleus."
+      },
+      "answer": "C",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

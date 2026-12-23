@@ -1,0 +1,275 @@
+{
+  "id": "geography-maps-scale",
+  "summary": "Maps and their components, types of maps, map scale (statement, ratio, linear), measuring distance and area, and location by grid references and latitude/longitude.",
+  "keyPoints": [
+    "Essential map components: title, scale, legend/key, north arrow, grid or coordinates, source and date.",
+    "Scale forms: statement (1 cm represents 1 km), representative fraction (1 : 100 000) and linear (graphic) scale.",
+    "Large-scale maps (e.g. 1 : 10 000) show small areas in detail; small-scale maps (e.g. 1 : 1 000 000) show large areas with less detail.",
+    "Ground distance = map distance × scale denominator.",
+    "Latitude: angular distance north/south of the equator (0°–90°); longitude: east/west of the Prime Meridian (0°–180°)."
+  ],
+  "notes": [
+    {
+      "heading": "Examples",
+      "body": "On a 1 : 50 000 map, 4 cm = 4 × 50 000 cm = 200 000 cm = 2 km.\nArea: on 1 : 50 000, 1 cm² = 0.25 km².\nGrid references: four-figure (a square) and six-figure (a point): read eastings first, then northings."
+    },
+    {
+      "heading": "Time and longitude",
+      "body": "The Earth rotates 15° per hour, so each 15° of longitude = 1 hour difference. Places east are ahead in time. Ethiopia uses UTC+3 (East Africa Time)."
+    },
+    {
+      "heading": "Types of maps",
+      "body": "- **Topographic maps**: show relief, drainage, settlements, roads at large scale.\n- **Thematic maps**: show one theme — population, rainfall, soils, vegetation.\n- **Political maps**: boundaries, capitals.\n- **Physical maps**: relief, rivers, mountains.\n- **Cadastral maps**: land ownership boundaries.\n- **Atlas maps**: small-scale maps of countries and continents.\n\nEssential map elements: **title, scale, legend (key), north arrow, grid/coordinates, source and date**, border."
+    },
+    {
+      "heading": "Ways of showing scale and conversions",
+      "body": "1. **Statement scale**: '1 cm represents 1 km'.\n2. **Representative fraction (RF)**: 1:100 000 (1 unit on map = 100 000 same units on the ground).\n3. **Linear (graphic) scale**: a divided line — stays correct if the map is enlarged or reduced.\n\nConversions:\n- 1:50 000 → 1 cm = 50 000 cm = **0.5 km**.\n- '1 cm represents 2 km' → 2 km = 200 000 cm → **1:200 000**.\n\n**Large scale** (e.g. 1:10 000) = small area, much detail. **Small scale** (e.g. 1:1 000 000) = large area, little detail."
+    },
+    {
+      "heading": "Measuring distance and area on maps",
+      "body": "**Straight-line distance**: measure with a ruler, multiply by the scale.\n**Curved distance** (roads, rivers): use a string or the edge of paper, marking each bend, then measure.\n\n**Area**:\n- regular shapes: length × width (converted to ground units)\n- irregular shapes: **grid-square method** — count full squares, plus half of the partly covered squares.\n\nRemember area scales with the **square** of the linear scale: on a 1:50 000 map, 1 cm² = 0.5 km × 0.5 km = **0.25 km²**."
+    },
+    {
+      "heading": "Map elements and map projections",
+      "body": "**A map** is a representation of all or part of the Earth's surface, drawn to **scale** on a flat surface, usually seen from above.\n\n**Essential elements of a map** (sometimes remembered as **TODALSS**):\n- **T — Title**: what the map shows and where.\n- **O — Orientation**: a **north arrow** (or compass rose) showing direction.\n- **D — Date**: when the map was made or the data collected.\n- **A — Author/source**: who made it and where the data came from.\n- **L — Legend (key)**: explains the **symbols, colours and patterns** used.\n- **S — Scale**: the relationship between map distance and ground distance.\n- **S — Sources / grid**: grid lines or latitude and longitude for locating places.\n- Also a **border (frame)** and sometimes **insets** (small maps showing location).\n\n**Map projections**: methods of representing the **curved (spherical) Earth on a flat surface**. Every projection **distorts** at least one property — **shape**, **area**, **distance** or **direction** — so projections are chosen according to purpose.\n- **Cylindrical projections** (e.g. **Mercator**, 1569): the globe is projected onto a cylinder. The Mercator projection preserves **shape and direction** locally (useful for **navigation** — straight lines are constant compass bearings), but **greatly exaggerates area** near the poles (Greenland appears as large as Africa, though Africa is about **14 times larger**).\n- **Equal-area projections** (e.g. **Gall–Peters**, Mollweide): show the **correct relative sizes** of countries but distort shapes — often preferred for showing global distributions (population, poverty) and to correct the visual bias against tropical countries.\n- **Conic projections**: projected onto a cone — good for **mid-latitude** countries with large east–west extent.\n- **Azimuthal (planar / zenithal) projections**: projected onto a flat plane touching the globe at one point — good for **polar areas** and for showing **true direction** from a central point (used for air routes).\n- **Compromise projections** (e.g. **Robinson**, **Winkel Tripel** — used by National Geographic): balance distortions for general world maps.\n\n**Types of maps by purpose**: **topographic maps** (general physical and human features — relief, rivers, roads, settlements), **thematic maps** (one theme — climate, population, geology, soils, land use), **political maps** (boundaries), **physical maps** (relief), **cadastral maps** (property boundaries), **navigation charts**, and **digital/interactive maps**."
+    },
+    {
+      "heading": "Scale conversion and distance practice",
+      "body": "**Map scale** can be shown in three ways:\n1. **Statement (verbal) scale**: e.g. '**1 cm represents 0.5 km**'.\n2. **Representative fraction (RF) / ratio scale**: e.g. **1:50 000** — 1 unit on the map = 50 000 of the **same** units on the ground. It has no units, so it works with any unit system.\n3. **Linear (graphic / bar) scale**: a line divided into segments representing ground distances — it remains correct even when the map is enlarged or reduced.\n\n**Large-scale vs small-scale maps**:\n- **Large-scale** maps (e.g. **1:10 000**, **1:25 000**, **1:50 000**) show a **small area** in **great detail** (town plans, topographic sheets).\n- **Small-scale** maps (e.g. **1:1 000 000**, **1:10 000 000**) show a **large area** with **less detail** (atlas maps of countries and continents).\n- Remember: 1/10 000 is a **larger fraction** than 1/1 000 000.\n\n**Conversions**:\n- **RF → statement**: 1:50 000 → 1 cm = 50 000 cm = 500 m = **0.5 km**.\n- **Statement → RF**: '1 cm represents 2 km' → 2 km = 200 000 cm → **1:200 000**.\n- 1 km = 1 000 m = **100 000 cm**.\n\n**Worked examples**:\n1. On a 1:50 000 map, two villages are **6.4 cm** apart. Ground distance = 6.4 × 50 000 = 320 000 cm = **3.2 km**.\n2. A road 12 km long is to be drawn on a 1:250 000 map. Map distance = 1 200 000 cm ÷ 250 000 = **4.8 cm**.\n3. A distance of 5 cm on a map equals 10 km on the ground. Scale: 10 km = 1 000 000 cm → 5 : 1 000 000 → **1:200 000**.\n\n**Measuring curved distances** (roads, rivers): use a **piece of string** or the **edge of a paper** (marking off straight sections), or an opisometer (map measurer), then convert using the scale.\n\n**Area on maps**:\n- **Area scale = (linear scale)²**. On a 1:50 000 map, 1 cm² = (0.5 km)² = **0.25 km²**.\n- **Example**: a forest covers 12 cm² on a 1:50 000 map → 12 × 0.25 = **3 km²**.\n- For irregular areas, use the **grid square method** (count full squares, and squares more than half covered).\n\n**Enlarging and reducing maps**: if a 1:50 000 map is enlarged two times (linear), its new scale is **1:25 000**; areas become 4 times larger on paper."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Ground distance",
+      "formula": "D = map distance × scale denominator",
+      "where": ""
+    },
+    {
+      "name": "Time difference",
+      "formula": "1 hour per 15° longitude",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "On a 1:50 000 map, two towns are 8.4 cm apart. Find the ground distance in km.",
+      "solution": "8.4 cm × 50 000 = 420 000 cm = 4200 m = 4.2 km."
+    },
+    {
+      "question": "A farm measures 3 cm × 2 cm on a 1:25 000 map. Find its actual area in km² and hectares.",
+      "solution": "1 cm = 25 000 cm = 0.25 km.\nLength = 0.75 km, width = 0.5 km → area = 0.375 km².\n1 km² = 100 ha → 37.5 ha."
+    },
+    {
+      "question": "Convert the statement scale '1 cm represents 5 km' into an RF.",
+      "solution": "5 km = 500 000 cm → RF = 1:500 000."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "geography-maps-scale-fc1",
+      "front": "Map components",
+      "back": "Title, scale, legend, north arrow, grid, source."
+    },
+    {
+      "id": "geography-maps-scale-fc2",
+      "front": "Representative fraction",
+      "back": "Scale written as a ratio, e.g. 1 : 50 000."
+    },
+    {
+      "id": "geography-maps-scale-fc3",
+      "front": "Large-scale map",
+      "back": "Small area in great detail."
+    },
+    {
+      "id": "geography-maps-scale-fc4",
+      "front": "Ground distance formula",
+      "back": "Map distance × scale denominator."
+    },
+    {
+      "id": "geography-maps-scale-fc5",
+      "front": "Order of grid references",
+      "back": "Eastings, then northings."
+    },
+    {
+      "id": "geography-maps-scale-fc6",
+      "front": "Time difference per 15° longitude",
+      "back": "1 hour."
+    },
+    {
+      "id": "geography-maps-scale-fc7",
+      "front": "Ethiopia's time zone",
+      "back": "UTC+3."
+    },
+    {
+      "id": "geography-maps-scale-fc8",
+      "front": "Three ways to show scale",
+      "back": "Statement, RF, linear (graphic)."
+    },
+    {
+      "id": "geography-maps-scale-fc9",
+      "front": "Advantage of a linear scale",
+      "back": "Remains correct when the map is enlarged or reduced."
+    },
+    {
+      "id": "geography-maps-scale-fc10",
+      "front": "Grid-square method",
+      "back": "Count full squares plus half of partial squares to estimate area."
+    },
+    {
+      "id": "geography-maps-scale-fc11",
+      "front": "1 km² in hectares",
+      "back": "100 ha."
+    },
+    {
+      "id": "geography-maps-scale-fc12",
+      "front": "Cadastral map",
+      "back": "Map showing land ownership boundaries."
+    }
+  ],
+  "questions": [
+    {
+      "text": "On a 1 : 50 000 map, 6 cm represents:",
+      "options": {
+        "A": "30 km",
+        "B": "0.3 km",
+        "C": "300 m",
+        "D": "3 km"
+      },
+      "answer": "D",
+      "explanation": "6 × 50 000 cm = 3 km.",
+      "id": "geography-maps-scale-q1"
+    },
+    {
+      "text": "Which map has the largest scale?",
+      "options": {
+        "A": "1 : 1 000 000",
+        "B": "1 : 10 000",
+        "C": "1 : 250 000",
+        "D": "1 : 50 000"
+      },
+      "answer": "B",
+      "explanation": "Smallest denominator.",
+      "id": "geography-maps-scale-q2"
+    },
+    {
+      "text": "A place 45° east of another is ___ ahead in time.",
+      "options": {
+        "A": "1 hour",
+        "B": "3 hours",
+        "C": "4.5 hours",
+        "D": "45 minutes"
+      },
+      "answer": "B",
+      "explanation": "45 ÷ 15.",
+      "id": "geography-maps-scale-q3"
+    },
+    {
+      "text": "The part of a map that explains symbols is the:",
+      "options": {
+        "A": "scale",
+        "B": "title",
+        "C": "grid",
+        "D": "legend (key)"
+      },
+      "answer": "D",
+      "explanation": "Legend.",
+      "id": "geography-maps-scale-q4"
+    },
+    {
+      "text": "In grid references, which is read first?",
+      "options": {
+        "A": "Northings",
+        "B": "Latitude",
+        "C": "Eastings",
+        "D": "Altitude"
+      },
+      "answer": "C",
+      "explanation": "Eastings first.",
+      "id": "geography-maps-scale-q5"
+    },
+    {
+      "text": "Convert the statement '1 cm represents 5 km' to a ratio:",
+      "options": {
+        "A": "1 : 500 000",
+        "B": "1 : 5000",
+        "C": "1 : 50 000",
+        "D": "1 : 5 000 000"
+      },
+      "answer": "A",
+      "explanation": "5 km = 500 000 cm.",
+      "id": "geography-maps-scale-q6"
+    },
+    {
+      "text": "On a 1:100 000 map, 1 cm represents:",
+      "options": {
+        "A": "100 m",
+        "B": "10 km",
+        "C": "1 km",
+        "D": "100 km"
+      },
+      "answer": "C",
+      "explanation": "100 000 cm.",
+      "id": "geography-maps-scale-q7"
+    },
+    {
+      "text": "The RF of '1 cm represents 4 km' is:",
+      "options": {
+        "A": "1:400 000",
+        "B": "1:4000",
+        "C": "1:40 000",
+        "D": "1:4 000 000"
+      },
+      "answer": "A",
+      "explanation": "400 000 cm.",
+      "id": "geography-maps-scale-q8"
+    },
+    {
+      "text": "On a 1:50 000 map, a distance of 6 cm equals:",
+      "options": {
+        "A": "3 km",
+        "B": "30 km",
+        "C": "0.3 km",
+        "D": "300 km"
+      },
+      "answer": "A",
+      "explanation": "300 000 cm.",
+      "id": "geography-maps-scale-q9"
+    },
+    {
+      "text": "On a 1:50 000 map, 1 cm² represents:",
+      "options": {
+        "A": "0.5 km²",
+        "B": "5 km²",
+        "C": "2.5 km²",
+        "D": "0.25 km²"
+      },
+      "answer": "D",
+      "explanation": "0.5 × 0.5.",
+      "id": "geography-maps-scale-q10"
+    },
+    {
+      "text": "Which element explains the symbols on a map?",
+      "options": {
+        "A": "Scale",
+        "B": "Legend",
+        "C": "Title",
+        "D": "North arrow"
+      },
+      "answer": "B",
+      "explanation": "Key.",
+      "id": "geography-maps-scale-q11"
+    },
+    {
+      "id": "geography-maps-scale-q12",
+      "text": "What key difference exists between a small-scale map and a large-scale map in terms of area coverage and detail representation?",
+      "options": {
+        "A": "Shows a larger area with less detail",
+        "B": "Shows a smaller area with more detail",
+        "C": "Uses brighter colors",
+        "D": "Focuses on roads"
+      },
+      "answer": "A",
+      "source": "Geography Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

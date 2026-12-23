@@ -1,0 +1,463 @@
+{
+  "id": "physics-magnetic-force",
+  "summary": "The force on a moving charge and on a current-carrying wire in a magnetic field, and the electric motor.",
+  "keyPoints": [
+    "A current-carrying wire in a magnetic field feels a force F = BIL sin θ.",
+    "A charge moving in a field feels F = qvB sin θ; it moves in a circle if v is perpendicular to B.",
+    "Fleming's left-hand rule: First finger = Field, seCond finger = Current, thuMb = Motion (force).",
+    "No force acts when the current or velocity is parallel to the field.",
+    "The DC motor uses this force to turn a coil; a split-ring commutator reverses the current every half turn."
+  ],
+  "notes": [
+    {
+      "heading": "Force on a wire",
+      "body": "F = BIL sin θ, where θ is the angle between wire and field. Maximum when perpendicular. Example: B = 0.5 T, I = 4 A, L = 0.2 m: F = 0.4 N.\n\nTwo parallel wires with currents in the same direction attract; opposite directions repel."
+    },
+    {
+      "heading": "Force on a moving charge",
+      "body": "F = qvB sin θ. The force is always perpendicular to the velocity, so it changes direction but not speed: the charge moves in a circle of radius r = mv/(qB). This is used in mass spectrometers and particle accelerators, and explains the aurora."
+    },
+    {
+      "heading": "The DC motor",
+      "body": "A coil sits between magnet poles. The forces on the two sides are in opposite directions, producing a turning effect. The split-ring commutator reverses the current each half turn so the coil keeps turning the same way. The motor turns faster with more current, more turns, a stronger magnet or a soft-iron core."
+    },
+    {
+      "heading": "Force calculations and Fleming's left-hand rule",
+      "body": "**Force on a current-carrying conductor** in a magnetic field (the **motor effect**): **F = BIL sin θ** (θ = angle between wire and field).\n- Maximum when the wire is **perpendicular** to the field (F = BIL); **zero** when parallel.\n- Example: a 0.2 m wire carrying 5 A at right angles to a 0.4 T field: F = 0.4 × 5 × 0.2 = **0.4 N**.\n\n**Fleming's left-hand rule**: thu**M**b = **M**otion (force), **F**irst finger = **F**ield (N→S), se**C**ond finger = **C**urrent (+ to −).\n\n**Force on a moving charge**: **F = qvB sin θ**.\n- The force is **perpendicular** to the velocity, so it does **no work** and changes only the direction → a charge entering perpendicular to a uniform field moves in a **circle**: qvB = mv²/r → **r = mv/(qB)**.\n- Used in **mass spectrometers** (separating isotopes), cyclotrons, and to steer electron beams (old TV tubes).\n- Earth's field deflects cosmic rays and solar wind particles toward the poles (auroras).\n\nExample: an electron (9.11 × 10⁻³¹ kg) at 2 × 10⁷ m/s perpendicular to B = 0.01 T: r = 9.11 × 10⁻³¹ × 2 × 10⁷/(1.6 × 10⁻¹⁹ × 0.01) ≈ **1.1 cm**."
+    },
+    {
+      "heading": "Electric motors and moving-coil devices",
+      "body": "**DC motor**: a rectangular coil in a magnetic field; forces on opposite sides (currents in opposite directions) form a **couple** → rotation.\n- **Split-ring commutator** reverses the current every half-turn so the coil keeps turning in the same direction.\n- **Carbon brushes** make sliding contact.\n- Torque τ = BANI (maximum when the coil plane is parallel to the field).\n- **Increase speed/torque** by: more current, more turns, stronger magnets, larger coil area, soft iron core (armature).\n\n**Uses of motors**: fans, mixers, water pumps (solar pumps in irrigation), electric cars, trains (Addis light rail), drills, washing machines, hard drives, fridges' compressors.\n\n**Moving-coil loudspeaker**: AC in a coil attached to a cone, inside a permanent magnet's field → the coil and cone vibrate at the signal's frequency → sound.\n\n**Moving-coil galvanometer/ammeter**: current produces a torque balanced by a spring; deflection ∝ current. Converted to an **ammeter** with a small parallel **shunt** resistor, or a **voltmeter** with a large series **multiplier** resistor."
+    },
+    {
+      "heading": "Charged particles in magnetic fields",
+      "body": "**Force on a moving charge**: **F = qvB sin θ**. Because the force is always **perpendicular to the velocity**, it does no work — it changes the **direction** but not the **speed**.\n\n**Circular motion in a uniform field** (v perpendicular to B): the magnetic force provides the centripetal force:\nqvB = mv²/r → **r = mv/(qB)**.\n- Faster or heavier particles move in **larger circles**; stronger fields or larger charges give **smaller circles**.\n- **Period** T = 2πm/(qB) — independent of speed (the basis of the **cyclotron** particle accelerator).\n- Example: an electron (m = 9.1 × 10⁻³¹ kg, q = 1.6 × 10⁻¹⁹ C) moving at 2 × 10⁷ m/s in a field of 0.01 T: r = 9.1 × 10⁻³¹ × 2 × 10⁷/(1.6 × 10⁻¹⁹ × 0.01) ≈ **1.1 cm**.\n- If v is at an angle to B, the particle moves in a **helix** (spiral).\n\n**Direction**: use Fleming's left-hand rule with the current direction — for **negative** charges (electrons), the conventional current is **opposite** to their motion.\n\n**Applications**:\n- **Mass spectrometer**: ions of different masses curve by different amounts, separating isotopes and identifying chemicals.\n- **Cathode-ray tubes** (old TVs and oscilloscopes): magnetic coils steer the electron beam.\n- **Particle accelerators** and **cyclotrons**: produce medical isotopes and high-energy beams for research.\n- **Velocity selector**: crossed electric and magnetic fields let through only particles with v = E/B.\n- **Aurora** (northern and southern lights): charged particles from the Sun are guided by Earth's magnetic field towards the poles, where they collide with air molecules and make them glow. Earth's magnetic field also shields life from much of this harmful radiation.\n- **Hall effect** sensors measure magnetic fields (used in phones as compasses and in car speed sensors)."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Force on wire",
+      "formula": "F = BIL sin θ",
+      "where": ""
+    },
+    {
+      "name": "Force on charge",
+      "formula": "F = qvB sin θ",
+      "where": ""
+    },
+    {
+      "name": "Radius of circular path",
+      "formula": "r = mv ÷ qB",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "A wire 0.5 m long carries 3 A at 30° to a 0.2 T field. Find the force on it.",
+      "solution": "F = BIL sin θ = 0.2 × 3 × 0.5 × 0.5 = 0.15 N."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-magnetic-force-fc1",
+      "front": "Force on a current-carrying wire",
+      "back": "F = BIL sin θ."
+    },
+    {
+      "id": "physics-magnetic-force-fc2",
+      "front": "Force on a moving charge",
+      "back": "F = qvB sin θ."
+    },
+    {
+      "id": "physics-magnetic-force-fc3",
+      "front": "Fleming's left-hand rule",
+      "back": "First finger: Field; seCond finger: Current; thuMb: Motion."
+    },
+    {
+      "id": "physics-magnetic-force-fc4",
+      "front": "When is the force on a wire zero?",
+      "back": "When the wire is parallel to the field."
+    },
+    {
+      "id": "physics-magnetic-force-fc5",
+      "front": "Path of a charge moving perpendicular to a uniform field",
+      "back": "A circle, radius r = mv ÷ qB."
+    },
+    {
+      "id": "physics-magnetic-force-fc6",
+      "front": "Purpose of the commutator in a DC motor",
+      "back": "Reverses the current every half turn so the coil keeps rotating one way."
+    },
+    {
+      "id": "physics-magnetic-force-fc7",
+      "front": "Parallel wires with currents in the same direction",
+      "back": "Attract each other."
+    },
+    {
+      "id": "physics-magnetic-force-fc8",
+      "front": "Force on a current in a magnetic field",
+      "back": "F = BIL sin θ."
+    },
+    {
+      "id": "physics-magnetic-force-fc9",
+      "front": "Function of the split-ring commutator",
+      "back": "Reverses current every half-turn to keep rotation."
+    },
+    {
+      "id": "physics-magnetic-force-fc10",
+      "front": "Radius of a charge's circular path",
+      "back": "r = mv/(qB)."
+    },
+    {
+      "id": "physics-magnetic-force-fc11",
+      "front": "Force on a wire parallel to the field",
+      "back": "Zero."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A 0.3 m wire carries 5 A at right angles to a 0.2 T field. Force on it?",
+      "options": {
+        "A": "3 N",
+        "B": "7.5 N",
+        "C": "0.3 N",
+        "D": "0.03 N"
+      },
+      "answer": "C",
+      "explanation": "F = BIL = 0.2 × 5 × 0.3 = 0.3 N.",
+      "id": "physics-magnetic-force-q1"
+    },
+    {
+      "text": "In Fleming's left-hand rule, the thumb shows the direction of:",
+      "options": {
+        "A": "the field",
+        "B": "the force/motion",
+        "C": "the current",
+        "D": "the voltage"
+      },
+      "answer": "B",
+      "explanation": "ThuMb = Motion.",
+      "id": "physics-magnetic-force-q2"
+    },
+    {
+      "text": "A wire lies parallel to a magnetic field and carries current. The force on it is:",
+      "options": {
+        "A": "maximum",
+        "B": "BIL",
+        "C": "BIL/2",
+        "D": "zero"
+      },
+      "answer": "D",
+      "explanation": "sin 0° = 0.",
+      "id": "physics-magnetic-force-q3"
+    },
+    {
+      "text": "The split-ring commutator in a DC motor:",
+      "options": {
+        "A": "increases the voltage",
+        "B": "reverses the current in the coil every half turn",
+        "C": "stores energy",
+        "D": "makes the magnet stronger"
+      },
+      "answer": "B",
+      "explanation": "That keeps the torque in the same direction.",
+      "id": "physics-magnetic-force-q4"
+    },
+    {
+      "text": "An electron moves at right angles to a uniform magnetic field. Its path is:",
+      "options": {
+        "A": "a straight line",
+        "B": "a parabola",
+        "C": "a circle",
+        "D": "a spiral outward"
+      },
+      "answer": "C",
+      "explanation": "The magnetic force is always perpendicular to the velocity.",
+      "id": "physics-magnetic-force-q5"
+    },
+    {
+      "text": "A 0.1 m wire with 2 A at right angles to a 0.5 T field experiences:",
+      "options": {
+        "A": "1 N",
+        "B": "0.1 N",
+        "C": "10 N",
+        "D": "0.01 N"
+      },
+      "answer": "B",
+      "explanation": "0.5 × 2 × 0.1.",
+      "id": "physics-magnetic-force-q6"
+    },
+    {
+      "text": "Fleming's left-hand rule is used for:",
+      "options": {
+        "A": "motors",
+        "B": "generators",
+        "C": "transformers",
+        "D": "resistors"
+      },
+      "answer": "A",
+      "explanation": "Motor effect.",
+      "id": "physics-magnetic-force-q7"
+    },
+    {
+      "text": "In a DC motor, the commutator:",
+      "options": {
+        "A": "increases voltage",
+        "B": "produces the magnetic field",
+        "C": "reverses the current every half turn",
+        "D": "stops the coil"
+      },
+      "answer": "C",
+      "explanation": "Keeps rotation.",
+      "id": "physics-magnetic-force-q8"
+    },
+    {
+      "text": "A magnetic force on a moving charge does no work because it is:",
+      "options": {
+        "A": "too small",
+        "B": "parallel to velocity",
+        "C": "zero",
+        "D": "perpendicular to velocity"
+      },
+      "answer": "D",
+      "explanation": "Changes direction only.",
+      "id": "physics-magnetic-force-q9"
+    },
+    {
+      "text": "Which increases the speed of a DC motor?",
+      "options": {
+        "A": "Fewer turns",
+        "B": "Weaker magnet",
+        "C": "Removing the core",
+        "D": "Larger current"
+      },
+      "answer": "D",
+      "explanation": "More force.",
+      "id": "physics-magnetic-force-q10"
+    },
+    {
+      "text": "A galvanometer is converted to an ammeter by adding a:",
+      "options": {
+        "A": "large series resistor",
+        "B": "capacitor",
+        "C": "small parallel shunt",
+        "D": "diode"
+      },
+      "answer": "C",
+      "explanation": "Shunt.",
+      "id": "physics-magnetic-force-q11"
+    },
+    {
+      "id": "physics-magnetic-force-q12",
+      "text": "A charge q = 3.2 × 10⁻¹⁹ C moves along +x at 1000 m/s in a 0.5 T field along +y. What is the magnetic force on it?",
+      "options": {
+        "A": "8 × 10⁻¹⁶ N in −z",
+        "B": "3.2 × 10⁻¹⁶ N in −x",
+        "C": "8 × 10⁻¹⁷ N in +x",
+        "D": "1.6 × 10⁻¹⁶ N in +z"
+      },
+      "answer": "D",
+      "explanation": "F = qvB = 1.6 × 10⁻¹⁶ N along x̂ × ŷ = +ẑ.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-magnetic-force-q13",
+      "text": "A charged particle moves at right angles to a uniform magnetic field. Then:",
+      "options": {
+        "A": "Its kinetic energy and momentum both change.",
+        "B": "Its kinetic energy changes but not its momentum.",
+        "C": "Its momentum changes but not its kinetic energy.",
+        "D": "Neither changes."
+      },
+      "answer": "C",
+      "explanation": "The force is perpendicular to the velocity: it turns the particle without speeding it up.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-magnetic-force-q14",
+      "text": "A wire of mass 0.5 g/cm carries 2 A horizontally towards the south. What is the smallest magnetic field that can lift it, and its direction? (g = 10 m/s²)",
+      "options": {
+        "A": "0.25 T west",
+        "B": "0.25 T east",
+        "C": "0.50 T west",
+        "D": "0.50 T east"
+      },
+      "answer": "B",
+      "explanation": "BIL = mg: B = 0.05 × 10/2 = 0.25 T. For an upward force on a southward current, B points east.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-magnetic-force-q15",
+      "text": "An electron moves at 1.4 × 10⁷ m/s at 60° to the Earth's magnetic field (5 × 10⁻⁵ T). What is the force on it?",
+      "options": {
+        "A": "0 N",
+        "B": "9.7 × 10⁻¹⁷ N",
+        "C": "1.1 × 10⁻¹⁶ N",
+        "D": "8.6 × 10⁻¹⁷ N"
+      },
+      "answer": "B",
+      "explanation": "evB sin 60° ≈ 9.7 × 10⁻¹⁷ N.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-magnetic-force-q16",
+      "text": "A 0.75 m wire along the x-axis carries 2.4 A in the +x direction in a field B = 1.6k̂ T. What is the force on it?",
+      "options": {
+        "A": "2.88 N in −y",
+        "B": "2.88 N in +y",
+        "C": "3.84 N in −y",
+        "D": "3.84 N in +y"
+      },
+      "answer": "A",
+      "explanation": "F = IL × B = 2.88 N (x̂ × ẑ = −ŷ).",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-magnetic-force-q17",
+      "text": "A straight wire carries 3 A along the unit vector (î + ĵ + k̂)/√3 in a field B = (0.75î + 0.4k̂) T. What is the force per unit length?",
+      "options": {
+        "A": "(0.69î + 0.61ĵ − 1.3k̂) N/m",
+        "B": "(0.49î − 0.5ĵ − 1.37k̂) N/m",
+        "C": "(0.49î − 0.51ĵ − 1.37k̂) N/m",
+        "D": "(0.59î − 0.7ĵ − 0.13k̂) N/m"
+      },
+      "answer": "A",
+      "explanation": "F/L = √3 (î + ĵ + k̂) × (0.75î + 0.4k̂) = √3(0.4, 0.35, −0.75). (The printed option A has −0.61ĵ; PassMatric has corrected the sign.)",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-magnetic-force-q18",
+      "text": "A charged particle moves parallel to a uniform magnetic field. Its path is:",
+      "options": {
+        "A": "Circular",
+        "B": "Straight",
+        "C": "Spiral",
+        "D": "Elliptical"
+      },
+      "answer": "B",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-magnetic-force-q19",
+      "text": "A particle of charge q and mass m moves in a circle of radius r at right angles to a uniform field B. What is its centripetal acceleration?",
+      "options": {
+        "A": "q²B²r/m²",
+        "B": "2qB/(mr)",
+        "C": "q²B²r/m",
+        "D": "qB/m"
+      },
+      "answer": "A",
+      "explanation": "v = qBr/m and a = v²/r.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-magnetic-force-q20",
+      "text": "A positive particle moves clockwise in a circle in the plane of the page, in a uniform magnetic field. Which way does the field point?",
+      "options": {
+        "A": "Out of the page",
+        "B": "Into the page",
+        "C": "To the left",
+        "D": "To the right"
+      },
+      "answer": "A",
+      "explanation": "At the top of the circle the velocity is to the right and the force is down: x̂ × B = −ŷ needs B = +ẑ.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-magnetic-force-q21",
+      "text": "A charged particle circles in a magnetic field. If the field strength doubles, its orbit radius is:",
+      "options": {
+        "A": "Quartered",
+        "B": "Halved",
+        "C": "Doubled",
+        "D": "Quadrupled"
+      },
+      "answer": "B",
+      "explanation": "r = mv/(qB).",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-magnetic-force-q22",
+      "text": "An electron moving along +x enters a uniform field along +y. It is deflected towards:",
+      "options": {
+        "A": "−y",
+        "B": "+y",
+        "C": "−z",
+        "D": "+z"
+      },
+      "answer": "C",
+      "explanation": "F = −e(v × B), and x̂ × ŷ = +ẑ, so the force is along −z.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-magnetic-force-q23",
+      "text": "A conductor of length l carrying a current I is placed in a uniform magnetic field B, making an angle θ with the field. The force on the conductor due to the field is given by:",
+      "options": {
+        "A": "F = I(B × l)",
+        "B": "F = BIl cos θ",
+        "C": "F = BIl tan θ",
+        "D": "F = I(l × B)"
+      },
+      "answer": "D",
+      "explanation": "The force on a current-carrying wire is F = I(l × B), with magnitude BIl sin θ.",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-magnetic-force-q24",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q40.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "r = mv/(eB) = (9.11 × 10⁻³¹ × 1.6 × 10⁷)/(1.6 × 10⁻¹⁹ × 9 × 10⁻³) ≈ 0.01 m = 1 cm.",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-magnetic-force-q25",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q41.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "v = eBr/m ≈ 32 m/s (with m ≈ 9 × 10⁻³¹ kg), so a = v²/r ≈ 1024/0.02 ≈ 5.12 × 10⁴ m/s².",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-magnetic-force-q26",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q43.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "F = μ₀I₁I₂L/(2πd) = 2 × 10⁻⁷ × 2 × 3 × 10/0.04 = 3 × 10⁻⁴ N = 300 μN. Currents in the same direction attract.",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    }
+  ]
+}

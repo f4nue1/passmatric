@@ -1,0 +1,195 @@
+{
+  "subject": "geography",
+  "grade": 11,
+  "book": "Geography Student Textbook, Grade 11 (new curriculum)",
+  "units": [
+    {
+      "number": 1,
+      "title": "Formation of the Continents",
+      "sections": [
+        {
+          "number": "1.1",
+          "title": "Formation of the Continents and Oceans"
+        },
+        {
+          "number": "1.2",
+          "title": "Geological Timescale"
+        },
+        {
+          "number": "1.3",
+          "title": "Distribution of the Continents and Oceans"
+        },
+        {
+          "number": "1.4",
+          "title": "Changing Position of the Continents and Oceans"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Climate Classification and Climate Regions of Our World",
+      "sections": [
+        {
+          "number": "2.1",
+          "title": "Criteria for Climate Classification"
+        },
+        {
+          "number": "2.2",
+          "title": "Köppen's Climate Classification"
+        },
+        {
+          "number": "2.3",
+          "title": "World Climatic Regions"
+        },
+        {
+          "number": "2.4",
+          "title": "Factors Influencing the World Climatic Regions"
+        },
+        {
+          "number": "2.5",
+          "title": "Local (Indigenous) Climate Classification of Ethiopia"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Natural Resources and Conflicts over Resources",
+      "sections": [
+        {
+          "number": "3.1",
+          "title": "The Functions and Management of Land"
+        },
+        {
+          "number": "3.2",
+          "title": "Resources under Pressure"
+        },
+        {
+          "number": "3.3",
+          "title": "Land Resource Depletion and Degradation"
+        },
+        {
+          "number": "3.4",
+          "title": "Transboundary Rivers"
+        },
+        {
+          "number": "3.5",
+          "title": "Regional Cooperation for Sustainable Use of Transboundary Rivers"
+        },
+        {
+          "number": "3.6",
+          "title": "Potential and Actual Use of Water in Ethiopia, Sudan and Egypt"
+        },
+        {
+          "number": "3.7",
+          "title": "Conflicts over Resources"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Global Population Dynamics and Challenges",
+      "sections": [
+        {
+          "number": "4.1",
+          "title": "The Growth of World Population"
+        },
+        {
+          "number": "4.2",
+          "title": "Factors Responsible for Accelerated Population Growth"
+        },
+        {
+          "number": "4.3",
+          "title": "International Migrations"
+        },
+        {
+          "number": "4.4",
+          "title": "Population Policies"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Geography and Economic Development",
+      "sections": [
+        {
+          "number": "5.1",
+          "title": "Effects of Geographic Location on Development"
+        },
+        {
+          "number": "5.2",
+          "title": "Climate Extremes and Poverty"
+        },
+        {
+          "number": "5.3",
+          "title": "Disadvantages of Landlocked Countries"
+        },
+        {
+          "number": "5.4",
+          "title": "Intraregional Trade in Africa"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Major Global Environmental Changes",
+      "sections": [
+        {
+          "number": "6.1",
+          "title": "Persistent Environmental Problems"
+        },
+        {
+          "number": "6.2",
+          "title": "Poverty–Environment Nexus"
+        },
+        {
+          "number": "6.3",
+          "title": "Environmental Degradation and Sustainable Development"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Geographic Issues and Public Concerns",
+      "sections": [
+        {
+          "number": "7.1",
+          "title": "Population-related Concerns of Our Contemporary World"
+        },
+        {
+          "number": "7.2",
+          "title": "Land Degradation and Desertification"
+        },
+        {
+          "number": "7.3",
+          "title": "Recurrent Drought and Famine"
+        },
+        {
+          "number": "7.4",
+          "title": "Deforestation"
+        },
+        {
+          "number": "7.5",
+          "title": "Worldwide Digital Divide"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Geospatial Information and Data Processing",
+      "sections": [
+        {
+          "number": "8.1",
+          "title": "Representation of Relief Features on Topographic Maps"
+        },
+        {
+          "number": "8.2",
+          "title": "Basic Concepts of Geographical Information Systems (GIS)"
+        },
+        {
+          "number": "8.3",
+          "title": "ArcMap and Its Main Tools"
+        }
+      ]
+    }
+  ]
+}

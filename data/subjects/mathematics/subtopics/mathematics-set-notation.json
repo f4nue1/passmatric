@@ -1,0 +1,390 @@
+{
+  "id": "mathematics-set-notation",
+  "summary": "What a set is, ways of describing sets (listing, rule, set-builder), and set vocabulary: elements, subsets, empty and universal sets.",
+  "keyPoints": [
+    "A set is a well-defined collection of objects called elements; x ∈ A means x is an element of A.",
+    "Sets are described by listing {1, 2, 3}, by a verbal rule, or in set-builder notation {x | x is an even number}.",
+    "The empty set ∅ = { } has no elements; the universal set U contains all elements under discussion.",
+    "A ⊆ B means every element of A is in B; A ⊂ B (proper subset) means A ⊆ B and A ≠ B.",
+    "A set with n elements has 2ⁿ subsets and 2ⁿ − 1 proper subsets."
+  ],
+  "notes": [
+    {
+      "heading": "Finite, infinite and equal sets",
+      "body": "A finite set has a countable number of elements; n(A) is the number of elements. An infinite set does not end, e.g. ℕ = {1, 2, 3, …}.\nEqual sets have exactly the same elements: {1, 2, 3} = {3, 1, 2}. Equivalent sets have the same number of elements."
+    },
+    {
+      "heading": "Well-defined",
+      "body": "'The set of tall students' is not well-defined because 'tall' is a matter of opinion. 'The set of students taller than 170 cm' is well-defined."
+    },
+    {
+      "heading": "Describing sets",
+      "body": "- **Listing (roster) method**: A = {2, 4, 6, 8}.\n- **Set-builder notation**: A = {x | x is an even number, 0 < x < 10}.\n- **Verbal description**: 'the set of even numbers between 0 and 10'.\n\nSymbols: ∈ (is an element of), ∉ (is not an element of), ⊆ (subset), ⊂ (proper subset), ∅ or { } (empty set), U or ξ (universal set), n(A) (number of elements).\n\nA set must be **well-defined**: it must be clear whether an object belongs (✓ 'prime numbers less than 20'; ✗ 'tall students')."
+    },
+    {
+      "heading": "Subsets and power sets",
+      "body": "- A ⊆ B if every element of A is in B.\n- **Proper subset** A ⊂ B: A ⊆ B and A ≠ B.\n- The empty set is a subset of every set; every set is a subset of itself.\n- A set with **n elements** has **2ⁿ subsets** and **2ⁿ − 1 proper subsets**.\n- **Power set** P(A): the set of all subsets of A.\n  A = {a, b} → P(A) = {∅, {a}, {b}, {a, b}} (4 subsets).\n\n**Equal sets**: same elements (order and repetition don't matter): {1, 2, 3} = {3, 1, 2}.\n**Equivalent sets**: same number of elements: {a, b, c} and {1, 2, 3}."
+    },
+    {
+      "heading": "Types of sets",
+      "body": "- **Finite**: countable number of elements: {days of the week}.\n- **Infinite**: unlimited: ℕ, {multiples of 3}.\n- **Empty (null)**: no elements: {x | x is a month with 32 days} = ∅.\n- **Singleton**: one element: {0} (note {0} ≠ ∅).\n- **Universal set**: contains all elements under discussion.\n- **Disjoint sets**: no common elements: A ∩ B = ∅."
+    },
+    {
+      "heading": "Set-builder notation in depth",
+      "body": "Set-builder notation describes a set by a rule rather than a list. It is written {x | condition on x} or {x : condition on x} and read 'the set of all x such that…'.\n\n- {x | x ∈ ℕ, x < 6} = {1, 2, 3, 4, 5}\n- {x | x ∈ ℤ, −2 ≤ x < 3} = {−2, −1, 0, 1, 2}\n- {x | x² = 9} = {−3, 3}\n- {x | x ∈ ℝ, x² = −1} = ∅ (no real number squares to −1)\n- {2n | n ∈ ℕ} = {2, 4, 6, …} (the even natural numbers)\n\nAlways check **which universal set** the variable comes from. {x | 1 < x < 4} has two elements if x ∈ ℕ ({2, 3}) but infinitely many if x ∈ ℝ (an interval).\n\n**Standard symbols**:\n- ∈ 'is an element of'; ∉ 'is not an element of'.\n- ⊆ 'is a subset of' (may be equal); ⊂ 'is a proper subset of' (strictly smaller).\n- ∅ or { } the empty set — note that {∅} is *not* empty; it has one element.\n- n(A) or |A| the number of elements (cardinality).\n- U the universal set; A′ (or Aᶜ) the complement of A.\n\n**Number sets**: ℕ natural numbers {1, 2, 3, …}; 𝕎 whole numbers {0, 1, 2, …}; ℤ integers; ℚ rational numbers; ℝ real numbers. Each is a subset of the next: ℕ ⊂ 𝕎 ⊂ ℤ ⊂ ℚ ⊂ ℝ.\n\n**Elements vs subsets**: if A = {1, {2}, 3}, then 1 ∈ A and {2} ∈ A, but 2 ∉ A. {1, 3} ⊆ A, and {{2}} ⊆ A. Exam questions often test exactly this distinction."
+    },
+    {
+      "heading": "Counting subsets and worked problems",
+      "body": "For a set with **n** elements:\n- number of subsets = **2ⁿ** (each element is either in or out);\n- number of proper subsets = **2ⁿ − 1**;\n- number of non-empty proper subsets = **2ⁿ − 2**;\n- number of subsets with exactly r elements = ⁿCᵣ.\n\n**Example 1.** A = {a, b, c}. Subsets: ∅, {a}, {b}, {c}, {a, b}, {a, c}, {b, c}, {a, b, c} — that is 2³ = 8. The power set P(A) is the set of all eight, so n(P(A)) = 8.\n\n**Example 2.** A set has 64 subsets. How many elements? 2ⁿ = 64 → n = 6.\n\n**Example 3.** How many subsets of {1, 2, 3, 4, 5} contain the element 1? Fix 1 inside; the other four elements are free: 2⁴ = 16.\n\n**Example 4.** Are A = {x | x² − 5x + 6 = 0} and B = {2, 3} equal? Solving gives x = 2 or 3, so A = B.\n\n**Equivalent vs equal sets**: equivalent sets have the same **number** of elements (A ~ B if n(A) = n(B)); equal sets have exactly the same **elements**. {1, 2, 3} and {a, b, c} are equivalent but not equal. Equal sets are always equivalent.\n\n**Common traps**:\n1. Repeated elements count once: {1, 1, 2} = {1, 2}, which has 2 elements.\n2. Order does not matter: {3, 1} = {1, 3}.\n3. ∅ is a subset of every set, and every set is a subset of itself.\n4. 0 is not the same as ∅, and {0} has one element.\n5. A well-defined set must have a clear rule for membership: 'tall students' is not well-defined, 'students taller than 170 cm' is."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Number of subsets",
+      "formula": "2ⁿ",
+      "where": "n = number of elements"
+    },
+    {
+      "name": "Number of proper subsets",
+      "formula": "2ⁿ − 1",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "A = {1, 2, 3, 4}. How many subsets and proper subsets does A have?",
+      "solution": "n = 4 → subsets = 2⁴ = 16; proper subsets = 16 − 1 = 15."
+    },
+    {
+      "question": "Write {x | x ∈ ℤ, −2 ≤ x < 3} by listing.",
+      "solution": "{−2, −1, 0, 1, 2}."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-set-notation-fc1",
+      "front": "Set",
+      "back": "A well-defined collection of objects (elements)."
+    },
+    {
+      "id": "mathematics-set-notation-fc2",
+      "front": "Meaning of x ∈ A",
+      "back": "x is an element of set A."
+    },
+    {
+      "id": "mathematics-set-notation-fc3",
+      "front": "Empty set",
+      "back": "A set with no elements: ∅ or { }."
+    },
+    {
+      "id": "mathematics-set-notation-fc4",
+      "front": "Number of subsets of a set with n elements",
+      "back": "2ⁿ."
+    },
+    {
+      "id": "mathematics-set-notation-fc5",
+      "front": "Proper subset",
+      "back": "A ⊂ B: every element of A is in B, and A ≠ B."
+    },
+    {
+      "id": "mathematics-set-notation-fc6",
+      "front": "Equivalent sets",
+      "back": "Sets with the same number of elements."
+    },
+    {
+      "id": "mathematics-set-notation-fc7",
+      "front": "Set-builder notation",
+      "back": "{x | condition}, e.g. {x | x is odd, x < 10}."
+    },
+    {
+      "id": "mathematics-set-notation-fc8",
+      "front": "Is {0} the empty set?",
+      "back": "No — it has one element."
+    },
+    {
+      "id": "mathematics-set-notation-fc9",
+      "front": "Power set",
+      "back": "Set of all subsets."
+    }
+  ],
+  "questions": [
+    {
+      "text": "How many subsets does {a, b, c, d} have?",
+      "options": {
+        "A": "8",
+        "B": "16",
+        "C": "15",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": "2⁴ = 16.",
+      "id": "mathematics-set-notation-q1"
+    },
+    {
+      "text": "Which is the empty set?",
+      "options": {
+        "A": "{0}",
+        "B": "{∅}",
+        "C": "{ }",
+        "D": "{ { } }"
+      },
+      "answer": "C",
+      "explanation": "{0} and {∅} each contain one element.",
+      "id": "mathematics-set-notation-q2"
+    },
+    {
+      "text": "If A = {x | x is a prime number less than 10}, then n(A) =",
+      "options": {
+        "A": "3",
+        "B": "5",
+        "C": "6",
+        "D": "4"
+      },
+      "answer": "D",
+      "explanation": "A = {2, 3, 5, 7}.",
+      "id": "mathematics-set-notation-q3"
+    },
+    {
+      "text": "Which collection is a set?",
+      "options": {
+        "A": "Months with 31 days",
+        "B": "Beautiful cities in Ethiopia",
+        "C": "Good students",
+        "D": "Hard questions"
+      },
+      "answer": "A",
+      "explanation": "Only this one is well-defined.",
+      "id": "mathematics-set-notation-q4"
+    },
+    {
+      "text": "How many proper subsets does a set with 3 elements have?",
+      "options": {
+        "A": "7",
+        "B": "8",
+        "C": "6",
+        "D": "3"
+      },
+      "answer": "A",
+      "explanation": "2³ − 1 = 7.",
+      "id": "mathematics-set-notation-q5"
+    },
+    {
+      "text": "A set with 5 elements has how many subsets?",
+      "options": {
+        "A": "10",
+        "B": "25",
+        "C": "31",
+        "D": "32"
+      },
+      "answer": "D",
+      "explanation": "2⁵.",
+      "id": "mathematics-set-notation-q6"
+    },
+    {
+      "text": "Which is a well-defined set?",
+      "options": {
+        "A": "Prime numbers less than 10",
+        "B": "Beautiful cities",
+        "C": "Good books",
+        "D": "Tall students"
+      },
+      "answer": "A",
+      "explanation": "Clear membership.",
+      "id": "mathematics-set-notation-q7"
+    },
+    {
+      "text": "Which set is empty?",
+      "options": {
+        "A": "{0}",
+        "B": "{x | x² = −1, x ∈ ℝ}",
+        "C": "{x | x is an even prime}",
+        "D": "{∅}"
+      },
+      "answer": "B",
+      "explanation": "No real solution.",
+      "id": "mathematics-set-notation-q8"
+    },
+    {
+      "text": "A = {a, b, c}. The number of proper subsets is:",
+      "options": {
+        "A": "6",
+        "B": "8",
+        "C": "7",
+        "D": "3"
+      },
+      "answer": "C",
+      "explanation": "2³ − 1.",
+      "id": "mathematics-set-notation-q9"
+    },
+    {
+      "text": "{1, 2, 3} and {a, b, c} are:",
+      "options": {
+        "A": "equal",
+        "B": "disjoint and equal",
+        "C": "subsets of each other",
+        "D": "equivalent"
+      },
+      "answer": "D",
+      "explanation": "Same size.",
+      "id": "mathematics-set-notation-q10"
+    },
+    {
+      "id": "mathematics-set-notation-q11",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q1.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-set-notation-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q2.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-set-notation-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q30.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-set-notation-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q11.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-set-notation-q15",
+      "text": "Question 14 (shown above). In the printed sets, X = {0, 1, 2, …, 9, 10}.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q14.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-set-notation-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q33.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-set-notation-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q17.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-set-notation-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q1.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-set-notation-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q27.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-set-notation-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q34.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-set-notation-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q35.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-set-notation-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q59.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "A has 3 elements (−1, ∅ and {0, −1}), so it has 2³ = 8 subsets.",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    }
+  ]
+}

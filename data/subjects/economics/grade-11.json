@@ -1,0 +1,205 @@
+{
+  "subject": "economics",
+  "grade": 11,
+  "book": "Economics Student Textbook, Grade 11 (new curriculum)",
+  "units": [
+    {
+      "number": 1,
+      "title": "Theory of Consumer Behaviour and Demand",
+      "sections": [
+        {
+          "number": "1.1",
+          "title": "Review of the Cardinal Utility Approach"
+        },
+        {
+          "number": "1.2",
+          "title": "The Ordinal Utility Theory and Preferences"
+        },
+        {
+          "number": "1.3",
+          "title": "The Budget Line (Price Line)"
+        },
+        {
+          "number": "1.4",
+          "title": "Optimum of the Consumer"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Market Structure and the Decisions of Firms",
+      "sections": [
+        {
+          "number": "2.1",
+          "title": "Review of Market Structures"
+        },
+        {
+          "number": "2.2",
+          "title": "Perfect Competition"
+        },
+        {
+          "number": "2.3",
+          "title": "Pure Monopoly"
+        },
+        {
+          "number": "2.4",
+          "title": "Monopolistic Competition"
+        },
+        {
+          "number": "2.5",
+          "title": "Oligopoly"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "National Income Accounting",
+      "sections": [
+        {
+          "number": "3.1",
+          "title": "Nature and Importance of National Income Accounts"
+        },
+        {
+          "number": "3.2",
+          "title": "Gross Domestic Product (GDP) and Gross National Product (GNP)"
+        },
+        {
+          "number": "3.3",
+          "title": "Approaches to Measuring National Income"
+        },
+        {
+          "number": "3.4",
+          "title": "Problems with GDP Measurement"
+        },
+        {
+          "number": "3.5",
+          "title": "The GDP Deflator and the Consumer Price Index"
+        },
+        {
+          "number": "3.6",
+          "title": "Other Measures of National Income"
+        },
+        {
+          "number": "3.7",
+          "title": "GDP and Income Distribution"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Consumption, Saving and Investment",
+      "sections": [
+        {
+          "number": "4.1",
+          "title": "Consumption"
+        },
+        {
+          "number": "4.2",
+          "title": "Saving"
+        },
+        {
+          "number": "4.3",
+          "title": "Relationship between Saving and Consumption"
+        },
+        {
+          "number": "4.4",
+          "title": "Investment"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Trade and Finance",
+      "sections": [
+        {
+          "number": "5.1",
+          "title": "Overview of Domestic Trade"
+        },
+        {
+          "number": "5.2",
+          "title": "Basis of International Trade"
+        },
+        {
+          "number": "5.3",
+          "title": "Basic Theories of International Trade"
+        },
+        {
+          "number": "5.4",
+          "title": "Balance of Payments Components"
+        },
+        {
+          "number": "5.5",
+          "title": "Trade Policies and Strategies"
+        },
+        {
+          "number": "5.6",
+          "title": "Exchange Rate Determination"
+        },
+        {
+          "number": "5.7",
+          "title": "Regional Integration and Globalization in the Ethiopian Context"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Economic Development",
+      "sections": [
+        {
+          "number": "6.1",
+          "title": "Economic Growth and Economic Development"
+        },
+        {
+          "number": "6.2",
+          "title": "Measures of Productivity"
+        },
+        {
+          "number": "6.3",
+          "title": "Human Development Index (HDI)"
+        },
+        {
+          "number": "6.4",
+          "title": "The Capability Approach"
+        },
+        {
+          "number": "6.5",
+          "title": "Sustainable Development"
+        },
+        {
+          "number": "6.6",
+          "title": "Millennium Development Goals (2000–2015)"
+        },
+        {
+          "number": "6.7",
+          "title": "Sustainable Development Goals (2015–2030)"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Main Sectors, Sectoral Policies and Strategies of Ethiopia",
+      "sections": [
+        {
+          "number": "7.1",
+          "title": "Overview of Agricultural Policies and Strategies"
+        },
+        {
+          "number": "7.2",
+          "title": "Specific Policies and Strategies of the Agricultural Sector"
+        },
+        {
+          "number": "7.3",
+          "title": "Problems of the Agricultural Sector"
+        },
+        {
+          "number": "7.4",
+          "title": "Specific Policies and Strategies of the Industrial Sector"
+        },
+        {
+          "number": "7.5",
+          "title": "Service Sector Policies and Strategies in Ethiopia"
+        }
+      ]
+    }
+  ]
+}

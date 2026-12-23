@@ -1,0 +1,323 @@
+{
+  "id": "chemistry-manufacturing",
+  "summary": "Industrial manufacture of ammonia (Haber), nitric acid (Ostwald), fertilisers, sulphuric acid (contact process) and sodium hydroxide.",
+  "keyPoints": [
+    "Haber process: N₂ + 3H₂ ⇌ 2NH₃, iron catalyst, about 450 °C and 200 atm.",
+    "Ostwald process: NH₃ is oxidized (Pt catalyst) to NO, then NO₂, then absorbed in water to give HNO₃.",
+    "Contact process: S → SO₂ → SO₃ (V₂O₅ catalyst, 450 °C, 1–2 atm) → dissolved in H₂SO₄ to give oleum → diluted.",
+    "Fertilisers supply N, P and K: ammonium nitrate, urea, ammonium sulphate, DAP, superphosphate, potassium salts.",
+    "NaOH and Cl₂ are made by electrolysis of brine (membrane cell)."
+  ],
+  "notes": [
+    {
+      "heading": "Haber process",
+      "body": "N₂ from air, H₂ from natural gas. Exothermic, fewer gas moles on the right: high pressure and low temperature favour ammonia. 450 °C is a compromise for a reasonable rate; 200 atm balances yield with equipment cost. Unreacted gases are recycled. Ammonia is used for fertilisers, nitric acid and cleaning products."
+    },
+    {
+      "heading": "Contact process",
+      "body": "2SO₂ + O₂ ⇌ 2SO₃ (ΔH negative). SO₃ is absorbed in concentrated H₂SO₄ to form oleum (H₂S₂O₇), which is then diluted, because dissolving SO₃ directly in water forms an acid mist.\nUses of H₂SO₄: fertilisers, car batteries, detergents, dehydrating agent."
+    },
+    {
+      "heading": "Fertilisers",
+      "body": "N for leaf growth, P for roots, K for flowers and fruit. Urea CO(NH₂)₂ is 46% N. DAP (diammonium phosphate) and NPS blends are widely used in Ethiopia. Overuse causes eutrophication and soil acidity."
+    },
+    {
+      "heading": "Haber process conditions and economics",
+      "body": "**N₂(g) + 3H₂(g) ⇌ 2NH₃(g)**, ΔH = −92 kJ/mol.\n- **Raw materials**: N₂ from air (fractional distillation); H₂ from natural gas (CH₄ + H₂O → CO + 3H₂) or electrolysis of water.\n- **Conditions**:\n  - **Temperature ~450°C**: a **compromise** — lower temperature gives a higher yield (exothermic) but a too-slow rate.\n  - **Pressure ~200 atm**: high pressure favours fewer moles (4 → 2) and increases rate; higher pressures would cost too much in equipment and energy.\n  - **Iron catalyst** (with promoters): increases rate.\n- Yield per pass ~15%; NH₃ is **liquefied** and removed; unreacted N₂ and H₂ are **recycled** — overall conversion ~98%.\n\n**Uses of ammonia**: fertilisers (~80%: urea, ammonium nitrate, ammonium sulfate, DAP), nitric acid, explosives, nylon, cleaning products, refrigerant.\n\nEthiopia imports most of its fertiliser (urea, DAP, NPS); fertiliser factories (e.g. planned plants using natural gas from the Ogaden/Calub fields) aim to reduce imports."
+    },
+    {
+      "heading": "Contact process and other industrial processes",
+      "body": "**Contact process (sulfuric acid)**:\n1. Burn sulfur: S + O₂ → SO₂.\n2. **2SO₂ + O₂ ⇌ 2SO₃** (ΔH negative) — **450°C, 1–2 atm, V₂O₅ catalyst** (~99% conversion even at low pressure, so high pressure is not needed).\n3. SO₃ is absorbed in concentrated H₂SO₄ → **oleum** (H₂S₂O₇) — *not* directly in water (that forms a dangerous acid mist).\n4. Oleum + water → 2H₂SO₄.\n- Uses: fertilisers (superphosphate, ammonium sulfate), car batteries, detergents, paints, refining, leather tanning.\n\n**Ostwald process (nitric acid)**: 4NH₃ + 5O₂ → 4NO + 6H₂O (Pt–Rh catalyst, ~850°C); 2NO + O₂ → 2NO₂; 4NO₂ + O₂ + 2H₂O → 4HNO₃. Used for fertilisers (NH₄NO₃) and explosives.\n\n**Solvay process (sodium carbonate)**: NaCl + NH₃ + CO₂ + H₂O → NaHCO₃ + NH₄Cl; heating NaHCO₃ gives Na₂CO₃ (glass, soap, paper).\n\n**Fertilisers — NPK**: N (leaf growth), P (roots), K (flowers, fruit, disease resistance). Overuse causes **eutrophication** and soil acidification."
+    },
+    {
+      "heading": "Nitric acid, fertiliser chemistry and calculations",
+      "body": "**Making nitric acid (Ostwald process)**:\n1. Ammonia is oxidised over a **platinum–rhodium gauze** catalyst at about 900°C: 4NH₃ + 5O₂ → 4NO + 6H₂O.\n2. NO is cooled and oxidised: 2NO + O₂ → 2NO₂.\n3. NO₂ is absorbed in water with more air: 4NO₂ + O₂ + 2H₂O → 4HNO₃.\n**Uses of HNO₃**: ammonium nitrate fertiliser (NH₃ + HNO₃ → NH₄NO₃), explosives for mining and quarrying, dyes, nylon.\n\n**Main fertilisers**:\n- **Urea** CO(NH₂)₂ — 46.7% N (made from NH₃ and CO₂); the most-used N fertiliser in Ethiopia.\n- **Ammonium nitrate** NH₄NO₃ — 35% N.\n- **Ammonium sulfate** (NH₄)₂SO₄ — 21% N plus sulfur.\n- **Diammonium phosphate (DAP)** (NH₄)₂HPO₄ — supplies N and P (18-46-0).\n- **NPS and NPSB blends** — introduced in Ethiopia after soil mapping (EthioSIS) showed widespread sulfur, boron and zinc deficiencies.\n- **Potassium chloride (potash)** — K.\n\n**Percentage nitrogen calculation**: % N in NH₄NO₃ = 28/80 × 100 = **35%**; in urea = 28/60 × 100 ≈ **46.7%**; in (NH₄)₂SO₄ = 28/132 × 100 ≈ **21.2%**. Urea delivers the most nitrogen per kilogram (and per transport cost).\n\n**NPK labelling**: a 20-10-10 bag contains 20% N, 10% P₂O₅, 10% K₂O by mass.\n\n**Fertiliser problems**: excess runs off into water causing **eutrophication**; nitrate in drinking water is harmful to babies; overuse of ammonium fertilisers acidifies soils; ammonium nitrate can be explosive if stored badly (Beirut 2020).\n\n**Good practice**: soil testing, correct doses at the right time, combining with compost and manure (integrated soil fertility management), legume rotation.\n\n**Ethiopia's fertiliser supply**: almost all chemical fertiliser is imported (several million tonnes a year), a major cost; plans exist to produce urea from Ogaden natural gas and fertilisers from Danakil potash, and the Dangote Group agreed in 2025 to build a large urea plant at Gode."
+    }
+  ],
+  "examples": [
+    {
+      "question": "Calculate the percentage of nitrogen in urea, CO(NH₂)₂, and in ammonium nitrate, NH₄NO₃. Which supplies more nitrogen per kg? (C = 12, N = 14, O = 16, H = 1)",
+      "solution": "Urea: M = 60, N = 28 → 46.7%. NH₄NO₃: M = 80, N = 28 → 35%. Urea supplies more nitrogen per kg."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-manufacturing-fc1",
+      "front": "Haber process equation",
+      "back": "N₂ + 3H₂ ⇌ 2NH₃."
+    },
+    {
+      "id": "chemistry-manufacturing-fc2",
+      "front": "Haber process conditions",
+      "back": "Iron catalyst, ~450 °C, ~200 atm."
+    },
+    {
+      "id": "chemistry-manufacturing-fc3",
+      "front": "Catalyst in the contact process",
+      "back": "Vanadium(V) oxide, V₂O₅."
+    },
+    {
+      "id": "chemistry-manufacturing-fc4",
+      "front": "Why is SO₃ not dissolved directly in water?",
+      "back": "It forms a dangerous acid mist."
+    },
+    {
+      "id": "chemistry-manufacturing-fc5",
+      "front": "Catalyst in the Ostwald process",
+      "back": "Platinum (Pt–Rh gauze)."
+    },
+    {
+      "id": "chemistry-manufacturing-fc6",
+      "front": "Three main plant nutrients in fertilisers",
+      "back": "Nitrogen, phosphorus, potassium (NPK)."
+    },
+    {
+      "id": "chemistry-manufacturing-fc7",
+      "front": "Percentage nitrogen in urea",
+      "back": "About 46%."
+    },
+    {
+      "id": "chemistry-manufacturing-fc8",
+      "front": "Contact process catalyst",
+      "back": "V₂O₅."
+    },
+    {
+      "id": "chemistry-manufacturing-fc9",
+      "front": "Why SO₃ is not absorbed directly in water",
+      "back": "It forms a dangerous acid mist."
+    },
+    {
+      "id": "chemistry-manufacturing-fc10",
+      "front": "Ostwald process makes",
+      "back": "Nitric acid."
+    },
+    {
+      "id": "chemistry-manufacturing-fc11",
+      "front": "NPK nutrients",
+      "back": "Nitrogen, phosphorus, potassium."
+    }
+  ],
+  "questions": [
+    {
+      "text": "In the Haber process, a high pressure is used because:",
+      "options": {
+        "A": "there are fewer gas moles on the product side",
+        "B": "the reaction is endothermic",
+        "C": "it lowers the cost",
+        "D": "it slows the reaction"
+      },
+      "answer": "A",
+      "explanation": "Le Chatelier: pressure favours fewer gas moles.",
+      "id": "chemistry-manufacturing-q1"
+    },
+    {
+      "text": "The catalyst in the contact process is:",
+      "options": {
+        "A": "iron",
+        "B": "vanadium(V) oxide",
+        "C": "platinum",
+        "D": "nickel"
+      },
+      "answer": "B",
+      "explanation": "V₂O₅.",
+      "id": "chemistry-manufacturing-q2"
+    },
+    {
+      "text": "Nitric acid is made industrially by the:",
+      "options": {
+        "A": "Haber process",
+        "B": "contact process",
+        "C": "Ostwald process",
+        "D": "Solvay process"
+      },
+      "answer": "C",
+      "explanation": "Catalytic oxidation of ammonia.",
+      "id": "chemistry-manufacturing-q3"
+    },
+    {
+      "text": "Which nutrient mainly promotes leafy growth?",
+      "options": {
+        "A": "Phosphorus",
+        "B": "Nitrogen",
+        "C": "Potassium",
+        "D": "Calcium"
+      },
+      "answer": "B",
+      "explanation": "N is needed for proteins and chlorophyll.",
+      "id": "chemistry-manufacturing-q4"
+    },
+    {
+      "text": "Why is a temperature of about 450 °C used in the Haber process?",
+      "options": {
+        "A": "It gives the highest yield",
+        "B": "The catalyst melts at lower temperatures",
+        "C": "It is a compromise between rate and yield",
+        "D": "Ammonia decomposes below it"
+      },
+      "answer": "C",
+      "explanation": "Lower temperature gives more yield but is too slow.",
+      "id": "chemistry-manufacturing-q5"
+    },
+    {
+      "text": "Why is 450°C used in the Haber process instead of a lower temperature?",
+      "options": {
+        "A": "Higher yield",
+        "B": "Catalyst melts below it",
+        "C": "Ammonia decomposes",
+        "D": "Acceptable rate (compromise)"
+      },
+      "answer": "D",
+      "explanation": "Compromise.",
+      "id": "chemistry-manufacturing-q6"
+    },
+    {
+      "text": "In the Contact process, SO₃ is absorbed in:",
+      "options": {
+        "A": "concentrated H₂SO₄",
+        "B": "water",
+        "C": "dilute HCl",
+        "D": "NaOH"
+      },
+      "answer": "A",
+      "explanation": "Forms oleum.",
+      "id": "chemistry-manufacturing-q7"
+    },
+    {
+      "text": "The catalyst in the Ostwald process is:",
+      "options": {
+        "A": "iron",
+        "B": "V₂O₅",
+        "C": "platinum–rhodium",
+        "D": "nickel"
+      },
+      "answer": "C",
+      "explanation": "Pt–Rh.",
+      "id": "chemistry-manufacturing-q8"
+    },
+    {
+      "text": "Which fertiliser has the highest nitrogen percentage?",
+      "options": {
+        "A": "Ammonium sulfate",
+        "B": "Urea",
+        "C": "Ammonium nitrate",
+        "D": "DAP"
+      },
+      "answer": "B",
+      "explanation": "46.7%.",
+      "id": "chemistry-manufacturing-q9"
+    },
+    {
+      "text": "Increasing pressure in the Haber process:",
+      "options": {
+        "A": "increases yield",
+        "B": "decreases yield",
+        "C": "has no effect",
+        "D": "stops the reaction"
+      },
+      "answer": "A",
+      "explanation": "Fewer moles.",
+      "id": "chemistry-manufacturing-q10"
+    },
+    {
+      "text": "Unreacted gases in the Haber process are:",
+      "options": {
+        "A": "released to air",
+        "B": "burned",
+        "C": "recycled",
+        "D": "dissolved in water"
+      },
+      "answer": "C",
+      "explanation": "Recycled.",
+      "id": "chemistry-manufacturing-q11"
+    },
+    {
+      "id": "chemistry-manufacturing-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q61.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-manufacturing-q13",
+      "text": "Which of the following would decrease ammonia production in the Haber process?",
+      "options": {
+        "A": "Increasing nitrogen concentration",
+        "B": "Removing ammonia as it is formed",
+        "C": "Increasing temperature significantly",
+        "D": "Using an iron catalyst"
+      },
+      "answer": "C",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-manufacturing-q14",
+      "text": "Which of the following is NOT true about the industrial production of sodium carbonate (Na₂CO₃)?",
+      "options": {
+        "A": "The raw materials are brine (NaCl), limestone (CaCO₃), ammonia and water",
+        "B": "The by-product of making Na₂CO₃ in the Solvay process is CaCl₂",
+        "C": "Burning coke in the Solvay process is required to provide heat energy",
+        "D": "The Solvay process is the industrial manufacturing process of Na₂SO₄"
+      },
+      "answer": "D",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-manufacturing-q15",
+      "text": "What is the primary raw material used in the Ostwald process for manufacturing nitric acid?",
+      "options": {
+        "A": "Ammonia (NH3)",
+        "B": "Nitrogen gas (N2)",
+        "C": "Nitric oxide (NO)",
+        "D": "Sodium nitrate (NaNO3)"
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-manufacturing-q16",
+      "text": "The primary source of nitrogen for ammonia production is:",
+      "options": {
+        "A": "Natural gas",
+        "B": "Ammonia",
+        "C": "Air",
+        "D": "Water"
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-manufacturing-q17",
+      "text": "Which of the following are the correct steps in sulphuric acid (98%) manufacturing process?",
+      "options": {
+        "A": "Sulphur→SO2 → H2S2O7 →H2SO4",
+        "B": "Sulphur→SO2 →SO3 → H2S2O7 →H2SO4",
+        "C": "Sulphur→SO2 →SO3 → H2S2O7 →H2SO3",
+        "D": "Sulphur→SO2 →SO3 → H2SO4 → H2S2O7"
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-manufacturing-q18",
+      "text": "The catalyst typically used in the Contact process is:",
+      "options": {
+        "A": "Platinum",
+        "B": "Nickel",
+        "C": "Iron oxide",
+        "D": "Vanadium pentoxide"
+      },
+      "answer": "D",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

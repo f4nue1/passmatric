@@ -1,0 +1,864 @@
+{
+  "id": "physics-work-energy-power",
+  "summary": "Work done by a force, kinetic and potential energy, the work–energy theorem and power.",
+  "keyPoints": [
+    "Work W = F d cos θ; unit joule (J). No work is done if there is no displacement or the force is perpendicular to it.",
+    "Kinetic energy KE = ½mv²; gravitational potential energy PE = mgh.",
+    "Work–energy theorem: net work done on a body = change in its kinetic energy.",
+    "Power = work ÷ time = energy transferred ÷ time; unit watt (W). Also P = Fv.",
+    "Elastic potential energy of a spring = ½kx²."
+  ],
+  "notes": [
+    {
+      "heading": "Work",
+      "body": "Work is done when a force moves its point of application. W = F × d × cos θ, where θ is the angle between the force and the displacement.\n\n• Carrying a bag horizontally at constant height: the lifting force is vertical, the motion horizontal, so no work is done by it.\n• Holding a heavy box still: tiring, but no work in the physics sense (d = 0).\n• Friction does negative work: it removes energy."
+    },
+    {
+      "heading": "Kinetic and potential energy",
+      "body": "Energy is the capacity to do work.\n• Kinetic energy (motion): KE = ½mv². Doubling the speed makes KE four times larger.\n• Gravitational PE (height): PE = mgh, measured from a chosen zero level.\n• Elastic PE (stretched spring): ½kx²."
+    },
+    {
+      "heading": "Work–energy theorem",
+      "body": "W_net = ΔKE = ½mv² − ½mu². A braking car: the friction work equals the kinetic energy lost."
+    },
+    {
+      "heading": "Power",
+      "body": "Power is the rate of doing work: P = W ÷ t. 1 watt = 1 joule per second. 1 horsepower ≈ 746 W.\n\nA 60 kg student climbing 3 m of stairs in 6 s gains 60 × 10 × 3 = 1800 J, so develops 300 W.\nFor a vehicle moving at steady speed v against a force F: P = Fv."
+    },
+    {
+      "heading": "Work at an angle, power and efficiency problems",
+      "body": "**Work done** W = F s cos θ, where θ is the angle between force and displacement.\n- θ = 0°: W = Fs (maximum).\n- θ = 90°: **W = 0** (e.g. carrying a bag horizontally at constant height; a satellite in circular orbit; the normal force).\n- θ = 180°: negative work (friction opposing motion).\n\nExample: pulling a cart 20 m with 50 N at 60° to the ground: W = 50 × 20 × 0.5 = **500 J**.\n\n**Power**: P = W/t = E/t; also **P = Fv** for a constant force at constant velocity. 1 W = 1 J/s; 1 horsepower ≈ 746 W.\nExample: a car's engine exerts 2 000 N to keep a steady 25 m/s against resistance → P = 50 000 W = **50 kW**.\n\n**Lifting problems**: a 60 kg student runs up stairs 4 m high in 6 s → P = mgh/t = 60 × 10 × 4/6 = **400 W**.\n\n**Electrical energy units**: 1 kWh = 1 000 W × 3 600 s = **3.6 × 10⁶ J** — what EEU (Ethiopian Electric Utility) bills customers for.\n\n**Efficiency** = useful output ÷ total input × 100%.\nA motor uses 2 000 J to lift a 50 kg load 3 m → useful = 1 500 J → efficiency = **75%**."
+    },
+    {
+      "heading": "Worked problems linking work, energy and power",
+      "body": "**Example 1 — lifting**: a farmer lifts a 25 kg sack of teff onto a donkey's back 1.2 m high. Work = mgh = 25 × 10 × 1.2 = **300 J**. If it takes 2 s, power = **150 W**.\n\n**Example 2 — climbing stairs**: a 60 kg student runs up 30 steps, each 0.2 m high, in 8 s. Height = 6 m → work = 60 × 10 × 6 = 3 600 J → power = **450 W**. (Measuring your own power this way is a classic experiment.)\n\n**Example 3 — work–energy theorem**: a 1 200 kg car speeds up from 10 m/s to 20 m/s. Work done by the net force = ΔKE = ½ × 1 200 × (400 − 100) = **180 000 J**. If this happens over 150 m, the average net force = 180 000/150 = **1 200 N**.\n\n**Example 4 — braking**: the same car stops from 20 m/s with a braking force of 6 000 N. KE = 240 000 J = F × d → d = **40 m**. Doubling the speed would need four times the distance.\n\n**Example 5 — pump**: a pump lifts 500 L of water (500 kg) per minute from a well 12 m deep. Power = mgh/t = 500 × 10 × 12/60 = **1 000 W** of useful power; with 50% efficiency the motor needs **2 kW**.\n\n**Example 6 — power and velocity**: a truck's engine delivers 60 kW while moving at a steady 15 m/s. The driving force (equal to total resistance) = P/v = **4 000 N**.\n\n**Key units**: 1 J = 1 N·m; 1 W = 1 J/s; 1 kWh = 3.6 MJ; 1 horsepower ≈ 746 W.\n\n**When is no work done?** When there is no displacement (pushing a wall), or the force is perpendicular to the motion (carrying a load horizontally, a satellite's circular orbit)."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Work",
+      "formula": "W = F d cos θ",
+      "where": "θ = angle between force and displacement"
+    },
+    {
+      "name": "Kinetic energy",
+      "formula": "KE = ½mv²",
+      "where": ""
+    },
+    {
+      "name": "Potential energy",
+      "formula": "PE = mgh",
+      "where": "h = height above the zero level"
+    },
+    {
+      "name": "Power",
+      "formula": "P = W ÷ t = Fv",
+      "where": "unit: watt (W)"
+    }
+  ],
+  "examples": [
+    {
+      "question": "A water pump lifts 600 kg of water through a height of 10 m in 2 minutes. Find the useful power output and the input power if the pump is 80% efficient (g = 10).",
+      "solution": "Useful work = 600 × 10 × 10 = 60 000 J. Useful power = 60 000/120 = 500 W. Input power = 500/0.80 = 625 W."
+    },
+    {
+      "question": "A 1 000 kg car accelerates from 10 m/s to 20 m/s. How much work does the net force do?",
+      "solution": "W = ΔKE = ½(1 000)(400 − 100) = 150 000 J = 150 kJ."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-work-energy-power-fc1",
+      "front": "Work formula",
+      "back": "W = F d cos θ."
+    },
+    {
+      "id": "physics-work-energy-power-fc2",
+      "front": "SI unit of work and energy",
+      "back": "The joule (J) = 1 N·m."
+    },
+    {
+      "id": "physics-work-energy-power-fc3",
+      "front": "Kinetic energy",
+      "back": "KE = ½mv²."
+    },
+    {
+      "id": "physics-work-energy-power-fc4",
+      "front": "Gravitational potential energy",
+      "back": "PE = mgh."
+    },
+    {
+      "id": "physics-work-energy-power-fc5",
+      "front": "Work–energy theorem",
+      "back": "Net work done = change in kinetic energy."
+    },
+    {
+      "id": "physics-work-energy-power-fc6",
+      "front": "Power",
+      "back": "P = W ÷ t, unit watt (W) = J/s."
+    },
+    {
+      "id": "physics-work-energy-power-fc7",
+      "front": "Power in terms of force and velocity",
+      "back": "P = Fv."
+    },
+    {
+      "id": "physics-work-energy-power-fc8",
+      "front": "Work done carrying a bag horizontally at constant height",
+      "back": "Zero by the vertical supporting force (force ⟂ displacement)."
+    },
+    {
+      "id": "physics-work-energy-power-fc9",
+      "front": "Work with force at angle θ",
+      "back": "W = Fs cos θ."
+    },
+    {
+      "id": "physics-work-energy-power-fc10",
+      "front": "Power from force and velocity",
+      "back": "P = Fv."
+    },
+    {
+      "id": "physics-work-energy-power-fc11",
+      "front": "1 kWh in joules",
+      "back": "3.6 × 10⁶ J."
+    },
+    {
+      "id": "physics-work-energy-power-fc12",
+      "front": "Work done by a force perpendicular to motion",
+      "back": "Zero."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A 50 N force pushes a box 4 m along the floor in the direction of the force. Work done?",
+      "options": {
+        "A": "12.5 J",
+        "B": "54 J",
+        "C": "0.08 J",
+        "D": "200 J"
+      },
+      "answer": "D",
+      "explanation": "W = Fd = 50 × 4 = 200 J.",
+      "id": "physics-work-energy-power-q1"
+    },
+    {
+      "text": "A 2 kg ball moves at 3 m/s. What is its kinetic energy?",
+      "options": {
+        "A": "9 J",
+        "B": "3 J",
+        "C": "6 J",
+        "D": "18 J"
+      },
+      "answer": "A",
+      "explanation": "KE = ½ × 2 × 3² = 9 J.",
+      "id": "physics-work-energy-power-q2"
+    },
+    {
+      "text": "If a car's speed doubles, its kinetic energy becomes:",
+      "options": {
+        "A": "twice as large",
+        "B": "four times as large",
+        "C": "half as large",
+        "D": "unchanged"
+      },
+      "answer": "B",
+      "explanation": "KE ∝ v², so 2² = 4 times.",
+      "id": "physics-work-energy-power-q3"
+    },
+    {
+      "text": "A 40 kg student climbs 5 m in 10 s. What is the student's power? (g = 10 N/kg)",
+      "options": {
+        "A": "20 W",
+        "B": "2000 W",
+        "C": "200 W",
+        "D": "400 W"
+      },
+      "answer": "C",
+      "explanation": "Work = mgh = 40 × 10 × 5 = 2000 J. P = 2000 ÷ 10 = 200 W.",
+      "id": "physics-work-energy-power-q4"
+    },
+    {
+      "text": "In which case is NO work done on the object?",
+      "options": {
+        "A": "Holding a heavy bag still",
+        "B": "Lifting a box onto a shelf",
+        "C": "Pushing a cart along a road",
+        "D": "A falling stone"
+      },
+      "answer": "A",
+      "explanation": "There is no displacement, so W = Fd = 0.",
+      "id": "physics-work-energy-power-q5"
+    },
+    {
+      "text": "A 1 kg book is lifted 2 m. What potential energy does it gain? (g = 10 N/kg)",
+      "options": {
+        "A": "2 J",
+        "B": "10 J",
+        "C": "20 J",
+        "D": "0.2 J"
+      },
+      "answer": "C",
+      "explanation": "PE = mgh = 1 × 10 × 2 = 20 J.",
+      "id": "physics-work-energy-power-q6"
+    },
+    {
+      "text": "A 40 N force moves an object 5 m in its direction. Work done:",
+      "options": {
+        "A": "200 J",
+        "B": "8 J",
+        "C": "45 J",
+        "D": "35 J"
+      },
+      "answer": "A",
+      "explanation": "40 × 5.",
+      "id": "physics-work-energy-power-q7"
+    },
+    {
+      "text": "Work done by the normal force on a box sliding horizontally:",
+      "options": {
+        "A": "mgs",
+        "B": "negative",
+        "C": "zero",
+        "D": "μmgs"
+      },
+      "answer": "C",
+      "explanation": "Perpendicular.",
+      "id": "physics-work-energy-power-q8"
+    },
+    {
+      "text": "A machine does 3 000 J of work in 1 minute. Its power:",
+      "options": {
+        "A": "50 W",
+        "B": "3 000 W",
+        "C": "180 kW",
+        "D": "500 W"
+      },
+      "answer": "A",
+      "explanation": "3000/60.",
+      "id": "physics-work-energy-power-q9"
+    },
+    {
+      "text": "A 50 kg person climbs 6 m in 10 s (g = 10). Power:",
+      "options": {
+        "A": "3 000 W",
+        "B": "30 W",
+        "C": "500 W",
+        "D": "300 W"
+      },
+      "answer": "D",
+      "explanation": "3000/10.",
+      "id": "physics-work-energy-power-q10"
+    },
+    {
+      "text": "A 2 kW heater used for 3 hours uses:",
+      "options": {
+        "A": "0.67 kWh",
+        "B": "6 kWh",
+        "C": "5 kWh",
+        "D": "6 000 kWh"
+      },
+      "answer": "B",
+      "explanation": "2 × 3.",
+      "id": "physics-work-energy-power-q11"
+    },
+    {
+      "text": "A truck moves at 20 m/s with a driving force of 5 000 N. Power:",
+      "options": {
+        "A": "250 W",
+        "B": "25 kW",
+        "C": "4 kW",
+        "D": "100 kW"
+      },
+      "answer": "D",
+      "explanation": "Fv.",
+      "id": "physics-work-energy-power-q12"
+    },
+    {
+      "id": "physics-work-energy-power-q13",
+      "text": "Suppose that you are given a mass attached to a spring and oscillates up and down. This mass-spring system has maximum gravitational potential energy (GPE), elastic potential energy (EPE) and kinetic energy (KE) at the",
+      "options": {
+        "A": "middle, top and bottom respectively.",
+        "B": "middle, bottom and top respectively.",
+        "C": "bottom, middle and top respectively.",
+        "D": "top, bottom and middle respectively."
+      },
+      "answer": "D",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q27.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q32.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q46.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "W = F·r = 5 × 4 + 3 × 10 + 1 × 0 = 50 J.",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q48.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "F = P/v = 7500/20 = 375 N.",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q49.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q8.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "Deceleration = g sin 30° + f/m = 5 + 15/4 = 8.75 m/s², so d = 8²/(2 × 8.75) ≈ 3.66 m.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q29.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "½kx² = ½ × 2000 × 0.02² = 0.4 J. Friction work = 10 × 0.02 = 0.2 J. KE = 0.2 J = ½ × 1.6v², so v = 0.5 m/s = 50 cm/s.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q33.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "W_F = 500 J, gravity takes 10 × 10 × 0.6 × 5 = 300 J, friction takes 0.4 × 100 × 0.8 × 5 = 160 J. ΔKE = 40 J.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q56.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "W = ∫4x dx from 0 to 5 = 2x² = 50 J.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q23",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q57.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q24",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q59.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "Same as question 8: about 3.66 m.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q25",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q64.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "ΔKE = ½ × 1500 × (10² − 30²) = −600 kJ.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q26",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q65.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "Same as question 33: 40 J.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q27",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q66.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q28",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q69.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "W = ½ × 300 × 0.2² = 6 J, so P = 6/2 = 3 W.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q29",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q70.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q30",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q72.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "v = 2 + 2 × 2 = 6 m/s, so ΔKE = ½ × 1 × (36 − 4) = 16 J.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q31",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q74.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "Work = area = 6 + 24 + 6 = 36 J over 6 s: 6 W.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q32",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q75.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q33",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q76.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "Work done = 4 × 2 = 8 J = ½k(0.2)², so k = 400 N/m.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q34",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q79.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q35",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q81.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "P = mgh/t = 75 × 10 × 45/52 ≈ 649 W.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q36",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q98.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "P = F·v = 120 − 60 − 15 = 45 W.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q37",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q99.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "W = ∫(7 − 2x + 3x²)dx = 7x − x² + x³ from 0 to 5 = 35 − 25 + 125 = 135 J.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q38",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q15.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "Work = ΔKE: F × 5 = ½(10)(2² − 1²) = 15 J, so F = 3 N.",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q39",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q24.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "W = Fd cos θ = 12 × 5 × cos 60° = 30 J.",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q40",
+      "text": "An object is pulled along the ground by a 70 N force directed at 60° to the horizontal. How much work does the force do in pulling the object 6 m?",
+      "options": {
+        "A": "110 J",
+        "B": "210 J",
+        "C": "21 J",
+        "D": "11 J"
+      },
+      "answer": "B",
+      "explanation": "W = Fd cos θ = 70 × 6 × cos 60° = 210 J.",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-work-energy-power-q41",
+      "text": "When a force applied to a body varies as it displaces the body through a certain distance, the work is called:",
+      "options": {
+        "A": "constant work done",
+        "B": "variable force",
+        "C": "variable work done",
+        "D": "constant force"
+      },
+      "answer": "C",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-work-energy-power-q42",
+      "text": "Water flows over part of a waterfall at 1.2 × 10⁶ kg/s and falls 50 m. What power does the falling water deliver? (g = 10 m/s²)",
+      "options": {
+        "A": "285 W",
+        "B": "488 W",
+        "C": "600 MW",
+        "D": "560 kW"
+      },
+      "answer": "C",
+      "explanation": "P = (m/t)gh = 1.2 × 10⁶ × 10 × 50 = 6 × 10⁸ W.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q43",
+      "text": "A particle moves along the x-axis from x₁ to x₂ under a force F = 2x. What work is done?",
+      "options": {
+        "A": "x₂² − x₁²",
+        "B": "Zero",
+        "C": "2x²(x₂ − x₁)",
+        "D": "2x₁(x₂ − x₁)"
+      },
+      "answer": "A",
+      "explanation": "W = ∫2x dx = x₂² − x₁².",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q44",
+      "text": "A force F = (2î − 4ĵ − 5k̂) N acts on a particle while it moves through a displacement (2î − 4ĵ + 3k̂) m. What work does the force do?",
+      "options": {
+        "A": "(4î + 16ĵ − 15k̂) J",
+        "B": "5 J",
+        "C": "35 J",
+        "D": "27 J"
+      },
+      "answer": "B",
+      "explanation": "W = F · d = 4 + 16 − 15 = 5 J.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q45",
+      "text": "A single constant force F acts on a particle of mass m that starts from rest. What is the instantaneous power at time t?",
+      "options": {
+        "A": "2F²t/m",
+        "B": "F²t/(2m)",
+        "C": "F²t/m",
+        "D": "3F²t/m"
+      },
+      "answer": "C",
+      "explanation": "v = Ft/m, so P = Fv = F²t/m.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q46",
+      "text": "A particle moves from position (2î − ĵ + k̂) m to (î + 2ĵ − k̂) m under a force (3î + 2ĵ − k̂) N. What work is done?",
+      "options": {
+        "A": "6 J",
+        "B": "5 J",
+        "C": "11 J",
+        "D": "8 J"
+      },
+      "answer": "B",
+      "explanation": "d = (−î + 3ĵ − 2k̂); W = −3 + 6 + 2 = 5 J.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q47",
+      "text": "Which is the work–energy theorem?",
+      "options": {
+        "A": "Action and reaction are equal in magnitude.",
+        "B": "It is the principle of inertia.",
+        "C": "The net work done on an object equals its change in kinetic energy.",
+        "D": "Energy can be created or destroyed."
+      },
+      "answer": "C",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q48",
+      "text": "A force (8î + 4ĵ) N moves a body at constant velocity (4î + 6ĵ) m/s. At what rate is work done?",
+      "options": {
+        "A": "56 J",
+        "B": "56 W",
+        "C": "24 W",
+        "D": "24 J"
+      },
+      "answer": "B",
+      "explanation": "P = F · v = 32 + 24 = 56 W.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q49",
+      "text": "A pump lifts 8 m³ of water from a lake to a tank 30 m above it. How much work does it do against gravity? (density of water 1000 kg/m³, g = 10 m/s²)",
+      "options": {
+        "A": "42 MJ",
+        "B": "2.4 MJ",
+        "C": "42 kJ",
+        "D": "24 kJ"
+      },
+      "answer": "B",
+      "explanation": "W = mgh = 8000 × 10 × 30 = 2.4 × 10⁶ J. (The printed option B reads 24 MJ; PassMatric has corrected it to 2.4 MJ.)",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q50",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q18.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "P = mgh/t = 75 × 10 × 45/52 ≈ 649 W.",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q51",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q20.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "v = 2 + 2 × 2 = 6 m/s, so ΔKE = ½(1)(36 − 4) = 16 J.",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-work-energy-power-q52",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q14.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "physics-work-energy-power-q53",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q20.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

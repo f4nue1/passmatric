@@ -1,0 +1,390 @@
+{
+  "id": "scholastic-aptitude-word-problems",
+  "summary": "Solving word problems on ages, work, time, speed, distance and money using equations and logical shortcuts.",
+  "keyPoints": [
+    "Speed = distance ÷ time; average speed = total distance ÷ total time.",
+    "Work: if A does a job in a days and B in b days, together they take ab/(a + b) days.",
+    "Age problems: the difference between two people's ages never changes.",
+    "Translate words into equations: 'is' = equals, 'of' = multiply, 'more than' = add.",
+    "Check the answer against the question's conditions."
+  ],
+  "notes": [
+    {
+      "heading": "Examples",
+      "body": "A goes 60 km at 30 km/h and returns at 60 km/h: average speed = 120/(2 + 1) = 40 km/h (not 45).\nA does a job in 6 days, B in 3 days: together 18/9 = 2 days.\nA father is 30 years older than his son; in 5 years he will be 3 times as old: f + 5 = 3(s + 5), f = s + 30 → s = 10."
+    },
+    {
+      "heading": "Money problems",
+      "body": "Coins: 20 coins of 1 and 5 birr total 52 birr: x + y = 20, x + 5y = 52 → y = 8."
+    },
+    {
+      "heading": "Setting up equations",
+      "body": "Steps:\n1. **Read carefully** and identify what is asked.\n2. **Let a variable** represent the unknown (*let x = the number of boys*).\n3. **Translate** words into maths:\n   - 'sum / total / more than / increased by' → +\n   - 'difference / less than / decreased by' → −\n   - 'product / times / of' → ×\n   - 'quotient / per / ratio' → ÷\n   - 'is / equals / gives' → =\n   - '5 less than x' → x − 5 (not 5 − x)\n4. **Solve** the equation.\n5. **Check** the answer in the original problem.\n\nExample: *The sum of two consecutive even numbers is 54.* → x + (x + 2) = 54 → x = 26 → **26 and 28**."
+    },
+    {
+      "heading": "Speed, distance, time",
+      "body": "**Speed = distance ÷ time**; distance = speed × time; time = distance ÷ speed.\n- Convert units: km/h → m/s multiply by **5/18**; m/s → km/h multiply by **18/5**.\n- **Average speed** = total distance ÷ total time (not the average of the speeds!).\n  *Go 60 km at 30 km/h (2 h) and return at 60 km/h (1 h): average = 120 ÷ 3 = 40 km/h.*\n- **Moving towards each other**: add speeds. **Same direction**: subtract speeds.\n  *Two buses 300 km apart drive towards each other at 70 and 80 km/h → meet after 300 ÷ 150 = 2 hours.*"
+    },
+    {
+      "heading": "Age, money and mixture problems",
+      "body": "**Ages**: *A father is 3 times as old as his son. In 12 years he will be twice as old. Let son = x: 3x + 12 = 2(x + 12) → x = 12 → son 12, father 36.*\n\n**Money/coins**: *Sara has 20 notes of 10 and 50 birr worth 600 birr. Let x = number of 10s: 10x + 50(20 − x) = 600 → 1000 − 40x = 600 → x = 10 → 10 of each.*\n\n**Consecutive numbers**: x, x+1, x+2 (consecutive); x, x+2, x+4 (consecutive even/odd).\n\n**Work and pay**: *A worker is paid 150 birr per day worked and fined 50 birr per day absent. After 30 days she gets 3 700 birr. Let d = days worked: 150d − 50(30 − d) = 3700 → 200d = 5200 → d = 26.*"
+    },
+    {
+      "heading": "Practice set: mixed word problems",
+      "body": "**Solve each problem** (answers below):\n\n1. The sum of three consecutive integers is 72. Find them.\n2. A father is three times as old as his son. In 12 years, he will be twice as old. Find their present ages.\n3. A train travels 240 km at 80 km/h. How long does the journey take?\n4. Two buses leave Addis Ababa at the same time in opposite directions at 60 km/h and 50 km/h. How far apart are they after 3 hours?\n5. Pens cost 15 birr each and notebooks cost 25 birr each. A student buys 8 items for 160 birr. How many notebooks did they buy?\n6. A rectangle's length is 4 cm more than its width. Its perimeter is 48 cm. Find its area.\n7. A shop sells mangoes at 3 for 20 birr. How much do 15 mangoes cost?\n8. Tigist has twice as many books as Dawit. If Tigist gives Dawit 10 books, they will have the same number. How many books does each have?\n9. A runner completes 400 m in 50 seconds. What is her average speed in km/h?\n10. In a farm, there are chickens and goats. There are 30 heads and 80 legs. How many goats are there?\n\n**Answers**:\n1. *n* + (*n* + 1) + (*n* + 2) = 72 → 3*n* + 3 = 72 → *n* = 23 → **23, 24, 25**.\n2. Son = *x*, father = 3*x*. 3*x* + 12 = 2(*x* + 12) → *x* = 12 → son **12**, father **36**.\n3. Time = 240 ÷ 80 = **3 hours**.\n4. They separate at 60 + 50 = 110 km/h → 110 × 3 = **330 km**.\n5. Let notebooks = *n*, pens = 8 − *n*: 25*n* + 15(8 − *n*) = 160 → 10*n* + 120 = 160 → *n* = **4 notebooks**.\n6. 2(*w* + *w* + 4) = 48 → *w* = 10, *l* = 14 → area = **140 cm²**.\n7. 15 ÷ 3 = 5 groups × 20 = **100 birr**.\n8. Dawit = *d*, Tigist = 2*d*: 2*d* − 10 = *d* + 10 → *d* = 20 → Dawit **20**, Tigist **40**.\n9. 400/50 = 8 m/s × 3.6 = **28.8 km/h**.\n10. If all 30 were chickens: 60 legs. Extra 20 legs ÷ 2 (each goat has 2 extra) = **10 goats** (and 20 chickens).\n\n**Conversion**: m/s × 3.6 = km/h; km/h ÷ 3.6 = m/s."
+    },
+    {
+      "heading": "Translating words into equations: key phrases",
+      "body": "Most word problems become easy once you **translate** the words into mathematical symbols.\n\n**Translation table**:\n- *sum, total, more than, increased by, added to, plus* → **+**\n- *difference, less than, decreased by, fewer than, minus, reduced by* → **−** (note: '5 less than *x*' = *x* − 5, **not** 5 − *x*)\n- *product, times, of, multiplied by, twice (×2), triple (×3)* → **×**\n- *quotient, divided by, per, ratio, out of, shared equally* → **÷**\n- *is, was, equals, gives, will be, results in* → **=**\n- *a number, an amount, some* → a **variable** (*x*)\n- *consecutive integers* → *n*, *n* + 1, *n* + 2; *consecutive even/odd* → *n*, *n* + 2, *n* + 4\n- *percent of* → × /100\n\n**Examples**:\n- *Seven more than twice a number is 31* → 2*x* + 7 = 31 → *x* = 12.\n- *A number decreased by 8 is one-third of the number* → *x* − 8 = *x*/3 → *x* = 12.\n- *The sum of a number and its square is 42* → *x* + *x*² = 42 → *x* = 6 (or −7).\n\n**Five-step method**:\n1. **Read** the problem carefully; identify what is **asked**.\n2. **Define** variables clearly (*Let x = the son's present age*).\n3. **Write** an equation from the information.\n4. **Solve** the equation.\n5. **Check** the answer in the original words — does it make sense? (Ages can't be negative; numbers of people must be whole.)\n\n**Problem-type shortcuts**:\n- **Age problems**: everyone ages by the **same** number of years; the **difference** in ages never changes.\n- **Speed–distance–time**: *D = S × T*. Moving **towards** each other → add speeds; same direction → subtract speeds.\n- **Money/coins**: total value = number × value of each.\n- **Mixtures**: amount of pure substance = concentration × total volume.\n- **'Heads and legs'** type: assume all are one kind, then adjust (as in practice Q10).\n\n**Working backwards**: for problems like *'I think of a number, double it, add 5 and get 21'*, reverse each step: 21 − 5 = 16, 16 ÷ 2 = **8**.\n\n**Using the options**: in multiple-choice, you can **substitute** each option into the conditions — often faster than solving algebraically."
+    }
+  ],
+  "examples": [
+    {
+      "question": "A car travels 180 km in 2.5 hours. Find its speed in km/h and m/s.",
+      "solution": "Speed = 180 ÷ 2.5 = 72 km/h. In m/s: 72 × 5/18 = 20 m/s."
+    },
+    {
+      "question": "The sum of three consecutive integers is 72. Find them.",
+      "solution": "x + (x+1) + (x+2) = 72 → 3x + 3 = 72 → x = 23. Numbers: 23, 24, 25."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "scholastic-aptitude-word-problems-fc1",
+      "front": "Speed formula",
+      "back": "Speed = distance ÷ time."
+    },
+    {
+      "id": "scholastic-aptitude-word-problems-fc2",
+      "front": "Average speed",
+      "back": "Total distance ÷ total time."
+    },
+    {
+      "id": "scholastic-aptitude-word-problems-fc3",
+      "front": "Combined work time",
+      "back": "ab/(a + b)."
+    },
+    {
+      "id": "scholastic-aptitude-word-problems-fc4",
+      "front": "Age difference over time",
+      "back": "It stays the same."
+    },
+    {
+      "id": "scholastic-aptitude-word-problems-fc5",
+      "front": "Convert 72 km/h to m/s",
+      "back": "20 m/s."
+    },
+    {
+      "id": "scholastic-aptitude-word-problems-fc6",
+      "front": "'5 less than x'",
+      "back": "x − 5."
+    },
+    {
+      "id": "scholastic-aptitude-word-problems-fc7",
+      "front": "km/h to m/s",
+      "back": "Multiply by 5/18."
+    },
+    {
+      "id": "scholastic-aptitude-word-problems-fc8",
+      "front": "Objects moving towards each other",
+      "back": "Add the speeds."
+    },
+    {
+      "id": "scholastic-aptitude-word-problems-fc9",
+      "front": "Consecutive odd numbers",
+      "back": "x, x + 2, x + 4."
+    },
+    {
+      "id": "scholastic-aptitude-word-problems-fc10",
+      "front": "Last step of solving a word problem",
+      "back": "Check the answer in the original problem."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A bus travels at 50 km/h for 3 hours. Distance covered:",
+      "options": {
+        "A": "53 km",
+        "B": "150 km",
+        "C": "16.7 km",
+        "D": "100 km"
+      },
+      "answer": "B",
+      "explanation": "50 × 3.",
+      "id": "scholastic-aptitude-word-problems-q1"
+    },
+    {
+      "text": "A can paint a room in 4 hours, B in 12 hours. Together they take:",
+      "options": {
+        "A": "3 hours",
+        "B": "8 hours",
+        "C": "16 hours",
+        "D": "6 hours"
+      },
+      "answer": "A",
+      "explanation": "48/16.",
+      "id": "scholastic-aptitude-word-problems-q2"
+    },
+    {
+      "text": "Saba is 12 and her mother is 40. In how many years will the mother be twice Saba's age?",
+      "options": {
+        "A": "14",
+        "B": "12",
+        "C": "18",
+        "D": "16"
+      },
+      "answer": "D",
+      "explanation": "40 + x = 2(12 + x) → x = 16.",
+      "id": "scholastic-aptitude-word-problems-q3"
+    },
+    {
+      "text": "A trip of 60 km at 20 km/h and back at 30 km/h. Average speed:",
+      "options": {
+        "A": "24 km/h",
+        "B": "25 km/h",
+        "C": "26 km/h",
+        "D": "20 km/h"
+      },
+      "answer": "A",
+      "explanation": "120/(3 + 2).",
+      "id": "scholastic-aptitude-word-problems-q4"
+    },
+    {
+      "text": "A pen costs 5 birr more than a pencil. Together they cost 25 birr. The pencil costs:",
+      "options": {
+        "A": "15 birr",
+        "B": "20 birr",
+        "C": "5 birr",
+        "D": "10 birr"
+      },
+      "answer": "D",
+      "explanation": "2p + 5 = 25.",
+      "id": "scholastic-aptitude-word-problems-q5"
+    },
+    {
+      "text": "The sum of three consecutive integers is 72. The largest is:",
+      "options": {
+        "A": "24",
+        "B": "23",
+        "C": "25",
+        "D": "26"
+      },
+      "answer": "C",
+      "explanation": "23 + 24 + 25.",
+      "id": "scholastic-aptitude-word-problems-q6"
+    },
+    {
+      "text": "A train travels 240 km in 3 hours. Its speed is:",
+      "options": {
+        "A": "60 km/h",
+        "B": "720 km/h",
+        "C": "70 km/h",
+        "D": "80 km/h"
+      },
+      "answer": "D",
+      "explanation": "240/3.",
+      "id": "scholastic-aptitude-word-problems-q7"
+    },
+    {
+      "text": "36 km/h in m/s is:",
+      "options": {
+        "A": "36",
+        "B": "10",
+        "C": "18",
+        "D": "129.6"
+      },
+      "answer": "B",
+      "explanation": "36 × 5/18.",
+      "id": "scholastic-aptitude-word-problems-q8"
+    },
+    {
+      "text": "Twice a number increased by 7 is 31. The number is:",
+      "options": {
+        "A": "19",
+        "B": "12",
+        "C": "24",
+        "D": "7"
+      },
+      "answer": "B",
+      "explanation": "2x = 24.",
+      "id": "scholastic-aptitude-word-problems-q9"
+    },
+    {
+      "text": "A goes 60 km at 20 km/h and 60 km back at 60 km/h. The average speed is:",
+      "options": {
+        "A": "40 km/h",
+        "B": "35 km/h",
+        "C": "30 km/h",
+        "D": "45 km/h"
+      },
+      "answer": "C",
+      "explanation": "120/4.",
+      "id": "scholastic-aptitude-word-problems-q10"
+    },
+    {
+      "text": "A mother is 4 times as old as her daughter. Their ages add up to 50. The daughter is:",
+      "options": {
+        "A": "10",
+        "B": "12.5",
+        "C": "8",
+        "D": "40"
+      },
+      "answer": "A",
+      "explanation": "5x = 50.",
+      "id": "scholastic-aptitude-word-problems-q11"
+    },
+    {
+      "text": "Two cyclists 90 km apart ride towards each other at 20 and 25 km/h. They meet after:",
+      "options": {
+        "A": "4.5 hours",
+        "B": "1.5 hours",
+        "C": "3 hours",
+        "D": "2 hours"
+      },
+      "answer": "D",
+      "explanation": "90/45.",
+      "id": "scholastic-aptitude-word-problems-q12"
+    },
+    {
+      "id": "scholastic-aptitude-word-problems-q13",
+      "text": "A father is three times as old as his son. In 10 years he will be twice as old as his son. How old is the son now?",
+      "options": {
+        "A": "5 years",
+        "B": "10 years",
+        "C": "15 years",
+        "D": "20 years"
+      },
+      "answer": "B",
+      "explanation": "3s + 10 = 2(s + 10) gives s = 10."
+    },
+    {
+      "id": "scholastic-aptitude-word-problems-q14",
+      "text": "The sum of two numbers is 50 and their difference is 14. What is the larger number?",
+      "options": {
+        "A": "18",
+        "B": "25",
+        "C": "32",
+        "D": "36"
+      },
+      "answer": "C",
+      "explanation": "Larger = (50 + 14) ÷ 2 = 32."
+    },
+    {
+      "id": "scholastic-aptitude-word-problems-q15",
+      "text": "A train 200 m long passes a pole in 10 seconds. What is its speed?",
+      "options": {
+        "A": "10 m/s",
+        "B": "20 m/s",
+        "C": "72 m/s",
+        "D": "2000 m/s"
+      },
+      "answer": "B",
+      "explanation": "Speed = 200 ÷ 10 = 20 m/s (72 km/h)."
+    },
+    {
+      "id": "scholastic-aptitude-word-problems-q16",
+      "text": "What is the simple interest on 5,000 Birr at 8% per year for 3 years?",
+      "options": {
+        "A": "400 Birr",
+        "B": "1200 Birr",
+        "C": "1500 Birr",
+        "D": "6200 Birr"
+      },
+      "answer": "B",
+      "explanation": "I = 5,000 × 0.08 × 3 = 1,200 Birr."
+    },
+    {
+      "id": "scholastic-aptitude-word-problems-q17",
+      "text": "Pipe A fills a tank in 6 hours and pipe B fills it in 3 hours. How long do both pipes take together?",
+      "options": {
+        "A": "2 hours",
+        "B": "3 hours",
+        "C": "4.5 hours",
+        "D": "9 hours"
+      },
+      "answer": "A",
+      "explanation": "Rate = 1/6 + 1/3 = 1/2 tank per hour, so it takes 2 hours."
+    },
+    {
+      "id": "scholastic-aptitude-word-problems-q18",
+      "text": "An item sold for 550 Birr gives a 10% profit. What was its cost price?",
+      "options": {
+        "A": "495 Birr",
+        "B": "500 Birr",
+        "C": "540 Birr",
+        "D": "605 Birr"
+      },
+      "answer": "B",
+      "explanation": "1.10 × cost = 550, so cost = 500 Birr."
+    },
+    {
+      "id": "scholastic-aptitude-word-problems-q19",
+      "text": "The average of five numbers is 20. Four of them are 15, 18, 22 and 25. What is the fifth number?",
+      "options": {
+        "A": "15",
+        "B": "20",
+        "C": "25",
+        "D": "100"
+      },
+      "answer": "B",
+      "explanation": "Total = 5 × 20 = 100, and 100 − (15 + 18 + 22 + 25) = 20."
+    },
+    {
+      "id": "scholastic-aptitude-word-problems-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/scholastic-aptitude/scholastic-aptitude-model-2017-oeb-q38.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "A 30-day month starting on Sunday has 5 Sundays and 25 other days: (5 × 510 + 25 × 240) ÷ 30 = 8550 ÷ 30 = 285.",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-word-problems-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/scholastic-aptitude/scholastic-aptitude-model-2017-oeb-q43.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "P + Q = 10,100, Q + R = 12,500, P + R = 10,400. Adding: 2(P + Q + R) = 33,000, so P + Q + R = 16,500 and P = 16,500 − 12,500 = 4,000.",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-word-problems-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/scholastic-aptitude/scholastic-aptitude-model-2017-oeb-q47.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "Treat the vowels O, O, A, I, O as one block: 7 units with R repeated, 7!/2! = 2520 ways. The vowels inside the block: 5!/3! = 20. Total 2520 × 20 = 50,400.",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-word-problems-q23",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/scholastic-aptitude/scholastic-aptitude-model-2017-oeb-q50.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "The official answer key gives D, which looks like a mistake; PassMatric worked out this answer. Three years ago the total age was 3 × 27 = 81, so now it is 81 + 9 = 90. Five years ago the wife and child totalled 2 × 20 = 40, so now they total 50. The husband is 90 − 50 = 40 years old.",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)",
+      "answerSource": "worked"
+    }
+  ]
+}

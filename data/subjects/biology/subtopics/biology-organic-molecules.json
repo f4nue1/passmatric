@@ -1,0 +1,301 @@
+{
+  "id": "biology-organic-molecules",
+  "summary": "The four main groups of biological molecules: carbohydrates, lipids, proteins and nucleic acids, and food tests.",
+  "keyPoints": [
+    "Carbohydrates (C, H, O): monosaccharides (glucose), disaccharides (sucrose, maltose, lactose), polysaccharides (starch, glycogen, cellulose).",
+    "Lipids (fats and oils): glycerol + 3 fatty acids; energy store, insulation, cell membranes.",
+    "Proteins: chains of amino acids joined by peptide bonds; enzymes, hormones, antibodies, structure.",
+    "Nucleic acids (DNA, RNA): chains of nucleotides; store and use genetic information.",
+    "Food tests: iodine (starch, blue-black), Benedict's (reducing sugar, brick-red), biuret (protein, purple), ethanol emulsion or Sudan III (fat)."
+  ],
+  "notes": [
+    {
+      "heading": "Carbohydrates",
+      "body": "Joined by condensation (losing water) and broken by hydrolysis (adding water). Starch: plant energy store. Glycogen: animal store in liver and muscle. Cellulose: plant cell walls (fibre in our diet)."
+    },
+    {
+      "heading": "Lipids and proteins",
+      "body": "Lipids release about twice as much energy per gram as carbohydrates. Saturated fats are linked to heart disease.\nProteins: 20 amino acids; the order of amino acids decides the 3D shape and function. Heat or extreme pH denatures proteins."
+    },
+    {
+      "heading": "Food tests",
+      "body": "• Starch: iodine solution turns from brown to blue-black.\n• Reducing sugars: heat with Benedict's; blue → green → yellow → brick-red.\n• Protein: biuret reagent turns from blue to purple.\n• Fat: shake with ethanol then add water; a cloudy white emulsion forms."
+    },
+    {
+      "heading": "Carbohydrates and lipids in detail",
+      "body": "**Carbohydrates** (C, H, O; ratio about 1:2:1):\n- **Monosaccharides**: glucose, fructose, galactose (simple sugars, sweet, soluble).\n- **Disaccharides**: two monosaccharides joined by a **glycosidic bond** (condensation, water released): maltose (glucose + glucose), sucrose (glucose + fructose), lactose (glucose + galactose).\n- **Polysaccharides**: starch (plant storage), **glycogen** (animal storage in liver and muscles), **cellulose** (plant cell walls).\n- Functions: energy source (about **17 kJ/g**), storage, structure.\n\n**Lipids** (fats and oils):\n- Triglyceride = **glycerol + 3 fatty acids** (ester bonds).\n- **Saturated** fats (no C=C, solid, animal) vs **unsaturated** (C=C, liquid oils, plants).\n- Functions: energy store (about **39 kJ/g** — twice carbohydrates), insulation, protection of organs, cell membranes (phospholipids), hormones (steroids)."
+    },
+    {
+      "heading": "Proteins and nucleic acids",
+      "body": "**Proteins** (C, H, O, N, sometimes S):\n- Made of **amino acids** (20 types) joined by **peptide bonds** → polypeptides.\n- Structure levels: primary (sequence), secondary (helix/sheet), tertiary (3D folding), quaternary (several chains, e.g. haemoglobin).\n- Functions: enzymes, structure (keratin, collagen), transport (haemoglobin), hormones (insulin), antibodies, muscle contraction.\n- **Denaturation**: heat, extreme pH or chemicals change the shape and destroy function.\n\n**Nucleic acids** (DNA, RNA): made of **nucleotides** (sugar + phosphate + base); store and transmit genetic information.\n\n**Food tests**:\n- Starch: **iodine** → blue-black\n- Reducing sugar: **Benedict's** + heat → brick-red\n- Protein: **Biuret** → purple/violet\n- Fat: **ethanol emulsion** → cloudy white (or Sudan III → red)"
+    },
+    {
+      "heading": "Condensation and hydrolysis reactions",
+      "body": "Large biological molecules (**polymers**) are built from small units (**monomers**) by **condensation** reactions, which release a water molecule each time a bond forms. They are broken down by **hydrolysis**, which uses water — the basis of **digestion**.\n- Monosaccharides → (glycosidic bonds) → disaccharides and polysaccharides.\n- Amino acids → (**peptide bonds**) → dipeptides and polypeptides (proteins).\n- Glycerol + 3 fatty acids → (**ester bonds**) → triglyceride (fat/oil).\n- Nucleotides → (phosphodiester bonds) → nucleic acids (DNA, RNA).\n\n**Examples of carbohydrates**:\n- Monosaccharides: **glucose** (respiration fuel), fructose (fruit), galactose; ribose and deoxyribose in RNA and DNA.\n- Disaccharides: **maltose** (glucose + glucose), **sucrose** (glucose + fructose; table sugar, transported in phloem), **lactose** (glucose + galactose; milk).\n- Polysaccharides: **starch** (plant energy store — amylose and amylopectin), **glycogen** (animal store in liver and muscle), **cellulose** (plant cell walls; humans cannot digest it, but it provides fibre), **chitin** (fungal walls, insect exoskeletons).\n\n**Elements**: carbohydrates and lipids contain C, H, O; proteins also contain **N** (and often S); nucleic acids contain C, H, O, N and **P**."
+    },
+    {
+      "heading": "Protein structure and lipid types",
+      "body": "**Proteins** are made from **20 different amino acids**. Each amino acid has an amino group (–NH₂), a carboxyl group (–COOH) and a variable R group.\n**Levels of structure**:\n1. **Primary**: the sequence of amino acids (set by the gene).\n2. **Secondary**: coiling (α-helix) or folding (β-pleated sheet) held by hydrogen bonds.\n3. **Tertiary**: overall 3D shape — critical for enzymes and antibodies.\n4. **Quaternary**: several polypeptide chains together (haemoglobin has four).\n**Denaturation**: heat, extreme pH or heavy metals break the bonds holding the shape, so the protein stops working (cooked egg white turns solid).\n**Functions**: enzymes, hormones (insulin), antibodies, transport (haemoglobin), structure (keratin in hair, collagen in skin), movement (actin and myosin in muscle).\n\n**Lipids**:\n- **Triglycerides** (fats and oils): energy store (about 38 kJ/g — twice as much as carbohydrate), insulation, protection of organs, waterproofing.\n- **Saturated** fats (no C=C double bonds, solid at room temperature, mostly animal — butter, *kibe*) vs **unsaturated** oils (one or more double bonds, liquid — sunflower, niger seed (*nug*) oil). Too much saturated fat raises blood cholesterol and heart disease risk.\n- **Phospholipids**: cell membranes.\n- **Steroids**: cholesterol, sex hormones (testosterone, oestrogen).\n- **Waxes**: waterproof cuticle on leaves."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-organic-molecules-fc1",
+      "front": "Monomer of starch",
+      "back": "Glucose."
+    },
+    {
+      "id": "biology-organic-molecules-fc2",
+      "front": "Animal storage carbohydrate",
+      "back": "Glycogen."
+    },
+    {
+      "id": "biology-organic-molecules-fc3",
+      "front": "Building blocks of proteins",
+      "back": "Amino acids."
+    },
+    {
+      "id": "biology-organic-molecules-fc4",
+      "front": "Components of a fat (triglyceride)",
+      "back": "Glycerol and three fatty acids."
+    },
+    {
+      "id": "biology-organic-molecules-fc5",
+      "front": "Test for starch",
+      "back": "Iodine turns blue-black."
+    },
+    {
+      "id": "biology-organic-molecules-fc6",
+      "front": "Test for protein",
+      "back": "Biuret reagent turns purple."
+    },
+    {
+      "id": "biology-organic-molecules-fc7",
+      "front": "Test for reducing sugar",
+      "back": "Benedict's reagent gives a brick-red precipitate when heated."
+    },
+    {
+      "id": "biology-organic-molecules-fc8",
+      "front": "Hydrolysis",
+      "back": "Breaking a molecule by adding water."
+    },
+    {
+      "id": "biology-organic-molecules-fc9",
+      "front": "Energy in 1 g of fat vs carbohydrate",
+      "back": "About 39 kJ vs 17 kJ."
+    },
+    {
+      "id": "biology-organic-molecules-fc10",
+      "front": "Animal storage polysaccharide",
+      "back": "Glycogen."
+    },
+    {
+      "id": "biology-organic-molecules-fc11",
+      "front": "Bond between amino acids",
+      "back": "Peptide bond."
+    },
+    {
+      "id": "biology-organic-molecules-fc12",
+      "front": "Sucrose is made of",
+      "back": "Glucose + fructose."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which reagent tests for protein?",
+      "options": {
+        "A": "Iodine",
+        "B": "Benedict's",
+        "C": "Ethanol",
+        "D": "Biuret"
+      },
+      "answer": "D",
+      "explanation": "Biuret turns purple with peptide bonds.",
+      "id": "biology-organic-molecules-q1"
+    },
+    {
+      "text": "Which is a polysaccharide?",
+      "options": {
+        "A": "Glucose",
+        "B": "Cellulose",
+        "C": "Sucrose",
+        "D": "Fructose"
+      },
+      "answer": "B",
+      "explanation": "Cellulose is a long chain of glucose units.",
+      "id": "biology-organic-molecules-q2"
+    },
+    {
+      "text": "Which nutrient gives the most energy per gram?",
+      "options": {
+        "A": "Carbohydrate",
+        "B": "Protein",
+        "C": "Fat",
+        "D": "Vitamin"
+      },
+      "answer": "C",
+      "explanation": "About 38 kJ/g compared with about 17 kJ/g.",
+      "id": "biology-organic-molecules-q3"
+    },
+    {
+      "text": "A food sample turns iodine blue-black. It contains:",
+      "options": {
+        "A": "starch",
+        "B": "fat",
+        "C": "protein",
+        "D": "glucose"
+      },
+      "answer": "A",
+      "explanation": "Iodine detects starch.",
+      "id": "biology-organic-molecules-q4"
+    },
+    {
+      "text": "The bond between amino acids is a:",
+      "options": {
+        "A": "glycosidic bond",
+        "B": "peptide bond",
+        "C": "ester bond",
+        "D": "hydrogen bond"
+      },
+      "answer": "B",
+      "explanation": "Formed by condensation.",
+      "id": "biology-organic-molecules-q5"
+    },
+    {
+      "text": "Glycogen is stored mainly in the:",
+      "options": {
+        "A": "kidneys and skin",
+        "B": "brain and heart",
+        "C": "liver and muscles",
+        "D": "bones"
+      },
+      "answer": "C",
+      "explanation": "It is the animal carbohydrate store.",
+      "id": "biology-organic-molecules-q6"
+    },
+    {
+      "text": "Benedict's test turns brick-red with:",
+      "options": {
+        "A": "starch",
+        "B": "reducing sugars",
+        "C": "proteins",
+        "D": "fats"
+      },
+      "answer": "B",
+      "explanation": "Reducing sugar.",
+      "id": "biology-organic-molecules-q7"
+    },
+    {
+      "text": "Fats are made of glycerol and:",
+      "options": {
+        "A": "fatty acids",
+        "B": "amino acids",
+        "C": "glucose",
+        "D": "nucleotides"
+      },
+      "answer": "A",
+      "explanation": "Triglyceride.",
+      "id": "biology-organic-molecules-q8"
+    },
+    {
+      "text": "Which element is found in proteins but not in carbohydrates?",
+      "options": {
+        "A": "Carbon",
+        "B": "Hydrogen",
+        "C": "Nitrogen",
+        "D": "Oxygen"
+      },
+      "answer": "C",
+      "explanation": "Amino group.",
+      "id": "biology-organic-molecules-q9"
+    },
+    {
+      "text": "Lactose is made of:",
+      "options": {
+        "A": "glucose + glucose",
+        "B": "glucose + fructose",
+        "C": "glucose + galactose",
+        "D": "fructose + galactose"
+      },
+      "answer": "C",
+      "explanation": "Milk sugar.",
+      "id": "biology-organic-molecules-q10"
+    },
+    {
+      "text": "Heating a protein strongly causes it to:",
+      "options": {
+        "A": "become a carbohydrate",
+        "B": "turn blue-black",
+        "C": "multiply",
+        "D": "denature"
+      },
+      "answer": "D",
+      "explanation": "Shape change.",
+      "id": "biology-organic-molecules-q11"
+    },
+    {
+      "id": "biology-organic-molecules-q12",
+      "text": "Which of the following is NOT an organic molecule found in living organisms?",
+      "options": {
+        "A": "Protein",
+        "B": "Nucleic acid",
+        "C": "Sodium chloride",
+        "D": "Lipid"
+      },
+      "answer": "C",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-organic-molecules-q13",
+      "text": "Which of the following molecules is made up of glycerol and fatty acids?",
+      "options": {
+        "A": "Sugar",
+        "B": "Starch",
+        "C": "Lipids",
+        "D": "Nucleic acids"
+      },
+      "answer": "C",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-organic-molecules-q14",
+      "text": "Nucleotides consist of a phosphate group, a nitrogenous base, and a",
+      "options": {
+        "A": "Fatty acid",
+        "B": "Lipid",
+        "C": "5-carbon sugar",
+        "D": "6-carbon sugar"
+      },
+      "answer": "C",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-organic-molecules-q15",
+      "text": "Which one of the following is CORRECT regarding the above observation?",
+      "image": "assets/images/questions/biology/biology-model-2017-oeb-q6.png",
+      "options": {
+        "A": "There is high amount of protein in sample 1",
+        "B": "High amount of reducing sugar in sample 2",
+        "C": "Sample 2 contains starch",
+        "D": "There is high amount of reducing sugar in sample 1"
+      },
+      "answer": "D",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-organic-molecules-q16",
+      "text": "What is the quaternary structure of protein?",
+      "options": {
+        "A": "The folding pattern of the polypeptide chain.",
+        "B": "The interaction between subunits.",
+        "C": "The three-dimensional shape.",
+        "D": "The sequence of amino acids"
+      },
+      "answer": "B",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

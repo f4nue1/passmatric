@@ -1,0 +1,267 @@
+{
+  "id": "economics-ordinal-utility",
+  "summary": "The ordinal approach: indifference curves and their properties, the marginal rate of substitution, and the budget line.",
+  "keyPoints": [
+    "Ordinal approach: consumers rank combinations of goods rather than measuring utility.",
+    "An indifference curve shows combinations of two goods that give the same satisfaction.",
+    "Properties: downward sloping, convex to the origin, higher curves mean more satisfaction, curves never intersect.",
+    "Marginal rate of substitution (MRS) = units of Y given up for one more unit of X; it diminishes along the curve.",
+    "The budget line shows combinations affordable with given income: Px·X + Py·Y = M; slope = −Px/Py."
+  ],
+  "notes": [
+    {
+      "heading": "Budget line changes",
+      "body": "An increase in income shifts the budget line outward in parallel. A fall in the price of X rotates it outward along the X axis."
+    },
+    {
+      "heading": "Example",
+      "body": "Income 100 birr, Px = 10, Py = 20: maximum X = 10, maximum Y = 5; slope = −10/20 = −½."
+    },
+    {
+      "heading": "Assumptions of the ordinal approach",
+      "body": "1. **Rationality**.\n2. **Ordinal utility**: consumers can rank combinations (prefer, indifferent), not measure them.\n3. **Completeness**: any two bundles can be compared.\n4. **Transitivity**: if A > B and B > C, then A > C.\n5. **Non-satiation**: more is preferred to less.\n6. **Diminishing MRS**."
+    },
+    {
+      "heading": "MRS worked example",
+      "body": "Indifference schedule:\n- A: 1 X, 12 Y\n- B: 2 X, 8 Y\n- C: 3 X, 5 Y\n- D: 4 X, 3 Y\n\nMRSxy (Y given up per extra X):\n- A→B: 4\n- B→C: 3\n- C→D: 2\n\nThe MRS **falls** — the consumer gives up less Y for each extra X as X becomes plentiful. This makes the indifference curve **convex**.\n\nMRSxy = MUx / MUy."
+    },
+    {
+      "heading": "Why indifference curves cannot cross",
+      "body": "Suppose curves IC1 and IC2 cross at point A.\n- A and B (on IC1) give equal satisfaction.\n- A and C (on IC2) give equal satisfaction.\n- By transitivity, B and C should give equal satisfaction.\n- But if C has more of both goods than B, it must be preferred (non-satiation) — a **contradiction**.\n\nSo indifference curves never intersect.\n\nSpecial cases: **perfect substitutes** → straight-line ICs; **perfect complements** (left and right shoes) → L-shaped ICs."
+    },
+    {
+      "heading": "Indifference curves and their properties",
+      "body": "The **ordinal approach** (developed by **Edgeworth, Pareto, Hicks and Allen**) assumes that consumers cannot measure utility in numbers but can **rank** combinations of goods in order of preference — 'I prefer A to B' or 'I am indifferent between A and B'.\n\n**Assumptions**:\n- **Rationality**: the consumer aims to maximise satisfaction.\n- **Completeness**: the consumer can compare and rank any two bundles.\n- **Transitivity (consistency)**: if A is preferred to B and B to C, then A is preferred to C.\n- **Non-satiation** ('more is better'): more of a good is preferred to less.\n- **Diminishing marginal rate of substitution**.\n\n**Indifference curve (IC)**: a curve showing all combinations of two goods that give the consumer the **same level of satisfaction**. An **indifference map** is a set of ICs; curves further from the origin represent **higher satisfaction**.\n\n**Example (indifference schedule)** — combinations of bread (X) and milk (Y) giving equal satisfaction:\n- A: 1 bread, 12 milk\n- B: 2 bread, 8 milk\n- C: 3 bread, 5 milk\n- D: 4 bread, 3 milk\n- E: 5 bread, 2 milk\n\n**Marginal rate of substitution (MRSxy)**: the amount of Y the consumer is willing to give up for one more unit of X while keeping satisfaction constant: **MRSxy = –ΔY/ΔX**. From A to B: 4; B to C: 3; C to D: 2; D to E: 1 — the MRS **diminishes**, because as the consumer has more bread and less milk, each extra bread is worth less in terms of milk. MRSxy also equals **MUx / MUy** (the slope of the IC).\n\n**Properties of indifference curves**:\n1. **Downward sloping** (negative slope) — to get more of one good, the consumer must give up some of the other.\n2. **Convex to the origin** — because of diminishing MRS.\n3. **Higher curves = higher satisfaction**.\n4. **They never intersect** — crossing would violate transitivity and non-satiation.\n5. They do not touch the axes (in the standard case)."
+    },
+    {
+      "heading": "The budget line and its shifts",
+      "body": "**Budget line (budget constraint / price line)**: shows all combinations of two goods a consumer can **just afford** with a given income and prices.\n\n**Equation**: **Px·X + Py·Y = M**\n- Intercept on the Y-axis = **M/Py** (all income on Y).\n- Intercept on the X-axis = **M/Px** (all income on X).\n- **Slope = –Px/Py** (the relative price — the rate at which the market lets the consumer exchange X for Y).\n\n**Example**: income M = 100 birr; price of bread Px = 10 birr; price of milk Py = 20 birr.\n- Maximum bread = 100/10 = **10**; maximum milk = 100/20 = **5**.\n- Slope = –10/20 = **–0.5** (one bread costs half a unit of milk).\n- Combinations **on** the line (e.g. 4 bread + 3 milk = 40 + 60 = 100) are affordable and use all income; **inside** = affordable with money left over; **outside** = unaffordable.\n\n**Shifts and rotations**:\n- **Income increases** (prices constant) → the budget line shifts **outward parallel** (same slope). Income falls → parallel inward shift.\n- **Price of X falls** → the line **rotates (pivots) outward** on the X-axis; the Y-intercept stays the same.\n- **Price of X rises** → rotates inward on the X-axis.\n- **Both prices change by the same proportion** → parallel shift (like an income change).\n- **Income and both prices double** → no change in the budget line.\n\n**Consumer equilibrium**: the consumer reaches the **highest possible indifference curve** at the point where the budget line is **tangent** to an IC. At that point:\n\n**MRSxy = Px/Py** (equivalently, **MUx/Px = MUy/Py**)\n\nand the IC must be convex at that point. Any other point on the budget line lies on a lower IC.\n\n**Advantages over the cardinal approach**: requires only ranking, not measurement; does not assume constant MU of money; separates price effects into **substitution and income effects**."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Budget line",
+      "formula": "Px·X + Py·Y = M",
+      "where": ""
+    },
+    {
+      "name": "Slope",
+      "formula": "−Px/Py",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "Income is 200 birr, Px = 20, Py = 10. (a) Write the budget line. (b) Find the intercepts. (c) If income rises to 300, what happens?",
+      "solution": "(a) 20X + 10Y = 200.\n(b) X-intercept: 200/20 = 10; Y-intercept: 200/10 = 20.\n(c) New intercepts: X = 15, Y = 30 — the budget line shifts outward in parallel (slope −2 unchanged)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "economics-ordinal-utility-fc1",
+      "front": "Indifference curve",
+      "back": "Combinations giving the same satisfaction."
+    },
+    {
+      "id": "economics-ordinal-utility-fc2",
+      "front": "Shape of indifference curves",
+      "back": "Downward sloping and convex to the origin."
+    },
+    {
+      "id": "economics-ordinal-utility-fc3",
+      "front": "Can indifference curves intersect?",
+      "back": "No."
+    },
+    {
+      "id": "economics-ordinal-utility-fc4",
+      "front": "MRS",
+      "back": "Rate at which a consumer gives up Y for X keeping satisfaction constant."
+    },
+    {
+      "id": "economics-ordinal-utility-fc5",
+      "front": "Budget line equation",
+      "back": "Px·X + Py·Y = M."
+    },
+    {
+      "id": "economics-ordinal-utility-fc6",
+      "front": "Slope of the budget line",
+      "back": "−Px/Py."
+    },
+    {
+      "id": "economics-ordinal-utility-fc7",
+      "front": "Effect of higher income on the budget line",
+      "back": "Parallel outward shift."
+    },
+    {
+      "id": "economics-ordinal-utility-fc8",
+      "front": "Transitivity",
+      "back": "If A > B and B > C, then A > C."
+    },
+    {
+      "id": "economics-ordinal-utility-fc9",
+      "front": "MRSxy formula",
+      "back": "MUx / MUy (= −ΔY/ΔX)."
+    },
+    {
+      "id": "economics-ordinal-utility-fc10",
+      "front": "Indifference curve for perfect substitutes",
+      "back": "Straight line."
+    },
+    {
+      "id": "economics-ordinal-utility-fc11",
+      "front": "Indifference curve for perfect complements",
+      "back": "L-shaped."
+    },
+    {
+      "id": "economics-ordinal-utility-fc12",
+      "front": "Indifference map",
+      "back": "A set of indifference curves for one consumer."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Indifference curves are convex because of:",
+      "options": {
+        "A": "increasing MRS",
+        "B": "constant prices",
+        "C": "rising income",
+        "D": "diminishing MRS"
+      },
+      "answer": "D",
+      "explanation": "Diminishing MRS.",
+      "id": "economics-ordinal-utility-q1"
+    },
+    {
+      "text": "With income 120, Px = 6 and Py = 4, the maximum quantity of Y is:",
+      "options": {
+        "A": "20",
+        "B": "30",
+        "C": "24",
+        "D": "12"
+      },
+      "answer": "B",
+      "explanation": "120/4.",
+      "id": "economics-ordinal-utility-q2"
+    },
+    {
+      "text": "A higher indifference curve represents:",
+      "options": {
+        "A": "less satisfaction",
+        "B": "same satisfaction",
+        "C": "more satisfaction",
+        "D": "lower income"
+      },
+      "answer": "C",
+      "explanation": "More of both goods.",
+      "id": "economics-ordinal-utility-q3"
+    },
+    {
+      "text": "If the price of X falls, the budget line:",
+      "options": {
+        "A": "shifts inward",
+        "B": "does not change",
+        "C": "shifts parallel inward",
+        "D": "rotates outward on the X-axis"
+      },
+      "answer": "D",
+      "explanation": "More X affordable.",
+      "id": "economics-ordinal-utility-q4"
+    },
+    {
+      "text": "The slope of the budget line equals:",
+      "options": {
+        "A": "−Py/Px",
+        "B": "−Px/Py",
+        "C": "M/Px",
+        "D": "Px·Py"
+      },
+      "answer": "B",
+      "explanation": "Price ratio.",
+      "id": "economics-ordinal-utility-q5"
+    },
+    {
+      "text": "Moving from (2X, 8Y) to (3X, 5Y) on the same indifference curve, MRSxy is:",
+      "options": {
+        "A": "3",
+        "B": "5",
+        "C": "8",
+        "D": "1"
+      },
+      "answer": "A",
+      "explanation": "8 − 5 = 3.",
+      "id": "economics-ordinal-utility-q6"
+    },
+    {
+      "text": "Left and right shoes are:",
+      "options": {
+        "A": "perfect substitutes",
+        "B": "inferior goods",
+        "C": "perfect complements",
+        "D": "Giffen goods"
+      },
+      "answer": "C",
+      "explanation": "L-shaped ICs.",
+      "id": "economics-ordinal-utility-q7"
+    },
+    {
+      "text": "Income = 90, Px = 9, Py = 3. The X-intercept of the budget line is:",
+      "options": {
+        "A": "30",
+        "B": "9",
+        "C": "3",
+        "D": "10"
+      },
+      "answer": "D",
+      "explanation": "90/9.",
+      "id": "economics-ordinal-utility-q8"
+    },
+    {
+      "text": "Indifference curves cannot cross because it would violate:",
+      "options": {
+        "A": "diminishing returns",
+        "B": "the law of supply",
+        "C": "transitivity and non-satiation",
+        "D": "comparative advantage"
+      },
+      "answer": "C",
+      "explanation": "Contradiction.",
+      "id": "economics-ordinal-utility-q9"
+    },
+    {
+      "text": "If both prices double and income doubles, the budget line:",
+      "options": {
+        "A": "does not change",
+        "B": "shifts out",
+        "C": "shifts in",
+        "D": "rotates"
+      },
+      "answer": "A",
+      "explanation": "Same real budget.",
+      "id": "economics-ordinal-utility-q10"
+    },
+    {
+      "id": "economics-ordinal-utility-q11",
+      "text": "An indifference curve shows combinations of two goods that",
+      "options": {
+        "A": "Cost the same",
+        "B": "Use the same inputs",
+        "C": "Give the consumer the same satisfaction",
+        "D": "Have the same price"
+      },
+      "answer": "C",
+      "explanation": "Every point on one indifference curve gives the same level of satisfaction."
+    },
+    {
+      "id": "economics-ordinal-utility-q12",
+      "text": "The slope of an indifference curve is called the",
+      "options": {
+        "A": "Price ratio",
+        "B": "Marginal rate of technical substitution",
+        "C": "Marginal rate of substitution",
+        "D": "Price elasticity"
+      },
+      "answer": "C",
+      "explanation": "The MRS is the rate at which a consumer will swap one good for another and stay equally satisfied."
+    }
+  ]
+}

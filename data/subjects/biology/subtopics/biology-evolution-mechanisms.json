@@ -1,0 +1,240 @@
+{
+  "id": "biology-evolution-mechanisms",
+  "summary": "How evolution happens: natural selection, mutation, genetic drift, gene flow, speciation, and extinction.",
+  "keyPoints": [
+    "Mutation is the original source of new alleles (variation).",
+    "Natural selection can be stabilising, directional or disruptive.",
+    "Genetic drift is a random change in allele frequencies, strongest in small populations (founder effect, bottleneck).",
+    "Gene flow is the movement of alleles between populations by migration.",
+    "Speciation (new species) usually follows isolation (geographic or reproductive); extinction is the permanent loss of a species."
+  ],
+  "notes": [
+    {
+      "heading": "Selection types",
+      "body": "Directional: one extreme is favoured (peppered moths becoming darker in polluted areas; insecticide resistance in mosquitoes).\nStabilising: the average is favoured (human birth weight).\nDisruptive: both extremes are favoured, which can lead to two species."
+    },
+    {
+      "heading": "Speciation and extinction",
+      "body": "Allopatric speciation: populations separated by mountains, rivers or seas evolve differently (e.g. Darwin's finches on the Galápagos). Sympatric: in the same area through behaviour or polyploidy (common in plants such as wheat).\nExtinction causes: habitat loss, climate change, overhunting, disease, competition from introduced species. Mass extinctions include the end of the dinosaurs 66 million years ago."
+    },
+    {
+      "heading": "Sources of variation and types of selection",
+      "body": "**Sources of genetic variation**:\n- **Mutation** — the original source of new alleles.\n- **Sexual reproduction**: crossing over and independent assortment in meiosis; random fertilisation.\n- **Gene flow** (migration between populations).\n\n**Types of natural selection**:\n- **Stabilising selection**: favours the **average**; extremes are removed (e.g. human birth weight).\n- **Directional selection**: favours one **extreme**; the population shifts (e.g. antibiotic resistance, peppered moth darkening during industrial pollution).\n- **Disruptive selection**: favours **both extremes**; can lead to two forms/species.\n\n**Other mechanisms**:\n- **Genetic drift**: random changes in allele frequency, strongest in small populations (bottleneck and founder effects).\n- **Sexual selection**: traits that improve mating success (peacock tails)."
+    },
+    {
+      "heading": "Speciation and patterns of evolution",
+      "body": "**Speciation**: formation of new species.\n- **Allopatric speciation**: populations are **geographically isolated** (mountains, rivers, rift valleys, lakes); they evolve separately until they can no longer interbreed. Ethiopia's highlands, separated by the Rift Valley, have many **endemic species** (e.g. gelada, walia ibex, Ethiopian wolf, Bale monkey).\n- **Sympatric speciation**: in the same area, via behavioural, seasonal or genetic isolation (e.g. polyploidy in plants).\n\n**Reproductive isolating mechanisms**: different breeding seasons, courtship behaviour, incompatible reproductive organs, hybrid sterility (mules).\n\n**Patterns**:\n- **Adaptive radiation**: one ancestor gives rise to many species filling different niches (Darwin's finches; Lake Tana barbs — 15 endemic species).\n- **Convergent evolution**: unrelated organisms evolve similar features in similar environments.\n- **Extinction**: when a species cannot adapt to change — caused by habitat loss, climate change, hunting, disease."
+    },
+    {
+      "heading": "Variation, mutation and types of natural selection",
+      "body": "**Sources of variation**:\n- **Mutation**: the only source of completely **new alleles**. Gene mutations (changes in the base sequence) and chromosome mutations (changes in structure or number). Most are neutral or harmful; a few are beneficial. Mutation rate is increased by **mutagens** — ionising radiation, UV, some chemicals.\n- **Sexual reproduction**: crossing over and independent assortment in meiosis, and random fertilisation, reshuffle existing alleles into new combinations.\n- **Environmental variation** (e.g. height affected by nutrition) is **not inherited**.\n\n**Types of natural selection** (shown by how a bell-shaped curve shifts):\n- **Stabilising selection**: favours the **average** and removes extremes — the environment is stable. Example: human **birth weight** — very small and very large babies historically had lower survival.\n- **Directional selection**: favours **one extreme**, shifting the average — the environment is changing. Examples: peppered moths, antibiotic resistance, longer beaks during droughts in Galápagos finches.\n- **Disruptive (diversifying) selection**: favours **both extremes** over the average — can split a population and lead to new species. Example: birds with very small or very large beaks in an area with only very small or very large seeds.\n\n**Balanced polymorphism — sickle-cell anaemia and malaria**: people with **HbˢHbˢ** have sickle-cell anaemia (often fatal without care); **HbᴬHbᴬ** people are more vulnerable to severe malaria; **heterozygotes HbᴬHbˢ** are protected against malaria and usually healthy. So in malarial regions (western Ethiopia, much of Africa), the sickle allele stays common — **natural selection in humans**."
+    },
+    {
+      "heading": "How new species form and patterns of evolution",
+      "body": "**Speciation** is the formation of new species — populations that can no longer interbreed to produce fertile offspring.\n\n**Allopatric speciation** (geographical isolation):\n1. A population is split by a **physical barrier** — a mountain range, river, sea or rift valley.\n2. The separated groups experience **different environments** (selection pressures) and accumulate different mutations; no gene flow occurs.\n3. Over many generations they become so different that, even if reunited, they cannot interbreed.\nExamples: finches on the Galápagos islands; the cichlid fish of the East African lakes; Ethiopia's highlands, separated by lowlands and the Rift Valley, act as 'sky islands' where endemic species such as the gelada, Ethiopian wolf and walia ibex evolved.\n\n**Sympatric speciation** (without geographical separation): by **reproductive isolation** in the same area — different breeding seasons, different courtship behaviour, or **polyploidy** in plants (whole extra sets of chromosomes; bread wheat is hexaploid).\n\n**Reproductive isolating mechanisms**: habitat, timing (seasonal), behavioural, mechanical (incompatible reproductive organs), gametic (sperm and egg cannot fuse), hybrid sterility (mule) or hybrid death.\n\n**Patterns of evolution**:\n- **Divergent evolution / adaptive radiation**: one ancestral species gives rise to many species adapted to different niches (mammals after the dinosaurs, Darwin's finches) — produces **homologous structures**.\n- **Convergent evolution**: unrelated organisms evolve similar features because they live in similar environments — wings of birds, bats and insects (**analogous structures**); streamlined shapes of sharks and dolphins.\n- **Coevolution**: two species evolve together (flowers and their pollinators, predators and prey).\n- **Gradualism** (slow steady change) vs **punctuated equilibrium** (long stable periods with short bursts of rapid change).\n\n**Extinction**: when a species cannot adapt fast enough. Causes include habitat loss, climate change, new predators or diseases, overhunting and competition. Mass extinctions have occurred five times (e.g. the dinosaurs 66 million years ago)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-evolution-mechanisms-fc1",
+      "front": "Source of new alleles",
+      "back": "Mutation."
+    },
+    {
+      "id": "biology-evolution-mechanisms-fc2",
+      "front": "Genetic drift",
+      "back": "Random changes in allele frequency, especially in small populations."
+    },
+    {
+      "id": "biology-evolution-mechanisms-fc3",
+      "front": "Gene flow",
+      "back": "Movement of alleles between populations through migration."
+    },
+    {
+      "id": "biology-evolution-mechanisms-fc4",
+      "front": "Directional selection",
+      "back": "Selection favouring one extreme phenotype."
+    },
+    {
+      "id": "biology-evolution-mechanisms-fc5",
+      "front": "Stabilising selection",
+      "back": "Selection favouring the average phenotype."
+    },
+    {
+      "id": "biology-evolution-mechanisms-fc6",
+      "front": "Speciation",
+      "back": "Formation of new species."
+    },
+    {
+      "id": "biology-evolution-mechanisms-fc7",
+      "front": "Geographic isolation",
+      "back": "Physical barriers separate populations, leading to allopatric speciation."
+    },
+    {
+      "id": "biology-evolution-mechanisms-fc8",
+      "front": "Founder effect",
+      "back": "A few individuals start a new population with limited genetic variation."
+    },
+    {
+      "id": "biology-evolution-mechanisms-fc9",
+      "front": "Original source of new alleles",
+      "back": "Mutation."
+    },
+    {
+      "id": "biology-evolution-mechanisms-fc10",
+      "front": "Allopatric speciation",
+      "back": "Speciation after geographical isolation."
+    },
+    {
+      "id": "biology-evolution-mechanisms-fc11",
+      "front": "Adaptive radiation example in Ethiopia",
+      "back": "Lake Tana barbs."
+    }
+  ],
+  "questions": [
+    {
+      "text": "The original source of all new genetic variation is:",
+      "options": {
+        "A": "natural selection",
+        "B": "gene flow",
+        "C": "extinction",
+        "D": "mutation"
+      },
+      "answer": "D",
+      "explanation": "Mutations create new alleles.",
+      "id": "biology-evolution-mechanisms-q1"
+    },
+    {
+      "text": "Mosquitoes becoming resistant to insecticide is an example of:",
+      "options": {
+        "A": "stabilising selection",
+        "B": "genetic drift",
+        "C": "directional selection",
+        "D": "gene flow"
+      },
+      "answer": "C",
+      "explanation": "One extreme (resistance) is favoured.",
+      "id": "biology-evolution-mechanisms-q2"
+    },
+    {
+      "text": "Genetic drift has the greatest effect in:",
+      "options": {
+        "A": "small populations",
+        "B": "large populations",
+        "C": "all populations equally",
+        "D": "no populations"
+      },
+      "answer": "A",
+      "explanation": "Chance effects are larger in small groups.",
+      "id": "biology-evolution-mechanisms-q3"
+    },
+    {
+      "text": "Populations separated by a large river may become different species through:",
+      "options": {
+        "A": "sympatric speciation",
+        "B": "gene flow",
+        "C": "allopatric speciation",
+        "D": "hybridisation"
+      },
+      "answer": "C",
+      "explanation": "Geographic isolation stops interbreeding.",
+      "id": "biology-evolution-mechanisms-q4"
+    },
+    {
+      "text": "Human birth weight tends to stay near the average because of:",
+      "options": {
+        "A": "directional selection",
+        "B": "disruptive selection",
+        "C": "mutation",
+        "D": "stabilising selection"
+      },
+      "answer": "D",
+      "explanation": "Very small and very large babies have lower survival.",
+      "id": "biology-evolution-mechanisms-q5"
+    },
+    {
+      "text": "Human birth weight is an example of:",
+      "options": {
+        "A": "directional selection",
+        "B": "disruptive selection",
+        "C": "genetic drift",
+        "D": "stabilising selection"
+      },
+      "answer": "D",
+      "explanation": "Average favoured.",
+      "id": "biology-evolution-mechanisms-q6"
+    },
+    {
+      "text": "Speciation due to a mountain range separating populations is:",
+      "options": {
+        "A": "sympatric",
+        "B": "convergent",
+        "C": "allopatric",
+        "D": "artificial"
+      },
+      "answer": "C",
+      "explanation": "Geographic isolation.",
+      "id": "biology-evolution-mechanisms-q7"
+    },
+    {
+      "text": "Random changes in allele frequency in small populations are called:",
+      "options": {
+        "A": "genetic drift",
+        "B": "natural selection",
+        "C": "gene flow",
+        "D": "mutation"
+      },
+      "answer": "A",
+      "explanation": "Drift.",
+      "id": "biology-evolution-mechanisms-q8"
+    },
+    {
+      "text": "The evolution of many species from a single ancestor is:",
+      "options": {
+        "A": "convergent evolution",
+        "B": "extinction",
+        "C": "adaptive radiation",
+        "D": "stabilising selection"
+      },
+      "answer": "C",
+      "explanation": "Radiation.",
+      "id": "biology-evolution-mechanisms-q9"
+    },
+    {
+      "text": "Which is the ultimate source of new genetic variation?",
+      "options": {
+        "A": "Mutation",
+        "B": "Selection",
+        "C": "Migration",
+        "D": "Extinction"
+      },
+      "answer": "A",
+      "explanation": "New alleles.",
+      "id": "biology-evolution-mechanisms-q10"
+    },
+    {
+      "text": "Pesticide resistance spreading in insects shows:",
+      "options": {
+        "A": "stabilising selection",
+        "B": "directional selection",
+        "C": "no selection",
+        "D": "Lamarckism"
+      },
+      "answer": "B",
+      "explanation": "One extreme.",
+      "id": "biology-evolution-mechanisms-q11"
+    },
+    {
+      "id": "biology-evolution-mechanisms-q12",
+      "text": "Imagine you are studying a bird species with varying beak sizes. If both very small and very large beaks are advantageous for different food sources, what type of natural selection is this an example of?",
+      "options": {
+        "A": "Stabilizing selection",
+        "B": "Directional selection",
+        "C": "Disruptive selection",
+        "D": "Artificial selection"
+      },
+      "answer": "C",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

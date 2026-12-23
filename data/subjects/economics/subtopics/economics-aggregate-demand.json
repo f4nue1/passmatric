@@ -1,0 +1,268 @@
+{
+  "id": "economics-aggregate-demand",
+  "summary": "Aggregate demand (AD): meaning, components, why the AD curve slopes downward, and factors that shift it.",
+  "keyPoints": [
+    "Aggregate demand is the total demand for goods and services in an economy at each price level: AD = C + I + G + (X − M).",
+    "The AD curve slopes downward because of the wealth effect, the interest-rate effect and the exchange-rate (foreign trade) effect.",
+    "A change in the price level causes a movement along AD.",
+    "AD shifts right with higher consumer confidence, more investment, more government spending, tax cuts, higher exports, or lower interest rates.",
+    "AD shifts left with tax increases, spending cuts, higher interest rates or falling exports."
+  ],
+  "notes": [
+    {
+      "heading": "The three effects",
+      "body": "Wealth effect: a lower price level raises real wealth, increasing consumption. Interest-rate effect: lower prices reduce money demand and interest rates, increasing investment. Exchange-rate effect: lower domestic prices make exports cheaper, raising net exports."
+    },
+    {
+      "heading": "Policy",
+      "body": "Fiscal policy (G and T) and monetary policy (interest rates, money supply) work mainly by shifting AD."
+    },
+    {
+      "heading": "Components of AD in Ethiopia",
+      "body": "- **Consumption (C)**: the largest part — household spending on food, housing, clothing, transport.\n- **Investment (I)**: large public investment (roads, dams, railways, housing) and growing private investment.\n- **Government spending (G)**: salaries, goods, infrastructure.\n- **Net exports (X − M)**: usually **negative** because imports exceed exports."
+    },
+    {
+      "heading": "Shifts of AD in detail",
+      "body": "**AD shifts right** when:\n- consumer confidence or wealth rises\n- income taxes fall\n- interest rates fall (more borrowing for consumption and investment)\n- business expectations improve\n- government spending rises\n- foreign income rises (more exports)\n- the domestic currency depreciates (exports cheaper, imports dearer)\n\n**AD shifts left** in the opposite cases.\n\nThe size of the shift is **magnified** by the multiplier."
+    },
+    {
+      "heading": "Demand-side policy",
+      "body": "Governments manage AD to stabilise the economy:\n- In a **recession**: raise G, cut taxes, lower interest rates → AD ↑.\n- With **demand-pull inflation**: cut G, raise taxes, raise interest rates → AD ↓.\n\nLimits: time lags, crowding out (government borrowing raises interest rates and reduces private investment), and imports leaking demand abroad."
+    },
+    {
+      "heading": "AD defined and why the curve slopes downward",
+      "body": "**Aggregate demand (AD)** is the **total planned spending** on a country's final goods and services at different **general price levels**, in a given period, *ceteris paribus*:\n\n**AD = C + I + G + (X – M)**\n\n- **C** — household consumption (usually the largest component; in Ethiopia, private consumption is roughly two-thirds or more of GDP).\n- **I** — private investment.\n- **G** — government purchases of goods and services.\n- **X – M** — net exports.\n\n**The AD curve** plots the general price level (vertical axis) against real output/real GDP (horizontal axis). It **slopes downward**: a lower price level increases the quantity of real output demanded. This is **not** for the same reasons as an individual demand curve (substitution between goods); instead, there are **three effects**:\n\n1. **Wealth (real balance) effect** (Pigou effect): when the price level falls, the **real value** of people's money holdings and savings increases — they feel wealthier and **consume more**.\n2. **Interest rate effect** (Keynes effect): a lower price level means people need **less money** for transactions; they lend out more or deposit it in banks, so **interest rates fall**, encouraging **investment** and borrowing for consumption.\n3. **International trade (open economy) effect**: a lower domestic price level makes **exports cheaper** and imports relatively more expensive — **net exports rise**.\n\n**Movement along vs shift**:\n- A change in the **price level** causes a **movement along** the AD curve.\n- A change in any **component of spending** for reasons other than the price level **shifts** the curve.\n\n**Factors that shift AD to the right (increase)**:\n- **Consumption**: higher household wealth, consumer confidence, lower income taxes, easier credit, higher remittances.\n- **Investment**: lower interest rates, business optimism, new technology, investment incentives.\n- **Government**: higher government spending (e.g. on infrastructure).\n- **Net exports**: higher foreign incomes, higher world prices for exports (coffee, gold), a depreciation of the birr (if demand is elastic enough).\n- **Monetary expansion**: increase in the money supply.\n\nThe opposite changes **shift AD to the left**."
+    },
+    {
+      "heading": "Practice: AD shifts and the multiplier effect",
+      "body": "**Classify each event — shift right (↑AD), shift left (↓AD) or movement along?**\n1. The government starts a large road-building programme → **↑AD** (G rises).\n2. The NBE raises interest rates → **↓AD** (C and I fall).\n3. World coffee prices rise sharply → **↑AD** (X rises, also farmers' incomes rise).\n4. The general price level rises → **movement along** AD (upward).\n5. Income tax rates increase → **↓AD** (disposable income and C fall).\n6. A recession in Ethiopia's main trading partners → **↓AD** (exports fall).\n7. Consumers expect higher incomes and feel confident → **↑AD**.\n8. Remittances from Ethiopians abroad increase → **↑AD** (C rises).\n9. Firms become pessimistic about the future → **↓AD** (I falls).\n\n**The multiplier effect on AD**: an initial change in spending causes a **larger** final change in national income, because one person's spending becomes another's income, part of which is spent again.\n\n**Simple multiplier**: **k = 1 / (1 – MPC) = 1 / MPS**\n\nIn an open economy with taxes: **k = 1 / (MPS + MPT + MPM)**, where MPT is the marginal propensity to tax and MPM the marginal propensity to import (the **leakages**).\n\n**Example**: MPC = 0.75 → k = 1 / 0.25 = **4**. If the government spends an extra **10 billion birr** on roads:\n- Round 1: incomes rise 10 billion; people spend 7.5 billion.\n- Round 2: 7.5 billion becomes income; 5.625 billion is spent …\n- Total increase in income = 10 × 4 = **40 billion birr**.\n\n**Open economy example**: MPS = 0.1, MPT = 0.15, MPM = 0.25 → total leakages = 0.5 → k = **2**. The larger the leakages, the **smaller** the multiplier — in a country that imports a large share of goods (like Ethiopia), much of the extra spending 'leaks' abroad, weakening the multiplier.\n\n**Limitations of the multiplier**: time lags; if the economy is near full capacity, extra spending raises **prices** more than output; leakages are large in developing countries; supply bottlenecks (shortages of inputs or foreign exchange) limit output response."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "economics-aggregate-demand-fc1",
+      "front": "Aggregate demand",
+      "back": "Total spending on goods and services at each price level."
+    },
+    {
+      "id": "economics-aggregate-demand-fc2",
+      "front": "AD formula",
+      "back": "C + I + G + (X − M)."
+    },
+    {
+      "id": "economics-aggregate-demand-fc3",
+      "front": "Why AD slopes down",
+      "back": "Wealth, interest-rate and exchange-rate effects."
+    },
+    {
+      "id": "economics-aggregate-demand-fc4",
+      "front": "Effect of a tax cut on AD",
+      "back": "AD shifts right."
+    },
+    {
+      "id": "economics-aggregate-demand-fc5",
+      "front": "Effect of higher interest rates on AD",
+      "back": "AD shifts left."
+    },
+    {
+      "id": "economics-aggregate-demand-fc6",
+      "front": "Effect of a price-level change",
+      "back": "Movement along AD."
+    },
+    {
+      "id": "economics-aggregate-demand-fc7",
+      "front": "Largest component of AD",
+      "back": "Consumption."
+    },
+    {
+      "id": "economics-aggregate-demand-fc8",
+      "front": "Crowding out",
+      "back": "Government borrowing raises interest rates and reduces private investment."
+    },
+    {
+      "id": "economics-aggregate-demand-fc9",
+      "front": "Effect of currency depreciation on AD",
+      "back": "AD shifts right (net exports rise)."
+    },
+    {
+      "id": "economics-aggregate-demand-fc10",
+      "front": "Effect of rising foreign incomes on AD",
+      "back": "Exports rise, AD shifts right."
+    },
+    {
+      "id": "economics-aggregate-demand-fc11",
+      "front": "Demand-side policy in a recession",
+      "back": "Increase G, cut taxes, lower interest rates."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which shifts AD to the right?",
+      "options": {
+        "A": "Increase in government spending",
+        "B": "Higher taxes",
+        "C": "Higher interest rates",
+        "D": "Fall in exports"
+      },
+      "answer": "A",
+      "explanation": "Higher G.",
+      "id": "economics-aggregate-demand-q1"
+    },
+    {
+      "text": "The AD curve slopes downward partly because of the:",
+      "options": {
+        "A": "law of diminishing returns",
+        "B": "law of supply",
+        "C": "multiplier only",
+        "D": "wealth effect"
+      },
+      "answer": "D",
+      "explanation": "Real wealth.",
+      "id": "economics-aggregate-demand-q2"
+    },
+    {
+      "text": "A rise in the price level causes:",
+      "options": {
+        "A": "a shift of AD right",
+        "B": "a shift of AD left",
+        "C": "no change",
+        "D": "a movement along the AD curve"
+      },
+      "answer": "D",
+      "explanation": "Movement along.",
+      "id": "economics-aggregate-demand-q3"
+    },
+    {
+      "text": "Which is NOT a component of AD?",
+      "options": {
+        "A": "Consumption",
+        "B": "Investment",
+        "C": "Depreciation",
+        "D": "Net exports"
+      },
+      "answer": "C",
+      "explanation": "Not a component.",
+      "id": "economics-aggregate-demand-q4"
+    },
+    {
+      "text": "Lower interest rates tend to shift AD:",
+      "options": {
+        "A": "right",
+        "B": "left",
+        "C": "nowhere",
+        "D": "vertically"
+      },
+      "answer": "A",
+      "explanation": "More investment.",
+      "id": "economics-aggregate-demand-q5"
+    },
+    {
+      "text": "Which shifts AD to the left?",
+      "options": {
+        "A": "Tax cuts",
+        "B": "Higher interest rates",
+        "C": "More government spending",
+        "D": "Rising exports"
+      },
+      "answer": "B",
+      "explanation": "Less borrowing.",
+      "id": "economics-aggregate-demand-q6"
+    },
+    {
+      "text": "Crowding out happens when government borrowing:",
+      "options": {
+        "A": "lowers interest rates",
+        "B": "raises interest rates and reduces private investment",
+        "C": "increases exports",
+        "D": "reduces taxes"
+      },
+      "answer": "B",
+      "explanation": "Competition for funds.",
+      "id": "economics-aggregate-demand-q7"
+    },
+    {
+      "text": "To fight demand-pull inflation, government can:",
+      "options": {
+        "A": "increase spending",
+        "B": "cut interest rates",
+        "C": "raise taxes",
+        "D": "devalue"
+      },
+      "answer": "C",
+      "explanation": "Reduce AD.",
+      "id": "economics-aggregate-demand-q8"
+    },
+    {
+      "text": "Ethiopia's net exports are usually:",
+      "options": {
+        "A": "negative",
+        "B": "positive",
+        "C": "zero",
+        "D": "the largest AD component"
+      },
+      "answer": "A",
+      "explanation": "Trade deficit.",
+      "id": "economics-aggregate-demand-q9"
+    },
+    {
+      "text": "A depreciation of the birr tends to:",
+      "options": {
+        "A": "reduce AD",
+        "B": "reduce exports",
+        "C": "have no effect",
+        "D": "increase net exports and AD"
+      },
+      "answer": "D",
+      "explanation": "Competitiveness.",
+      "id": "economics-aggregate-demand-q10"
+    },
+    {
+      "id": "economics-aggregate-demand-q11",
+      "text": "The aggregate demand curve slopes downward partly because a lower price level",
+      "options": {
+        "A": "Reduces people's real wealth",
+        "B": "Raises interest rates",
+        "C": "Increases real wealth and so spending",
+        "D": "Reduces exports"
+      },
+      "answer": "C",
+      "explanation": "Lower prices raise the real value of money holdings (the wealth effect), and people spend more."
+    },
+    {
+      "id": "economics-aggregate-demand-q12",
+      "text": "Which of the following is NOT a reason why the aggregate demand curve slopes downward?",
+      "options": {
+        "A": "The exchange-rate effect",
+        "B": "The wealth effect.",
+        "C": "The monetary neutrality effects",
+        "D": "The interest-rate effect"
+      },
+      "answer": "C",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-aggregate-demand-q13",
+      "text": "The increase in spending that occurred because of the increase in the real value of money when the price level falls is:-",
+      "options": {
+        "A": "The interest rate effect",
+        "B": "The wealth effect",
+        "C": "The foreign trade effect",
+        "D": "The income effect"
+      },
+      "answer": "B",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-aggregate-demand-q14",
+      "text": "Suppose the economy is initially in long-run equilibrium. Then suppose there is an increase in military spending due to rising international tensions. According to the model of aggregate demand and aggregate supply, what happens to prices and output in the long run?",
+      "options": {
+        "A": "Output falls; prices are unchanged from the initial value.",
+        "B": "Prices fall; output is unchanged from its initial value.",
+        "C": "Output and the price level are unchanged from their initial values.",
+        "D": "Prices rise; output is unchanged from its initial value"
+      },
+      "answer": "D",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

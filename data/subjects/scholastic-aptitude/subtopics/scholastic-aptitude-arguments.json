@@ -1,0 +1,299 @@
+{
+  "id": "scholastic-aptitude-arguments",
+  "summary": "Assumptions, strong and weak arguments, cause and effect, and courses of action.",
+  "keyPoints": [
+    "An assumption is an unstated idea the speaker takes for granted.",
+    "A strong argument is relevant, important and directly related to the question; a weak one is trivial, emotional or unrelated.",
+    "A course of action is valid if it practically solves or reduces the problem.",
+    "Cause–effect: decide whether one event caused another, both have a common cause, or they are independent.",
+    "Avoid extreme courses of action (ban everything, punish everyone)."
+  ],
+  "notes": [
+    {
+      "heading": "Assumption example",
+      "body": "Notice: 'Study in the library for better results.' Assumption: the library helps concentration. Not an assumption: everyone has failed before."
+    },
+    {
+      "heading": "Argument example",
+      "body": "Should mobile phones be banned in schools? Strong: 'Yes, they distract students in class.' Weak: 'No, phones are colourful.'"
+    },
+    {
+      "heading": "Parts of an argument",
+      "body": "- **Claim/conclusion**: the main point the arguer wants you to accept.\n- **Premises/evidence**: reasons given to support the claim.\n- **Assumption**: an unstated premise needed for the conclusion to follow.\n\nConclusion indicators: *therefore, thus, so, hence, consequently, it follows that*.\nPremise indicators: *because, since, as, given that, for*.\n\nExample: *'Ethiopia should build more irrigation schemes **because** rainfall is becoming less reliable.'* → Claim: build irrigation. Premise: rainfall less reliable. Assumption: irrigation can reduce the impact of unreliable rain (and is affordable)."
+    },
+    {
+      "heading": "Strong vs weak arguments",
+      "body": "A **strong argument** is:\n- **relevant** to the question\n- based on **facts/logic**, not emotion or popularity\n- **important** (deals with a major aspect)\n\nA **weak argument**:\n- is irrelevant or trivial\n- uses only opinion or exaggeration\n- appeals to tradition or popularity ('everyone does it')\n- is too general or vague\n\nExample: *Should mobile phones be banned in schools?*\n- *Yes, phones distract students during lessons and reduce learning.* → **strong** (relevant, logical).\n- *No, my friends all have phones.* → **weak** (popularity)."
+    },
+    {
+      "heading": "Strengthen, weaken and assumption questions",
+      "body": "- **Strengthen**: choose a fact that makes the conclusion **more likely** — often supports the assumption.\n- **Weaken**: choose a fact that makes the conclusion **less likely** — shows an alternative cause, attacks the assumption or shows the evidence is unrepresentative.\n- **Assumption test (negation test)**: negate the option; if the argument falls apart, it is the assumption.\n\nExample: *'Since the new road opened, more tourists visit Lalibela. Therefore, the road caused the increase.'*\n- Weaken: *A new international flight route to Lalibela started the same year.* (alternative cause)\n- Strengthen: *Tour operators report that most tourists now arrive by the new road.*"
+    },
+    {
+      "heading": "Practice: evaluating strong and weak arguments",
+      "body": "**Statement**: *Should private cars be banned from the centre of Addis Ababa during working hours?*\n\nDecide whether each argument is **strong** or **weak** (answers below):\n1. **Yes** — it would reduce traffic congestion and air pollution in the city centre.\n2. **Yes** — many other cities have done it.\n3. **No** — people who own cars have paid a lot for them.\n4. **No** — without adequate public transport, workers would be unable to reach their jobs, harming the economy.\n5. **Yes** — cars are noisy.\n6. **No** — it would cause serious hardship for elderly and disabled people who depend on cars, unless special exemptions are made.\n\n**Answers**:\n1. **Strong** — directly relevant and addresses a real, important consequence.\n2. **Weak** — what other cities do is not in itself a reason; conditions may be different (appeal to popularity/imitation).\n3. **Weak** — the cost of a car is not relevant to whether a ban would benefit the city.\n4. **Strong** — a serious, relevant practical consequence.\n5. **Weak** — trivial; noise alone is not a significant enough reason for such a major policy.\n6. **Strong** — a relevant and important concern about fairness and practicality.\n\n**Criteria for a strong argument**:\n- **Relevant** — directly related to the question.\n- **Important** — deals with a significant consequence, not a trivial one.\n- **Realistic / logical** — based on facts or reasonable predictions, not exaggeration.\n- **Not based on** emotional appeal alone, popularity, tradition (*we've always done it this way*), personal attack, or vague generalisations.\n\n**Weak argument signals**: *everyone, nobody, always, never* (over-generalisation); *other countries do it*; *it is our tradition*; *it will solve all problems*; ambiguous or superficial reasons; and arguments that merely repeat the statement in different words."
+    },
+    {
+      "heading": "Practice: assumptions, strengthening and weakening",
+      "body": "**Argument**: *Students who eat breakfast perform better in exams. Therefore, the school should provide free breakfast to all students in order to improve exam results.*\n\n**1. Identify the assumption(s)** — what must be true for the conclusion to follow?\n- (a) Eating breakfast **causes** better performance (rather than, for example, students from better-off families both eating breakfast and performing better).\n- (b) Some students currently **do not** eat breakfast.\n- (c) Students **will eat** the breakfast if it is provided.\n- **Test by negation**: if *no* students skip breakfast already, providing it won't change anything — so (b) is an assumption.\n\n**2. Which would strengthen the argument?**\n- (a) A study in which randomly selected students received breakfast showed their scores improved compared with similar students who did not. → **Strengthens** — supports causation.\n- (b) Many students skip breakfast because their families cannot afford it. → **Strengthens** — shows the programme would reach students who need it.\n\n**3. Which would weaken the argument?**\n- (a) Students who eat breakfast also tend to get more sleep and have more study support at home. → **Weakens** — suggests an alternative cause.\n- (b) Nearly all students at the school already eat breakfast at home. → **Weakens** — the programme would have little effect.\n- (c) The cost of the programme would require cutting the number of teachers. → **Weakens** the recommendation (a significant drawback), though not the link between breakfast and performance.\n\n**Course-of-action questions** — a suggested action is appropriate if it is **practical**, **addresses the problem** directly, and is **proportionate**:\n- *Problem*: many students fail mathematics. *Action I*: provide extra tutorial classes. → **follows** (practical, relevant). *Action II*: close the mathematics department. → **does not follow** (extreme, doesn't solve the problem).\n\n**Statement–conclusion questions**: a conclusion follows only if it is **directly supported** by the statement, without adding outside assumptions or exaggeration."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "scholastic-aptitude-arguments-fc1",
+      "front": "Assumption",
+      "back": "An unstated belief taken for granted."
+    },
+    {
+      "id": "scholastic-aptitude-arguments-fc2",
+      "front": "Strong argument",
+      "back": "Relevant, important and logical."
+    },
+    {
+      "id": "scholastic-aptitude-arguments-fc3",
+      "front": "Weak argument",
+      "back": "Trivial, emotional or unrelated."
+    },
+    {
+      "id": "scholastic-aptitude-arguments-fc4",
+      "front": "Valid course of action",
+      "back": "Practical and helps solve the problem."
+    },
+    {
+      "id": "scholastic-aptitude-arguments-fc5",
+      "front": "Extreme actions",
+      "back": "Usually not valid."
+    },
+    {
+      "id": "scholastic-aptitude-arguments-fc6",
+      "front": "Conclusion indicators",
+      "back": "therefore, thus, so, hence."
+    },
+    {
+      "id": "scholastic-aptitude-arguments-fc7",
+      "front": "Premise indicators",
+      "back": "because, since, given that."
+    },
+    {
+      "id": "scholastic-aptitude-arguments-fc8",
+      "front": "Negation test",
+      "back": "Negate an option; if the argument collapses, it's the assumption."
+    },
+    {
+      "id": "scholastic-aptitude-arguments-fc9",
+      "front": "How to weaken a causal claim",
+      "back": "Show an alternative cause."
+    },
+    {
+      "id": "scholastic-aptitude-arguments-fc10",
+      "front": "Weak argument example",
+      "back": "Appeal to popularity ('everyone does it')."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Statement: 'Buy XYZ toothpaste for whiter teeth.' Assumption:",
+      "options": {
+        "A": "People want whiter teeth.",
+        "B": "Everyone has black teeth.",
+        "C": "Toothpaste is free.",
+        "D": "No other toothpaste exists."
+      },
+      "answer": "A",
+      "explanation": "The ad assumes this desire.",
+      "id": "scholastic-aptitude-arguments-q1"
+    },
+    {
+      "text": "Should students do homework? Which is a strong argument?",
+      "options": {
+        "A": "No, paper is white.",
+        "B": "Yes, teachers like it.",
+        "C": "No, homework is a long word.",
+        "D": "Yes, it reinforces what was learnt."
+      },
+      "answer": "D",
+      "explanation": "Relevant and important.",
+      "id": "scholastic-aptitude-arguments-q2"
+    },
+    {
+      "text": "Problem: many road accidents near a school. Best course of action:",
+      "options": {
+        "A": "Close the school forever",
+        "B": "Install speed bumps and crossings",
+        "C": "Ban all cars in the country",
+        "D": "Ignore it"
+      },
+      "answer": "B",
+      "explanation": "Practical and reduces the problem.",
+      "id": "scholastic-aptitude-arguments-q3"
+    },
+    {
+      "text": "Event 1: heavy rain fell. Event 2: the river flooded. Relationship:",
+      "options": {
+        "A": "2 caused 1",
+        "B": "independent",
+        "C": "1 caused 2",
+        "D": "both caused by traffic"
+      },
+      "answer": "C",
+      "explanation": "Rain caused flooding.",
+      "id": "scholastic-aptitude-arguments-q4"
+    },
+    {
+      "text": "A weak argument is one that is:",
+      "options": {
+        "A": "trivial or emotional",
+        "B": "logical and relevant",
+        "C": "supported by evidence",
+        "D": "directly related"
+      },
+      "answer": "A",
+      "explanation": "Lacks relevance or importance.",
+      "id": "scholastic-aptitude-arguments-q5"
+    },
+    {
+      "text": "In 'We should save water because droughts are increasing', the conclusion is:",
+      "options": {
+        "A": "we should save water",
+        "B": "droughts are increasing",
+        "C": "because",
+        "D": "water is scarce everywhere"
+      },
+      "answer": "A",
+      "explanation": "Claim.",
+      "id": "scholastic-aptitude-arguments-q6"
+    },
+    {
+      "text": "Which word usually introduces a conclusion?",
+      "options": {
+        "A": "because",
+        "B": "since",
+        "C": "given that",
+        "D": "therefore"
+      },
+      "answer": "D",
+      "explanation": "Conclusion indicator.",
+      "id": "scholastic-aptitude-arguments-q7"
+    },
+    {
+      "text": "Which is the strongest argument for compulsory education?",
+      "options": {
+        "A": "It is an old tradition.",
+        "B": "My neighbour supports it.",
+        "C": "Education improves employment and health outcomes.",
+        "D": "Schools are big buildings."
+      },
+      "answer": "C",
+      "explanation": "Relevant and logical.",
+      "id": "scholastic-aptitude-arguments-q8"
+    },
+    {
+      "text": "'Sales rose after the advert, so the advert caused the rise.' Which weakens this?",
+      "options": {
+        "A": "Prices were cut at the same time.",
+        "B": "The advert was colourful.",
+        "C": "Many people saw the advert.",
+        "D": "The advert was expensive."
+      },
+      "answer": "A",
+      "explanation": "Alternative cause.",
+      "id": "scholastic-aptitude-arguments-q9"
+    },
+    {
+      "text": "An unstated premise needed for an argument is called a(n):",
+      "options": {
+        "A": "conclusion",
+        "B": "assumption",
+        "C": "evidence",
+        "D": "fallacy"
+      },
+      "answer": "B",
+      "explanation": "Assumption.",
+      "id": "scholastic-aptitude-arguments-q10"
+    },
+    {
+      "id": "scholastic-aptitude-arguments-q11",
+      "text": "Should mobile phones be banned in classrooms? Argument I: Yes, they distract students from lessons. Argument II: No, because most students already own one. Which argument is strong?",
+      "options": {
+        "A": "Only argument I is strong",
+        "B": "Only argument II is strong",
+        "C": "Both arguments are strong",
+        "D": "Neither argument is strong"
+      },
+      "answer": "A",
+      "explanation": "Argument I gives a real reason linked to learning. That students own phones does not show phones should be allowed in class."
+    },
+    {
+      "id": "scholastic-aptitude-arguments-q12",
+      "text": "\"Students who eat breakfast score higher because breakfast improves concentration.\" Which of the following most WEAKENS this claim?",
+      "options": {
+        "A": "The tests were marked fairly",
+        "B": "Breakfast contains vitamins",
+        "C": "Many students like breakfast",
+        "D": "Students who eat breakfast also tend to sleep more and study longer"
+      },
+      "answer": "D",
+      "explanation": "Another explanation for the higher scores weakens the claim that breakfast is the cause."
+    },
+    {
+      "id": "scholastic-aptitude-arguments-q13",
+      "text": "\"Buy our fertilizer and your harvest will double.\" Which is an assumption behind this advertisement?",
+      "options": {
+        "A": "It never rains",
+        "B": "Farmers enjoy advertisements",
+        "C": "The fertilizer is cheap",
+        "D": "The harvest is limited by a shortage of soil nutrients"
+      },
+      "answer": "D",
+      "explanation": "Fertilizer can only double the harvest if a lack of nutrients is what limits it."
+    },
+    {
+      "id": "scholastic-aptitude-arguments-q14",
+      "text": "Which of the following is a fact rather than an opinion?",
+      "options": {
+        "A": "Addis Ababa is the most beautiful city",
+        "B": "Addis Ababa is the capital of Ethiopia",
+        "C": "Football is the best sport",
+        "D": "Mathematics is boring"
+      },
+      "answer": "B",
+      "explanation": "A fact can be checked. The others are personal judgements."
+    },
+    {
+      "id": "scholastic-aptitude-arguments-q15",
+      "text": "\"Our team has won every match since it got new shoes, so the shoes make it win.\" What is the main flaw?",
+      "options": {
+        "A": "It attacks a person instead of the argument",
+        "B": "It uses too many statistics",
+        "C": "It assumes that two things happening together means one causes the other",
+        "D": "It appeals to tradition"
+      },
+      "answer": "C",
+      "explanation": "Other causes, such as better training, are ignored."
+    },
+    {
+      "id": "scholastic-aptitude-arguments-q16",
+      "text": "After hearing about the new job opening in his field, Mark decided to apply immediately. Though it would mean moving to a new city, he was excited about the opportunity and felt it was a great career move. The job was also offering a higher salary than his current position, which made the decision easier for him. What is the most likely reason Mark decided to apply for the new job?",
+      "options": {
+        "A": "Mark enjoys living in his current city.",
+        "B": "Mark believes the new job is a better career opportunity.",
+        "C": "The new job requires him to relocate to a different country.",
+        "D": "Mark prefers jobs that offer lower salaries."
+      },
+      "answer": "B",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-arguments-q17",
+      "text": "Meditation is a great way to enhance mental health and reduce stress, and you don't need a gym or special equipment to practice it. All you need is a quiet space, some time, and a comfortable place. Which of the following sentences best supports this idea?",
+      "options": {
+        "A": "Meditation is a simple, cost-effective practice that only needs a peaceful space to improve mental clarity.",
+        "B": "Gym workouts are worse for stress relief than meditation because it needs a professional instructor.",
+        "C": "Meditation requires special equipment like pillows or sound machines for effectiveness.",
+        "D": "You don't need a quiet space, some time and comfortable position for meditation."
+      },
+      "answer": "A",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

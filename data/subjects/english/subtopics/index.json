@@ -1,0 +1,153 @@
+{
+  "note": "Made by tools/check-content.py. Don't edit by hand: run the script after changing content.",
+  "subtopics": {
+    "english-present-tenses": {
+      "flashcards": 10,
+      "questions": 12
+    },
+    "english-past-tenses": {
+      "flashcards": 11,
+      "questions": 13
+    },
+    "english-perfect-tenses": {
+      "flashcards": 12,
+      "questions": 12
+    },
+    "english-future-forms": {
+      "flashcards": 9,
+      "questions": 15
+    },
+    "english-tense-review": {
+      "flashcards": 10,
+      "questions": 11
+    },
+    "english-question-forms": {
+      "flashcards": 11,
+      "questions": 11
+    },
+    "english-modals": {
+      "flashcards": 13,
+      "questions": 14
+    },
+    "english-verb-patterns": {
+      "flashcards": 13,
+      "questions": 14
+    },
+    "english-gerunds-infinitives": {
+      "flashcards": 13,
+      "questions": 15
+    },
+    "english-passive-voice": {
+      "flashcards": 9,
+      "questions": 14
+    },
+    "english-reported-speech": {
+      "flashcards": 10,
+      "questions": 12
+    },
+    "english-conditionals": {
+      "flashcards": 13,
+      "questions": 16
+    },
+    "english-wishes": {
+      "flashcards": 10,
+      "questions": 14
+    },
+    "english-relative-clauses": {
+      "flashcards": 12,
+      "questions": 17
+    },
+    "english-clauses-reason-result": {
+      "flashcards": 12,
+      "questions": 23
+    },
+    "english-clauses-time-manner": {
+      "flashcards": 12,
+      "questions": 16
+    },
+    "english-comparison": {
+      "flashcards": 12,
+      "questions": 13
+    },
+    "english-nouns-pronouns": {
+      "flashcards": 13,
+      "questions": 10
+    },
+    "english-adjectives-adverbs": {
+      "flashcards": 11,
+      "questions": 16
+    },
+    "english-prepositions-quantifiers": {
+      "flashcards": 12,
+      "questions": 14
+    },
+    "english-subject-verb-agreement": {
+      "flashcards": 12,
+      "questions": 11
+    },
+    "english-context-meaning": {
+      "flashcards": 11,
+      "questions": 27
+    },
+    "english-word-formation": {
+      "flashcards": 13,
+      "questions": 15
+    },
+    "english-phrasal-verbs": {
+      "flashcards": 14,
+      "questions": 12
+    },
+    "english-word-relationships": {
+      "flashcards": 14,
+      "questions": 17
+    },
+    "english-analogies": {
+      "flashcards": 11,
+      "questions": 16
+    },
+    "english-main-idea": {
+      "flashcards": 9,
+      "questions": 39
+    },
+    "english-sentence-structure": {
+      "flashcards": 8,
+      "questions": 14
+    },
+    "english-modifiers-parallelism": {
+      "flashcards": 10,
+      "questions": 14
+    },
+    "english-punctuation": {
+      "flashcards": 10,
+      "questions": 17
+    },
+    "english-paragraphs": {
+      "flashcards": 10,
+      "questions": 16
+    },
+    "english-summaries-reports": {
+      "flashcards": 11,
+      "questions": 10
+    },
+    "english-narrative-descriptive": {
+      "flashcards": 10,
+      "questions": 15
+    },
+    "english-expository-argumentative": {
+      "flashcards": 10,
+      "questions": 13
+    },
+    "english-letters-cv": {
+      "flashcards": 11,
+      "questions": 16
+    },
+    "english-pronunciation": {
+      "flashcards": 12,
+      "questions": 10
+    },
+    "english-expressions": {
+      "flashcards": 11,
+      "questions": 41
+    }
+  }
+}

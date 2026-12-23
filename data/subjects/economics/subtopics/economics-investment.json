@@ -1,0 +1,232 @@
+{
+  "id": "economics-investment",
+  "summary": "Investment: meaning and types, determinants, the marginal efficiency of capital, and the relation between saving and investment.",
+  "keyPoints": [
+    "In economics, investment means spending on new capital goods (machines, buildings, infrastructure) and inventories, not buying shares.",
+    "Types: autonomous (independent of income) and induced (depends on income); gross and net investment (net = gross − depreciation); private and public.",
+    "Determinants: interest rate (cost of borrowing), expected profits, business confidence, technology, government policy, income.",
+    "The marginal efficiency of capital (MEC) is the expected rate of return on a new investment; firms invest if MEC > interest rate.",
+    "Investment is inversely related to the interest rate; in equilibrium, planned saving equals planned investment."
+  ],
+  "notes": [
+    {
+      "heading": "Investment in Ethiopia",
+      "body": "Public investment in infrastructure (roads, dams, railways, industrial parks) has been a major source of growth; foreign direct investment (FDI) is encouraged in manufacturing and services."
+    },
+    {
+      "heading": "Accelerator principle",
+      "body": "Investment depends on the rate of change of output: when demand grows rapidly, firms invest more to expand capacity."
+    },
+    {
+      "heading": "Types of investment",
+      "body": "- **Fixed investment**: machines, buildings, roads.\n- **Inventory investment**: change in stocks of raw materials and finished goods.\n- **Residential investment**: new houses.\n- **Autonomous** (independent of income — e.g. government infrastructure, new technology) vs **induced** (rises with income/demand).\n- **Public** (by government) vs **private**.\n- **Domestic** vs **foreign direct investment (FDI)**: foreign firms building or buying productive assets (e.g. factories in Hawassa Industrial Park)."
+    },
+    {
+      "heading": "Marginal efficiency of capital (MEC)",
+      "body": "MEC = the expected rate of return on an extra unit of capital.\n\nDecision rule: invest if **MEC > r** (interest rate).\n\nExample: a machine costs 100 000 birr and is expected to earn 15 000 birr per year net → expected return 15%.\n- If r = 10% → invest.\n- If r = 18% → do not invest.\n\nAs more projects are undertaken, the best opportunities are used first, so MEC **falls** — the investment demand curve slopes downward against the interest rate."
+    },
+    {
+      "heading": "Determinants and importance",
+      "body": "Investment rises when:\n- interest rates fall\n- expected profits and business confidence rise\n- demand grows (accelerator)\n- new technology appears\n- taxes on profits fall or incentives are given (tax holidays)\n- political stability and good infrastructure exist\n- credit and foreign exchange are available\n\nImportance: investment is the most **volatile** part of AD, raises productive capacity (shifts LRAS/PPF out), creates jobs and drives long-run growth."
+    },
+    {
+      "heading": "Investment demand: MEC, interest rates and the accelerator",
+      "body": "**Investment** in economics means spending on **new capital goods** — machinery, equipment, factories, buildings, infrastructure — and **additions to inventories (stocks)**. It does **not** mean buying shares or existing assets, which are financial transactions (transfers of ownership).\n\n**Gross investment** = total spending on new capital goods. **Net investment** = gross investment – **depreciation** (replacement of worn-out capital). Only net investment increases the **capital stock**.\n\n**Marginal efficiency of capital (MEC)** (Keynes): the **expected rate of return** on an additional unit of capital — the discount rate that makes the present value of expected future returns equal to the cost of the capital good.\n- **Decision rule**: a firm invests if **MEC > rate of interest** (the cost of borrowing, or the opportunity cost of using its own funds). It continues investing until **MEC = r**.\n- **Example**: a machine costs 100 000 birr and is expected to yield a return of 18% per year. If the bank interest rate is 15%, the investment is **profitable**; if the interest rate rises to 20%, it is not.\n- MEC **declines** as more is invested (the best projects are chosen first, and capital goods' prices may rise), so the **investment demand curve slopes downward** against the interest rate: lower interest rates → more investment.\n\n**Accelerator principle**: the level of **induced investment** depends on the **rate of change of output (or demand)**, not its level.\n- **Example**: a firm needs **2 birr of capital** for every **1 birr of annual output** (capital–output ratio = 2). If output rises from 100 to 110 million, the firm needs 20 million birr of new capital (net investment = 2 × 10). If output growth slows (110 to 115), net investment falls to 10 million — even though output is still growing. Investment is therefore **very volatile**.\n- The interaction of the **multiplier** and **accelerator** helps explain **business cycles**.\n\n**Autonomous investment**: not related to income or output — e.g. government infrastructure, investment driven by new technology or long-term plans. **Induced investment**: rises with income/output."
+    },
+    {
+      "heading": "Investment in Ethiopia: trends and policies",
+      "body": "**Types of investment**:\n- **Private domestic investment** — by Ethiopian businesses and individuals.\n- **Public investment** — by government: roads, railways, dams, power, schools, hospitals, industrial parks.\n- **Foreign direct investment (FDI)** — foreign companies establishing or acquiring businesses with lasting control (e.g. Chinese, Turkish, Indian and Saudi firms in manufacturing, flowers, construction; Safaricom in telecoms).\n- **Portfolio investment** — buying shares and bonds without control (limited in Ethiopia until the capital market opens further).\n\n**Investment trends**: from the mid-2000s, Ethiopia had one of the **highest investment rates** in the world — gross capital formation reached around **30–40% of GDP**, dominated by **public investment** in infrastructure (the 'developmental state' model). This drove rapid growth but also increased **public debt** and pressure on foreign exchange. Ethiopia has been among Africa's larger recipients of FDI in some years (often several billion US dollars a year).\n\n**Determinants of investment**:\n- **Interest rate** and cost/availability of credit.\n- **Expected profitability** (MEC) and business confidence.\n- **Level and growth of demand** (accelerator).\n- **Technology** and innovation.\n- **Government policy**: taxes, incentives, regulations, macroeconomic stability.\n- **Infrastructure**: power, roads, telecommunications, logistics (as a landlocked country, access to ports via Djibouti is crucial).\n- **Availability of foreign exchange** to import machinery and inputs.\n- **Political stability and security**; protection of property rights; ease of doing business.\n- **Availability of skilled labour** and land.\n\n**Ethiopia's investment incentives** (under the **Investment Proclamation No. 1180/2020** and related regulations): **income tax holidays** for priority sectors (manufacturing, agro-processing), **duty-free import** of capital goods, incentives in **industrial parks** and **special economic zones**, a 'one-stop shop' at the **Ethiopian Investment Commission**, and guarantees against expropriation; the 2020 law opened more sectors to foreign investors.\n\n**Constraints**: foreign exchange shortages, high inflation, limited access to credit and land, bureaucracy and corruption, unreliable power supply at times, logistics costs, and insecurity in some regions."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "economics-investment-fc1",
+      "front": "Investment (economics)",
+      "back": "Spending on new capital goods."
+    },
+    {
+      "id": "economics-investment-fc2",
+      "front": "Net investment",
+      "back": "Gross investment minus depreciation."
+    },
+    {
+      "id": "economics-investment-fc3",
+      "front": "Relationship between interest rate and investment",
+      "back": "Inverse."
+    },
+    {
+      "id": "economics-investment-fc4",
+      "front": "MEC",
+      "back": "Expected rate of return on new capital."
+    },
+    {
+      "id": "economics-investment-fc5",
+      "front": "When do firms invest?",
+      "back": "When MEC exceeds the interest rate."
+    },
+    {
+      "id": "economics-investment-fc6",
+      "front": "Accelerator",
+      "back": "Investment depends on the change in output."
+    },
+    {
+      "id": "economics-investment-fc7",
+      "front": "FDI",
+      "back": "Foreign direct investment — foreign firms investing in productive assets."
+    },
+    {
+      "id": "economics-investment-fc8",
+      "front": "Inventory investment",
+      "back": "Change in stocks of goods."
+    },
+    {
+      "id": "economics-investment-fc9",
+      "front": "Investment decision rule",
+      "back": "Invest if MEC > interest rate."
+    },
+    {
+      "id": "economics-investment-fc10",
+      "front": "Why MEC falls",
+      "back": "Best projects are undertaken first."
+    },
+    {
+      "id": "economics-investment-fc11",
+      "front": "Most volatile component of AD",
+      "back": "Investment."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which counts as investment in economics?",
+      "options": {
+        "A": "Building a new factory",
+        "B": "Buying shares",
+        "C": "Buying a used car",
+        "D": "Saving in a bank"
+      },
+      "answer": "A",
+      "explanation": "New capital.",
+      "id": "economics-investment-q1"
+    },
+    {
+      "text": "A rise in interest rates usually causes investment to:",
+      "options": {
+        "A": "rise",
+        "B": "fall",
+        "C": "stay constant",
+        "D": "double"
+      },
+      "answer": "B",
+      "explanation": "Higher cost.",
+      "id": "economics-investment-q2"
+    },
+    {
+      "text": "Gross investment is 500 and depreciation is 120. Net investment is:",
+      "options": {
+        "A": "620",
+        "B": "500",
+        "C": "380",
+        "D": "120"
+      },
+      "answer": "C",
+      "explanation": "500 − 120.",
+      "id": "economics-investment-q3"
+    },
+    {
+      "text": "A firm invests if the MEC is ___ the interest rate.",
+      "options": {
+        "A": "less than",
+        "B": "equal to zero and below",
+        "C": "greater than",
+        "D": "unrelated to"
+      },
+      "answer": "C",
+      "explanation": "Profitable.",
+      "id": "economics-investment-q4"
+    },
+    {
+      "text": "Investment that does not depend on income is:",
+      "options": {
+        "A": "induced",
+        "B": "autonomous",
+        "C": "net",
+        "D": "gross"
+      },
+      "answer": "B",
+      "explanation": "Autonomous.",
+      "id": "economics-investment-q5"
+    },
+    {
+      "text": "A machine costs 50 000 and earns 6000 a year. Expected return is:",
+      "options": {
+        "A": "6%",
+        "B": "8.3%",
+        "C": "12%",
+        "D": "50%"
+      },
+      "answer": "C",
+      "explanation": "6000/50 000.",
+      "id": "economics-investment-q6"
+    },
+    {
+      "text": "If the expected return is 12% and the interest rate is 15%, the firm should:",
+      "options": {
+        "A": "invest",
+        "B": "not invest",
+        "C": "double the investment",
+        "D": "borrow more"
+      },
+      "answer": "B",
+      "explanation": "MEC < r.",
+      "id": "economics-investment-q7"
+    },
+    {
+      "text": "Building a new factory by a foreign company is:",
+      "options": {
+        "A": "FDI",
+        "B": "portfolio investment",
+        "C": "a transfer payment",
+        "D": "consumption"
+      },
+      "answer": "A",
+      "explanation": "FDI.",
+      "id": "economics-investment-q8"
+    },
+    {
+      "text": "Tax holidays for investors are meant to:",
+      "options": {
+        "A": "reduce investment",
+        "B": "raise interest rates",
+        "C": "encourage investment",
+        "D": "reduce exports"
+      },
+      "answer": "C",
+      "explanation": "Incentive.",
+      "id": "economics-investment-q9"
+    },
+    {
+      "text": "Investment is important for long-run growth because it:",
+      "options": {
+        "A": "reduces capacity",
+        "B": "raises prices only",
+        "C": "reduces employment",
+        "D": "increases productive capacity"
+      },
+      "answer": "D",
+      "explanation": "Capital stock.",
+      "id": "economics-investment-q10"
+    },
+    {
+      "id": "economics-investment-q11",
+      "text": "Which of the following tends to increase investment spending?",
+      "options": {
+        "A": "A rise in the interest rate",
+        "B": "Higher taxes on company profits",
+        "C": "A fall in the interest rate",
+        "D": "Lower expected profits"
+      },
+      "answer": "C",
+      "explanation": "Cheaper borrowing makes more projects profitable."
+    }
+  ]
+}

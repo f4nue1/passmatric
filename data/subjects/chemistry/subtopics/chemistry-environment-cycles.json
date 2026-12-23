@@ -1,0 +1,267 @@
+{
+  "id": "chemistry-environment-cycles",
+  "summary": "Environmental chemistry: the spheres of the environment and the natural cycles of water, carbon, nitrogen, oxygen and phosphorus.",
+  "keyPoints": [
+    "The environment has four spheres: atmosphere, hydrosphere, lithosphere and biosphere.",
+    "The atmosphere is about 78% N₂, 21% O₂, 0.9% Ar and 0.04% CO₂, in layers (troposphere, stratosphere…).",
+    "Carbon cycle: photosynthesis removes CO₂; respiration, decay and combustion return it.",
+    "Nitrogen cycle: nitrogen fixation (bacteria, lightning, Haber), nitrification, assimilation, ammonification and denitrification.",
+    "Natural cycles keep elements available; human activities can upset them."
+  ],
+  "notes": [
+    {
+      "heading": "Atmosphere",
+      "body": "Troposphere: weather happens here. Stratosphere: contains the ozone layer, which absorbs harmful UV radiation."
+    },
+    {
+      "heading": "Carbon and oxygen cycles",
+      "body": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (photosynthesis). Respiration does the reverse. Carbon is stored in fossil fuels, limestone, oceans and forests. Burning fossil fuels and deforestation add CO₂ faster than it is removed."
+    },
+    {
+      "heading": "Nitrogen cycle",
+      "body": "• Fixation: Rhizobium bacteria in legume root nodules turn N₂ into ammonium compounds; lightning makes nitrogen oxides.\n• Nitrification: Nitrosomonas turns NH₄⁺ into NO₂⁻; Nitrobacter turns NO₂⁻ into NO₃⁻.\n• Plants absorb nitrates to make proteins.\n• Decomposers return nitrogen as ammonia.\n• Denitrifying bacteria return N₂ to the air."
+    },
+    {
+      "heading": "Water and phosphorus cycles",
+      "body": "Water: evaporation, transpiration, condensation, precipitation, run-off and infiltration. Phosphorus has no gas phase; it cycles through rocks, soil, organisms and sediments."
+    },
+    {
+      "heading": "Composition and layers of the atmosphere",
+      "body": "**Composition of dry air** (by volume): nitrogen **78%**, oxygen **21%**, argon **0.93%**, carbon dioxide **~0.04%**, plus traces of neon, helium, methane, krypton, hydrogen, ozone; water vapour varies (0–4%).\n\n**Layers** (from the ground up):\n- **Troposphere** (0–12 km): weather occurs here; temperature falls with height; contains most air mass.\n- **Stratosphere** (12–50 km): contains the **ozone layer**, which absorbs harmful **UV** radiation; temperature rises with height.\n- **Mesosphere** (50–80 km): meteors burn up; coldest layer.\n- **Thermosphere** (80+ km): very hot; auroras; satellites orbit.\n\n**Determining % oxygen in air**: pass air repeatedly over heated copper (2Cu + O₂ → 2CuO) — volume falls by about **21%**; or burn phosphorus/iron wool over water."
+    },
+    {
+      "heading": "Chemistry of the biogeochemical cycles",
+      "body": "**Carbon cycle**: CO₂ removed by photosynthesis (6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂) and dissolution in oceans (forming carbonates — shells, limestone); returned by respiration, decay, combustion (CH₄ + 2O₂ → CO₂ + 2H₂O) and volcanoes.\n\n**Nitrogen cycle** chemistry:\n- Lightning: N₂ + O₂ → 2NO → NO₂ → HNO₃ in rain.\n- Biological fixation: N₂ → NH₃ (nitrogenase in *Rhizobium*).\n- Nitrification: NH₄⁺ → NO₂⁻ → NO₃⁻.\n- Denitrification: NO₃⁻ → N₂.\n- Industrial fixation: Haber process.\n\n**Oxygen cycle**: photosynthesis releases O₂; respiration, combustion, rusting and decay consume it; O₃ forms in the stratosphere (O₂ → 2O; O + O₂ → O₃).\n\n**Water cycle**: evaporation, transpiration, condensation, precipitation, run-off, infiltration — distributes heat and dissolved substances.\n\n**Phosphorus cycle**: no gas phase; phosphate rocks weather → soil → plants → animals → decay → sediments. Phosphate fertiliser run-off contributes to eutrophication.\n\n**Sulfur cycle**: volcanoes and fossil fuel burning release SO₂ → acid rain → sulfates in soil → plants (proteins) → decay → H₂S."
+    },
+    {
+      "heading": "Chemistry of the atmosphere: gases, ozone and natural processes",
+      "body": "**Composition of dry air** (by volume): nitrogen **78%**, oxygen **21%**, argon **0.93%**, carbon dioxide about **0.042%** (420 ppm), plus traces of neon, helium, methane, krypton, hydrogen, ozone and water vapour (variable, 0–4%).\n\n**Determining the percentage of oxygen**: pass a known volume of air (e.g. 100 cm³) back and forth over heated copper in a tube between two gas syringes; copper turns black (2Cu + O₂ → 2CuO); the volume falls to about 79 cm³ → **21% oxygen**. (Alternatively, rusting iron wool in an inverted tube over water.)\n\n**Layers of the atmosphere**: **troposphere** (0–12 km; weather happens here; temperature falls with height — why the Ethiopian highlands are cooler than the lowlands), **stratosphere** (12–50 km; contains the **ozone layer**; temperature rises with height because ozone absorbs UV), mesosphere, thermosphere.\n\n**Ozone chemistry**:\n- Formation: UV splits O₂ → 2O; O + O₂ → O₃.\n- Protection: O₃ absorbs harmful **UV-B and UV-C**, protecting life from skin cancer, cataracts and crop damage.\n- Destruction by **CFCs**: UV releases Cl• radicals from CFCs; Cl• + O₃ → ClO• + O₂; ClO• + O → Cl• + O₂ — one chlorine atom can destroy about **100 000** ozone molecules (a chain reaction).\n- The **Montreal Protocol (1987)** phased out CFCs; the ozone layer is slowly recovering, expected to return to 1980 levels around 2040–2066.\n- **Ground-level ozone** (from vehicle exhaust in sunlight) is a harmful pollutant in smog.\n\n**Natural processes changing the atmosphere**: volcanic eruptions (SO₂, ash, CO₂ — e.g. Erta Ale in the Afar), lightning (makes nitrogen oxides), photosynthesis and respiration, forest fires, decay."
+    },
+    {
+      "heading": "Nutrient cycles: the chemical reactions involved",
+      "body": "**Carbon cycle reactions**:\n- **Photosynthesis**: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (removes CO₂).\n- **Respiration**: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O (returns CO₂).\n- **Combustion**: CH₄ + 2O₂ → CO₂ + 2H₂O; C + O₂ → CO₂.\n- **Ocean dissolving**: CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻ — oceans absorb about a quarter of human CO₂ emissions, which slowly acidifies them.\n- **Limestone formation and weathering**: Ca²⁺ + 2HCO₃⁻ ⇌ CaCO₃ + CO₂ + H₂O (shells, coral, caves).\n\n**Nitrogen cycle reactions**:\n- **Lightning**: N₂ + O₂ → 2NO; 2NO + O₂ → 2NO₂; NO₂ dissolves in rain to form nitrates.\n- **Nitrogen fixation** by bacteria (nitrogenase enzyme): N₂ → NH₃/NH₄⁺; industrially by the Haber process.\n- **Nitrification**: NH₄⁺ → NO₂⁻ → NO₃⁻ (oxidation by *Nitrosomonas* and *Nitrobacter*).\n- **Denitrification**: NO₃⁻ → N₂ (reduction in waterlogged soils).\n\n**Water cycle**: evaporation, transpiration, condensation and precipitation — water acts as a solvent that carries ions through soils, rivers and organisms.\n\n**Phosphorus cycle**: weathering of phosphate rock releases PO₄³⁻; plants absorb it; it returns to soil on decay; it is often a limiting nutrient (fertilisers add it) and causes eutrophication when washed into lakes.\n\n**Sulfur cycle**: volcanic SO₂ and H₂S, oxidation to sulfate, uptake by plants (for amino acids such as cysteine), release on decay and burning of fossil fuels.\n\n**Oxygen cycle**: produced by photosynthesis; used in respiration, combustion, rusting and weathering; stratospheric O₂ ⇌ O₃.\n\n**Why cycles matter**: human activities (burning fuels, fertilisers, deforestation) speed up some steps, unbalancing cycles — causing climate change, acid rain and water pollution."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-environment-cycles-fc1",
+      "front": "Four spheres of the environment",
+      "back": "Atmosphere, hydrosphere, lithosphere, biosphere."
+    },
+    {
+      "id": "chemistry-environment-cycles-fc2",
+      "front": "Percentage of N₂ and O₂ in air",
+      "back": "About 78% and 21%."
+    },
+    {
+      "id": "chemistry-environment-cycles-fc3",
+      "front": "Layer containing the ozone layer",
+      "back": "Stratosphere."
+    },
+    {
+      "id": "chemistry-environment-cycles-fc4",
+      "front": "Process that removes CO₂ from air",
+      "back": "Photosynthesis."
+    },
+    {
+      "id": "chemistry-environment-cycles-fc5",
+      "front": "Nitrogen fixation",
+      "back": "Conversion of N₂ into usable compounds (by bacteria, lightning, industry)."
+    },
+    {
+      "id": "chemistry-environment-cycles-fc6",
+      "front": "Nitrifying bacteria",
+      "back": "Nitrosomonas (NH₄⁺ → NO₂⁻) and Nitrobacter (NO₂⁻ → NO₃⁻)."
+    },
+    {
+      "id": "chemistry-environment-cycles-fc7",
+      "front": "Denitrification",
+      "back": "Bacteria convert nitrates back to N₂ gas."
+    },
+    {
+      "id": "chemistry-environment-cycles-fc8",
+      "front": "Which cycle has no gaseous phase?",
+      "back": "The phosphorus cycle."
+    },
+    {
+      "id": "chemistry-environment-cycles-fc9",
+      "front": "Percentage of nitrogen in air",
+      "back": "78%."
+    },
+    {
+      "id": "chemistry-environment-cycles-fc10",
+      "front": "Layer where weather occurs",
+      "back": "Troposphere."
+    },
+    {
+      "id": "chemistry-environment-cycles-fc11",
+      "front": "Cycle with no gaseous phase",
+      "back": "Phosphorus cycle."
+    },
+    {
+      "id": "chemistry-environment-cycles-fc12",
+      "front": "Lightning forms which nitrogen compound first",
+      "back": "Nitrogen monoxide (NO)."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which gas makes up the largest part of the atmosphere?",
+      "options": {
+        "A": "Oxygen",
+        "B": "Nitrogen",
+        "C": "Carbon dioxide",
+        "D": "Argon"
+      },
+      "answer": "B",
+      "explanation": "About 78%.",
+      "id": "chemistry-environment-cycles-q1"
+    },
+    {
+      "text": "Bacteria in the root nodules of legumes carry out:",
+      "options": {
+        "A": "nitrogen fixation",
+        "B": "denitrification",
+        "C": "photosynthesis",
+        "D": "respiration"
+      },
+      "answer": "A",
+      "explanation": "Rhizobium fixes atmospheric nitrogen.",
+      "id": "chemistry-environment-cycles-q2"
+    },
+    {
+      "text": "Which process adds CO₂ to the atmosphere?",
+      "options": {
+        "A": "Photosynthesis",
+        "B": "Dissolving in oceans",
+        "C": "Formation of limestone",
+        "D": "Combustion of fuels"
+      },
+      "answer": "D",
+      "explanation": "Burning carbon fuels releases CO₂.",
+      "id": "chemistry-environment-cycles-q3"
+    },
+    {
+      "text": "The ozone layer is found in the:",
+      "options": {
+        "A": "troposphere",
+        "B": "mesosphere",
+        "C": "stratosphere",
+        "D": "lithosphere"
+      },
+      "answer": "C",
+      "explanation": "About 15–35 km above the surface.",
+      "id": "chemistry-environment-cycles-q4"
+    },
+    {
+      "text": "Conversion of nitrites to nitrates is done by:",
+      "options": {
+        "A": "Nitrosomonas",
+        "B": "Nitrobacter",
+        "C": "Rhizobium",
+        "D": "denitrifying bacteria"
+      },
+      "answer": "B",
+      "explanation": "Nitrobacter completes nitrification.",
+      "id": "chemistry-environment-cycles-q5"
+    },
+    {
+      "text": "The percentage of oxygen in dry air is about:",
+      "options": {
+        "A": "78%",
+        "B": "1%",
+        "C": "0.04%",
+        "D": "21%"
+      },
+      "answer": "D",
+      "explanation": "21%.",
+      "id": "chemistry-environment-cycles-q6"
+    },
+    {
+      "text": "The ozone layer absorbs:",
+      "options": {
+        "A": "infrared",
+        "B": "ultraviolet radiation",
+        "C": "visible light",
+        "D": "radio waves"
+      },
+      "answer": "B",
+      "explanation": "UV.",
+      "id": "chemistry-environment-cycles-q7"
+    },
+    {
+      "text": "Weather occurs in the:",
+      "options": {
+        "A": "stratosphere",
+        "B": "mesosphere",
+        "C": "thermosphere",
+        "D": "troposphere"
+      },
+      "answer": "D",
+      "explanation": "Lowest layer.",
+      "id": "chemistry-environment-cycles-q8"
+    },
+    {
+      "text": "Which process removes CO₂ from the atmosphere?",
+      "options": {
+        "A": "Respiration",
+        "B": "Combustion",
+        "C": "Photosynthesis",
+        "D": "Decay"
+      },
+      "answer": "C",
+      "explanation": "Photosynthesis.",
+      "id": "chemistry-environment-cycles-q9"
+    },
+    {
+      "text": "Heated copper is used to find the % of oxygen in air because it:",
+      "options": {
+        "A": "absorbs nitrogen",
+        "B": "reacts with oxygen to form CuO",
+        "C": "releases oxygen",
+        "D": "absorbs CO₂"
+      },
+      "answer": "B",
+      "explanation": "Removes O₂.",
+      "id": "chemistry-environment-cycles-q10"
+    },
+    {
+      "text": "The second most abundant gas in dry air is:",
+      "options": {
+        "A": "oxygen",
+        "B": "nitrogen",
+        "C": "argon",
+        "D": "carbon dioxide"
+      },
+      "answer": "A",
+      "explanation": "21%.",
+      "id": "chemistry-environment-cycles-q11"
+    },
+    {
+      "id": "chemistry-environment-cycles-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q7.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-environment-cycles-q13",
+      "text": "Which of the following component of environment is composed of different gases namely N2, O2, CO2, Ne, Ar, Kr and Xe?",
+      "options": {
+        "A": "Hydrosphere",
+        "B": "Lithosphere",
+        "C": "Biosphere",
+        "D": "Atmosphere"
+      },
+      "answer": "D",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

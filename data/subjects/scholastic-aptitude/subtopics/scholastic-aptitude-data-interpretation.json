@@ -1,0 +1,373 @@
+{
+  "id": "scholastic-aptitude-data-interpretation",
+  "summary": "Reading and interpreting tables, bar charts, line graphs and pie charts, and calculating totals, differences, averages and percentages.",
+  "keyPoints": [
+    "Read titles, labels, units and scales carefully before answering.",
+    "Bar charts compare categories; line graphs show trends over time; pie charts show parts of a whole.",
+    "Pie chart: sector angle = (value/total) × 360°; percentage = angle/360° × 100%.",
+    "Percentage change between two values = (new − old)/old × 100%.",
+    "Estimate first to eliminate options, then calculate only what is needed."
+  ],
+  "notes": [
+    {
+      "heading": "Example table",
+      "body": "Students by stream: Natural 120, Social 80. Total 200; Natural = 60%; in a pie chart the Natural sector = 216°."
+    },
+    {
+      "heading": "Trend words",
+      "body": "Increase, decrease, peak, lowest point, steady, fluctuate. The steepest part of a line graph shows the fastest change."
+    },
+    {
+      "heading": "Reading tables and graphs",
+      "body": "- **Read the title, axes, units and key** first (e.g. 'in thousands', 'in million birr').\n- **Bar graphs**: compare categories; **line graphs**: trends over time; **pie charts**: shares of a total; **tables**: exact values.\n- Watch the **scale** — axes may not start at zero.\n- Only use information **given**; don't assume.\n\n**Pie charts**: sector angle = (value ÷ total) × 360°; value = (angle ÷ 360) × total.\n*If 90° represents agriculture in a 120 billion economy → 90/360 × 120 = 30 billion.*"
+    },
+    {
+      "heading": "Calculations you'll need",
+      "body": "- **Percentage of total**: part ÷ total × 100.\n- **Percentage change**: (new − old) ÷ old × 100.\n- **Average (mean)**: sum ÷ number of items.\n- **Ratio** between two values.\n- **Difference** between highest and lowest (range).\n- **Growth rate** across years.\n\n**Approximation tip**: in multiple choice, round numbers to estimate and pick the closest answer quickly — options are often far apart."
+    },
+    {
+      "heading": "Worked example",
+      "body": "Grade 12 students in a school by stream:\n- 2021: Natural 240, Social 160\n- 2022: Natural 270, Social 180\n- 2023: Natural 300, Social 150\n\nQuestions:\n1. Total in 2023 = 300 + 150 = **450**.\n2. % increase in Natural 2021→2023 = (300 − 240)/240 × 100 = **25%**.\n3. Average Social students per year = (160 + 180 + 150)/3 = **163.3**.\n4. Ratio Natural : Social in 2022 = 270 : 180 = **3 : 2**.\n5. Share of Natural in 2021 = 240/400 = **60%** → pie angle 216°."
+    },
+    {
+      "heading": "Practice: interpreting a table",
+      "body": "**Table — Number of students enrolled in four schools (2021–2023)**:\n- **School A**: 2021 — 400; 2022 — 450; 2023 — 500\n- **School B**: 2021 — 600; 2022 — 570; 2023 — 540\n- **School C**: 2021 — 300; 2022 — 360; 2023 — 450\n- **School D**: 2021 — 500; 2022 — 500; 2023 — 510\n\n**Questions** (answers below):\n1. What was the total enrolment of all four schools in 2021?\n2. Which school showed the greatest **percentage** increase from 2021 to 2023?\n3. By what percentage did School B's enrolment fall from 2021 to 2023?\n4. What was the average enrolment per school in 2023?\n5. In which year was School A's enrolment closest to School D's?\n6. What is the ratio of School C's enrolment to School B's in 2023?\n7. If School C continues to grow by the same **number** of students as from 2022 to 2023, what will its enrolment be in 2024?\n\n**Answers**:\n1. 400 + 600 + 300 + 500 = **1 800**.\n2. Percentage increases: A: (500 − 400)/400 = **25%**; C: (450 − 300)/300 = **50%**; D: (510 − 500)/500 = **2%**; B decreased. → **School C**.\n3. (600 − 540)/600 × 100 = 60/600 × 100 = **10%**.\n4. Total 2023 = 500 + 540 + 450 + 510 = 2 000; average = 2 000 ÷ 4 = **500**.\n5. Differences: 2021: 100; 2022: 50; 2023: 10. → **2023**.\n6. 450 : 540 = divide both by 90 → **5 : 6**.\n7. 2022 to 2023 increase = 450 − 360 = 90; 2024 = 450 + 90 = **540**.\n\n**Key formulas**:\n- **Percentage change** = (new − old) ÷ old × 100.\n- **Average** = total ÷ number of items.\n- **Percentage of total** = part ÷ total × 100.\n- **Ratio**: simplify by dividing by the highest common factor.\n\n**Common traps**: confusing **absolute** change (number) with **percentage** change; using the **new** value instead of the **old** as the base; misreading the **units** (thousands, millions, %) shown in titles or axis labels."
+    },
+    {
+      "heading": "Practice: pie charts and line graphs",
+      "body": "**Pie chart — How a family spends a monthly income of 20 000 birr**:\n- Food: **40%**; Rent: **25%**; Transport: **10%**; Education: **15%**; Savings: **10%**.\n\n**Questions** (answers below):\n1. How much is spent on food?\n2. How much more is spent on rent than on transport?\n3. What is the angle of the 'Education' sector in the pie chart?\n4. If the income increases by 10% and the percentages stay the same, how much will be saved?\n5. What fraction of the income is spent on rent and education together?\n\n**Answers**:\n1. 40% of 20 000 = **8 000 birr**.\n2. (25% − 10%) × 20 000 = 15% × 20 000 = **3 000 birr**.\n3. 15% of 360° = 0.15 × 360 = **54°**. (Each 1% = 3.6°.)\n4. New income = 22 000; 10% = **2 200 birr**.\n5. 25% + 15% = 40% = **2/5**.\n\n**Line graph reading — describing trends**:\n*Imagine a line graph of a town's average monthly rainfall: low from November to February (about 10–20 mm), rising from March, peaking in July–August (about 250 mm), then falling sharply in September–October.*\n- The **highest point** (peak) is in **July–August** — the main rainy season (*kiremt*).\n- The **steepest rise** is between the months where the line is steepest upward.\n- The **range** = highest − lowest = 250 − 10 = **240 mm**.\n\n**Tips for graphs and charts**:\n1. Read the **title, axis labels, units and key** before the questions.\n2. For **bar charts**, use a ruler or the edge of your answer sheet to read values accurately.\n3. For **pie charts**, remember: total = 100% = 360°.\n4. For **line graphs**, the **slope** shows the rate of change — steeper = faster.\n5. **Estimate first**: if the options are far apart, a rough calculation is enough. If they are close, calculate precisely.\n6. Answer only from the data — don't use outside knowledge to explain trends unless the question asks."
+    }
+  ],
+  "examples": [
+    {
+      "question": "A pie chart shows household spending of 6 000 birr. Food takes 144°. How much is spent on food?",
+      "solution": "144/360 × 6000 = 0.4 × 6000 = 2400 birr."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "scholastic-aptitude-data-interpretation-fc1",
+      "front": "Pie chart sector angle",
+      "back": "(value / total) × 360°."
+    },
+    {
+      "id": "scholastic-aptitude-data-interpretation-fc2",
+      "front": "Line graphs best show",
+      "back": "Trends over time."
+    },
+    {
+      "id": "scholastic-aptitude-data-interpretation-fc3",
+      "front": "Bar charts best show",
+      "back": "Comparisons between categories."
+    },
+    {
+      "id": "scholastic-aptitude-data-interpretation-fc4",
+      "front": "90° in a pie chart is",
+      "back": "25%."
+    },
+    {
+      "id": "scholastic-aptitude-data-interpretation-fc5",
+      "front": "Steepest part of a line graph",
+      "back": "Fastest rate of change."
+    },
+    {
+      "id": "scholastic-aptitude-data-interpretation-fc6",
+      "front": "Pie chart angle",
+      "back": "(value ÷ total) × 360°."
+    },
+    {
+      "id": "scholastic-aptitude-data-interpretation-fc7",
+      "front": "Value from a pie angle",
+      "back": "(angle ÷ 360) × total."
+    },
+    {
+      "id": "scholastic-aptitude-data-interpretation-fc8",
+      "front": "First thing to read on a graph",
+      "back": "Title, axes, units and key."
+    },
+    {
+      "id": "scholastic-aptitude-data-interpretation-fc9",
+      "front": "Best graph for trends over time",
+      "back": "Line graph."
+    },
+    {
+      "id": "scholastic-aptitude-data-interpretation-fc10",
+      "front": "Best graph for shares of a whole",
+      "back": "Pie chart."
+    },
+    {
+      "id": "scholastic-aptitude-data-interpretation-fc11",
+      "front": "Estimation tip",
+      "back": "Round numbers and choose the closest option."
+    }
+  ],
+  "questions": [
+    {
+      "text": "In a pie chart, a sector of 72° represents what percentage?",
+      "options": {
+        "A": "72%",
+        "B": "20%",
+        "C": "25%",
+        "D": "18%"
+      },
+      "answer": "B",
+      "explanation": "72/360.",
+      "id": "scholastic-aptitude-data-interpretation-q1"
+    },
+    {
+      "text": "Sales: 2021 = 200, 2022 = 250. Percentage increase:",
+      "options": {
+        "A": "25%",
+        "B": "50%",
+        "C": "20%",
+        "D": "125%"
+      },
+      "answer": "A",
+      "explanation": "50/200.",
+      "id": "scholastic-aptitude-data-interpretation-q2"
+    },
+    {
+      "text": "Marks: 60, 70, 80, 90. The average is:",
+      "options": {
+        "A": "70",
+        "B": "75",
+        "C": "80",
+        "D": "72.5"
+      },
+      "answer": "B",
+      "explanation": "300/4.",
+      "id": "scholastic-aptitude-data-interpretation-q3"
+    },
+    {
+      "text": "Out of 400 students, 25% chose Biology. How many is that?",
+      "options": {
+        "A": "25",
+        "B": "75",
+        "C": "100",
+        "D": "125"
+      },
+      "answer": "C",
+      "explanation": "0.25 × 400.",
+      "id": "scholastic-aptitude-data-interpretation-q4"
+    },
+    {
+      "text": "Which graph is best for showing temperature changes over a month?",
+      "options": {
+        "A": "Pie chart",
+        "B": "Pictograph",
+        "C": "Venn diagram",
+        "D": "Line graph"
+      },
+      "answer": "D",
+      "explanation": "Trends over time.",
+      "id": "scholastic-aptitude-data-interpretation-q5"
+    },
+    {
+      "text": "A pie chart shows 30% for Maths. Its angle is:",
+      "options": {
+        "A": "108°",
+        "B": "30°",
+        "C": "90°",
+        "D": "120°"
+      },
+      "answer": "A",
+      "explanation": "0.3 × 360.",
+      "id": "scholastic-aptitude-data-interpretation-q6"
+    },
+    {
+      "text": "In a pie chart of 720 students, a sector of 60° represents:",
+      "options": {
+        "A": "120",
+        "B": "60",
+        "C": "240",
+        "D": "12"
+      },
+      "answer": "A",
+      "explanation": "60/360 × 720.",
+      "id": "scholastic-aptitude-data-interpretation-q7"
+    },
+    {
+      "text": "Sales rose from 400 to 500. The percentage increase is:",
+      "options": {
+        "A": "20%",
+        "B": "25%",
+        "C": "100%",
+        "D": "80%"
+      },
+      "answer": "B",
+      "explanation": "100/400.",
+      "id": "scholastic-aptitude-data-interpretation-q8"
+    },
+    {
+      "text": "Values 12, 15, 18, 15. The mean is:",
+      "options": {
+        "A": "15",
+        "B": "18",
+        "C": "12",
+        "D": "60"
+      },
+      "answer": "A",
+      "explanation": "60/4.",
+      "id": "scholastic-aptitude-data-interpretation-q9"
+    },
+    {
+      "text": "A group making up 25% of a pie chart has an angle of:",
+      "options": {
+        "A": "25°",
+        "B": "90°",
+        "C": "45°",
+        "D": "120°"
+      },
+      "answer": "B",
+      "explanation": "0.25 × 360.",
+      "id": "scholastic-aptitude-data-interpretation-q10"
+    },
+    {
+      "text": "Which graph is best to show the share of each crop in total production?",
+      "options": {
+        "A": "Line graph",
+        "B": "Scatter plot",
+        "C": "Histogram",
+        "D": "Pie chart"
+      },
+      "answer": "D",
+      "explanation": "Shares.",
+      "id": "scholastic-aptitude-data-interpretation-q11"
+    },
+    {
+      "text": "Natural 270, Social 180. Ratio Natural : Social is:",
+      "options": {
+        "A": "2 : 3",
+        "B": "9 : 5",
+        "C": "3 : 2",
+        "D": "27 : 20"
+      },
+      "answer": "C",
+      "explanation": "÷90.",
+      "id": "scholastic-aptitude-data-interpretation-q12"
+    },
+    {
+      "id": "scholastic-aptitude-data-interpretation-q13",
+      "text": "A school has 120 students in grade 9, 100 in grade 10, 90 in grade 11 and 90 in grade 12. How many students does it have in total?",
+      "options": {
+        "A": "300",
+        "B": "390",
+        "C": "400",
+        "D": "410"
+      },
+      "answer": "C",
+      "explanation": "120 + 100 + 90 + 90 = 400."
+    },
+    {
+      "id": "scholastic-aptitude-data-interpretation-q14",
+      "text": "A school has 120 students in grade 9, 100 in grade 10, 90 in grade 11 and 90 in grade 12. What percentage of the students are in grade 9?",
+      "options": {
+        "A": "12%",
+        "B": "25%",
+        "C": "30%",
+        "D": "40%"
+      },
+      "answer": "C",
+      "explanation": "120 ÷ 400 × 100 = 30%."
+    },
+    {
+      "id": "scholastic-aptitude-data-interpretation-q15",
+      "text": "A school has 120 students in grade 9, 100 in grade 10, 90 in grade 11 and 90 in grade 12. What is the ratio of grade 10 students to grade 12 students?",
+      "options": {
+        "A": "1 : 1",
+        "B": "5 : 4",
+        "C": "9 : 10",
+        "D": "10 : 9"
+      },
+      "answer": "D",
+      "explanation": "100 : 90 = 10 : 9."
+    },
+    {
+      "id": "scholastic-aptitude-data-interpretation-q16",
+      "text": "In a pie chart of a family's monthly budget, food takes up 90°. If the monthly income is 8,000 Birr, how much is spent on food?",
+      "options": {
+        "A": "900 Birr",
+        "B": "1800 Birr",
+        "C": "2000 Birr",
+        "D": "2400 Birr"
+      },
+      "answer": "C",
+      "explanation": "90° is a quarter of 360°, and 8,000 ÷ 4 = 2,000 Birr."
+    },
+    {
+      "id": "scholastic-aptitude-data-interpretation-q17",
+      "context": "Questions 56–60 are based on the table: number of different types of computer sold by a company over the years (in thousands).",
+      "text": "What was the approximate percentage increase in the sales of 55hp computers in 2006 compared to 2000?",
+      "image": "assets/images/questions/scholastic-aptitude/scholastic-aptitude-model-2017-oeb-computer-table.png",
+      "options": {
+        "A": "28%",
+        "B": "31%",
+        "C": "33.26%",
+        "D": "34.26%"
+      },
+      "answer": "D",
+      "explanation": "(145 − 108) ÷ 108 × 100 ≈ 34.26%.",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-data-interpretation-q18",
+      "context": "Questions 56–60 are based on the table: number of different types of computer sold by a company over the years (in thousands).",
+      "text": "Which type of computer had the maximum sales over the seven years?",
+      "image": "assets/images/questions/scholastic-aptitude/scholastic-aptitude-model-2017-oeb-computer-table.png",
+      "options": {
+        "A": "4hp",
+        "B": "7hp",
+        "C": "32hp",
+        "D": "35hp"
+      },
+      "answer": "C",
+      "explanation": "Totals: 4hp 676, 7hp 694, 32hp 901, 35hp 601, 55hp 799 (thousand). 32hp is highest.",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-data-interpretation-q19",
+      "context": "Questions 56–60 are based on the table: number of different types of computer sold by a company over the years (in thousands).",
+      "text": "What is the difference in the number of 35hp computers sold in 2001 and 2005?",
+      "image": "assets/images/questions/scholastic-aptitude/scholastic-aptitude-model-2017-oeb-computer-table.png",
+      "options": {
+        "A": "24000",
+        "B": "28000",
+        "C": "35000",
+        "D": "39000"
+      },
+      "answer": "D",
+      "explanation": "84,000 − 45,000 = 39,000.",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-data-interpretation-q20",
+      "context": "Questions 56–60 are based on the table: number of different types of computer sold by a company over the years (in thousands).",
+      "text": "Which type of computer had a continuous decrease in sales from 2000 to 2005?",
+      "image": "assets/images/questions/scholastic-aptitude/scholastic-aptitude-model-2017-oeb-computer-table.png",
+      "options": {
+        "A": "4hp",
+        "B": "7hp",
+        "C": "32hp",
+        "D": "35hp"
+      },
+      "answer": "B",
+      "explanation": "7hp: 144, 126, 114, 90, 75, 60 — falling every year.",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-data-interpretation-q21",
+      "context": "Questions 56–60 are based on the table: number of different types of computer sold by a company over the years (in thousands).",
+      "text": "In which year was the percentage of 4hp computers sold, out of the total number sold, the highest?",
+      "image": "assets/images/questions/scholastic-aptitude/scholastic-aptitude-model-2017-oeb-computer-table.png",
+      "options": {
+        "A": "2002",
+        "B": "2004",
+        "C": "2003",
+        "D": "2005"
+      },
+      "answer": "D",
+      "explanation": "4hp share: 2002 18.3%, 2003 20.6%, 2004 19.4%, 2005 21.2%, 2006 19.0%. 2005 is highest.",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

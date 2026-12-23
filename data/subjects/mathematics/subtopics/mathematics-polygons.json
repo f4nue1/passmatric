@@ -1,0 +1,506 @@
+{
+  "id": "mathematics-polygons",
+  "summary": "Polygons: types, sums of interior and exterior angles, regular polygons, and properties of quadrilaterals.",
+  "keyPoints": [
+    "Sum of interior angles of an n-sided polygon = (n − 2) × 180°.",
+    "Sum of exterior angles of any convex polygon = 360°.",
+    "Each interior angle of a regular polygon = (n − 2)180°/n; each exterior angle = 360°/n.",
+    "Number of diagonals = n(n − 3)/2.",
+    "Quadrilaterals: parallelogram, rectangle, rhombus, square, trapezium and kite each have special properties."
+  ],
+  "notes": [
+    {
+      "heading": "Quadrilateral properties",
+      "body": "Parallelogram: opposite sides parallel and equal, opposite angles equal, diagonals bisect each other.\nRectangle: parallelogram with right angles; diagonals equal.\nRhombus: all sides equal; diagonals perpendicular bisectors.\nSquare: rectangle and rhombus.\nTrapezium: exactly one pair of parallel sides.\nKite: two pairs of adjacent equal sides; one diagonal bisects the other at right angles."
+    },
+    {
+      "heading": "Convex and concave",
+      "body": "A convex polygon has all interior angles less than 180°; a concave polygon has at least one reflex angle."
+    },
+    {
+      "heading": "Angles of polygons",
+      "body": "For a polygon with n sides:\n- **Sum of interior angles** = (n − 2) × 180°.\n- **Sum of exterior angles** = **360°** (any convex polygon).\n- **Regular polygon**: each exterior angle = 360°/n; each interior angle = 180° − 360°/n.\n- **Number of diagonals** = n(n − 3)/2.\n\nExamples:\n- Hexagon: sum = 720°; regular interior angle = 120°; diagonals = 9.\n- If each exterior angle is 24°, n = 360/24 = **15 sides**."
+    },
+    {
+      "heading": "Area of regular polygons",
+      "body": "**Apothem** a = distance from the centre to the midpoint of a side.\n- Area = ½ × perimeter × apothem = ½ × n × s × a.\n- With circumradius R: Area = ½ n R² sin(360°/n).\n\nExample: regular hexagon of side 6: it consists of 6 equilateral triangles → Area = 6 × (√3/4) × 36 = **54√3 ≈ 93.5**.\n\nSpecial polygons: equilateral triangle area = (√3/4)s²; square = s²; regular hexagon = (3√3/2)s²."
+    },
+    {
+      "heading": "Angle formulas and worked problems",
+      "body": "A **polygon** is a closed plane figure with straight sides. A **regular** polygon has all sides and all angles equal.\n\n**Formulas for an n-sided polygon**:\n- Sum of interior angles = **(n − 2) × 180°** (it can be split into n − 2 triangles from one vertex).\n- Sum of exterior angles = **360°** (for any convex polygon).\n- Interior + exterior angle at each vertex = 180°.\n- Regular polygon: each exterior angle = 360°/n; each interior angle = (n − 2)180°/n.\n- Number of diagonals = **n(n − 3)/2**.\n\n**Table**: triangle 180°; quadrilateral 360°; pentagon 540° (regular: 108°); hexagon 720° (120°); octagon 1 080° (135°); decagon 1 440° (144°); dodecagon (12) 1 800° (150°).\n\n**Examples**:\n1. Each interior angle of a regular polygon is 156°. Exterior = 24° → n = 360/24 = **15 sides**.\n2. The interior angles of a pentagon are x, 2x, 100°, 120°, 140°. Sum = 540 → 3x = 180 → x = **60°**.\n3. A polygon has 20 diagonals: n(n − 3)/2 = 20 → n² − 3n − 40 = 0 → n = **8**.\n4. Can a regular polygon have an interior angle of 130°? Exterior 50° → n = 7.2, not a whole number → **no**.\n\n**Tessellation**: regular polygons tile the plane alone only if the interior angle divides 360°: equilateral triangles (60°), squares (90°), regular hexagons (120°) — the hexagon pattern of honeycombs."
+    },
+    {
+      "heading": "Quadrilaterals and polygon areas",
+      "body": "**Properties of special quadrilaterals**:\n- **Parallelogram**: opposite sides parallel and equal; opposite angles equal; diagonals **bisect each other**; consecutive angles sum to 180°.\n- **Rectangle**: a parallelogram with right angles; diagonals **equal**.\n- **Rhombus**: a parallelogram with all sides equal; diagonals bisect each other **at right angles** and bisect the vertex angles.\n- **Square**: rectangle + rhombus; diagonals equal and perpendicular.\n- **Trapezium (trapezoid)**: exactly one pair of parallel sides; an isosceles trapezium has equal legs and equal base angles.\n- **Kite**: two pairs of adjacent equal sides; diagonals perpendicular; one diagonal bisects the other.\n\n**Area formulas**:\n- Parallelogram: base × height.\n- Rhombus/kite: ½ × d₁ × d₂ (product of diagonals). A rhombus with diagonals 10 and 24 has area 120 and side √(5² + 12²) = 13.\n- Trapezium: ½(a + b)h. Parallel sides 8 and 14, height 5: area 55.\n- Triangle: ½bh, or ½ab sin C, or Heron's formula √[s(s − a)(s − b)(s − c)].\n\n**Regular polygon area** = ½ × perimeter × apothem (the distance from the centre to a side), or (n s²)/(4 tan(180°/n)).\n- Regular hexagon of side s: six equilateral triangles → area = **(3√3/2)s²**. Side 4: 24√3 ≈ 41.6.\n\n**Proving a shape**: to show ABCD is a parallelogram, show both pairs of opposite sides are parallel (equal slopes) or that the diagonals have the same midpoint.\n\n**Convex vs concave**: a concave polygon has at least one interior angle greater than 180° (a reflex angle)."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Interior sum",
+      "formula": "(n − 2) × 180°",
+      "where": ""
+    },
+    {
+      "name": "Exterior angle (regular)",
+      "formula": "360°/n",
+      "where": ""
+    },
+    {
+      "name": "Diagonals",
+      "formula": "n(n − 3)/2",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "Find the interior angle of a regular octagon and the number of diagonals.",
+      "solution": "Exterior = 360/8 = 45°, interior = 135°. Diagonals = 8 × 5/2 = 20."
+    },
+    {
+      "question": "The interior angles of a polygon add to 1 440°. How many sides?",
+      "solution": "(n − 2) × 180 = 1440 → n − 2 = 8 → n = 10."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-polygons-fc1",
+      "front": "Sum of interior angles",
+      "back": "(n − 2) × 180°."
+    },
+    {
+      "id": "mathematics-polygons-fc2",
+      "front": "Sum of exterior angles",
+      "back": "360°."
+    },
+    {
+      "id": "mathematics-polygons-fc3",
+      "front": "Each exterior angle of a regular n-gon",
+      "back": "360°/n."
+    },
+    {
+      "id": "mathematics-polygons-fc4",
+      "front": "Number of diagonals",
+      "back": "n(n − 3)/2."
+    },
+    {
+      "id": "mathematics-polygons-fc5",
+      "front": "Interior angle of a regular hexagon",
+      "back": "120°."
+    },
+    {
+      "id": "mathematics-polygons-fc6",
+      "front": "Diagonals of a rhombus",
+      "back": "Perpendicular bisectors of each other."
+    },
+    {
+      "id": "mathematics-polygons-fc7",
+      "front": "Trapezium",
+      "back": "Quadrilateral with exactly one pair of parallel sides."
+    },
+    {
+      "id": "mathematics-polygons-fc8",
+      "front": "Area of a regular hexagon",
+      "back": "(3√3/2)s²."
+    }
+  ],
+  "questions": [
+    {
+      "text": "The sum of interior angles of an octagon is:",
+      "options": {
+        "A": "1440°",
+        "B": "900°",
+        "C": "720°",
+        "D": "1080°"
+      },
+      "answer": "D",
+      "explanation": "6 × 180°.",
+      "id": "mathematics-polygons-q1"
+    },
+    {
+      "text": "Each exterior angle of a regular polygon is 24°. How many sides?",
+      "options": {
+        "A": "12",
+        "B": "18",
+        "C": "15",
+        "D": "20"
+      },
+      "answer": "C",
+      "explanation": "360/24.",
+      "id": "mathematics-polygons-q2"
+    },
+    {
+      "text": "How many diagonals does a hexagon have?",
+      "options": {
+        "A": "6",
+        "B": "9",
+        "C": "12",
+        "D": "15"
+      },
+      "answer": "B",
+      "explanation": "6 × 3/2.",
+      "id": "mathematics-polygons-q3"
+    },
+    {
+      "text": "Each interior angle of a regular decagon is:",
+      "options": {
+        "A": "144°",
+        "B": "150°",
+        "C": "135°",
+        "D": "120°"
+      },
+      "answer": "A",
+      "explanation": "180 − 36.",
+      "id": "mathematics-polygons-q4"
+    },
+    {
+      "text": "Which quadrilateral always has equal diagonals?",
+      "options": {
+        "A": "Rhombus",
+        "B": "Kite",
+        "C": "Trapezium",
+        "D": "Rectangle"
+      },
+      "answer": "D",
+      "explanation": "Rectangles (and squares).",
+      "id": "mathematics-polygons-q5"
+    },
+    {
+      "text": "The sum of the interior angles of a pentagon is:",
+      "options": {
+        "A": "360°",
+        "B": "540°",
+        "C": "720°",
+        "D": "900°"
+      },
+      "answer": "B",
+      "explanation": "3 × 180.",
+      "id": "mathematics-polygons-q6"
+    },
+    {
+      "text": "Each exterior angle of a regular polygon is 30°. The number of sides is:",
+      "options": {
+        "A": "10",
+        "B": "6",
+        "C": "12",
+        "D": "8"
+      },
+      "answer": "C",
+      "explanation": "360/30.",
+      "id": "mathematics-polygons-q7"
+    },
+    {
+      "text": "The number of diagonals of a hexagon is:",
+      "options": {
+        "A": "9",
+        "B": "6",
+        "C": "12",
+        "D": "15"
+      },
+      "answer": "A",
+      "explanation": "6 × 3/2.",
+      "id": "mathematics-polygons-q8"
+    },
+    {
+      "text": "Area of an equilateral triangle of side 4:",
+      "options": {
+        "A": "8√3",
+        "B": "16",
+        "C": "2√3",
+        "D": "4√3"
+      },
+      "answer": "D",
+      "explanation": "√3/4 × 16.",
+      "id": "mathematics-polygons-q9"
+    },
+    {
+      "id": "mathematics-polygons-q10",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q9.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polygons-q11",
+      "text": "Question 24 (shown above): trapezium ABCD with AB ∥ DC, DC = 6 cm, AD = 4 cm and m(∠A) = m(∠B) = 45°. What is the length of AB?",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q24.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polygons-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q41.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polygons-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q42.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polygons-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q45.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polygons-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q2.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polygons-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q4.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polygons-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q37.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polygons-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q38.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polygons-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q39.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polygons-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q60.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polygons-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q15.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "In a regular hexagon each side equals the radius, so the perimeter is 6 × 6 = 36 cm. (The worksheet key gives B, 36√3 cm.)",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-polygons-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q26.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polygons-q23",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q60.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "A diagonal of a rhombus bisects its angles, so m(∠DAB) = 2 × 35° = 70°; consecutive angles are supplementary, so m(∠CDA) = 180° − 70° = 110°.",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-polygons-q24",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q11.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polygons-q25",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q40.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polygons-q26",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q41.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polygons-q27",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q46.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polygons-q28",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q5.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polygons-q29",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q10.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polygons-q30",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q31.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polygons-q31",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q32.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    }
+  ]
+}

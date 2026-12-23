@@ -1,0 +1,312 @@
+{
+  "id": "scholastic-aptitude-deduction",
+  "summary": "Statements and conclusions, and syllogisms: deciding which conclusions follow logically using Venn diagrams.",
+  "keyPoints": [
+    "Treat statements as true, even if they seem false in real life.",
+    "A conclusion follows only if it must be true from the statements.",
+    "'All A are B' + 'All B are C' → 'All A are C'.",
+    "'Some A are B' → 'Some B are A'; but 'All A are B' does not mean 'All B are A'.",
+    "Draw Venn diagrams: if any valid diagram makes the conclusion false, it does not follow."
+  ],
+  "notes": [
+    {
+      "heading": "Examples",
+      "body": "All doctors are graduates. Some graduates are teachers. Conclusion 'Some doctors are teachers'? Does not follow (the teachers may be outside the doctors).\nNo cats are dogs. All puppies are dogs. → No puppies are cats. ✓"
+    },
+    {
+      "heading": "Either–or",
+      "body": "If two conclusions are opposite and cover all possibilities ('Some A are B' / 'No A are B'), then 'either one or the other follows'."
+    },
+    {
+      "heading": "Syllogisms",
+      "body": "A **syllogism** has two premises and a conclusion.\n\nForms of statements:\n- **All A are B** (universal positive)\n- **No A are B** (universal negative)\n- **Some A are B** (particular positive)\n- **Some A are not B** (particular negative)\n\nUse **Venn diagrams**: draw circles for each group according to the premises, then check if the conclusion is **always** true.\n\nExample: *All doctors are graduates. All graduates are literate.* → Conclusion: *All doctors are literate* ✓ (circles inside circles).\n\n*Some cats are black. All black things are dark.* → *Some cats are dark* ✓."
+    },
+    {
+      "heading": "Common rules and traps",
+      "body": "- *All A are B* does **not** mean *All B are A*. (All dogs are animals ≠ all animals are dogs.)\n- *Some A are B* = *Some B are A* (it can be reversed).\n- *No A are B* = *No B are A*.\n- From *All A are B* and *Some B are C* → **no definite conclusion** about A and C.\n- From two **'some'** premises → **no definite conclusion**.\n- From two **negative** premises → **no definite conclusion**.\n- *All A are B* implies *Some A are B* (if A exists).\n\nAnswer format in exams: 'only conclusion I follows', 'both follow', 'neither follows', 'either I or II follows'."
+    },
+    {
+      "heading": "Either–or and if–then logic",
+      "body": "- **If P then Q**: if P is true, Q must be true.\n  - Valid: *P is true → Q is true* (modus ponens).\n  - Valid: *Q is false → P is false* (modus tollens / contrapositive).\n  - **Invalid**: *Q is true → P is true* (affirming the consequent).\n  - **Invalid**: *P is false → Q is false* (denying the antecedent).\n\nExample: *If it rains, the road is wet.* The road is wet → it **may or may not** have rained (someone may have washed it).\n\n- **Either P or Q** (at least one is true): if P is false, Q must be true.\n- **Complementary pairs**: *Some A are B* and *Some A are not B* — at least one must be true ('either...or' follows)."
+    },
+    {
+      "heading": "Practice set: syllogisms and conditional logic",
+      "body": "**For each argument, decide whether the conclusion follows logically (valid) or not** (answers below):\n\n1. All doctors are graduates. Hanna is a doctor. → Hanna is a graduate.\n2. All doctors are graduates. Hanna is a graduate. → Hanna is a doctor.\n3. No fish are mammals. All sharks are fish. → No sharks are mammals.\n4. Some students are athletes. Some athletes are musicians. → Some students are musicians.\n5. If it rains, the match is cancelled. It is raining. → The match is cancelled.\n6. If it rains, the match is cancelled. The match is cancelled. → It is raining.\n7. If it rains, the match is cancelled. The match is not cancelled. → It is not raining.\n8. Either the shop is closed or the lights are off. The shop is not closed. → The lights are off.\n9. All birds have feathers. Penguins are birds. → Penguins have feathers.\n10. All roses are flowers. Some flowers fade quickly. → Some roses fade quickly.\n\n**Answers**:\n1. **Valid** — Hanna is inside the 'doctors' circle, which is inside 'graduates'.\n2. **Invalid** — **affirming the consequent / undistributed middle**: graduates include many non-doctors.\n3. **Valid** — sharks are inside 'fish', which is entirely separate from 'mammals'.\n4. **Invalid** — the students who are athletes may not be the athletes who are musicians.\n5. **Valid** — **modus ponens** (*If P then Q; P; therefore Q*).\n6. **Invalid** — **affirming the consequent**: the match may have been cancelled for another reason.\n7. **Valid** — **modus tollens** (*If P then Q; not Q; therefore not P*).\n8. **Valid** — **disjunctive syllogism** (*P or Q; not P; therefore Q*).\n9. **Valid** — even though penguins cannot fly, the conclusion follows from the premises.\n10. **Invalid** — the flowers that fade quickly may not include any roses.\n\n**Key point**: **validity** is about the **structure** of the argument, not whether the statements are true in real life. *All cats can fly; Tom is a cat; therefore Tom can fly* is **valid** (though a premise is false)."
+    },
+    {
+      "heading": "Venn diagrams and 'some/all/no' rules",
+      "body": "**Drawing Venn diagrams** is the most reliable way to test syllogisms.\n\n**Four statement types**:\n- **All A are B** → circle A entirely **inside** circle B.\n- **No A are B** → circles A and B **do not overlap**.\n- **Some A are B** → circles A and B **overlap** (at least one item in the overlap).\n- **Some A are not B** → at least part of A lies **outside** B.\n\n**Method**: draw every **possible** arrangement consistent with the premises. A conclusion is valid only if it is true in **every** possible diagram. If you can draw even **one** diagram where the conclusion is false, it does **not** follow.\n\n**Useful rules**:\n1. **Two 'some' premises → no definite conclusion** (e.g. *Some A are B; some B are C* → nothing certain about A and C).\n2. **Two negative premises → no conclusion** (e.g. *No A are B; no B are C* → A and C may or may not overlap).\n3. **All A are B + All B are C → All A are C** (valid chain).\n4. **All A are B + No B are C → No A are C**.\n5. **Some A are B + All B are C → Some A are C**.\n6. **All A are B** does **not** mean **All B are A**.\n7. **Some A are B** implies **Some B are A** (overlap works both ways).\n8. **No A are B** implies **No B are A**.\n\n**Worked example**:\n*Statements*: All pens are pencils. Some pencils are erasers.\n*Conclusions*: (I) Some pens are erasers. (II) Some erasers are pencils.\n- Draw *pens* inside *pencils*; *erasers* overlaps *pencils* — but the overlap may or may not include the pens. → (I) **does not follow**.\n- *Some pencils are erasers* → *some erasers are pencils* (rule 7). → (II) **follows**.\n- **Answer**: only II follows.\n\n**Conditional statement equivalents**:\n- *If P, then Q* is equivalent to its **contrapositive**: *If not Q, then not P*.\n- It is **not** equivalent to its **converse** (*If Q then P*) or **inverse** (*If not P then not Q*).\n- *P only if Q* = *If P then Q*. *P unless Q* = *If not Q then P*.\n- Example: *You can enter only if you have a ticket* = *If you enter, you have a ticket* = *If you have no ticket, you cannot enter.*"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "scholastic-aptitude-deduction-fc1",
+      "front": "All A are B, all B are C →",
+      "back": "All A are C."
+    },
+    {
+      "id": "scholastic-aptitude-deduction-fc2",
+      "front": "Does 'All A are B' imply 'All B are A'?",
+      "back": "No."
+    },
+    {
+      "id": "scholastic-aptitude-deduction-fc3",
+      "front": "Does 'Some A are B' imply 'Some B are A'?",
+      "back": "Yes."
+    },
+    {
+      "id": "scholastic-aptitude-deduction-fc4",
+      "front": "Tool for syllogisms",
+      "back": "Venn diagrams."
+    },
+    {
+      "id": "scholastic-aptitude-deduction-fc5",
+      "front": "Do we use real-world knowledge?",
+      "back": "No, assume the statements are true."
+    },
+    {
+      "id": "scholastic-aptitude-deduction-fc6",
+      "front": "All A are B — does all B are A follow?",
+      "back": "No."
+    },
+    {
+      "id": "scholastic-aptitude-deduction-fc7",
+      "front": "Some A are B — can it be reversed?",
+      "back": "Yes: some B are A."
+    },
+    {
+      "id": "scholastic-aptitude-deduction-fc8",
+      "front": "Two 'some' premises",
+      "back": "No definite conclusion."
+    },
+    {
+      "id": "scholastic-aptitude-deduction-fc9",
+      "front": "If P then Q; not Q",
+      "back": "Therefore not P (valid)."
+    },
+    {
+      "id": "scholastic-aptitude-deduction-fc10",
+      "front": "If P then Q; Q",
+      "back": "Cannot conclude P (invalid)."
+    }
+  ],
+  "questions": [
+    {
+      "text": "All roses are flowers. All flowers are plants. Therefore:",
+      "options": {
+        "A": "All plants are roses.",
+        "B": "Some plants are not flowers.",
+        "C": "No roses are plants.",
+        "D": "All roses are plants."
+      },
+      "answer": "D",
+      "explanation": "Chain of 'all'.",
+      "id": "scholastic-aptitude-deduction-q1"
+    },
+    {
+      "text": "Some students are athletes. All athletes are healthy. Which must be true?",
+      "options": {
+        "A": "Some students are healthy.",
+        "B": "All students are healthy.",
+        "C": "No students are healthy.",
+        "D": "All healthy people are athletes."
+      },
+      "answer": "A",
+      "explanation": "The athlete-students are healthy.",
+      "id": "scholastic-aptitude-deduction-q2"
+    },
+    {
+      "text": "No fish are mammals. All whales are mammals. Therefore:",
+      "options": {
+        "A": "Some whales are fish.",
+        "B": "No whales are fish.",
+        "C": "All fish are whales.",
+        "D": "Some mammals are fish."
+      },
+      "answer": "B",
+      "explanation": "Whales are inside mammals, which exclude fish.",
+      "id": "scholastic-aptitude-deduction-q3"
+    },
+    {
+      "text": "All pens are pencils. Some pencils are erasers. Conclusion: Some pens are erasers.",
+      "options": {
+        "A": "Definitely true",
+        "B": "Definitely false",
+        "C": "Does not necessarily follow",
+        "D": "True only if all erasers are pens"
+      },
+      "answer": "C",
+      "explanation": "The erasers may not overlap pens.",
+      "id": "scholastic-aptitude-deduction-q4"
+    },
+    {
+      "text": "If 'All A are B' is true, which is also true?",
+      "options": {
+        "A": "All B are A",
+        "B": "No B are A",
+        "C": "Some B are A",
+        "D": "Some A are not B"
+      },
+      "answer": "C",
+      "explanation": "At least the A's are B's.",
+      "id": "scholastic-aptitude-deduction-q5"
+    },
+    {
+      "text": "All birds have feathers. A penguin is a bird. Therefore:",
+      "options": {
+        "A": "a penguin can fly",
+        "B": "all feathered animals are birds",
+        "C": "a penguin has feathers",
+        "D": "no conclusion"
+      },
+      "answer": "C",
+      "explanation": "Valid.",
+      "id": "scholastic-aptitude-deduction-q6"
+    },
+    {
+      "text": "All roses are flowers. Some flowers fade quickly. Which follows?",
+      "options": {
+        "A": "All roses fade quickly",
+        "B": "Some roses fade quickly",
+        "C": "No roses fade",
+        "D": "No definite conclusion about roses fading"
+      },
+      "answer": "D",
+      "explanation": "Undistributed.",
+      "id": "scholastic-aptitude-deduction-q7"
+    },
+    {
+      "text": "If a student studies, she passes. Sara did not pass. Therefore:",
+      "options": {
+        "A": "Sara did not study",
+        "B": "Sara studied",
+        "C": "Sara may have studied",
+        "D": "No conclusion"
+      },
+      "answer": "A",
+      "explanation": "Modus tollens.",
+      "id": "scholastic-aptitude-deduction-q8"
+    },
+    {
+      "text": "No cats are dogs. Which statement is equivalent?",
+      "options": {
+        "A": "Some dogs are cats",
+        "B": "All dogs are cats",
+        "C": "No dogs are cats",
+        "D": "Some cats are dogs"
+      },
+      "answer": "C",
+      "explanation": "Reversible.",
+      "id": "scholastic-aptitude-deduction-q9"
+    },
+    {
+      "text": "If it rains, the ground gets wet. The ground is wet. Therefore:",
+      "options": {
+        "A": "it rained",
+        "B": "it did not rain",
+        "C": "it will rain",
+        "D": "it may or may not have rained"
+      },
+      "answer": "D",
+      "explanation": "Affirming the consequent is invalid.",
+      "id": "scholastic-aptitude-deduction-q10"
+    },
+    {
+      "text": "All teachers are educated. All educated people read. Therefore:",
+      "options": {
+        "A": "All readers are teachers",
+        "B": "All teachers read",
+        "C": "Some readers are not educated",
+        "D": "No teachers read"
+      },
+      "answer": "B",
+      "explanation": "Chain.",
+      "id": "scholastic-aptitude-deduction-q11"
+    },
+    {
+      "id": "scholastic-aptitude-deduction-q12",
+      "text": "All doctors are graduates. Hana is a doctor. Which conclusion follows?",
+      "options": {
+        "A": "All graduates are doctors",
+        "B": "Hana is a graduate",
+        "C": "Hana is not a graduate",
+        "D": "Some doctors are not graduates"
+      },
+      "answer": "B",
+      "explanation": "Hana belongs to the group \"doctors\", and every member of that group is a graduate."
+    },
+    {
+      "id": "scholastic-aptitude-deduction-q13",
+      "text": "If it rains, the ground gets wet. The ground is not wet. Which conclusion follows?",
+      "options": {
+        "A": "It rained",
+        "B": "It did not rain",
+        "C": "The ground is dry because of the sun",
+        "D": "It will rain tomorrow"
+      },
+      "answer": "B",
+      "explanation": "Rain would have made the ground wet. Since it is not wet, it did not rain."
+    },
+    {
+      "id": "scholastic-aptitude-deduction-q14",
+      "text": "No cats are dogs. All puppies are dogs. Which conclusion follows?",
+      "options": {
+        "A": "No puppies are cats",
+        "B": "Some puppies are cats",
+        "C": "All dogs are puppies",
+        "D": "Some cats are puppies"
+      },
+      "answer": "A",
+      "explanation": "Puppies are inside the group \"dogs\", which shares nothing with \"cats\"."
+    },
+    {
+      "id": "scholastic-aptitude-deduction-q15",
+      "text": "Some students are athletes. All athletes are healthy. Which conclusion follows?",
+      "options": {
+        "A": "Some students are healthy",
+        "B": "All students are healthy",
+        "C": "No students are healthy",
+        "D": "All healthy people are students"
+      },
+      "answer": "A",
+      "explanation": "The students who are athletes must be healthy, so at least some students are healthy."
+    },
+    {
+      "id": "scholastic-aptitude-deduction-q16",
+      "text": "All roses are flowers. Some flowers fade quickly. Which conclusion follows?",
+      "options": {
+        "A": "All roses fade quickly",
+        "B": "Some roses fade quickly",
+        "C": "No conclusion about roses fading can be drawn",
+        "D": "All flowers are roses"
+      },
+      "answer": "C",
+      "explanation": "The flowers that fade quickly may or may not include any roses."
+    },
+    {
+      "id": "scholastic-aptitude-deduction-q17",
+      "text": "All Bloops are Razzies and all Razzies are Lazzies. Which statement must be true?",
+      "options": {
+        "A": "All Lazzies are Bloops",
+        "B": "All Bloops are Lazzies",
+        "C": "No Bloop is a Lazzie",
+        "D": "All Lazzies are Razzies"
+      },
+      "answer": "B",
+      "explanation": "Bloops are inside Razzies, which are inside Lazzies."
+    },
+    {
+      "id": "scholastic-aptitude-deduction-q18",
+      "text": "Statement: \"No student who misses more than 10 days of school is allowed to sit for the final exams.\" Conclusion I: \"If a student misses more than 10 days of school, they cannot sit for the final exams.\" Conclusion II: \"If a student sits for the final exams, they have missed less than 10 days of school.\"",
+      "options": {
+        "A": "Only conclusion I follows",
+        "B": "Only conclusion II follows",
+        "C": "Both conclusions follow",
+        "D": "Neither conclusion follows"
+      },
+      "answer": "C",
+      "explanation": "Conclusion I restates the statement. Conclusion II is its contrapositive (if a student sits the exam, they did not miss more than 10 days). Strictly that means 10 days or fewer, not 'less than 10', but the paper treats both as following.",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

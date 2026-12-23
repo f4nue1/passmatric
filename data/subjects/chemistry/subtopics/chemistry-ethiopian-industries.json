@@ -1,0 +1,245 @@
+{
+  "id": "chemistry-ethiopian-industries",
+  "summary": "Manufacturing industries in Ethiopia: cement, glass, ceramics, sugar and ethanol, paper, tanning, textiles, food and beverages.",
+  "keyPoints": [
+    "Cement: limestone + clay heated to ~1450 °C in a rotary kiln to form clinker, then ground with gypsum.",
+    "Glass: sand, soda ash and limestone melted at ~1500 °C; ceramics are made by firing clay.",
+    "Sugar: cane juice is extracted, purified with lime, evaporated and crystallised; molasses is fermented to ethanol.",
+    "Tanning converts animal hides into leather using chromium(III) salts or vegetable tannins.",
+    "Paper is made from wood pulp or bagasse; textiles from cotton; beverages by fermentation."
+  ],
+  "notes": [
+    {
+      "heading": "Cement and glass",
+      "body": "CaCO₃ → CaO + CO₂ in the kiln; CaO combines with silica and alumina from clay to make calcium silicates (clinker). Gypsum slows setting. Cement sets by hydration, an exothermic reaction.\nGlass: Na₂CO₃ + CaCO₃ + SiO₂ melted; adding metal oxides gives colour."
+    },
+    {
+      "heading": "Sugar and ethanol",
+      "body": "Ethiopian sugar factories crush cane, clarify the juice with lime, evaporate, crystallise and separate in centrifuges. Molasses is fermented by yeast to ethanol, which can be blended with petrol."
+    },
+    {
+      "heading": "Leather and textiles",
+      "body": "Ethiopia is a major producer of hides and skins. Tanning steps: soaking, liming (to remove hair), deliming, pickling, chrome tanning, dyeing and finishing. Chromium waste must be treated to protect rivers.\nTextiles: cotton is spun, woven, bleached and dyed; industrial parks like Hawassa produce garments."
+    },
+    {
+      "heading": "Cement and glass chemistry",
+      "body": "**Cement** (Portland cement): raw materials — **limestone (CaCO₃)**, clay/shale (silicates, Al₂O₃), and **gypsum (CaSO₄·2H₂O)**.\n- Limestone and clay are heated in a **rotary kiln** at ~1 450°C: CaCO₃ → CaO + CO₂; CaO combines with silica and alumina → **clinker** (calcium silicates and aluminates).\n- Clinker is ground with ~5% gypsum (controls setting time).\n- **Setting**: hydration reactions of calcium silicates with water form a hard mass. Concrete = cement + sand + gravel + water.\n- Ethiopian plants: **Mugher**, **Dangote** (Adama area), Derba, Messebo (Tigray), National Cement (Dire Dawa).\n- Environmental issue: cement production releases large amounts of CO₂ (calcination + fuel) and dust.\n\n**Glass**: sand (SiO₂) + soda ash (Na₂CO₃) + limestone (CaCO₃) melted at ~1 500°C → soda-lime glass (amorphous). Borosilicate glass (Pyrex) resists heat. Glass is fully recyclable."
+    },
+    {
+      "heading": "Agro-based and chemical industries in Ethiopia",
+      "body": "**Sugar**: sugar cane is crushed → juice clarified with lime (Ca(OH)₂) → evaporated → crystallised → centrifuged. By-products: **molasses** (fermented to **ethanol** for fuel blending), **bagasse** (burned for electricity). Factories: Wonji-Shoa, Metahara, Finchaa, Tendaho, Kessem.\n\n**Leather tanning**: hides are cured (salted), limed (Ca(OH)₂ removes hair), then tanned with **chromium(III) salts** (chrome tanning) or plant tannins (vegetable tanning). Ethiopian highland sheepskin is world-famous. Chromium waste must be treated — Cr(VI) is toxic and carcinogenic.\n\n**Textiles**: cotton processing, dyeing (synthetic dyes; wastewater issues); industrial parks like **Hawassa Industrial Park** (with zero liquid discharge treatment).\n\n**Other industries**: **beverages and brewing** (malt barley fermentation), **soap and detergents**, **paints**, **pharmaceuticals** (EPHARM and new plants at Kilinto), **fertiliser blending** plants, **potash** (Danakil — KCl), **salt** (Afdera, Lake Abbe), **edible oil** processing (noug, sesame — a major export), **paper and pulp**, **coffee processing** (wet and dry methods)."
+    },
+    {
+      "heading": "Leather tanning chemistry and its environmental challenge",
+      "body": "Ethiopia has one of Africa's largest livestock populations, and **leather** (from cattle hides and sheep and goat skins — especially the fine **Ethiopian highland sheepskin**, prized for gloves) is an important export industry. Tanneries are concentrated around **Modjo**, Addis Ababa, Debre Zeit and Bahir Dar.\n\n**Steps in chrome tanning**:\n1. **Curing**: salting fresh hides to stop bacterial decay.\n2. **Soaking** in water to rehydrate and clean.\n3. **Liming**: lime (Ca(OH)₂) and sodium sulfide (Na₂S) loosen and remove hair and swell the fibres.\n4. **Deliming and bating**: ammonium salts and enzymes neutralise the lime and soften the hide.\n5. **Pickling**: salt and sulfuric acid lower the pH to prepare for tanning.\n6. **Tanning**: **basic chromium(III) sulfate** cross-links the collagen protein fibres, making the leather stable, soft, and resistant to heat and decay (alternatively **vegetable tanning** uses tannins from bark such as acacia).\n7. **Dyeing, fatliquoring** (adding oils for softness) and **finishing**.\n\n**Environmental problems**: tannery effluent contains chromium, sulfides (H₂S has a rotten-egg smell and is toxic), lime, salt, organic matter and dyes. Untreated, it pollutes rivers (the Modjo and Akaki), harming farmers, livestock and fish. Chromium(III) can be oxidised to highly toxic, carcinogenic **chromium(VI)**.\n\n**Solutions**: effluent treatment plants, chromium recovery and recycling, cleaner technologies (less sulfide, enzyme unhairing), industrial parks with shared treatment, and enforcing environmental standards."
+    },
+    {
+      "heading": "Textiles, breweries and pharmaceuticals",
+      "body": "**Textiles and garments**: Ethiopia grows cotton (Awash, Humera and other lowlands) and has large textile factories and **industrial parks** (Hawassa, Bole Lemi, Kombolcha, Mekelle, Adama). Processes include ginning, spinning, weaving, **bleaching** (with H₂O₂ or hypochlorite), **dyeing** (reactive and vat dyes that bond to cotton fibres) and printing. Hawassa Industrial Park was designed with a zero-liquid-discharge wastewater treatment plant. The traditional **shemma** cloth (for *netela*, *gabi*, *kemis*) is hand-woven from cotton.\n\n**Breweries and beverages**: barley is **malted** (germinated so enzymes convert starch to sugars), mashed, boiled with hops, and **fermented by yeast** (C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂). Major breweries include Meta, Dashen, Habesha, Heineken (Harar, Bedele, Kilinto) and BGI (St. George). By-products: spent grain (animal feed) and CO₂ (captured for soft drinks). Soft drink and bottled water factories rely on water treatment and carbonation.\n\n**Pharmaceuticals**: local manufacturers (e.g. at the **Kilinto pharmaceutical industrial park**) formulate tablets, capsules, syrups and intravenous fluids; most active ingredients are imported. Chemistry is used in synthesis, formulation, quality control (titration, chromatography, spectroscopy) and ensuring correct dosage. The government aims to increase the local share of medicines supplied.\n\n**Other industries**:\n- **Paint**: pigments (TiO₂, iron oxides), binders (resins), solvents.\n- **Soap and detergents**: saponification of oils; sulfonation for detergents.\n- **Paper and pulp**: cellulose from wood and bagasse.\n- **Edible oil**: pressing and refining niger seed, sesame, sunflower and palm oil.\n- **Plastics**: moulding imported polymer granules into jerrycans, pipes and packaging.\n- **Salt iodisation** plants at Afdera.\n- **Steel rolling** mills (often recycling scrap metal)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-ethiopian-industries-fc1",
+      "front": "Raw materials for cement",
+      "back": "Limestone, clay and gypsum."
+    },
+    {
+      "id": "chemistry-ethiopian-industries-fc2",
+      "front": "Role of gypsum in cement",
+      "back": "Slows down setting."
+    },
+    {
+      "id": "chemistry-ethiopian-industries-fc3",
+      "front": "Clinker",
+      "back": "Nodules from the cement kiln, ground with gypsum to make cement."
+    },
+    {
+      "id": "chemistry-ethiopian-industries-fc4",
+      "front": "By-product of sugar used to make ethanol",
+      "back": "Molasses."
+    },
+    {
+      "id": "chemistry-ethiopian-industries-fc5",
+      "front": "Chemical used in chrome tanning",
+      "back": "Chromium(III) sulphate."
+    },
+    {
+      "id": "chemistry-ethiopian-industries-fc6",
+      "front": "Raw materials for glass",
+      "back": "Sand, soda ash and limestone."
+    },
+    {
+      "id": "chemistry-ethiopian-industries-fc7",
+      "front": "Main environmental problem of tanneries",
+      "back": "Chromium and organic waste polluting water."
+    },
+    {
+      "id": "chemistry-ethiopian-industries-fc8",
+      "front": "Cement raw materials",
+      "back": "Limestone, clay and gypsum."
+    },
+    {
+      "id": "chemistry-ethiopian-industries-fc9",
+      "front": "Purpose of gypsum in cement",
+      "back": "Controls the setting time."
+    },
+    {
+      "id": "chemistry-ethiopian-industries-fc10",
+      "front": "Glass raw materials",
+      "back": "Sand, soda ash (Na₂CO₃) and limestone."
+    },
+    {
+      "id": "chemistry-ethiopian-industries-fc11",
+      "front": "By-product of sugar used for ethanol",
+      "back": "Molasses."
+    }
+  ],
+  "questions": [
+    {
+      "text": "In cement manufacture, the main reaction in the kiln is:",
+      "options": {
+        "A": "CaO + H₂O → Ca(OH)₂",
+        "B": "SiO₂ + C → Si + CO₂",
+        "C": "N₂ + 3H₂ → 2NH₃",
+        "D": "CaCO₃ → CaO + CO₂"
+      },
+      "answer": "D",
+      "explanation": "Limestone decomposes into lime.",
+      "id": "chemistry-ethiopian-industries-q1"
+    },
+    {
+      "text": "Gypsum is added to cement to:",
+      "options": {
+        "A": "slow its setting time",
+        "B": "add colour",
+        "C": "make it heavier",
+        "D": "remove CO₂"
+      },
+      "answer": "A",
+      "explanation": "It controls setting.",
+      "id": "chemistry-ethiopian-industries-q2"
+    },
+    {
+      "text": "Molasses from sugar factories is used to produce:",
+      "options": {
+        "A": "cement",
+        "B": "glass",
+        "C": "leather",
+        "D": "ethanol"
+      },
+      "answer": "D",
+      "explanation": "Fermentation turns its sugars into ethanol.",
+      "id": "chemistry-ethiopian-industries-q3"
+    },
+    {
+      "text": "Which metal salt is commonly used in tanning leather?",
+      "options": {
+        "A": "Sodium chloride",
+        "B": "Copper sulphate",
+        "C": "Chromium sulphate",
+        "D": "Lead nitrate"
+      },
+      "answer": "C",
+      "explanation": "Chrome tanning produces soft, durable leather.",
+      "id": "chemistry-ethiopian-industries-q4"
+    },
+    {
+      "text": "Which is NOT a raw material for ordinary glass?",
+      "options": {
+        "A": "Bauxite",
+        "B": "Sand",
+        "C": "Soda ash",
+        "D": "Limestone"
+      },
+      "answer": "A",
+      "explanation": "Bauxite is an aluminium ore.",
+      "id": "chemistry-ethiopian-industries-q5"
+    },
+    {
+      "text": "The main raw material of cement is:",
+      "options": {
+        "A": "sand",
+        "B": "bauxite",
+        "C": "sulfur",
+        "D": "limestone"
+      },
+      "answer": "D",
+      "explanation": "CaCO₃.",
+      "id": "chemistry-ethiopian-industries-q6"
+    },
+    {
+      "text": "Gypsum is added to cement clinker to:",
+      "options": {
+        "A": "colour it",
+        "B": "control setting time",
+        "C": "make it lighter",
+        "D": "remove CO₂"
+      },
+      "answer": "B",
+      "explanation": "Setting.",
+      "id": "chemistry-ethiopian-industries-q7"
+    },
+    {
+      "text": "Molasses from sugar factories is used to make:",
+      "options": {
+        "A": "cement",
+        "B": "glass",
+        "C": "ethanol",
+        "D": "soap"
+      },
+      "answer": "C",
+      "explanation": "Fermentation.",
+      "id": "chemistry-ethiopian-industries-q8"
+    },
+    {
+      "text": "Which is a raw material for glass?",
+      "options": {
+        "A": "Limestone",
+        "B": "Gypsum",
+        "C": "Bauxite",
+        "D": "Coal"
+      },
+      "answer": "A",
+      "explanation": "With sand and soda ash.",
+      "id": "chemistry-ethiopian-industries-q9"
+    },
+    {
+      "text": "Lime is used in leather processing to:",
+      "options": {
+        "A": "dye the leather",
+        "B": "tan the leather",
+        "C": "remove hair from hides",
+        "D": "preserve with salt"
+      },
+      "answer": "C",
+      "explanation": "Liming.",
+      "id": "chemistry-ethiopian-industries-q10"
+    },
+    {
+      "text": "Bagasse from sugar cane is used as:",
+      "options": {
+        "A": "fertiliser only",
+        "B": "fuel for electricity",
+        "C": "glass",
+        "D": "a preservative"
+      },
+      "answer": "B",
+      "explanation": "Burned.",
+      "id": "chemistry-ethiopian-industries-q11"
+    },
+    {
+      "id": "chemistry-ethiopian-industries-q12",
+      "text": "One of the following is NOT the characteristics of chemical industry. Which one is it?",
+      "options": {
+        "A": "They are use naturally available raw material for more atom economy.",
+        "B": "There is chemical reactions that transform raw materials in to products",
+        "C": "They consume relatively small quantities of energy during the manufacturing",
+        "D": "There should be safe operation methods in their manufacturing processes."
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

@@ -1,0 +1,456 @@
+{
+  "id": "scholastic-aptitude-number-sense",
+  "summary": "Mental arithmetic, order of operations, divisibility, factors and multiples, estimation and properties of numbers.",
+  "keyPoints": [
+    "Order of operations (BODMAS/PEMDAS): brackets, orders (powers), division and multiplication (left to right), addition and subtraction (left to right).",
+    "Know squares to 20² and cubes to 10³.",
+    "Divisibility shortcuts help to check answers quickly.",
+    "Estimate by rounding to eliminate unreasonable options.",
+    "Even × any = even; odd × odd = odd; odd + odd = even."
+  ],
+  "notes": [
+    {
+      "heading": "Mental tricks",
+      "body": "×5: multiply by 10 and halve (48 × 5 = 240). ×25: ×100 ÷ 4. ×11 for two digits: 43 × 11 = 4(4+3)3 = 473. Squaring numbers ending in 5: 35² = 3×4 then 25 = 1225."
+    },
+    {
+      "heading": "Examples",
+      "body": "8 + 2 × 5 = 18 (not 50). (8 + 2) × 5 = 50. 24 ÷ 4 × 2 = 12."
+    },
+    {
+      "heading": "Divisibility rules",
+      "body": "A number is divisible by:\n- **2**: last digit even.\n- **3**: sum of digits divisible by 3 (*4 512 → 4+5+1+2 = 12* ✓).\n- **4**: last two digits divisible by 4 (*3 716 → 16* ✓).\n- **5**: last digit 0 or 5.\n- **6**: divisible by both 2 and 3.\n- **8**: last three digits divisible by 8.\n- **9**: sum of digits divisible by 9.\n- **10**: last digit 0.\n- **11**: alternating sum of digits divisible by 11 (*2 728 → 2−7+2−8 = −11* ✓).\n\nUse these to quickly simplify fractions and check answers."
+    },
+    {
+      "heading": "Primes, factors, HCF and LCM",
+      "body": "- **Prime numbers** have exactly two factors: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47... (2 is the only even prime; 1 is not prime).\n- **Prime factorisation**: *360 = 2³ × 3² × 5*.\n- **HCF** (highest common factor): product of **common** primes with the **lowest** powers.\n- **LCM** (lowest common multiple): product of **all** primes with the **highest** powers.\n- **HCF × LCM = product of the two numbers**.\n\nExample: 24 = 2³ × 3, 36 = 2² × 3². HCF = 2² × 3 = **12**; LCM = 2³ × 3² = **72**. Check: 12 × 72 = 864 = 24 × 36 ✓.\n\n**Word problems**: 'largest equal groups / biggest tile' → HCF; 'when will they meet again / ring together' → LCM."
+    },
+    {
+      "heading": "Fast mental calculation",
+      "body": "- **Multiply by 5**: multiply by 10 and halve (*48 × 5 = 480 ÷ 2 = 240*).\n- **Multiply by 25**: multiply by 100 and divide by 4.\n- **Multiply by 11** (two-digit): add the digits and put the sum in the middle (*43 × 11 = 4 (4+3) 3 = 473*; if the sum ≥ 10, carry: *78 × 11 = 858*).\n- **Square numbers ending in 5**: *n5² = n(n+1) followed by 25* (*65² = 6×7 = 42 → 4225*).\n- **Difference of squares**: *a² − b² = (a+b)(a−b)* (*53² − 47² = 100 × 6 = 600*).\n- **Near 100**: *98 × 97 = (100−2)(100−3) = 9506*.\n- **Percentages**: 10% = move the decimal; 5% = half of 10%; 1% = divide by 100.\n- **Estimation**: round numbers to check if an answer is reasonable."
+    },
+    {
+      "heading": "Practice set: number sense and mental arithmetic",
+      "body": "**Solve without a calculator** (answers below):\n\n1. Is 7 425 divisible by 9? By 11?\n2. Find the HCF and LCM of 36 and 48.\n3. What is 25 × 48?\n4. What is 99 × 47?\n5. What is 65²?\n6. What is the smallest number that, when divided by 4, 6 and 9, leaves a remainder of 1 each time?\n7. How many prime numbers are there between 30 and 50?\n8. What is 1 + 2 + 3 + … + 50?\n9. Estimate 498 × 21.\n10. What is the unit (last) digit of 7⁴⁵?\n\n**Answers**:\n1. Digit sum = 7 + 4 + 2 + 5 = 18 → divisible by **9** ✓. For 11: alternating sum 7 − 4 + 2 − 5 = 0 → divisible by **11** ✓.\n2. 36 = 2² × 3²; 48 = 2⁴ × 3. HCF = 2² × 3 = **12**; LCM = 2⁴ × 3² = **144**. (Check: HCF × LCM = 12 × 144 = 1 728 = 36 × 48 ✓.)\n3. 25 × 48 = 100 × 48 ÷ 4 = **1 200**.\n4. 99 × 47 = 100 × 47 − 47 = 4 700 − 47 = **4 653**.\n5. Numbers ending in 5: 6 × 7 = 42, then append 25 → **4 225**.\n6. LCM(4, 6, 9) = 36 → 36 + 1 = **37**.\n7. 31, 37, 41, 43, 47 → **5** primes.\n8. n(n + 1)/2 = 50 × 51 ÷ 2 = **1 275**.\n9. ≈ 500 × 20 = **10 000** (exact: 10 458).\n10. Powers of 7 end in a cycle **7, 9, 3, 1** (length 4). 45 ÷ 4 leaves remainder 1 → unit digit **7**.\n\n**Useful facts**:\n- **Product of two numbers = HCF × LCM**.\n- **Sum of first *n* natural numbers** = n(n + 1)/2; **first *n* odd numbers** = n²; **first *n* even numbers** = n(n + 1).\n- **Unit-digit cycles**: 2 → 2, 4, 8, 6; 3 → 3, 9, 7, 1; 4 → 4, 6; 7 → 7, 9, 3, 1; 8 → 8, 4, 2, 6; 9 → 9, 1; 0, 1, 5, 6 → always the same."
+    },
+    {
+      "heading": "Order of operations, negatives and estimation",
+      "body": "**Order of operations — BODMAS / BIDMAS**:\n**B**rackets → **O**rders (powers, roots) → **D**ivision and **M**ultiplication (left to right) → **A**ddition and **S**ubtraction (left to right).\n- 8 + 4 × 3 = 8 + 12 = **20** (not 36).\n- (8 + 4) × 3 = **36**.\n- 24 ÷ 4 × 2 = 6 × 2 = **12** (left to right — not 24 ÷ 8 = 3).\n- 5 + 3² × 2 = 5 + 9 × 2 = 5 + 18 = **23**.\n- 18 − 6 ÷ 3 + 2 = 18 − 2 + 2 = **18**.\n\n**Rules for negative numbers**:\n- (+) × (+) = +; (−) × (−) = +; (+) × (−) = −. Same for division.\n- Subtracting a negative = adding: 5 − (−3) = **8**.\n- (−2)² = **4**, but −2² = **−4** (the square applies only to 2).\n- (−1) raised to an even power = 1; to an odd power = −1.\n\n**Decimals and place value**:\n- Multiplying by 10, 100, 1 000 moves the decimal point 1, 2, 3 places **right**; dividing moves it **left**.\n- 0.3 × 0.2 = **0.06** (count decimal places: 1 + 1 = 2).\n- 0.6 ÷ 0.02 = 60 ÷ 2 = **30** (multiply both by 100).\n\n**Estimation** (very useful in multiple-choice):\n- Round numbers to 1 significant figure: 387 × 52 ≈ 400 × 50 = **20 000**.\n- 6 230 ÷ 29 ≈ 6 000 ÷ 30 = **200**.\n- √150 is between √144 = 12 and √169 = 13 → about **12.2**.\n- If the options are far apart, estimation alone often identifies the answer.\n\n**Number types**:\n- **Natural numbers**: 1, 2, 3, … | **Whole numbers**: 0, 1, 2, … | **Integers**: …, −2, −1, 0, 1, 2, …\n- **Rational**: can be written as p/q (including terminating and repeating decimals: 0.75, 0.333…).\n- **Irrational**: cannot be written as a fraction (√2, π, √3).\n- **1 is neither prime nor composite**; **2** is the only even prime.\n- **0** is even; it is neither positive nor negative.\n\n**Common errors**: forgetting left-to-right for ÷ and ×; misplacing the decimal point; treating −3² as 9."
+    }
+  ],
+  "examples": [
+    {
+      "question": "Three bells ring every 6, 8 and 12 minutes. They ring together at 8:00 am. When will they next ring together?",
+      "solution": "LCM(6, 8, 12): 6 = 2×3, 8 = 2³, 12 = 2²×3 → LCM = 2³ × 3 = 24 minutes. Next together at 8:24 am."
+    },
+    {
+      "question": "Two ropes are 84 m and 126 m long. They are cut into pieces of equal length with nothing left over. What is the greatest possible length of each piece?",
+      "solution": "HCF(84, 126): 84 = 2²×3×7, 126 = 2×3²×7 → HCF = 2×3×7 = 42 m."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "scholastic-aptitude-number-sense-fc1",
+      "front": "Order of operations",
+      "back": "Brackets, orders, ÷ and ×, + and −."
+    },
+    {
+      "id": "scholastic-aptitude-number-sense-fc2",
+      "front": "15²",
+      "back": "225."
+    },
+    {
+      "id": "scholastic-aptitude-number-sense-fc3",
+      "front": "Odd × odd",
+      "back": "Odd."
+    },
+    {
+      "id": "scholastic-aptitude-number-sense-fc4",
+      "front": "Trick for ×5",
+      "back": "×10 then halve."
+    },
+    {
+      "id": "scholastic-aptitude-number-sense-fc5",
+      "front": "45²",
+      "back": "2025."
+    },
+    {
+      "id": "scholastic-aptitude-number-sense-fc6",
+      "front": "Smallest prime",
+      "back": "2."
+    },
+    {
+      "id": "scholastic-aptitude-number-sense-fc7",
+      "front": "Divisibility by 9",
+      "back": "Sum of digits divisible by 9."
+    },
+    {
+      "id": "scholastic-aptitude-number-sense-fc8",
+      "front": "Divisibility by 11",
+      "back": "Alternating digit sum divisible by 11."
+    },
+    {
+      "id": "scholastic-aptitude-number-sense-fc9",
+      "front": "HCF × LCM =",
+      "back": "Product of the two numbers."
+    },
+    {
+      "id": "scholastic-aptitude-number-sense-fc10",
+      "front": "Is 1 a prime number?",
+      "back": "No."
+    },
+    {
+      "id": "scholastic-aptitude-number-sense-fc11",
+      "front": "'When will they meet again?' uses",
+      "back": "LCM."
+    },
+    {
+      "id": "scholastic-aptitude-number-sense-fc12",
+      "front": "Shortcut for 65²",
+      "back": "6 × 7 = 42, then 25 → 4225."
+    }
+  ],
+  "questions": [
+    {
+      "text": "6 + 4 × 3 − 2 =",
+      "options": {
+        "A": "16",
+        "B": "28",
+        "C": "24",
+        "D": "12"
+      },
+      "answer": "A",
+      "explanation": "6 + 12 − 2.",
+      "id": "scholastic-aptitude-number-sense-q1"
+    },
+    {
+      "text": "The sum of the first 10 odd numbers is:",
+      "options": {
+        "A": "55",
+        "B": "50",
+        "C": "110",
+        "D": "100"
+      },
+      "answer": "D",
+      "explanation": "n² = 100.",
+      "id": "scholastic-aptitude-number-sense-q2"
+    },
+    {
+      "text": "Which number is divisible by both 3 and 4?",
+      "options": {
+        "A": "36",
+        "B": "26",
+        "C": "38",
+        "D": "42"
+      },
+      "answer": "A",
+      "explanation": "36 = 3 × 12 = 4 × 9.",
+      "id": "scholastic-aptitude-number-sense-q3"
+    },
+    {
+      "text": "65² =",
+      "options": {
+        "A": "4025",
+        "B": "3625",
+        "C": "4225",
+        "D": "4325"
+      },
+      "answer": "C",
+      "explanation": "6 × 7 = 42, then 25.",
+      "id": "scholastic-aptitude-number-sense-q4"
+    },
+    {
+      "text": "Estimate 498 × 21:",
+      "options": {
+        "A": "about 1000",
+        "B": "about 10 000",
+        "C": "about 100 000",
+        "D": "about 5000"
+      },
+      "answer": "B",
+      "explanation": "500 × 20.",
+      "id": "scholastic-aptitude-number-sense-q5"
+    },
+    {
+      "text": "The product of two odd numbers is always:",
+      "options": {
+        "A": "even",
+        "B": "odd",
+        "C": "prime",
+        "D": "zero"
+      },
+      "answer": "B",
+      "explanation": "Odd × odd = odd.",
+      "id": "scholastic-aptitude-number-sense-q6"
+    },
+    {
+      "text": "Which number is divisible by 9?",
+      "options": {
+        "A": "4 517",
+        "B": "4 516",
+        "C": "4 518",
+        "D": "4 519"
+      },
+      "answer": "C",
+      "explanation": "Digit sum 18.",
+      "id": "scholastic-aptitude-number-sense-q7"
+    },
+    {
+      "text": "The LCM of 12 and 18 is:",
+      "options": {
+        "A": "6",
+        "B": "36",
+        "C": "72",
+        "D": "216"
+      },
+      "answer": "B",
+      "explanation": "2²×3².",
+      "id": "scholastic-aptitude-number-sense-q8"
+    },
+    {
+      "text": "The HCF of 48 and 72 is:",
+      "options": {
+        "A": "12",
+        "B": "36",
+        "C": "6",
+        "D": "24"
+      },
+      "answer": "D",
+      "explanation": "2³×3.",
+      "id": "scholastic-aptitude-number-sense-q9"
+    },
+    {
+      "text": "35² equals:",
+      "options": {
+        "A": "1 225",
+        "B": "1 025",
+        "C": "1 125",
+        "D": "925"
+      },
+      "answer": "A",
+      "explanation": "3×4 = 12 → 1225.",
+      "id": "scholastic-aptitude-number-sense-q10"
+    },
+    {
+      "text": "67 × 11 equals:",
+      "options": {
+        "A": "677",
+        "B": "767",
+        "C": "737",
+        "D": "7 337"
+      },
+      "answer": "C",
+      "explanation": "6 (13) 7 → 737.",
+      "id": "scholastic-aptitude-number-sense-q11"
+    },
+    {
+      "text": "Two numbers have HCF 6 and LCM 180. One number is 36. The other is:",
+      "options": {
+        "A": "30",
+        "B": "60",
+        "C": "18",
+        "D": "45"
+      },
+      "answer": "A",
+      "explanation": "1080/36.",
+      "id": "scholastic-aptitude-number-sense-q12"
+    },
+    {
+      "id": "scholastic-aptitude-number-sense-q13",
+      "text": "Which of the following is the largest?",
+      "options": {
+        "A": "2/3",
+        "B": "0.65",
+        "C": "5/8",
+        "D": "0.6"
+      },
+      "answer": "A",
+      "explanation": "2/3 ≈ 0.667, 0.65, 5/8 = 0.625 and 0.6, so 2/3 is largest."
+    },
+    {
+      "id": "scholastic-aptitude-number-sense-q14",
+      "text": "What is the least common multiple (LCM) of 12 and 18?",
+      "options": {
+        "A": "6",
+        "B": "36",
+        "C": "72",
+        "D": "216"
+      },
+      "answer": "B",
+      "explanation": "12 = 2² × 3 and 18 = 2 × 3², so LCM = 2² × 3² = 36."
+    },
+    {
+      "id": "scholastic-aptitude-number-sense-q15",
+      "text": "What is the greatest common divisor (GCD) of 48 and 60?",
+      "options": {
+        "A": "4",
+        "B": "6",
+        "C": "12",
+        "D": "24"
+      },
+      "answer": "C",
+      "explanation": "48 = 2⁴ × 3 and 60 = 2² × 3 × 5, so GCD = 2² × 3 = 12."
+    },
+    {
+      "id": "scholastic-aptitude-number-sense-q16",
+      "text": "What is the sum of the first 10 positive whole numbers?",
+      "options": {
+        "A": "45",
+        "B": "50",
+        "C": "55",
+        "D": "100"
+      },
+      "answer": "C",
+      "explanation": "1 + 2 + … + 10 = 10 × 11 ÷ 2 = 55."
+    },
+    {
+      "id": "scholastic-aptitude-number-sense-q17",
+      "text": "Which of the following numbers is divisible by 9?",
+      "options": {
+        "A": "1234",
+        "B": "4521",
+        "C": "4581",
+        "D": "7352"
+      },
+      "answer": "C",
+      "explanation": "A number is divisible by 9 if its digit sum is. 4 + 5 + 8 + 1 = 18."
+    },
+    {
+      "id": "scholastic-aptitude-number-sense-q18",
+      "text": "What is the value of 15 − 3 × 4 + 6 ÷ 2?",
+      "options": {
+        "A": "3",
+        "B": "6",
+        "C": "27",
+        "D": "51"
+      },
+      "answer": "B",
+      "explanation": "Multiply and divide first: 15 − 12 + 3 = 6."
+    },
+    {
+      "id": "scholastic-aptitude-number-sense-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/scholastic-aptitude/scholastic-aptitude-model-2017-oeb-q36.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-number-sense-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/scholastic-aptitude/scholastic-aptitude-model-2017-oeb-q39.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "The square root needs 4x − y + 6 ≥ 0, i.e. y ≤ 4x + 6, and the logarithm needs 2x + y − 5 > 0, i.e. y > −2x + 5.",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-number-sense-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/scholastic-aptitude/scholastic-aptitude-model-2017-oeb-q40.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "396 = 11 × 36, 671 = 11 × 61 and 264 = 11 × 24 are all multiples of 11; 427 = 7 × 61 is not.",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-number-sense-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/scholastic-aptitude/scholastic-aptitude-model-2017-oeb-q42.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "Adding and subtracting: b = (x + y)/2 and a = (x − y)/4, so ab = (x² − y²)/8.",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-number-sense-q23",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/scholastic-aptitude/scholastic-aptitude-model-2017-oeb-q45.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "The numbers are 3k, 4k and 5k, whose LCM is 60k = 2400, so k = 40 and the GCF is 40.",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-number-sense-q24",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/scholastic-aptitude/scholastic-aptitude-model-2017-oeb-q48.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "Only one prime, 2, is even, so the probability is 1/100.",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-number-sense-q25",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/scholastic-aptitude/scholastic-aptitude-model-2017-oeb-q51.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "a² + b² − 2ab = (a − b)² = (287 − 269)² = 18² = 324.",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-number-sense-q26",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/scholastic-aptitude/scholastic-aptitude-model-2017-oeb-q53.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "3x + 9 < 0 gives x < −3 and −4y − 16 > 0 gives y < −4. Both are negative, so xy is positive.",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-number-sense-q27",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/scholastic-aptitude/scholastic-aptitude-model-2017-oeb-q54.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "√(4x² + 4x + 1) = |2x + 1|. It equals 2x + 1 when 2x + 1 ≥ 0 and is greater otherwise, so the relationship cannot be determined.",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

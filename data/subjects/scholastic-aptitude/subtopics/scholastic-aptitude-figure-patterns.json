@@ -1,0 +1,239 @@
+{
+  "id": "scholastic-aptitude-figure-patterns",
+  "summary": "Figure series and matrices: identifying how shapes change (rotation, number, shading, size, position) to find the next or missing figure.",
+  "keyPoints": [
+    "Track one element at a time: shape, number of items, shading, size, position, rotation.",
+    "Common rules: rotation by 45° or 90°, adding or removing one element, alternating shading, moving around corners.",
+    "In 3 × 3 matrices, check rows and columns: each may contain one of each shape, or the third figure combines the first two.",
+    "Counting rules: number of sides or lines may increase by one each step.",
+    "Eliminate options that break any one rule."
+  ],
+  "notes": [
+    {
+      "heading": "Example descriptions",
+      "body": "An arrow rotates 90° clockwise each step: up → right → down → left → up.\nA dot moves clockwise around the four corners of a square.\nShapes gain one side each step: triangle → square → pentagon → hexagon."
+    },
+    {
+      "heading": "Matrix rule types",
+      "body": "Addition/subtraction (overlaying figures), distribution of three (each shape once per row), progression (size or number changes along the row)."
+    },
+    {
+      "heading": "What changes in figure series",
+      "body": "In figure (non-verbal) series, look for changes in:\n- **Position**: shapes moving clockwise/anticlockwise around corners or a square by a fixed number of steps.\n- **Rotation**: turning 45°, 90°, 180° each step.\n- **Number**: elements increasing or decreasing (1, 2, 3 dots...).\n- **Size**: growing or shrinking.\n- **Shading**: black/white/striped alternating or moving.\n- **Shape**: triangle → square → pentagon (sides +1).\n- **Addition/deletion**: a line or element added each step.\n- **Reflection**: flipping.\n\nTrack **one element at a time**: e.g., first the dot's position, then the arrow's direction."
+    },
+    {
+      "heading": "Matrix (3 × 3) rule types",
+      "body": "In 3 × 3 matrices (like Raven's), find the missing figure using rules across **rows** and down **columns**:\n1. **Constant in a row**: each row contains the same shape in different shading.\n2. **Distribution of three**: each row contains each of three shapes/values exactly once (like Sudoku).\n3. **Progression**: steady change across a row (size, number, rotation).\n4. **Addition/subtraction**: figure 1 + figure 2 = figure 3 (overlaying), or common lines removed (XOR).\n5. **Combination of attributes**: shape follows one rule, shading another.\n\nAlways check your answer against **both** rows and columns."
+    },
+    {
+      "heading": "Odd figure out and analogies",
+      "body": "**Odd figure out**: find the figure that breaks the rule all others follow — count sides, lines, angles, shaded parts, symmetry, curved vs straight lines, open vs closed figures.\n\n**Figure analogies**: A : B :: C : ? — find the change from A to B (e.g., rotate 90° clockwise and change shading), then apply the **same change** to C.\n\nExample description: A = black triangle pointing up; B = white triangle pointing down (shading reversed + 180° rotation). C = black arrow pointing right → answer: white arrow pointing **left**."
+    },
+    {
+      "heading": "Practice: figure series and matrices (described)",
+      "body": "**1. Figure series** — *A square contains a dot that moves one corner clockwise in each figure: top-left → top-right → bottom-right → ?*\n**Answer**: **bottom-left** (continues clockwise).\n\n**2. Rotation series** — *An arrow points up, then right, then down. What comes next?*\n**Answer**: **left** — the arrow rotates **90° clockwise** each step.\n\n**3. Rotation by 45°** — *An arrow points north, then north-east, then east, then …?*\n**Answer**: **south-east** (45° clockwise each step).\n\n**4. Number of elements** — *Figure 1 has 1 line, figure 2 has 3 lines, figure 3 has 5 lines. How many lines in figure 4?*\n**Answer**: **7** (+2 each time).\n\n**5. Shading pattern** — *A circle is divided into 4 equal parts. In figure 1, one part is shaded; in figure 2, two parts; in figure 3, three parts. Figure 4?*\n**Answer**: **all four** parts shaded.\n\n**6. Matrix (3 × 3)** — *Row 1: circle, square, triangle. Row 2: square, triangle, circle. Row 3: triangle, circle, ?*\n**Answer**: **square** — each shape appears **once in every row and column** (like a Sudoku pattern).\n\n**7. Matrix with addition** — *In each row, figure 3 combines all lines from figures 1 and 2. Row 3: figure 1 = vertical line, figure 2 = horizontal line, figure 3 = ?*\n**Answer**: a **cross (+)** — vertical and horizontal lines together.\n\n**8. Matrix with subtraction (overlay)** — *Figure 3 shows only the lines that appear in **one but not both** of figures 1 and 2.* If figure 1 = a square with a diagonal and figure 2 = the same square without a diagonal, figure 3 = **only the diagonal**.\n\n**Approach**: (1) look along **rows**, then **columns**, then **diagonals**; (2) list what changes — **position, rotation, number, shading, size, shape**; (3) check each rule against all given figures before selecting an answer."
+    },
+    {
+      "heading": "Analogies and odd-figure-out with figures",
+      "body": "**Figure analogies** follow the form **A : B :: C : ?** — the change from A to B must be applied in exactly the same way to C.\n\n**Common transformations**:\n- **Rotation**: 90°, 180° or 45°, clockwise or anticlockwise.\n- **Reflection**: mirror image across a vertical or horizontal line.\n- **Shading reversal**: black becomes white and vice versa.\n- **Size change**: large ↔ small.\n- **Adding / removing elements**: one line, dot or side added or taken away.\n- **Inside ↔ outside swap**: a small shape inside a large one changes places.\n- **Number of sides**: triangle → square (3 → 4 sides), so pentagon → hexagon (5 → 6).\n\n**Examples (described)**:\n1. *A large white circle containing a small black square : A large black square containing a small white circle :: A large white triangle containing a small black circle : ?*\n   **Answer**: a **large black circle containing a small white triangle** — inner and outer shapes swap, and colours swap.\n2. *Triangle : Square :: Pentagon : ?* → **Hexagon** (one side added).\n3. *An arrow pointing up : An arrow pointing down :: An arrow pointing left : ?* → **right** (rotated 180° / reversed).\n\n**Odd figure out** — find the figure that **does not follow the rule** shared by the others:\n- Count **sides, lines, dots, angles, intersections**.\n- Check **symmetry**: are all but one symmetrical?\n- Check **rotation**: are all the same figure rotated, except one that is a **mirror image**? (A mirror image cannot be obtained by rotation alone — this is a common trick.)\n- Check **open vs closed** figures, **curved vs straight** lines, and **shading**.\n- Example: *Four letters — N, Z, S, L*. N, Z and S look the same after a 180° rotation (rotational symmetry); **L** does not → **L** is the odd one out.\n\n**Exam tips**:\n- Describe each figure briefly in words or numbers (e.g. '3 sides, 2 dots, shaded top').\n- Look for **one rule at a time**; most questions use one or two rules.\n- If two options seem possible, check **rotation direction** and **reflection** carefully — these are the most common distractors."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "scholastic-aptitude-figure-patterns-fc1",
+      "front": "First approach to figure series",
+      "back": "Track one element at a time."
+    },
+    {
+      "id": "scholastic-aptitude-figure-patterns-fc2",
+      "front": "Common transformations",
+      "back": "Rotation, reflection, adding/removing parts, shading changes."
+    },
+    {
+      "id": "scholastic-aptitude-figure-patterns-fc3",
+      "front": "Distribution of three",
+      "back": "Each of three shapes appears once in each row and column."
+    },
+    {
+      "id": "scholastic-aptitude-figure-patterns-fc4",
+      "front": "Arrow pointing up rotated 90° clockwise",
+      "back": "Points right."
+    },
+    {
+      "id": "scholastic-aptitude-figure-patterns-fc5",
+      "front": "Triangle → square → pentagon → ?",
+      "back": "Hexagon."
+    },
+    {
+      "id": "scholastic-aptitude-figure-patterns-fc6",
+      "front": "Things to track in figure series",
+      "back": "Position, rotation, number, size, shading, shape."
+    },
+    {
+      "id": "scholastic-aptitude-figure-patterns-fc7",
+      "front": "Figure analogy method",
+      "back": "Find the change A → B, apply to C."
+    },
+    {
+      "id": "scholastic-aptitude-figure-patterns-fc8",
+      "front": "Rotation of 90° clockwise",
+      "back": "Top moves to the right."
+    },
+    {
+      "id": "scholastic-aptitude-figure-patterns-fc9",
+      "front": "Tip for complex figure series",
+      "back": "Track one element at a time."
+    },
+    {
+      "id": "scholastic-aptitude-figure-patterns-fc10",
+      "front": "XOR overlay rule",
+      "back": "Lines common to both figures disappear."
+    }
+  ],
+  "questions": [
+    {
+      "text": "An arrow points up, then right, then down. Next it points:",
+      "options": {
+        "A": "up",
+        "B": "right",
+        "C": "left",
+        "D": "down"
+      },
+      "answer": "C",
+      "explanation": "Rotating 90° clockwise.",
+      "id": "scholastic-aptitude-figure-patterns-q1"
+    },
+    {
+      "text": "Shapes: triangle, square, pentagon, ?",
+      "options": {
+        "A": "circle",
+        "B": "triangle",
+        "C": "octagon",
+        "D": "hexagon"
+      },
+      "answer": "D",
+      "explanation": "One more side each time.",
+      "id": "scholastic-aptitude-figure-patterns-q2"
+    },
+    {
+      "text": "A dot moves to the next corner clockwise: top-left, top-right, bottom-right, ?",
+      "options": {
+        "A": "bottom-left",
+        "B": "top-left",
+        "C": "centre",
+        "D": "top-right"
+      },
+      "answer": "A",
+      "explanation": "Next corner clockwise.",
+      "id": "scholastic-aptitude-figure-patterns-q3"
+    },
+    {
+      "text": "Figures have 1, 3, 5, 7 dots. The next has:",
+      "options": {
+        "A": "8",
+        "B": "10",
+        "C": "9",
+        "D": "11"
+      },
+      "answer": "C",
+      "explanation": "+2.",
+      "id": "scholastic-aptitude-figure-patterns-q4"
+    },
+    {
+      "text": "In a 3 × 3 matrix, each row contains a circle, square and triangle once. Row 3 has circle and triangle. Missing:",
+      "options": {
+        "A": "circle",
+        "B": "square",
+        "C": "triangle",
+        "D": "star"
+      },
+      "answer": "B",
+      "explanation": "Distribution of three.",
+      "id": "scholastic-aptitude-figure-patterns-q5"
+    },
+    {
+      "text": "A triangle, square, pentagon, hexagon... The next figure has how many sides?",
+      "options": {
+        "A": "6",
+        "B": "8",
+        "C": "7",
+        "D": "5"
+      },
+      "answer": "C",
+      "explanation": "+1 side.",
+      "id": "scholastic-aptitude-figure-patterns-q6"
+    },
+    {
+      "text": "Black circle → white circle; black square → ?",
+      "options": {
+        "A": "black square",
+        "B": "white circle",
+        "C": "black triangle",
+        "D": "white square"
+      },
+      "answer": "D",
+      "explanation": "Shading reverses.",
+      "id": "scholastic-aptitude-figure-patterns-q7"
+    },
+    {
+      "text": "Figures have 1, 3, 5, 7 dots. Next:",
+      "options": {
+        "A": "8",
+        "B": "10",
+        "C": "9",
+        "D": "11"
+      },
+      "answer": "C",
+      "explanation": "+2.",
+      "id": "scholastic-aptitude-figure-patterns-q8"
+    },
+    {
+      "text": "In 3 × 3 matrices, the answer should be checked against:",
+      "options": {
+        "A": "only the first row",
+        "B": "both rows and columns",
+        "C": "only the diagonal",
+        "D": "only the last column"
+      },
+      "answer": "B",
+      "explanation": "Both.",
+      "id": "scholastic-aptitude-figure-patterns-q9"
+    },
+    {
+      "id": "scholastic-aptitude-figure-patterns-q10",
+      "text": "What comes next? A, C, F, J, O, ?",
+      "options": {
+        "A": "U",
+        "B": "T",
+        "C": "V",
+        "D": "S"
+      },
+      "answer": "A",
+      "explanation": "The gaps grow by one each time (+2, +3, +4, +5, +6): O + 6 = U."
+    },
+    {
+      "id": "scholastic-aptitude-figure-patterns-q11",
+      "text": "What comes next? A, Z, B, Y, C, ?",
+      "options": {
+        "A": "W",
+        "B": "D",
+        "C": "X",
+        "D": "V"
+      },
+      "answer": "C",
+      "explanation": "Letters from the start (A, B, C) alternate with letters from the end (Z, Y, X)."
+    },
+    {
+      "id": "scholastic-aptitude-figure-patterns-q12",
+      "text": "Each figure in a pattern has 2 more dots than the one before. The first figure has 1 dot. How many dots does the 10th figure have?",
+      "options": {
+        "A": "18",
+        "B": "19",
+        "C": "20",
+        "D": "21"
+      },
+      "answer": "B",
+      "explanation": "The nth figure has 2n − 1 dots, so the 10th has 19."
+    }
+  ]
+}

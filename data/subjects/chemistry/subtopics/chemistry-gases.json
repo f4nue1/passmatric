@@ -1,0 +1,715 @@
+{
+  "id": "chemistry-gases",
+  "summary": "The gas laws: Boyle's, Charles's, Gay-Lussac's, the combined and ideal gas laws, Dalton's law of partial pressures.",
+  "keyPoints": [
+    "Boyle's law: at constant temperature, P₁V₁ = P₂V₂.",
+    "Charles's law: at constant pressure, V₁/T₁ = V₂/T₂ (T in kelvin).",
+    "Gay-Lussac's law: at constant volume, P₁/T₁ = P₂/T₂.",
+    "Ideal gas law: PV = nRT, R = 0.0821 L·atm/(mol·K) = 8.314 J/(mol·K).",
+    "Dalton's law: total pressure = sum of partial pressures."
+  ],
+  "notes": [
+    {
+      "heading": "The simple gas laws",
+      "body": "Boyle: halve the volume, double the pressure (a syringe).\nCharles: heat a balloon and it expands; at −273 °C an ideal gas would have zero volume, which defines absolute zero.\nGay-Lussac: aerosol cans may burst when heated.\nAlways convert °C to K."
+    },
+    {
+      "heading": "Combined and ideal gas laws",
+      "body": "P₁V₁/T₁ = P₂V₂/T₂.\nPV = nRT. Example: 2 mol of gas at 300 K in 10 L: P = 2 × 0.0821 × 300 ÷ 10 = 4.93 atm.\nAvogadro's law: equal volumes of gases at the same T and P contain equal numbers of molecules."
+    },
+    {
+      "heading": "Partial pressures and real gases",
+      "body": "P_total = P₁ + P₂ + …; each P = mole fraction × P_total. Gas collected over water: P_gas = P_total − P_water vapour.\nReal gases deviate from ideal behaviour at high pressure and low temperature, where particle volume and attractions matter."
+    },
+    {
+      "heading": "Gas law calculations",
+      "body": "**Always use Kelvin** (K = °C + 273). Standard temperature and pressure (**STP**): 273 K and 1 atm (101.3 kPa, 760 mmHg).\n\n- **Boyle's law** (constant T): P₁V₁ = P₂V₂ — pressure ∝ 1/volume.\n- **Charles's law** (constant P): V₁/T₁ = V₂/T₂ — volume ∝ temperature.\n- **Gay-Lussac's law** (constant V): P₁/T₁ = P₂/T₂.\n- **Combined gas law**: P₁V₁/T₁ = P₂V₂/T₂.\n- **Avogadro's law**: equal volumes of gases at the same T and P contain equal numbers of molecules (V ∝ n).\n- **Ideal gas law**: **PV = nRT**, R = 0.0821 L·atm/(mol·K) = 8.314 J/(mol·K).\n\nExample (Boyle): 4.0 L at 1.0 atm compressed to 2.5 atm → V₂ = 4.0 × 1.0/2.5 = **1.6 L**.\nExample (Charles): 300 mL at 27°C (300 K) heated to 127°C (400 K) → V₂ = 300 × 400/300 = **400 mL**.\n\n**Molar mass from gas density**: M = dRT/P."
+    },
+    {
+      "heading": "Dalton's and Graham's laws; real gases",
+      "body": "**Dalton's law of partial pressures**: P_total = P₁ + P₂ + P₃ + ...; partial pressure P_A = χ_A × P_total.\n- Collecting gas over water: P_gas = P_total − P_water vapour.\n\n**Graham's law of diffusion/effusion**: rate ∝ 1/√M.\nrate₁/rate₂ = √(M₂/M₁).\n- H₂ (M = 2) diffuses √(32/2) = **4 times faster** than O₂ (M = 32).\n- NH₃ (17) and HCl (36.5) released at opposite ends of a tube: the white NH₄Cl ring forms **closer to the HCl end** (NH₃ moves faster).\n\n**Real vs ideal gases**:\n- Ideal gases assume particles have **no volume** and **no intermolecular forces**.\n- Real gases deviate at **high pressure** (particle volume matters) and **low temperature** (attractions matter).\n- Gases behave most ideally at **high temperature and low pressure**.\n- **van der Waals equation** corrects for these: (P + an²/V²)(V − nb) = nRT."
+    },
+    {
+      "heading": "Ideal gas equation applications: molar mass and density",
+      "body": "**Ideal gas equation**: **PV = nRT** — R = 8.314 J/(mol·K) (P in Pa, V in m³) or 0.0821 L·atm/(mol·K) (P in atm, V in L). T must be in **kelvin**.\n\n**Example 1 — moles**: how many moles of gas are in a 10.0 L cylinder at 2.00 atm and 27°C?\nn = PV/RT = 2.00 × 10.0/(0.0821 × 300) ≈ **0.812 mol**.\n\n**Example 2 — molar mass**: 1.60 g of a gas occupies 1.12 L at STP. n = 1.12/22.4 = 0.0500 mol → M = 1.60/0.0500 = **32 g/mol** (likely O₂).\nGeneral: **M = mRT/(PV)**.\n\n**Example 3 — gas density**: **d = PM/(RT)**. Density of CO₂ at STP = 1 × 44/(0.0821 × 273) ≈ **1.96 g/L** — heavier than air (≈1.29 g/L), so CO₂ collects in low places; this is why it smothers fires and why CO₂ from volcanic vents can be dangerous in hollows.\n\n**Example 4 — at altitude**: air pressure in Addis Ababa is about 0.76 atm. At 20°C, 1 L of air contains n = 0.76 × 1/(0.0821 × 293) ≈ 0.0316 mol, compared with 0.0416 mol at sea level — about **24% fewer** molecules (and less oxygen) per breath.\n\n**Example 5 — combined gas law**: a balloon holds 2.0 L at 1.0 atm and 27°C. At 0.50 atm and −23°C: V₂ = P₁V₁T₂/(T₁P₂) = 1.0 × 2.0 × 250/(300 × 0.50) ≈ **3.3 L** — weather balloons expand as they rise.\n\n**Avogadro's law**: V ∝ n (at constant T and P) — equal volumes of gases contain equal numbers of molecules. **Molar volume**: 22.4 L/mol at STP (0°C, 1 atm); 24.0 L/mol at room temperature (25°C, 1 atm).\n\n**Collecting gases**: over water (insoluble gases like H₂, O₂ — correct for water vapour pressure using Dalton's law), by upward delivery (lighter than air: H₂, NH₃), downward delivery (denser: CO₂, Cl₂), or in a gas syringe (measures volume)."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Boyle",
+      "formula": "P₁V₁ = P₂V₂",
+      "where": ""
+    },
+    {
+      "name": "Charles",
+      "formula": "V₁/T₁ = V₂/T₂",
+      "where": ""
+    },
+    {
+      "name": "Combined",
+      "formula": "P₁V₁/T₁ = P₂V₂/T₂",
+      "where": ""
+    },
+    {
+      "name": "Ideal gas",
+      "formula": "PV = nRT",
+      "where": "R = 0.0821 L·atm/mol·K"
+    },
+    {
+      "name": "Dalton",
+      "formula": "P_total = P₁ + P₂ + …",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "What volume does 0.50 mol of N₂ occupy at 27°C and 2.0 atm?",
+      "solution": "V = nRT/P = 0.50 × 0.0821 × 300 ÷ 2.0 ≈ 6.16 L."
+    },
+    {
+      "question": "A gas occupies 500 mL at 760 mmHg and 0°C. Find its volume at 380 mmHg and 273°C.",
+      "solution": "V₂ = P₁V₁T₂/(P₂T₁) = 760 × 500 × 546 ÷ (380 × 273) = 2 000 mL."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-gases-fc1",
+      "front": "Boyle's law",
+      "back": "P₁V₁ = P₂V₂ (constant T)."
+    },
+    {
+      "id": "chemistry-gases-fc2",
+      "front": "Charles's law",
+      "back": "V₁/T₁ = V₂/T₂ (constant P)."
+    },
+    {
+      "id": "chemistry-gases-fc3",
+      "front": "Gay-Lussac's law",
+      "back": "P₁/T₁ = P₂/T₂ (constant V)."
+    },
+    {
+      "id": "chemistry-gases-fc4",
+      "front": "Ideal gas law",
+      "back": "PV = nRT."
+    },
+    {
+      "id": "chemistry-gases-fc5",
+      "front": "Value of R",
+      "back": "0.0821 L·atm/mol·K or 8.314 J/mol·K."
+    },
+    {
+      "id": "chemistry-gases-fc6",
+      "front": "Dalton's law of partial pressures",
+      "back": "Total pressure = sum of the partial pressures."
+    },
+    {
+      "id": "chemistry-gases-fc7",
+      "front": "When do real gases deviate most from ideal?",
+      "back": "High pressure and low temperature."
+    },
+    {
+      "id": "chemistry-gases-fc8",
+      "front": "Ideal gas equation",
+      "back": "PV = nRT."
+    },
+    {
+      "id": "chemistry-gases-fc9",
+      "front": "Graham's law",
+      "back": "Rate ∝ 1/√M."
+    },
+    {
+      "id": "chemistry-gases-fc10",
+      "front": "Conditions for ideal behaviour",
+      "back": "High temperature, low pressure."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A gas occupies 6 L at 2 atm. At constant temperature, what is its volume at 3 atm?",
+      "options": {
+        "A": "9 L",
+        "B": "3 L",
+        "C": "4 L",
+        "D": "12 L"
+      },
+      "answer": "C",
+      "explanation": "P₁V₁ = P₂V₂: 2 × 6 = 3V → V = 4 L.",
+      "id": "chemistry-gases-q1"
+    },
+    {
+      "text": "A gas has volume 300 mL at 27 °C. At constant pressure, its volume at 127 °C is:",
+      "options": {
+        "A": "225 mL",
+        "B": "400 mL",
+        "C": "1411 mL",
+        "D": "300 mL"
+      },
+      "answer": "B",
+      "explanation": "V₂ = 300 × 400/300 = 400 mL (using kelvin).",
+      "id": "chemistry-gases-q2"
+    },
+    {
+      "text": "How many moles are in 44.8 L of gas at STP?",
+      "options": {
+        "A": "1",
+        "B": "0.5",
+        "C": "4",
+        "D": "2"
+      },
+      "answer": "D",
+      "explanation": "44.8 ÷ 22.4 = 2 mol.",
+      "id": "chemistry-gases-q3"
+    },
+    {
+      "text": "A mixture has N₂ at 0.6 atm and O₂ at 0.3 atm. The total pressure is:",
+      "options": {
+        "A": "0.3 atm",
+        "B": "0.6 atm",
+        "C": "0.9 atm",
+        "D": "0.18 atm"
+      },
+      "answer": "C",
+      "explanation": "Dalton's law: 0.6 + 0.3.",
+      "id": "chemistry-gases-q4"
+    },
+    {
+      "text": "In gas-law calculations, temperature must be in:",
+      "options": {
+        "A": "kelvin",
+        "B": "°C",
+        "C": "°F",
+        "D": "any unit"
+      },
+      "answer": "A",
+      "explanation": "Gas laws use absolute temperature.",
+      "id": "chemistry-gases-q5"
+    },
+    {
+      "text": "A gas at 2 atm and 6 L is expanded to 12 L at constant T. New pressure:",
+      "options": {
+        "A": "4 atm",
+        "B": "2 atm",
+        "C": "0.5 atm",
+        "D": "1 atm"
+      },
+      "answer": "D",
+      "explanation": "Boyle.",
+      "id": "chemistry-gases-q6"
+    },
+    {
+      "text": "In gas law calculations, temperature must be in:",
+      "options": {
+        "A": "K",
+        "B": "°C",
+        "C": "°F",
+        "D": "any unit"
+      },
+      "answer": "A",
+      "explanation": "Absolute.",
+      "id": "chemistry-gases-q7"
+    },
+    {
+      "text": "How many times faster does He (4) diffuse than SO₂ (64)?",
+      "options": {
+        "A": "2",
+        "B": "8",
+        "C": "4",
+        "D": "16"
+      },
+      "answer": "C",
+      "explanation": "√(64/4).",
+      "id": "chemistry-gases-q8"
+    },
+    {
+      "text": "A mixture has N₂ at 0.6 atm and O₂ at 0.3 atm. Total pressure:",
+      "options": {
+        "A": "0.3 atm",
+        "B": "0.9 atm",
+        "C": "0.18 atm",
+        "D": "1.8 atm"
+      },
+      "answer": "B",
+      "explanation": "Dalton.",
+      "id": "chemistry-gases-q9"
+    },
+    {
+      "text": "Real gases deviate most from ideal behaviour at:",
+      "options": {
+        "A": "high T and low P",
+        "B": "STP only",
+        "C": "room conditions",
+        "D": "low T and high P"
+      },
+      "answer": "D",
+      "explanation": "Attractions and volume.",
+      "id": "chemistry-gases-q10"
+    },
+    {
+      "text": "Doubling the Kelvin temperature at constant pressure makes the volume:",
+      "options": {
+        "A": "double",
+        "B": "halve",
+        "C": "stay the same",
+        "D": "quadruple"
+      },
+      "answer": "A",
+      "explanation": "Charles.",
+      "id": "chemistry-gases-q11"
+    },
+    {
+      "id": "chemistry-gases-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q6.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-gases-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q7.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-gases-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q11.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-gases-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q12.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-gases-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q14.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-gases-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q16.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-gases-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q17.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-gases-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q18.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-gases-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q19.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-gases-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q20.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-gases-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q22.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-gases-q23",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q23.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-gases-q24",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q24.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-gases-q25",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q25.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-gases-q26",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q26.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-gases-q27",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q28.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-gases-q28",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q31.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-gases-q29",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q32.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-gases-q30",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q33.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-gases-q31",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q34.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-gases-q32",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q35.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-gases-q33",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q36.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-gases-q34",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q40.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-gases-q35",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q41.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-gases-q36",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q42.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-gases-q37",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q43.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-gases-q38",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q45.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-gases-q39",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q94.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-gases-q40",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q26.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-gases-q41",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q37.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-gases-q42",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q45.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-gases-q43",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q69.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-gases-q44",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q79.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-gases-q45",
+      "text": "The pressure of a gas in a cylinder when heated to a temperature of 250 K is 1.5 atm. What is the initial temperature of the gas if its initial pressure was 1.0 atm?",
+      "options": {
+        "A": "166.67 K",
+        "B": "300K",
+        "C": "200K",
+        "D": "100K"
+      },
+      "answer": "A",
+      "explanation": "At constant volume P/T is constant: 1.0/T₁ = 1.5/250, so T₁ = 250 ÷ 1.5 ≈ 166.67 K.",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-gases-q46",
+      "text": "The correct increasing order of rate of diffusion of gases PH3, O2, CH4, NH3, HCl is:",
+      "options": {
+        "A": "O2, < HCl <PH3 <NH3<CH4",
+        "B": "CH4<NH3<PH3<O2<CH4",
+        "C": "HCl< PH3<O2 <NH3 <CH4",
+        "D": "PH3 <CH4 <NH3< HCl <O2"
+      },
+      "answer": "C",
+      "explanation": "By Graham's law, rate ∝ 1/√(molar mass). Molar masses: HCl 36.5, PH₃ 34, O₂ 32, NH₃ 17, CH₄ 16. The heaviest diffuses slowest, so HCl < PH₃ < O₂ < NH₃ < CH₄.",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

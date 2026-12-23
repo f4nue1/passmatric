@@ -1,0 +1,318 @@
+{
+  "id": "physics-semiconductors-diodes",
+  "summary": "Conductors, insulators and semiconductors; doping into n-type and p-type; the p–n junction diode and rectification.",
+  "keyPoints": [
+    "Semiconductors (silicon, germanium) conduct better than insulators but worse than metals; their conductivity rises with temperature.",
+    "Pure semiconductors are intrinsic; doping makes them extrinsic.",
+    "n-type: doped with a group 5 element (e.g. phosphorus), majority carriers are electrons. p-type: doped with a group 3 element (e.g. boron), majority carriers are holes.",
+    "A p–n junction diode conducts in forward bias and blocks in reverse bias.",
+    "Diodes rectify AC into DC; LEDs give light; Zener diodes regulate voltage."
+  ],
+  "notes": [
+    {
+      "heading": "Energy bands",
+      "body": "In conductors the valence and conduction bands overlap; in insulators the gap between them is large; in semiconductors the gap is small (about 1 eV for silicon), so heat can lift some electrons across, leaving holes behind."
+    },
+    {
+      "heading": "Doping",
+      "body": "Adding a tiny amount of impurity changes conductivity hugely.\n• Group 5 donor (P, As): an extra electron → n-type.\n• Group 3 acceptor (B, Ga, Al): a missing electron (hole) → p-type.\nBoth types are electrically neutral overall."
+    },
+    {
+      "heading": "The p–n junction",
+      "body": "Where p and n meet, electrons and holes combine, forming a depletion layer with no free carriers.\n• Forward bias (p to +, n to −): the depletion layer narrows and current flows (above about 0.7 V for silicon).\n• Reverse bias: the layer widens and almost no current flows."
+    },
+    {
+      "heading": "Rectification and special diodes",
+      "body": "Half-wave rectifier: one diode lets only half of each AC cycle through. Full-wave (bridge) rectifier: four diodes use both halves. A capacitor smooths the output.\nLED: emits light when forward biased. Photodiode: light-sensitive. Zener diode: works in reverse breakdown to keep voltage constant."
+    },
+    {
+      "heading": "Conductors, insulators and semiconductors",
+      "body": "**Band theory**:\n- **Conductors** (metals): valence and conduction bands **overlap** → many free electrons.\n- **Insulators**: large **band gap** (> ~5 eV) → no free electrons at room temperature.\n- **Semiconductors** (silicon 1.1 eV, germanium 0.7 eV): small band gap → some electrons gain enough thermal energy to jump, leaving **holes** (positive charge carriers). Resistance **decreases with rising temperature** (more carriers) — opposite to metals.\n\n**Intrinsic** semiconductor: pure; equal numbers of electrons and holes.\n**Doping** (adding tiny amounts of impurity) greatly increases conductivity:\n- **n-type**: add a **pentavalent** element (5 valence electrons — phosphorus, arsenic, antimony) → extra free **electrons** (majority carriers).\n- **p-type**: add a **trivalent** element (3 valence electrons — boron, aluminium, gallium, indium) → extra **holes** (majority carriers).\nBoth types are still electrically neutral overall."
+    },
+    {
+      "heading": "Diode behaviour, rectification and special diodes",
+      "body": "**p–n junction**: electrons and holes diffuse across and recombine, forming a **depletion layer** with no free carriers and a barrier potential (~0.7 V for Si).\n- **Forward bias** (p to +, n to −): depletion layer narrows → current flows once V > ~0.7 V (low resistance).\n- **Reverse bias** (p to −): depletion layer widens → almost no current (high resistance) — until **breakdown**.\n- The diode acts as a **one-way valve** for current.\n\n**Rectification** (AC → DC):\n- **Half-wave**: one diode — only half of each cycle passes.\n- **Full-wave bridge**: four diodes — both halves used, output always in one direction.\n- **Smoothing capacitor** across the output reduces ripple.\nUsed in every phone charger and DC power supply.\n\n**Special diodes**:\n- **LED** (light-emitting diode): emits light when forward biased — efficient lighting, indicators, displays; colour depends on band gap.\n- **Photodiode**: current increases with light (light sensors, remote controls).\n- **Solar cell**: a p–n junction converting light into electricity (photovoltaic) — solar home systems in rural Ethiopia.\n- **Zener diode**: operates in reverse breakdown at a fixed voltage → **voltage regulator**."
+    },
+    {
+      "heading": "Rectifier circuits and LED/solar cell calculations",
+      "body": "**Half-wave rectification**: a single diode in series with the load conducts only during the **positive half-cycles** of AC. The output is pulsating DC with gaps (only half the power used).\n\n**Full-wave rectification**: a **bridge rectifier** of **four diodes** conducts on both half-cycles — two diodes conduct for each half, so current flows through the load **in the same direction** all the time. The output has no gaps (frequency of ripple doubled: 100 Hz from 50 Hz mains).\n\n**Smoothing**: a large **capacitor** in parallel with the load charges at each peak and discharges slowly through the load between peaks, giving a nearly steady DC voltage (small 'ripple'). A larger capacitance or load resistance gives smoother output. Phone chargers and laptop adaptors combine a transformer (or switching circuit), rectifier and smoothing.\n\n**Diode voltage drop**: a silicon diode needs about 0.7 V to conduct; in a bridge, two diodes conduct at a time, so the output peak ≈ input peak − 1.4 V.\n- Example: 12 V rms AC has a peak of 12√2 ≈ 17 V; after a bridge rectifier, the peak output ≈ 15.6 V.\n\n**LED current-limiting resistor**: an LED needs a series resistor to prevent excess current. For a red LED (2 V, 20 mA) on a 9 V battery: R = (9 − 2)/0.02 = **350 Ω** (use the next standard value, 390 Ω).\n\n**Solar cells (photovoltaic)**: a large p–n junction; photons with enough energy create electron–hole pairs; the junction's electric field separates them, producing a voltage of about **0.5–0.6 V per silicon cell**. Panels connect many cells in series (more voltage) and parallel (more current).\n- Example: a 100 W panel in strong sun for 5 hours produces about 0.5 kWh — enough to charge phones and run LED lights in a rural home. Solar home systems and solar water pumps are expanding across rural Ethiopia, which receives about 5–7 kWh/m² of sunshine per day.\n\n**Zener diode**: designed to conduct in reverse at a fixed breakdown voltage — used as a **voltage regulator**.\n**Photodiode**: reverse current increases with light — used in light sensors and optical fibre receivers."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-semiconductors-diodes-fc1",
+      "front": "Two common semiconductor elements",
+      "back": "Silicon and germanium."
+    },
+    {
+      "id": "physics-semiconductors-diodes-fc2",
+      "front": "Doping",
+      "back": "Adding small amounts of impurity to a semiconductor to increase its conductivity."
+    },
+    {
+      "id": "physics-semiconductors-diodes-fc3",
+      "front": "n-type semiconductor",
+      "back": "Doped with group 5 element; majority carriers are electrons."
+    },
+    {
+      "id": "physics-semiconductors-diodes-fc4",
+      "front": "p-type semiconductor",
+      "back": "Doped with group 3 element; majority carriers are holes."
+    },
+    {
+      "id": "physics-semiconductors-diodes-fc5",
+      "front": "Forward bias",
+      "back": "p-side to positive, n-side to negative; the diode conducts."
+    },
+    {
+      "id": "physics-semiconductors-diodes-fc6",
+      "front": "Reverse bias",
+      "back": "p-side to negative; the diode blocks current."
+    },
+    {
+      "id": "physics-semiconductors-diodes-fc7",
+      "front": "Rectification",
+      "back": "Changing AC into DC using diodes."
+    },
+    {
+      "id": "physics-semiconductors-diodes-fc8",
+      "front": "Effect of temperature on a semiconductor's resistance",
+      "back": "Resistance decreases as temperature rises."
+    },
+    {
+      "id": "physics-semiconductors-diodes-fc9",
+      "front": "n-type dopant",
+      "back": "Pentavalent atom (e.g. phosphorus) — extra electrons."
+    },
+    {
+      "id": "physics-semiconductors-diodes-fc10",
+      "front": "p-type dopant",
+      "back": "Trivalent atom (e.g. boron) — extra holes."
+    },
+    {
+      "id": "physics-semiconductors-diodes-fc11",
+      "front": "Full-wave bridge rectifier uses",
+      "back": "Four diodes."
+    },
+    {
+      "id": "physics-semiconductors-diodes-fc12",
+      "front": "Diode used as a voltage regulator",
+      "back": "Zener diode."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Silicon doped with phosphorus becomes:",
+      "options": {
+        "A": "n-type",
+        "B": "p-type",
+        "C": "an insulator",
+        "D": "a superconductor"
+      },
+      "answer": "A",
+      "explanation": "Phosphorus (group 5) donates extra electrons.",
+      "id": "physics-semiconductors-diodes-q1"
+    },
+    {
+      "text": "The majority carriers in a p-type semiconductor are:",
+      "options": {
+        "A": "electrons",
+        "B": "holes",
+        "C": "protons",
+        "D": "ions"
+      },
+      "answer": "B",
+      "explanation": "Group 3 acceptors create holes.",
+      "id": "physics-semiconductors-diodes-q2"
+    },
+    {
+      "text": "A diode conducts when:",
+      "options": {
+        "A": "reverse biased",
+        "B": "not connected",
+        "C": "forward biased",
+        "D": "heated only"
+      },
+      "answer": "C",
+      "explanation": "Forward bias narrows the depletion layer.",
+      "id": "physics-semiconductors-diodes-q3"
+    },
+    {
+      "text": "A circuit that converts AC to DC is called a:",
+      "options": {
+        "A": "transformer",
+        "B": "amplifier",
+        "C": "oscillator",
+        "D": "rectifier"
+      },
+      "answer": "D",
+      "explanation": "Rectifiers use diodes to let current flow one way.",
+      "id": "physics-semiconductors-diodes-q4"
+    },
+    {
+      "text": "As the temperature of a semiconductor increases, its resistance:",
+      "options": {
+        "A": "increases",
+        "B": "stays the same",
+        "C": "decreases",
+        "D": "becomes infinite"
+      },
+      "answer": "C",
+      "explanation": "More electrons gain enough energy to conduct.",
+      "id": "physics-semiconductors-diodes-q5"
+    },
+    {
+      "text": "Adding phosphorus to silicon produces a(n):",
+      "options": {
+        "A": "p-type semiconductor",
+        "B": "n-type semiconductor",
+        "C": "insulator",
+        "D": "conductor"
+      },
+      "answer": "B",
+      "explanation": "Extra electron.",
+      "id": "physics-semiconductors-diodes-q6"
+    },
+    {
+      "text": "The majority carriers in p-type material are:",
+      "options": {
+        "A": "electrons",
+        "B": "protons",
+        "C": "holes",
+        "D": "ions"
+      },
+      "answer": "C",
+      "explanation": "Holes.",
+      "id": "physics-semiconductors-diodes-q7"
+    },
+    {
+      "text": "A diode conducts when it is:",
+      "options": {
+        "A": "reverse biased",
+        "B": "forward biased",
+        "C": "unconnected",
+        "D": "cooled"
+      },
+      "answer": "B",
+      "explanation": "Forward.",
+      "id": "physics-semiconductors-diodes-q8"
+    },
+    {
+      "text": "Converting AC to DC is called:",
+      "options": {
+        "A": "amplification",
+        "B": "modulation",
+        "C": "rectification",
+        "D": "induction"
+      },
+      "answer": "C",
+      "explanation": "Rectification.",
+      "id": "physics-semiconductors-diodes-q9"
+    },
+    {
+      "text": "The resistance of a semiconductor as temperature rises:",
+      "options": {
+        "A": "increases",
+        "B": "stays constant",
+        "C": "becomes infinite",
+        "D": "decreases"
+      },
+      "answer": "D",
+      "explanation": "More carriers.",
+      "id": "physics-semiconductors-diodes-q10"
+    },
+    {
+      "text": "A solar cell converts:",
+      "options": {
+        "A": "light to electrical energy",
+        "B": "heat to light",
+        "C": "electrical to light",
+        "D": "sound to electrical"
+      },
+      "answer": "A",
+      "explanation": "Photovoltaic.",
+      "id": "physics-semiconductors-diodes-q11"
+    },
+    {
+      "id": "physics-semiconductors-diodes-q12",
+      "text": "When a semiconductor is heated, its resistance:",
+      "options": {
+        "A": "Decreases",
+        "B": "Increases",
+        "C": "Remains unchanged",
+        "D": "Changes unpredictably"
+      },
+      "answer": "A",
+      "explanation": "Heating frees more charge carriers.",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-semiconductors-diodes-q13",
+      "text": "Which statement is correct?",
+      "options": {
+        "A": "N-type germanium is negatively charged and p-type is positively charged.",
+        "B": "Both n-type and p-type germanium are neutral.",
+        "C": "N-type germanium is positively charged and p-type is negatively charged.",
+        "D": "Both n-type and p-type germanium are negatively charged."
+      },
+      "answer": "B",
+      "explanation": "Doping adds neutral atoms, so the material stays neutral.",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-semiconductors-diodes-q14",
+      "text": "Germanium has the electron configuration 2, 8, 18, 4. A small amount of antimony is added to make an extrinsic semiconductor. Then:",
+      "options": {
+        "A": "It becomes n-type germanium with equal numbers of electrons and holes.",
+        "B": "It becomes p-type germanium.",
+        "C": "It becomes n-type germanium with more electrons than holes at room temperature.",
+        "D": "It becomes n-type germanium with fewer electrons than holes."
+      },
+      "answer": "C",
+      "explanation": "Antimony (group 15) donates electrons.",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-semiconductors-diodes-q15",
+      "text": "Choose the correct statement.",
+      "options": {
+        "A": "Heating a semiconductor increases its resistance.",
+        "B": "Heating a semiconductor decreases its resistance.",
+        "C": "A semiconductor cooled to 0 K becomes a superconductor.",
+        "D": "The resistance of a semiconductor does not depend on temperature."
+      },
+      "answer": "B",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-semiconductors-diodes-q16",
+      "text": "Reverse biasing a p–n junction diode:",
+      "options": {
+        "A": "Decreases the potential barrier",
+        "B": "Increases the potential barrier",
+        "C": "Increases the number of minority carriers",
+        "D": "Increases the number of majority carriers"
+      },
+      "answer": "B",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-semiconductors-diodes-q17",
+      "text": "The main ways charge carriers move in forward- and reverse-biased silicon p–n junctions are:",
+      "options": {
+        "A": "Drift in forward bias, diffusion in reverse bias",
+        "B": "Diffusion in forward bias, drift in reverse bias",
+        "C": "Diffusion in both",
+        "D": "Drift in both"
+      },
+      "answer": "B",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    }
+  ]
+}

@@ -1,0 +1,657 @@
+{
+  "id": "chemistry-liquids-solids",
+  "summary": "Properties of liquids (vapour pressure, boiling point, surface tension, viscosity), crystalline and amorphous solids, and phase diagrams.",
+  "keyPoints": [
+    "Vapour pressure is the pressure of vapour above a liquid in equilibrium with it; it rises with temperature.",
+    "A liquid boils when its vapour pressure equals the external pressure; lower pressure means a lower boiling point.",
+    "Stronger intermolecular forces give lower vapour pressure, higher boiling point, higher surface tension and viscosity.",
+    "Crystalline solids have a regular arrangement and sharp melting points; amorphous solids do not.",
+    "A phase diagram shows which state is stable at each temperature and pressure, including the triple point and critical point."
+  ],
+  "notes": [
+    {
+      "heading": "Properties of liquids",
+      "body": "• Surface tension: molecules at the surface are pulled inward; lets insects walk on water and makes drops round.\n• Viscosity: resistance to flow; glycerol and honey are viscous.\n• Capillary action: water rises in narrow tubes because adhesion to glass is stronger than cohesion.\n• Evaporation causes cooling."
+    },
+    {
+      "heading": "Boiling point and pressure",
+      "body": "Water boils at 100 °C at 1 atm, at about 92 °C in Addis Ababa, and above 100 °C in a pressure cooker, which cooks food faster."
+    },
+    {
+      "heading": "Solids and phase diagrams",
+      "body": "Unit cell: the smallest repeating unit of a crystal lattice (simple cubic, body-centred cubic, face-centred cubic).\nPhase diagram: lines separate solid, liquid and gas regions. Triple point: all three states coexist. Critical point: above it, liquid and gas cannot be distinguished. Water's solid–liquid line slopes backwards because ice is less dense than water."
+    },
+    {
+      "heading": "Properties of liquids explained by intermolecular forces",
+      "body": "Stronger intermolecular forces (IMF) cause:\n- **Higher boiling point** and **lower vapour pressure** (fewer molecules escape).\n- **Higher viscosity** (resistance to flow) — glycerol and honey are viscous; viscosity **decreases** as temperature rises.\n- **Higher surface tension** — water's H-bonds let insects walk on it and make droplets spherical.\n- **Higher heat of vaporisation**.\n\n**Capillary action**: liquid rises in a narrow tube when **adhesion** (to glass) > **cohesion** (between liquid molecules) → water forms a **concave** meniscus; mercury (cohesion > adhesion) forms a **convex** meniscus and is depressed.\n\n**Boiling point**: the temperature at which the liquid's **vapour pressure equals the external pressure**.\n- At high altitude (Addis Ababa ~2 400 m, pressure ~0.75 atm), water boils at about **92°C** → food takes longer to cook.\n- **Pressure cookers** raise the pressure, so water boils above 100°C and food cooks faster.\n- **Normal boiling point**: at 1 atm."
+    },
+    {
+      "heading": "Crystalline vs amorphous solids and phase diagrams",
+      "body": "**Crystalline solids**: regular, repeating 3D arrangement (**crystal lattice**; smallest repeating unit = **unit cell**); sharp melting point; e.g. NaCl, ice, diamond, metals, sugar.\n- Cubic unit cells: **simple cubic** (1 atom per cell), **body-centred cubic** (2 — Fe, Na), **face-centred cubic** (4 — Cu, Al, NaCl lattice).\n\n**Amorphous solids**: no long-range order; soften over a range of temperatures; e.g. **glass**, plastics, rubber, wax.\n\n**Phase diagram** (pressure vs temperature) shows which state is stable:\n- **Triple point**: solid, liquid and gas coexist (water: 0.01°C, 0.006 atm).\n- **Critical point**: above it, liquid and gas cannot be distinguished (supercritical fluid).\n- Lines: melting/freezing, boiling/condensation, sublimation curves.\n- **Water is unusual**: its solid–liquid line slopes **to the left** (negative slope) — increasing pressure **lowers** the melting point because ice is **less dense** than water. Most substances (e.g. CO₂) have a positive slope.\n- CO₂ sublimes at 1 atm (−78°C) because its triple point is above 1 atm (5.1 atm)."
+    },
+    {
+      "heading": "Hydrogen bonding and its consequences",
+      "body": "**Hydrogen bonding** is the strongest type of intermolecular force. It forms when hydrogen is bonded to a very electronegative atom — **N, O or F** — and is attracted to a lone pair on another N, O or F atom.\n\n**Evidence — boiling points of hydrides**:\n- Group 16: H₂O (**100°C**) vs H₂S (−60°C), H₂Se (−41°C), H₂Te (−2°C). Without hydrogen bonding, water would be expected to boil around −80°C.\n- Group 17: HF (20°C) vs HCl (−85°C).\n- Group 15: NH₃ (−33°C) vs PH₃ (−88°C).\n- Group 14 hydrides (CH₄, SiH₄...) show **no** anomaly — carbon is not electronegative enough.\n\n**Consequences for water**:\n- **High boiling point, specific heat capacity and heat of vaporisation** — water moderates climate, cools bodies (sweat) and engines.\n- **Ice is less dense than liquid water**: hydrogen bonds hold molecules in an open hexagonal lattice, so ice floats and lakes freeze from the top, protecting aquatic life.\n- **High surface tension** — insects can walk on water; water forms droplets.\n- **Excellent solvent** for ionic and polar substances ('universal solvent').\n- **Capillary action** — water rises in narrow tubes, soil and plant xylem.\n\n**Hydrogen bonding in biology**: holds the two strands of **DNA** together (between base pairs A–T and C–G), shapes proteins, and makes cellulose fibres strong.\n\n**Other examples**: ethanol (78°C) boils much higher than dimethyl ether (−24°C), an isomer with no O–H bond; sugars are very soluble in water; carboxylic acids form **dimers**.\n\n**Comparing intermolecular forces** (weakest → strongest): **London dispersion forces** (all molecules; increase with molecular size — why boiling points rise from F₂ to I₂ and along the alkanes) < **dipole–dipole** (polar molecules like HCl) < **hydrogen bonds**. All are much weaker than covalent, ionic or metallic bonds."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-liquids-solids-fc1",
+      "front": "Vapour pressure",
+      "back": "Pressure of the vapour in equilibrium with its liquid."
+    },
+    {
+      "id": "chemistry-liquids-solids-fc2",
+      "front": "Boiling point",
+      "back": "Temperature at which vapour pressure equals external pressure."
+    },
+    {
+      "id": "chemistry-liquids-solids-fc3",
+      "front": "Why do pressure cookers cook faster?",
+      "back": "Higher pressure raises the boiling point of water."
+    },
+    {
+      "id": "chemistry-liquids-solids-fc4",
+      "front": "Surface tension",
+      "back": "The inward pull on surface molecules that makes the surface act like a stretched skin."
+    },
+    {
+      "id": "chemistry-liquids-solids-fc5",
+      "front": "Crystalline vs amorphous solid",
+      "back": "Crystalline: regular lattice, sharp mp. Amorphous: no long-range order, softens over a range."
+    },
+    {
+      "id": "chemistry-liquids-solids-fc6",
+      "front": "Triple point",
+      "back": "Temperature and pressure where solid, liquid and gas coexist."
+    },
+    {
+      "id": "chemistry-liquids-solids-fc7",
+      "front": "Unit cell",
+      "back": "Smallest repeating unit of a crystal lattice."
+    },
+    {
+      "id": "chemistry-liquids-solids-fc8",
+      "front": "Boiling point definition",
+      "back": "Temperature where vapour pressure equals external pressure."
+    },
+    {
+      "id": "chemistry-liquids-solids-fc9",
+      "front": "Why water boils below 100°C in Addis Ababa",
+      "back": "Lower atmospheric pressure at high altitude."
+    },
+    {
+      "id": "chemistry-liquids-solids-fc10",
+      "front": "Amorphous solid example",
+      "back": "Glass."
+    },
+    {
+      "id": "chemistry-liquids-solids-fc11",
+      "front": "Atoms per face-centred cubic unit cell",
+      "back": "4."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A liquid with strong intermolecular forces has:",
+      "options": {
+        "A": "high vapour pressure",
+        "B": "low boiling point",
+        "C": "low vapour pressure",
+        "D": "low viscosity"
+      },
+      "answer": "C",
+      "explanation": "Molecules escape less easily.",
+      "id": "chemistry-liquids-solids-q1"
+    },
+    {
+      "text": "Water boils below 100 °C at high altitude because:",
+      "options": {
+        "A": "external pressure is lower",
+        "B": "air is colder",
+        "C": "water is purer",
+        "D": "gravity is weaker"
+      },
+      "answer": "A",
+      "explanation": "Vapour pressure reaches the lower air pressure sooner.",
+      "id": "chemistry-liquids-solids-q2"
+    },
+    {
+      "text": "Glass softens gradually over a temperature range because it is:",
+      "options": {
+        "A": "crystalline",
+        "B": "metallic",
+        "C": "ionic",
+        "D": "amorphous"
+      },
+      "answer": "D",
+      "explanation": "Amorphous solids lack a regular lattice.",
+      "id": "chemistry-liquids-solids-q3"
+    },
+    {
+      "text": "On a phase diagram, the point where all three phases coexist is the:",
+      "options": {
+        "A": "critical point",
+        "B": "triple point",
+        "C": "boiling point",
+        "D": "melting point"
+      },
+      "answer": "B",
+      "explanation": "Solid, liquid and gas are in equilibrium there.",
+      "id": "chemistry-liquids-solids-q4"
+    },
+    {
+      "text": "Water rising up a narrow glass tube is called:",
+      "options": {
+        "A": "surface tension",
+        "B": "viscosity",
+        "C": "capillary action",
+        "D": "sublimation"
+      },
+      "answer": "C",
+      "explanation": "Adhesion to glass pulls the water up.",
+      "id": "chemistry-liquids-solids-q5"
+    },
+    {
+      "text": "Which liquid has the highest vapour pressure at room temperature?",
+      "options": {
+        "A": "Diethyl ether",
+        "B": "Water",
+        "C": "Glycerol",
+        "D": "Mercury"
+      },
+      "answer": "A",
+      "explanation": "Weak IMF.",
+      "id": "chemistry-liquids-solids-q6"
+    },
+    {
+      "text": "A pressure cooker cooks food faster because:",
+      "options": {
+        "A": "it lowers the boiling point",
+        "B": "it removes air",
+        "C": "it adds heat by pressure only",
+        "D": "it raises the boiling point"
+      },
+      "answer": "D",
+      "explanation": "Higher P.",
+      "id": "chemistry-liquids-solids-q7"
+    },
+    {
+      "text": "Water rises in a narrow glass tube because:",
+      "options": {
+        "A": "cohesion > adhesion",
+        "B": "adhesion > cohesion",
+        "C": "gravity is weak",
+        "D": "glass is hydrophobic"
+      },
+      "answer": "B",
+      "explanation": "Capillary action.",
+      "id": "chemistry-liquids-solids-q8"
+    },
+    {
+      "text": "Which is an amorphous solid?",
+      "options": {
+        "A": "Glass",
+        "B": "Sodium chloride",
+        "C": "Diamond",
+        "D": "Ice"
+      },
+      "answer": "A",
+      "explanation": "No order.",
+      "id": "chemistry-liquids-solids-q9"
+    },
+    {
+      "text": "Viscosity of honey when heated:",
+      "options": {
+        "A": "increases",
+        "B": "stays the same",
+        "C": "becomes zero",
+        "D": "decreases"
+      },
+      "answer": "D",
+      "explanation": "Weaker attraction.",
+      "id": "chemistry-liquids-solids-q10"
+    },
+    {
+      "text": "Increasing pressure on ice slightly:",
+      "options": {
+        "A": "raises its melting point",
+        "B": "has no effect",
+        "C": "lowers its melting point",
+        "D": "causes sublimation"
+      },
+      "answer": "C",
+      "explanation": "Negative slope.",
+      "id": "chemistry-liquids-solids-q11"
+    },
+    {
+      "id": "chemistry-liquids-solids-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q79.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-liquids-solids-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q81.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-liquids-solids-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q83.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-liquids-solids-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q92.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-liquids-solids-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q94.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-liquids-solids-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q96.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-liquids-solids-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q99.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-liquids-solids-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q46.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-liquids-solids-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q47.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-liquids-solids-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q48.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-liquids-solids-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q49.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-liquids-solids-q23",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q50.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-liquids-solids-q24",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q56.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-liquids-solids-q25",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q57.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-liquids-solids-q26",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q58.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-liquids-solids-q27",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q60.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-liquids-solids-q28",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q65.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-liquids-solids-q29",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q66.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-liquids-solids-q30",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q67.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-liquids-solids-q31",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q68.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-liquids-solids-q32",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q71.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-liquids-solids-q33",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q72.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-liquids-solids-q34",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q76.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-liquids-solids-q35",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q77.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-liquids-solids-q36",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q78.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-liquids-solids-q37",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q79.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-liquids-solids-q38",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q80.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-liquids-solids-q39",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q81.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-liquids-solids-q40",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q87.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-liquids-solids-q41",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q91.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-liquids-solids-q42",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q93.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-liquids-solids-q43",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q98.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-liquids-solids-q44",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q7.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    }
+  ]
+}

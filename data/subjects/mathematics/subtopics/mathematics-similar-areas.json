@@ -1,0 +1,241 @@
+{
+  "id": "mathematics-similar-areas",
+  "summary": "Ratios of perimeters, areas and volumes of similar figures, and constructing similar figures by enlargement.",
+  "keyPoints": [
+    "If the ratio of corresponding lengths is k, the ratio of perimeters is k.",
+    "The ratio of areas of similar figures is k².",
+    "The ratio of volumes of similar solids is k³.",
+    "An enlargement with centre O and scale factor k maps P to P′ with OP′ = k·OP.",
+    "If 0 < k < 1 the figure is reduced; if k > 1 it is enlarged."
+  ],
+  "notes": [
+    {
+      "heading": "Examples",
+      "body": "Two similar triangles have sides 3 cm and 5 cm. Area ratio = 9 : 25. If the smaller area is 18 cm², the larger is 50 cm².\nScale drawings: 1 : 50 000 map, 4 cm represents 2 km; areas scale by 50 000²."
+    },
+    {
+      "heading": "Construction",
+      "body": "To enlarge a polygon by scale factor 2 from centre O, draw rays from O through each vertex and mark points twice as far."
+    },
+    {
+      "heading": "Ratios of perimeters, areas and volumes",
+      "body": "If two similar figures have **linear scale factor k** (ratio of sides a : b):\n- Ratio of **perimeters** (and all lengths) = **k** (a : b)\n- Ratio of **areas** = **k²** (a² : b²)\n- Ratio of **volumes** (similar solids) = **k³** (a³ : b³)\n\nExample: two similar triangles with sides 4 cm and 6 cm → area ratio = 16 : 36 = **4 : 9**. If the smaller has area 20 cm², the larger has 20 × 9/4 = **45 cm²**.\n\nReverse: if areas are in ratio 25 : 49, sides are in ratio **5 : 7**."
+    },
+    {
+      "heading": "Maps, models and applications",
+      "body": "- A map scale of **1 : 50 000** means area scale **1 : 2.5 × 10⁹** (square the linear scale).\n- A model car at scale 1 : 20 has volume 1/8000 of the real car.\n- Similar containers: a jug 2 times as tall holds **8 times** as much.\n\nExample: two similar cylinders have volumes 54 cm³ and 128 cm³. Volume ratio 27 : 64 → linear ratio 3 : 4 → area ratio **9 : 16**."
+    },
+    {
+      "heading": "Area and volume scale factors",
+      "body": "If two similar figures have **length** scale factor k:\n- Ratio of perimeters (and all lengths: heights, radii, diagonals) = **k**.\n- Ratio of areas (including surface areas) = **k²**.\n- Ratio of volumes (and masses of the same material) = **k³**.\n\n**Examples**:\n1. Two similar triangles have sides 4 cm and 6 cm. k = 1.5 → area ratio 2.25. If the small one has area 20 cm², the large has **45 cm²**.\n2. Two similar cylinders have volumes 54 cm³ and 128 cm³. k³ = 128/54 = 64/27 → k = 4/3 → area ratio 16/9. If the small one's surface area is 90 cm², the large one's is **160 cm²**.\n3. Areas of two similar polygons are 25 and 49 → lengths in ratio 5 : 7.\n4. A model car is built at scale 1 : 20. Its paint covers 0.05 m², so the real car needs 0.05 × 400 = **20 m²**. If the model's tank holds 0.01 L, the real tank holds 0.01 × 8 000 = **80 L**.\n\n**Going between ratios**: area ratio → take the **square root** for the length ratio; volume ratio → take the **cube root**.\n- Volume ratio 8 : 27 → length 2 : 3 → area 4 : 9.\n\n**Triangles cut by a parallel line**: in △ABC with DE ∥ BC and AD : DB = 2 : 3, the length ratio of △ADE to △ABC is 2 : 5, so the area ratio is 4 : 25, and the trapezium DBCE has area 21/25 of △ABC.\n\n**Trap**: doubling every length of a box multiplies its volume by 8, not by 2."
+    },
+    {
+      "heading": "Scale drawings, maps and constructions",
+      "body": "**Map scales**: a scale of 1 : 50 000 means 1 cm on the map is 50 000 cm = **0.5 km** on the ground.\n- Two towns 7.4 cm apart on the map → 3.7 km apart.\n- A field of 6 cm² on the map: area scale = 50 000² → 6 × 2.5 × 10⁹ cm² = 1.5 × 10¹⁰ cm² = **1.5 km²** (1 km² = 10¹⁰ cm²).\n\n**Representative fraction** and conversion: 1 : 250 000 → 1 cm : 2.5 km. A 40 km road appears as 16 cm.\n\n**Scale drawings of buildings**: a plan at 1 : 100 shows a 4.5 m room as 4.5 cm.\n\n**Constructing a similar figure (enlargement)** with centre O and scale factor k:\n1. Draw rays from O through each vertex.\n2. Measure OA and mark A′ on the ray with OA′ = k × OA (on the opposite side of O if k is negative).\n3. Repeat for every vertex and join the new points.\nThe image is similar to the original; corresponding sides are parallel.\n\n**Finding the centre of enlargement**: join corresponding points (A to A′, B to B′); the lines meet at the centre.\n\n**Dividing a segment in a given ratio** (construction): to divide AB in the ratio 2 : 3, draw a ray from A, mark 5 equal steps, join the last mark to B, and draw a parallel through the 2nd mark — by Thales' theorem it cuts AB in the ratio 2 : 3.\n\n**Similar solids in real life**: why large animals have thick legs — weight grows with k³ but bone cross-section only with k². The same principle limits how tall buildings and trees can be."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Areas",
+      "formula": "A₁/A₂ = k²",
+      "where": ""
+    },
+    {
+      "name": "Volumes",
+      "formula": "V₁/V₂ = k³",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "Two similar bottles have heights 10 cm and 15 cm. The smaller holds 400 mL. How much does the larger hold?",
+      "solution": "k = 15/10 = 1.5; volume ratio k³ = 3.375. Larger = 400 × 3.375 = 1350 mL."
+    },
+    {
+      "question": "On a map 1 : 20 000, a field has an area of 6 cm². Find its real area in hectares.",
+      "solution": "Area scale = 1 : 4 × 10⁸. Real area = 6 × 4 × 10⁸ cm² = 2.4 × 10⁹ cm² = 2.4 × 10⁵ m² = 24 ha."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-similar-areas-fc1",
+      "front": "Perimeter ratio of similar figures",
+      "back": "k (the length ratio)."
+    },
+    {
+      "id": "mathematics-similar-areas-fc2",
+      "front": "Area ratio",
+      "back": "k²."
+    },
+    {
+      "id": "mathematics-similar-areas-fc3",
+      "front": "Volume ratio",
+      "back": "k³."
+    },
+    {
+      "id": "mathematics-similar-areas-fc4",
+      "front": "Enlargement scale factor k > 1",
+      "back": "The image is bigger."
+    },
+    {
+      "id": "mathematics-similar-areas-fc5",
+      "front": "Area ratio if lengths are 2 : 3",
+      "back": "4 : 9."
+    },
+    {
+      "id": "mathematics-similar-areas-fc6",
+      "front": "Area ratio of similar figures",
+      "back": "Square of the linear ratio."
+    },
+    {
+      "id": "mathematics-similar-areas-fc7",
+      "front": "Volume ratio of similar solids",
+      "back": "Cube of the linear ratio."
+    },
+    {
+      "id": "mathematics-similar-areas-fc8",
+      "front": "Areas 9 : 25 → sides",
+      "back": "3 : 5."
+    },
+    {
+      "id": "mathematics-similar-areas-fc9",
+      "front": "Volumes 8 : 27 → areas",
+      "back": "4 : 9."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Two similar triangles have sides in ratio 2 : 5. Ratio of areas?",
+      "options": {
+        "A": "2 : 5",
+        "B": "4 : 25",
+        "C": "8 : 125",
+        "D": "4 : 10"
+      },
+      "answer": "B",
+      "explanation": "k².",
+      "id": "mathematics-similar-areas-q1"
+    },
+    {
+      "text": "Similar figures have areas 16 and 36. Ratio of their perimeters:",
+      "options": {
+        "A": "2 : 3",
+        "B": "4 : 9",
+        "C": "16 : 36",
+        "D": "8 : 18"
+      },
+      "answer": "A",
+      "explanation": "√(16/36).",
+      "id": "mathematics-similar-areas-q2"
+    },
+    {
+      "text": "Two similar cubes have edges 2 cm and 6 cm. The ratio of their volumes is:",
+      "options": {
+        "A": "1 : 3",
+        "B": "1 : 9",
+        "C": "1 : 6",
+        "D": "1 : 27"
+      },
+      "answer": "D",
+      "explanation": "k³ = 27.",
+      "id": "mathematics-similar-areas-q3"
+    },
+    {
+      "text": "A triangle of area 10 cm² is enlarged by scale factor 3. The new area is:",
+      "options": {
+        "A": "30",
+        "B": "270",
+        "C": "90",
+        "D": "13"
+      },
+      "answer": "C",
+      "explanation": "10 × 9.",
+      "id": "mathematics-similar-areas-q4"
+    },
+    {
+      "text": "On a 1 : 1000 plan a field has area 6 cm². The real area is:",
+      "options": {
+        "A": "6000 cm²",
+        "B": "600 m²",
+        "C": "6 m²",
+        "D": "60 m²"
+      },
+      "answer": "B",
+      "explanation": "6 × 10⁶ cm² = 600 m².",
+      "id": "mathematics-similar-areas-q5"
+    },
+    {
+      "text": "Similar triangles have sides in ratio 2 : 3. Their areas are in ratio:",
+      "options": {
+        "A": "2 : 3",
+        "B": "4 : 9",
+        "C": "8 : 27",
+        "D": "4 : 6"
+      },
+      "answer": "B",
+      "explanation": "Square.",
+      "id": "mathematics-similar-areas-q6"
+    },
+    {
+      "text": "Similar solids have heights 1 : 3. Volume ratio:",
+      "options": {
+        "A": "1 : 3",
+        "B": "1 : 9",
+        "C": "3 : 1",
+        "D": "1 : 27"
+      },
+      "answer": "D",
+      "explanation": "Cube.",
+      "id": "mathematics-similar-areas-q7"
+    },
+    {
+      "text": "Areas of similar figures are 16 cm² and 64 cm². The ratio of their sides is:",
+      "options": {
+        "A": "1 : 2",
+        "B": "1 : 4",
+        "C": "1 : 16",
+        "D": "4 : 1"
+      },
+      "answer": "A",
+      "explanation": "√(16/64).",
+      "id": "mathematics-similar-areas-q8"
+    },
+    {
+      "text": "A model is built at scale 1 : 10. If the real surface area is 500 m², the model's is:",
+      "options": {
+        "A": "50 m²",
+        "B": "0.5 m²",
+        "C": "0.05 m²",
+        "D": "5 m²"
+      },
+      "answer": "D",
+      "explanation": "÷100.",
+      "id": "mathematics-similar-areas-q9"
+    },
+    {
+      "text": "Similar cones have volumes 27 : 125. Their radii are in ratio:",
+      "options": {
+        "A": "9 : 25",
+        "B": "27 : 125",
+        "C": "3 : 5",
+        "D": "1 : 5"
+      },
+      "answer": "C",
+      "explanation": "Cube root.",
+      "id": "mathematics-similar-areas-q10"
+    },
+    {
+      "id": "mathematics-similar-areas-q11",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q3.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    }
+  ]
+}

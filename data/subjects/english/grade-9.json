@@ -1,0 +1,243 @@
+{
+  "subject": "english",
+  "grade": 9,
+  "book": "English for Ethiopia Student Textbook, Grade 9 (new curriculum)",
+  "units": [
+    {
+      "number": 1,
+      "title": "Living in Urban Areas",
+      "sections": [
+        {
+          "number": "1.3.1",
+          "title": "Vocabulary from the Reading Passage"
+        },
+        {
+          "number": "1.3.2",
+          "title": "Phrasal Verbs"
+        },
+        {
+          "number": "1.4.1",
+          "title": "Tag Questions"
+        },
+        {
+          "number": "1.4.2",
+          "title": "Habitual Actions: the Simple Present"
+        },
+        {
+          "number": "1.4.3",
+          "title": "The Present Continuous Tense"
+        },
+        {
+          "number": "1.4.4",
+          "title": "Question Types"
+        },
+        {
+          "number": "1.5.2",
+          "title": "Pronunciation: Rising and Falling Intonation"
+        },
+        {
+          "number": "1.6.1",
+          "title": "Constructing Sentences"
+        },
+        {
+          "number": "1.6.2",
+          "title": "Developing a Paragraph"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Study Skills",
+      "sections": [
+        {
+          "number": "2.3.1",
+          "title": "Vocabulary from the Reading Passage"
+        },
+        {
+          "number": "2.3.2",
+          "title": "Collocations"
+        },
+        {
+          "number": "2.4.1",
+          "title": "Connectors: Addition Markers"
+        },
+        {
+          "number": "2.4.2",
+          "title": "Words of Sequence"
+        },
+        {
+          "number": "2.4.3",
+          "title": "Adverbs of Frequency"
+        },
+        {
+          "number": "2.4.4",
+          "title": "Simple Past and Past Continuous Tenses"
+        },
+        {
+          "number": "2.6.1",
+          "title": "Sentence-level Writing"
+        },
+        {
+          "number": "2.6.2",
+          "title": "Paragraph Writing"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Traffic Accident",
+      "sections": [
+        {
+          "number": "3.3.1",
+          "title": "Vocabulary from the Reading Passage"
+        },
+        {
+          "number": "3.3.2",
+          "title": "Antonyms and Synonyms"
+        },
+        {
+          "number": "3.4.1",
+          "title": "Expressing Obligation (shall, should, must, will)"
+        },
+        {
+          "number": "3.4.2",
+          "title": "Do / Does / Do Not / Does Not"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "National Parks",
+      "sections": [
+        {
+          "number": "4.3.1",
+          "title": "Vocabulary from the Reading Passage"
+        },
+        {
+          "number": "4.3.2",
+          "title": "Phrasal Verbs"
+        },
+        {
+          "number": "4.3.3",
+          "title": "Prefixes"
+        },
+        {
+          "number": "4.4.1",
+          "title": "The Zero Conditional"
+        },
+        {
+          "number": "4.4.2",
+          "title": "First Conditional Sentences"
+        },
+        {
+          "number": "4.6.2",
+          "title": "Writing a Short Report"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Horticulture",
+      "sections": [
+        {
+          "number": "5.3.1",
+          "title": "Vocabulary from the Reading Passage"
+        },
+        {
+          "number": "5.4.1",
+          "title": "Second Conditional Sentences"
+        },
+        {
+          "number": "5.4.2",
+          "title": "Third Conditional Sentences"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Poverty in Ethiopia",
+      "sections": [
+        {
+          "number": "6.3.1",
+          "title": "Vocabulary from the Reading Passage"
+        },
+        {
+          "number": "6.3.2",
+          "title": "Suffixes -ate, -ise/-ize, -ment and -tion"
+        },
+        {
+          "number": "6.6.1",
+          "title": "Paragraph Writing"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Community Services",
+      "sections": [
+        {
+          "number": "7.4.1",
+          "title": "Defining Relative Clauses"
+        },
+        {
+          "number": "7.4.2",
+          "title": "Non-defining Relative Clauses"
+        },
+        {
+          "number": "7.6.2",
+          "title": "Writing Essays"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Communicable Diseases",
+      "sections": [
+        {
+          "number": "8.3.2",
+          "title": "Phrasal Verbs"
+        },
+        {
+          "number": "8.4.1",
+          "title": "The Present Perfect Tense"
+        },
+        {
+          "number": "8.4.2",
+          "title": "The Present Perfect Continuous Tense"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Fairness and Equity",
+      "sections": [
+        {
+          "number": "9.4.1",
+          "title": "Forms of the Simple Past Tense"
+        },
+        {
+          "number": "9.4.2",
+          "title": "The Present Perfect Tense (Review)"
+        },
+        {
+          "number": "9.6.2",
+          "title": "Descriptive Essay"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "The Internet",
+      "sections": [
+        {
+          "number": "10.3.1",
+          "title": "Words from the Reading Passage"
+        },
+        {
+          "number": "10.3.2",
+          "title": "Phrasal Verbs"
+        }
+      ]
+    }
+  ]
+}

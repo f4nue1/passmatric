@@ -1,0 +1,708 @@
+{
+  "id": "physics-projectile-motion",
+  "summary": "Objects launched into the air move sideways at constant speed while accelerating downwards under gravity.",
+  "keyPoints": [
+    "A projectile moves under gravity alone after it is launched; its path is a parabola.",
+    "Horizontal motion: constant velocity (no horizontal force). Vertical motion: acceleration g downwards.",
+    "The two motions are independent and share the same time of flight.",
+    "For a launch at speed u and angle θ on level ground: time of flight T = 2u sin θ ÷ g, max height H = u² sin²θ ÷ 2g, range R = u² sin 2θ ÷ g.",
+    "Maximum range on level ground is at 45°; angles θ and 90° − θ give the same range."
+  ],
+  "notes": [
+    {
+      "heading": "Splitting the motion",
+      "body": "Break the launch velocity into components: u_x = u cos θ and u_y = u sin θ.\n• Horizontal: x = u_x t (constant speed).\n• Vertical: y = u_y t − ½gt², v_y = u_y − gt.\n\nAt the top of the path v_y = 0, but the horizontal velocity is still u_x."
+    },
+    {
+      "heading": "Horizontal launch",
+      "body": "Thrown horizontally from height h: u_y = 0, so the time to land is t = √(2h ÷ g), and the horizontal distance is u t.\n\nA ball rolled off a table and a ball dropped from the same height land at the same time: their vertical motions are identical."
+    },
+    {
+      "heading": "Angled launch",
+      "body": "T = 2u sin θ ÷ g; H = u² sin²θ ÷ 2g; R = u² sin 2θ ÷ g.\nR is largest when sin 2θ = 1, i.e. θ = 45°. Complementary angles (30° and 60°) give the same range but different heights and times."
+    },
+    {
+      "heading": "Formulas for an angled launch",
+      "body": "Launch speed u at angle θ above the horizontal (level ground, no air resistance):\n- Components: **uₓ = u cos θ** (constant), **uᵧ = u sin θ**.\n- **Time of flight**: T = 2u sin θ / g.\n- **Maximum height**: H = u² sin²θ / 2g.\n- **Range**: R = u² sin 2θ / g.\n- **Maximum range** occurs at **θ = 45°**: R_max = u²/g.\n- **Complementary angles** (e.g. 30° and 60°) give the **same range** (but different heights and times).\n\nAt the top, the velocity is purely horizontal (= u cos θ); the vertical velocity is zero.\n\nExample: u = 20 m/s at 30° (g = 10):\n- uₓ = 17.3 m/s, uᵧ = 10 m/s.\n- T = 2(10)/10 = **2 s**; H = 100/20 = **5 m**; R = 17.3 × 2 = **34.6 m** (= 400 × sin 60°/10).\n\n**Velocity at any time**: vₓ = u cos θ; vᵧ = u sin θ − gt; speed = √(vₓ² + vᵧ²); direction tan α = vᵧ/vₓ.\n\nThe **path is a parabola**: y = x tan θ − gx²/(2u² cos²θ)."
+    },
+    {
+      "heading": "Solving horizontal launches step by step",
+      "body": "A **projectile** moves under gravity only (air resistance ignored). Treat the **horizontal** and **vertical** motions **separately** — they are independent and share only the **time**.\n- **Horizontal**: no force → constant velocity: x = uₓt.\n- **Vertical**: constant acceleration g downwards: y = uᵧt − ½gt², vᵧ = uᵧ − gt.\n\n**Horizontal launch** (uᵧ = 0):\n**Example**: a ball rolls off a 20 m high cliff at 15 m/s.\n1. Time to fall (vertical): 20 = ½ × 10 × t² → **t = 2 s** (the same as if simply dropped).\n2. Horizontal distance (range): x = 15 × 2 = **30 m**.\n3. Vertical velocity on landing: vᵧ = 10 × 2 = 20 m/s.\n4. Speed on landing: √(15² + 20²) = **25 m/s**, at tan⁻¹(20/15) ≈ **53° below the horizontal**.\n\n**Monkey-and-hunter idea**: a bullet fired horizontally and one dropped from the same height at the same moment hit the ground **at the same time** — horizontal motion does not affect vertical motion.\n\n**Example — aid drop**: a plane flying horizontally at 60 m/s and 180 m high releases a food package. Fall time = √(2 × 180/10) = 6 s → it lands **360 m ahead** of the release point (the pilot must release it early). Seen from the plane, the package stays directly below it as it falls (ignoring air resistance)."
+    },
+    {
+      "heading": "Angled launches: range, height and time worked out",
+      "body": "For launch speed **u** at angle **θ** above the horizontal (landing at the same level):\n- Components: uₓ = u cos θ, uᵧ = u sin θ.\n- **Time of flight**: T = 2u sin θ / g.\n- **Maximum height**: H = (u sin θ)² / (2g).\n- **Range**: R = u² sin 2θ / g.\n- At the top, vᵧ = 0 but vₓ = u cos θ (the speed is not zero).\n\n**Example**: a football is kicked at 20 m/s at 30° (g = 10).\n- uₓ = 20 cos 30° ≈ 17.3 m/s; uᵧ = 20 sin 30° = 10 m/s.\n- T = 2 × 10/10 = **2 s**.\n- H = 10²/20 = **5 m**.\n- R = 17.3 × 2 ≈ **34.6 m** (formula: 400 × sin 60°/10 ≈ 34.6 m ✓).\n\n**Maximum range** occurs at **θ = 45°** (sin 90° = 1): R_max = u²/g = 40 m for u = 20 m/s.\n**Complementary angles** (e.g. 30° and 60°, or 20° and 70°) give the **same range** — the higher angle gives a longer time and greater height.\n\n**Example — launched from a height**: a javelin thrown at 25 m/s at 37° from 2 m above the ground (sin 37° ≈ 0.6, cos 37° ≈ 0.8): uₓ = 20, uᵧ = 15. Vertical: −2 = 15t − 5t² → 5t² − 15t − 2 = 0 → t ≈ 3.13 s → range ≈ 20 × 3.13 ≈ **62.6 m**.\n\n**Effect of air resistance**: the real range and height are smaller, the path is not a perfect parabola, and the best angle is less than 45°.\n\n**The path is a parabola**: y = x tan θ − gx²/(2u² cos²θ)."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Time of flight",
+      "formula": "T = 2u sin θ ÷ g",
+      "where": "level ground"
+    },
+    {
+      "name": "Maximum height",
+      "formula": "H = u² sin²θ ÷ 2g",
+      "where": ""
+    },
+    {
+      "name": "Range",
+      "formula": "R = u² sin 2θ ÷ g",
+      "where": ""
+    },
+    {
+      "name": "Horizontal launch: time",
+      "formula": "t = √(2h ÷ g)",
+      "where": "h = launch height"
+    }
+  ],
+  "examples": [
+    {
+      "question": "A ball is kicked horizontally at 15 m/s from a 20 m high cliff. Find the time to land, the horizontal distance and the impact speed (g = 10).",
+      "solution": "Vertical: 20 = 5t² → t = 2 s. Horizontal distance = 15 × 2 = 30 m.\nAt impact: vₓ = 15, vᵧ = 20 → speed = √(225 + 400) = 25 m/s."
+    },
+    {
+      "question": "A footballer kicks a ball at 25 m/s at 53° (sin 53° = 0.8, cos 53° = 0.6). Find the time of flight and range (g = 10).",
+      "solution": "uᵧ = 20 m/s, uₓ = 15 m/s. T = 2 × 20/10 = 4 s. R = 15 × 4 = 60 m."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-projectile-motion-fc1",
+      "front": "Shape of a projectile's path",
+      "back": "A parabola."
+    },
+    {
+      "id": "physics-projectile-motion-fc2",
+      "front": "Horizontal acceleration of a projectile",
+      "back": "Zero (ignoring air resistance)."
+    },
+    {
+      "id": "physics-projectile-motion-fc3",
+      "front": "Vertical acceleration of a projectile",
+      "back": "g downwards."
+    },
+    {
+      "id": "physics-projectile-motion-fc4",
+      "front": "Velocity at the top of the path",
+      "back": "Only the horizontal component u cos θ; vertical component is zero."
+    },
+    {
+      "id": "physics-projectile-motion-fc5",
+      "front": "Time to fall from height h (horizontal launch)",
+      "back": "t = √(2h ÷ g)."
+    },
+    {
+      "id": "physics-projectile-motion-fc6",
+      "front": "Range formula",
+      "back": "R = u² sin 2θ ÷ g."
+    },
+    {
+      "id": "physics-projectile-motion-fc7",
+      "front": "Angle for maximum range on level ground",
+      "back": "45°."
+    },
+    {
+      "id": "physics-projectile-motion-fc8",
+      "front": "Which angles give the same range?",
+      "back": "Complementary angles, e.g. 30° and 60°."
+    },
+    {
+      "id": "physics-projectile-motion-fc9",
+      "front": "Horizontal velocity of a projectile",
+      "back": "Constant (u cos θ)."
+    },
+    {
+      "id": "physics-projectile-motion-fc10",
+      "front": "Angle for maximum range",
+      "back": "45°."
+    },
+    {
+      "id": "physics-projectile-motion-fc11",
+      "front": "Angles giving equal ranges",
+      "back": "Complementary angles (θ and 90° − θ)."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A ball is thrown horizontally at 10 m/s from a 20 m high cliff. How long does it take to land? (g = 10 m/s²)",
+      "options": {
+        "A": "1 s",
+        "B": "2 s",
+        "C": "4 s",
+        "D": "20 s"
+      },
+      "answer": "B",
+      "explanation": "t = √(2h ÷ g) = √(40 ÷ 10) = 2 s.",
+      "id": "physics-projectile-motion-q1"
+    },
+    {
+      "text": "How far from the foot of the cliff does that ball land?",
+      "options": {
+        "A": "10 m",
+        "B": "40 m",
+        "C": "200 m",
+        "D": "20 m"
+      },
+      "answer": "D",
+      "explanation": "x = u t = 10 × 2 = 20 m.",
+      "id": "physics-projectile-motion-q2"
+    },
+    {
+      "text": "A projectile at the top of its path has:",
+      "options": {
+        "A": "only horizontal velocity",
+        "B": "zero velocity",
+        "C": "zero acceleration",
+        "D": "only vertical velocity"
+      },
+      "answer": "A",
+      "explanation": "The vertical component is zero there; the horizontal component is unchanged.",
+      "id": "physics-projectile-motion-q3"
+    },
+    {
+      "text": "At what launch angle is the range greatest on level ground?",
+      "options": {
+        "A": "30°",
+        "B": "60°",
+        "C": "45°",
+        "D": "90°"
+      },
+      "answer": "C",
+      "explanation": "R = u² sin 2θ ÷ g is largest when 2θ = 90°.",
+      "id": "physics-projectile-motion-q4"
+    },
+    {
+      "text": "A projectile is launched at 20 m/s at 30° (g = 10 m/s²). What is its time of flight?",
+      "options": {
+        "A": "1 s",
+        "B": "2 s",
+        "C": "4 s",
+        "D": "3.5 s"
+      },
+      "answer": "B",
+      "explanation": "T = 2u sin θ ÷ g = 2 × 20 × 0.5 ÷ 10 = 2 s.",
+      "id": "physics-projectile-motion-q5"
+    },
+    {
+      "text": "Which launch angle gives the same range as 25°?",
+      "options": {
+        "A": "50°",
+        "B": "65°",
+        "C": "75°",
+        "D": "155°"
+      },
+      "answer": "B",
+      "explanation": "Complementary angles give equal ranges: 90° − 25° = 65°.",
+      "id": "physics-projectile-motion-q6"
+    },
+    {
+      "text": "A projectile's horizontal acceleration (no air resistance) is:",
+      "options": {
+        "A": "g",
+        "B": "increasing",
+        "C": "u cos θ",
+        "D": "zero"
+      },
+      "answer": "D",
+      "explanation": "No horizontal force.",
+      "id": "physics-projectile-motion-q7"
+    },
+    {
+      "text": "For maximum range, a projectile should be launched at:",
+      "options": {
+        "A": "45°",
+        "B": "30°",
+        "C": "60°",
+        "D": "90°"
+      },
+      "answer": "A",
+      "explanation": "sin 90° = 1.",
+      "id": "physics-projectile-motion-q8"
+    },
+    {
+      "text": "A ball thrown horizontally from 5 m height lands after (g = 10):",
+      "options": {
+        "A": "0.5 s",
+        "B": "1 s",
+        "C": "2 s",
+        "D": "5 s"
+      },
+      "answer": "B",
+      "explanation": "5 = 5t².",
+      "id": "physics-projectile-motion-q9"
+    },
+    {
+      "text": "At the top of its path, a projectile's velocity is:",
+      "options": {
+        "A": "zero",
+        "B": "vertical only",
+        "C": "horizontal only",
+        "D": "maximum"
+      },
+      "answer": "C",
+      "explanation": "vᵧ = 0.",
+      "id": "physics-projectile-motion-q10"
+    },
+    {
+      "text": "Launched at 30° and at 60° with the same speed, the ranges are:",
+      "options": {
+        "A": "equal",
+        "B": "30° greater",
+        "C": "60° greater",
+        "D": "zero"
+      },
+      "answer": "A",
+      "explanation": "Complementary.",
+      "id": "physics-projectile-motion-q11"
+    },
+    {
+      "text": "Maximum range for u = 30 m/s (g = 10):",
+      "options": {
+        "A": "45 m",
+        "B": "900 m",
+        "C": "90 m",
+        "D": "30 m"
+      },
+      "answer": "C",
+      "explanation": "u²/g.",
+      "id": "physics-projectile-motion-q12"
+    },
+    {
+      "id": "physics-projectile-motion-q13",
+      "text": "A bullet of 200 g mass fired from a 30.0 m high building, horizontally. At the same time a bullet of the same mass fired vertically down from the same height. What can be concluded about the motion of the two bullets?",
+      "options": {
+        "A": "A bullet fired vertically takes more time to strike the ground.",
+        "B": "Both bullets move with the same horizontal velocity",
+        "C": "Both bullets strike the ground at the same time.",
+        "D": "A bullet fired horizontally takes more time to strike the ground."
+      },
+      "answer": "D",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-projectile-motion-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q6.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-projectile-motion-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q40.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-projectile-motion-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q55.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "The bullet fired straight down starts with a downward velocity, so it lands first; the horizontal one takes longer.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-projectile-motion-q17",
+      "text": "A body is projected downwards at an angle of 30° to the horizontal with a speed of 9.8 m/s from the top of a tower 29.4 m high. How long does it take to reach the ground? (g = 9.8 m/s²)",
+      "options": {
+        "A": "1 s",
+        "B": "2 s",
+        "C": "3 s",
+        "D": "4 s"
+      },
+      "answer": "B",
+      "explanation": "Vertical: 29.4 = 4.9t + 4.9t², so t² + t − 6 = 0 and t = 2 s.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-projectile-motion-q18",
+      "text": "A 200 g bullet is fired horizontally from the top of a 30.0 m building. At the same moment an identical bullet is fired vertically downward from the same height. What can be concluded?",
+      "options": {
+        "A": "The bullet fired vertically takes more time to reach the ground.",
+        "B": "Both bullets move with the same horizontal velocity.",
+        "C": "Both bullets reach the ground at the same time.",
+        "D": "The bullet fired horizontally takes more time to reach the ground."
+      },
+      "answer": "D",
+      "explanation": "The downward bullet starts with a downward velocity, so it lands first.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-projectile-motion-q19",
+      "text": "A bullet is fired at 30° above the horizontal. Ignoring air resistance, what are its horizontal acceleration aₓ and vertical acceleration a_y at the highest point?",
+      "options": {
+        "A": "Both aₓ and a_y are zero",
+        "B": "aₓ is zero and a_y is 10 m/s² downward",
+        "C": "aₓ is 10 m/s² downward and a_y is zero",
+        "D": "Both aₓ and a_y are 10 m/s² downward"
+      },
+      "answer": "B",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-projectile-motion-q20",
+      "text": "The range of a cannonball fired horizontally from a laboratory table is 8/3 times the height of the table. At what angle to the horizontal does it hit the ground?",
+      "options": {
+        "A": "45°",
+        "B": "60°",
+        "C": "53°",
+        "D": "37°"
+      },
+      "answer": "D",
+      "explanation": "R = vₓt and h = ½gt², so tan θ = v_y/vₓ = 2h/R = 2 × 3/8 = 0.75, giving θ = 37°.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-projectile-motion-q21",
+      "text": "A football is kicked from 36.0 m in front of the goal at 20.0 m/s and 53° above the horizontal. It hits the crossbar. What is the height of the crossbar? (cos 53° = 0.6, sin 53° = 0.8, g = 10 m/s²)",
+      "options": {
+        "A": "2.45 m",
+        "B": "2.85 m",
+        "C": "3.00 m",
+        "D": "3.15 m"
+      },
+      "answer": "C",
+      "explanation": "vₓ = 12 m/s, so t = 3 s. h = 16 × 3 − 5 × 9 = 3.0 m.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-projectile-motion-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q14.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "H = u²sin²θ/2g, so h₁ = 2h₂ gives sin²θ₁ = 2 sin²θ₂, i.e. sin θ₁ = √2 sin θ₂.",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-projectile-motion-q23",
+      "text": "A ball rolls off the edge of a horizontal table top 4 m high and lands 5 m from the edge. How long is it in the air? (g = 10 m/s²)",
+      "options": {
+        "A": "3/√5 s",
+        "B": "1/√5 s",
+        "C": "2/√3 s",
+        "D": "2/√5 s"
+      },
+      "answer": "D",
+      "explanation": "t = √(2h/g) = √0.8 = 2/√5 s. The horizontal distance is not needed.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-projectile-motion-q24",
+      "text": "A projectile is fired at 60° to the horizontal. At the highest point the vertical velocity is momentarily zero. What is the magnitude of its acceleration there? (g = 10 m/s²)",
+      "options": {
+        "A": "20 m/s²",
+        "B": "10 m/s²",
+        "C": "5 m/s²",
+        "D": "0 m/s²"
+      },
+      "answer": "B",
+      "explanation": "Gravity acts throughout the flight, so a = g = 10 m/s².",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-projectile-motion-q25",
+      "text": "A long jumper leaves the ground at 37° above the horizontal at 10 m/s. How far does he jump horizontally? (g = 10 m/s², sin 37° = 0.6)",
+      "options": {
+        "A": "4.8 m",
+        "B": "6 m",
+        "C": "9.6 m",
+        "D": "12 m"
+      },
+      "answer": "C",
+      "explanation": "R = v² sin 2θ/g = 100 × (2 × 0.6 × 0.8)/10 = 9.6 m.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-projectile-motion-q26",
+      "text": "An object is thrown at 45° to the horizontal. Its horizontal range equals:",
+      "options": {
+        "A": "The maximum height",
+        "B": "Twice the maximum height",
+        "C": "Three times the maximum height",
+        "D": "Four times the maximum height"
+      },
+      "answer": "D",
+      "explanation": "At 45°: R = v²/g and H = v²/(4g), so R = 4H.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-projectile-motion-q27",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q7.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-projectile-motion-q28",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q40.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "physics-projectile-motion-q29",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q41.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "physics-projectile-motion-q30",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q42.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "The official answer key gives C, which looks like a mistake; PassMatric worked out this answer. The range is R = v² sin 2θ / g = 50² sin 60° / g. Option A gives the same value (horizontal speed × time of flight), but option C still needs the time t, so it does not by itself give the distance.",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-projectile-motion-q31",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q9.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-projectile-motion-q32",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q10.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-projectile-motion-q33",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q12.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "H = u²sin²θ/2g, so H ∝ u². Four times the height needs twice the speed.",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-projectile-motion-q34",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q14.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-projectile-motion-q35",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q15.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "Equal ranges need complementary angles (adding to 90°). 40° and 60° add to 100°.",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-projectile-motion-q36",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q16.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-projectile-motion-q37",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q17.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-projectile-motion-q38",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q18.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-projectile-motion-q39",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q19.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-projectile-motion-q40",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q23.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-projectile-motion-q41",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q26.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-projectile-motion-q42",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q30.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "At the top only the horizontal component remains: 30 m/s.",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-projectile-motion-q43",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q41.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

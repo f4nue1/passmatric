@@ -1,0 +1,232 @@
+{
+  "id": "chemistry-acids-bases",
+  "summary": "Properties, reactions, preparation and uses of acids and bases, the pH scale, and indicators.",
+  "keyPoints": [
+    "Arrhenius: acids produce H⁺ (H₃O⁺) in water; bases produce OH⁻.",
+    "Acids taste sour, turn blue litmus red, and react with metals (H₂), carbonates (CO₂) and bases (salt + water).",
+    "Bases feel slippery, turn red litmus blue; soluble bases are alkalis.",
+    "pH < 7 acidic, 7 neutral, > 7 basic at 25 °C.",
+    "Strong acids/bases ionize completely (HCl, H₂SO₄, HNO₃, NaOH, KOH); weak ones partially (CH₃COOH, NH₃)."
+  ],
+  "notes": [
+    {
+      "heading": "Reactions of acids",
+      "body": "• Metal: Zn + 2HCl → ZnCl₂ + H₂ (pop test with a lighted splint).\n• Carbonate: CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂ (turns limewater milky).\n• Base: HCl + NaOH → NaCl + H₂O (neutralisation)."
+    },
+    {
+      "heading": "Bases and alkalis",
+      "body": "Bases: metal oxides and hydroxides (CuO, Mg(OH)₂). Alkalis are bases that dissolve in water: NaOH, KOH, Ca(OH)₂, NH₃ solution. Alkalis react with ammonium salts to release ammonia gas."
+    },
+    {
+      "heading": "pH and indicators",
+      "body": "Each pH unit is a ten-fold change in H⁺ concentration. Indicators: litmus (red in acid, blue in base), phenolphthalein (colourless in acid, pink in base), methyl orange (red in acid, yellow in base), universal indicator (full colour range).\nEveryday: lemon juice ≈ 2, vinegar ≈ 3, pure water 7, soap ≈ 9–10, bleach ≈ 12."
+    },
+    {
+      "heading": "Uses",
+      "body": "H₂SO₄: car batteries, fertilisers. HCl: cleaning metals; stomach acid. NaOH: soap making. Mg(OH)₂: antacid for indigestion. Ca(OH)₂: neutralising acidic soil."
+    },
+    {
+      "heading": "Arrhenius definitions, strength and concentration",
+      "body": "**Arrhenius**: an **acid** produces **H⁺** (H₃O⁺) ions in water; a **base** produces **OH⁻** ions in water.\n\n**Strong vs weak** (degree of ionisation):\n- **Strong acids** ionise completely: HCl, HNO₃, H₂SO₄, HBr, HI, HClO₄.\n- **Weak acids** ionise partially: CH₃COOH (ethanoic/acetic — vinegar), H₂CO₃ (carbonic), HF, citric acid, H₃PO₄.\n- **Strong bases**: group 1 hydroxides (NaOH, KOH), Ca(OH)₂, Ba(OH)₂.\n- **Weak base**: NH₃ (aqueous ammonia).\n\n**Strong ≠ concentrated**: 'concentrated' means a lot of acid per litre; 'strong' means fully ionised. You can have a dilute strong acid (0.01 M HCl) or a concentrated weak acid (17 M acetic acid).\n\n**Basicity** of an acid = number of replaceable H⁺ per molecule: HCl monobasic, H₂SO₄ dibasic, H₃PO₄ tribasic.\n\n**Alkalis** are bases that dissolve in water (NaOH, KOH, NH₃). Insoluble bases include CuO, Fe(OH)₃, MgO."
+    },
+    {
+      "heading": "Typical acid and base reactions with equations",
+      "body": "**Acids react with**:\n- **Reactive metals** → salt + **hydrogen**: Mg + 2HCl → MgCl₂ + H₂ (test: squeaky pop with a lit splint). Cu, Ag, Au don't react with dilute acids.\n- **Bases/metal oxides** → salt + water: CuO + H₂SO₄ → CuSO₄ + H₂O.\n- **Alkalis** → salt + water (**neutralisation**): H⁺ + OH⁻ → H₂O, ΔH ≈ −57 kJ/mol.\n- **Carbonates and hydrogencarbonates** → salt + water + **CO₂**: CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂ (test: turns limewater milky).\n\n**Alkalis react with**:\n- **Ammonium salts** (on warming) → ammonia gas: NH₄Cl + NaOH → NaCl + H₂O + NH₃ (turns damp red litmus blue).\n- Some metal ions to form coloured hydroxide precipitates: Cu²⁺ → blue Cu(OH)₂; Fe²⁺ → green; Fe³⁺ → red-brown.\n\n**Everyday neutralisation**: antacids (Mg(OH)₂, NaHCO₃) for indigestion; **liming acidic soils** with CaO/CaCO₃ (common in Ethiopia's highland acidic soils); toothpaste neutralises mouth acids; treating bee stings (acidic) with baking soda."
+    },
+    {
+      "heading": "Acids and bases at home, in the body and in farming",
+      "body": "**In the home**:\n- **Acids**: vinegar (ethanoic acid), lemon juice (citric acid), *ergo* and *ayib* (lactic acid from fermented milk), tomatoes, sour injera batter, fizzy drinks (carbonic and phosphoric acids), vitamin C (ascorbic acid).\n- **Bases**: soap, baking soda (sodium hydrogencarbonate), washing soda, ammonia cleaners, oven cleaner (sodium hydroxide), milk of magnesia, toothpaste, bleach (alkaline hypochlorite), wood ash (contains potassium carbonate — traditionally used to make soap and as a cleaning agent).\n\n**In the body**:\n- **Stomach acid**: dilute hydrochloric acid (pH ≈ 1.5–2) kills bacteria and activates pepsin. Too much causes **indigestion/heartburn**, relieved by **antacids** — weak bases such as Mg(OH)₂, Al(OH)₃, CaCO₃, NaHCO₃: Mg(OH)₂ + 2HCl → MgCl₂ + 2H₂O.\n- **Blood pH** is kept between 7.35 and 7.45 by buffers.\n- **Tooth decay**: bacteria turn sugars into acids that dissolve enamel when the mouth's pH falls below about 5.5; fluoride toothpaste (alkaline) helps.\n- **Bee stings** (acidic) can be soothed with baking soda; **wasp stings** (alkaline) with vinegar; **nettle stings** contain methanoic acid.\n\n**In farming**:\n- Many crops grow best at pH 6–7.5. Large areas of the Ethiopian highlands have **acidic soils** (pH below 5.5) due to high rainfall leaching basic ions, reducing yields of wheat and barley.\n- **Liming** with CaCO₃ or CaO neutralises soil acidity: CaCO₃ + 2H⁺ → Ca²⁺ + H₂O + CO₂. The government and research centres promote agricultural lime programmes.\n- Some fertilisers (ammonium sulfate) make soils more acidic over time.\n- Testing soil pH with indicator kits or meters guides lime and fertiliser use.\n\n**Hazards**: concentrated acids and alkalis are **corrosive** — wear goggles and gloves; always add **acid to water** (not water to acid) when diluting, because the heat released can make the mixture boil and spit."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-acids-bases-fc1",
+      "front": "Arrhenius acid",
+      "back": "Produces H⁺ ions in water."
+    },
+    {
+      "id": "chemistry-acids-bases-fc2",
+      "front": "Arrhenius base",
+      "back": "Produces OH⁻ ions in water."
+    },
+    {
+      "id": "chemistry-acids-bases-fc3",
+      "front": "Acid + metal →",
+      "back": "Salt + hydrogen."
+    },
+    {
+      "id": "chemistry-acids-bases-fc4",
+      "front": "Acid + carbonate →",
+      "back": "Salt + water + carbon dioxide."
+    },
+    {
+      "id": "chemistry-acids-bases-fc5",
+      "front": "Acid + base →",
+      "back": "Salt + water (neutralisation)."
+    },
+    {
+      "id": "chemistry-acids-bases-fc6",
+      "front": "Phenolphthalein in base",
+      "back": "Pink."
+    },
+    {
+      "id": "chemistry-acids-bases-fc7",
+      "front": "Alkali",
+      "back": "A base that dissolves in water."
+    },
+    {
+      "id": "chemistry-acids-bases-fc8",
+      "front": "Strong acid",
+      "back": "Ionizes completely in water (HCl, H₂SO₄, HNO₃)."
+    },
+    {
+      "id": "chemistry-acids-bases-fc9",
+      "front": "Acid + carbonate products",
+      "back": "Salt + water + carbon dioxide."
+    },
+    {
+      "id": "chemistry-acids-bases-fc10",
+      "front": "Test for hydrogen",
+      "back": "Squeaky pop with a lit splint."
+    },
+    {
+      "id": "chemistry-acids-bases-fc11",
+      "front": "Why farmers add lime to soil",
+      "back": "To neutralise soil acidity."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which gas is produced when magnesium reacts with dilute hydrochloric acid?",
+      "options": {
+        "A": "Oxygen",
+        "B": "Carbon dioxide",
+        "C": "Hydrogen",
+        "D": "Chlorine"
+      },
+      "answer": "C",
+      "explanation": "Mg + 2HCl → MgCl₂ + H₂.",
+      "id": "chemistry-acids-bases-q1"
+    },
+    {
+      "text": "A solution turns phenolphthalein pink. Its pH is probably:",
+      "options": {
+        "A": "2",
+        "B": "5",
+        "C": "7",
+        "D": "11"
+      },
+      "answer": "D",
+      "explanation": "Phenolphthalein is pink in basic solutions.",
+      "id": "chemistry-acids-bases-q2"
+    },
+    {
+      "text": "Which is a weak acid?",
+      "options": {
+        "A": "HCl",
+        "B": "CH₃COOH",
+        "C": "HNO₃",
+        "D": "H₂SO₄"
+      },
+      "answer": "B",
+      "explanation": "Acetic acid ionizes only partly.",
+      "id": "chemistry-acids-bases-q3"
+    },
+    {
+      "text": "Which substance is used as an antacid?",
+      "options": {
+        "A": "NaOH",
+        "B": "HCl",
+        "C": "Mg(OH)₂",
+        "D": "H₂SO₄"
+      },
+      "answer": "C",
+      "explanation": "Mild base that neutralises excess stomach acid.",
+      "id": "chemistry-acids-bases-q4"
+    },
+    {
+      "text": "A solution of pH 3 compared with pH 5 has:",
+      "options": {
+        "A": "2 times more H⁺",
+        "B": "100 times more H⁺",
+        "C": "100 times less H⁺",
+        "D": "the same H⁺"
+      },
+      "answer": "B",
+      "explanation": "Each unit is a factor of 10: 10² = 100.",
+      "id": "chemistry-acids-bases-q5"
+    },
+    {
+      "text": "The gas from an acid and a carbonate turns limewater:",
+      "options": {
+        "A": "milky",
+        "B": "blue",
+        "C": "pink",
+        "D": "green"
+      },
+      "answer": "A",
+      "explanation": "CO₂ forms insoluble CaCO₃ with limewater.",
+      "id": "chemistry-acids-bases-q6"
+    },
+    {
+      "text": "Zn + H₂SO₄ produces:",
+      "options": {
+        "A": "ZnSO₄ + H₂",
+        "B": "ZnSO₄ + H₂O",
+        "C": "ZnO + H₂",
+        "D": "ZnS + O₂"
+      },
+      "answer": "A",
+      "explanation": "Metal + acid.",
+      "id": "chemistry-acids-bases-q7"
+    },
+    {
+      "text": "The gas produced when an acid reacts with a carbonate:",
+      "options": {
+        "A": "relights a glowing splint",
+        "B": "turns limewater milky",
+        "C": "pops with a lit splint",
+        "D": "bleaches litmus"
+      },
+      "answer": "B",
+      "explanation": "CO₂.",
+      "id": "chemistry-acids-bases-q8"
+    },
+    {
+      "text": "Phosphoric acid (H₃PO₄) is:",
+      "options": {
+        "A": "monobasic",
+        "B": "dibasic",
+        "C": "tribasic",
+        "D": "a base"
+      },
+      "answer": "C",
+      "explanation": "3 H⁺.",
+      "id": "chemistry-acids-bases-q9"
+    },
+    {
+      "text": "Which metal does NOT react with dilute HCl?",
+      "options": {
+        "A": "Mg",
+        "B": "Cu",
+        "C": "Zn",
+        "D": "Fe"
+      },
+      "answer": "B",
+      "explanation": "Below H.",
+      "id": "chemistry-acids-bases-q10"
+    },
+    {
+      "text": "Antacid tablets treat indigestion by:",
+      "options": {
+        "A": "oxidation",
+        "B": "precipitation",
+        "C": "electrolysis",
+        "D": "neutralisation"
+      },
+      "answer": "D",
+      "explanation": "Base + acid.",
+      "id": "chemistry-acids-bases-q11"
+    }
+  ]
+}

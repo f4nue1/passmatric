@@ -1,0 +1,257 @@
+{
+  "id": "mathematics-circle-properties",
+  "summary": "Circle vocabulary, symmetry, chord properties, and angle properties: central and inscribed angles, cyclic quadrilaterals, tangents.",
+  "keyPoints": [
+    "The perpendicular from the centre to a chord bisects the chord; equal chords are equidistant from the centre.",
+    "The angle at the centre is twice the inscribed angle subtending the same arc.",
+    "Angles in the same segment are equal; the angle in a semicircle is 90°.",
+    "Opposite angles of a cyclic quadrilateral add to 180°.",
+    "A tangent is perpendicular to the radius at the point of contact; two tangents from an external point are equal."
+  ],
+  "notes": [
+    {
+      "heading": "Example",
+      "body": "Chord of length 16 cm in a circle of radius 10 cm: distance from centre = √(10² − 8²) = 6 cm."
+    },
+    {
+      "heading": "Alternate segment theorem",
+      "body": "The angle between a tangent and a chord equals the inscribed angle in the alternate segment."
+    },
+    {
+      "heading": "Chords, tangents and key terms",
+      "body": "- **Radius, diameter** (= 2r), **chord** (segment joining two points on the circle), **arc**, **sector**, **segment** (region between chord and arc), **tangent** (touches at one point), **secant** (cuts at two points).\n- The **perpendicular from the centre to a chord bisects** the chord.\n- **Equal chords** are equidistant from the centre.\n- A **tangent is perpendicular** to the radius at the point of contact.\n- **Tangents from an external point** are equal in length.\n\nExample: chord of length 16 cm in a circle of radius 10 cm → distance from centre = √(10² − 8²) = **6 cm**."
+    },
+    {
+      "heading": "Intersecting chords, secants and tangents",
+      "body": "- **Intersecting chords** (inside the circle): AP × PB = CP × PD.\n- **Two secants from an external point P**: PA × PB = PC × PD (whole × outside part).\n- **Tangent–secant**: PT² = PA × PB.\n\nExample: from P, a tangent PT = 6 and a secant cuts the circle at A and B with PA = 4. Then 36 = 4 × PB → PB = **9**, so chord AB = 5.\n\n**Alternate segment theorem**: the angle between a tangent and a chord equals the angle in the alternate segment."
+    },
+    {
+      "heading": "Chord and tangent properties with proofs",
+      "body": "**Key terms**: radius, diameter (= 2r), chord (a segment joining two points on the circle), arc (minor/major), sector, segment, secant (a line cutting the circle twice), tangent (touching at exactly one point).\n\n**Chord properties**:\n1. The **perpendicular from the centre to a chord bisects** the chord.\n2. The line from the centre to the midpoint of a chord is perpendicular to it.\n3. The **perpendicular bisector of any chord passes through the centre** — use two chords to locate the centre of a circle.\n4. **Equal chords are equidistant** from the centre (and subtend equal angles at the centre).\n\n**Example**: a chord of length 16 cm is 6 cm from the centre. Radius = √(8² + 6²) = **10 cm**.\n**Example**: in a circle of radius 13, how far from the centre is a chord of length 24? √(13² − 12²) = **5**.\n\n**Tangent properties**:\n1. A tangent is **perpendicular to the radius** at the point of contact.\n2. The two tangents from an external point are **equal in length**.\n3. The line from the external point to the centre bisects the angle between the tangents.\n\n**Example**: from P, 13 cm from the centre O of a circle of radius 5 cm, a tangent touches at T. PT = √(13² − 5²) = **12 cm**.\n\n**Symmetry**: every diameter is a line of symmetry of the circle; a circle has rotational symmetry of every order.\n\n**Incircle of a triangle**: tangent lengths from each vertex are equal, which lets you find where the incircle touches the sides."
+    },
+    {
+      "heading": "Angle theorems with worked reasoning",
+      "body": "**Angle at the centre theorem**: the angle subtended by an arc at the centre is **twice** the angle it subtends at any point on the remaining circumference.\n**Angles in the same segment** are equal.\n**Angle in a semicircle** is **90°** (Thales' theorem).\n**Cyclic quadrilateral**: opposite angles sum to **180°**; an exterior angle equals the interior opposite angle.\n**Alternate segment theorem**: the angle between a tangent and a chord equals the angle in the alternate segment.\n\n**Example 1**: arc AB subtends ∠AOB = 110° at the centre. The angle at the circumference ∠ACB = **55°**; at a point on the minor arc it is (360° − 110°)/2 = 125°.\n\n**Example 2**: ABCD is cyclic with ∠A = 3x and ∠C = x + 40°. 4x + 40 = 180 → x = 35 → ∠A = **105°**, ∠C = 75°.\n\n**Example 3**: AB is a diameter and C lies on the circle with AC = 6, BC = 8 → ∠C = 90° → AB = 10, radius **5**.\n\n**Example 4**: tangent TA meets chord AB with ∠TAB = 62°. Any angle ∠ACB in the alternate segment = **62°**.\n\n**Writing reasons in exams**: give the theorem name each time — 'angle at centre = 2 × angle at circumference', 'angles in the same segment', 'opposite angles of a cyclic quadrilateral', 'tan ⟂ radius', 'isosceles triangle (radii equal)'.\n\n**Tip**: whenever two radii appear, mark the isosceles triangle — its base angles are equal, and this is often the missing step."
+    }
+  ],
+  "examples": [
+    {
+      "question": "Two chords AB and CD intersect at P. AP = 4, PB = 6, CP = 3. Find PD.",
+      "solution": "4 × 6 = 3 × PD → PD = 8."
+    },
+    {
+      "question": "A tangent from P touches a circle of radius 5 cm at T. P is 13 cm from the centre. Find PT.",
+      "solution": "PT = √(13² − 5²) = √144 = 12 cm."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-circle-properties-fc1",
+      "front": "Perpendicular from centre to a chord",
+      "back": "Bisects the chord."
+    },
+    {
+      "id": "mathematics-circle-properties-fc2",
+      "front": "Central vs inscribed angle",
+      "back": "Central angle = 2 × inscribed angle on the same arc."
+    },
+    {
+      "id": "mathematics-circle-properties-fc3",
+      "front": "Angle in a semicircle",
+      "back": "90°."
+    },
+    {
+      "id": "mathematics-circle-properties-fc4",
+      "front": "Cyclic quadrilateral",
+      "back": "Opposite angles sum to 180°."
+    },
+    {
+      "id": "mathematics-circle-properties-fc5",
+      "front": "Tangent and radius",
+      "back": "Perpendicular at the point of contact."
+    },
+    {
+      "id": "mathematics-circle-properties-fc6",
+      "front": "Two tangents from an external point",
+      "back": "Equal in length."
+    },
+    {
+      "id": "mathematics-circle-properties-fc7",
+      "front": "Perpendicular from centre to chord",
+      "back": "Bisects the chord."
+    },
+    {
+      "id": "mathematics-circle-properties-fc8",
+      "front": "Intersecting chords theorem",
+      "back": "AP × PB = CP × PD."
+    },
+    {
+      "id": "mathematics-circle-properties-fc9",
+      "front": "Tangent–secant theorem",
+      "back": "PT² = PA × PB."
+    }
+  ],
+  "questions": [
+    {
+      "text": "An inscribed angle subtends an arc whose central angle is 110°. The inscribed angle is:",
+      "options": {
+        "A": "55°",
+        "B": "110°",
+        "C": "220°",
+        "D": "70°"
+      },
+      "answer": "A",
+      "explanation": "Half the central angle.",
+      "id": "mathematics-circle-properties-q1"
+    },
+    {
+      "text": "In cyclic quadrilateral ABCD, ∠A = 75°. ∠C =",
+      "options": {
+        "A": "105°",
+        "B": "75°",
+        "C": "15°",
+        "D": "285°"
+      },
+      "answer": "A",
+      "explanation": "180 − 75.",
+      "id": "mathematics-circle-properties-q2"
+    },
+    {
+      "text": "A chord is 5 cm from the centre of a circle of radius 13 cm. The chord length is:",
+      "options": {
+        "A": "12 cm",
+        "B": "18 cm",
+        "C": "8 cm",
+        "D": "24 cm"
+      },
+      "answer": "D",
+      "explanation": "2√(169 − 25) = 24.",
+      "id": "mathematics-circle-properties-q3"
+    },
+    {
+      "text": "A tangent from a point 10 cm from the centre of a circle of radius 6 cm has length:",
+      "options": {
+        "A": "4 cm",
+        "B": "16 cm",
+        "C": "8 cm",
+        "D": "√136 cm"
+      },
+      "answer": "C",
+      "explanation": "√(100 − 36).",
+      "id": "mathematics-circle-properties-q4"
+    },
+    {
+      "text": "AB is a diameter and C is on the circle. ∠ACB =",
+      "options": {
+        "A": "45°",
+        "B": "90°",
+        "C": "60°",
+        "D": "180°"
+      },
+      "answer": "B",
+      "explanation": "Angle in a semicircle.",
+      "id": "mathematics-circle-properties-q5"
+    },
+    {
+      "text": "A chord 24 cm long is 5 cm from the centre. The radius is:",
+      "options": {
+        "A": "12 cm",
+        "B": "17 cm",
+        "C": "29 cm",
+        "D": "13 cm"
+      },
+      "answer": "D",
+      "explanation": "√(144 + 25).",
+      "id": "mathematics-circle-properties-q6"
+    },
+    {
+      "text": "Two tangents from an external point are:",
+      "options": {
+        "A": "perpendicular",
+        "B": "equal in length",
+        "C": "parallel",
+        "D": "unequal"
+      },
+      "answer": "B",
+      "explanation": "Equal tangents.",
+      "id": "mathematics-circle-properties-q7"
+    },
+    {
+      "text": "Chords intersect: AP = 2, PB = 9, CP = 3. PD =",
+      "options": {
+        "A": "6",
+        "B": "4.5",
+        "C": "13.5",
+        "D": "5"
+      },
+      "answer": "A",
+      "explanation": "18/3.",
+      "id": "mathematics-circle-properties-q8"
+    },
+    {
+      "text": "The angle between a tangent and the radius at the point of contact is:",
+      "options": {
+        "A": "45°",
+        "B": "90°",
+        "C": "60°",
+        "D": "180°"
+      },
+      "answer": "B",
+      "explanation": "Perpendicular.",
+      "id": "mathematics-circle-properties-q9"
+    },
+    {
+      "text": "PT = 8 (tangent), PA = 4. Then PB =",
+      "options": {
+        "A": "12",
+        "B": "2",
+        "C": "16",
+        "D": "32"
+      },
+      "answer": "C",
+      "explanation": "64/4.",
+      "id": "mathematics-circle-properties-q10"
+    },
+    {
+      "id": "mathematics-circle-properties-q11",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q8.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-circle-properties-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q58.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "The centre is √(5² − 3²) = 4 cm from chord AB. PQ passes through the centre, so Q is 4 + 5 = 9 cm from AB.",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-circle-properties-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q30.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    }
+  ]
+}

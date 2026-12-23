@@ -1,0 +1,310 @@
+{
+  "id": "scholastic-aptitude-coding-decoding",
+  "summary": "Letter and number codes: shifting letters, reversing, substituting numbers for letters, and decoding words.",
+  "keyPoints": [
+    "Letter positions: A = 1, B = 2, … Z = 26 (memorise E5, J10, O15, T20, Y25).",
+    "Shift codes move each letter forward or backward by a fixed number (CAT → DBU with +1).",
+    "Reverse codes use opposite letters: A↔Z, B↔Y (position sum 27).",
+    "Number codes may use letter positions, sums or products.",
+    "Find the rule using the first example, then test it on all letters before applying it."
+  ],
+  "notes": [
+    {
+      "heading": "Examples",
+      "body": "If BOOK is CPPL, then PEN is QFO (+1).\nIf CAT = 3-1-20, then DOG = 4-15-7.\nOpposite letters: HELLO → SVOOL."
+    },
+    {
+      "heading": "Mixed codes",
+      "body": "Some codes reverse the word and then shift: BAD → reverse DAB → +1 → EBC."
+    },
+    {
+      "heading": "Letter shifting codes",
+      "body": "Write the alphabet with positions: **A1 B2 C3 D4 E5 F6 G7 H8 I9 J10 K11 L12 M13 N14 O15 P16 Q17 R18 S19 T20 U21 V22 W23 X24 Y25 Z26**.\n\n- **Forward shift**: CAT → (+1) → DBU.\n- **Backward shift**: DOG → (−1) → CNF.\n- **Increasing shifts**: BOOK → B+1, O+2, O+3, K+4 → CQRO.\n- **Reverse alphabet** (opposite letters): A↔Z, B↔Y, C↔X... (positions add to 27). GIRL → TRIO.\n- **Reversed word**: TEAM → MAET, then possibly shifted.\n\nMemory aid for opposite letters: **EJOTY** = positions 5, 10, 15, 20, 25."
+    },
+    {
+      "heading": "Number and substitution codes",
+      "body": "- **Letter → position**: BAD → 2-1-4.\n- **Sum of positions**: CAT = 3 + 1 + 20 = 24.\n- **Positions × something**.\n- **Substitution**: if *white* is called *black*, *black* is called *red*, *red* is called *blue*... 'What is the colour of blood?' → blood is red, red is called **blue**.\n- **Sentence codes**: *'sun is bright' = 'ka la ma'*, *'bright day' = 'ma pa'* → 'bright' = **ma** (common word and code).\n\nMethod for sentence codes: compare sentences that share words; the shared code belongs to the shared word."
+    },
+    {
+      "heading": "Solving step by step",
+      "body": "1. Write both the word and its code with letter positions.\n2. Compare each letter with its code letter — find the **difference**.\n3. Check whether the pattern is constant, increasing, reversed or positional.\n4. Apply the same rule to the new word.\n5. Verify with all given letters.\n\nExample: *If MANGO is coded OCPIQ, how is APPLE coded?*\nM→O (+2), A→C (+2), N→P (+2), G→I (+2), O→Q (+2) → APPLE → **CRRNG**."
+    },
+    {
+      "heading": "Practice set: coding and decoding",
+      "body": "**Solve each coding problem** (answers below):\n\n1. If **CAT** is coded as **DBU**, how is **DOG** coded?\n2. If **BOOK** is coded as **2151511** (letter positions), how is **PEN** coded?\n3. If **SCHOOL** is written as **LOOHCS**, how is **COLLEGE** written?\n4. If **TABLE** is coded as **UBCMF**, what does **DIBJS** stand for?\n5. If **A = 26, B = 25, … Z = 1**, what is the code for **ACE**?\n6. In a code language, **'pit na sa'** means *'good morning friend'*, **'na ko pit'** means *'good evening friend'*, and **'sa lo'** means *'morning tea'*. What is the code for *'evening'*?\n7. If **MANGO** is coded as **OCPIQ**, how is **APPLE** coded?\n8. If **FRIEND** is coded as **HUMJTK**, how is **CANDLE** coded?\n\n**Answers**:\n1. **EPH** — each letter moves **+1** (C→D, A→B, T→U; D→E, O→P, G→H).\n2. **16 5 14** — P = 16, E = 5, N = 14.\n3. **EGELLOC** — the word is written **backwards**.\n4. **CHAIR** — reverse the +1 shift (D→C, I→H, B→A, J→I, S→R).\n5. **26 24 22** — reverse alphabet positions (A = 26, C = 24, E = 22).\n6. **ko** — compare the sentences: *'good'* and *'friend'* appear in both of the first two, matching **pit** and **na**. So in the second sentence the remaining code **ko** = *evening*. (Also: *sa* = morning, appearing in sentences 1 and 3; so *lo* = tea.)\n7. **CRRNG** — each letter moves **+2** (A→C, P→R, P→R, L→N, E→G).\n8. **EDRIRL** — the shift increases: +2, +3, +4, +5, +6, +7 (F+2 = H, R+3 = U, I+4 = M, E+5 = J, N+6 = T, D+7 = K). Apply to CANDLE: C+2 = E, A+3 = D, N+4 = R, D+5 = I, L+6 = R, E+7 = L.\n\n**Tip**: always **check** your rule on **every** letter of the example before applying it. Writing the alphabet with numbers (A1 … Z26) at the top of your rough paper saves time."
+    },
+    {
+      "heading": "Common coding patterns and quick tools",
+      "body": "**Alphabet position table** (memorise or write it at the start of the test):\n*A1 B2 C3 D4 E5 F6 G7 H8 I9 J10 K11 L12 M13 N14 O15 P16 Q17 R18 S19 T20 U21 V22 W23 X24 Y25 Z26*\n\n**Memory aid**: **EJOTY** = 5, 10, 15, 20, 25 (E = 5, J = 10, O = 15, T = 20, Y = 25). Find any letter by counting from the nearest one.\n\n**Opposite letters** (positions add to **27**): A–Z, B–Y, C–X, D–W, E–V, F–U, G–T, H–S, I–R, J–Q, K–P, L–O, M–N. Memory aid pairs: *AZ, BY, CX, DW (Dew), EV (Eve), FU, GT, HS, IR, JQ, KP, LO (Low), MN*.\n\n**Common coding types**:\n1. **Constant shift**: every letter moves the same number of places (+1, −2, …). Wraps around: Z + 1 = A.\n2. **Progressive shift**: +1, +2, +3, … or alternating +1, −1.\n3. **Reverse order**: the word or groups of letters are written backwards.\n4. **Opposite letters**: each letter replaced by its mirror in the alphabet (A↔Z). *GOOD* → *TLLW*.\n5. **Position numbers**: letters replaced by their positions, or by sums/products of positions. *CAB* = 3 + 1 + 2 = 6.\n6. **Pair swapping**: letters swapped in pairs: *ABCDEF* → *BADCFE*.\n7. **Substitution**: one word is called another (*If 'sky' is called 'sea', 'sea' is called 'road'… where do fish live?* → the **road**, because sea is now called road).\n8. **Sentence codes**: find common words between sentences to match codes (as in Q6 of the practice set).\n9. **Symbol / number codes**: each letter is replaced by a fixed symbol or digit; find the mapping from examples.\n\n**Step-by-step method**:\n1. Write the original word and the code under each other, letter by letter.\n2. Compare positions — calculate the **difference** for each pair.\n3. Look for a **pattern** in the differences (constant, increasing, alternating, opposite).\n4. If no shift pattern appears, check for **reversal** or **rearrangement** (same letters in a different order).\n5. **Verify** with all letters, then apply to the new word."
+    }
+  ],
+  "examples": [
+    {
+      "question": "In a code, TABLE is written as GZYOV. How is CHAIR written?",
+      "solution": "T(20)→G(7): 20 + 7 = 27, so each letter is replaced by its opposite (positions add to 27).\nC(3)→X(24), H(8)→S(19), A(1)→Z(26), I(9)→R(18), R(18)→I(9). CHAIR → XSZRI."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "scholastic-aptitude-coding-decoding-fc1",
+      "front": "Position of T",
+      "back": "20."
+    },
+    {
+      "id": "scholastic-aptitude-coding-decoding-fc2",
+      "front": "Opposite letter of D",
+      "back": "W (4 + 23 = 27)."
+    },
+    {
+      "id": "scholastic-aptitude-coding-decoding-fc3",
+      "front": "If A = 1, value of 'BAD' as a sum",
+      "back": "2 + 1 + 4 = 7."
+    },
+    {
+      "id": "scholastic-aptitude-coding-decoding-fc4",
+      "front": "Shift +2 on 'CAT'",
+      "back": "ECV."
+    },
+    {
+      "id": "scholastic-aptitude-coding-decoding-fc5",
+      "front": "Sum of positions of opposite letters",
+      "back": "27."
+    },
+    {
+      "id": "scholastic-aptitude-coding-decoding-fc6",
+      "front": "Opposite letter rule",
+      "back": "Positions add to 27 (A↔Z)."
+    },
+    {
+      "id": "scholastic-aptitude-coding-decoding-fc7",
+      "front": "EJOTY",
+      "back": "Positions 5, 10, 15, 20, 25."
+    },
+    {
+      "id": "scholastic-aptitude-coding-decoding-fc8",
+      "front": "CAT with +1 shift",
+      "back": "DBU."
+    },
+    {
+      "id": "scholastic-aptitude-coding-decoding-fc9",
+      "front": "Sum code of CAT",
+      "back": "3 + 1 + 20 = 24."
+    },
+    {
+      "id": "scholastic-aptitude-coding-decoding-fc10",
+      "front": "Sentence-code method",
+      "back": "Common words share common codes."
+    },
+    {
+      "id": "scholastic-aptitude-coding-decoding-fc11",
+      "front": "Position of M",
+      "back": "13."
+    }
+  ],
+  "questions": [
+    {
+      "text": "If MANGO is coded NBOHP, how is APPLE coded?",
+      "options": {
+        "A": "BQQLF",
+        "B": "ZOOKD",
+        "C": "BQPMF",
+        "D": "BQQMF"
+      },
+      "answer": "D",
+      "explanation": "Each letter +1.",
+      "id": "scholastic-aptitude-coding-decoding-q1"
+    },
+    {
+      "text": "If CAT = 24 (3 + 1 + 20), what is DOG?",
+      "options": {
+        "A": "25",
+        "B": "26",
+        "C": "27",
+        "D": "24"
+      },
+      "answer": "B",
+      "explanation": "4 + 15 + 7.",
+      "id": "scholastic-aptitude-coding-decoding-q2"
+    },
+    {
+      "text": "In a code, A = Z, B = Y, C = X. How is BAD written?",
+      "options": {
+        "A": "YZX",
+        "B": "ZYW",
+        "C": "XZW",
+        "D": "YZW"
+      },
+      "answer": "D",
+      "explanation": "B→Y, A→Z, D→W.",
+      "id": "scholastic-aptitude-coding-decoding-q3"
+    },
+    {
+      "text": "If SCHOOL is written as LOOHCS, how is CLASS written?",
+      "options": {
+        "A": "SALCS",
+        "B": "SSALC",
+        "C": "CSSAL",
+        "D": "LCASS"
+      },
+      "answer": "B",
+      "explanation": "The word is reversed.",
+      "id": "scholastic-aptitude-coding-decoding-q4"
+    },
+    {
+      "text": "If 'GO' = 7-15, then 'TEN' =",
+      "options": {
+        "A": "20-5-14",
+        "B": "19-5-14",
+        "C": "20-4-14",
+        "D": "20-5-13"
+      },
+      "answer": "A",
+      "explanation": "Letter positions.",
+      "id": "scholastic-aptitude-coding-decoding-q5"
+    },
+    {
+      "text": "If each letter moves back 2 (C→A), how is 'FIG' coded?",
+      "options": {
+        "A": "HKI",
+        "B": "EHF",
+        "C": "DGE",
+        "D": "DFE"
+      },
+      "answer": "C",
+      "explanation": "F→D, I→G, G→E.",
+      "id": "scholastic-aptitude-coding-decoding-q6"
+    },
+    {
+      "text": "If DOG is coded EPH, CAT is coded:",
+      "options": {
+        "A": "BZS",
+        "B": "DBU",
+        "C": "DCU",
+        "D": "ECV"
+      },
+      "answer": "B",
+      "explanation": "+1.",
+      "id": "scholastic-aptitude-coding-decoding-q7"
+    },
+    {
+      "text": "If A = 1, B = 2..., what is the sum for BED?",
+      "options": {
+        "A": "10",
+        "B": "12",
+        "C": "9",
+        "D": "11"
+      },
+      "answer": "D",
+      "explanation": "2 + 5 + 4.",
+      "id": "scholastic-aptitude-coding-decoding-q8"
+    },
+    {
+      "text": "Using opposite letters (A↔Z), the code for 'BOY' is:",
+      "options": {
+        "A": "XKA",
+        "B": "YLB",
+        "C": "ZLB",
+        "D": "YMB"
+      },
+      "answer": "B",
+      "explanation": "B→Y, O→L, Y→B.",
+      "id": "scholastic-aptitude-coding-decoding-q9"
+    },
+    {
+      "text": "If MANGO = OCPIQ, then LEMON = ?",
+      "options": {
+        "A": "NGOQP",
+        "B": "NGOPQ",
+        "C": "MGOQP",
+        "D": "NHOQP"
+      },
+      "answer": "A",
+      "explanation": "+2 each.",
+      "id": "scholastic-aptitude-coding-decoding-q10"
+    },
+    {
+      "text": "If 'sky is blue' = 'ta ra na' and 'blue sea' = 'na ka', the code for 'blue' is:",
+      "options": {
+        "A": "ta",
+        "B": "ra",
+        "C": "na",
+        "D": "ka"
+      },
+      "answer": "C",
+      "explanation": "Common.",
+      "id": "scholastic-aptitude-coding-decoding-q11"
+    },
+    {
+      "text": "If red is called green, green is called yellow, and yellow is called white, what is the colour of grass called?",
+      "options": {
+        "A": "yellow",
+        "B": "green",
+        "C": "white",
+        "D": "red"
+      },
+      "answer": "A",
+      "explanation": "Grass is green, called yellow.",
+      "id": "scholastic-aptitude-coding-decoding-q12"
+    },
+    {
+      "id": "scholastic-aptitude-coding-decoding-q13",
+      "text": "If CAT is coded as DBU, how is DOG coded?",
+      "options": {
+        "A": "EOG",
+        "B": "CNF",
+        "C": "DPH",
+        "D": "EPH"
+      },
+      "answer": "D",
+      "explanation": "Each letter moves one place forward: D→E, O→P, G→H."
+    },
+    {
+      "id": "scholastic-aptitude-coding-decoding-q14",
+      "text": "In a certain code, MANGO is written as NBOHP. How is APPLE written in that code?",
+      "options": {
+        "A": "BQQLF",
+        "B": "BQQMF",
+        "C": "ZOOKD",
+        "D": "BPPMF"
+      },
+      "answer": "B",
+      "explanation": "Each letter moves one place forward: A→B, P→Q, P→Q, L→M, E→F."
+    },
+    {
+      "id": "scholastic-aptitude-coding-decoding-q15",
+      "text": "If A = 1, B = 2, C = 3 and so on, what is the sum of the letters of BAD?",
+      "options": {
+        "A": "6",
+        "B": "7",
+        "C": "8",
+        "D": "9"
+      },
+      "answer": "B",
+      "explanation": "B + A + D = 2 + 1 + 4 = 7."
+    },
+    {
+      "id": "scholastic-aptitude-coding-decoding-q16",
+      "text": "If FIRE is coded as ERIF, how is WATER coded?",
+      "options": {
+        "A": "RETAW",
+        "B": "WETAR",
+        "C": "RETWA",
+        "D": "ERTAW"
+      },
+      "answer": "A",
+      "explanation": "The letters are written in reverse order."
+    },
+    {
+      "id": "scholastic-aptitude-coding-decoding-q17",
+      "text": "In a code, \"sky is blue\" is written \"ta na pa\" and \"is it blue\" is written \"na pa lo\". What is the code for \"sky\"?",
+      "options": {
+        "A": "ta",
+        "B": "na",
+        "C": "pa",
+        "D": "lo"
+      },
+      "answer": "A",
+      "explanation": "\"is\" and \"blue\" appear in both sentences, as do \"na\" and \"pa\". The remaining word \"sky\" must be \"ta\"."
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "id": "mathematics-real-numbers",
+  "summary": "Irrational numbers, the real number line, absolute value, radicals and their simplification, and exponents.",
+  "keyPoints": [
+    "An irrational number cannot be written as p/q; its decimal neither terminates nor repeats (√2, π, √5).",
+    "Real numbers ℝ = rational ∪ irrational; every real number is a point on the number line.",
+    "|x| is the distance of x from 0: |x| = x if x ≥ 0 and −x if x < 0.",
+    "√(ab) = √a·√b and √(a/b) = √a/√b for a, b ≥ 0; only like radicals can be added.",
+    "Rationalising: multiply by the conjugate, e.g. 1/(√3 − 1) × (√3 + 1)/(√3 + 1) = (√3 + 1)/2."
+  ],
+  "notes": [
+    {
+      "heading": "Laws of exponents",
+      "body": "aᵐ·aⁿ = aᵐ⁺ⁿ; aᵐ/aⁿ = aᵐ⁻ⁿ; (aᵐ)ⁿ = aᵐⁿ; a⁰ = 1; a⁻ⁿ = 1/aⁿ; a^(m/n) = ⁿ√(aᵐ)."
+    },
+    {
+      "heading": "Simplifying radicals",
+      "body": "√72 = √(36·2) = 6√2. √12 + √27 = 2√3 + 3√3 = 5√3.\nScientific notation: a × 10ⁿ with 1 ≤ a < 10, e.g. 0.00045 = 4.5 × 10⁻⁴."
+    },
+    {
+      "heading": "The real number system",
+      "body": "- **Natural numbers** ℕ = {1, 2, 3, ...}\n- **Whole numbers** = {0, 1, 2, ...}\n- **Integers** ℤ = {..., −2, −1, 0, 1, 2, ...}\n- **Rational numbers** ℚ: can be written as a/b (a, b integers, b ≠ 0). Their decimals **terminate** (0.75) or **repeat** (0.333...).\n- **Irrational numbers**: cannot be written as a fraction; decimals **never end and never repeat**: √2, √3, π, e, 0.1010010001...\n- **Real numbers** ℝ = rational ∪ irrational.\n\nℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ.\n\n√n is irrational unless n is a perfect square. The sum of a rational and an irrational number is **irrational**; the product of two irrationals may be rational (√2 × √2 = 2)."
+    },
+    {
+      "heading": "Rationalising denominators",
+      "body": "To remove a root from the denominator:\n- **Single root**: multiply top and bottom by that root: 6/√3 = 6√3/3 = **2√3**.\n- **Binomial**: multiply by the **conjugate** (a + √b ↔ a − √b), using (a + √b)(a − √b) = a² − b:\n  1/(2 + √3) = (2 − √3)/((2 + √3)(2 − √3)) = (2 − √3)/(4 − 3) = **2 − √3**.\n\nAlso: (√a + √b)(√a − √b) = a − b."
+    },
+    {
+      "heading": "Absolute value and intervals",
+      "body": "**Absolute value** |x| is the distance from 0: |−5| = 5, |3| = 3.\n- |x| = a → x = a or x = −a.\n- |x| < a → −a < x < a.\n- |x| > a → x < −a or x > a.\n\n**Interval notation**:\n- (a, b): a < x < b (open)\n- [a, b]: a ≤ x ≤ b (closed)\n- [a, b): a ≤ x < b\n- (a, ∞): x > a; (−∞, b]: x ≤ b\n\n**Scientific notation**: a × 10ⁿ with 1 ≤ a < 10: 0.00042 = 4.2 × 10⁻⁴; 6 500 000 = 6.5 × 10⁶."
+    },
+    {
+      "heading": "Irrational numbers and proofs",
+      "body": "An **irrational number** cannot be written as p/q; its decimal neither terminates nor repeats. Examples: √2 = 1.41421…, √3, √5, π = 3.14159…, e = 2.71828…, and 0.1010010001… (pattern but no repeating block).\n\n**√n is irrational unless n is a perfect square.** √16 = 4 is rational; √15 is irrational.\n\n**Proof that √2 is irrational (by contradiction)**:\n1. Suppose √2 = p/q in lowest terms.\n2. Then 2 = p²/q², so p² = 2q² — p² is even, so p is even. Write p = 2k.\n3. Then 4k² = 2q², so q² = 2k² — q is even too.\n4. Both p and q are even, contradicting 'lowest terms'. So √2 is irrational.\n\n**Operations**:\n- rational + irrational = irrational (3 + √2).\n- non-zero rational × irrational = irrational (5√3).\n- irrational + irrational may be rational: √2 + (−√2) = 0.\n- irrational × irrational may be rational: √2 × √8 = √16 = 4.\n\n**Locating on the number line**: √2 can be constructed as the diagonal of a 1 × 1 square; √5 as the hypotenuse of a 1 × 2 right triangle.\n\n**Estimating roots**: √50 lies between 7 (√49) and 8 (√64), close to 7.07.\n\n**The real numbers** ℝ = rationals ∪ irrationals; they fill the whole number line (completeness). ℝ is closed under +, −, ×, and ÷ by non-zero numbers."
+    },
+    {
+      "heading": "Surds and exponents: worked problems",
+      "body": "**Rules for surds** (a, b ≥ 0):\n- √(ab) = √a × √b; √(a/b) = √a/√b.\n- Only like surds add: 3√2 + 5√2 = 8√2; but √2 + √3 cannot be simplified.\n- (√a)² = a.\n\n**Simplify** √72 + √50 − √18 = 6√2 + 5√2 − 3√2 = **8√2**.\n\n**Expand** (2 + √3)(2 − √3) = 4 − 3 = **1** — the **conjugate** product removes the surd.\n(3 + √2)² = 9 + 6√2 + 2 = 11 + 6√2.\n\n**Rationalise** 6/(3 − √3): multiply by the conjugate (3 + √3): 6(3 + √3)/(9 − 3) = 6(3 + √3)/6 = **3 + √3**.\n\n**Rational exponents**: a^(m/n) = (ⁿ√a)^m.\n- 27^(2/3) = (∛27)² = 3² = 9.\n- 16^(−3/4) = 1/(⁴√16)³ = 1/8.\n- (8/27)^(−1/3) = (27/8)^(1/3) = 3/2.\n\n**Solving exponential equations by matching bases**: 4^(x+1) = 8^x → 2^(2x+2) = 2^(3x) → 2x + 2 = 3x → x = 2.\n\n**Scientific notation**: a × 10ⁿ with 1 ≤ a < 10. (3 × 10⁴)(5 × 10⁻⁷) = 15 × 10⁻³ = 1.5 × 10⁻².\n\n**Absolute value**: |x| is the distance from 0. |x − 3| < 2 means −2 < x − 3 < 2, i.e. 1 < x < 5. |x| ≥ 4 means x ≤ −4 or x ≥ 4.\n\n**Trap**: √(x²) = |x|, not x. √((−5)²) = 5."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Product of powers",
+      "formula": "aᵐ·aⁿ = aᵐ⁺ⁿ",
+      "where": ""
+    },
+    {
+      "name": "Negative exponent",
+      "formula": "a⁻ⁿ = 1/aⁿ",
+      "where": ""
+    },
+    {
+      "name": "Fractional exponent",
+      "formula": "a^(m/n) = ⁿ√(aᵐ)",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "Simplify √50 + √18 − √8.",
+      "solution": "√50 = 5√2, √18 = 3√2, √8 = 2√2.\nTotal = 5√2 + 3√2 − 2√2 = 6√2."
+    },
+    {
+      "question": "Rationalise 4/(√5 − 1).",
+      "solution": "Multiply by (√5 + 1)/(√5 + 1): 4(√5 + 1)/(5 − 1) = 4(√5 + 1)/4 = √5 + 1."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-real-numbers-fc1",
+      "front": "Irrational number",
+      "back": "A real number that cannot be written as p/q."
+    },
+    {
+      "id": "mathematics-real-numbers-fc2",
+      "front": "Examples of irrational numbers",
+      "back": "√2, √3, π."
+    },
+    {
+      "id": "mathematics-real-numbers-fc3",
+      "front": "|−7|",
+      "back": "7."
+    },
+    {
+      "id": "mathematics-real-numbers-fc4",
+      "front": "a⁰",
+      "back": "1 (a ≠ 0)."
+    },
+    {
+      "id": "mathematics-real-numbers-fc5",
+      "front": "a^(m/n)",
+      "back": "ⁿ√(aᵐ)."
+    },
+    {
+      "id": "mathematics-real-numbers-fc6",
+      "front": "Simplify √50",
+      "back": "5√2."
+    },
+    {
+      "id": "mathematics-real-numbers-fc7",
+      "front": "Rationalise 1/√2",
+      "back": "√2/2."
+    },
+    {
+      "id": "mathematics-real-numbers-fc8",
+      "front": "Conjugate of 3 + √2",
+      "back": "3 − √2."
+    },
+    {
+      "id": "mathematics-real-numbers-fc9",
+      "front": "|x| < a means",
+      "back": "−a < x < a."
+    },
+    {
+      "id": "mathematics-real-numbers-fc10",
+      "front": "Scientific notation of 0.0052",
+      "back": "5.2 × 10⁻³."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which number is irrational?",
+      "options": {
+        "A": "0.25",
+        "B": "√7",
+        "C": "√16",
+        "D": "22/7"
+      },
+      "answer": "B",
+      "explanation": "7 is not a perfect square.",
+      "id": "mathematics-real-numbers-q1"
+    },
+    {
+      "text": "Simplify √18 + √8.",
+      "options": {
+        "A": "√26",
+        "B": "5√2",
+        "C": "2√13",
+        "D": "6√2"
+      },
+      "answer": "B",
+      "explanation": "3√2 + 2√2.",
+      "id": "mathematics-real-numbers-q2"
+    },
+    {
+      "text": "8^(2/3) =",
+      "options": {
+        "A": "16/3",
+        "B": "2",
+        "C": "64",
+        "D": "4"
+      },
+      "answer": "D",
+      "explanation": "(∛8)² = 2² = 4.",
+      "id": "mathematics-real-numbers-q3"
+    },
+    {
+      "text": "2/(√5 + √3) simplifies to:",
+      "options": {
+        "A": "√5 − √3",
+        "B": "√5 + √3",
+        "C": "(√5 − √3)/2",
+        "D": "2√2"
+      },
+      "answer": "A",
+      "explanation": "Multiply by √5 − √3: 2(√5 − √3)/(5 − 3).",
+      "id": "mathematics-real-numbers-q4"
+    },
+    {
+      "text": "|3 − 8| + |−2| =",
+      "options": {
+        "A": "3",
+        "B": "−3",
+        "C": "7",
+        "D": "13"
+      },
+      "answer": "C",
+      "explanation": "5 + 2 = 7.",
+      "id": "mathematics-real-numbers-q5"
+    },
+    {
+      "text": "Simplify √12 + √27.",
+      "options": {
+        "A": "5√3",
+        "B": "√39",
+        "C": "6√3",
+        "D": "13√3"
+      },
+      "answer": "A",
+      "explanation": "2√3 + 3√3.",
+      "id": "mathematics-real-numbers-q6"
+    },
+    {
+      "text": "Rationalise 1/(3 − √2).",
+      "options": {
+        "A": "(3 − √2)/7",
+        "B": "(3 + √2)/11",
+        "C": "(3 + √2)/7",
+        "D": "3 + √2"
+      },
+      "answer": "C",
+      "explanation": "9 − 2 = 7.",
+      "id": "mathematics-real-numbers-q7"
+    },
+    {
+      "text": "The solution of |x − 2| < 3 is:",
+      "options": {
+        "A": "x < 5",
+        "B": "x > −1",
+        "C": "−5 < x < 1",
+        "D": "−1 < x < 5"
+      },
+      "answer": "D",
+      "explanation": "−3 < x − 2 < 3.",
+      "id": "mathematics-real-numbers-q8"
+    },
+    {
+      "text": "45 000 000 in scientific notation is:",
+      "options": {
+        "A": "4.5 × 10⁶",
+        "B": "45 × 10⁶",
+        "C": "4.5 × 10⁷",
+        "D": "0.45 × 10⁸"
+      },
+      "answer": "C",
+      "explanation": "Seven places.",
+      "id": "mathematics-real-numbers-q9"
+    },
+    {
+      "id": "mathematics-real-numbers-q10",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q14.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-real-numbers-q11",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q15.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-real-numbers-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q35.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "The denominator is 5√2 − 2√3; multiplying by its conjugate, (5√2 + 2√3)/(5√2 + 2√3), removes the roots: (5√2)² − (2√3)² = 50 − 12 = 38. (The worksheet key gives D.)",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-real-numbers-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q36.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-real-numbers-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q18.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-real-numbers-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q57.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "If r − t were rational, t = r − (r − t) would be rational, which is impossible. The others can be rational: √(1 + 3) = 2, 0 × t = 0, and 1 + (√2)² = 3.",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-real-numbers-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q3.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "mathematics-real-numbers-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q4.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

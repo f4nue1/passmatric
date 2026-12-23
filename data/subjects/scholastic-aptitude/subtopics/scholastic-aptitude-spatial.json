@@ -1,0 +1,290 @@
+{
+  "id": "scholastic-aptitude-spatial",
+  "summary": "Spatial visualisation: paper folding and cutting, cube nets, mirror and water images, rotation of figures and counting shapes.",
+  "keyPoints": [
+    "Mirror image: left and right are reversed; top and bottom stay the same.",
+    "Water image: top and bottom are reversed; left and right stay the same.",
+    "A cube has 6 faces, 12 edges and 8 vertices; opposite faces never touch in a net.",
+    "In a net laid in a row of four squares, faces 1 and 3, and 2 and 4, are opposite.",
+    "Paper folding: unfold step by step, reflecting holes across each fold line."
+  ],
+  "notes": [
+    {
+      "heading": "Counting figures",
+      "body": "Number of rectangles in an m × n grid = C(m+1, 2) × C(n+1, 2). Squares in a 3 × 3 grid: 9 + 4 + 1 = 14.\nTriangles in a triangle divided by one line from a vertex: 3."
+    },
+    {
+      "heading": "Clock mirror images",
+      "body": "Mirror time = 11:60 − actual time (for times between 1 and 11). A clock showing 3:15 appears as 8:45 in a mirror."
+    },
+    {
+      "heading": "Mirror and water images",
+      "body": "- **Mirror image** (vertical mirror on the side): **left and right swap**, top and bottom stay. The letter *b* becomes *d*; *p* becomes *q*.\n- **Water image** (horizontal mirror below): **top and bottom swap**, left and right stay. *b* becomes *p*; *M* becomes *W*.\n- Letters symmetric about a vertical axis look the same in a mirror: **A, H, I, M, O, T, U, V, W, X, Y**.\n- Letters symmetric about a horizontal axis look the same in water: **B, C, D, E, H, I, K, O, X**.\n\n**Clock in a mirror**: actual time = **11:60 − mirror time** (i.e. 12:00 − time). Mirror shows 3:15 → actual = 11:60 − 3:15 = **8:45**."
+    },
+    {
+      "heading": "Cubes, nets and dice",
+      "body": "- A cube has **6 faces, 12 edges, 8 vertices**.\n- A **net** is a flat pattern that folds into a 3D shape. There are **11** different nets of a cube.\n- In a net, faces that are **separated by one face in a straight line** become **opposite** faces.\n- On a standard die, **opposite faces add up to 7** (1–6, 2–5, 3–4).\n\n**Painted cube problems**: a cube of side n is painted and cut into n³ small cubes:\n- 3 faces painted: **8** (corners)\n- 2 faces: **12(n − 2)** (edges)\n- 1 face: **6(n − 2)²** (face centres)\n- 0 faces: **(n − 2)³** (inside)\n*For n = 4: 8, 24, 24, 8 (total 64).*"
+    },
+    {
+      "heading": "Counting figures and paper folding",
+      "body": "**Counting triangles**: a triangle divided by lines from one vertex to the opposite side into n small triangles contains **n(n+1)/2** triangles. (3 lines → 4 parts → 10 triangles.)\n\n**Counting squares in an n × n grid**: 1² + 2² + ... + n². (3 × 3 grid → 1 + 4 + 9 = **14** squares.)\n\n**Counting rectangles in an m × n grid**: C(m+1, 2) × C(n+1, 2). (2 × 3 grid → 3 × 6 = **18**.)\n\n**Paper folding and punching**: unfold step by step — each fold doubles the holes, mirrored across the fold line.\n\n**Rotation**: rotating a figure 90° clockwise moves the top to the right side."
+    },
+    {
+      "heading": "Practice: cubes, dice and painted-cube problems",
+      "body": "**1. Painted cube**: *A cube is painted red on all faces and then cut into 27 equal small cubes (3 × 3 × 3). How many small cubes have (a) 3 faces painted, (b) 2 faces painted, (c) 1 face painted, (d) no faces painted?*\n\n**Answers** (for an *n* × *n* × *n* cube, here *n* = 3):\n- (a) **3 faces** — the **corners**: always **8**.\n- (b) **2 faces** — along the **edges** (excluding corners): 12 × (*n* − 2) = 12 × 1 = **12**.\n- (c) **1 face** — the **centre of each face**: 6 × (*n* − 2)² = 6 × 1 = **6**.\n- (d) **No faces** — the **inside**: (*n* − 2)³ = 1³ = **1**.\n- Check: 8 + 12 + 6 + 1 = **27** ✓.\n- For *n* = 4 (64 cubes): 8, 24, 24, 8.\n\n**2. Standard die**: opposite faces add to **7** (1–6, 2–5, 3–4). *If 2 is on top, what is on the bottom?* → **5**.\n\n**3. Die positions**: *Two views of the same die show: View 1 — top 1, front 2, right 3. View 2 — top 1, front 3, right 5. Which number is opposite 2?*\n- The faces adjacent to 1 are 2, 3, 5 (and two others). Rotating from view 1 to view 2 about the vertical axis moves 3 to the front, so 5 is now on the right — meaning 5 was at the back in view 1, **opposite 2**. → **5**.\n- (Consistent with the standard die rule 2 + 5 = 7.)\n\n**4. Nets of a cube**: a cube has **11** distinct nets. A net **cannot** be folded into a cube if:\n- It has **more than 4 squares in a row**.\n- **Four squares form a 2 × 2 block**.\n- Two squares would end up on the **same** face position when folded.\n- In a valid net, faces that are **opposite** each other are never adjacent in the net; in a straight row of squares, the **1st and 3rd** squares become opposite faces.\n\n**5. Counting cubes in a stack**: count layer by layer, including **hidden cubes** that support visible ones (a cube cannot float)."
+    },
+    {
+      "heading": "Practice: mirror images, paper folding and counting figures",
+      "body": "**1. Mirror images**:\n- In a **vertical mirror** (placed to the right or left), left and right are reversed; top and bottom stay the same. The word *EXAM* becomes *MAXE* written backwards, with each letter reversed (Ǝ for E).\n- Letters that look the **same in a vertical mirror** (vertical symmetry): **A, H, I, M, O, T, U, V, W, X, Y**.\n- In a **horizontal mirror** (water image), top and bottom are reversed. Letters unchanged: **B, C, D, E, H, I, K, O, X**.\n- **Clock in a mirror**: mirror time = **11:60 − actual time** (i.e. 12:00 minus the time). *A clock shows 3:20; its mirror image shows* 11:60 − 3:20 = **8:40**. For times after 11:60 (e.g. 12:15), subtract from 23:60 instead.\n\n**2. Paper folding and punching**:\n- *A square sheet is folded in half (left to right), then a hole is punched. When unfolded, there are **2** holes, placed symmetrically about the fold line.*\n- *Folded in half twice (into quarters) and punched once → **4** holes when opened.*\n- Each fold **doubles** the number of holes; holes are **mirror images** across each fold line.\n\n**3. Counting triangles**:\n- *A triangle with one line drawn from the top vertex to the base* → **3** triangles (2 small + 1 large).\n- *A triangle with *n* lines drawn from the top vertex to the base* (dividing the base into *n* + 1 segments) → number of triangles = (*n* + 1)(*n* + 2)/2. For 2 lines: 3 × 4 / 2 = **6**.\n- *A square with both diagonals* → **8** triangles (4 small + 4 made of two small ones).\n\n**4. Counting squares in a grid**:\n- In an *n* × *n* grid, total squares = 1² + 2² + … + *n*². A 3 × 3 grid: 9 + 4 + 1 = **14**; a 4 × 4 grid: 16 + 9 + 4 + 1 = **30**.\n- Counting **rectangles** in an *m* × *n* grid = C(*m*+1, 2) × C(*n*+1, 2). A 2 × 2 grid: 3 × 3 = **9** rectangles (including squares).\n\n**Method**: count **systematically** — by size (smallest first) or by labelling each region with a letter and listing combinations. Random counting leads to missed or double-counted figures."
+    }
+  ],
+  "examples": [
+    {
+      "question": "A wall clock seen in a mirror shows 4:20. What is the actual time?",
+      "solution": "Actual = 11:60 − 4:20 = 7:40."
+    },
+    {
+      "question": "A 3 cm cube is painted red and cut into 1 cm cubes. How many small cubes have exactly two painted faces?",
+      "solution": "n = 3: two faces = 12(n − 2) = 12 × 1 = 12 cubes."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "scholastic-aptitude-spatial-fc1",
+      "front": "Mirror image reverses",
+      "back": "Left and right."
+    },
+    {
+      "id": "scholastic-aptitude-spatial-fc2",
+      "front": "Water image reverses",
+      "back": "Top and bottom."
+    },
+    {
+      "id": "scholastic-aptitude-spatial-fc3",
+      "front": "Faces, edges, vertices of a cube",
+      "back": "6, 12, 8."
+    },
+    {
+      "id": "scholastic-aptitude-spatial-fc4",
+      "front": "Squares in a 3 × 3 grid",
+      "back": "14."
+    },
+    {
+      "id": "scholastic-aptitude-spatial-fc5",
+      "front": "Mirror image of 3:15 on a clock",
+      "back": "8:45."
+    },
+    {
+      "id": "scholastic-aptitude-spatial-fc6",
+      "front": "Opposite faces in a cube net",
+      "back": "Never share an edge."
+    },
+    {
+      "id": "scholastic-aptitude-spatial-fc7",
+      "front": "Mirror image effect",
+      "back": "Left and right swap."
+    },
+    {
+      "id": "scholastic-aptitude-spatial-fc8",
+      "front": "Water image effect",
+      "back": "Top and bottom swap."
+    },
+    {
+      "id": "scholastic-aptitude-spatial-fc9",
+      "front": "Actual time from mirror clock",
+      "back": "11:60 − mirror time."
+    },
+    {
+      "id": "scholastic-aptitude-spatial-fc10",
+      "front": "Opposite faces of a die add to",
+      "back": "7."
+    },
+    {
+      "id": "scholastic-aptitude-spatial-fc11",
+      "front": "Corner cubes with 3 painted faces",
+      "back": "Always 8."
+    }
+  ],
+  "questions": [
+    {
+      "text": "How many edges does a cube have?",
+      "options": {
+        "A": "12",
+        "B": "6",
+        "C": "8",
+        "D": "24"
+      },
+      "answer": "A",
+      "explanation": "12 edges.",
+      "id": "scholastic-aptitude-spatial-q1"
+    },
+    {
+      "text": "In a mirror, the word 'BAD' appears as:",
+      "options": {
+        "A": "DAB written normally",
+        "B": "BAD written backwards with each letter flipped",
+        "C": "BAD upside down",
+        "D": "the same"
+      },
+      "answer": "B",
+      "explanation": "Mirror reverses left and right.",
+      "id": "scholastic-aptitude-spatial-q2"
+    },
+    {
+      "text": "A clock shows 2:30. Its mirror image shows:",
+      "options": {
+        "A": "10:30",
+        "B": "9:00",
+        "C": "3:30",
+        "D": "9:30"
+      },
+      "answer": "D",
+      "explanation": "11:60 − 2:30 = 9:30.",
+      "id": "scholastic-aptitude-spatial-q3"
+    },
+    {
+      "text": "How many squares are in a 2 × 2 grid?",
+      "options": {
+        "A": "4",
+        "B": "6",
+        "C": "5",
+        "D": "8"
+      },
+      "answer": "C",
+      "explanation": "4 small + 1 large.",
+      "id": "scholastic-aptitude-spatial-q4"
+    },
+    {
+      "text": "A square paper is folded in half once and one hole is punched. When unfolded, it has:",
+      "options": {
+        "A": "2 holes",
+        "B": "1 hole",
+        "C": "4 holes",
+        "D": "3 holes"
+      },
+      "answer": "A",
+      "explanation": "The hole is reflected across the fold.",
+      "id": "scholastic-aptitude-spatial-q5"
+    },
+    {
+      "text": "Which letter looks the same in a vertical mirror?",
+      "options": {
+        "A": "F",
+        "B": "A",
+        "C": "R",
+        "D": "J"
+      },
+      "answer": "B",
+      "explanation": "A is symmetric about a vertical line.",
+      "id": "scholastic-aptitude-spatial-q6"
+    },
+    {
+      "text": "A clock in a mirror shows 2:30. The actual time is:",
+      "options": {
+        "A": "10:30",
+        "B": "9:00",
+        "C": "2:30",
+        "D": "9:30"
+      },
+      "answer": "D",
+      "explanation": "11:60 − 2:30.",
+      "id": "scholastic-aptitude-spatial-q7"
+    },
+    {
+      "text": "On a standard die, the face opposite 2 is:",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "3"
+      },
+      "answer": "B",
+      "explanation": "Sum 7.",
+      "id": "scholastic-aptitude-spatial-q8"
+    },
+    {
+      "text": "A 4 × 4 × 4 painted cube is cut into unit cubes. How many have no paint?",
+      "options": {
+        "A": "4",
+        "B": "16",
+        "C": "8",
+        "D": "27"
+      },
+      "answer": "C",
+      "explanation": "(4−2)³.",
+      "id": "scholastic-aptitude-spatial-q9"
+    },
+    {
+      "text": "Which letter looks the same in a mirror (vertical axis)?",
+      "options": {
+        "A": "B",
+        "B": "A",
+        "C": "C",
+        "D": "E"
+      },
+      "answer": "B",
+      "explanation": "Vertical symmetry.",
+      "id": "scholastic-aptitude-spatial-q10"
+    },
+    {
+      "text": "A cube has how many edges?",
+      "options": {
+        "A": "6",
+        "B": "8",
+        "C": "24",
+        "D": "12"
+      },
+      "answer": "D",
+      "explanation": "12.",
+      "id": "scholastic-aptitude-spatial-q11"
+    },
+    {
+      "id": "scholastic-aptitude-spatial-q12",
+      "text": "A cube painted on all faces is cut into 27 equal small cubes. How many small cubes have paint on exactly two faces?",
+      "options": {
+        "A": "1",
+        "B": "6",
+        "C": "8",
+        "D": "12"
+      },
+      "answer": "D",
+      "explanation": "The cubes with exactly two painted faces sit in the middle of each of the 12 edges."
+    },
+    {
+      "id": "scholastic-aptitude-spatial-q13",
+      "text": "What is the smaller angle between the hour and minute hands of a clock at 4:30?",
+      "options": {
+        "A": "30°",
+        "B": "90°",
+        "C": "60°",
+        "D": "45°"
+      },
+      "answer": "D",
+      "explanation": "The minute hand is at 180°. The hour hand is at 4 × 30° + 15° = 135°. The difference is 45°."
+    },
+    {
+      "id": "scholastic-aptitude-spatial-q14",
+      "text": "How many edges does a triangular prism have?",
+      "options": {
+        "A": "5",
+        "B": "6",
+        "C": "9",
+        "D": "12"
+      },
+      "answer": "C",
+      "explanation": "It has 3 edges on each triangular end plus 3 edges joining the ends: 9."
+    },
+    {
+      "id": "scholastic-aptitude-spatial-q15",
+      "text": "A square sheet of paper is folded in half twice. One hole is punched through all the layers. How many holes are there when the paper is unfolded?",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "6",
+        "D": "8"
+      },
+      "answer": "B",
+      "explanation": "Two folds make 4 layers, so one punch makes 4 holes."
+    }
+  ]
+}

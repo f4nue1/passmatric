@@ -1,0 +1,249 @@
+{
+  "id": "economics-consumer-equilibrium",
+  "summary": "Consumer equilibrium in the ordinal approach, income and price effects, and deriving the demand curve.",
+  "keyPoints": [
+    "The consumer is in equilibrium where the budget line is tangent to the highest attainable indifference curve.",
+    "At equilibrium, MRS = Px/Py (slope of the indifference curve equals slope of the budget line).",
+    "Income–consumption curve: equilibrium points as income changes (normal goods: more bought as income rises; inferior goods: less).",
+    "Price–consumption curve: equilibrium points as the price of one good changes; it is used to derive the demand curve.",
+    "A price change has a substitution effect and an income effect."
+  ],
+  "notes": [
+    {
+      "heading": "Substitution and income effects",
+      "body": "When the price of X falls, X becomes relatively cheaper (substitution effect: buy more X) and real income rises (income effect: buy more X if normal). For Giffen goods the income effect outweighs the substitution effect, so demand rises with price."
+    },
+    {
+      "heading": "Normal and inferior goods",
+      "body": "Normal good: demand rises with income. Inferior good: demand falls as income rises (e.g. cheaper staple foods replaced by preferred foods)."
+    },
+    {
+      "heading": "Finding equilibrium step by step",
+      "body": "1. Draw the **budget line** from income and prices.\n2. Draw the **indifference map**.\n3. Find the **highest** indifference curve that **touches** the budget line.\n4. At the tangency point, **slope of IC = slope of budget line**: MRSxy = MUx/MUy = Px/Py.\n\nPoints where the budget line **cuts** an IC are not optimal: the consumer can reach a higher curve by changing the mix. Points beyond the budget line are unaffordable."
+    },
+    {
+      "heading": "Income effect and Engel curve",
+      "body": "When income rises (prices constant), the budget line shifts out and equilibrium moves to a higher IC.\n- Joining the equilibrium points gives the **income-consumption curve (ICC)**.\n- For a **normal good**, ICC slopes upward; for an **inferior good**, it bends back.\n- An **Engel curve** plots quantity demanded against income.\n\n**Engel's law**: as income rises, the **share** of income spent on food falls (though the amount may rise)."
+    },
+    {
+      "heading": "Price effect = substitution + income effects",
+      "body": "When the price of X falls:\n- **Substitution effect**: X is relatively cheaper → buy more X (always works this way).\n- **Income effect**: real income rises → buy more X if normal, less if inferior.\n\n- Normal good: + , + → quantity rises.\n- Inferior good: + , − (smaller) → quantity still rises.\n- Giffen good: + , − (larger) → quantity **falls** when price falls (rare; very poor consumers and staple goods)."
+    },
+    {
+      "heading": "Price consumption curve and deriving demand",
+      "body": "**Consumer equilibrium** (ordinal approach) occurs where the **budget line is tangent to the highest attainable indifference curve**: **MRSxy = Px/Py**.\n\n**Income consumption curve (ICC)**: joins the equilibrium points as **income changes** with prices constant (the budget line shifts parallel).\n- For **normal goods**, the ICC slopes **upward** — consumption of both goods rises with income.\n- If good X is **inferior**, the ICC bends backward toward the Y-axis — less X is bought as income rises (e.g. a household switching from cheap maize to teff or rice as income rises).\n- The **Engel curve** (after Ernst Engel) plots quantity demanded against income. **Engel's law**: as income rises, the **proportion** of income spent on food **falls** (even if total food spending rises) — which is why poor households in Ethiopia spend a large share of their budget on food.\n\n**Price consumption curve (PCC)**: joins the equilibrium points as the **price of one good changes** (the budget line rotates).\n- When the price of X falls, the budget line pivots outward and the consumer reaches a higher IC, usually buying more X.\n- Plotting each price of X against the quantity of X chosen gives the **individual demand curve**, which normally slopes downward.\n\n**Example**: income 120 birr, Py = 10 birr. When Px = 20, equilibrium is 3 units of X; when Px falls to 15, 4 units; when Px falls to 10, 6 units. The demand schedule (P, Q) = (20, 3), (15, 4), (10, 6) gives a downward-sloping demand curve.\n\n**Market demand** is the **horizontal sum** of all individual demand curves — at each price, add the quantities demanded by all consumers.\n\n**Corner solutions**: sometimes a consumer spends all income on one good (if the IC is flatter or steeper than the budget line everywhere) — e.g. someone who does not drink coffee at all at any price."
+    },
+    {
+      "heading": "Giffen goods and the decomposition of price effects",
+      "body": "**Price effect = substitution effect + income effect**.\n\n**Substitution effect**: when the price of X falls, X becomes **relatively cheaper** than Y; holding real income (satisfaction) constant, the consumer substitutes X for Y. The substitution effect is **always negative** in relation to price — a fall in price always increases quantity demanded through this effect.\n\n**Income effect**: a fall in the price of X increases the consumer's **real income (purchasing power)** — they can now buy more with the same money.\n- **Normal good**: higher real income → buy **more** X (income effect works in the same direction as the substitution effect).\n- **Inferior good**: higher real income → buy **less** X (income effect works against the substitution effect).\n\n**Hicksian method** of separating the effects: after the price fall, draw a **compensating budget line** parallel to the new budget line but tangent to the **original** IC (taking away just enough income to keep the consumer at the old satisfaction level). The movement along the original IC is the **substitution effect**; the movement from the compensated line to the new equilibrium is the **income effect**.\n\n**Three cases when the price of X falls**:\n1. **Normal good**: both effects increase quantity demanded → demand curve slopes **downward** (the usual case).\n2. **Inferior (non-Giffen) good**: the negative income effect is **smaller** than the substitution effect → quantity still rises; demand still slopes downward.\n3. **Giffen good**: a strongly inferior good with a **negative income effect larger than the substitution effect** → quantity demanded **falls** when price falls; the demand curve slopes **upward**.\n\n**Giffen goods** are named after Sir Robert Giffen, who reportedly observed that poor families in 19th-century Britain bought **more bread** when its price rose, because they could no longer afford meat. Conditions: the good is a **staple** that takes a **large share of a poor household's budget**, has no close substitutes, and is inferior. True Giffen goods are very rare; a study found evidence for rice among very poor households in China's Hunan province.\n\n**Do not confuse** Giffen goods with **Veblen (prestige) goods** — luxury items bought more at higher prices because of status — another exception to the law of demand."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "economics-consumer-equilibrium-fc1",
+      "front": "Ordinal consumer equilibrium",
+      "back": "Budget line tangent to the highest indifference curve."
+    },
+    {
+      "id": "economics-consumer-equilibrium-fc2",
+      "front": "Equilibrium condition",
+      "back": "MRS = Px/Py."
+    },
+    {
+      "id": "economics-consumer-equilibrium-fc3",
+      "front": "Income–consumption curve",
+      "back": "Path of equilibria as income changes."
+    },
+    {
+      "id": "economics-consumer-equilibrium-fc4",
+      "front": "Price–consumption curve",
+      "back": "Path of equilibria as price changes; derives demand."
+    },
+    {
+      "id": "economics-consumer-equilibrium-fc5",
+      "front": "Normal good",
+      "back": "Demand rises as income rises."
+    },
+    {
+      "id": "economics-consumer-equilibrium-fc6",
+      "front": "Inferior good",
+      "back": "Demand falls as income rises."
+    },
+    {
+      "id": "economics-consumer-equilibrium-fc7",
+      "front": "Giffen good",
+      "back": "Inferior good whose demand rises when its price rises."
+    },
+    {
+      "id": "economics-consumer-equilibrium-fc8",
+      "front": "Tangency condition",
+      "back": "MRSxy = Px/Py."
+    },
+    {
+      "id": "economics-consumer-equilibrium-fc9",
+      "front": "Engel curve",
+      "back": "Graph of quantity demanded against income."
+    },
+    {
+      "id": "economics-consumer-equilibrium-fc10",
+      "front": "Engel's law",
+      "back": "As income rises, the share spent on food falls."
+    },
+    {
+      "id": "economics-consumer-equilibrium-fc11",
+      "front": "Price effect",
+      "back": "Substitution effect + income effect."
+    },
+    {
+      "id": "economics-consumer-equilibrium-fc12",
+      "front": "Direction of the substitution effect",
+      "back": "Always toward the relatively cheaper good."
+    }
+  ],
+  "questions": [
+    {
+      "text": "At consumer equilibrium in the ordinal approach:",
+      "options": {
+        "A": "MRS = Px/Py",
+        "B": "MRS = 0",
+        "C": "Px = Py",
+        "D": "MU = 0"
+      },
+      "answer": "A",
+      "explanation": "Tangency.",
+      "id": "economics-consumer-equilibrium-q1"
+    },
+    {
+      "text": "A good whose demand falls when income rises is:",
+      "options": {
+        "A": "normal",
+        "B": "luxury",
+        "C": "inferior",
+        "D": "complementary"
+      },
+      "answer": "C",
+      "explanation": "Inferior.",
+      "id": "economics-consumer-equilibrium-q2"
+    },
+    {
+      "text": "The demand curve is derived from the:",
+      "options": {
+        "A": "price–consumption curve",
+        "B": "income–consumption curve",
+        "C": "PPF",
+        "D": "Engel curve only"
+      },
+      "answer": "A",
+      "explanation": "PCC.",
+      "id": "economics-consumer-equilibrium-q3"
+    },
+    {
+      "text": "When the price of a good falls, the substitution effect causes the consumer to buy:",
+      "options": {
+        "A": "less of it",
+        "B": "the same",
+        "C": "more of it",
+        "D": "none"
+      },
+      "answer": "C",
+      "explanation": "Relatively cheaper.",
+      "id": "economics-consumer-equilibrium-q4"
+    },
+    {
+      "text": "A Giffen good violates the law of:",
+      "options": {
+        "A": "supply",
+        "B": "diminishing returns",
+        "C": "comparative advantage",
+        "D": "demand"
+      },
+      "answer": "D",
+      "explanation": "Demand rises with price.",
+      "id": "economics-consumer-equilibrium-q5"
+    },
+    {
+      "text": "A point where the budget line cuts an indifference curve is:",
+      "options": {
+        "A": "optimal",
+        "B": "unaffordable",
+        "C": "the saturation point",
+        "D": "not optimal"
+      },
+      "answer": "D",
+      "explanation": "Can do better.",
+      "id": "economics-consumer-equilibrium-q6"
+    },
+    {
+      "text": "Engel's law says that as income rises the share spent on food:",
+      "options": {
+        "A": "rises",
+        "B": "falls",
+        "C": "stays the same",
+        "D": "becomes zero"
+      },
+      "answer": "B",
+      "explanation": "Engel.",
+      "id": "economics-consumer-equilibrium-q7"
+    },
+    {
+      "text": "For a Giffen good, the income effect is:",
+      "options": {
+        "A": "positive and small",
+        "B": "zero",
+        "C": "negative and larger than the substitution effect",
+        "D": "always positive"
+      },
+      "answer": "C",
+      "explanation": "Upward-sloping demand.",
+      "id": "economics-consumer-equilibrium-q8"
+    },
+    {
+      "text": "If MRSxy = 3 and Px/Py = 2, the consumer should:",
+      "options": {
+        "A": "buy more Y",
+        "B": "stay",
+        "C": "stop buying",
+        "D": "buy more X"
+      },
+      "answer": "D",
+      "explanation": "Values X more than its relative price.",
+      "id": "economics-consumer-equilibrium-q9"
+    },
+    {
+      "text": "The curve joining equilibria as income changes is the:",
+      "options": {
+        "A": "price-consumption curve",
+        "B": "income-consumption curve",
+        "C": "demand curve",
+        "D": "supply curve"
+      },
+      "answer": "B",
+      "explanation": "ICC.",
+      "id": "economics-consumer-equilibrium-q10"
+    },
+    {
+      "id": "economics-consumer-equilibrium-q11",
+      "text": "Under the cardinal approach, a consumer buying goods X and Y is in equilibrium when",
+      "options": {
+        "A": "MUx = MUy",
+        "B": "MUx/Px = MUy/Py",
+        "C": "Px = Py",
+        "D": "TUx = TUy"
+      },
+      "answer": "B",
+      "explanation": "The last birr spent on each good must give the same marginal utility."
+    },
+    {
+      "id": "economics-consumer-equilibrium-q12",
+      "text": "Under the ordinal approach, the consumer is in equilibrium where",
+      "options": {
+        "A": "The budget line cuts an indifference curve twice",
+        "B": "Marginal utility is zero",
+        "C": "Two indifference curves cross",
+        "D": "The budget line is tangent to the highest attainable indifference curve"
+      },
+      "answer": "D",
+      "explanation": "At the point of tangency, MRS equals the price ratio."
+    }
+  ]
+}

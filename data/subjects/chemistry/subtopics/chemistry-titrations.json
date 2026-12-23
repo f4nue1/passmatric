@@ -1,0 +1,371 @@
+{
+  "id": "chemistry-titrations",
+  "summary": "Acid–base indicators, titration procedure and calculations, and titration curves.",
+  "keyPoints": [
+    "A titration finds the concentration of a solution by reacting it with a standard solution of known concentration.",
+    "The equivalence point is where moles of acid and base are exactly in the stoichiometric ratio; the end point is where the indicator changes colour.",
+    "Calculation: M_a V_a ÷ a = M_b V_b ÷ b (a, b from the balanced equation).",
+    "Choose an indicator whose colour-change range includes the equivalence-point pH.",
+    "Strong acid–strong base: equivalence pH 7. Weak acid–strong base: above 7 (phenolphthalein). Strong acid–weak base: below 7 (methyl orange)."
+  ],
+  "notes": [
+    {
+      "heading": "Procedure",
+      "body": "Rinse the burette with the titrant and the pipette with the solution to be measured. Pipette a known volume into a conical flask, add 2–3 drops of indicator, and add titrant from the burette with swirling until one drop gives a permanent colour change. Repeat until concordant results (within 0.1 mL)."
+    },
+    {
+      "heading": "Calculation",
+      "body": "25.0 mL of NaOH is neutralised by 20.0 mL of 0.10 M H₂SO₄.\nH₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O.\nn(H₂SO₄) = 0.0020 mol → n(NaOH) = 0.0040 mol → M = 0.0040 ÷ 0.025 = 0.16 M."
+    },
+    {
+      "heading": "Titration curves and indicators",
+      "body": "Plot pH against volume of titrant. Near the equivalence point the pH rises steeply.\n• Methyl orange: 3.1–4.4 (red → yellow).\n• Phenolphthalein: 8.2–10 (colourless → pink).\n• Bromothymol blue: 6.0–7.6.\nIn a weak acid titration, the pH at half-equivalence equals pKa."
+    },
+    {
+      "heading": "Titration calculations with different mole ratios",
+      "body": "**General method**:\n1. Write the balanced equation.\n2. Moles of the **known** solution: n = C × V (V in L).\n3. Use the **mole ratio** to find moles of the unknown.\n4. Concentration of unknown = n ÷ V.\n\n**Shortcut** for acid + base: **(C_a V_a)/a = (C_b V_b)/b** where a and b are the coefficients.\n\nExample 1 (1 : 1): 25.0 mL of NaOH is neutralised by 20.0 mL of 0.150 M HCl.\nn(HCl) = 0.150 × 0.0200 = 3.00 × 10⁻³ mol = n(NaOH) → C = 3.00 × 10⁻³/0.0250 = **0.120 M**.\n\nExample 2 (1 : 2): 20.0 mL of H₂SO₄ is neutralised by 25.0 mL of 0.200 M NaOH.\nH₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O\nn(NaOH) = 5.00 × 10⁻³ → n(H₂SO₄) = 2.50 × 10⁻³ → C = **0.125 M**.\n\n**Accuracy**: take the mean of **concordant titres** (within ±0.10 mL); rinse the burette with the titrant and the pipette with the solution it will deliver; rinse the conical flask with distilled water only; read the bottom of the meniscus at eye level."
+    },
+    {
+      "heading": "Choosing indicators from titration curves",
+      "body": "A **titration curve** plots pH against volume of titrant added. The **equivalence point** is where moles of acid and base are exactly in the stoichiometric ratio; the **end point** is where the indicator changes colour (should match the equivalence point).\n\n- **Strong acid + strong base**: equivalence at **pH 7**; very steep jump (pH ~3–11) → **phenolphthalein** or **methyl orange** both work.\n- **Weak acid + strong base** (CH₃COOH + NaOH): equivalence at **pH > 7** (~8.7) → **phenolphthalein** (range 8.2–10; colourless → pink).\n- **Strong acid + weak base** (HCl + NH₃): equivalence at **pH < 7** (~5.3) → **methyl orange** (range 3.1–4.4; red → yellow) or methyl red.\n- **Weak acid + weak base**: no sharp jump → no suitable indicator; use a pH meter.\n\n**Half-equivalence point** (weak acid titration): pH = **pKa** — a way to find pKa experimentally.\n\n**Other titrations**: redox (KMnO₄, iodine/thiosulfate), precipitation (AgNO₃ for chloride), complexometric (EDTA for water hardness)."
+    },
+    {
+      "heading": "Back titrations and titration error sources",
+      "body": "**Back titration**: used when the substance being analysed is **insoluble** (e.g. a solid like chalk or an antacid tablet) or reacts slowly. Add a **known excess** of a reagent, then titrate the leftover.\n\n**Example — purity of limestone**: 1.00 g of impure CaCO₃ is dissolved in 50.0 mL of 0.500 M HCl (excess). The excess acid requires 20.0 mL of 0.500 M NaOH.\n- HCl added = 0.0250 mol; HCl left over = NaOH used = 0.0100 mol.\n- HCl reacted with CaCO₃ = 0.0150 mol. CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂ → n(CaCO₃) = 0.00750 mol = 0.750 g.\n- Purity = **75.0%**.\n\n**Example — antacid tablet**: a tablet containing Mg(OH)₂ is dissolved in 25.0 mL of 1.00 M HCl; the excess needs 15.0 mL of 0.500 M NaOH. HCl used by tablet = 0.0250 − 0.0075 = 0.0175 mol → Mg(OH)₂ = 0.00875 mol × 58.3 = **0.510 g** per tablet.\n\n**Good titration technique**:\n- Rinse the **burette with the solution** it will contain and the **pipette with its solution**; rinse the conical flask with **distilled water** only (extra water doesn't change the moles present).\n- Remove air bubbles from the burette tip; fill the pipette to the line using a filler (never by mouth).\n- Add a few drops of indicator; swirl constantly; add dropwise near the end point; use a white tile to see the colour change.\n- Read the burette at eye level to ±0.05 mL; do a rough titration, then accurate ones until **concordant** (within 0.10 mL).\n\n**Error sources and effects**:\n- Burette not rinsed with titrant (diluted by water) → titre **too large**.\n- Overshooting the end point → titre too large.\n- Air bubble in the burette tip that escapes → titre reading too large.\n- Pipette rinsed with water → fewer moles delivered → titre **too small**.\n- Too much indicator (indicators are weak acids) → small error.\n\n**Other titrations**: redox (KMnO₄ self-indicating, iodine–thiosulfate with starch — blue-black to colourless) and precipitation titrations (AgNO₃ for chloride in water)."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Titration",
+      "formula": "M_a V_a ÷ a = M_b V_b ÷ b",
+      "where": "a, b = coefficients"
+    }
+  ],
+  "examples": [
+    {
+      "question": "A 0.500 g sample of impure Na₂CO₃ is dissolved and titrated with 0.100 M HCl; 40.0 mL is required. Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂. Find the percentage purity. (Na₂CO₃ = 106)",
+      "solution": "n(HCl) = 0.100 × 0.0400 = 4.00 × 10⁻³ mol → n(Na₂CO₃) = 2.00 × 10⁻³ mol → mass = 0.212 g.\nPurity = 0.212/0.500 × 100 = 42.4%."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-titrations-fc1",
+      "front": "Standard solution",
+      "back": "A solution of accurately known concentration."
+    },
+    {
+      "id": "chemistry-titrations-fc2",
+      "front": "Equivalence point",
+      "back": "Where acid and base have reacted in exact stoichiometric amounts."
+    },
+    {
+      "id": "chemistry-titrations-fc3",
+      "front": "End point",
+      "back": "Where the indicator changes colour."
+    },
+    {
+      "id": "chemistry-titrations-fc4",
+      "front": "Indicator for weak acid–strong base titration",
+      "back": "Phenolphthalein."
+    },
+    {
+      "id": "chemistry-titrations-fc5",
+      "front": "Indicator for strong acid–weak base titration",
+      "back": "Methyl orange."
+    },
+    {
+      "id": "chemistry-titrations-fc6",
+      "front": "pH at equivalence for strong acid–strong base",
+      "back": "7."
+    },
+    {
+      "id": "chemistry-titrations-fc7",
+      "front": "pH at half-equivalence in weak acid titration",
+      "back": "pH = pKa."
+    },
+    {
+      "id": "chemistry-titrations-fc8",
+      "front": "Concordant titres",
+      "back": "Results within about 0.1 mL of each other."
+    },
+    {
+      "id": "chemistry-titrations-fc9",
+      "front": "Indicator for weak acid + strong base",
+      "back": "Phenolphthalein."
+    },
+    {
+      "id": "chemistry-titrations-fc10",
+      "front": "Indicator for strong acid + weak base",
+      "back": "Methyl orange."
+    },
+    {
+      "id": "chemistry-titrations-fc11",
+      "front": "pH at half-equivalence (weak acid)",
+      "back": "pH = pKa."
+    }
+  ],
+  "questions": [
+    {
+      "text": "20 mL of 0.1 M HCl neutralises 10 mL of NaOH. The NaOH concentration is:",
+      "options": {
+        "A": "0.05 M",
+        "B": "0.1 M",
+        "C": "0.2 M",
+        "D": "2 M"
+      },
+      "answer": "C",
+      "explanation": "n = 0.002 mol; 0.002 ÷ 0.010 = 0.2 M.",
+      "id": "chemistry-titrations-q1"
+    },
+    {
+      "text": "Which indicator suits titrating acetic acid with NaOH?",
+      "options": {
+        "A": "Methyl orange",
+        "B": "Litmus only",
+        "C": "Phenolphthalein",
+        "D": "No indicator works"
+      },
+      "answer": "C",
+      "explanation": "The equivalence point is basic (about pH 8–9).",
+      "id": "chemistry-titrations-q2"
+    },
+    {
+      "text": "The pH at the equivalence point of NH₃ titrated with HCl is:",
+      "options": {
+        "A": "exactly 7",
+        "B": "above 7",
+        "C": "14",
+        "D": "below 7"
+      },
+      "answer": "D",
+      "explanation": "NH₄Cl formed is acidic.",
+      "id": "chemistry-titrations-q3"
+    },
+    {
+      "text": "Before filling, a burette should be rinsed with:",
+      "options": {
+        "A": "tap water",
+        "B": "the solution it will contain",
+        "C": "distilled water only",
+        "D": "acetone"
+      },
+      "answer": "B",
+      "explanation": "To avoid diluting the titrant.",
+      "id": "chemistry-titrations-q4"
+    },
+    {
+      "text": "How many moles of NaOH react with 0.01 mol of H₂SO₄?",
+      "options": {
+        "A": "0.02",
+        "B": "0.005",
+        "C": "0.01",
+        "D": "0.04"
+      },
+      "answer": "A",
+      "explanation": "Ratio 1 : 2.",
+      "id": "chemistry-titrations-q5"
+    },
+    {
+      "text": "20 mL of 0.1 M HCl neutralises 10 mL of NaOH. [NaOH] =",
+      "options": {
+        "A": "0.05 M",
+        "B": "0.1 M",
+        "C": "2 M",
+        "D": "0.2 M"
+      },
+      "answer": "D",
+      "explanation": "0.002 mol/0.01 L.",
+      "id": "chemistry-titrations-q6"
+    },
+    {
+      "text": "The equivalence point pH of CH₃COOH titrated with NaOH is:",
+      "options": {
+        "A": "below 7",
+        "B": "above 7",
+        "C": "7",
+        "D": "1"
+      },
+      "answer": "B",
+      "explanation": "Acetate hydrolyses.",
+      "id": "chemistry-titrations-q7"
+    },
+    {
+      "text": "Which indicator suits HCl titrated with NH₃?",
+      "options": {
+        "A": "Phenolphthalein",
+        "B": "Universal indicator only",
+        "C": "Methyl orange",
+        "D": "Litmus"
+      },
+      "answer": "C",
+      "explanation": "Acidic end point.",
+      "id": "chemistry-titrations-q8"
+    },
+    {
+      "text": "The burette should be rinsed with:",
+      "options": {
+        "A": "the solution it will contain",
+        "B": "distilled water only",
+        "C": "ethanol",
+        "D": "the other solution"
+      },
+      "answer": "A",
+      "explanation": "Avoid dilution.",
+      "id": "chemistry-titrations-q9"
+    },
+    {
+      "text": "Moles of H₂SO₄ that react with 0.010 mol NaOH:",
+      "options": {
+        "A": "0.010",
+        "B": "0.020",
+        "C": "0.005",
+        "D": "0.0025"
+      },
+      "answer": "C",
+      "explanation": "1 : 2.",
+      "id": "chemistry-titrations-q10"
+    },
+    {
+      "text": "Phenolphthalein in basic solution is:",
+      "options": {
+        "A": "colourless",
+        "B": "yellow",
+        "C": "red",
+        "D": "pink"
+      },
+      "answer": "D",
+      "explanation": "Pink.",
+      "id": "chemistry-titrations-q11"
+    },
+    {
+      "id": "chemistry-titrations-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q82.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-titrations-q13",
+      "text": "A chemist is examining the titration curve of a reaction between an acid and a base. By analyzing the curve, the chemist notices that after a certain volume of titrant has been added, the neutralization reaction is nearly complete. Based on your analysis of the titration data, which statement best defines the equivalence point?",
+      "options": {
+        "A": "Amount of titrant = Amount of analyte in a sample.",
+        "B": "Amount of titrant > Amount of analyte in a sample.",
+        "C": "Amount of titrant < Amount of analyte in a sample.",
+        "D": "Neither of titrant nor titrand consumed"
+      },
+      "answer": "A",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-titrations-q14",
+      "text": "Which of the following is TRUE about the titration of 50ml of 0.5M CH3COOH (Ka = 1.8 x 10-5) with 0.25 M NaOH? ( pKa = 4.74 )",
+      "options": {
+        "A": "Equivalent point occurs when 50 ml of NaOH is added",
+        "B": "pH of the solution after addition of 50 ml of NaOH is equal to pKa of CH3COOH",
+        "C": "pH at the equivalence point is greater than 7.00",
+        "D": "The resulting solution is acidic when 50 ml of NaOH is added"
+      },
+      "answer": "C",
+      "explanation": "50 mL of 0.5 M acetic acid is 25 mmol, so the equivalence point needs 100 mL of 0.25 M NaOH. At equivalence the solution contains acetate ions, a weak base, so the pH is above 7 (option C, the official answer). Note that option B is also true: 50 mL of NaOH is the half-equivalence point, where pH = pKa.",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-titrations-q15",
+      "text": "What is an acid-base indicator?",
+      "options": {
+        "A": "A substance that changes color in the presence of a strong acid.",
+        "B": "A substance that changes color in the presence of a strong base.",
+        "C": "A substance that can neutralize both acids and bases.",
+        "D": "A substance that changes color over a specific pH range."
+      },
+      "answer": "D",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-titrations-q16",
+      "text": "What is the main purpose of a titration?",
+      "options": {
+        "A": "To determine the concentration of a solution.",
+        "B": "To separate different components of a mixture.",
+        "C": "To measure the volume of a liquid.",
+        "D": "To check the pH range of indicator."
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-titrations-q17",
+      "text": "What is the primary function of an acid-base indicator in a titration?",
+      "options": {
+        "A": "To neutralize the acid or base.",
+        "B": "To catalyze the neutralization reaction.",
+        "C": "To measure the exact pH of the solution at all time.",
+        "D": "To visually signal the completion of a reaction."
+      },
+      "answer": "D",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-titrations-q18",
+      "text": "The point in a titration where the acid and base have completely reacted is called:",
+      "options": {
+        "A": "the equivalence point",
+        "B": "the end point",
+        "C": "the titration point",
+        "D": "the neutralization point"
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-titrations-q19",
+      "text": "Which of the following is a common acid-base indicator that turns pink in basic solutions?",
+      "options": {
+        "A": "Methyl orange",
+        "B": "Bromothymol blue",
+        "C": "Phenolphthalein",
+        "D": "Litmus"
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-titrations-q20",
+      "text": "In a titration experiment, you observe a sudden change in color of the indicator. This change signifies:",
+      "options": {
+        "A": "The completion of the acid-base reaction.",
+        "B": "A temperature change during neutralization reaction.",
+        "C": "The dilution of the acid or base.",
+        "D": "The formation of a precipitate."
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-titrations-q21",
+      "text": "An indicator, HIn, has an ionization constant, Kin equal to 1 × 10-5. If the molecular form of the indicator, HIn, is yellow, and the In- is green, what is the color of a solution containing this indicator when its pH is 7?",
+      "options": {
+        "A": "yellow",
+        "B": "green",
+        "C": "yellowish-green",
+        "D": "Color less"
+      },
+      "answer": "B",
+      "explanation": "pKin = 5. At pH 7 the pH is 2 units above pKin, so almost all the indicator is in the In⁻ (green) form.",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

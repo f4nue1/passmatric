@@ -1,0 +1,247 @@
+{
+  "id": "mathematics-matrix-systems",
+  "summary": "Elementary row operations, row-echelon and reduced row-echelon form, and solving systems of linear equations by Gaussian elimination.",
+  "keyPoints": [
+    "A system of linear equations can be written as an augmented matrix [A | b].",
+    "Elementary row operations: swap two rows; multiply a row by a nonzero constant; add a multiple of one row to another.",
+    "Row-echelon form: leading 1s step to the right with zeros below them; reduced form also has zeros above.",
+    "Gaussian elimination reduces to row-echelon form, then uses back-substitution.",
+    "A row [0 0 … 0 | c] with c ≠ 0 means no solution; a zero row with a free variable means infinitely many."
+  ],
+  "notes": [
+    {
+      "heading": "Example",
+      "body": "x + y = 5, 2x − y = 1 → [1 1 | 5; 2 −1 | 1]. R₂ − 2R₁: [1 1 | 5; 0 −3 | −9] → y = 3, x = 2."
+    },
+    {
+      "heading": "Rank and consistency",
+      "body": "The rank is the number of nonzero rows in echelon form. The system is consistent if rank(A) = rank([A | b]); unique solution if this equals the number of unknowns."
+    },
+    {
+      "heading": "Matrix form of a system",
+      "body": "The system\n- 2x + 3y = 8\n- x − y = −1\ncan be written **AX = B** with A = [[2, 3], [1, −1]], X = [[x], [y]], B = [[8], [−1]].\n\nIf det A ≠ 0: **X = A⁻¹B**.\ndet A = −2 − 3 = −5 → A⁻¹ = (−1/5)[[−1, −3], [−1, 2]].\nX = (−1/5)[[−8 + 3], [−8 − 2]] = (−1/5)[[−5], [−10]] = **[[1], [2]]** → x = 1, y = 2."
+    },
+    {
+      "heading": "Gaussian elimination",
+      "body": "Write the **augmented matrix** [A | B] and use **row operations** to reach row-echelon form:\n1. Swap two rows.\n2. Multiply a row by a non-zero number.\n3. Add a multiple of one row to another.\n\nThen back-substitute.\n\n**Consistency**:\n- Unique solution: det A ≠ 0 (rank A = rank [A|B] = n).\n- No solution: a row like [0 0 | c] with c ≠ 0 (inconsistent).\n- Infinitely many: a row of all zeros [0 0 | 0] with fewer pivots than variables."
+    },
+    {
+      "heading": "Writing systems as matrices",
+      "body": "A system of linear equations can be written as **AX = B**, where A is the **coefficient matrix**, X the column of unknowns, and B the column of constants.\n\n2x + 3y − z = 5\nx − y + 2z = 3\n3x + y + z = 10\nbecomes A = [[2, 3, −1], [1, −1, 2], [3, 1, 1]], X = [[x], [y], [z]], B = [[5], [3], [10]].\n\nThe **augmented matrix** [A | B] places the constants in an extra column: [[2, 3, −1 | 5], [1, −1, 2 | 3], [3, 1, 1 | 10]].\n\n**Elementary row operations** (they do not change the solution set):\n1. Swap two rows (Rᵢ ↔ Rⱼ).\n2. Multiply a row by a non-zero constant (Rᵢ → kRᵢ).\n3. Add a multiple of one row to another (Rᵢ → Rᵢ + kRⱼ).\n\n**Row echelon form (REF)**: all zero rows at the bottom; the first non-zero entry (the **pivot**) of each row is to the right of the pivot above; entries below each pivot are 0.\n**Reduced row echelon form (RREF)**: additionally, each pivot is 1 and is the only non-zero entry in its column — the solution can then be read off directly.\n\n**2 × 2 example**: x + 2y = 5, 3x − y = 1 → [[1, 2 | 5], [3, −1 | 1]] → R₂ − 3R₁: [[1, 2 | 5], [0, −7 | −14]] → y = 2 → x = 1."
+    },
+    {
+      "heading": "Gaussian elimination and classifying solutions",
+      "body": "**Gaussian elimination**: use row operations to reach echelon form, then **back-substitute**.\n\n**Example**: x + y + z = 6, 2x − y + z = 3, x + 2y − z = 2.\n[[1, 1, 1 | 6], [2, −1, 1 | 3], [1, 2, −1 | 2]]\n- R₂ → R₂ − 2R₁: [0, −3, −1 | −9]\n- R₃ → R₃ − R₁: [0, 1, −2 | −4]\n- Swap R₂ and R₃: [[1, 1, 1 | 6], [0, 1, −2 | −4], [0, −3, −1 | −9]]\n- R₃ → R₃ + 3R₂: [0, 0, −7 | −21] → **z = 3**.\n- Back-substitute: y − 6 = −4 → **y = 2**; x + 2 + 3 = 6 → **x = 1**.\nCheck in equation 2: 2 − 2 + 3 = 3 ✓.\n\n**Classifying the solution** from the echelon form:\n- A row [0 0 0 | c] with c ≠ 0 means 0 = c → **no solution** (inconsistent).\n- A row of all zeros [0 0 0 | 0] with fewer pivots than unknowns → **infinitely many solutions** (free variables).\n- A pivot in every variable column → **unique solution**.\n\n**Infinitely many example**: x + y + z = 2, 2x + 2y + 2z = 4, x − y = 0 → the second row becomes zeros. Let y = t: x = t, z = 2 − 2t. Solutions (t, t, 2 − 2t).\n\n**Rank**: the number of non-zero rows in echelon form. For n unknowns: rank(A) = rank([A|B]) = n → unique; rank(A) = rank([A|B]) < n → infinitely many; rank(A) < rank([A|B]) → none.\n\n**Parameter questions**: for which k does x + y = 2, 2x + 2y = k have solutions? Only k = 4 (then infinitely many)."
+    }
+  ],
+  "examples": [
+    {
+      "question": "Solve by elimination: x + y + z = 6, 2y + 5z = −4, 2x + 5y − z = 27.",
+      "solution": "R3 − 2R1: 3y − 3z = 15 → y − z = 5.\nFrom 2y + 5z = −4 and y = z + 5: 2z + 10 + 5z = −4 → z = −2, y = 3.\nx = 6 − 3 + 2 = 5. Solution (5, 3, −2)."
+    },
+    {
+      "question": "Determine whether x + 2y = 3 and 2x + 4y = 7 has a solution.",
+      "solution": "R2 − 2R1 gives 0 = 1 → inconsistent; no solution (parallel lines)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-matrix-systems-fc1",
+      "front": "Augmented matrix",
+      "back": "Coefficient matrix with the constants column attached."
+    },
+    {
+      "id": "mathematics-matrix-systems-fc2",
+      "front": "Three elementary row operations",
+      "back": "Swap rows; scale a row; add a multiple of another row."
+    },
+    {
+      "id": "mathematics-matrix-systems-fc3",
+      "front": "Row-echelon form",
+      "back": "Leading entries step right with zeros below."
+    },
+    {
+      "id": "mathematics-matrix-systems-fc4",
+      "front": "Sign of no solution",
+      "back": "A row [0 0 … | c] with c ≠ 0."
+    },
+    {
+      "id": "mathematics-matrix-systems-fc5",
+      "front": "Gaussian elimination",
+      "back": "Reduce to echelon form, then back-substitute."
+    },
+    {
+      "id": "mathematics-matrix-systems-fc6",
+      "front": "Rank",
+      "back": "Number of nonzero rows in echelon form."
+    },
+    {
+      "id": "mathematics-matrix-systems-fc7",
+      "front": "Matrix form of a system",
+      "back": "AX = B."
+    },
+    {
+      "id": "mathematics-matrix-systems-fc8",
+      "front": "Solution with inverse",
+      "back": "X = A⁻¹B."
+    },
+    {
+      "id": "mathematics-matrix-systems-fc9",
+      "front": "Row [0 0 | 5] means",
+      "back": "No solution (inconsistent)."
+    },
+    {
+      "id": "mathematics-matrix-systems-fc10",
+      "front": "Row [0 0 | 0] with a free variable means",
+      "back": "Infinitely many solutions."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which is NOT an elementary row operation?",
+      "options": {
+        "A": "Swapping two rows",
+        "B": "Adding 2 × R₁ to R₂",
+        "C": "Multiplying a row by 0",
+        "D": "Multiplying a row by 5"
+      },
+      "answer": "C",
+      "explanation": "The constant must be nonzero.",
+      "id": "mathematics-matrix-systems-q1"
+    },
+    {
+      "text": "The augmented matrix [1 0 | 3; 0 1 | −2] gives:",
+      "options": {
+        "A": "x = 3, y = −2",
+        "B": "x = −2, y = 3",
+        "C": "no solution",
+        "D": "infinitely many solutions"
+      },
+      "answer": "A",
+      "explanation": "Reduced form.",
+      "id": "mathematics-matrix-systems-q2"
+    },
+    {
+      "text": "A row [0 0 | 5] in the echelon form means:",
+      "options": {
+        "A": "unique solution",
+        "B": "infinitely many solutions",
+        "C": "x = 5",
+        "D": "no solution"
+      },
+      "answer": "D",
+      "explanation": "0 = 5 is impossible.",
+      "id": "mathematics-matrix-systems-q3"
+    },
+    {
+      "text": "Solve by elimination: x + 2y = 7, 3x − y = 7.",
+      "options": {
+        "A": "(2, 3)",
+        "B": "(1, 3)",
+        "C": "(3, 2)",
+        "D": "(5, 1)"
+      },
+      "answer": "C",
+      "explanation": "R₂ − 3R₁: −7y = −14 → y = 2, x = 3.",
+      "id": "mathematics-matrix-systems-q4"
+    },
+    {
+      "text": "A 3-variable system whose echelon form has one zero row (and is consistent) has:",
+      "options": {
+        "A": "no solution",
+        "B": "infinitely many solutions",
+        "C": "a unique solution",
+        "D": "exactly two solutions"
+      },
+      "answer": "B",
+      "explanation": "One variable is free.",
+      "id": "mathematics-matrix-systems-q5"
+    },
+    {
+      "text": "A system AX = B has a unique solution when:",
+      "options": {
+        "A": "det A ≠ 0",
+        "B": "det A = 0",
+        "C": "B = 0",
+        "D": "A is singular"
+      },
+      "answer": "A",
+      "explanation": "Invertible.",
+      "id": "mathematics-matrix-systems-q6"
+    },
+    {
+      "text": "Solve: x + y = 5, x − y = 1 using matrices. x =",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "3",
+        "D": "1"
+      },
+      "answer": "C",
+      "explanation": "x = 3, y = 2.",
+      "id": "mathematics-matrix-systems-q7"
+    },
+    {
+      "text": "Which row operation is NOT allowed?",
+      "options": {
+        "A": "Swapping rows",
+        "B": "Adding a multiple of one row to another",
+        "C": "Multiplying a row by 3",
+        "D": "Multiplying a row by 0"
+      },
+      "answer": "D",
+      "explanation": "Must be non-zero.",
+      "id": "mathematics-matrix-systems-q8"
+    },
+    {
+      "text": "A reduced row [0 0 | 4] indicates:",
+      "options": {
+        "A": "no solution",
+        "B": "unique solution",
+        "C": "infinitely many solutions",
+        "D": "x = 4"
+      },
+      "answer": "A",
+      "explanation": "0 = 4.",
+      "id": "mathematics-matrix-systems-q9"
+    },
+    {
+      "text": "The augmented matrix of 3x − y = 2, x + 4y = 5 is:",
+      "options": {
+        "A": "[[3, 1 | 2], [−1, 4 | 5]]",
+        "B": "[[3, −1 | 2], [1, 4 | 5]]",
+        "C": "[[2, 5 | 3], [1, 4 | 1]]",
+        "D": "[[3, −1], [1, 4]]"
+      },
+      "answer": "B",
+      "explanation": "Coefficients | constants.",
+      "id": "mathematics-matrix-systems-q10"
+    },
+    {
+      "id": "mathematics-matrix-systems-q11",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q37.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "mathematics-matrix-systems-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q57.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "id": "scholastic-aptitude-blood-relations-directions",
+  "summary": "Family relationship puzzles and direction-sense problems using family trees and sketches with compass directions.",
+  "keyPoints": [
+    "Draw a family tree: use symbols for male/female and lines for marriage and children.",
+    "Key words: paternal (father's side), maternal (mother's side), sibling, spouse, nephew/niece, in-law.",
+    "Directions: N, S, E, W; turning right from facing north means facing east.",
+    "Shortest distance uses Pythagoras: walking 3 km east then 4 km north is 5 km from the start.",
+    "At sunrise, a shadow points west; at sunset, east."
+  ],
+  "notes": [
+    {
+      "heading": "Relation examples",
+      "body": "'Pointing to a man, Hana said, \"He is the son of my father's only son.\"' My father's only son is my brother or me (Hana is female, so it is her brother). His son is Hana's nephew."
+    },
+    {
+      "heading": "Direction example",
+      "body": "Walk 5 m north, turn right and walk 3 m, turn right and walk 5 m. You are 3 m east of the start."
+    },
+    {
+      "heading": "Family relations vocabulary",
+      "body": "- Father's/mother's **father** = grandfather; **mother** = grandmother.\n- Father's/mother's **brother** = uncle; **sister** = aunt.\n- Uncle's/aunt's child = **cousin**.\n- Brother's/sister's son = **nephew**; daughter = **niece**.\n- Husband's/wife's father = **father-in-law**; brother = **brother-in-law** (also sister's husband).\n- Son's wife = **daughter-in-law**; daughter's husband = **son-in-law**.\n- **Only son of my grandfather** = my father (if from the father's side).\n- **Sibling** = brother or sister; **spouse** = husband or wife.\n\nTip: draw a **family tree** — use + for male, − for female, = for married, vertical lines for generations."
+    },
+    {
+      "heading": "Solving relation puzzles",
+      "body": "Work **from the end of the sentence backwards**.\n\nExample 1: *Pointing to a man, Hana says, 'He is the son of my mother's only brother.'*\n- My mother's only brother = my uncle.\n- His son = my **cousin**.\n\nExample 2: *A is B's sister. C is B's mother. D is C's father. How is A related to D?*\n- C is the mother of A and B. D is C's father → D is A's **grandfather**; A is D's **granddaughter**.\n\nExample 3: *'Your mother is my mother's only daughter.'* → the speaker's mother's only daughter is the speaker herself → the speaker is your **mother**."
+    },
+    {
+      "heading": "Direction problems",
+      "body": "Draw a compass: **N** up, **S** down, **E** right, **W** left.\n- **Turning right** = clockwise 90°; **turning left** = anticlockwise 90°.\n- Facing north, turn right → east; turn left → west; turn back → south.\n- **Distance from start**: use **Pythagoras** when movements are perpendicular: √(a² + b²).\n\nExample: *Abebe walks 4 km north, turns right and walks 3 km. How far is he from the start, and in which direction?*\n- After north 4, right = east 3. Distance = √(16 + 9) = **5 km**, direction **north-east**.\n\n**Shadows**: in the **morning** the sun is in the east → shadows fall to the **west**; in the **evening** shadows fall to the **east**."
+    },
+    {
+      "heading": "Practice set: blood relations",
+      "body": "**Solve each relation problem** (answers below):\n\n1. Pointing to a man, Almaz said, *'He is the son of my grandfather's only son.'* How is the man related to Almaz?\n2. A is B's sister. C is B's mother. D is C's father. How is A related to D?\n3. Pointing to a photograph, Dawit said, *'Her mother is the only daughter of my mother.'* How is Dawit related to the girl in the photograph?\n4. X is the brother of Y. Y is the daughter of Z. Z is the husband of W. How is X related to W?\n5. P is the father of Q. Q is the sister of R. R is the son of S. How is S related to P?\n6. If M is the mother-in-law of N's wife, how is N related to M?\n7. Kebede's father is the only brother of Hanna's father. How is Kebede related to Hanna?\n\n**Answers with reasoning**:\n1. **Brother** — *My grandfather's only son* = Almaz's **father**. *The son of my father* = Almaz's **brother**. (Note: he could not be Almaz herself because Almaz is female.)\n2. **Granddaughter** — C is the mother of A and B; D is C's father → D is A's **grandfather**; A is female (sister) → **granddaughter**.\n3. **Maternal uncle** — *The only daughter of my mother* = Dawit's **sister**. The girl's mother is Dawit's sister → Dawit is the girl's **uncle** (mother's brother).\n4. **Son** — Y is the daughter of Z and W (husband and wife), and X is Y's brother → X is W's **son**.\n5. **Wife** (most likely) — Q and R are siblings; P is their father; S is R's parent. Since P is the father, S is the **mother** → S is P's **wife**. (Strictly, the problem assumes Q and R have the same parents.)\n6. **Son** — N's wife's mother-in-law is **N's mother**. So N is M's **son**.\n7. **Cousin** — Kebede's father and Hanna's father are brothers → Kebede and Hanna are **first cousins**.\n\n**Tips**: draw a **family tree**: use squares/'+' for males, circles/'−' for females, horizontal lines for marriage or siblings, and vertical lines for parent–child. **Work backwards** from the end of a long statement (*my grandfather's only son* → *my father*). Do not assume a person's gender unless the clue gives it (*son, sister, he, she*)."
+    },
+    {
+      "heading": "Practice set: direction and distance problems",
+      "body": "**Remember**: **N** is up, **S** down, **E** right, **W** left. **Turning right** = clockwise 90°; **turning left** = anticlockwise 90°. At sunrise, the Sun is in the **east**, so your shadow points **west**; at sunset, the shadow points **east**.\n\n**Problems** (answers below):\n1. Selam walks 5 km north, turns right and walks 3 km, then turns right again and walks 5 km. How far and in which direction is she from her starting point?\n2. A man walks 6 km east, then 8 km north. What is the shortest distance from his starting point?\n3. Facing north, Abebe turns 90° clockwise, then 180° anticlockwise. Which direction is he facing now?\n4. A boy walks 10 m south, turns left and walks 15 m, turns left and walks 10 m, then turns right and walks 5 m. How far is he from the start, and in which direction?\n5. Early in the morning, Tigist was walking towards the Sun. Her shadow fell behind her. In which direction was she walking?\n6. From her house, Hanna goes 4 km west, 3 km south, 4 km east and then 7 km north. Where is she now relative to her house?\n\n**Answers**:\n1. Path: N 5 → turn right (east) 3 → turn right (south) 5. Net: N 0, E 3 → **3 km east**.\n2. Pythagoras: √(6² + 8²) = √100 = **10 km** (north-east of the start).\n3. North → 90° clockwise = **east** → 180° anticlockwise = **west**.\n4. S 10 → turn left (east) 15 → turn left (north) 10 → turn right (east) 5. Net: N–S = 0; E = 15 + 5 = 20 → **20 m east**.\n5. Morning Sun is in the **east**, so she was walking **east** (shadow behind her = west).\n6. W 4 and E 4 cancel; S 3 and N 7 → net **4 km north**.\n\n**Method**:\n1. **Draw** a quick sketch with a compass rose at the start.\n2. Track **net** north–south and east–west displacement separately (north +, south −, east +, west −).\n3. Use **Pythagoras** (a² + b² = c²) for the straight-line distance. Common triples: **3–4–5, 6–8–10, 5–12–13, 8–15–17**.\n4. The direction is given by the signs: e.g. net north and east = **north-east**.\n\n**Turning rule summary** (from facing north): right → east; left → west; about-turn (180°) → south. Each right turn moves clockwise N → E → S → W → N."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "scholastic-aptitude-blood-relations-directions-fc1",
+      "front": "Father's brother",
+      "back": "Paternal uncle."
+    },
+    {
+      "id": "scholastic-aptitude-blood-relations-directions-fc2",
+      "front": "Brother's son",
+      "back": "Nephew."
+    },
+    {
+      "id": "scholastic-aptitude-blood-relations-directions-fc3",
+      "front": "Mother's mother",
+      "back": "Maternal grandmother."
+    },
+    {
+      "id": "scholastic-aptitude-blood-relations-directions-fc4",
+      "front": "Facing north, turn right",
+      "back": "East."
+    },
+    {
+      "id": "scholastic-aptitude-blood-relations-directions-fc5",
+      "front": "Facing east, turn left",
+      "back": "North."
+    },
+    {
+      "id": "scholastic-aptitude-blood-relations-directions-fc6",
+      "front": "Distance after 6 m east and 8 m north",
+      "back": "10 m."
+    },
+    {
+      "id": "scholastic-aptitude-blood-relations-directions-fc7",
+      "front": "Brother's daughter",
+      "back": "Niece."
+    },
+    {
+      "id": "scholastic-aptitude-blood-relations-directions-fc8",
+      "front": "Sister's husband",
+      "back": "Brother-in-law."
+    },
+    {
+      "id": "scholastic-aptitude-blood-relations-directions-fc9",
+      "front": "Mother's brother's son",
+      "back": "Cousin."
+    },
+    {
+      "id": "scholastic-aptitude-blood-relations-directions-fc10",
+      "front": "Facing north, turn right twice",
+      "back": "Facing south."
+    },
+    {
+      "id": "scholastic-aptitude-blood-relations-directions-fc11",
+      "front": "Morning shadow direction",
+      "back": "West."
+    },
+    {
+      "id": "scholastic-aptitude-blood-relations-directions-fc12",
+      "front": "Distance after 6 km N and 8 km E",
+      "back": "10 km (Pythagoras)."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Abebe's father's sister is Abebe's:",
+      "options": {
+        "A": "aunt",
+        "B": "mother",
+        "C": "niece",
+        "D": "cousin"
+      },
+      "answer": "A",
+      "explanation": "Paternal aunt.",
+      "id": "scholastic-aptitude-blood-relations-directions-q1"
+    },
+    {
+      "text": "A is B's brother. C is A's mother. How is B related to C?",
+      "options": {
+        "A": "Mother",
+        "B": "Son or daughter",
+        "C": "Sister",
+        "D": "Aunt"
+      },
+      "answer": "B",
+      "explanation": "B is C's child.",
+      "id": "scholastic-aptitude-blood-relations-directions-q2"
+    },
+    {
+      "text": "Facing south, you turn left. You now face:",
+      "options": {
+        "A": "west",
+        "B": "north",
+        "C": "south",
+        "D": "east"
+      },
+      "answer": "D",
+      "explanation": "Left from south is east.",
+      "id": "scholastic-aptitude-blood-relations-directions-q3"
+    },
+    {
+      "text": "Walk 3 km west, then 4 km south. Distance from the start:",
+      "options": {
+        "A": "7 km",
+        "B": "1 km",
+        "C": "12 km",
+        "D": "5 km"
+      },
+      "answer": "D",
+      "explanation": "√(9 + 16).",
+      "id": "scholastic-aptitude-blood-relations-directions-q4"
+    },
+    {
+      "text": "'She is the daughter of my grandfather's only son,' said Tomas. She is Tomas's:",
+      "options": {
+        "A": "aunt",
+        "B": "cousin",
+        "C": "sister",
+        "D": "niece"
+      },
+      "answer": "C",
+      "explanation": "Grandfather's only son is Tomas's father.",
+      "id": "scholastic-aptitude-blood-relations-directions-q5"
+    },
+    {
+      "text": "Facing north, turn right, then right again, then left. You face:",
+      "options": {
+        "A": "west",
+        "B": "east",
+        "C": "north",
+        "D": "south"
+      },
+      "answer": "B",
+      "explanation": "N → E → S → E.",
+      "id": "scholastic-aptitude-blood-relations-directions-q6"
+    },
+    {
+      "text": "Pointing to a girl, Dawit says, 'She is the daughter of my father's only son.' She is Dawit's:",
+      "options": {
+        "A": "sister",
+        "B": "daughter",
+        "C": "niece",
+        "D": "cousin"
+      },
+      "answer": "B",
+      "explanation": "Father's only son = Dawit.",
+      "id": "scholastic-aptitude-blood-relations-directions-q7"
+    },
+    {
+      "text": "My father's sister's son is my:",
+      "options": {
+        "A": "brother",
+        "B": "nephew",
+        "C": "cousin",
+        "D": "uncle"
+      },
+      "answer": "C",
+      "explanation": "Cousin.",
+      "id": "scholastic-aptitude-blood-relations-directions-q8"
+    },
+    {
+      "text": "A man walks 3 km east, then 4 km north. His distance from the start is:",
+      "options": {
+        "A": "7 km",
+        "B": "1 km",
+        "C": "12 km",
+        "D": "5 km"
+      },
+      "answer": "D",
+      "explanation": "√25.",
+      "id": "scholastic-aptitude-blood-relations-directions-q9"
+    },
+    {
+      "text": "Facing west, a person turns left. Now facing:",
+      "options": {
+        "A": "north",
+        "B": "east",
+        "C": "west",
+        "D": "south"
+      },
+      "answer": "D",
+      "explanation": "Anticlockwise from west.",
+      "id": "scholastic-aptitude-blood-relations-directions-q10"
+    },
+    {
+      "text": "In the evening, a person's shadow falls to the:",
+      "options": {
+        "A": "east",
+        "B": "west",
+        "C": "north",
+        "D": "south"
+      },
+      "answer": "A",
+      "explanation": "Sun in the west.",
+      "id": "scholastic-aptitude-blood-relations-directions-q11"
+    },
+    {
+      "text": "X is Y's brother. Z is X's father. W is Z's mother. How is Y related to W?",
+      "options": {
+        "A": "son only",
+        "B": "nephew",
+        "C": "grandchild",
+        "D": "brother"
+      },
+      "answer": "C",
+      "explanation": "Grandchild.",
+      "id": "scholastic-aptitude-blood-relations-directions-q12"
+    },
+    {
+      "id": "scholastic-aptitude-blood-relations-directions-q13",
+      "text": "Pointing to a boy, Sara says, \"He is the son of my father's only son.\" How is the boy related to Sara?",
+      "options": {
+        "A": "Cousin",
+        "B": "Brother",
+        "C": "Son",
+        "D": "Nephew"
+      },
+      "answer": "D",
+      "explanation": "Sara's father's only son is Sara's brother, so the boy is her brother's son, her nephew."
+    },
+    {
+      "id": "scholastic-aptitude-blood-relations-directions-q14",
+      "text": "A's mother is the sister of B, and B is a woman. How is B related to A?",
+      "options": {
+        "A": "Grandmother",
+        "B": "Mother",
+        "C": "Sister",
+        "D": "Aunt"
+      },
+      "answer": "D",
+      "explanation": "The sister of A's mother is A's aunt."
+    },
+    {
+      "id": "scholastic-aptitude-blood-relations-directions-q15",
+      "text": "X is the father of Y. Y is the sister of Z. W is the mother of Z. How is W related to X?",
+      "options": {
+        "A": "Mother",
+        "B": "Sister",
+        "C": "Daughter",
+        "D": "Wife"
+      },
+      "answer": "D",
+      "explanation": "Y and Z are siblings with father X and mother W, so W is X's wife."
+    },
+    {
+      "id": "scholastic-aptitude-blood-relations-directions-q16",
+      "text": "Tola walks 4 km north and then 3 km east. How far is he from his starting point?",
+      "options": {
+        "A": "1 km",
+        "B": "5 km",
+        "C": "7 km",
+        "D": "12 km"
+      },
+      "answer": "B",
+      "explanation": "Distance = √(4² + 3²) = √25 = 5 km."
+    },
+    {
+      "id": "scholastic-aptitude-blood-relations-directions-q17",
+      "text": "You face north, turn 90° clockwise and then turn 180°. Which direction do you face now?",
+      "options": {
+        "A": "South",
+        "B": "East",
+        "C": "West",
+        "D": "North"
+      },
+      "answer": "C",
+      "explanation": "North → (90° clockwise) east → (180°) west."
+    },
+    {
+      "id": "scholastic-aptitude-blood-relations-directions-q18",
+      "text": "Abebe walks 5 km east, turns left and walks 3 km, then turns left again and walks 5 km. Where is he now from his starting point?",
+      "options": {
+        "A": "5 km west",
+        "B": "3 km south",
+        "C": "3 km north",
+        "D": "8 km east"
+      },
+      "answer": "C",
+      "explanation": "East 5, then north 3, then west 5 brings him back over the start, 3 km to the north."
+    },
+    {
+      "id": "scholastic-aptitude-blood-relations-directions-q19",
+      "text": "Dida introduces Kaku as the daughter of the only son of his father's wife. How is kaku related to Dida?",
+      "options": {
+        "A": "Cousin",
+        "B": "Niece",
+        "C": "Aunt",
+        "D": "Daughter"
+      },
+      "answer": "D",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

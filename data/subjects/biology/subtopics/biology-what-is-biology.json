@@ -1,0 +1,215 @@
+{
+  "id": "biology-what-is-biology",
+  "summary": "What biology studies, its main branches, and why it matters.",
+  "keyPoints": [
+    "Biology is the scientific study of living things and their interactions with the environment.",
+    "The word comes from Greek 'bios' (life) and 'logos' (study).",
+    "Main branches: botany (plants), zoology (animals), microbiology (microbes), ecology, genetics, anatomy, physiology, cytology (cells), taxonomy.",
+    "Biology helps improve health, food production, conservation and industry.",
+    "Biology links with chemistry (biochemistry), physics (biophysics) and technology (biotechnology)."
+  ],
+  "notes": [
+    {
+      "heading": "Branches",
+      "body": "• Botany: plants. • Zoology: animals. • Microbiology: bacteria, viruses, fungi, protists.\n• Anatomy: structure; Physiology: how body parts work.\n• Genetics: inheritance; Ecology: organisms and their environment; Evolution: how life changes over time.\n• Cytology: cells; Histology: tissues; Embryology: development."
+    },
+    {
+      "heading": "Why study biology?",
+      "body": "To prevent and treat diseases (vaccines, hygiene), to grow more and better food (improved crops and breeds), to protect the environment and biodiversity, and to support careers in medicine, agriculture, nursing, veterinary science and research."
+    },
+    {
+      "heading": "Levels of biological organisation",
+      "body": "Biology studies life at many levels, from smallest to largest:\n1. **Atoms and molecules** (C, H, O, N; water, glucose, DNA)\n2. **Organelles** (nucleus, mitochondria)\n3. **Cells** — the basic unit of life\n4. **Tissues** — groups of similar cells (muscle tissue)\n5. **Organs** — tissues working together (heart, leaf)\n6. **Organ systems** (circulatory system)\n7. **Organisms**\n8. **Population** — same species in one area\n9. **Community** — all populations in an area\n10. **Ecosystem** — community + non-living environment\n11. **Biome** and **biosphere** — all life on Earth\n\nEach level has **emergent properties** that the lower levels do not have alone."
+    },
+    {
+      "heading": "Biology and careers in Ethiopia",
+      "body": "Biology connects to many careers and national needs:\n- **Medicine and health**: doctors, nurses, pharmacists, laboratory technologists, health extension workers.\n- **Agriculture**: crop and animal scientists, veterinarians, plant breeders (e.g. at the Ethiopian Institute of Agricultural Research).\n- **Environment**: ecologists, wildlife officers (Ethiopian Wildlife Conservation Authority), foresters.\n- **Biotechnology and industry**: brewing, food processing, pharmaceuticals, biofuels.\n- **Research institutions**: Armauer Hansen Research Institute, Ethiopian Public Health Institute, Ethiopian Biodiversity Institute.\n\nBiology helps tackle Ethiopia's challenges: malaria, malnutrition, HIV, crop diseases (e.g. wheat rust), soil erosion and biodiversity loss."
+    },
+    {
+      "heading": "Unifying themes of biology",
+      "body": "Several big ideas connect every part of biology:\n- **Cells** are the basic unit of life; all living things are made of one or more cells.\n- **Heredity**: genetic information in DNA is passed from parents to offspring and controls how organisms develop.\n- **Evolution**: populations change over generations by natural selection, explaining both the unity and the diversity of life.\n- **Energy and matter**: organisms obtain and transform energy (photosynthesis, respiration) and recycle matter through ecosystems.\n- **Homeostasis**: organisms keep their internal conditions stable.\n- **Interaction**: organisms interact with each other and with their environment (ecology).\n- **Structure fits function**: the shape of a part matches its job — thin alveolar walls for gas exchange, long neurones for carrying impulses, root hairs for absorption.\n\nBiology is linked to other sciences: **biochemistry** (chemistry of life), **biophysics** (forces and energy in organisms), **bioinformatics** (computers to analyse DNA data), and **biostatistics** (analysing experimental data). Remember: biology studies *living* things, but it also includes viruses and the non-living parts of ecosystems that affect life."
+    },
+    {
+      "heading": "Main branches explained with examples",
+      "body": "- **Botany**: plants — e.g. studying drought-resistant teff varieties.\n- **Zoology**: animals — e.g. the Ethiopian wolf in the Bale Mountains.\n- **Microbiology**: microorganisms; includes **bacteriology**, **virology** and **mycology** (fungi).\n- **Anatomy**: structure of organisms; **physiology**: how body parts function.\n- **Genetics**: heredity and variation; **molecular biology**: DNA, RNA and proteins.\n- **Ecology**: organisms and their environment; **taxonomy**: naming and classifying.\n- **Cytology**: cells; **histology**: tissues; **embryology**: development before birth.\n- **Entomology**: insects (important for controlling malaria mosquitoes and crop pests); **parasitology**: parasites.\n- **Immunology**: the body's defence system; **pathology**: diseases.\n- **Biotechnology**: using organisms to make products.\n- **Palaeontology/palaeoanthropology**: fossils and human origins — central in Ethiopia's Afar region.\n\nEthiopian institutions applying biology include the **Ethiopian Institute of Agricultural Research (EIAR)**, the **Armauer Hansen Research Institute**, the **Ethiopian Public Health Institute**, and the **Ethiopian Biodiversity Institute**."
+    },
+    {
+      "heading": "Biology in everyday Ethiopian life",
+      "body": "Biology is not only for laboratories. Farmers use it when they choose seed varieties, rotate crops with legumes to restore soil nitrogen, or vaccinate cattle against anthrax and lumpy skin disease. Health extension workers use it to teach about clean water, bed nets and child nutrition. Food processors use microbes to ferment *injera* batter, *tella* and *ergo* (yoghurt). Beekeepers in Tigray and Amhara use knowledge of bee behaviour to increase honey yields, and coffee growers in Jimma and Sidama select disease-resistant coffee plants.\n\n**Careers** that build on biology include medicine, nursing, pharmacy, veterinary science, agriculture and agronomy, forestry, environmental protection, laboratory technology, food science, biotechnology, wildlife management (e.g. Simien and Bale national parks), and teaching. Studying biology well for the national exam opens the door to all of these university programmes."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-what-is-biology-fc1",
+      "front": "Biology",
+      "back": "The study of living things."
+    },
+    {
+      "id": "biology-what-is-biology-fc2",
+      "front": "Botany",
+      "back": "Study of plants."
+    },
+    {
+      "id": "biology-what-is-biology-fc3",
+      "front": "Zoology",
+      "back": "Study of animals."
+    },
+    {
+      "id": "biology-what-is-biology-fc4",
+      "front": "Microbiology",
+      "back": "Study of micro-organisms."
+    },
+    {
+      "id": "biology-what-is-biology-fc5",
+      "front": "Ecology",
+      "back": "Study of organisms and their interactions with the environment."
+    },
+    {
+      "id": "biology-what-is-biology-fc6",
+      "front": "Physiology",
+      "back": "Study of how the body and its parts work."
+    },
+    {
+      "id": "biology-what-is-biology-fc7",
+      "front": "Basic unit of life",
+      "back": "The cell."
+    },
+    {
+      "id": "biology-what-is-biology-fc8",
+      "front": "Population vs community",
+      "back": "Population: one species; community: all species in an area."
+    },
+    {
+      "id": "biology-what-is-biology-fc9",
+      "front": "Ecosystem",
+      "back": "Community plus its non-living environment."
+    },
+    {
+      "id": "biology-what-is-biology-fc10",
+      "front": "Emergent property",
+      "back": "A property that appears only at a higher level of organisation."
+    }
+  ],
+  "questions": [
+    {
+      "text": "The study of tissues is called:",
+      "options": {
+        "A": "cytology",
+        "B": "ecology",
+        "C": "histology",
+        "D": "taxonomy"
+      },
+      "answer": "C",
+      "explanation": "Histology is the study of tissues.",
+      "id": "biology-what-is-biology-q1"
+    },
+    {
+      "text": "Which branch studies inheritance?",
+      "options": {
+        "A": "Genetics",
+        "B": "Botany",
+        "C": "Anatomy",
+        "D": "Ecology"
+      },
+      "answer": "A",
+      "explanation": "Genetics studies how traits are passed on.",
+      "id": "biology-what-is-biology-q2"
+    },
+    {
+      "text": "A scientist studying how fish interact with their lake habitat works in:",
+      "options": {
+        "A": "anatomy",
+        "B": "cytology",
+        "C": "embryology",
+        "D": "ecology"
+      },
+      "answer": "D",
+      "explanation": "Ecology deals with interactions with the environment.",
+      "id": "biology-what-is-biology-q3"
+    },
+    {
+      "text": "The word 'biology' means:",
+      "options": {
+        "A": "study of the Earth",
+        "B": "study of life",
+        "C": "study of cells",
+        "D": "study of chemicals"
+      },
+      "answer": "B",
+      "explanation": "Bios = life, logos = study.",
+      "id": "biology-what-is-biology-q4"
+    },
+    {
+      "text": "Which is NOT a benefit of biology?",
+      "options": {
+        "A": "Developing vaccines",
+        "B": "Improving crop yields",
+        "C": "Conserving wildlife",
+        "D": "Predicting earthquakes"
+      },
+      "answer": "D",
+      "explanation": "Earthquakes are studied in geology.",
+      "id": "biology-what-is-biology-q5"
+    },
+    {
+      "text": "Which is the correct order from smallest to largest?",
+      "options": {
+        "A": "Tissue → cell → organ → system",
+        "B": "Cell → tissue → organ → organ system",
+        "C": "Organ → tissue → cell → system",
+        "D": "Cell → organ → tissue → system"
+      },
+      "answer": "B",
+      "explanation": "Hierarchy.",
+      "id": "biology-what-is-biology-q6"
+    },
+    {
+      "text": "All the living and non-living things in an area form a(n):",
+      "options": {
+        "A": "ecosystem",
+        "B": "population",
+        "C": "community",
+        "D": "organ system"
+      },
+      "answer": "A",
+      "explanation": "Ecosystem.",
+      "id": "biology-what-is-biology-q7"
+    },
+    {
+      "text": "A group of similar cells performing a function is a(n):",
+      "options": {
+        "A": "organ",
+        "B": "organelle",
+        "C": "system",
+        "D": "tissue"
+      },
+      "answer": "D",
+      "explanation": "Tissue.",
+      "id": "biology-what-is-biology-q8"
+    },
+    {
+      "text": "Which Ethiopian institute focuses on conserving genetic resources?",
+      "options": {
+        "A": "Ethiopian Airlines",
+        "B": "National Bank",
+        "C": "Ethiopian Biodiversity Institute",
+        "D": "Ethio Telecom"
+      },
+      "answer": "C",
+      "explanation": "Gene bank.",
+      "id": "biology-what-is-biology-q9"
+    },
+    {
+      "text": "All populations living in a pond form a:",
+      "options": {
+        "A": "species",
+        "B": "community",
+        "C": "biosphere",
+        "D": "tissue"
+      },
+      "answer": "B",
+      "explanation": "Community.",
+      "id": "biology-what-is-biology-q10"
+    }
+  ]
+}

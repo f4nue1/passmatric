@@ -1,0 +1,314 @@
+{
+  "id": "mathematics-distance-division",
+  "summary": "The distance formula, midpoint formula, and section formula for dividing a line segment in a given ratio.",
+  "keyPoints": [
+    "Distance between (x₁, y₁) and (x₂, y₂): d = √((x₂ − x₁)² + (y₂ − y₁)²).",
+    "Midpoint: M = ((x₁ + x₂)/2, (y₁ + y₂)/2).",
+    "Internal division in ratio m : n: P = ((mx₂ + nx₁)/(m + n), (my₂ + ny₁)/(m + n)).",
+    "External division in ratio m : n: P = ((mx₂ − nx₁)/(m − n), (my₂ − ny₁)/(m − n)).",
+    "Centroid of a triangle: ((x₁ + x₂ + x₃)/3, (y₁ + y₂ + y₃)/3)."
+  ],
+  "notes": [
+    {
+      "heading": "Examples",
+      "body": "A(1, 2), B(7, 10): AB = √(36 + 64) = 10; midpoint (4, 6). Point dividing AB in 1 : 3: ((7 + 3)/4, (10 + 6)/4) = (2.5, 4)."
+    },
+    {
+      "heading": "Using distance",
+      "body": "To show a triangle is right-angled, find all three sides and check Pythagoras. To show points are collinear, check AB + BC = AC or equal slopes."
+    },
+    {
+      "heading": "Distance and midpoint formulas",
+      "body": "- **Distance** between (x₁, y₁) and (x₂, y₂): d = √[(x₂ − x₁)² + (y₂ − y₁)²].\n- **Midpoint**: M = ((x₁ + x₂)/2, (y₁ + y₂)/2).\n\nExample: A(−2, 3), B(4, −5): AB = √(36 + 64) = **10**; midpoint (1, −1).\n\n**Uses**: test if a triangle is right-angled (Pythagoras), isosceles (two equal sides), whether points are collinear (AB + BC = AC), find the centre of a circle from a diameter."
+    },
+    {
+      "heading": "Section (division) formula",
+      "body": "The point P dividing AB **internally** in ratio m : n:\n**P = ((nx₁ + mx₂)/(m + n), (ny₁ + my₂)/(m + n))**.\n\n**Externally** in ratio m : n: P = ((mx₂ − nx₁)/(m − n), (my₂ − ny₁)/(m − n)).\n\n**Centroid** of a triangle with vertices (x₁, y₁), (x₂, y₂), (x₃, y₃): ((x₁ + x₂ + x₃)/3, (y₁ + y₂ + y₃)/3) — divides each median in ratio 2 : 1.\n\n**Area of a triangle** with vertices: ½|x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)|. If area = 0, the points are collinear."
+    },
+    {
+      "heading": "Distance and midpoint in practice",
+      "body": "**Distance formula**: the distance between A(x₁, y₁) and B(x₂, y₂) is **d = √[(x₂ − x₁)² + (y₂ − y₁)²]** — Pythagoras on the horizontal and vertical differences.\n- A(1, 2), B(7, 10): d = √(36 + 64) = **10**.\n- A(−3, 4), B(2, −8): d = √(25 + 144) = **13**.\n\n**Midpoint formula**: M = ((x₁ + x₂)/2, (y₁ + y₂)/2).\n- Midpoint of (−4, 6) and (8, −2) is (2, 2).\n- **Finding an endpoint**: if M(3, −1) is the midpoint of AB with A(7, 2), then B = (2·3 − 7, 2·(−1) − 2) = **(−1, −4)**.\n\n**Using distance to classify triangles**: A(0, 0), B(4, 0), C(2, 2√3): AB = 4, BC = √(4 + 12) = 4, AC = 4 → **equilateral**.\nP(1, 1), Q(4, 5), R(8, 2): PQ = 5, QR = 5, PR = √(49 + 1) = √50. PQ² + QR² = 50 = PR² → **right isosceles** triangle (right angle at Q).\n\n**Collinear points**: A, B, C are collinear if AB + BC = AC (or the slopes AB and BC are equal, or the triangle area is 0).\n\n**Finding an unknown coordinate**: the distance from (k, 3) to (1, −1) is 5: (k − 1)² + 16 = 25 → k − 1 = ±3 → k = **4 or −2**.\n\n**Points equidistant from two points** lie on the perpendicular bisector: the set of points equidistant from (0, 0) and (4, 2) satisfies x² + y² = (x − 4)² + (y − 2)² → 8x + 4y = 20 → **2x + y = 5**."
+    },
+    {
+      "heading": "Section formula and centroid",
+      "body": "**Internal division**: the point P dividing AB **internally** in the ratio m : n (AP : PB = m : n) is\n**P = ((nx₁ + mx₂)/(m + n), (ny₁ + my₂)/(m + n))**.\n- A(2, 1), B(8, 10), ratio 1 : 2: P = ((2·2 + 1·8)/3, (2·1 + 1·10)/3) = **(4, 4)**.\n- The midpoint is the special case m = n = 1.\n\n**External division** in m : n: P = ((mx₂ − nx₁)/(m − n), (my₂ − ny₁)/(m − n)).\n- A(1, 2), B(4, 5), externally 2 : 1: P = ((8 − 1)/1, (10 − 2)/1) = **(7, 8)**.\n\n**Finding the ratio**: in what ratio does C(5, 3) divide the join of A(1, −1) and B(7, 5)? Using x: (k·7 + 1)/(k + 1) = 5 → 7k + 1 = 5k + 5 → k = 2 → ratio **2 : 1** (check y: (10 − 1)/3 = 3 ✓).\n\n**Ratio in which the x-axis divides a segment**: set y = 0. For A(2, −3), B(5, 6): (6k − 3)/(k + 1) = 0 → k = ½ → ratio **1 : 2**.\n\n**Trisection points** of A(0, 0) and B(9, 6): ratios 1 : 2 and 2 : 1 → (3, 2) and (6, 4).\n\n**Centroid** of a triangle (where the medians meet, dividing each median 2 : 1 from the vertex):\nG = ((x₁ + x₂ + x₃)/3, (y₁ + y₂ + y₃)/3). For (1, 2), (5, 4), (3, 9): **G = (3, 5)**.\n\n**Area of a triangle from coordinates**: ½|x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)|. For (0, 0), (4, 0), (0, 3): ½|0 + 4(3 − 0) + 0| = **6**."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Distance",
+      "formula": "d = √((x₂−x₁)² + (y₂−y₁)²)",
+      "where": ""
+    },
+    {
+      "name": "Midpoint",
+      "formula": "((x₁+x₂)/2, (y₁+y₂)/2)",
+      "where": ""
+    },
+    {
+      "name": "Section (internal)",
+      "formula": "((mx₂+nx₁)/(m+n), (my₂+ny₁)/(m+n))",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "Find the point dividing A(1, 2) and B(7, 11) internally in ratio 1 : 2.",
+      "solution": "P = ((2×1 + 1×7)/3, (2×2 + 1×11)/3) = (9/3, 15/3) = (3, 5)."
+    },
+    {
+      "question": "Find the area of the triangle with vertices (0, 0), (4, 0) and (1, 3).",
+      "solution": "½|0(0 − 3) + 4(3 − 0) + 1(0 − 0)| = ½ × 12 = 6 square units."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-distance-division-fc1",
+      "front": "Distance formula",
+      "back": "√((x₂ − x₁)² + (y₂ − y₁)²)."
+    },
+    {
+      "id": "mathematics-distance-division-fc2",
+      "front": "Midpoint formula",
+      "back": "((x₁ + x₂)/2, (y₁ + y₂)/2)."
+    },
+    {
+      "id": "mathematics-distance-division-fc3",
+      "front": "Internal section formula",
+      "back": "((mx₂ + nx₁)/(m + n), (my₂ + ny₁)/(m + n))."
+    },
+    {
+      "id": "mathematics-distance-division-fc4",
+      "front": "Centroid",
+      "back": "Average of the three vertices."
+    },
+    {
+      "id": "mathematics-distance-division-fc5",
+      "front": "Distance from (0, 0) to (3, 4)",
+      "back": "5."
+    },
+    {
+      "id": "mathematics-distance-division-fc6",
+      "front": "Midpoint",
+      "back": "((x₁ + x₂)/2, (y₁ + y₂)/2)."
+    },
+    {
+      "id": "mathematics-distance-division-fc7",
+      "front": "Internal division m : n",
+      "back": "((nx₁ + mx₂)/(m+n), (ny₁ + my₂)/(m+n))."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Distance between (−2, 3) and (4, −5):",
+      "options": {
+        "A": "8",
+        "B": "10",
+        "C": "14",
+        "D": "√20"
+      },
+      "answer": "B",
+      "explanation": "√(36 + 64).",
+      "id": "mathematics-distance-division-q1"
+    },
+    {
+      "text": "Midpoint of (3, −1) and (−5, 7):",
+      "options": {
+        "A": "(4, −4)",
+        "B": "(−2, 6)",
+        "C": "(−1, 3)",
+        "D": "(1, 3)"
+      },
+      "answer": "C",
+      "explanation": "((3 − 5)/2, (−1 + 7)/2).",
+      "id": "mathematics-distance-division-q2"
+    },
+    {
+      "text": "M(2, 5) is the midpoint of A(−1, 3) and B. B =",
+      "options": {
+        "A": "(3, 2)",
+        "B": "(0.5, 4)",
+        "C": "(5, 8)",
+        "D": "(5, 7)"
+      },
+      "answer": "D",
+      "explanation": "B = 2M − A.",
+      "id": "mathematics-distance-division-q3"
+    },
+    {
+      "text": "The point dividing A(0, 0) to B(10, 5) internally in ratio 2 : 3 is:",
+      "options": {
+        "A": "(6, 3)",
+        "B": "(5, 2.5)",
+        "C": "(2, 3)",
+        "D": "(4, 2)"
+      },
+      "answer": "D",
+      "explanation": "(2·10/5, 2·5/5).",
+      "id": "mathematics-distance-division-q4"
+    },
+    {
+      "text": "Centroid of (0, 0), (6, 0), (0, 9):",
+      "options": {
+        "A": "(3, 4.5)",
+        "B": "(6, 9)",
+        "C": "(2, 3)",
+        "D": "(2, 4)"
+      },
+      "answer": "C",
+      "explanation": "(6/3, 9/3).",
+      "id": "mathematics-distance-division-q5"
+    },
+    {
+      "text": "The distance between (1, 1) and (4, 5) is:",
+      "options": {
+        "A": "5",
+        "B": "7",
+        "C": "25",
+        "D": "√7"
+      },
+      "answer": "A",
+      "explanation": "√(9 + 16).",
+      "id": "mathematics-distance-division-q6"
+    },
+    {
+      "text": "The midpoint of (−3, 4) and (5, −2) is:",
+      "options": {
+        "A": "(2, 2)",
+        "B": "(1, 1)",
+        "C": "(4, −3)",
+        "D": "(1, 3)"
+      },
+      "answer": "B",
+      "explanation": "(2/2, 2/2).",
+      "id": "mathematics-distance-division-q7"
+    },
+    {
+      "text": "The centroid of (0, 0), (6, 0), (0, 9) is:",
+      "options": {
+        "A": "(3, 4.5)",
+        "B": "(6, 9)",
+        "C": "(2, 3)",
+        "D": "(2, 4)"
+      },
+      "answer": "C",
+      "explanation": "(6/3, 9/3).",
+      "id": "mathematics-distance-division-q8"
+    },
+    {
+      "text": "If M(2, 3) is the midpoint of A(0, 1) and B, then B =",
+      "options": {
+        "A": "(4, 5)",
+        "B": "(1, 2)",
+        "C": "(2, 2)",
+        "D": "(4, 4)"
+      },
+      "answer": "A",
+      "explanation": "2×2 − 0, 2×3 − 1.",
+      "id": "mathematics-distance-division-q9"
+    },
+    {
+      "text": "The point dividing (0, 0) and (10, 5) in ratio 3 : 2 is:",
+      "options": {
+        "A": "(4, 2)",
+        "B": "(5, 2.5)",
+        "C": "(3, 2)",
+        "D": "(6, 3)"
+      },
+      "answer": "D",
+      "explanation": "(30/5, 15/5).",
+      "id": "mathematics-distance-division-q10"
+    },
+    {
+      "id": "mathematics-distance-division-q11",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q12.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-distance-division-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q44.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-distance-division-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q34.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-distance-division-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q43.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-distance-division-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q6.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-distance-division-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q26.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-distance-division-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q33.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

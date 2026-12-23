@@ -1,0 +1,375 @@
+{
+  "id": "economics-fiscal-monetary",
+  "summary": "Fiscal policy (government spending and taxation) and monetary policy (money supply and interest rates): tools, types and effects.",
+  "keyPoints": [
+    "Fiscal policy uses government spending and taxation to influence the economy; it is set by the government (Ministry of Finance).",
+    "Expansionary fiscal policy (more spending, lower taxes) fights recession; contractionary fiscal policy fights inflation.",
+    "Monetary policy is conducted by the central bank (National Bank of Ethiopia) using the money supply and interest rates.",
+    "Monetary tools: open market operations, the reserve requirement, the policy/discount rate, and credit controls.",
+    "Tight (contractionary) monetary policy reduces money supply and raises interest rates to fight inflation; easy policy does the opposite."
+  ],
+  "notes": [
+    {
+      "heading": "Budget",
+      "body": "Budget deficit: spending > revenue; surplus: revenue > spending; balanced: equal. Deficits are financed by borrowing, which adds to public debt."
+    },
+    {
+      "heading": "Recent Ethiopian monetary policy",
+      "body": "In 2024 the National Bank of Ethiopia moved to an interest-rate-based monetary policy framework, introducing a policy rate, and adopted a market-determined exchange rate."
+    },
+    {
+      "heading": "Tools of fiscal policy",
+      "body": "- **Government expenditure**: recurrent (salaries, goods) and capital (roads, dams, schools).\n- **Taxation**: direct and indirect taxes.\n- **Transfers and subsidies**.\n- **Public borrowing** (domestic and foreign).\n\n**Automatic stabilisers**: tax revenue rises and welfare spending falls in booms (and vice versa in recessions) without new decisions — this smooths the business cycle.\n\n**Discretionary policy**: deliberate changes to G or T."
+    },
+    {
+      "heading": "Tools of monetary policy in detail",
+      "body": "1. **Open market operations (OMO)**: central bank **sells** bills/bonds → banks' reserves fall → money supply ↓ (tight). **Buys** → money supply ↑ (easy).\n2. **Reserve requirement**: higher → less lending.\n3. **Policy/discount rate**: rate at which the central bank lends to banks; higher → higher market interest rates.\n4. **Selective credit controls**: ceilings on credit to some sectors.\n5. **Moral suasion**: persuasion of banks.\n\nTransmission: interest rate ↑ → borrowing, investment and consumption ↓ → AD ↓ → inflation ↓."
+    },
+    {
+      "heading": "Policy mix and limits",
+      "body": "**Recession**: expansionary fiscal (G ↑, T ↓) + easy money (r ↓).\n**Inflation**: contractionary fiscal (G ↓, T ↑) + tight money (r ↑).\n\nLimits:\n- **time lags** (recognition, decision, effect)\n- **crowding out**\n- political pressure (hard to cut spending)\n- weak transmission in economies with small formal financial sectors\n- debt sustainability\n\nIn Ethiopia, monetary policy has historically relied on **credit ceilings and reserve requirements**; since 2024 the NBE uses a **policy interest rate** (initially 15%)."
+    },
+    {
+      "heading": "Fiscal policy: types, budget balance and financing deficits",
+      "body": "**Fiscal policy** is the use of **government spending** and **taxation** to influence the level of economic activity, employment, prices and income distribution. In Ethiopia it is managed by the **Ministry of Finance**, through the annual federal budget approved by parliament.\n\n**Types of fiscal policy**:\n- **Expansionary fiscal policy**: **increase government spending** and/or **cut taxes** → AD increases → output and employment rise. Used during **recessions**.\n- **Contractionary fiscal policy**: **reduce government spending** and/or **raise taxes** → AD falls → reduces **inflation**.\n- **Discretionary policy**: deliberate changes by government decision.\n- **Automatic stabilisers**: built-in features that stabilise the economy without new decisions — **progressive income taxes** (tax revenue rises automatically in booms and falls in recessions) and **unemployment benefits / safety-net payments** (rise in recessions). These are weaker in Ethiopia because the formal tax base and social protection systems are relatively small.\n\n**Government budget**:\n- **Balanced budget**: revenue = expenditure.\n- **Budget deficit**: expenditure > revenue.\n- **Budget surplus**: revenue > expenditure.\n- **Recurrent (current) expenditure**: salaries, operations, interest payments, subsidies. **Capital expenditure**: roads, dams, schools — investment.\n\n**Financing a budget deficit**:\n- **Domestic borrowing** from banks and the public (Treasury bills, bonds) — may **crowd out** private investment by raising interest rates or absorbing available credit.\n- **Borrowing from the central bank** (printing money) — can cause **inflation**. Ethiopia's reforms since 2019–2024 aim to phase out direct NBE financing of the government.\n- **External borrowing** (World Bank, African Development Bank, China, bilateral lenders, Eurobond — Ethiopia issued a **US$1 billion Eurobond in 2014**) — adds to foreign debt; Ethiopia sought **debt restructuring** under the G20 Common Framework from 2021 and missed a Eurobond coupon payment in **December 2023**.\n- **Grants (aid)** from donors.\n\n**Fiscal policy objectives**: growth, employment, price stability, redistribution (progressive taxes and pro-poor spending), and the provision of **public goods**."
+    },
+    {
+      "heading": "Monetary policy tools and the transmission mechanism",
+      "body": "**Monetary policy** is the management of the **money supply, credit and interest rates** by the **central bank** to achieve price stability and support growth. In Ethiopia, this is the role of the **National Bank of Ethiopia (NBE)**.\n\n**Types**:\n- **Expansionary (easy/loose) monetary policy**: increase money supply, lower interest rates → more borrowing, consumption and investment → AD rises. Used in recessions.\n- **Contractionary (tight) monetary policy**: reduce money supply, raise interest rates → less borrowing and spending → AD falls → lower inflation.\n\n**Quantitative (general) instruments**:\n- **Policy interest rate / bank rate (discount rate)**: the rate at which the central bank lends to commercial banks. The NBE introduced a **National Bank Rate** as its main policy rate in **2024**, as part of a shift to an **interest-rate-based monetary policy framework**.\n- **Reserve requirement ratio**: the share of deposits banks must keep with the central bank. Raising it reduces banks' ability to lend (smaller money multiplier).\n- **Open market operations (OMO)**: buying or selling government securities (e.g. Treasury bills). **Selling** securities absorbs money from banks (contractionary); **buying** injects money (expansionary).\n- **Standing lending and deposit facilities** for banks' short-term liquidity.\n\n**Qualitative (selective) instruments**:\n- **Credit ceilings** — limits on how much banks can lend (the NBE used credit growth caps, e.g. about 14% in 2023–2024, to fight inflation).\n- **Directed credit** to priority sectors; margin requirements; **moral suasion** (persuasion and guidance to banks).\n- Rules such as requiring banks to buy government bonds (Ethiopia's former 'NBE bill' requirement of 27% of new loans, introduced in 2011 and later abolished).\n\n**Transmission mechanism** (how monetary policy affects the economy): policy rate ↑ → banks' lending rates ↑ → borrowing for consumption and investment ↓ → AD ↓ → output and inflation ↓. Also through **exchange rates** (higher rates can strengthen the currency), **asset prices** and **expectations**.\n\n**Limitations in developing countries**: underdeveloped financial markets; a large **cash** and informal economy; weak link between interest rates and investment; **fiscal dominance** (when the central bank must finance government deficits); supply-side causes of inflation (drought, foreign exchange shortages) that monetary policy cannot directly fix; time lags.\n\n**Policy mix**: fiscal and monetary policies should work **together** — e.g. contractionary fiscal plus tight monetary policy to fight high inflation."
+    }
+  ],
+  "examples": [
+    {
+      "question": "The economy has a recessionary gap of 400 million birr. MPC = 0.75. By how much should government spending increase to close the gap (simple multiplier)?",
+      "solution": "k = 1/(1 − 0.75) = 4. Required ΔG = 400/4 = 100 million birr."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "economics-fiscal-monetary-fc1",
+      "front": "Fiscal policy",
+      "back": "Use of government spending and taxes."
+    },
+    {
+      "id": "economics-fiscal-monetary-fc2",
+      "front": "Monetary policy",
+      "back": "Central bank control of money supply and interest rates."
+    },
+    {
+      "id": "economics-fiscal-monetary-fc3",
+      "front": "Expansionary fiscal policy",
+      "back": "Increase spending or cut taxes."
+    },
+    {
+      "id": "economics-fiscal-monetary-fc4",
+      "front": "Open market operations",
+      "back": "Central bank buying or selling government securities."
+    },
+    {
+      "id": "economics-fiscal-monetary-fc5",
+      "front": "To fight inflation, the central bank should",
+      "back": "Raise interest rates / sell securities."
+    },
+    {
+      "id": "economics-fiscal-monetary-fc6",
+      "front": "Budget deficit",
+      "back": "Government spending exceeds revenue."
+    },
+    {
+      "id": "economics-fiscal-monetary-fc7",
+      "front": "Automatic stabilisers",
+      "back": "Taxes and benefits that change with the cycle automatically."
+    },
+    {
+      "id": "economics-fiscal-monetary-fc8",
+      "front": "Discretionary fiscal policy",
+      "back": "Deliberate changes in spending or taxes."
+    },
+    {
+      "id": "economics-fiscal-monetary-fc9",
+      "front": "Tight monetary policy",
+      "back": "Reduce money supply and raise interest rates."
+    },
+    {
+      "id": "economics-fiscal-monetary-fc10",
+      "front": "Moral suasion",
+      "back": "Central bank persuasion of commercial banks."
+    },
+    {
+      "id": "economics-fiscal-monetary-fc11",
+      "front": "NBE policy rate introduced in 2024",
+      "back": "15%."
+    },
+    {
+      "id": "economics-fiscal-monetary-fc12",
+      "front": "Recognition lag",
+      "back": "Time before policymakers notice a problem."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Fiscal policy involves:",
+      "options": {
+        "A": "interest rates",
+        "B": "government spending and taxation",
+        "C": "exchange rates only",
+        "D": "reserve requirements"
+      },
+      "answer": "B",
+      "explanation": "G and T.",
+      "id": "economics-fiscal-monetary-q1"
+    },
+    {
+      "text": "To fight inflation, a central bank may:",
+      "options": {
+        "A": "raise the reserve requirement",
+        "B": "lower interest rates",
+        "C": "buy government bonds",
+        "D": "print more money"
+      },
+      "answer": "A",
+      "explanation": "Contract money supply.",
+      "id": "economics-fiscal-monetary-q2"
+    },
+    {
+      "text": "Which is expansionary fiscal policy?",
+      "options": {
+        "A": "Raising taxes",
+        "B": "Selling bonds",
+        "C": "Increasing government spending",
+        "D": "Raising interest rates"
+      },
+      "answer": "C",
+      "explanation": "Boosts AD.",
+      "id": "economics-fiscal-monetary-q3"
+    },
+    {
+      "text": "When the central bank sells government securities, the money supply:",
+      "options": {
+        "A": "increases",
+        "B": "stays the same",
+        "C": "doubles",
+        "D": "decreases"
+      },
+      "answer": "D",
+      "explanation": "Absorbs money.",
+      "id": "economics-fiscal-monetary-q4"
+    },
+    {
+      "text": "A budget deficit occurs when:",
+      "options": {
+        "A": "spending exceeds revenue",
+        "B": "revenue exceeds spending",
+        "C": "exports exceed imports",
+        "D": "taxes are zero"
+      },
+      "answer": "A",
+      "explanation": "Deficit.",
+      "id": "economics-fiscal-monetary-q5"
+    },
+    {
+      "text": "Monetary policy in Ethiopia is conducted by the:",
+      "options": {
+        "A": "Ministry of Revenues",
+        "B": "National Bank of Ethiopia",
+        "C": "Commercial Bank of Ethiopia",
+        "D": "Parliament"
+      },
+      "answer": "B",
+      "explanation": "Central bank.",
+      "id": "economics-fiscal-monetary-q6"
+    },
+    {
+      "text": "Buying government bonds by the central bank:",
+      "options": {
+        "A": "reduces money supply",
+        "B": "raises interest rates",
+        "C": "reduces bank reserves",
+        "D": "increases money supply"
+      },
+      "answer": "D",
+      "explanation": "Injects money.",
+      "id": "economics-fiscal-monetary-q7"
+    },
+    {
+      "text": "Recessionary gap 300, MPC = 0.8. Required increase in G is:",
+      "options": {
+        "A": "60",
+        "B": "240",
+        "C": "1500",
+        "D": "300"
+      },
+      "answer": "A",
+      "explanation": "300/5.",
+      "id": "economics-fiscal-monetary-q8"
+    },
+    {
+      "text": "Unemployment benefits rising in a recession are an example of:",
+      "options": {
+        "A": "discretionary policy",
+        "B": "automatic stabilisers",
+        "C": "monetary policy",
+        "D": "supply-side policy"
+      },
+      "answer": "B",
+      "explanation": "Automatic.",
+      "id": "economics-fiscal-monetary-q9"
+    },
+    {
+      "text": "Which is a limitation of fiscal policy?",
+      "options": {
+        "A": "No time lags",
+        "B": "Crowding out",
+        "C": "Instant effects",
+        "D": "Always popular"
+      },
+      "answer": "B",
+      "explanation": "Crowding out.",
+      "id": "economics-fiscal-monetary-q10"
+    },
+    {
+      "text": "A higher policy rate is used to:",
+      "options": {
+        "A": "increase inflation",
+        "B": "raise unemployment benefits",
+        "C": "devalue",
+        "D": "reduce inflation"
+      },
+      "answer": "D",
+      "explanation": "Tight money.",
+      "id": "economics-fiscal-monetary-q11"
+    },
+    {
+      "id": "economics-fiscal-monetary-q12",
+      "text": "Expansionary fiscal policy involves",
+      "options": {
+        "A": "Raising taxes and cutting spending",
+        "B": "Selling government bonds",
+        "C": "Cutting taxes or raising government spending",
+        "D": "Raising the reserve ratio"
+      },
+      "answer": "C",
+      "explanation": "Fiscal policy uses taxes and government spending. Expansionary policy raises aggregate demand."
+    },
+    {
+      "id": "economics-fiscal-monetary-q13",
+      "text": "Which of the following is a tool of monetary policy?",
+      "options": {
+        "A": "Open market operations",
+        "B": "Changing income tax rates",
+        "C": "Building roads",
+        "D": "Raising government salaries"
+      },
+      "answer": "A",
+      "explanation": "Buying and selling government securities changes the money supply."
+    },
+    {
+      "id": "economics-fiscal-monetary-q14",
+      "text": "To reduce inflation, a central bank would most likely",
+      "options": {
+        "A": "Lower interest rates",
+        "B": "Buy government bonds",
+        "C": "Print more money",
+        "D": "Raise the reserve requirement"
+      },
+      "answer": "D",
+      "explanation": "A higher reserve requirement reduces bank lending and the money supply."
+    },
+    {
+      "id": "economics-fiscal-monetary-q15",
+      "text": "In the case of a recession, how can a government stimulate the economy without worsening the national debt?",
+      "options": {
+        "A": "By cutting taxes significantly and increasing government subsidies to businesses.",
+        "B": "By investing in infrastructure and social programs that create jobs and stimulate demand.",
+        "C": "By tightening fiscal policies and reducing public sector spending.",
+        "D": "By printing money to increase government spending and reduce debt burden."
+      },
+      "answer": "B",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-fiscal-monetary-q16",
+      "text": "Suppose a country is facing high inflation and high unemployment simultaneously. What could the government do to address both problems without worsening the situation?",
+      "options": {
+        "A": "Increase government spending to stimulate demand, but also tighten the money supply to control inflation.",
+        "B": "Raise interest rates to reduce inflation, but cut taxes to encourage investment.",
+        "C": "Reduce interest rates to encourage borrowing, while also cutting wages to control inflation.",
+        "D": "Increase government subsidies for businesses to promote growth while reducing social benefits."
+      },
+      "answer": "A",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-fiscal-monetary-q17",
+      "text": "Which of the following is LEAST likely lead to inflationary monetary policy?",
+      "options": {
+        "A": "Rising unemployment",
+        "B": "Expanding federal budget deficits",
+        "C": "Declining oil prices",
+        "D": "Conflict in the North Ethiopia"
+      },
+      "answer": "A",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-fiscal-monetary-q18",
+      "text": "Which of the following is a type of open-market operation?",
+      "options": {
+        "A": "The government sells Treasury bills to the public.",
+        "B": "The government prints money and uses it to buy army uniforms.",
+        "C": "The State bank sells Treasury bills to the public.",
+        "D": "The State bank buys foreign currency in the exchange market."
+      },
+      "answer": "C",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-fiscal-monetary-q19",
+      "text": "When demand pull inflation occurs, what type of policy may help to control it?",
+      "options": {
+        "A": "Expansionary Fiscal Policy.",
+        "B": "Contractionary Fiscal Policy.",
+        "C": "Expansionary Monetary Policy.",
+        "D": "Contractionary Monetary Policy."
+      },
+      "answer": "D",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-fiscal-monetary-q20",
+      "text": "A Deliberate changes in government spending and tax collections to achieve socio-economic goal is",
+      "options": {
+        "A": "monetary policy",
+        "B": "direct controls",
+        "C": "Fiscal policy",
+        "D": "policy rules"
+      },
+      "answer": "C",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-fiscal-monetary-q21",
+      "text": "If the government is interested to target specific sectors of the economy, which policy instrument would be used?",
+      "options": {
+        "A": "Fiscal policy",
+        "B": "Monetary policy",
+        "C": "Income policy.",
+        "D": "Exchange rate policy"
+      },
+      "answer": "A",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-fiscal-monetary-q22",
+      "text": "Which of the following measures have to be adopted to curb out inflation from the economy?",
+      "options": {
+        "A": "Increase in government expenditure and reduction in taxation.",
+        "B": "Decrease in Government expenditure and increase in taxation.",
+        "C": "Increase in transfer payments and increase in taxation.",
+        "D": "Decrease in transfer payments and decrease in taxation."
+      },
+      "answer": "B",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

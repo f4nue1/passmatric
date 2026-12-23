@@ -1,0 +1,408 @@
+{
+  "id": "mathematics-prisms-pyramids",
+  "summary": "Surface area and volume of prisms, cylinders, pyramids, cones and spheres.",
+  "keyPoints": [
+    "Prism or cylinder: V = base area × height; cylinder V = πr²h.",
+    "Cylinder total surface area = 2πr² + 2πrh.",
+    "Pyramid or cone: V = ⅓ × base area × height; cone V = ⅓πr²h.",
+    "Cone lateral area = πrl, where l (slant height) = √(r² + h²); total = πr² + πrl.",
+    "Sphere: V = (4/3)πr³, surface area = 4πr²; hemisphere V = (2/3)πr³."
+  ],
+  "notes": [
+    {
+      "heading": "Examples",
+      "body": "Cylinder r = 3, h = 10: V = 90π, TSA = 18π + 60π = 78π.\nCone r = 6, h = 8: l = 10, V = 96π, TSA = 36π + 60π = 96π.\nSquare pyramid base 6, height 4: V = ⅓ × 36 × 4 = 48; slant height of faces = √(4² + 3²) = 5; lateral area = 4 × ½ × 6 × 5 = 60."
+    },
+    {
+      "heading": "Cuboid and cube",
+      "body": "Cuboid V = lwh, SA = 2(lw + lh + wh). Cube V = a³, SA = 6a², space diagonal a√3."
+    },
+    {
+      "heading": "Prisms and cylinders",
+      "body": "- **Volume of a prism** = base area × height.\n- **Lateral surface area** = perimeter of base × height.\n- **Total surface area** = lateral area + 2 × base area.\n\n**Cylinder** (r, h): V = πr²h; curved surface = 2πrh; total = 2πr(r + h).\n\n**Cuboid** (l, w, h): V = lwh; surface = 2(lw + lh + wh); space diagonal = √(l² + w² + h²).\n**Cube** (a): V = a³; surface = 6a²; diagonal = a√3."
+    },
+    {
+      "heading": "Pyramids, cones and spheres",
+      "body": "- **Pyramid**: V = ⅓ × base area × height. Surface = base + sum of triangular faces (use the **slant height** for face heights).\n- **Cone** (r, h, slant l = √(r² + h²)): V = ⅓πr²h; curved surface = πrl; total = πr(r + l).\n- **Sphere**: V = (4/3)πr³; surface = 4πr².\n- **Hemisphere**: V = (2/3)πr³; curved surface = 2πr²; total = 3πr².\n\nA cone has **one third** the volume of a cylinder with the same base and height."
+    },
+    {
+      "heading": "Surface area and volume formulas explained",
+      "body": "**Prism** (constant cross-section): **V = base area × height**; surface area = 2 × base area + perimeter of base × height (lateral area = perimeter × height).\n- Triangular prism with right-triangle base 3, 4, 5 and length 10: base area 6 → V = **60**; SA = 2(6) + (3 + 4 + 5)(10) = **132**.\n\n**Cylinder** (radius r, height h): V = **πr²h**; curved surface = 2πrh; total SA = **2πr² + 2πrh = 2πr(r + h)**.\n- r = 7, h = 10: V = 490π ≈ 1 539.4; total SA = 2π(7)(17) = 238π ≈ 747.7.\n\n**Pyramid**: **V = ⅓ × base area × height**. SA = base area + area of the triangular faces.\n- Square pyramid, base 10, vertical height 12: slant height (to the middle of a base edge) = √(12² + 5²) = 13 → SA = 100 + 4 × ½ × 10 × 13 = **360**; V = ⅓ × 100 × 12 = **400**.\n\n**Cone** (radius r, height h, slant height l = √(r² + h²)): V = **⅓πr²h**; curved surface = **πrl**; total = πr(r + l).\n- r = 6, h = 8 → l = 10: V = 96π ≈ 301.6; total SA = π(6)(16) = 96π.\n\n**Sphere**: V = **(4/3)πr³**; SA = **4πr²**. Hemisphere: V = (2/3)πr³; total SA = 3πr² (curved 2πr² + flat πr²).\n- r = 3: V = 36π ≈ 113.1; SA = 36π.\n\n**Relationships**: a cone holds ⅓ of the cylinder with the same base and height; a sphere fits in a cylinder of height 2r and has ⅔ of its volume (Archimedes)."
+    },
+    {
+      "heading": "Units, rearranging and applied problems",
+      "body": "**Unit conversions**: 1 m = 100 cm → 1 m² = 10 000 cm² → 1 m³ = 1 000 000 cm³. **1 litre = 1 000 cm³ = 1 dm³**; 1 m³ = 1 000 L.\n\n**Finding a missing dimension**:\n- A cylinder holds 1 540 cm³ and has radius 7 cm: h = 1 540/(49π) ≈ **10 cm** (with π = 22/7, exactly 10).\n- A sphere has surface area 144π: 4πr² = 144π → r = 6 → V = 288π.\n- A cone's volume is 100π and its height 12: ⅓πr²(12) = 100π → r² = 25 → r = 5.\n\n**Applied examples**:\n1. A cylindrical water tank (diameter 2 m, height 1.5 m) holds π × 1² × 1.5 ≈ 4.71 m³ = **4 710 litres**.\n2. How many 250 mL cups can be filled from a cylindrical jug (r = 5 cm, h = 20 cm)? V = 500π ≈ 1 571 cm³ → **6** full cups.\n3. Melting and recasting: a metal sphere of radius 6 cm is melted into a cylinder of radius 4 cm. (4/3)π(216) = π(16)h → h = 288/16 = **18 cm** (volume is conserved).\n4. Painting a hemispherical dome of radius 5 m (outside only): curved area = 2π(25) ≈ 157 m².\n5. A cone-shaped *tella* or honey container: knowing r and h gives capacity directly.\n\n**Effect of scaling**: doubling the radius of a sphere multiplies its surface area by 4 and its volume by 8. Doubling the height of a cylinder only doubles its volume.\n\n**Nets**: a cylinder's net is two circles and a rectangle of width 2πr; a cone's curved surface unrolls into a **sector** with radius l and arc length 2πr (sector angle = 360° × r/l)."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Cylinder",
+      "formula": "V = πr²h, TSA = 2πr² + 2πrh",
+      "where": ""
+    },
+    {
+      "name": "Cone",
+      "formula": "V = ⅓πr²h, TSA = πr² + πrl",
+      "where": "l = √(r² + h²)"
+    },
+    {
+      "name": "Sphere",
+      "formula": "V = (4/3)πr³, A = 4πr²",
+      "where": ""
+    },
+    {
+      "name": "Pyramid",
+      "formula": "V = ⅓Bh",
+      "where": "B = base area"
+    }
+  ],
+  "examples": [
+    {
+      "question": "A cone has radius 6 cm and height 8 cm. Find its slant height, volume and total surface area (leave π).",
+      "solution": "l = √(36 + 64) = 10 cm. V = ⅓π(36)(8) = 96π cm³. TSA = π × 6 × (6 + 10) = 96π cm²."
+    },
+    {
+      "question": "A square pyramid has base side 10 cm and height 12 cm. Find its volume and slant height.",
+      "solution": "V = ⅓ × 100 × 12 = 400 cm³. Slant height = √(12² + 5²) = 13 cm."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-prisms-pyramids-fc1",
+      "front": "Volume of a cylinder",
+      "back": "πr²h."
+    },
+    {
+      "id": "mathematics-prisms-pyramids-fc2",
+      "front": "Volume of a cone",
+      "back": "⅓πr²h."
+    },
+    {
+      "id": "mathematics-prisms-pyramids-fc3",
+      "front": "Slant height of a cone",
+      "back": "l = √(r² + h²)."
+    },
+    {
+      "id": "mathematics-prisms-pyramids-fc4",
+      "front": "Curved surface of a cone",
+      "back": "πrl."
+    },
+    {
+      "id": "mathematics-prisms-pyramids-fc5",
+      "front": "Volume of a sphere",
+      "back": "(4/3)πr³."
+    },
+    {
+      "id": "mathematics-prisms-pyramids-fc6",
+      "front": "Surface area of a sphere",
+      "back": "4πr²."
+    },
+    {
+      "id": "mathematics-prisms-pyramids-fc7",
+      "front": "Volume of a pyramid",
+      "back": "⅓ × base area × height."
+    },
+    {
+      "id": "mathematics-prisms-pyramids-fc8",
+      "front": "Space diagonal of a cuboid",
+      "back": "√(l² + w² + h²)."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Volume of a cylinder with r = 2 and h = 7:",
+      "options": {
+        "A": "28π",
+        "B": "14π",
+        "C": "56π",
+        "D": "4π"
+      },
+      "answer": "A",
+      "explanation": "π × 4 × 7.",
+      "id": "mathematics-prisms-pyramids-q1"
+    },
+    {
+      "text": "A cone with r = 3, h = 4 has slant height:",
+      "options": {
+        "A": "7",
+        "B": "√7",
+        "C": "25",
+        "D": "5"
+      },
+      "answer": "D",
+      "explanation": "√(9 + 16).",
+      "id": "mathematics-prisms-pyramids-q2"
+    },
+    {
+      "text": "Volume of a sphere of radius 3:",
+      "options": {
+        "A": "27π",
+        "B": "12π",
+        "C": "36π",
+        "D": "108π"
+      },
+      "answer": "C",
+      "explanation": "(4/3)π × 27.",
+      "id": "mathematics-prisms-pyramids-q3"
+    },
+    {
+      "text": "A cone and a cylinder have the same base and height. The ratio of their volumes is:",
+      "options": {
+        "A": "1 : 2",
+        "B": "1 : 1",
+        "C": "3 : 1",
+        "D": "1 : 3"
+      },
+      "answer": "D",
+      "explanation": "⅓ of the cylinder.",
+      "id": "mathematics-prisms-pyramids-q4"
+    },
+    {
+      "text": "Surface area of a sphere of radius 5:",
+      "options": {
+        "A": "25π",
+        "B": "100π",
+        "C": "500π/3",
+        "D": "50π"
+      },
+      "answer": "B",
+      "explanation": "4π × 25.",
+      "id": "mathematics-prisms-pyramids-q5"
+    },
+    {
+      "text": "Space diagonal of a cube with edge 4:",
+      "options": {
+        "A": "4√3",
+        "B": "4√2",
+        "C": "8",
+        "D": "12"
+      },
+      "answer": "A",
+      "explanation": "a√3.",
+      "id": "mathematics-prisms-pyramids-q6"
+    },
+    {
+      "text": "The volume of a cylinder with r = 3 cm and h = 10 cm is:",
+      "options": {
+        "A": "30π",
+        "B": "90π",
+        "C": "60π",
+        "D": "9π"
+      },
+      "answer": "B",
+      "explanation": "π × 9 × 10.",
+      "id": "mathematics-prisms-pyramids-q7"
+    },
+    {
+      "text": "The surface area of a sphere with r = 5 is:",
+      "options": {
+        "A": "25π",
+        "B": "500π/3",
+        "C": "20π",
+        "D": "100π"
+      },
+      "answer": "D",
+      "explanation": "4π × 25.",
+      "id": "mathematics-prisms-pyramids-q8"
+    },
+    {
+      "text": "The volume of a cube with diagonal 3√3 cm is:",
+      "options": {
+        "A": "9 cm³",
+        "B": "27 cm³",
+        "C": "81 cm³",
+        "D": "3√3 cm³"
+      },
+      "answer": "B",
+      "explanation": "a = 3.",
+      "id": "mathematics-prisms-pyramids-q9"
+    },
+    {
+      "text": "A cone with r = 3 and h = 4 has slant height:",
+      "options": {
+        "A": "7",
+        "B": "√7",
+        "C": "5",
+        "D": "25"
+      },
+      "answer": "C",
+      "explanation": "3-4-5.",
+      "id": "mathematics-prisms-pyramids-q10"
+    },
+    {
+      "text": "A pyramid has base area 36 m² and height 10 m. Its volume is:",
+      "options": {
+        "A": "120 m³",
+        "B": "360 m³",
+        "C": "180 m³",
+        "D": "60 m³"
+      },
+      "answer": "A",
+      "explanation": "⅓ × 360.",
+      "id": "mathematics-prisms-pyramids-q11"
+    },
+    {
+      "text": "A cuboid 2 × 3 × 4 has total surface area:",
+      "options": {
+        "A": "52",
+        "B": "24",
+        "C": "26",
+        "D": "48"
+      },
+      "answer": "A",
+      "explanation": "2(6 + 8 + 12).",
+      "id": "mathematics-prisms-pyramids-q12"
+    },
+    {
+      "id": "mathematics-prisms-pyramids-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q10.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-prisms-pyramids-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q27.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-prisms-pyramids-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q29.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-prisms-pyramids-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q11.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-prisms-pyramids-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q29.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-prisms-pyramids-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q33.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-prisms-pyramids-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q47.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-prisms-pyramids-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q49.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "Ball volume = (4/3)π(3)³ = 36π cm³. Water rise = 36π/(π × 5²) = 36/25 cm. (The worksheet key gives A, 12/25 cm.)",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-prisms-pyramids-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q59.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "The hypotenuse is 10 cm. TSA = 2 × (½ × 6 × 8) + (6 + 8 + 10) × 7 = 48 + 168 = 216 cm².",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-prisms-pyramids-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q52.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "4πr² = 144π gives r = 6 cm, so V = (4/3)π(6)³ = 288π cm³.",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-prisms-pyramids-q23",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q53.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "The height of the 7–7–6 isosceles base is √(7² − 3²) = 2√10 cm, so the base area is ½ × 6 × 2√10 = 6√10 cm². V = 6√10 × 9 = 54√10 cm³.",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    }
+  ]
+}

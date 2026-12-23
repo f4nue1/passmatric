@@ -1,0 +1,215 @@
+{
+  "id": "mathematics-linear-programming",
+  "summary": "Linear programming: formulating problems with decision variables, constraints and objective functions, graphing the feasible region, and finding optimal values at corner points.",
+  "keyPoints": [
+    "Linear programming finds the maximum or minimum of a linear objective function subject to linear constraints.",
+    "Steps: define variables, write the objective function, write constraints (including x ≥ 0, y ≥ 0), graph the feasible region.",
+    "The feasible region is the set of points satisfying all constraints.",
+    "Corner-point theorem: the optimal value occurs at a vertex (corner point) of the feasible region.",
+    "Evaluate the objective function at every corner and choose the largest (max) or smallest (min)."
+  ],
+  "notes": [
+    {
+      "heading": "Example",
+      "body": "Maximise P = 3x + 2y subject to x + y ≤ 4, x + 3y ≤ 6, x ≥ 0, y ≥ 0. Corners: (0, 0), (4, 0), (3, 1), (0, 2). P = 0, 12, 11, 4. Maximum P = 12 at (4, 0)."
+    },
+    {
+      "heading": "Applications",
+      "body": "Farmers deciding how much teff and wheat to plant with limited land, labour and fertiliser; factories choosing products to maximise profit; diet problems minimising cost while meeting nutrient needs."
+    },
+    {
+      "heading": "Formulating an LP problem",
+      "body": "1. **Define variables** (x = number of product A, y = number of product B).\n2. Write the **objective function** to maximise or minimise (e.g. profit P = 30x + 40y).\n3. Write the **constraints** as inequalities (resources, time, demand), including **non-negativity** x ≥ 0, y ≥ 0.\n4. **Graph** the constraints and find the **feasible region**.\n5. Find the **corner (vertex) points**.\n6. Evaluate the objective function at each corner — the optimum occurs at a **vertex** (corner point theorem)."
+    },
+    {
+      "heading": "Worked example",
+      "body": "A carpenter makes tables (x) and chairs (y). Each table needs 3 h, each chair 1 h; at most 18 h available. At most 12 items can be made in total. Profit: 200 birr/table, 80 birr/chair.\n\n- Maximise P = 200x + 80y\n- Constraints: 3x + y ≤ 18; x + y ≤ 12; x, y ≥ 0\n\n**Corners**: (0, 0), (6, 0), (0, 12), and the intersection of 3x + y = 18 and x + y = 12 → 2x = 6 → x = 3, y = 9 → (3, 9).\n\nP: (0, 0) = 0; (6, 0) = 1200; (0, 12) = 960; (3, 9) = 600 + 720 = **1320** ← maximum.\n\nAnswer: 3 tables and 9 chairs for 1 320 birr profit."
+    },
+    {
+      "heading": "Formulating problems from words",
+      "body": "**Linear programming (LP)** finds the best (maximum or minimum) value of a linear **objective function** subject to linear **constraints**.\n\n**Steps to formulate**:\n1. **Define the decision variables** (x = number of product A, y = number of product B).\n2. Write the **objective function** (maximise profit P = … or minimise cost C = …).\n3. Write each **constraint** as an inequality from the limited resources (time, materials, money, space).\n4. Add **non-negativity constraints**: x ≥ 0, y ≥ 0.\n\n**Example**: a small workshop in Hawassa makes chairs and tables.\n- A chair needs 2 h of carpentry and 1 h of finishing; a table needs 3 h of carpentry and 3 h of finishing.\n- Available each week: 60 h of carpentry and 45 h of finishing.\n- Profit: 400 birr per chair, 700 birr per table.\nLet x = chairs, y = tables.\nMaximise **P = 400x + 700y**\nsubject to 2x + 3y ≤ 60 (carpentry), x + 3y ≤ 45 (finishing), x ≥ 0, y ≥ 0.\n\n**Key phrases**:\n- 'at most', 'no more than', 'cannot exceed' → ≤.\n- 'at least', 'no fewer than', 'minimum of' → ≥.\n- 'twice as many x as y' → x = 2y; 'at least twice as many' → x ≥ 2y.\n\n**Diet/minimum-cost problems**: food A gives 2 units of protein and costs 30 birr; food B gives 3 units and costs 40 birr; at least 12 units are needed → minimise C = 30x + 40y subject to 2x + 3y ≥ 12, x, y ≥ 0."
+    },
+    {
+      "heading": "Solving graphically: the corner-point method",
+      "body": "**Corner-point theorem**: if an optimal value exists, it occurs at a **vertex (corner point)** of the feasible region.\n\n**Steps**:\n1. Graph each constraint's boundary line and shade the feasible side.\n2. Identify the **feasible region** (where all constraints hold).\n3. Find the coordinates of every corner (solve pairs of boundary equations).\n4. Evaluate the objective function at each corner.\n5. Choose the largest (max) or smallest (min).\n\n**Solving the workshop problem**: constraints 2x + 3y ≤ 60, x + 3y ≤ 45, x, y ≥ 0.\n- Corners: (0, 0); (30, 0) on 2x + 3y = 60; (0, 15) on x + 3y = 45; and the intersection: subtract → x = 15, then 3y = 30 → y = 10 → (15, 10).\n- P(0, 0) = 0; P(30, 0) = 12 000; P(0, 15) = 10 500; P(15, 10) = 6 000 + 7 000 = **13 000**.\n- Best plan: **15 chairs and 10 tables** for a profit of 13 000 birr per week.\n\n**Iso-profit line method**: draw P = 400x + 700y for some value and slide it parallel (outwards to maximise) until it last touches the region.\n\n**Special cases**:\n- **Multiple optimal solutions**: if the objective line is parallel to a boundary edge, every point on that edge is optimal (two corners give the same best value).\n- **Unbounded region**: a maximum may not exist (minimum problems with ≥ constraints usually still have a minimum).\n- **Infeasible**: the constraints contradict each other and there is no feasible region.\n\n**Integer answers**: when variables must be whole numbers (chairs, people), check nearby lattice points if a corner is fractional.\n\n**Checking a corner**: always substitute the point back into every constraint to make sure it is feasible."
+    }
+  ],
+  "examples": [
+    {
+      "question": "Minimise C = 4x + 3y subject to x + y ≥ 5, x ≥ 1, y ≥ 1.",
+      "solution": "Corners of the (unbounded) region: (1, 4) and (4, 1).\nC(1, 4) = 4 + 12 = 16; C(4, 1) = 16 + 3 = 19. Minimum C = 16 at (1, 4)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-linear-programming-fc1",
+      "front": "Objective function",
+      "back": "The linear function to maximise or minimise."
+    },
+    {
+      "id": "mathematics-linear-programming-fc2",
+      "front": "Constraints",
+      "back": "Linear inequalities that limit the variables."
+    },
+    {
+      "id": "mathematics-linear-programming-fc3",
+      "front": "Feasible region",
+      "back": "Points satisfying all constraints."
+    },
+    {
+      "id": "mathematics-linear-programming-fc4",
+      "front": "Corner-point theorem",
+      "back": "The optimum occurs at a vertex of the feasible region."
+    },
+    {
+      "id": "mathematics-linear-programming-fc5",
+      "front": "Non-negativity constraints",
+      "back": "x ≥ 0, y ≥ 0."
+    },
+    {
+      "id": "mathematics-linear-programming-fc6",
+      "front": "Steps of LP",
+      "back": "Variables, objective, constraints, graph, test corners."
+    },
+    {
+      "id": "mathematics-linear-programming-fc7",
+      "front": "Corner point theorem",
+      "back": "The optimum occurs at a vertex of the feasible region."
+    }
+  ],
+  "questions": [
+    {
+      "text": "In linear programming, the optimal value occurs at:",
+      "options": {
+        "A": "the centre of the region",
+        "B": "the origin always",
+        "C": "a corner point",
+        "D": "outside the region"
+      },
+      "answer": "C",
+      "explanation": "Corner-point theorem.",
+      "id": "mathematics-linear-programming-q1"
+    },
+    {
+      "text": "Corners of a feasible region are (0, 0), (5, 0), (3, 4), (0, 6). Max of Z = 2x + 3y:",
+      "options": {
+        "A": "10",
+        "B": "18",
+        "C": "0",
+        "D": "20"
+      },
+      "answer": "B",
+      "explanation": "Values 0, 10, 18, 18: max 18.",
+      "id": "mathematics-linear-programming-q2"
+    },
+    {
+      "text": "Which point is in the region x + y ≤ 5, x ≥ 0, y ≥ 0?",
+      "options": {
+        "A": "(3, 3)",
+        "B": "(6, 0)",
+        "C": "(−1, 2)",
+        "D": "(2, 2)"
+      },
+      "answer": "D",
+      "explanation": "2 + 2 ≤ 5.",
+      "id": "mathematics-linear-programming-q3"
+    },
+    {
+      "text": "Minimise C = 4x + y over corners (1, 2), (3, 0), (0, 5):",
+      "options": {
+        "A": "6",
+        "B": "12",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": "D",
+      "explanation": "Values 6, 12, 5.",
+      "id": "mathematics-linear-programming-q4"
+    },
+    {
+      "text": "x ≥ 0 and y ≥ 0 are called:",
+      "options": {
+        "A": "objective functions",
+        "B": "non-negativity constraints",
+        "C": "corner points",
+        "D": "feasible solutions"
+      },
+      "answer": "B",
+      "explanation": "Quantities cannot be negative.",
+      "id": "mathematics-linear-programming-q5"
+    },
+    {
+      "text": "In linear programming, the optimum value occurs at:",
+      "options": {
+        "A": "the centre of the region",
+        "B": "the origin always",
+        "C": "any point",
+        "D": "a corner point"
+      },
+      "answer": "D",
+      "explanation": "Corner point theorem.",
+      "id": "mathematics-linear-programming-q6"
+    },
+    {
+      "text": "Maximise P = 3x + 2y at corners (0, 0), (4, 0), (2, 3), (0, 4). Max P =",
+      "options": {
+        "A": "13",
+        "B": "12",
+        "C": "8",
+        "D": "14"
+      },
+      "answer": "B",
+      "explanation": "P(4,0) = 12 and P(2,3) = 12 (a tie); P(0,4) = 8. Maximum is 12.",
+      "id": "mathematics-linear-programming-q7"
+    },
+    {
+      "text": "Constraints x ≥ 0 and y ≥ 0 are called:",
+      "options": {
+        "A": "non-negativity constraints",
+        "B": "objective constraints",
+        "C": "equality constraints",
+        "D": "integer constraints"
+      },
+      "answer": "A",
+      "explanation": "Non-negative.",
+      "id": "mathematics-linear-programming-q8"
+    },
+    {
+      "text": "Minimise C = x + 2y at (0, 6), (2, 2), (6, 0). Min C =",
+      "options": {
+        "A": "6",
+        "B": "12",
+        "C": "8",
+        "D": "4"
+      },
+      "answer": "A",
+      "explanation": "(2,2): 6; (6,0): 6.",
+      "id": "mathematics-linear-programming-q9"
+    },
+    {
+      "text": "The set of points satisfying all constraints is the:",
+      "options": {
+        "A": "objective function",
+        "B": "feasible region",
+        "C": "boundary line",
+        "D": "slope"
+      },
+      "answer": "B",
+      "explanation": "Feasible region.",
+      "id": "mathematics-linear-programming-q10"
+    },
+    {
+      "id": "mathematics-linear-programming-q11",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q20.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

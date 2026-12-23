@@ -1,0 +1,159 @@
+{
+  "subject": "chemistry",
+  "grade": 10,
+  "book": "Chemistry Student Textbook, Grade 10 (new curriculum)",
+  "units": [
+    {
+      "number": 1,
+      "title": "Chemical Reactions and Stoichiometry",
+      "sections": [
+        {
+          "number": "1.1",
+          "title": "Introduction"
+        },
+        {
+          "number": "1.2",
+          "title": "Chemical Equations"
+        },
+        {
+          "number": "1.3",
+          "title": "Types of Chemical Reactions"
+        },
+        {
+          "number": "1.4",
+          "title": "Oxidation and Reduction Reactions"
+        },
+        {
+          "number": "1.5",
+          "title": "Molecular and Formula Masses, the Mole Concept and Chemical Formulas"
+        },
+        {
+          "number": "1.6",
+          "title": "Stoichiometry"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Solutions",
+      "sections": [
+        {
+          "number": "2.1",
+          "title": "Heterogeneous and Homogeneous Mixtures"
+        },
+        {
+          "number": "2.2",
+          "title": "The Solution Process"
+        },
+        {
+          "number": "2.3",
+          "title": "Solubility as an Equilibrium Process"
+        },
+        {
+          "number": "2.4",
+          "title": "Ways of Expressing Concentration of Solutions"
+        },
+        {
+          "number": "2.5",
+          "title": "Preparation of Solutions"
+        },
+        {
+          "number": "2.6",
+          "title": "Solution Stoichiometry"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Important Inorganic Compounds",
+      "sections": [
+        {
+          "number": "3.1",
+          "title": "Introduction"
+        },
+        {
+          "number": "3.2",
+          "title": "Oxides"
+        },
+        {
+          "number": "3.3",
+          "title": "Acids"
+        },
+        {
+          "number": "3.4",
+          "title": "Bases"
+        },
+        {
+          "number": "3.5",
+          "title": "Salts"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Energy Changes and Electrochemistry",
+      "sections": [
+        {
+          "number": "4.1",
+          "title": "Introduction"
+        },
+        {
+          "number": "4.2",
+          "title": "Energy Changes in Electrochemistry"
+        },
+        {
+          "number": "4.3",
+          "title": "Electrochemical Cells"
+        },
+        {
+          "number": "4.4",
+          "title": "Electrolysis"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Metals and Nonmetals",
+      "sections": [
+        {
+          "number": "5.1",
+          "title": "Introduction"
+        },
+        {
+          "number": "5.2",
+          "title": "General Properties of Metals and Production of Some Metals"
+        },
+        {
+          "number": "5.3",
+          "title": "Production of Some Important Nonmetals"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Hydrocarbons and Their Natural Sources",
+      "sections": [
+        {
+          "number": "6.1",
+          "title": "Introduction"
+        },
+        {
+          "number": "6.2",
+          "title": "Saturated Hydrocarbons: Alkanes"
+        },
+        {
+          "number": "6.3",
+          "title": "Unsaturated Hydrocarbons: Alkenes and Alkynes"
+        },
+        {
+          "number": "6.4",
+          "title": "Aromatic Hydrocarbons: Benzene"
+        },
+        {
+          "number": "6.5",
+          "title": "Natural Sources of Hydrocarbons"
+        }
+      ]
+    }
+  ]
+}

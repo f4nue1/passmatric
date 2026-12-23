@@ -1,0 +1,815 @@
+{
+  "id": "mathematics-series",
+  "summary": "Sigma notation, partial sums of arithmetic and geometric series, and the sum of an infinite geometric series.",
+  "keyPoints": [
+    "Σₖ₌₁ⁿ aₖ means a₁ + a₂ + … + aₙ.",
+    "Arithmetic series: Sₙ = n/2 (a₁ + aₙ) = n/2 [2a₁ + (n − 1)d].",
+    "Geometric series: Sₙ = a₁(1 − rⁿ)/(1 − r), r ≠ 1.",
+    "An infinite geometric series converges only if |r| < 1, with sum S∞ = a₁/(1 − r).",
+    "Useful sums: Σk = n(n + 1)/2, Σk² = n(n + 1)(2n + 1)/6, Σk³ = [n(n + 1)/2]²."
+  ],
+  "notes": [
+    {
+      "heading": "Examples",
+      "body": "1 + 2 + … + 100 = 100 × 101/2 = 5050.\n3 + 6 + 12 + … (8 terms) = 3(2⁸ − 1)/(2 − 1) = 765.\n8 + 4 + 2 + … = 8/(1 − ½) = 16."
+    },
+    {
+      "heading": "Repeating decimals",
+      "body": "0.555… = 0.5 + 0.05 + … = 0.5/(1 − 0.1) = 5/9."
+    },
+    {
+      "heading": "Sums of arithmetic and geometric series",
+      "body": "**Arithmetic series**: Sₙ = (n/2)(a₁ + aₙ) = (n/2)[2a₁ + (n − 1)d].\n- Sum of the first n natural numbers: n(n + 1)/2 (1 + 2 + ... + 100 = **5050**).\n\n**Geometric series**: Sₙ = a₁(1 − rⁿ)/(1 − r) (r ≠ 1) or a₁(rⁿ − 1)/(r − 1).\n\n**Infinite geometric series** (|r| < 1 only): **S∞ = a₁/(1 − r)**.\n- 8 + 4 + 2 + 1 + ... = 8/(1 − 1/2) = **16**.\n\nSigma notation: Σ (k = 1 to n) of f(k). Σ k = n(n+1)/2; Σ k² = n(n+1)(2n+1)/6."
+    },
+    {
+      "heading": "Applications and repeating decimals",
+      "body": "- **Repeating decimals**: 0.444... = 4/10 + 4/100 + ... = (4/10)/(1 − 1/10) = **4/9**.\n- **Savings**: depositing 100 birr more each month (AP).\n- **Bouncing ball**: dropped from 10 m, rebounds to 3/5 of its height each time. Total distance = 10 + 2 × (6 + 3.6 + ...) = 10 + 2 × 6/(1 − 0.6) = 10 + 30 = **40 m**.\n- **Population/depreciation** (GP)."
+    },
+    {
+      "heading": "Sigma notation and arithmetic series",
+      "body": "A **series** is the sum of the terms of a sequence. **Sigma notation**: Σ (from k = 1 to n) aₖ = a₁ + a₂ + … + aₙ.\n\n- Σ (k = 1 to 5) (2k + 1) = 3 + 5 + 7 + 9 + 11 = 35.\n- Σ (k = 0 to 3) 2ᵏ = 1 + 2 + 4 + 8 = 15.\n- The number of terms in Σ from k = 3 to 10 is 10 − 3 + 1 = **8**.\n\n**Rules**: Σ c·aₖ = c Σ aₖ; Σ (aₖ + bₖ) = Σ aₖ + Σ bₖ; Σ (k = 1 to n) c = nc.\n\n**Standard sums**:\n- Σ k = n(n + 1)/2 (1 + 2 + … + 100 = 5 050 — Gauss's trick).\n- Σ k² = n(n + 1)(2n + 1)/6.\n- Σ k³ = [n(n + 1)/2]².\nExample: Σ (k = 1 to 10) (3k² − 2k) = 3(385) − 2(55) = 1 155 − 110 = **1 045**.\n\n**Arithmetic series**: Sₙ = (n/2)(a₁ + aₙ) = **(n/2)[2a₁ + (n − 1)d]**.\n1. Sum of the first 30 terms of 4, 7, 10, …: (30/2)(8 + 29 × 3) = 15 × 95 = **1 425**.\n2. Sum of all odd numbers from 1 to 99: 50 terms → (50/2)(1 + 99) = **2 500** (the sum of the first n odd numbers is n²).\n3. Sum of multiples of 7 between 100 and 300: first 105, last 294, n = 28 → 14 × 399 = **5 586**.\n4. How many terms of 3, 7, 11, … sum to 300? (n/2)(6 + 4(n − 1)) = 300 → 2n² + n − 300 = 0 → n = **12**.\n\n**Finding a term from sums**: aₙ = Sₙ − Sₙ₋₁. If Sₙ = n² + 3n, a₅ = 40 − 28 = 12."
+    },
+    {
+      "heading": "Geometric series and infinite sums",
+      "body": "**Geometric series**: **Sₙ = a₁(1 − rⁿ)/(1 − r)** = a₁(rⁿ − 1)/(r − 1), r ≠ 1.\n1. 3 + 6 + 12 + … (8 terms): 3(2⁸ − 1)/(2 − 1) = 3 × 255 = **765**.\n2. 81 + 27 + 9 + … (6 terms): 81(1 − (⅓)⁶)/(⅔) = 121.5 × (728/729) ≈ **121.3**.\n3. The legend of the chessboard: 1 + 2 + 4 + … + 2⁶³ = 2⁶⁴ − 1 ≈ 1.8 × 10¹⁹ grains of wheat.\n\n**Infinite geometric series**: if **|r| < 1**, the terms shrink and the sum converges to **S∞ = a₁/(1 − r)**. If |r| ≥ 1 there is no finite sum (divergent).\n- 8 + 4 + 2 + 1 + … = 8/(1 − ½) = **16**.\n- 1 − ⅓ + 1/9 − … = 1/(1 + ⅓) = ¾.\n- 2 + 3 + 4.5 + … has r = 1.5 → diverges.\n\n**Repeating decimals as fractions**:\n- 0.777… = 0.7 + 0.07 + … = 0.7/(1 − 0.1) = **7/9**.\n- 0.4545… = 0.45/(1 − 0.01) = 45/99 = **5/11**.\n- 1.2333… = 1.2 + 0.0333… = 1.2 + 0.03/0.9 = 1.2 + 1/30 = **37/30**.\n\n**Bouncing ball**: dropped from 10 m, each bounce reaches ¾ of the previous height. Total distance = 10 + 2 × (7.5 + 5.625 + …) = 10 + 2 × 7.5/(1 − 0.75) = 10 + 60 = **70 m**.\n\n**Finding r from S∞**: S∞ = 12 and a₁ = 4 → 4/(1 − r) = 12 → r = ⅔.\n\n**Convergence condition check**: for Σ (2x)ⁿ to converge, |2x| < 1 → −½ < x < ½."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Arithmetic series",
+      "formula": "Sₙ = n/2 [2a₁ + (n − 1)d]",
+      "where": ""
+    },
+    {
+      "name": "Geometric series",
+      "formula": "Sₙ = a₁(1 − rⁿ)/(1 − r)",
+      "where": ""
+    },
+    {
+      "name": "Infinite geometric",
+      "formula": "S∞ = a₁/(1 − r), |r| < 1",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "Find the sum of the first 20 terms of 3 + 7 + 11 + ...",
+      "solution": "S₂₀ = (20/2)[6 + 19 × 4] = 10 × 82 = 820."
+    },
+    {
+      "question": "Find the sum of the first 6 terms of 2 + 6 + 18 + ...",
+      "solution": "S₆ = 2(3⁶ − 1)/(3 − 1) = 3⁶ − 1 = 728."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-series-fc1",
+      "front": "Sum of arithmetic series",
+      "back": "Sₙ = n/2 (a₁ + aₙ)."
+    },
+    {
+      "id": "mathematics-series-fc2",
+      "front": "Sum of geometric series",
+      "back": "Sₙ = a₁(1 − rⁿ)/(1 − r)."
+    },
+    {
+      "id": "mathematics-series-fc3",
+      "front": "Condition for an infinite geometric series to converge",
+      "back": "|r| < 1."
+    },
+    {
+      "id": "mathematics-series-fc4",
+      "front": "Sum to infinity",
+      "back": "S∞ = a₁/(1 − r)."
+    },
+    {
+      "id": "mathematics-series-fc5",
+      "front": "1 + 2 + … + n",
+      "back": "n(n + 1)/2."
+    },
+    {
+      "id": "mathematics-series-fc6",
+      "front": "Σk² from 1 to n",
+      "back": "n(n + 1)(2n + 1)/6."
+    },
+    {
+      "id": "mathematics-series-fc7",
+      "front": "Arithmetic series sum",
+      "back": "(n/2)(first + last)."
+    },
+    {
+      "id": "mathematics-series-fc8",
+      "front": "Geometric series sum",
+      "back": "a(1 − rⁿ)/(1 − r)."
+    },
+    {
+      "id": "mathematics-series-fc9",
+      "front": "Sum to infinity condition",
+      "back": "|r| < 1."
+    },
+    {
+      "id": "mathematics-series-fc10",
+      "front": "S∞",
+      "back": "a/(1 − r)."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Sum of the first 20 terms of 2, 5, 8, …:",
+      "options": {
+        "A": "610",
+        "B": "620",
+        "C": "590",
+        "D": "600"
+      },
+      "answer": "A",
+      "explanation": "10(4 + 19 × 3) = 610.",
+      "id": "mathematics-series-q1"
+    },
+    {
+      "text": "Σₖ₌₁⁵ (2k + 1) =",
+      "options": {
+        "A": "30",
+        "B": "25",
+        "C": "35",
+        "D": "40"
+      },
+      "answer": "C",
+      "explanation": "3 + 5 + 7 + 9 + 11.",
+      "id": "mathematics-series-q2"
+    },
+    {
+      "text": "Sum to infinity of 12 + 4 + 4/3 + …:",
+      "options": {
+        "A": "18",
+        "B": "16",
+        "C": "24",
+        "D": "36"
+      },
+      "answer": "A",
+      "explanation": "12/(1 − ⅓).",
+      "id": "mathematics-series-q3"
+    },
+    {
+      "text": "Sum of the first 6 terms of 1, 2, 4, …:",
+      "options": {
+        "A": "64",
+        "B": "63",
+        "C": "32",
+        "D": "127"
+      },
+      "answer": "B",
+      "explanation": "2⁶ − 1.",
+      "id": "mathematics-series-q4"
+    },
+    {
+      "text": "Which infinite series has a sum?",
+      "options": {
+        "A": "1 + 2 + 4 + …",
+        "B": "1 − 1 + 1 − …",
+        "C": "2 + 2 + 2 + …",
+        "D": "9 − 3 + 1 − …"
+      },
+      "answer": "D",
+      "explanation": "r = −⅓, |r| < 1.",
+      "id": "mathematics-series-q5"
+    },
+    {
+      "text": "1² + 2² + … + 10² =",
+      "options": {
+        "A": "55",
+        "B": "3025",
+        "C": "110",
+        "D": "385"
+      },
+      "answer": "D",
+      "explanation": "10 × 11 × 21/6.",
+      "id": "mathematics-series-q6"
+    },
+    {
+      "text": "1 + 2 + 3 + ... + 50 =",
+      "options": {
+        "A": "1275",
+        "B": "2550",
+        "C": "1250",
+        "D": "1225"
+      },
+      "answer": "A",
+      "explanation": "50 × 51/2.",
+      "id": "mathematics-series-q7"
+    },
+    {
+      "text": "Sum to infinity of 9 + 3 + 1 + ...:",
+      "options": {
+        "A": "12",
+        "B": "13.5",
+        "C": "27",
+        "D": "∞"
+      },
+      "answer": "B",
+      "explanation": "9/(2/3).",
+      "id": "mathematics-series-q8"
+    },
+    {
+      "text": "Sum of the first 5 terms of 1 + 2 + 4 + ...:",
+      "options": {
+        "A": "32",
+        "B": "16",
+        "C": "31",
+        "D": "15"
+      },
+      "answer": "C",
+      "explanation": "2⁵ − 1.",
+      "id": "mathematics-series-q9"
+    },
+    {
+      "text": "Which geometric series has a sum to infinity?",
+      "options": {
+        "A": "r = 2",
+        "B": "r = −3",
+        "C": "r = 1",
+        "D": "r = 1/4"
+      },
+      "answer": "D",
+      "explanation": "|r| < 1.",
+      "id": "mathematics-series-q10"
+    },
+    {
+      "text": "0.777... as a fraction is:",
+      "options": {
+        "A": "7/9",
+        "B": "7/10",
+        "C": "77/100",
+        "D": "7/99"
+      },
+      "answer": "A",
+      "explanation": "(0.7)/(0.9).",
+      "id": "mathematics-series-q11"
+    },
+    {
+      "text": "Sum of the first 10 terms of an AP with a = 4, d = 3:",
+      "options": {
+        "A": "155",
+        "B": "185",
+        "C": "130",
+        "D": "175"
+      },
+      "answer": "D",
+      "explanation": "5(8 + 27).",
+      "id": "mathematics-series-q12"
+    },
+    {
+      "id": "mathematics-series-q13",
+      "text": "The sum of the series Σₙ₌₁^∞ (−1)ⁿ/(3ⁿ)² is:",
+      "options": {
+        "A": "9/8",
+        "B": "9/10",
+        "C": "−9/10",
+        "D": "−1/10"
+      },
+      "answer": "D",
+      "explanation": "It is geometric with first term and ratio −1/9: (−1/9)/(1 + 1/9) = −1/10.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-series-q14",
+      "text": "Sₙ = 4n² is the sum of the first n terms of a sequence {aₙ}. What is a₃?",
+      "options": {
+        "A": "8",
+        "B": "12",
+        "C": "16",
+        "D": "20"
+      },
+      "answer": "D",
+      "explanation": "a₃ = S₃ − S₂ = 36 − 16 = 20.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-series-q15",
+      "text": "A sequence has a₁ = 2 and aₙ = 3aₙ₋₁ for n ≥ 2. Then Σᵢ₌₁²⁰ aᵢ equals:",
+      "options": {
+        "A": "3²⁰ − 1",
+        "B": "1 − 1/3²⁰",
+        "C": "3⁻²⁰ − 1",
+        "D": "1 − 1/2²¹"
+      },
+      "answer": "A",
+      "explanation": "Geometric: 2(3²⁰ − 1)/(3 − 1) = 3²⁰ − 1.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-series-q16",
+      "text": "An arithmetic sequence has A₁ = 5 and A₅ = 21. What is Σᵢ₌₁²⁰ Aᵢ?",
+      "options": {
+        "A": "760",
+        "B": "780",
+        "C": "860",
+        "D": "870"
+      },
+      "answer": "C",
+      "explanation": "d = 4; S₂₀ = 10(2 × 5 + 19 × 4) = 860.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-series-q17",
+      "text": "What is the sum of the series Σₙ₌₀^∞ 2ⁿ 3²⁻ⁿ?",
+      "options": {
+        "A": "6",
+        "B": "18",
+        "C": "27",
+        "D": "∞"
+      },
+      "answer": "C",
+      "explanation": "9 Σ (2/3)ⁿ = 9 × 3 = 27.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-series-q18",
+      "text": "If a₁ = 2 and aₙ₊₁ = aₙ + 4 for all n ≥ 1, then Σₙ₌₁³⁵ aₙ equals:",
+      "options": {
+        "A": "2460",
+        "B": "2458",
+        "C": "2450",
+        "D": "2442"
+      },
+      "answer": "C",
+      "explanation": "S₃₅ = 35/2 × (4 + 34 × 4) = 2450.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-series-q19",
+      "text": "What is the sum of the series Σₙ₌₁^∞ 2²ⁿ⁺¹/5ⁿ⁻¹?",
+      "options": {
+        "A": "40",
+        "B": "20",
+        "C": "10",
+        "D": "8"
+      },
+      "answer": "A",
+      "explanation": "The first term is 8 and the ratio 4/5, so the sum is 8/(1/5) = 40.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-series-q20",
+      "text": "What is the exact value of Σₙ₌₁^∞ (2ⁿ + 5ⁿ)/10ⁿ?",
+      "options": {
+        "A": "0.325",
+        "B": "1",
+        "C": "5/4",
+        "D": "37/9"
+      },
+      "answer": "C",
+      "explanation": "Σ(1/5)ⁿ + Σ(1/2)ⁿ = 1/4 + 1 = 5/4.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-series-q21",
+      "text": "What is the sum of the series Σₙ₌₁^∞ (−1)ⁿ 3⁻²ⁿ?",
+      "options": {
+        "A": "−1/8",
+        "B": "1/8",
+        "C": "−0.13",
+        "D": "−0.1"
+      },
+      "answer": "D",
+      "explanation": "Ratio −1/9: (−1/9)/(10/9) = −0.1.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-series-q22",
+      "text": "What is the sum of the series 5 − 10/3 + 20/9 − 40/27 + …?",
+      "options": {
+        "A": "−5",
+        "B": "−3",
+        "C": "3",
+        "D": "5"
+      },
+      "answer": "C",
+      "explanation": "Ratio −2/3: 5/(1 + 2/3) = 3.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-series-q23",
+      "text": "What is Σₙ₌₁³⁰ (−1)ⁿ(1/n + 1/(n + 1))?",
+      "options": {
+        "A": "−29/30",
+        "B": "29/30",
+        "C": "30/31",
+        "D": "−30/31"
+      },
+      "answer": "D",
+      "explanation": "The sum telescopes: −1 + 1/31 = −30/31.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-series-q24",
+      "text": "If a₁ = 2, a₂ = 6, a₃ = 10, a₄ = 14, …, then Σₙ₌₁¹⁰⁰ aₙ =",
+      "options": {
+        "A": "20,020",
+        "B": "20,200",
+        "C": "20,000",
+        "D": "22,000"
+      },
+      "answer": "C",
+      "explanation": "d = 4: S₁₀₀ = 50(4 + 99 × 4) = 20,000.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-series-q25",
+      "text": "What is the sum of the infinite series Σₖ₌₀^∞ 5(2ᵏ + 5ᵏ)/10ᵏ?",
+      "options": {
+        "A": "15",
+        "B": "25/4",
+        "C": "5",
+        "D": "65/4"
+      },
+      "answer": "D",
+      "explanation": "5[Σ(1/5)ᵏ + Σ(1/2)ᵏ] = 5(5/4 + 2) = 65/4.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-series-q26",
+      "text": "A sequence has a₁ = 6 and aₙ₊₁ = −(1/3)aₙ. What is the sum of the first ten terms?",
+      "options": {
+        "A": "9(1 − (−1/3)¹¹)",
+        "B": "(9/2)(1 − (−1/3)¹¹)",
+        "C": "9(1 − (−1/3)¹⁰)",
+        "D": "(9/2)(1 − (−1/3)¹⁰)"
+      },
+      "answer": "D",
+      "explanation": "S₁₀ = 6(1 − (−1/3)¹⁰)/(4/3) = (9/2)(1 − (−1/3)¹⁰).",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-series-q27",
+      "text": "Which of the following series is convergent?",
+      "options": {
+        "A": "Σ 2²ⁿ⁻⁵",
+        "B": "Σ (3/2)ⁿ",
+        "C": "Σ (2/5)⁻ⁿ",
+        "D": "Σ 5¹¹⁻²ⁿ"
+      },
+      "answer": "D",
+      "explanation": "5¹¹⁻²ⁿ = 5¹¹(1/25)ⁿ: ratio 1/25 < 1. The other ratios are 4, 3/2 and 5/2.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-series-q28",
+      "text": "The sum of the first 8 terms of a geometric sequence with first term 0.3 and common ratio 1/10 is:",
+      "options": {
+        "A": "(3/10)((10⁸ − 1)/10⁸)",
+        "B": "(1/3)((10⁸ − 1)/10⁸)",
+        "C": "(1/3)((10⁸ − 1)/10⁷)",
+        "D": "(3/10)((10⁸ − 1)/10⁷)"
+      },
+      "answer": "B",
+      "explanation": "0.3(1 − 10⁻⁸)/0.9 = (1/3)(10⁸ − 1)/10⁸.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-series-q29",
+      "text": "What is the sum of the first 7 terms of Gₙ = 10ⁿ⁻⁴, n = 1, 2, 3, …?",
+      "options": {
+        "A": "1111.001",
+        "B": "1111.101",
+        "C": "1111.111",
+        "D": "1110.111"
+      },
+      "answer": "C",
+      "explanation": "0.001 + 0.01 + 0.1 + 1 + 10 + 100 + 1000.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-series-q30",
+      "text": "An arithmetic sequence has A₃ = 5 and A₅ = 10. What is the sum of the first 20 terms?",
+      "options": {
+        "A": "495",
+        "B": "475",
+        "C": "950",
+        "D": "570"
+      },
+      "answer": "B",
+      "explanation": "d = 2.5 and A₁ = 0, so S₂₀ = 10 × 19 × 2.5 = 475.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-series-q31",
+      "text": "In an arithmetic progression A₁ = 1, Aₙ = 20 and Sₙ = 399. What is n?",
+      "options": {
+        "A": "19",
+        "B": "21",
+        "C": "42",
+        "D": "38"
+      },
+      "answer": "D",
+      "explanation": "n(1 + 20)/2 = 399, so n = 38.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-series-q32",
+      "text": "What is Σₙ₌₂²⁰ (1/(n − 1) − 1/n)?",
+      "options": {
+        "A": "19/20",
+        "B": "23/20",
+        "C": "21/20",
+        "D": "17/20"
+      },
+      "answer": "A",
+      "explanation": "It telescopes to 1 − 1/20.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-series-q33",
+      "text": "An arithmetic progression has A₁ = 4 and d = 5. What is S₁₂?",
+      "options": {
+        "A": "408",
+        "B": "378",
+        "C": "403",
+        "D": "354"
+      },
+      "answer": "B",
+      "explanation": "6(8 + 55) = 378.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-series-q34",
+      "text": "In an arithmetic progression the 4th term is 42 and the 10th term is 30. What is the largest possible partial sum?",
+      "options": {
+        "A": "1200",
+        "B": "900",
+        "C": "450",
+        "D": "600"
+      },
+      "answer": "D",
+      "explanation": "d = −2 and A₁ = 48. The terms stay positive up to A₂₄ = 2 (A₂₅ = 0), so the maximum is S₂₄ = S₂₅ = 25 × 48/2 = 600.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-series-q35",
+      "text": "The sum of the first 20 terms of an arithmetic progression with first term 5 and common difference 4 is:",
+      "options": {
+        "A": "820",
+        "B": "830",
+        "C": "850",
+        "D": "860"
+      },
+      "answer": "D",
+      "explanation": "10(10 + 76) = 860.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-series-q36",
+      "text": "The sum of the first 51 terms of the arithmetic progression whose 2nd term is 2 and 4th term is 8 is:",
+      "options": {
+        "A": "3774",
+        "B": "3477",
+        "C": "7548",
+        "D": "7458"
+      },
+      "answer": "A",
+      "explanation": "d = 3 and a₁ = −1: S₅₁ = 51/2 × (−2 + 150) = 3774.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-series-q37",
+      "text": "What is the sum of the first eighteen terms of the arithmetic sequence aₙ = 15 + 8n?",
+      "options": {
+        "A": "1438",
+        "B": "1638",
+        "C": "1836",
+        "D": "1783"
+      },
+      "answer": "B",
+      "explanation": "a₁ = 23 and a₁₈ = 159: 9 × 182 = 1638.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-series-q38",
+      "text": "What is the sum of the first ten terms of 4, 10, 16, …?",
+      "options": {
+        "A": "310",
+        "B": "430",
+        "C": "410",
+        "D": "390"
+      },
+      "answer": "A",
+      "explanation": "5(8 + 54) = 310.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-series-q39",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q22.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "mathematics-series-q40",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q43.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "mathematics-series-q41",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q49.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "mathematics-series-q42",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q9.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "B: (2ⁿ + 3ⁿ)/6ⁿ = (1/3)ⁿ + (1/2)ⁿ, a sum of two convergent geometric series, so it converges. A diverges because its terms do not go to 0, and C is (2/3)ⁿ, which converges. Note: as printed, D's terms are (1/2)^(−n+4) = 2ⁿ⁻⁴, so D is also divergent; B is the intended answer.",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-series-q43",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q16.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "The ball falls 64 m, then goes up and down 32 + 16 + … each bounce: 64 + 2(32/(1 − ½)) = 64 + 128 = 192 m.",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-series-q44",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q17.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "d = (52 − 24)/14 = 2 and a₁ = 24 − 6(2) = 12, so S₅ = 5/2 (2·12 + 4·2) = 80.",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-series-q45",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q19.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "aₙ = Sₙ − Sₙ₋₁ = (2n + 3n²) − (2(n − 1) + 3(n − 1)²) = 6n − 1.",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-series-q46",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q32.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "From 21 to 200: multiples of 2 add to 9,990, multiples of 5 to 4,050 and multiples of 10 to 2,070. 9,990 + 4,050 − 2,070 = 11,970.",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-series-q47",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q37.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "S_all = S_odd(1 + r) = 5·S_odd, so r = 4.",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-series-q48",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q49.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "1/((3k − 1)(3k + 2)) = (1/3)(1/(3k − 1) − 1/(3k + 2)). The sum telescopes to (1/3)(1/2 − 1/(3n + 2)) = n/(6n + 4).",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-series-q49",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q52.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "aₙ = 4n − 2. From n = 3 to 35 there are 33 terms, from 10 to 138: 33 × 148/2 = 2,442.",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-series-q50",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q53.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "f(x) = 2ˣ. Σ 2^(a+k) = 2^(a+1)(2ⁿ − 1) = 16(2ⁿ − 1), so 2^(a+1) = 16 and a = 3.",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-series-q51",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q56.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "5 × (2/3)/(1 − 2/3) = 10.",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

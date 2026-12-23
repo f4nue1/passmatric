@@ -1,0 +1,563 @@
+{
+  "id": "chemistry-kinetic-theory",
+  "summary": "The kinetic-molecular theory of matter and how it explains the properties of solids, liquids and gases and changes of state.",
+  "keyPoints": [
+    "All matter is made of particles in constant random motion.",
+    "Average kinetic energy of particles is proportional to absolute temperature.",
+    "Solids: particles closely packed and vibrating; fixed shape and volume.",
+    "Liquids: particles close but able to move past each other; fixed volume, no fixed shape.",
+    "Gases: particles far apart, moving fast and randomly; no fixed shape or volume, easily compressed."
+  ],
+  "notes": [
+    {
+      "heading": "Postulates for gases",
+      "body": "1. Gases consist of tiny particles far apart; their own volume is negligible.\n2. Particles move randomly in straight lines until they collide.\n3. Collisions are elastic.\n4. There are no attractive or repulsive forces between particles (ideal gas).\n5. Average kinetic energy ∝ absolute temperature."
+    },
+    {
+      "heading": "Changes of state",
+      "body": "Melting (s → l), freezing (l → s), evaporation/boiling (l → g), condensation (g → l), sublimation (s → g, e.g. iodine, dry ice), deposition (g → s).\nDuring a change of state the temperature stays constant while energy changes the arrangement of particles."
+    },
+    {
+      "heading": "Diffusion",
+      "body": "Particles spread from high to low concentration. Gases diffuse faster than liquids; lighter gases diffuse faster (Graham's law: rate ∝ 1/√M). NH₃ diffuses faster than HCl, so the white NH₄Cl ring forms nearer the HCl end of a tube."
+    },
+    {
+      "heading": "Kinetic energy and temperature",
+      "body": "**Kinetic molecular theory** links particle motion to temperature:\n- The **average kinetic energy** of gas particles is **directly proportional to the absolute temperature (K)**: KE_avg = (3/2)kT.\n- At the same temperature, **all gases have the same average KE**; lighter molecules therefore move **faster** (KE = ½mv²).\n- **Root-mean-square speed**: v_rms = √(3RT/M) (M in kg/mol).\n- **Absolute zero** (0 K = −273°C): particle motion is at its minimum.\n\n**Gas pressure** is caused by particles **colliding** with container walls. Pressure increases when:\n- Temperature rises (faster, more forceful and frequent collisions).\n- Volume decreases (more frequent collisions).\n- More particles are added.\n\n**Maxwell–Boltzmann distribution**: a curve showing the range of particle speeds; at higher temperature the curve flattens and shifts to the right (more fast particles)."
+    },
+    {
+      "heading": "States of matter and heating curves",
+      "body": "**Comparing states**:\n- **Solid**: particles closely packed in a fixed, regular arrangement; vibrate only; fixed shape and volume.\n- **Liquid**: close together but irregular; move past each other; fixed volume, takes the container's shape.\n- **Gas**: far apart, random, fast motion; fills the container; easily compressed.\n\n**Changes of state**: melting (s→l), freezing (l→s), evaporation/boiling (l→g), condensation (g→l), **sublimation** (s→g: iodine, dry ice, naphthalene/moth balls), **deposition** (g→s: frost).\n\n**Heating curve** of water: temperature rises in each state, but stays **constant during melting (0°C) and boiling (100°C)** — energy (**latent heat**) is used to overcome intermolecular forces, not to raise kinetic energy.\n- Heat of fusion of ice: 6.01 kJ/mol (334 J/g).\n- Heat of vaporisation of water: 40.7 kJ/mol (2 260 J/g).\n- q = mcΔT within a state (c water = 4.18 J/g·°C); q = n × ΔH during a change of state.\n\n**Evaporation** occurs at any temperature at the surface and **causes cooling** (fastest particles escape) — sweating, water pots (*insera*) keeping water cool."
+    },
+    {
+      "heading": "Evaporation, vapour pressure and gas pressure explained",
+      "body": "**Gas pressure** is caused by gas particles **colliding with the walls** of the container. Pressure increases when:\n- **Temperature rises**: particles move faster, hitting the walls more often and harder.\n- **Volume decreases**: the same particles hit a smaller area more often.\n- **More gas is added**: more particles, more collisions.\n- Example: car tyres are checked when cold, because driving warms them and raises the pressure; aerosol cans must not be heated or thrown into fires.\n\n**Evaporation** happens at any temperature, from the **surface** of a liquid: the fastest-moving particles escape. Because the most energetic particles leave, the **average kinetic energy of those remaining falls** → evaporation **cools** the liquid.\n- Examples: sweating cools the body; a clay water pot (*insera*) keeps water cool as water seeps through and evaporates from the outside; wet clothes feel cold; spirit on skin feels cold.\n- **Faster evaporation** with higher temperature, larger surface area, wind/air movement, lower humidity, and more volatile liquids (ethanol, petrol).\n\n**Boiling** happens at one temperature, throughout the liquid, with bubbles forming inside, when the **vapour pressure equals the external pressure**.\n\n**Vapour pressure**: in a closed container, particles evaporate and condense until a dynamic balance is reached; the pressure of the vapour then is the vapour pressure. It increases with temperature. Liquids with weak intermolecular forces (ethoxyethane, ethanol) have **high** vapour pressures and are **volatile**.\n\n**Diffusion rates**: gases diffuse faster at higher temperatures and lighter gases diffuse faster. The classic experiment: cotton wool soaked in concentrated **ammonia** at one end of a tube and **hydrochloric acid** at the other produce a white ring of **ammonium chloride** closer to the HCl end, because NH₃ (M = 17) diffuses faster than HCl (M = 36.5).\n\n**Limitations of the kinetic model**: it assumes particles have no volume and no attraction; real gases deviate at **high pressure** and **low temperature**."
+    }
+  ],
+  "examples": [
+    {
+      "question": "How much energy is needed to heat 50 g of water from 20°C to 100°C and then boil it completely?",
+      "solution": "Heating: q = 50 × 4.18 × 80 = 16 720 J. Boiling: 50 × 2 260 = 113 000 J. Total ≈ 129 700 J ≈ 130 kJ."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-kinetic-theory-fc1",
+      "front": "Main idea of kinetic theory",
+      "back": "Matter is made of particles in constant random motion."
+    },
+    {
+      "id": "chemistry-kinetic-theory-fc2",
+      "front": "Temperature and kinetic energy",
+      "back": "Average kinetic energy is proportional to absolute temperature."
+    },
+    {
+      "id": "chemistry-kinetic-theory-fc3",
+      "front": "Arrangement of particles in a solid",
+      "back": "Close-packed, vibrating about fixed positions."
+    },
+    {
+      "id": "chemistry-kinetic-theory-fc4",
+      "front": "Why are gases easily compressed?",
+      "back": "Their particles are far apart."
+    },
+    {
+      "id": "chemistry-kinetic-theory-fc5",
+      "front": "Sublimation",
+      "back": "Change directly from solid to gas."
+    },
+    {
+      "id": "chemistry-kinetic-theory-fc6",
+      "front": "Graham's law",
+      "back": "Rate of diffusion ∝ 1/√(molar mass)."
+    },
+    {
+      "id": "chemistry-kinetic-theory-fc7",
+      "front": "Why does temperature stay constant while melting?",
+      "back": "Energy is used to overcome forces between particles."
+    },
+    {
+      "id": "chemistry-kinetic-theory-fc8",
+      "front": "Average KE is proportional to",
+      "back": "Absolute temperature (K)."
+    },
+    {
+      "id": "chemistry-kinetic-theory-fc9",
+      "front": "Cause of gas pressure",
+      "back": "Particle collisions with container walls."
+    },
+    {
+      "id": "chemistry-kinetic-theory-fc10",
+      "front": "Why temperature is constant during boiling",
+      "back": "Energy breaks intermolecular forces (latent heat)."
+    },
+    {
+      "id": "chemistry-kinetic-theory-fc11",
+      "front": "Sublimation example",
+      "back": "Iodine or dry ice (s → g)."
+    },
+    {
+      "id": "chemistry-kinetic-theory-fc12",
+      "front": "Why evaporation cools",
+      "back": "The fastest particles escape, lowering average KE."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which state has a fixed volume but no fixed shape?",
+      "options": {
+        "A": "Liquid",
+        "B": "Solid",
+        "C": "Gas",
+        "D": "Plasma"
+      },
+      "answer": "A",
+      "explanation": "Liquid particles can move past each other but stay close.",
+      "id": "chemistry-kinetic-theory-q1"
+    },
+    {
+      "text": "Iodine changing directly from solid to vapour is called:",
+      "options": {
+        "A": "evaporation",
+        "B": "condensation",
+        "C": "melting",
+        "D": "sublimation"
+      },
+      "answer": "D",
+      "explanation": "Solid to gas without becoming liquid.",
+      "id": "chemistry-kinetic-theory-q2"
+    },
+    {
+      "text": "Which gas diffuses fastest?",
+      "options": {
+        "A": "O₂ (32)",
+        "B": "CO₂ (44)",
+        "C": "Cl₂ (71)",
+        "D": "H₂ (2)"
+      },
+      "answer": "D",
+      "explanation": "Lightest molecules move fastest.",
+      "id": "chemistry-kinetic-theory-q3"
+    },
+    {
+      "text": "When a gas is heated, its particles:",
+      "options": {
+        "A": "move faster",
+        "B": "get bigger",
+        "C": "stop moving",
+        "D": "lose mass"
+      },
+      "answer": "A",
+      "explanation": "Average kinetic energy rises with temperature.",
+      "id": "chemistry-kinetic-theory-q4"
+    },
+    {
+      "text": "According to kinetic theory, collisions between ideal gas particles are:",
+      "options": {
+        "A": "inelastic",
+        "B": "elastic",
+        "C": "sticky",
+        "D": "impossible"
+      },
+      "answer": "B",
+      "explanation": "No kinetic energy is lost in collisions.",
+      "id": "chemistry-kinetic-theory-q5"
+    },
+    {
+      "text": "At the same temperature, which gas molecules move fastest?",
+      "options": {
+        "A": "O₂",
+        "B": "H₂",
+        "C": "N₂",
+        "D": "CO₂"
+      },
+      "answer": "B",
+      "explanation": "Lightest.",
+      "id": "chemistry-kinetic-theory-q6"
+    },
+    {
+      "text": "During melting, the temperature of a pure substance:",
+      "options": {
+        "A": "rises",
+        "B": "falls",
+        "C": "remains constant",
+        "D": "fluctuates"
+      },
+      "answer": "C",
+      "explanation": "Latent heat.",
+      "id": "chemistry-kinetic-theory-q7"
+    },
+    {
+      "text": "Moth balls disappearing in a wardrobe is an example of:",
+      "options": {
+        "A": "sublimation",
+        "B": "melting",
+        "C": "condensation",
+        "D": "deposition"
+      },
+      "answer": "A",
+      "explanation": "s → g.",
+      "id": "chemistry-kinetic-theory-q8"
+    },
+    {
+      "text": "Gas pressure increases when the temperature rises because particles:",
+      "options": {
+        "A": "get bigger",
+        "B": "stop moving",
+        "C": "become liquid",
+        "D": "collide more often and harder"
+      },
+      "answer": "D",
+      "explanation": "Faster.",
+      "id": "chemistry-kinetic-theory-q9"
+    },
+    {
+      "text": "Heat needed to warm 10 g of water by 10°C (c = 4.18 J/g°C):",
+      "options": {
+        "A": "41.8 J",
+        "B": "418 J",
+        "C": "4 180 J",
+        "D": "100 J"
+      },
+      "answer": "B",
+      "explanation": "10 × 4.18 × 10.",
+      "id": "chemistry-kinetic-theory-q10"
+    },
+    {
+      "text": "Absolute zero is:",
+      "options": {
+        "A": "0°C",
+        "B": "273°C",
+        "C": "−273°C",
+        "D": "−100°C"
+      },
+      "answer": "C",
+      "explanation": "0 K.",
+      "id": "chemistry-kinetic-theory-q11"
+    },
+    {
+      "id": "chemistry-kinetic-theory-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q28.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-kinetic-theory-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q1.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-kinetic-theory-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q2.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-kinetic-theory-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q3.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-kinetic-theory-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q4.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-kinetic-theory-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q8.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-kinetic-theory-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q9.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-kinetic-theory-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q13.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-kinetic-theory-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q15.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-kinetic-theory-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q21.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-kinetic-theory-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q51.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-kinetic-theory-q23",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q52.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-kinetic-theory-q24",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q53.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-kinetic-theory-q25",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q55.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-kinetic-theory-q26",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q61.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-kinetic-theory-q27",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q62.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-kinetic-theory-q28",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q63.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-kinetic-theory-q29",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q73.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-kinetic-theory-q30",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q74.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-kinetic-theory-q31",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q12.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-kinetic-theory-q32",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q45.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-kinetic-theory-q33",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q12.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-kinetic-theory-q34",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q72.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-kinetic-theory-q35",
+      "text": "How does the kinetic energy of gas particles compare to that of liquid and solid particles?",
+      "options": {
+        "A": "Gas particles have the least kinetic energy",
+        "B": "Gas particles have the most kinetic energy",
+        "C": "Gas particles have the same kinetic energy as solids",
+        "D": "Gas particles have no kinetic energy"
+      },
+      "answer": "B",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-kinetic-theory-q36",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-model-2017-oeb-q25.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

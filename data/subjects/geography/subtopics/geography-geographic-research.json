@@ -1,0 +1,238 @@
+{
+  "id": "geography-geographic-research",
+  "summary": "Research in geography: steps of the research process, formulating questions and hypotheses, data collection methods, analysis and reporting.",
+  "keyPoints": [
+    "Research is a systematic process of finding answers to questions.",
+    "Steps: identify a problem, review literature, set objectives/hypotheses, choose methods, collect data, analyse, interpret and report.",
+    "Primary data: observation, questionnaires, interviews, field measurement, focus groups; secondary data: books, reports, census, maps.",
+    "Qualitative research describes and explains (interviews); quantitative research measures and counts (statistics).",
+    "A research report includes title, abstract, introduction, methods, results, discussion, conclusion, references."
+  ],
+  "notes": [
+    {
+      "heading": "Sampling",
+      "body": "Random, systematic, stratified and purposive sampling select respondents. A sample must be representative to generalise results."
+    },
+    {
+      "heading": "Ethics",
+      "body": "Informed consent, confidentiality, honesty, avoiding plagiarism and acknowledging sources."
+    },
+    {
+      "heading": "Steps of geographic research",
+      "body": "1. **Identify the problem** and choose a topic.\n2. **Review literature** (books, reports, previous studies).\n3. State **objectives, research questions or hypotheses**.\n4. **Design the method**: area, sample, tools.\n5. **Collect data** (primary and secondary).\n6. **Process and analyse** data (tables, graphs, maps, statistics).\n7. **Interpret** results and draw **conclusions**.\n8. **Write and present** the report with recommendations."
+    },
+    {
+      "heading": "Data collection methods",
+      "body": "**Primary data** (collected first-hand):\n- **Observation** and field sketches\n- **Questionnaires** (closed and open questions)\n- **Interviews** (structured, semi-structured)\n- **Measurement** (rainfall, river speed, soil pH, traffic counts)\n- **Focus group discussions**\n- **Photographs**\n\n**Secondary data**: census reports, maps, satellite images, statistical abstracts (Ethiopian Statistics Service), meteorological records, books, internet sources.\n\n**Quantitative** data = numbers; **qualitative** data = descriptions, opinions."
+    },
+    {
+      "heading": "Data presentation and analysis",
+      "body": "- **Bar graphs**: compare categories.\n- **Line graphs**: change over time.\n- **Pie charts**: proportions of a whole (angle = % × 3.6°).\n- **Climographs**: temperature (line) and rainfall (bars) together.\n- **Population pyramids**.\n- **Choropleth maps** (shading by value), **dot maps**, **flow maps**, **isoline maps**.\n\nStatistics: **mean, median, mode, range**, standard deviation, correlation.\n\nExample: if 30% of households use firewood, its pie sector angle = 30 × 3.6 = **108°**."
+    },
+    {
+      "heading": "Formulating research questions and hypotheses",
+      "body": "**Geographic research** is a **systematic investigation** of geographic questions — about places, spatial patterns, processes and human–environment relationships — using evidence. It is the basis of fieldwork and projects in geography.\n\n**Types of research**:\n- **Basic (pure) research**: to increase knowledge and understanding.\n- **Applied research**: to solve practical problems (e.g. why a dam is silting up; where to place a new health post).\n- **Quantitative research**: uses **numbers and statistics** (measurements, counts, surveys with closed questions) to test hypotheses and identify patterns.\n- **Qualitative research**: uses **words, images and meanings** (interviews, focus groups, observation, photographs) to understand experiences, perceptions and reasons.\n- **Mixed methods**: combines both.\n\n**Choosing a research topic**: should be **relevant**, **specific**, **manageable** (time, money, access), **safe**, and **geographic** (involving space, place or environment). Examples for students:\n- 'How does land use change with distance from the centre of our town?'\n- 'Why is soil erosion more severe on some farm plots than others in our kebele?'\n- 'What are the causes and effects of rural–urban migration to our town?'\n- 'How does the quality of the river water change downstream of the town?'\n\n**Research questions and objectives**:\n- A **general objective** states the overall aim; **specific objectives** break it into measurable parts (e.g. to identify, to compare, to assess, to explain).\n- **Research questions** are clear, focused questions the study will answer.\n\n**Hypothesis**: a **testable statement** predicting a relationship between variables, based on theory or observation.\n- **Example**: 'Soil erosion increases as slope steepness increases.'\n- **Null hypothesis (H₀)**: states there is **no** relationship ('There is no relationship between slope and soil erosion'). Statistical tests check whether the null hypothesis can be **rejected**.\n- **Variables**: **independent variable** (the cause — slope) and **dependent variable** (the effect — soil loss).\n\n**Literature review**: reading what others have already found (books, articles, reports, maps) — it helps refine the question, choose methods and compare results.\n\n**Study area description**: location map, physical and human characteristics of the area to be studied."
+    },
+    {
+      "heading": "Analysing data and writing the research report",
+      "body": "**Data analysis**:\n- **Descriptive statistics**: **mean** (average), **median** (middle value), **mode** (most frequent), **range** (highest – lowest), percentages, and **standard deviation** (spread around the mean).\n- **Example**: soil depths (cm) at 5 sample points: 20, 25, 30, 35, 90 → mean = 200/5 = **40 cm**; median = **30 cm**; range = **70 cm**. The extreme value (90) pulls the mean up — the **median** better represents the typical value here.\n- **Correlation**: the relationship between two variables — shown on a **scatter graph**; positive (both increase), negative (one increases as the other decreases), or none. The **Spearman's rank correlation coefficient** (from –1 to +1) measures its strength. **Correlation does not prove causation**.\n- **Qualitative analysis**: identifying themes and patterns in interview answers, coding responses, quoting respondents.\n\n**Data presentation**:\n- **Graphs**: bar graphs (comparing categories), line graphs (trends over time — e.g. rainfall by month), pie charts (proportions), **climate graphs** (temperature line + rainfall bars), scatter graphs, population pyramids, histograms.\n- **Maps**: **choropleth maps** (areas shaded by value — e.g. population density by region), **dot maps** (distribution — each dot = a number of people or animals), **flow maps** (movement — arrows proportional to volume, e.g. migration or trade), **isoline maps** (lines of equal value — contours, isohyets for rainfall, isotherms for temperature), **proportional symbol maps**.\n- **Tables**, photographs, annotated sketches and field sketches.\n\n**Structure of a research report**:\n1. **Title page**.\n2. **Abstract / summary**.\n3. **Introduction**: background, statement of the problem, objectives, research questions/hypotheses, significance, scope and limitations.\n4. **Literature review**.\n5. **Description of the study area** (with a location map).\n6. **Methodology**: research design, sampling, data collection methods, analysis methods.\n7. **Results and discussion**: presenting and interpreting findings, comparing with other studies.\n8. **Conclusions and recommendations**.\n9. **References** (bibliography) — listing all sources used.\n10. **Appendices**: questionnaires, raw data, photographs.\n\n**Research ethics**: obtain **informed consent**; respect **confidentiality and anonymity**; avoid harm to participants and the environment; be honest — no fabrication or falsification of data; avoid **plagiarism** (always cite sources); get permission from local authorities and landowners; and share findings with the community where appropriate.\n\n**Evaluation**: a good report also discusses **limitations** (small sample, time constraints, weather, measurement errors) and suggests **further research**."
+    }
+  ],
+  "examples": [
+    {
+      "question": "Monthly rainfall (mm) at a station: 10, 15, 40, 60, 90, 120, 250, 260, 150, 40, 15, 10. Find the mean, median, mode and range.",
+      "solution": "Total = 1060 → mean = 1060/12 ≈ 88.3 mm.\nOrdered: 10, 10, 15, 15, 40, 40, 60, 90, 120, 150, 250, 260 → median = (40 + 60)/2 = 50 mm.\nModes: 10, 15 and 40 (each twice).\nRange = 260 − 10 = 250 mm."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "geography-geographic-research-fc1",
+      "front": "First step in research",
+      "back": "Identify the research problem."
+    },
+    {
+      "id": "geography-geographic-research-fc2",
+      "front": "Hypothesis",
+      "back": "A testable prediction or statement."
+    },
+    {
+      "id": "geography-geographic-research-fc3",
+      "front": "Primary data",
+      "back": "Data collected directly by the researcher."
+    },
+    {
+      "id": "geography-geographic-research-fc4",
+      "front": "Qualitative research",
+      "back": "Describes meanings and experiences, often with words."
+    },
+    {
+      "id": "geography-geographic-research-fc5",
+      "front": "Quantitative research",
+      "back": "Measures with numbers and statistics."
+    },
+    {
+      "id": "geography-geographic-research-fc6",
+      "front": "Research ethics",
+      "back": "Consent, confidentiality, honesty, no plagiarism."
+    },
+    {
+      "id": "geography-geographic-research-fc7",
+      "front": "Secondary data",
+      "back": "Data collected by others (census, reports)."
+    },
+    {
+      "id": "geography-geographic-research-fc8",
+      "front": "Pie chart sector angle",
+      "back": "Percentage × 3.6°."
+    },
+    {
+      "id": "geography-geographic-research-fc9",
+      "front": "Choropleth map",
+      "back": "Areas shaded according to values."
+    },
+    {
+      "id": "geography-geographic-research-fc10",
+      "front": "Climograph",
+      "back": "Temperature line and rainfall bars on one graph."
+    },
+    {
+      "id": "geography-geographic-research-fc11",
+      "front": "Qualitative data",
+      "back": "Descriptive, non-numerical data."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which is a primary data source?",
+      "options": {
+        "A": "Census report",
+        "B": "Textbook",
+        "C": "Questionnaire you design and distribute",
+        "D": "Published map"
+      },
+      "answer": "C",
+      "explanation": "Collected by the researcher.",
+      "id": "geography-geographic-research-q1"
+    },
+    {
+      "text": "A testable statement in research is a:",
+      "options": {
+        "A": "hypothesis",
+        "B": "conclusion",
+        "C": "reference",
+        "D": "abstract"
+      },
+      "answer": "A",
+      "explanation": "Hypothesis.",
+      "id": "geography-geographic-research-q2"
+    },
+    {
+      "text": "Copying others' work without credit is:",
+      "options": {
+        "A": "sampling",
+        "B": "plagiarism",
+        "C": "analysis",
+        "D": "fieldwork"
+      },
+      "answer": "B",
+      "explanation": "Plagiarism.",
+      "id": "geography-geographic-research-q3"
+    },
+    {
+      "text": "Research using numbers and statistics is:",
+      "options": {
+        "A": "qualitative",
+        "B": "descriptive only",
+        "C": "historical",
+        "D": "quantitative"
+      },
+      "answer": "D",
+      "explanation": "Quantitative.",
+      "id": "geography-geographic-research-q4"
+    },
+    {
+      "text": "The section of a report describing how data were collected is the:",
+      "options": {
+        "A": "introduction",
+        "B": "methods",
+        "C": "results",
+        "D": "abstract"
+      },
+      "answer": "B",
+      "explanation": "Methodology.",
+      "id": "geography-geographic-research-q5"
+    },
+    {
+      "text": "A census report is a source of:",
+      "options": {
+        "A": "primary data",
+        "B": "secondary data",
+        "C": "qualitative data only",
+        "D": "experimental data"
+      },
+      "answer": "B",
+      "explanation": "Collected by others.",
+      "id": "geography-geographic-research-q6"
+    },
+    {
+      "text": "A category making up 25% of a pie chart has a sector angle of:",
+      "options": {
+        "A": "90°",
+        "B": "25°",
+        "C": "45°",
+        "D": "100°"
+      },
+      "answer": "A",
+      "explanation": "25 × 3.6.",
+      "id": "geography-geographic-research-q7"
+    },
+    {
+      "text": "Which graph best shows change over time?",
+      "options": {
+        "A": "Pie chart",
+        "B": "Dot map",
+        "C": "Line graph",
+        "D": "Choropleth map"
+      },
+      "answer": "C",
+      "explanation": "Line.",
+      "id": "geography-geographic-research-q8"
+    },
+    {
+      "text": "Values 4, 7, 7, 9, 13. The median is:",
+      "options": {
+        "A": "8",
+        "B": "9",
+        "C": "13",
+        "D": "7"
+      },
+      "answer": "D",
+      "explanation": "Middle.",
+      "id": "geography-geographic-research-q9"
+    },
+    {
+      "text": "The first step in geographic research is to:",
+      "options": {
+        "A": "write the report",
+        "B": "identify the problem",
+        "C": "analyse data",
+        "D": "draw maps"
+      },
+      "answer": "B",
+      "explanation": "Problem.",
+      "id": "geography-geographic-research-q10"
+    },
+    {
+      "id": "geography-geographic-research-q11",
+      "text": "Which statistical diagram is most suitable for comparing monthly rainfall across the regions?",
+      "options": {
+        "A": "Pie chart",
+        "B": "Line graph",
+        "C": "Bar graph",
+        "D": "Choropleth map"
+      },
+      "answer": "B",
+      "source": "Geography Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

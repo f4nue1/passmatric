@@ -1,0 +1,218 @@
+{
+  "id": "geography-pollution-digital-divide",
+  "summary": "Coastal and marine pollution, its causes and effects, and the digital divide in Africa and Ethiopia.",
+  "keyPoints": [
+    "Coastal pollution comes from sewage, industrial waste, plastics, oil spills and agricultural runoff.",
+    "Effects: damage to fisheries, coral reefs and mangroves, health risks, and loss of tourism income.",
+    "Plastic waste is a major global problem; much ends up in rivers and oceans.",
+    "The digital divide is the gap between those who have access to ICT (internet, computers, phones) and those who do not.",
+    "In Africa and Ethiopia, the divide is linked to income, location (urban/rural), education, gender and infrastructure (electricity, networks)."
+  ],
+  "notes": [
+    {
+      "heading": "Reducing pollution",
+      "body": "Waste treatment, banning single-use plastics, recycling, controlling industrial discharge, protecting mangroves, international conventions on marine pollution."
+    },
+    {
+      "heading": "Closing the digital divide",
+      "body": "Expanding broadband and mobile networks, affordable devices and data, electricity access, digital skills training, local-language content, and policies such as Ethiopia's Digital Ethiopia 2025 strategy. Mobile money (e.g. telebirr) increases financial inclusion."
+    },
+    {
+      "heading": "Types of pollution",
+      "body": "- **Air pollution**: vehicle exhaust, factory emissions, burning waste and biomass, indoor smoke from cooking fires (a major killer in Ethiopia), dust. Effects: respiratory diseases, acid rain, smog.\n- **Water pollution**: untreated sewage, industrial effluents (tanneries, breweries, textile factories), agricultural runoff (fertilizers → **eutrophication**/algal blooms), plastic waste. Example: Akaki rivers, Lake Hawassa, Lake Koka.\n- **Soil (land) pollution**: solid waste dumping, pesticides, heavy metals, mining waste.\n- **Noise pollution**: traffic, construction, loudspeakers.\n- **Light and thermal** pollution."
+    },
+    {
+      "heading": "The digital divide",
+      "body": "The **digital divide** is the gap between those who have access to information and communication technology (ICT) — internet, computers, mobile phones — and those who do not.\n\nLevels:\n- **Global**: between rich and poor countries.\n- **Within countries**: urban vs rural, rich vs poor, men vs women, young vs old, educated vs uneducated.\n\nEthiopia: mobile subscriptions grew rapidly after telecom liberalisation (Safaricom entry 2022), but **internet use** remains low (about 20–25% of the population), especially in rural areas. Causes: cost of devices and data, limited electricity, low digital literacy, poor rural coverage, language barriers."
+    },
+    {
+      "heading": "Air, water, land and noise pollution in Ethiopian cities",
+      "body": "**Pollution**: the introduction of harmful substances or energy (**pollutants**) into the environment, causing damage to human health, ecosystems or property.\n\n**Air pollution**:\n- **Sources**: vehicle exhaust (many old, poorly maintained vehicles burning diesel), industries (cement plants, tanneries, steel), **burning of biomass** (wood, charcoal, dung) for cooking, burning waste, dust from unpaved roads and construction.\n- **Pollutants**: particulate matter (**PM2.5, PM10**), carbon monoxide, nitrogen oxides, sulphur dioxide, ozone.\n- **Effects**: respiratory diseases (asthma, pneumonia), heart disease, reduced visibility, acid rain (in industrial regions), climate change (CO₂, black carbon). **Indoor air pollution** from cooking with solid fuels in poorly ventilated homes is a major health risk for women and children in Ethiopia.\n- **Addis Ababa's** PM2.5 levels often exceed WHO guidelines.\n\n**Water pollution**:\n- **Sources**: untreated **domestic sewage** (many urban households lack sewer connections), **industrial effluents** (tanneries, breweries, textile and food factories), agricultural runoff (fertilisers and pesticides), **solid waste** dumped in rivers, mining (mercury in artisanal gold mining).\n- **Example**: the **Akaki rivers** (Little and Great Akaki) in Addis Ababa are heavily polluted; downstream farmers use the water for vegetables, risking health. Lakes such as **Hawassa** and **Ziway** receive pollutants from towns and farms; **eutrophication** (excess nutrients causing algal blooms) and invasive water hyacinth affect lakes.\n- **Effects**: waterborne diseases (cholera, typhoid, diarrhoea), death of aquatic life, contamination of food.\n- The **Addis Ababa river-side development projects** (from 2019, '**Beautifying Sheger**') aim to clean and green river banks.\n\n**Land (soil) pollution**: solid waste (plastics), pesticides, industrial and medical waste, oil spills. **Solid waste management** is a major urban challenge — Addis Ababa's **Koshe (Reppi) landfill** was the city's only dump for decades; a landslide there in **2017** killed over 100 people. The **Reppi Waste-to-Energy plant** (2018) and the newer **Sendafa** landfill aim to improve waste management.\n\n**Noise pollution**: traffic, construction, loudspeakers, industry — causing stress, hearing loss and sleep disturbance.\n\n**Other types**: thermal pollution, light pollution, radioactive pollution, and **plastic pollution** (Ethiopia has restricted thin plastic bags)."
+    },
+    {
+      "heading": "The digital divide: dimensions and Ethiopia's digital transformation",
+      "body": "**The digital divide** is the **gap** between people, households, regions or countries that **have access** to modern **information and communication technologies (ICTs)** — computers, mobile phones, the internet — and the skills to use them, and those that **do not**.\n\n**Dimensions of the digital divide**:\n- **Global divide**: between rich and poor countries — internet use is over 90% in most high-income countries but much lower in many low-income countries (roughly a quarter to a third of people in sub-Saharan Africa use the internet, though it is rising fast).\n- **Urban–rural divide**: towns have better network coverage, electricity and affordable services than rural areas.\n- **Gender divide**: women are less likely to own a mobile phone or use the internet than men in many developing countries.\n- **Income and education divide**: the poor and less educated have less access and fewer digital skills.\n- **Age divide**: younger people use digital technologies more.\n- **Quality divide**: differences in internet speed, reliability and cost.\n\n**Causes**: poverty and high cost of devices and data; lack of **electricity**; limited network infrastructure in remote areas; low digital literacy; limited local-language content; government restrictions (internet shutdowns); monopoly markets.\n\n**Consequences**: those without access miss opportunities in **education** (online learning), **jobs** and business, **e-government services**, **health information**, **mobile banking**, and civic participation — widening inequality.\n\n**Ethiopia's digital transformation**:\n- **Ethio Telecom** was a state monopoly until **2021–2022**, when **Safaricom Ethiopia** received a licence and began services — increasing competition, coverage and lower prices.\n- **Mobile subscribers**: tens of millions (Ethio Telecom alone reported over 70 million subscribers by the mid-2020s); internet use is growing quickly but is still below half of the population.\n- **Mobile money**: **telebirr** (2021) has tens of millions of users; **M-PESA** launched in 2023.\n- **Digital Ethiopia 2025** strategy (2020): digital economy, e-government (e.g. online services, digital ID — **Fayda**), e-commerce, ICT parks (**Ethio ICT Village**).\n- **Challenges**: rural coverage, electricity access, cost, digital skills, and periodic internet shutdowns during unrest or exams.\n\n**Closing the divide**: expanding infrastructure (fibre-optic cables, mobile towers, satellite internet), rural electrification (including solar), reducing costs through competition, digital literacy training in schools, public Wi-Fi and community ICT centres, local-language content, and policies to include women and rural people."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "geography-pollution-digital-divide-fc1",
+      "front": "Sources of coastal pollution",
+      "back": "Sewage, industrial waste, plastics, oil spills."
+    },
+    {
+      "id": "geography-pollution-digital-divide-fc2",
+      "front": "Digital divide",
+      "back": "Gap between those with and without access to ICT."
+    },
+    {
+      "id": "geography-pollution-digital-divide-fc3",
+      "front": "Factors of the digital divide",
+      "back": "Income, location, education, gender, infrastructure."
+    },
+    {
+      "id": "geography-pollution-digital-divide-fc4",
+      "front": "Ethiopia's digital strategy",
+      "back": "Digital Ethiopia 2025."
+    },
+    {
+      "id": "geography-pollution-digital-divide-fc5",
+      "front": "Effect of marine pollution",
+      "back": "Damage to fisheries, reefs and health."
+    },
+    {
+      "id": "geography-pollution-digital-divide-fc6",
+      "front": "Eutrophication",
+      "back": "Algal blooms caused by excess nutrients in water."
+    },
+    {
+      "id": "geography-pollution-digital-divide-fc7",
+      "front": "Main indoor air pollutant source in Ethiopia",
+      "back": "Smoke from cooking with biomass fuels."
+    },
+    {
+      "id": "geography-pollution-digital-divide-fc8",
+      "front": "Polluted rivers of Addis Ababa",
+      "back": "Akaki rivers."
+    },
+    {
+      "id": "geography-pollution-digital-divide-fc9",
+      "front": "Industries polluting Ethiopian rivers",
+      "back": "Tanneries, breweries and textile factories."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which is a source of marine pollution?",
+      "options": {
+        "A": "Oil spills",
+        "B": "Tree planting",
+        "C": "Terracing",
+        "D": "Solar panels"
+      },
+      "answer": "A",
+      "explanation": "Oil spills.",
+      "id": "geography-pollution-digital-divide-q1"
+    },
+    {
+      "text": "The digital divide refers to:",
+      "options": {
+        "A": "the border between countries",
+        "B": "unequal access to information technology",
+        "C": "a river divide",
+        "D": "a type of map"
+      },
+      "answer": "B",
+      "explanation": "ICT access gap.",
+      "id": "geography-pollution-digital-divide-q2"
+    },
+    {
+      "text": "Which group is most likely to lack internet access in Ethiopia?",
+      "options": {
+        "A": "Urban professionals",
+        "B": "University staff",
+        "C": "Bankers",
+        "D": "Rural households"
+      },
+      "answer": "D",
+      "explanation": "Rural areas have less infrastructure.",
+      "id": "geography-pollution-digital-divide-q3"
+    },
+    {
+      "text": "Which reduces plastic pollution?",
+      "options": {
+        "A": "Burning plastic in rivers",
+        "B": "Dumping in the sea",
+        "C": "Banning single-use plastics and recycling",
+        "D": "Using more plastic bags"
+      },
+      "answer": "C",
+      "explanation": "Reduction and recycling.",
+      "id": "geography-pollution-digital-divide-q4"
+    },
+    {
+      "text": "A way to close the digital divide is:",
+      "options": {
+        "A": "expanding networks and digital skills",
+        "B": "raising data prices",
+        "C": "removing electricity",
+        "D": "banning phones"
+      },
+      "answer": "A",
+      "explanation": "Access and skills.",
+      "id": "geography-pollution-digital-divide-q5"
+    },
+    {
+      "text": "Fertilizer runoff causing algal blooms is called:",
+      "options": {
+        "A": "acid rain",
+        "B": "smog",
+        "C": "salinisation",
+        "D": "eutrophication"
+      },
+      "answer": "D",
+      "explanation": "Eutrophication.",
+      "id": "geography-pollution-digital-divide-q6"
+    },
+    {
+      "text": "Indoor air pollution in Ethiopia is mainly caused by:",
+      "options": {
+        "A": "cars",
+        "B": "factories",
+        "C": "cooking with wood and dung",
+        "D": "airplanes"
+      },
+      "answer": "C",
+      "explanation": "Biomass.",
+      "id": "geography-pollution-digital-divide-q7"
+    },
+    {
+      "text": "The gap in internet access between urban and rural areas is part of the:",
+      "options": {
+        "A": "digital divide",
+        "B": "trade gap",
+        "C": "poverty gap",
+        "D": "budget deficit"
+      },
+      "answer": "A",
+      "explanation": "Digital divide.",
+      "id": "geography-pollution-digital-divide-q8"
+    },
+    {
+      "text": "Which helps close the digital divide?",
+      "options": {
+        "A": "Higher data prices",
+        "B": "Fewer towers",
+        "C": "Banning phones",
+        "D": "Digital literacy training"
+      },
+      "answer": "D",
+      "explanation": "Skills.",
+      "id": "geography-pollution-digital-divide-q9"
+    },
+    {
+      "text": "Tannery effluents mainly cause:",
+      "options": {
+        "A": "noise pollution",
+        "B": "water pollution",
+        "C": "light pollution",
+        "D": "deforestation"
+      },
+      "answer": "B",
+      "explanation": "Water.",
+      "id": "geography-pollution-digital-divide-q10"
+    },
+    {
+      "id": "geography-pollution-digital-divide-q11",
+      "text": "Which strategy most effectively reduces environmental degradation?",
+      "options": {
+        "A": "Increasing landfill use",
+        "B": "Promoting recycling programs",
+        "C": "Expanding fossil fuel extraction",
+        "D": "Ignoring pollution regulations"
+      },
+      "answer": "B",
+      "source": "Geography Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

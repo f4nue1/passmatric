@@ -1,0 +1,300 @@
+{
+  "id": "biology-cell-environment",
+  "summary": "How substances cross cell membranes (diffusion, osmosis, active transport, endocytosis) and levels of biological organisation.",
+  "keyPoints": [
+    "Diffusion: net movement of particles from high to low concentration; passive.",
+    "Osmosis: movement of water across a partially permeable membrane from a dilute solution to a more concentrated one.",
+    "Active transport moves substances against a concentration gradient using energy (ATP) and carrier proteins.",
+    "Animal cells burst in pure water (lysis) and shrink in strong solutions (crenation); plant cells become turgid or plasmolysed.",
+    "Levels of organisation: cell → tissue → organ → organ system → organism."
+  ],
+  "notes": [
+    {
+      "heading": "Membrane structure",
+      "body": "Fluid mosaic model: a phospholipid bilayer with proteins embedded in it. It is partially (selectively) permeable."
+    },
+    {
+      "heading": "Diffusion and osmosis",
+      "body": "Diffusion examples: O₂ into blood in the lungs, CO₂ into leaves. Faster with steeper gradients, higher temperature and larger surface area.\nOsmosis: a hypotonic solution (more water) makes cells swell; a hypertonic one makes them lose water; isotonic causes no change. Plant cells in water become turgid, which supports the plant; in salt solution they become plasmolysed and wilt."
+    },
+    {
+      "heading": "Active transport and bulk transport",
+      "body": "Root hair cells take in mineral ions from dilute soil by active transport. Endocytosis (phagocytosis by white blood cells) brings large particles in; exocytosis releases secretions."
+    },
+    {
+      "heading": "Levels of organisation",
+      "body": "Tissue: group of similar cells with one function (muscle, xylem). Organ: several tissues working together (heart, leaf). Organ system: organs working together (digestive system)."
+    },
+    {
+      "heading": "Osmosis in plant and animal cells",
+      "body": "**Osmosis**: movement of **water** from a region of **higher water potential** (dilute solution) to **lower water potential** (concentrated solution) through a **partially permeable membrane**.\n\n**Animal cells (e.g. red blood cells)**:\n- In **pure water / hypotonic** solution: water enters → cell swells and **bursts** (haemolysis).\n- In **concentrated / hypertonic** solution: water leaves → cell **shrinks** (crenation).\n- In **isotonic** solution: no net change.\n\n**Plant cells**:\n- In water: water enters → cell becomes **turgid** (the cell wall stops it bursting) — supports the plant.\n- In concentrated solution: water leaves → **flaccid** → **plasmolysis** (cytoplasm pulls away from the wall) → wilting.\n\nApplications: salting meat/fish to preserve it, wilting of vegetables, 'oral rehydration solution' for diarrhoea."
+    },
+    {
+      "heading": "Factors affecting diffusion and transport comparison",
+      "body": "**Rate of diffusion increases with**:\n- a steeper **concentration gradient**\n- higher **temperature**\n- larger **surface area**\n- shorter **diffusion distance** (thin membranes)\n- smaller molecules\n\n**Comparison**:\n- **Diffusion**: high → low concentration; passive (no energy); e.g. O₂ into alveoli blood.\n- **Facilitated diffusion**: passive, through carrier/channel proteins (glucose into red blood cells).\n- **Osmosis**: passive movement of water.\n- **Active transport**: low → high concentration; needs **ATP** and carrier proteins (root hairs taking in mineral ions; glucose reabsorption in kidneys).\n- **Endocytosis/exocytosis**: bulk transport in vesicles (white blood cells engulfing bacteria — phagocytosis)."
+    },
+    {
+      "heading": "Fluid mosaic model explained",
+      "body": "The **cell (plasma) membrane** is described by the **fluid mosaic model** (Singer and Nicolson, 1972):\n- A **phospholipid bilayer**: each phospholipid has a **hydrophilic** (water-loving) phosphate head facing outwards and two **hydrophobic** (water-hating) fatty-acid tails facing inwards. This forms a barrier to water-soluble substances.\n- **Proteins** float in the bilayer like tiles in a mosaic: **channel proteins** (pores for ions and water — aquaporins), **carrier proteins** (change shape to move specific molecules), **receptor proteins** (bind hormones), and **enzymes**.\n- **Glycoproteins and glycolipids** (with carbohydrate chains) act as recognition markers — they let the immune system tell 'self' from 'non-self' and determine blood groups.\n- **Cholesterol** (in animal cells) regulates fluidity and stability.\n- It is 'fluid' because the molecules move sideways within the layer.\n\nThe membrane is **selectively (partially) permeable**: small non-polar molecules (O₂, CO₂) and water pass easily; ions, glucose and large molecules need proteins.\n\n**Heat and solvents** damage membranes — e.g. beetroot cells leak red pigment when heated above about 50°C.",
+      "image": "assets/images/notes/biology/cell-membrane.svg"
+    },
+    {
+      "heading": "Water potential and osmosis calculations",
+      "body": "**Osmosis** is the net movement of **water** molecules from a region of **higher water potential** (dilute solution) to a region of **lower water potential** (concentrated solution) through a partially permeable membrane.\n\n**Water potential (ψ)**: pure water has ψ = 0 kPa (the highest); adding solutes makes ψ **negative**. Water moves from higher (less negative) to lower (more negative) ψ. A cell at −400 kPa next to a solution at −200 kPa **gains** water.\n\n**Solutions compared with a cell**:\n- **Hypotonic** (more dilute): water enters. Animal cells swell and may burst (**lysis/haemolysis**); plant cells become **turgid** (the wall prevents bursting).\n- **Isotonic** (same): no net movement. IV drips use isotonic saline (0.9% NaCl).\n- **Hypertonic** (more concentrated): water leaves. Animal cells shrink (**crenation**); plant cells become **flaccid** and then **plasmolysed** (membrane pulls away from the wall).\n\n**Potato cylinder experiment**: cylinders in sucrose solutions of increasing concentration gain mass in dilute solutions and lose mass in concentrated ones. Plot % change in mass against concentration; where the line crosses zero, the solution is isotonic with the potato cells (often about 0.25–0.3 mol/dm³).\n\n**Applications**: salting meat and fish and sugaring fruit preserve food (microbes lose water by osmosis); over-fertilising can draw water out of roots ('fertiliser burn'); freshwater fish excrete dilute urine."
+    },
+    {
+      "heading": "Endocytosis, exocytosis and active transport examples",
+      "body": "**Active transport** moves substances **against** their concentration gradient using **carrier proteins** and energy from **ATP** (from respiration).\n- Root hair cells absorb mineral ions (nitrate, potassium) from dilute soil water.\n- The **sodium–potassium pump** in nerve cells pumps 3 Na⁺ out and 2 K⁺ in.\n- Glucose is reabsorbed in kidney tubules and absorbed in the small intestine even when its concentration is lower outside.\n- Respiratory poisons (like cyanide) or lack of oxygen stop active transport.\n\n**Bulk transport** moves large particles in **vesicles** (also uses ATP):\n- **Endocytosis**: the membrane folds inwards to take materials in. **Phagocytosis** ('cell eating') — white blood cells engulf bacteria; *Amoeba* engulfs food. **Pinocytosis** ('cell drinking') — taking in droplets of liquid.\n- **Exocytosis**: vesicles fuse with the membrane to release contents — secretion of digestive enzymes, hormones (insulin), mucus, and neurotransmitters.\n\n**Summary of transport**:\n- Diffusion: high → low, passive, any small molecules.\n- Facilitated diffusion: high → low, passive, through channel/carrier proteins (glucose into red cells).\n- Osmosis: water only, passive, through a partially permeable membrane.\n- Active transport: low → high, needs ATP and carriers."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-cell-environment-fc1",
+      "front": "Diffusion",
+      "back": "Net movement of particles from high to low concentration."
+    },
+    {
+      "id": "biology-cell-environment-fc2",
+      "front": "Osmosis",
+      "back": "Movement of water through a partially permeable membrane from dilute to concentrated solution."
+    },
+    {
+      "id": "biology-cell-environment-fc3",
+      "front": "Active transport",
+      "back": "Movement against a concentration gradient using energy."
+    },
+    {
+      "id": "biology-cell-environment-fc4",
+      "front": "What happens to a red blood cell in pure water?",
+      "back": "It swells and bursts."
+    },
+    {
+      "id": "biology-cell-environment-fc5",
+      "front": "Plasmolysis",
+      "back": "Plant cell membrane pulls away from the wall as the cell loses water."
+    },
+    {
+      "id": "biology-cell-environment-fc6",
+      "front": "Turgid",
+      "back": "Plant cell swollen with water, pressing against its wall."
+    },
+    {
+      "id": "biology-cell-environment-fc7",
+      "front": "Fluid mosaic model",
+      "back": "Membrane of phospholipid bilayer with embedded proteins."
+    },
+    {
+      "id": "biology-cell-environment-fc8",
+      "front": "Levels of organisation",
+      "back": "Cell, tissue, organ, organ system, organism."
+    },
+    {
+      "id": "biology-cell-environment-fc9",
+      "front": "Active transport needs",
+      "back": "ATP and carrier proteins."
+    },
+    {
+      "id": "biology-cell-environment-fc10",
+      "front": "Effect of temperature on diffusion",
+      "back": "Higher temperature increases the rate."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which process needs energy from respiration?",
+      "options": {
+        "A": "Diffusion",
+        "B": "Active transport",
+        "C": "Osmosis",
+        "D": "Evaporation"
+      },
+      "answer": "B",
+      "explanation": "It moves substances against the gradient.",
+      "id": "biology-cell-environment-q1"
+    },
+    {
+      "text": "Potato strips placed in a strong sugar solution become:",
+      "options": {
+        "A": "longer and firm",
+        "B": "unchanged",
+        "C": "shorter and soft",
+        "D": "green"
+      },
+      "answer": "C",
+      "explanation": "They lose water by osmosis.",
+      "id": "biology-cell-environment-q2"
+    },
+    {
+      "text": "Root hair cells absorb mineral ions from dilute soil water mainly by:",
+      "options": {
+        "A": "active transport",
+        "B": "osmosis",
+        "C": "diffusion",
+        "D": "phagocytosis"
+      },
+      "answer": "A",
+      "explanation": "Ions are more concentrated inside the cell.",
+      "id": "biology-cell-environment-q3"
+    },
+    {
+      "text": "A group of similar cells performing the same function is a:",
+      "options": {
+        "A": "organ",
+        "B": "system",
+        "C": "organism",
+        "D": "tissue"
+      },
+      "answer": "D",
+      "explanation": "Example: muscle tissue.",
+      "id": "biology-cell-environment-q4"
+    },
+    {
+      "text": "White blood cells engulf bacteria by:",
+      "options": {
+        "A": "osmosis",
+        "B": "phagocytosis",
+        "C": "diffusion",
+        "D": "exocytosis"
+      },
+      "answer": "B",
+      "explanation": "A type of endocytosis.",
+      "id": "biology-cell-environment-q5"
+    },
+    {
+      "text": "A red blood cell placed in pure water will:",
+      "options": {
+        "A": "shrink",
+        "B": "stay the same",
+        "C": "burst",
+        "D": "become plasmolysed"
+      },
+      "answer": "C",
+      "explanation": "Water enters.",
+      "id": "biology-cell-environment-q6"
+    },
+    {
+      "text": "A plant cell placed in concentrated salt solution becomes:",
+      "options": {
+        "A": "turgid",
+        "B": "burst",
+        "C": "larger",
+        "D": "plasmolysed"
+      },
+      "answer": "D",
+      "explanation": "Water leaves.",
+      "id": "biology-cell-environment-q7"
+    },
+    {
+      "text": "Uptake of mineral ions by root hairs against a concentration gradient is:",
+      "options": {
+        "A": "diffusion",
+        "B": "active transport",
+        "C": "osmosis",
+        "D": "facilitated diffusion"
+      },
+      "answer": "B",
+      "explanation": "Needs energy.",
+      "id": "biology-cell-environment-q8"
+    },
+    {
+      "text": "Which increases the rate of diffusion?",
+      "options": {
+        "A": "Steeper concentration gradient",
+        "B": "Thicker membrane",
+        "C": "Smaller surface area",
+        "D": "Lower temperature"
+      },
+      "answer": "A",
+      "explanation": "Gradient.",
+      "id": "biology-cell-environment-q9"
+    },
+    {
+      "text": "Salting fish preserves it because salt:",
+      "options": {
+        "A": "draws water out of microbes by osmosis",
+        "B": "adds water to bacteria",
+        "C": "is a nutrient",
+        "D": "raises pH"
+      },
+      "answer": "A",
+      "explanation": "Osmosis.",
+      "id": "biology-cell-environment-q10"
+    },
+    {
+      "text": "White blood cells engulfing bacteria is:",
+      "options": {
+        "A": "exocytosis",
+        "B": "osmosis",
+        "C": "diffusion",
+        "D": "phagocytosis"
+      },
+      "answer": "D",
+      "explanation": "Endocytosis.",
+      "id": "biology-cell-environment-q11"
+    },
+    {
+      "id": "biology-cell-environment-q12",
+      "text": "The movement of water molecules across a selectively permeable membrane is known as",
+      "options": {
+        "A": "Exocytosis",
+        "B": "Phagocytosis",
+        "C": "Endocytosis",
+        "D": "Osmosis"
+      },
+      "answer": "D",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-cell-environment-q13",
+      "text": "A substance that moves by passive transport tends to move",
+      "options": {
+        "A": "Away from the area of equilibrium",
+        "B": "Away from the area where it is more concentrated",
+        "C": "Away from the area where it is less concentrated",
+        "D": "Towards the area where it is more concentrated"
+      },
+      "answer": "B",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-cell-environment-q14",
+      "text": "Which process always involves the movement of materials from inside the cell to outside the cell?",
+      "options": {
+        "A": "Phagocytosis",
+        "B": "Exocytosis",
+        "C": "Endocytosis",
+        "D": "Osmosis"
+      },
+      "answer": "B",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-cell-environment-q15",
+      "text": "Which of the following is an example of active transport?",
+      "options": {
+        "A": "Facilitated diffusion",
+        "B": "Osmosis",
+        "C": "Diffusion",
+        "D": "Endocytosis"
+      },
+      "answer": "D",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-cell-environment-q16",
+      "text": "If a cell is placed in hypertonic solution, what will most likely happen to the cell?",
+      "options": {
+        "A": "It will shrink",
+        "B": "It will swell",
+        "C": "It will remain the same size",
+        "D": "It will burst"
+      },
+      "answer": "A",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

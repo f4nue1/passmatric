@@ -1,0 +1,42 @@
+# The live site is published with tools/deploy.sh, which uploads only
+# index.html, pages/, js/, css/, assets/ and data/. Git keeps everything else too.
+# A leading / means "only the folder at the top of the project", so /questions/
+# does not hide assets/images/questions/ (the question pictures).
+
+# Copyrighted source PDFs (in case they are ever put back)
+/Textbooks/
+/textbooks/
+/Questions/
+/questions/
+
+# Pictures (question scans and diagrams) stay only on this computer and the
+# live site; tools/deploy.sh still uploads them to passmatric.com.
+/assets/images/
+
+# Secrets and local settings
+.env
+.env.*
+*.key
+*.pem
+.wrangler/
+
+# Editor and system files
+.vscode/
+.idea/
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
+*.log
+*.tmp
+*.swp
+*~
+
+# Archives and backups
+*.zip
+*.rar
+*.7z
+*.bak
+*.orig

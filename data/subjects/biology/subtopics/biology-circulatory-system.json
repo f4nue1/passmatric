@@ -1,0 +1,274 @@
+{
+  "id": "biology-circulatory-system",
+  "summary": "The heart, blood vessels, blood and the lymphatic system; double circulation and cardiovascular diseases.",
+  "keyPoints": [
+    "The heart has four chambers: right and left atria, right and left ventricles; valves stop backflow.",
+    "Double circulation: pulmonary (heart → lungs → heart) and systemic (heart → body → heart).",
+    "Arteries carry blood away from the heart at high pressure (thick muscular walls); veins return it at low pressure (valves); capillaries are one cell thick for exchange.",
+    "Blood: plasma, red cells (carry O₂ with haemoglobin), white cells (defence), platelets (clotting).",
+    "The lymphatic system returns tissue fluid to the blood and helps fight infection (lymph nodes)."
+  ],
+  "notes": [
+    {
+      "heading": "The heart",
+      "body": "Deoxygenated blood: vena cava → right atrium → tricuspid valve → right ventricle → pulmonary artery → lungs.\nOxygenated blood: pulmonary vein → left atrium → bicuspid valve → left ventricle → aorta → body.\nThe left ventricle wall is thickest because it pumps blood around the whole body. The pacemaker (SA node) starts each beat."
+    },
+    {
+      "heading": "Blood groups and transfusion",
+      "body": "ABO and Rhesus groups. O negative is the universal donor; AB positive the universal recipient. Mismatched transfusion causes clumping (agglutination)."
+    },
+    {
+      "heading": "Diseases",
+      "body": "Atherosclerosis (fatty deposits narrow arteries), coronary heart disease, heart attack, hypertension, stroke, anaemia. Risk factors: smoking, high-fat and high-salt diet, lack of exercise, stress, diabetes."
+    },
+    {
+      "heading": "Blood and its components",
+      "body": "Blood is about **55% plasma** and **45% cells**.\n- **Plasma**: mostly water; carries glucose, amino acids, CO₂ (as hydrogencarbonate), urea, hormones, antibodies, plasma proteins and heat.\n- **Red blood cells (erythrocytes)**: biconcave, no nucleus, contain **haemoglobin** (binds O₂ → oxyhaemoglobin); made in **bone marrow**; live ~120 days; broken down in liver and spleen.\n- **White blood cells (leucocytes)**: defence — **phagocytes** engulf pathogens; **lymphocytes** make **antibodies**.\n- **Platelets**: cell fragments that start **blood clotting** (fibrinogen → fibrin mesh) to seal wounds.\n\n**Double circulation**: blood passes through the heart **twice** per circuit — **pulmonary** circuit (heart → lungs → heart) and **systemic** circuit (heart → body → heart). This keeps high pressure for the body."
+    },
+    {
+      "heading": "Blood vessels and the cardiac cycle",
+      "body": "- **Arteries**: carry blood **away** from the heart; thick, muscular, elastic walls; high pressure; narrow lumen; pulse. (Pulmonary artery carries deoxygenated blood.)\n- **Veins**: carry blood **to** the heart; thin walls, wide lumen, low pressure; **valves** prevent backflow. (Pulmonary vein carries oxygenated blood.)\n- **Capillaries**: one cell thick; exchange of substances with tissues.\n\n**Path through the heart**: vena cava → **right atrium** → tricuspid valve → **right ventricle** → pulmonary artery → lungs → pulmonary vein → **left atrium** → bicuspid (mitral) valve → **left ventricle** (thickest wall) → **aorta** → body.\n\n**Heartbeat** is started by the **pacemaker (SA node)** in the right atrium. Normal resting heart rate ~60–100 beats/min. **Blood pressure** e.g. 120/80 mmHg (systolic/diastolic). **Hypertension** (≥140/90) increases risk of stroke and heart attack."
+    },
+    {
+      "heading": "Double circulation and blood flow through the heart",
+      "body": "Humans have a **double circulation** — blood passes through the heart **twice** in each complete circuit:\n- **Pulmonary circulation**: heart → lungs → heart (picks up O₂, releases CO₂).\n- **Systemic circulation**: heart → body → heart (delivers O₂ and nutrients, collects wastes).\nAdvantage: blood returning from the lungs is pumped again at **high pressure** to reach all body organs quickly. Fish have a single circulation.\n\n**Path of blood**: body → **vena cava** → **right atrium** → tricuspid valve → **right ventricle** → semilunar valve → **pulmonary artery** → lungs → **pulmonary vein** → **left atrium** → bicuspid (mitral) valve → **left ventricle** → semilunar valve → **aorta** → body.\n- The **left ventricle has a thicker muscular wall** because it pumps blood all around the body; the right ventricle pumps only to the nearby lungs.\n- **Valves** prevent backflow; the 'lub-dub' heart sounds are valves closing.\n- The **septum** separates oxygenated (left) and deoxygenated (right) blood.\n- **Coronary arteries** supply the heart muscle itself; blockage causes a **heart attack**.\n\n**Exceptions to remember**: the **pulmonary artery** carries **deoxygenated** blood; the **pulmonary vein** carries **oxygenated** blood.\n\n**Heart rate**: about **70 beats per minute** at rest; the **pacemaker** (sinoatrial node) in the right atrium starts each beat. Exercise raises heart rate and stroke volume to supply muscles with more O₂ and remove CO₂. Cardiac output = heart rate × stroke volume (e.g. 70 × 70 mL ≈ 4.9 L/min).\n\n**Blood pressure** is measured with a sphygmomanometer: about **120/80 mmHg** (systolic/diastolic) in a healthy adult.",
+      "image": "assets/images/notes/biology/heart-blood-flow.svg"
+    },
+    {
+      "heading": "Lymphatic system, transfusion and heart health",
+      "body": "**Tissue fluid**: at the arterial end of capillaries, high pressure forces plasma (without large proteins or red cells) out into the spaces between cells — this **tissue fluid** bathes cells, supplying O₂ and nutrients and collecting wastes. Most returns to the capillaries at the venous end.\n\n**Lymphatic system**: excess tissue fluid drains into **lymph vessels** (now called **lymph**), which have valves and return it to the blood near the heart (subclavian veins).\n- **Lymph nodes** (in the neck, armpits, groin) filter lymph and contain **lymphocytes** — they swell during infections.\n- **Lacteals** in villi absorb fats.\n- Blockage of lymph vessels by filarial worms causes **elephantiasis**.\n\n**Blood transfusion compatibility**: donated red cells must not carry antigens that the recipient's antibodies attack, or **agglutination** (clumping) occurs.\n- Group A (anti-B antibodies) can receive A or O; group B can receive B or O; group AB can receive any (universal recipient); group O only O (universal donor).\n- Donating blood is safe for healthy adults; the **Ethiopian Blood and Tissue Bank Service** relies on voluntary donors.\n\n**Cardiovascular diseases**:\n- **Atherosclerosis**: fatty deposits (cholesterol) in artery walls narrow them → **hypertension**, **angina**, **heart attack**, **stroke**.\n- **Rheumatic heart disease**: damage to heart valves after untreated **streptococcal sore throat** — still common among young people in Ethiopia; prevented by treating sore throats with antibiotics.\n- **Anaemia**: too little haemoglobin (iron deficiency, malaria, hookworm).\n- **Leukaemia**: cancer of white blood cells.\n- **Varicose veins**: swollen veins due to faulty valves.\n**Healthy heart habits**: no smoking, regular exercise, less salt and saturated fat, healthy weight, limited alcohol, managing stress."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-circulatory-system-fc1",
+      "front": "Chambers of the heart",
+      "back": "Right atrium, right ventricle, left atrium, left ventricle."
+    },
+    {
+      "id": "biology-circulatory-system-fc2",
+      "front": "Why is the left ventricle wall thickest?",
+      "back": "It pumps blood around the whole body at high pressure."
+    },
+    {
+      "id": "biology-circulatory-system-fc3",
+      "front": "Vessel carrying blood from heart to lungs",
+      "back": "Pulmonary artery."
+    },
+    {
+      "id": "biology-circulatory-system-fc4",
+      "front": "Vessel carrying oxygenated blood from lungs to heart",
+      "back": "Pulmonary vein."
+    },
+    {
+      "id": "biology-circulatory-system-fc5",
+      "front": "Function of valves in veins",
+      "back": "Prevent backflow of blood."
+    },
+    {
+      "id": "biology-circulatory-system-fc6",
+      "front": "Function of platelets",
+      "back": "Blood clotting."
+    },
+    {
+      "id": "biology-circulatory-system-fc7",
+      "front": "Universal donor blood group",
+      "back": "O negative."
+    },
+    {
+      "id": "biology-circulatory-system-fc8",
+      "front": "Double circulation",
+      "back": "Blood passes through the heart twice in one complete circuit."
+    },
+    {
+      "id": "biology-circulatory-system-fc9",
+      "front": "Where red blood cells are made",
+      "back": "Bone marrow."
+    },
+    {
+      "id": "biology-circulatory-system-fc10",
+      "front": "Vessel with valves and low pressure",
+      "back": "Vein."
+    },
+    {
+      "id": "biology-circulatory-system-fc11",
+      "front": "Chamber with the thickest wall",
+      "back": "Left ventricle."
+    },
+    {
+      "id": "biology-circulatory-system-fc12",
+      "front": "Natural pacemaker",
+      "back": "SA node in the right atrium."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which blood vessel carries oxygenated blood?",
+      "options": {
+        "A": "Pulmonary artery",
+        "B": "Pulmonary vein",
+        "C": "Vena cava",
+        "D": "Hepatic portal vein"
+      },
+      "answer": "B",
+      "explanation": "It brings oxygen-rich blood from the lungs.",
+      "id": "biology-circulatory-system-q1"
+    },
+    {
+      "text": "Which vessels have valves to prevent backflow?",
+      "options": {
+        "A": "Arteries",
+        "B": "Capillaries",
+        "C": "Aorta only",
+        "D": "Veins"
+      },
+      "answer": "D",
+      "explanation": "Blood pressure in veins is low.",
+      "id": "biology-circulatory-system-q2"
+    },
+    {
+      "text": "Oxygen is carried in red blood cells by:",
+      "options": {
+        "A": "plasma",
+        "B": "platelets",
+        "C": "haemoglobin",
+        "D": "antibodies"
+      },
+      "answer": "C",
+      "explanation": "Haemoglobin forms oxyhaemoglobin.",
+      "id": "biology-circulatory-system-q3"
+    },
+    {
+      "text": "Blood leaves the left ventricle through the:",
+      "options": {
+        "A": "aorta",
+        "B": "pulmonary artery",
+        "C": "vena cava",
+        "D": "pulmonary vein"
+      },
+      "answer": "A",
+      "explanation": "The aorta supplies the body.",
+      "id": "biology-circulatory-system-q4"
+    },
+    {
+      "text": "Exchange of materials between blood and tissues happens in:",
+      "options": {
+        "A": "arteries",
+        "B": "capillaries",
+        "C": "veins",
+        "D": "the heart"
+      },
+      "answer": "B",
+      "explanation": "Their walls are one cell thick.",
+      "id": "biology-circulatory-system-q5"
+    },
+    {
+      "text": "Fatty deposits narrowing the arteries is called:",
+      "options": {
+        "A": "anaemia",
+        "B": "leukaemia",
+        "C": "haemophilia",
+        "D": "atherosclerosis"
+      },
+      "answer": "D",
+      "explanation": "It can lead to heart attacks and strokes.",
+      "id": "biology-circulatory-system-q6"
+    },
+    {
+      "text": "Which blood vessel carries oxygenated blood to the heart?",
+      "options": {
+        "A": "Pulmonary artery",
+        "B": "Vena cava",
+        "C": "Pulmonary vein",
+        "D": "Aorta"
+      },
+      "answer": "C",
+      "explanation": "From lungs.",
+      "id": "biology-circulatory-system-q7"
+    },
+    {
+      "text": "The largest artery in the body is the:",
+      "options": {
+        "A": "vena cava",
+        "B": "aorta",
+        "C": "pulmonary vein",
+        "D": "carotid"
+      },
+      "answer": "B",
+      "explanation": "Aorta.",
+      "id": "biology-circulatory-system-q8"
+    },
+    {
+      "text": "Which cells produce antibodies?",
+      "options": {
+        "A": "Lymphocytes",
+        "B": "Red blood cells",
+        "C": "Platelets",
+        "D": "Phagocytes"
+      },
+      "answer": "A",
+      "explanation": "Lymphocytes.",
+      "id": "biology-circulatory-system-q9"
+    },
+    {
+      "text": "The left ventricle has the thickest wall because it:",
+      "options": {
+        "A": "receives blood from lungs",
+        "B": "stores blood",
+        "C": "has valves",
+        "D": "pumps blood around the whole body"
+      },
+      "answer": "D",
+      "explanation": "Systemic circuit.",
+      "id": "biology-circulatory-system-q10"
+    },
+    {
+      "text": "Exchange of materials with tissues occurs through:",
+      "options": {
+        "A": "capillaries",
+        "B": "arteries",
+        "C": "veins",
+        "D": "the aorta"
+      },
+      "answer": "A",
+      "explanation": "Thin walls.",
+      "id": "biology-circulatory-system-q11"
+    },
+    {
+      "text": "Valves in veins:",
+      "options": {
+        "A": "speed up blood",
+        "B": "make blood cells",
+        "C": "prevent backflow",
+        "D": "add oxygen"
+      },
+      "answer": "C",
+      "explanation": "Backflow.",
+      "id": "biology-circulatory-system-q12"
+    },
+    {
+      "id": "biology-circulatory-system-q13",
+      "text": "What structural feature distinguishes veins from arteries?",
+      "options": {
+        "A": "Presence of valves",
+        "B": "Thicker muscular walls",
+        "C": "Narrower lumen",
+        "D": "Walls a single cell thick"
+      },
+      "answer": "A",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-circulatory-system-q14",
+      "text": "The muscle walls of the left- hand side of the heart are thicker than one in the right hand side. To which of the following activities of the heart the above structural adaptation most likely contributes?",
+      "options": {
+        "A": "contains a lot of blood",
+        "B": "to pump blood around the whole body",
+        "C": "to pump the blood from auricle to ventricle",
+        "D": "to receive more deoxygenated blood from the lungs"
+      },
+      "answer": "B",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

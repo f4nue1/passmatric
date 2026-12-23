@@ -1,0 +1,483 @@
+{
+  "id": "physics-sound",
+  "summary": "How sound is produced and travels, its speed, pitch, loudness and quality, echoes, ultrasound and the Doppler effect.",
+  "keyPoints": [
+    "Sound is a longitudinal mechanical wave produced by vibrating objects; it cannot travel through a vacuum.",
+    "Sound travels fastest in solids, slower in liquids, slowest in gases; in air about 340 m/s.",
+    "Pitch depends on frequency; loudness on amplitude; quality (timbre) on the waveform.",
+    "Humans hear about 20 Hz to 20 000 Hz; ultrasound is above 20 kHz, infrasound below 20 Hz.",
+    "An echo is reflected sound: distance = speed × time ÷ 2."
+  ],
+  "notes": [
+    {
+      "heading": "Production and travel",
+      "body": "Sound comes from vibrations: vocal cords, guitar strings, drum skins. It travels as compressions and rarefactions. A bell in a jar fades as the air is pumped out, showing that sound needs a medium.\n\nSpeed: air ≈ 340 m/s, water ≈ 1500 m/s, steel ≈ 5000 m/s. Sound is faster in warm air."
+    },
+    {
+      "heading": "Characteristics",
+      "body": "• Pitch: high frequency = high pitch. A shorter, tighter or thinner string gives a higher pitch.\n• Loudness: larger amplitude = louder; measured in decibels (dB). Above about 85 dB for long periods damages hearing.\n• Quality (timbre): different instruments playing the same note sound different because of their overtones."
+    },
+    {
+      "heading": "Echoes and ultrasound",
+      "body": "If you clap 170 m from a cliff, the echo returns after 2 × 170 ÷ 340 = 1 s.\nUltrasound uses: scanning babies in the womb, sonar to find the depth of the sea or shoals of fish, cleaning delicate objects, detecting cracks in metal. Bats and dolphins use echolocation."
+    },
+    {
+      "heading": "Doppler effect",
+      "body": "When a source moves towards you the pitch you hear rises; when it moves away the pitch falls (an ambulance siren). Used in police speed radar and medical blood-flow scans."
+    },
+    {
+      "heading": "Speed of sound and echo calculations",
+      "body": "**Speed of sound**: ~**340 m/s** in air at 20°C (331 m/s at 0°C; rises ~0.6 m/s per °C); ~1 500 m/s in water; ~5 000 m/s in steel. Faster in solids than liquids than gases. Sound **cannot travel through a vacuum**.\n- It depends on temperature (and humidity) but **not on pressure** for air at constant temperature.\n\n**Echo**: reflected sound. **Distance = (speed × time)/2** (sound travels there and back).\n- For a distinct echo, the reflector must be at least ~**17 m** away (the ear separates sounds 0.1 s apart: 340 × 0.1/2).\n\n**Measuring the speed of sound**: clap and time echoes from a wall; or two observers far apart time the delay between seeing a flash and hearing the bang.\n\n**Thunder and lightning**: light arrives almost instantly; count seconds until thunder: distance ≈ 340 × t (≈ 1 km per 3 s).\n\n**Ultrasound (> 20 kHz)**: sonar (depth of lakes and seas), medical scans, cleaning delicate objects, bats' echolocation.\n**Infrasound (< 20 Hz)**: elephants, earthquakes.\n\n**Human hearing range**: **20 Hz–20 kHz** (narrows with age)."
+    },
+    {
+      "heading": "Pitch, loudness, quality and resonance",
+      "body": "- **Pitch** ↔ **frequency**: higher frequency → higher pitch (whistle vs drum).\n- **Loudness** ↔ **amplitude** (and intensity): measured in **decibels (dB)**. Whisper ~30 dB, conversation ~60 dB, busy traffic ~80 dB, rock concert ~110 dB, pain threshold ~130 dB. Prolonged exposure above ~85 dB damages hearing. +10 dB = 10× intensity.\n- **Quality (timbre)** ↔ **waveform** (harmonics/overtones): why a *krar*, *masenqo*, *washint* and *kebero* sound different even playing the same note.\n\n**Strings**: fundamental frequency f = (1/2L)√(T/μ) — shorter, tighter, thinner strings give higher pitch (tuning a *krar* by tightening pegs).\n**Pipes**: open pipe f = v/2L; closed pipe f = v/4L (and only odd harmonics).\n\n**Resonance**: when an object is driven at its **natural frequency**, it vibrates with large amplitude (wine glass shattering, tuning a radio, resonance tube experiments).\n\n**Doppler effect**: an approaching source sounds **higher** in pitch; a receding source sounds **lower** (ambulance sirens, radar speed guns, red shift of galaxies)."
+    },
+    {
+      "heading": "Sound in instruments, medicine and hearing",
+      "body": "**Vibrating strings** (guitar, *krar*, *masenqo*, *begena*): the fundamental frequency **f = (1/2L)√(T/μ)**.\n- Shorter string (pressing on a fret) → higher pitch.\n- Tighter string (higher tension, tuning pegs) → higher pitch.\n- Thicker, heavier string (larger mass per unit length μ) → lower pitch — why the *begena*'s thick strings give its deep, buzzing sound.\n\n**Air columns** (flutes like the *washint*, trumpets, bottles):\n- **Closed pipe** (one end closed): fundamental λ = 4L → f = v/4L; only odd harmonics.\n- **Open pipe** (both ends open): λ = 2L → f = v/2L; all harmonics.\n- Example: an open pipe 0.5 m long with v = 340 m/s has f = 340/1 = **340 Hz**.\n- **Resonance tube experiment**: a tuning fork held over a tube in water; the first loud resonance at length L₁ ≈ λ/4 (plus end correction) lets you find the speed of sound.\n\n**Ultrasound** (above 20 000 Hz):\n- **Medical scans**: pulses reflect from boundaries between tissues; the echo times build an image — safe for checking a fetus in pregnancy, unlike X-rays.\n- **Sonar** and echo sounding to measure sea depth and find fish shoals.\n- **Cleaning** delicate objects and jewellery; detecting cracks in metal (non-destructive testing); breaking kidney stones.\n- Bats and dolphins use **echolocation**.\n\n**Infrasound** (below 20 Hz): produced by earthquakes, volcanoes and elephants; used to monitor volcanic activity and nuclear tests.\n\n**Hearing and noise**:\n- Human hearing range: about **20 Hz – 20 kHz**, shrinking with age (especially at high frequencies).\n- Loudness is measured in **decibels (dB)**: whisper ≈ 30 dB, conversation ≈ 60 dB, heavy traffic ≈ 85 dB, loud music or concerts ≈ 110 dB, pain threshold ≈ 130 dB. Long exposure above about **85 dB** damages hearing — use ear protection near loud machines and loudspeakers.\n- Each increase of 10 dB means 10 times more intensity.\n\n**Sound needs a medium**: it cannot travel through a vacuum (bell-jar experiment); it travels fastest in solids (steel ≈ 5 000 m/s), then liquids (water ≈ 1 500 m/s), then gases (air ≈ 340 m/s, faster in warm air)."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Echo",
+      "formula": "d = v t ÷ 2",
+      "where": "t = time for there and back"
+    },
+    {
+      "name": "Wave speed",
+      "formula": "v = fλ",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "A student standing 85 m from a cliff claps and hears the echo 0.5 s later. Find the speed of sound.",
+      "solution": "v = 2d/t = 2 × 85/0.5 = 340 m/s."
+    },
+    {
+      "question": "A ship's sonar pulse returns from the seabed after 2.0 s. If sound travels at 1 500 m/s in water, how deep is the sea?",
+      "solution": "Depth = 1 500 × 2.0/2 = 1 500 m."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-sound-fc1",
+      "front": "Can sound travel through a vacuum?",
+      "back": "No, it needs a medium."
+    },
+    {
+      "id": "physics-sound-fc2",
+      "front": "Speed of sound in air",
+      "back": "About 340 m/s."
+    },
+    {
+      "id": "physics-sound-fc3",
+      "front": "Pitch depends on",
+      "back": "Frequency."
+    },
+    {
+      "id": "physics-sound-fc4",
+      "front": "Loudness depends on",
+      "back": "Amplitude."
+    },
+    {
+      "id": "physics-sound-fc5",
+      "front": "Range of human hearing",
+      "back": "About 20 Hz to 20 000 Hz."
+    },
+    {
+      "id": "physics-sound-fc6",
+      "front": "Ultrasound",
+      "back": "Sound with frequency above 20 000 Hz."
+    },
+    {
+      "id": "physics-sound-fc7",
+      "front": "Echo distance formula",
+      "back": "d = vt ÷ 2."
+    },
+    {
+      "id": "physics-sound-fc8",
+      "front": "Doppler effect",
+      "back": "Change in observed frequency when the source and listener move relative to each other."
+    },
+    {
+      "id": "physics-sound-fc9",
+      "front": "Speed of sound in air (20°C)",
+      "back": "About 340 m/s."
+    },
+    {
+      "id": "physics-sound-fc10",
+      "front": "Human hearing range",
+      "back": "20 Hz to 20 kHz."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A ship sends an ultrasound pulse and receives the echo from the sea bed 2 s later. Sound in water travels at 1500 m/s. Depth?",
+      "options": {
+        "A": "750 m",
+        "B": "1500 m",
+        "C": "3000 m",
+        "D": "6000 m"
+      },
+      "answer": "B",
+      "explanation": "d = vt ÷ 2 = 1500 × 2 ÷ 2 = 1500 m.",
+      "id": "physics-sound-q1"
+    },
+    {
+      "text": "Sound travels fastest in:",
+      "options": {
+        "A": "steel",
+        "B": "air",
+        "C": "water",
+        "D": "a vacuum"
+      },
+      "answer": "A",
+      "explanation": "Particles in solids are closely packed, so vibrations pass quickly.",
+      "id": "physics-sound-q2"
+    },
+    {
+      "text": "Two notes have the same loudness but different pitch. They differ in:",
+      "options": {
+        "A": "amplitude",
+        "B": "speed",
+        "C": "frequency",
+        "D": "quality only"
+      },
+      "answer": "C",
+      "explanation": "Pitch depends on frequency.",
+      "id": "physics-sound-q3"
+    },
+    {
+      "text": "A sound of 30 000 Hz is called:",
+      "options": {
+        "A": "ultrasound",
+        "B": "infrasound",
+        "C": "audible sound",
+        "D": "noise"
+      },
+      "answer": "A",
+      "explanation": "Above 20 000 Hz is ultrasound.",
+      "id": "physics-sound-q4"
+    },
+    {
+      "text": "As an ambulance drives away from you, its siren sounds:",
+      "options": {
+        "A": "higher pitched",
+        "B": "the same",
+        "C": "louder",
+        "D": "lower pitched"
+      },
+      "answer": "D",
+      "explanation": "Doppler effect: a receding source has a lower observed frequency.",
+      "id": "physics-sound-q5"
+    },
+    {
+      "text": "Lightning is seen and thunder heard 3 s later. How far away is the storm? (v = 340 m/s)",
+      "options": {
+        "A": "113 m",
+        "B": "1020 m",
+        "C": "340 m",
+        "D": "2040 m"
+      },
+      "answer": "B",
+      "explanation": "Light arrives almost instantly; d = 340 × 3 = 1020 m.",
+      "id": "physics-sound-q6"
+    },
+    {
+      "text": "Thunder is heard 6 s after lightning. Distance to the storm:",
+      "options": {
+        "A": "2 040 m",
+        "B": "340 m",
+        "C": "56 m",
+        "D": "1 020 m"
+      },
+      "answer": "A",
+      "explanation": "340 × 6.",
+      "id": "physics-sound-q7"
+    },
+    {
+      "text": "An echo returns after 2 s; sound speed 340 m/s. Distance to the wall:",
+      "options": {
+        "A": "680 m",
+        "B": "170 m",
+        "C": "340 m",
+        "D": "1 360 m"
+      },
+      "answer": "C",
+      "explanation": "340 × 2/2.",
+      "id": "physics-sound-q8"
+    },
+    {
+      "text": "A higher pitched sound has a higher:",
+      "options": {
+        "A": "amplitude",
+        "B": "wavelength",
+        "C": "speed",
+        "D": "frequency"
+      },
+      "answer": "D",
+      "explanation": "Pitch.",
+      "id": "physics-sound-q9"
+    },
+    {
+      "text": "Sound cannot travel through:",
+      "options": {
+        "A": "water",
+        "B": "a vacuum",
+        "C": "steel",
+        "D": "air"
+      },
+      "answer": "B",
+      "explanation": "Needs a medium.",
+      "id": "physics-sound-q10"
+    },
+    {
+      "text": "An ambulance siren sounds higher as it approaches because of:",
+      "options": {
+        "A": "the Doppler effect",
+        "B": "resonance",
+        "C": "refraction",
+        "D": "diffraction"
+      },
+      "answer": "A",
+      "explanation": "Doppler.",
+      "id": "physics-sound-q11"
+    },
+    {
+      "id": "physics-sound-q12",
+      "text": "A string 0.5 m long, fixed at both ends, has a mass per unit length of 2 g/m and a tension of 80 N. What is its second-harmonic frequency?",
+      "options": {
+        "A": "100√2 Hz",
+        "B": "200 Hz",
+        "C": "600 Hz",
+        "D": "400 Hz"
+      },
+      "answer": "D",
+      "explanation": "v = √(80/0.002) = 200 m/s. The second harmonic has λ = L = 0.5 m, so f = 400 Hz.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-sound-q13",
+      "text": "Which is NOT a use of the Doppler effect?",
+      "options": {
+        "A": "Energy transmission",
+        "B": "Blood-flow measurement",
+        "C": "Radar",
+        "D": "Astronomy"
+      },
+      "answer": "A",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-sound-q14",
+      "text": "A sound level rises from 30 dB to 60 dB. What is the intensity ratio I₂/I₁?",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "600",
+        "D": "1000"
+      },
+      "answer": "D",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-sound-q15",
+      "text": "A point source sends sound into a uniform medium. If the distance is tripled, the intensity:",
+      "options": {
+        "A": "Stays the same",
+        "B": "Becomes three times larger",
+        "C": "Becomes one-third as large",
+        "D": "Becomes one-ninth as large"
+      },
+      "answer": "D",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-sound-q16",
+      "text": "The sound level 4.00 m from a source is 120 dB. At what distance is it 100 dB?",
+      "options": {
+        "A": "0.40 m",
+        "B": "4.80 m",
+        "C": "40 m",
+        "D": "48 m"
+      },
+      "answer": "C",
+      "explanation": "20 dB less means 1/100 of the intensity, so 10 times the distance.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-sound-q17",
+      "text": "A pipe 68 cm long is closed at one end. Blowing across the open end gives its fundamental at 110 Hz. What is the speed of sound in the pipe?",
+      "options": {
+        "A": "598.4 m/s",
+        "B": "334.6 m/s",
+        "C": "299.2 m/s",
+        "D": "149.6 m/s"
+      },
+      "answer": "C",
+      "explanation": "λ = 4L = 2.72 m; v = 299.2 m/s.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-sound-q18",
+      "text": "A 50 cm pipe is closed at one end. Its fundamental is 150 Hz. What is the speed of sound?",
+      "options": {
+        "A": "300 m/s",
+        "B": "100 m/s",
+        "C": "330 m/s",
+        "D": "150 m/s"
+      },
+      "answer": "A",
+      "explanation": "λ = 4 × 0.5 = 2 m; v = 300 m/s.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-sound-q19",
+      "text": "An observer moves at 40 m/s towards a stationary 250 Hz source. The speed of sound is 330 m/s. What frequency does the observer hear?",
+      "options": {
+        "A": "320 Hz",
+        "B": "300 Hz",
+        "C": "280 Hz",
+        "D": "260 Hz"
+      },
+      "answer": "C",
+      "explanation": "f′ = 250 × 370/330 ≈ 280 Hz.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-sound-q20",
+      "text": "Which is an application of the Doppler effect?",
+      "options": {
+        "A": "Radar",
+        "B": "Medical imaging",
+        "C": "Astronomy",
+        "D": "All of these"
+      },
+      "answer": "D",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-sound-q21",
+      "text": "When sound travels through air, the air particles:",
+      "options": {
+        "A": "Vibrate along the direction of travel",
+        "B": "Vibrate in no fixed direction",
+        "C": "Vibrate at right angles to the direction of travel",
+        "D": "Do not vibrate"
+      },
+      "answer": "A",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-sound-q22",
+      "text": "A train whistle has an acoustic power of 100 W spreading out spherically. What is the sound level 100 m away? (I₀ = 10⁻¹² W/m²)",
+      "options": {
+        "A": "55 dB",
+        "B": "89 dB",
+        "C": "95 dB",
+        "D": "120 dB"
+      },
+      "answer": "B",
+      "explanation": "I = 100/(4π × 10⁴) ≈ 8 × 10⁻⁴ W/m², β = 10 log(8 × 10⁸) ≈ 89 dB.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-sound-q23",
+      "text": "A string vibrates with speed of 110 m/s in its fourth harmonic has a frequency of 880 Hz. What is the length of the string?",
+      "options": {
+        "A": "25.0 cm",
+        "B": "12.5 cm",
+        "C": "50.0 cm",
+        "D": "31.3 cm"
+      },
+      "answer": "A",
+      "explanation": "f₄ = 4v/2L → L = 4 × 110/(2 × 880) = 0.25 m = 25.0 cm.",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-sound-q24",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q11.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "A pipe closed at one end: L = λ/4, so λ = 2 m and v = fλ = 200 × 2 = 400 m/s.",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-sound-q25",
+      "text": "A string 30 cm long vibrates in its fundamental mode at 256 Hz. 80 cm of the string has a mass of 0.75 g. What is the tension?",
+      "options": {
+        "A": "12.3 N",
+        "B": "22.3 N",
+        "C": "30 N",
+        "D": "154 N"
+      },
+      "answer": "B",
+      "explanation": "μ = 0.75 × 10⁻³/0.8 kg/m; λ = 0.6 m, v = 153.6 m/s; T = μv² ≈ 22 N.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-sound-q26",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q38.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "f₁ = v/2L = 120/0.6 = 200 Hz.",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-sound-q27",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q40.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-sound-q28",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q9.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

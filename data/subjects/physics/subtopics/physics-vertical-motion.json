@@ -1,0 +1,443 @@
+{
+  "id": "physics-vertical-motion",
+  "summary": "Free fall and objects thrown up or down: motion under gravity alone, with g ≈ 9.8 m/s².",
+  "keyPoints": [
+    "In free fall the only force is gravity; air resistance is ignored.",
+    "All bodies in free fall have the same acceleration g ≈ 9.8 m/s² (often 10 m/s²) downwards, whatever their mass.",
+    "Use the equations of motion with a = −g (taking up as positive).",
+    "At the highest point of an upward throw, the velocity is zero but the acceleration is still g downwards.",
+    "Time up equals time down when the object lands at the launch height."
+  ],
+  "notes": [
+    {
+      "heading": "Free fall",
+      "body": "An object falls freely when gravity is the only force acting on it. Near the Earth's surface it then accelerates downwards at g ≈ 9.8 m/s².\n\nGalileo argued that heavy and light objects fall together; in a vacuum a feather and a hammer land at the same time. In air, the feather falls slower because air resistance is large compared with its weight."
+    },
+    {
+      "heading": "Throwing upwards",
+      "body": "Take upwards as positive, so a = −g.\n• Time to reach the top: t = u ÷ g.\n• Maximum height: h = u² ÷ (2g).\n• Total time in the air (back to the same level): 2u ÷ g.\n• It returns to the hand with the same speed it was thrown with."
+    },
+    {
+      "heading": "Dropping an object",
+      "body": "Dropped means u = 0. After time t: v = gt and the distance fallen is h = ½gt². Using g = 10 m/s², a stone dropped for 2 s is moving at 20 m/s and has fallen 20 m."
+    },
+    {
+      "heading": "Solving vertical motion problems",
+      "body": "Vertical motion is uniformly accelerated motion with **a = −g** (taking **up as positive**); g ≈ 9.8 m/s² (often 10 m/s² in exams). Air resistance is ignored.\n\n**Key results for a ball thrown up with speed u**:\n- At the top, **v = 0** (but a = −g still).\n- Time to the top: **t = u/g**.\n- Maximum height: **H = u²/2g**.\n- Total time of flight (back to launch level): **T = 2u/g**.\n- It returns with the **same speed** u (downwards); the motion is symmetric.\n\nExample: u = 20 m/s (g = 10) → t_up = 2 s, H = 400/20 = **20 m**, T = 4 s.\n\n**Thrown from a height**: a stone thrown up at 10 m/s from a 15 m cliff. Time to hit the ground below (s = −15 m):\n−15 = 10t − 5t² → 5t² − 10t − 15 = 0 → t² − 2t − 3 = 0 → (t − 3)(t + 1) = 0 → **t = 3 s**.\n\n**Air resistance and terminal velocity**: in reality drag increases with speed until it equals weight; then acceleration is zero and the object falls at **terminal velocity** (skydivers ~55 m/s; parachutes reduce it to ~5 m/s)."
+    },
+    {
+      "heading": "Up-and-down problems with full solutions",
+      "body": "Take **upwards as positive**, so a = −g = **−10 m/s²** (unless told otherwise; ignore air resistance).\n\n**Example 1**: a ball is thrown straight up at 20 m/s.\n- Time to the top (v = 0): 0 = 20 − 10t → **t = 2 s**.\n- Maximum height: v² = u² + 2as → 0 = 400 − 20s → **s = 20 m**. (Formula: H = u²/2g.)\n- Total time in the air (back to the hand, s = 0): 0 = 20t − 5t² → **t = 4 s** (time up = time down).\n- Speed on returning to the hand: **20 m/s downwards** (same speed, opposite direction).\n- Velocity at t = 3 s: v = 20 − 30 = **−10 m/s** (10 m/s downwards); height at t = 3 s: s = 60 − 45 = **15 m**.\n\n**Example 2 — thrown up from a cliff**: a stone is thrown up at 10 m/s from the top of a 15 m high building. When does it hit the ground (s = −15 m)?\n−15 = 10t − 5t² → 5t² − 10t − 15 = 0 → t² − 2t − 3 = 0 → (t − 3)(t + 1) = 0 → **t = 3 s**. Speed on impact: v = 10 − 30 = −20 m/s → **20 m/s downwards**.\n\n**Example 3 — dropped object**: a stone dropped down a well hits the water after 2.5 s. Depth = ½ × 10 × 6.25 ≈ **31 m** (slightly less in reality because sound takes time to travel back up).\n\n**Example 4 — from height**: an object falls from 45 m: t = √(2h/g) = √9 = **3 s**; impact speed v = √(2gh) = √900 = **30 m/s**.\n\n**Air resistance**: real falling objects reach a **terminal velocity** when air resistance equals weight (a skydiver about 55 m/s; with a parachute about 5 m/s). In a vacuum a feather and a hammer fall together (shown on the Moon by Apollo 15 astronauts in 1971)."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Velocity in free fall",
+      "formula": "v = u − gt",
+      "where": "up is positive; g ≈ 9.8 m/s²"
+    },
+    {
+      "name": "Maximum height",
+      "formula": "h = u² ÷ 2g",
+      "where": "u = launch speed"
+    },
+    {
+      "name": "Dropped from rest",
+      "formula": "h = ½gt²",
+      "where": "h = distance fallen in time t"
+    }
+  ],
+  "examples": [
+    {
+      "question": "A stone is dropped from a bridge and hits the water 3 s later. Find the height of the bridge and the impact speed (g = 10 m/s²).",
+      "solution": "h = ½gt² = ½ × 10 × 9 = 45 m. v = gt = 30 m/s."
+    },
+    {
+      "question": "A ball is thrown vertically upward and returns to the thrower's hand after 6 s. Find its initial speed and maximum height (g = 10).",
+      "solution": "Time up = 3 s → u = gt = 30 m/s. H = u²/2g = 900/20 = 45 m."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-vertical-motion-fc1",
+      "front": "Free fall",
+      "back": "Motion under gravity alone, ignoring air resistance."
+    },
+    {
+      "id": "physics-vertical-motion-fc2",
+      "front": "Value of g near Earth's surface",
+      "back": "About 9.8 m/s² (often rounded to 10 m/s²), directed downwards."
+    },
+    {
+      "id": "physics-vertical-motion-fc3",
+      "front": "Velocity at the top of an upward throw",
+      "back": "Zero."
+    },
+    {
+      "id": "physics-vertical-motion-fc4",
+      "front": "Acceleration at the top of an upward throw",
+      "back": "Still g, downwards."
+    },
+    {
+      "id": "physics-vertical-motion-fc5",
+      "front": "Maximum height of a ball thrown up at speed u",
+      "back": "h = u² ÷ 2g."
+    },
+    {
+      "id": "physics-vertical-motion-fc6",
+      "front": "Time to reach maximum height",
+      "back": "t = u ÷ g."
+    },
+    {
+      "id": "physics-vertical-motion-fc7",
+      "front": "Do heavy objects fall faster in a vacuum?",
+      "back": "No. All objects fall with the same acceleration g."
+    },
+    {
+      "id": "physics-vertical-motion-fc8",
+      "front": "Velocity at maximum height",
+      "back": "Zero."
+    },
+    {
+      "id": "physics-vertical-motion-fc9",
+      "front": "Maximum height formula",
+      "back": "H = u²/2g."
+    },
+    {
+      "id": "physics-vertical-motion-fc10",
+      "front": "Total time of flight (same level)",
+      "back": "T = 2u/g."
+    },
+    {
+      "id": "physics-vertical-motion-fc11",
+      "front": "Terminal velocity",
+      "back": "Constant speed reached when drag equals weight."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A stone is dropped from a cliff. Taking g = 10 m/s², what is its speed after 3 s?",
+      "options": {
+        "A": "3 m/s",
+        "B": "10 m/s",
+        "C": "45 m/s",
+        "D": "30 m/s"
+      },
+      "answer": "D",
+      "explanation": "v = u + gt = 0 + 10 × 3 = 30 m/s.",
+      "id": "physics-vertical-motion-q1"
+    },
+    {
+      "text": "How far does the stone fall in those 3 s?",
+      "options": {
+        "A": "30 m",
+        "B": "90 m",
+        "C": "45 m",
+        "D": "15 m"
+      },
+      "answer": "C",
+      "explanation": "h = ½gt² = ½ × 10 × 9 = 45 m.",
+      "id": "physics-vertical-motion-q2"
+    },
+    {
+      "text": "A ball is thrown straight up at 20 m/s (g = 10 m/s²). What maximum height does it reach?",
+      "options": {
+        "A": "10 m",
+        "B": "40 m",
+        "C": "20 m",
+        "D": "200 m"
+      },
+      "answer": "C",
+      "explanation": "h = u² ÷ 2g = 400 ÷ 20 = 20 m.",
+      "id": "physics-vertical-motion-q3"
+    },
+    {
+      "text": "At the highest point of its flight, a ball thrown straight up has:",
+      "options": {
+        "A": "zero velocity and zero acceleration",
+        "B": "zero velocity and acceleration g downwards",
+        "C": "maximum velocity",
+        "D": "acceleration g upwards"
+      },
+      "answer": "B",
+      "explanation": "The ball stops for an instant, but gravity still acts, so the acceleration is g downwards.",
+      "id": "physics-vertical-motion-q4"
+    },
+    {
+      "text": "In a vacuum, a feather and a hammer are dropped together. Which lands first?",
+      "options": {
+        "A": "They land together",
+        "B": "The hammer",
+        "C": "The feather",
+        "D": "It depends on their shape"
+      },
+      "answer": "A",
+      "explanation": "With no air resistance, both fall with the same acceleration g.",
+      "id": "physics-vertical-motion-q5"
+    },
+    {
+      "text": "A ball thrown up at 15 m/s returns to the thrower's hand. Total time in the air (g = 10 m/s²)?",
+      "options": {
+        "A": "1.5 s",
+        "B": "15 s",
+        "C": "0.75 s",
+        "D": "3 s"
+      },
+      "answer": "D",
+      "explanation": "Total time = 2u ÷ g = 30 ÷ 10 = 3 s.",
+      "id": "physics-vertical-motion-q6"
+    },
+    {
+      "text": "A ball is thrown up at 15 m/s (g = 10). Time to reach the top:",
+      "options": {
+        "A": "3 s",
+        "B": "15 s",
+        "C": "0.67 s",
+        "D": "1.5 s"
+      },
+      "answer": "D",
+      "explanation": "u/g.",
+      "id": "physics-vertical-motion-q7"
+    },
+    {
+      "text": "Maximum height for u = 10 m/s (g = 10):",
+      "options": {
+        "A": "5 m",
+        "B": "10 m",
+        "C": "20 m",
+        "D": "1 m"
+      },
+      "answer": "A",
+      "explanation": "100/20.",
+      "id": "physics-vertical-motion-q8"
+    },
+    {
+      "text": "At the highest point of its flight, a ball's acceleration is:",
+      "options": {
+        "A": "zero",
+        "B": "g upward",
+        "C": "maximum upward",
+        "D": "g downward"
+      },
+      "answer": "D",
+      "explanation": "Gravity acts.",
+      "id": "physics-vertical-motion-q9"
+    },
+    {
+      "text": "An object dropped from rest falls for 2 s (g = 10). Distance fallen:",
+      "options": {
+        "A": "10 m",
+        "B": "40 m",
+        "C": "20 m",
+        "D": "5 m"
+      },
+      "answer": "C",
+      "explanation": "½ × 10 × 4.",
+      "id": "physics-vertical-motion-q10"
+    },
+    {
+      "text": "Ignoring air resistance, a heavy and a light ball dropped together:",
+      "options": {
+        "A": "land together",
+        "B": "heavy lands first",
+        "C": "light lands first",
+        "D": "depends on colour"
+      },
+      "answer": "A",
+      "explanation": "Same g.",
+      "id": "physics-vertical-motion-q11"
+    },
+    {
+      "text": "A skydiver reaches terminal velocity when:",
+      "options": {
+        "A": "weight is zero",
+        "B": "drag equals weight",
+        "C": "drag is zero",
+        "D": "she opens the parachute only"
+      },
+      "answer": "B",
+      "explanation": "Net force zero.",
+      "id": "physics-vertical-motion-q12"
+    },
+    {
+      "id": "physics-vertical-motion-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q21.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "Taking up as positive: −h = 20 × 8 − ½ × 10 × 64 = −160, so h = 160 m.",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-vertical-motion-q14",
+      "text": "A ball is thrown vertically upward. It has a speed of 10 m/s when it has reached half of its maximum height. How high does the ball rise? (g = 10 m/s²)",
+      "options": {
+        "A": "10 m",
+        "B": "5 m",
+        "C": "15 m",
+        "D": "20 m"
+      },
+      "answer": "A",
+      "explanation": "From half height to the top: 0 = 10² − 2g(h/2), so gh = 100 and h = 10 m.",
+      "source": "Physics Grade 11 Unit 3 Worksheet: Motion (Kush Academy)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-vertical-motion-q15",
+      "text": "A man throws balls vertically upward with the same speed, one every 2 seconds. What must the speed be so that more than two balls are in the air at any time? (g = 9.8 m/s²)",
+      "options": {
+        "A": "At least 0.8 m/s",
+        "B": "Any speed less than 19.6 m/s",
+        "C": "Only 19.6 m/s",
+        "D": "More than 19.6 m/s"
+      },
+      "answer": "D",
+      "explanation": "Each ball must stay up longer than 4 s: 2u/g > 4, so u > 19.6 m/s.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-vertical-motion-q16",
+      "text": "Two balls, A and B, are dropped from the same height at the same time and fall freely. Which statement is incorrect?",
+      "options": {
+        "A": "Both move under the influence of gravity alone.",
+        "B": "Both reach the ground at the same time.",
+        "C": "Both change their velocity at the same rate.",
+        "D": "Both are changing their acceleration at the same rate."
+      },
+      "answer": "D",
+      "explanation": "Their acceleration is constant (g); it does not change.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-vertical-motion-q17",
+      "text": "What is the ratio of the distances a freely falling body (from rest) covers in the 4th and 5th seconds?",
+      "options": {
+        "A": "4 : 5",
+        "B": "7 : 9",
+        "C": "16 : 25",
+        "D": "1 : 1"
+      },
+      "answer": "B",
+      "explanation": "Distance in the nth second ∝ (2n − 1): 7 : 9.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-vertical-motion-q18",
+      "text": "A ball is thrown vertically upward at 40 m/s from a building. What are its maximum height above the building and its velocity 5 s after the throw? (g = 10 m/s²)",
+      "options": {
+        "A": "80 m and 10 m/s downward",
+        "B": "80 m and 70 m/s upward",
+        "C": "75 m and 10 m/s downward",
+        "D": "80 m and 10 m/s upward"
+      },
+      "answer": "A",
+      "explanation": "H = 40²/20 = 80 m; v = 40 − 50 = −10 m/s, i.e. 10 m/s downward.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-vertical-motion-q19",
+      "context": "A stone is thrown vertically upward with an initial velocity of 10 m/s.",
+      "text": "What is the maximum height the stone reaches?",
+      "options": {
+        "A": "4 m",
+        "B": "5 m",
+        "C": "6 m",
+        "D": "8 m"
+      },
+      "answer": "B",
+      "explanation": "H = u²/2g = 100/20 = 5 m.",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-vertical-motion-q20",
+      "context": "A stone is thrown vertically upward with an initial velocity of 10 m/s.",
+      "text": "How long does the stone take to reach its maximum height?",
+      "options": {
+        "A": "1 s",
+        "B": "4 s",
+        "C": "2 s",
+        "D": "5 s"
+      },
+      "answer": "A",
+      "explanation": "t = u/g = 10/10 = 1 s.",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-vertical-motion-q21",
+      "text": "A stone dropped from a tall building takes 10 s to reach the ground. What is the height of the building?",
+      "options": {
+        "A": "10 m",
+        "B": "100 m",
+        "C": "500 m",
+        "D": "50 m"
+      },
+      "answer": "C",
+      "explanation": "h = ½gt² = ½ × 10 × 100 = 500 m.",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-vertical-motion-q22",
+      "text": "A cricketer throws a ball straight up at 20 m/s. How long is it in the air before it comes back to the cricketer's hand? (g = 10 m/s²)",
+      "options": {
+        "A": "2 s",
+        "B": "10 s",
+        "C": "1.5 s",
+        "D": "4 s"
+      },
+      "answer": "D",
+      "explanation": "t = 2u/g = 40/10 = 4 s.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-vertical-motion-q23",
+      "text": "The distances fallen by a body falling freely from rest in one, two and three seconds are in the ratio:",
+      "options": {
+        "A": "1 : 2 : 3",
+        "B": "1 : 3 : 5",
+        "C": "1 : 4 : 9",
+        "D": "9 : 4 : 1"
+      },
+      "answer": "C",
+      "explanation": "s = ½gt², so s ∝ t².",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-vertical-motion-q24",
+      "text": "A ball is thrown downwards (not dropped) from the top of a tower. After it is released, its acceleration:",
+      "options": {
+        "A": "Is zero, so its velocity is uniform",
+        "B": "Equals g",
+        "C": "Is greater than g",
+        "D": "Is less than g"
+      },
+      "answer": "B",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-vertical-motion-q25",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q17.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

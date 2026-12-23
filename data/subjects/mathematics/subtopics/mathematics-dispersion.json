@@ -1,0 +1,565 @@
+{
+  "id": "mathematics-dispersion",
+  "summary": "Measures of dispersion: range, quartiles and interquartile range, mean deviation, variance, standard deviation and coefficient of variation.",
+  "keyPoints": [
+    "Range = largest − smallest value.",
+    "Interquartile range IQR = Q₃ − Q₁; it ignores extreme values.",
+    "Variance σ² = Σ(x − x̄)²/n = Σx²/n − x̄²; standard deviation σ = √variance.",
+    "Adding a constant to every value does not change the standard deviation; multiplying by k multiplies σ by |k|.",
+    "Coefficient of variation CV = (σ / x̄) × 100%, used to compare variability of data sets."
+  ],
+  "notes": [
+    {
+      "heading": "Example",
+      "body": "Data 2, 4, 4, 4, 5, 5, 7, 9: mean = 5; squared deviations 9, 1, 1, 1, 0, 0, 4, 16 → sum 32; variance = 4; σ = 2."
+    },
+    {
+      "heading": "Mean deviation",
+      "body": "Mean deviation = Σ|x − x̄|/n. For 1, 3, 5: mean 3, deviations 2, 0, 2 → MD = 4/3."
+    },
+    {
+      "heading": "Measures of spread",
+      "body": "- **Range** = largest − smallest (simple, but affected by outliers).\n- **Interquartile range (IQR)** = Q₃ − Q₁ (middle 50%, not affected by outliers).\n- **Variance** σ² = Σ(x − x̄)²/n = Σx²/n − x̄².\n- **Standard deviation** σ = √variance (same units as the data).\n- **Coefficient of variation** CV = (σ/x̄) × 100% — compares spread of data sets with different means/units.\n\nA **small** standard deviation means data are close to the mean (consistent)."
+    },
+    {
+      "heading": "Worked calculation",
+      "body": "Data: 2, 4, 4, 4, 5, 5, 7, 9 (n = 8).\n- Mean = 40/8 = **5**.\n- Deviations: −3, −1, −1, −1, 0, 0, 2, 4 → squares 9, 1, 1, 1, 0, 0, 4, 16 → sum = 32.\n- Variance = 32/8 = **4**; standard deviation = **2**.\n\n**Effects of transformations**:\n- Adding a constant k to every value: mean + k, **SD unchanged**.\n- Multiplying every value by k: mean × k, SD × |k|, variance × k².\n\n**Quartiles**: Q₁ at position (n + 1)/4, Q₃ at 3(n + 1)/4 (for ordered data)."
+    },
+    {
+      "heading": "Range, quartiles and box plots",
+      "body": "**Dispersion (spread)** measures how scattered the data are. Two classes can have the same mean (60) but very different spreads — one with marks 58–62, the other 20–100.\n\n**Range** = largest − smallest. Easy, but uses only two values and is distorted by outliers.\n\n**Quartiles** divide ordered data into four equal parts:\n- Q₁ (lower quartile) — 25% of the data below it.\n- Q₂ = median.\n- Q₃ (upper quartile) — 75% below it.\n- For n values, Q₁ is at position (n + 1)/4 and Q₃ at 3(n + 1)/4.\n\n**Example**: 3, 5, 7, 8, 9, 11, 13, 15, 20 (n = 9). Median = 9 (5th); Q₁ = position 2.5 → (5 + 7)/2 = 6; Q₃ = position 7.5 → (13 + 15)/2 = 14.\n- **Interquartile range (IQR)** = Q₃ − Q₁ = **8** — the spread of the middle 50%, not affected by outliers.\n- Semi-interquartile range (quartile deviation) = IQR/2 = 4.\n\n**Outliers**: a value below Q₁ − 1.5 × IQR or above Q₃ + 1.5 × IQR. Here the limits are −6 and 26, so 20 is not an outlier.\n\n**Box-and-whisker plot**: a box from Q₁ to Q₃ with a line at the median, and whiskers to the minimum and maximum (five-number summary: 3, 6, 9, 14, 20).\n- A median nearer the left of the box with a long right whisker → **positive skew**.\n- Comparing box plots: compare the medians (typical value) and the IQRs (consistency)."
+    },
+    {
+      "heading": "Variance and standard deviation in practice",
+      "body": "**Variance** σ² = Σ(x − x̄)²/n = **Σx²/n − x̄²**. **Standard deviation** σ = √variance — the typical distance of values from the mean, in the same units as the data.\n\n**Example**: 2, 4, 4, 4, 5, 5, 7, 9 (n = 8).\n- Mean = 40/8 = 5.\n- Deviations squared: 9, 1, 1, 1, 0, 0, 4, 16 → sum = 32.\n- Variance = 32/8 = 4 → **σ = 2**.\n- Check with the shortcut: Σx² = 4 + 16 + 16 + 16 + 25 + 25 + 49 + 81 = 232 → 232/8 − 25 = 4 ✓.\n\n**Frequency table**: σ² = Σf(x − x̄)²/Σf = Σfx²/Σf − x̄². For grouped data use the class marks.\n\n**Sample standard deviation** divides by n − 1 instead of n (s² = Σ(x − x̄)²/(n − 1)); used when estimating a population from a sample.\n\n**Mean deviation** = Σ|x − x̄|/n. For the data above: (3 + 1 + 1 + 1 + 0 + 0 + 2 + 4)/8 = 1.5.\n\n**Effects of transformations**:\n- Adding k to every value: the mean increases by k; the **standard deviation and range do not change**.\n- Multiplying by k: mean × k; standard deviation × |k|; variance × k².\n- Example: σ = 3 for a set; after doubling each value and adding 5, σ = **6**.\n\n**Coefficient of variation** CV = (σ/x̄) × 100% — compares spread relative to the mean (useful for different units or very different means). Class A: mean 60, σ = 6 (CV 10%); Class B: mean 75, σ = 9 (CV 12%) → class A is relatively more consistent.\n\n**Normal distribution** (bell curve): about **68%** of values lie within 1σ of the mean, **95%** within 2σ, **99.7%** within 3σ. With mean 70 and σ = 5, about 95% of students score between 60 and 80."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Variance",
+      "formula": "σ² = Σ(x − x̄)²/n",
+      "where": ""
+    },
+    {
+      "name": "Standard deviation",
+      "formula": "σ = √(Σ(x − x̄)²/n)",
+      "where": ""
+    },
+    {
+      "name": "Coefficient of variation",
+      "formula": "CV = (σ/x̄) × 100%",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "Find the range and IQR of 3, 5, 7, 8, 10, 12, 15.",
+      "solution": "Range = 15 − 3 = 12. n = 7: Q₁ = 2nd value = 5; Q₃ = 6th value = 12. IQR = 7."
+    },
+    {
+      "question": "Two classes: A has mean 60, SD 6; B has mean 80, SD 8. Which is more consistent relative to its mean?",
+      "solution": "CV_A = 6/60 = 10%; CV_B = 8/80 = 10%. Equally consistent."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-dispersion-fc1",
+      "front": "Range",
+      "back": "Largest value − smallest value."
+    },
+    {
+      "id": "mathematics-dispersion-fc2",
+      "front": "Interquartile range",
+      "back": "Q₃ − Q₁."
+    },
+    {
+      "id": "mathematics-dispersion-fc3",
+      "front": "Variance",
+      "back": "Mean of squared deviations from the mean."
+    },
+    {
+      "id": "mathematics-dispersion-fc4",
+      "front": "Standard deviation",
+      "back": "Square root of the variance."
+    },
+    {
+      "id": "mathematics-dispersion-fc5",
+      "front": "Effect of adding 5 to all data on σ",
+      "back": "No change."
+    },
+    {
+      "id": "mathematics-dispersion-fc6",
+      "front": "Effect of doubling all data on σ",
+      "back": "σ doubles."
+    },
+    {
+      "id": "mathematics-dispersion-fc7",
+      "front": "Coefficient of variation",
+      "back": "(σ/x̄) × 100%."
+    },
+    {
+      "id": "mathematics-dispersion-fc8",
+      "front": "Variance formula",
+      "back": "Σ(x − x̄)²/n."
+    },
+    {
+      "id": "mathematics-dispersion-fc9",
+      "front": "IQR",
+      "back": "Q₃ − Q₁."
+    },
+    {
+      "id": "mathematics-dispersion-fc10",
+      "front": "Adding k to all values: SD",
+      "back": "Unchanged."
+    }
+  ],
+  "questions": [
+    {
+      "text": "The range of 12, 7, 19, 3, 15 is:",
+      "options": {
+        "A": "12",
+        "B": "19",
+        "C": "4",
+        "D": "16"
+      },
+      "answer": "D",
+      "explanation": "19 − 3.",
+      "id": "mathematics-dispersion-q1"
+    },
+    {
+      "text": "The variance of 1, 3, 5 is:",
+      "options": {
+        "A": "4",
+        "B": "8/3",
+        "C": "2",
+        "D": "√(8/3)"
+      },
+      "answer": "B",
+      "explanation": "Deviations −2, 0, 2: (4 + 0 + 4)/3.",
+      "id": "mathematics-dispersion-q2"
+    },
+    {
+      "text": "If σ = 4, the variance is:",
+      "options": {
+        "A": "16",
+        "B": "2",
+        "C": "8",
+        "D": "4"
+      },
+      "answer": "A",
+      "explanation": "σ².",
+      "id": "mathematics-dispersion-q3"
+    },
+    {
+      "text": "Each value in a data set is increased by 10. The standard deviation:",
+      "options": {
+        "A": "increases by 10",
+        "B": "doubles",
+        "C": "is unchanged",
+        "D": "decreases"
+      },
+      "answer": "C",
+      "explanation": "Spread is unchanged.",
+      "id": "mathematics-dispersion-q4"
+    },
+    {
+      "text": "Q₁ = 15 and Q₃ = 27. The IQR is:",
+      "options": {
+        "A": "42",
+        "B": "12",
+        "C": "21",
+        "D": "6"
+      },
+      "answer": "B",
+      "explanation": "27 − 15.",
+      "id": "mathematics-dispersion-q5"
+    },
+    {
+      "text": "Set A: x̄ = 50, σ = 5. Set B: x̄ = 20, σ = 4. Which is relatively more variable?",
+      "options": {
+        "A": "B",
+        "B": "A",
+        "C": "Equal",
+        "D": "Cannot tell"
+      },
+      "answer": "A",
+      "explanation": "CV: A 10%, B 20%.",
+      "id": "mathematics-dispersion-q6"
+    },
+    {
+      "text": "The range of 12, 7, 19, 3, 10 is:",
+      "options": {
+        "A": "19",
+        "B": "9",
+        "C": "16",
+        "D": "12"
+      },
+      "answer": "C",
+      "explanation": "19 − 3.",
+      "id": "mathematics-dispersion-q7"
+    },
+    {
+      "text": "The variance of a data set is 25. The standard deviation is:",
+      "options": {
+        "A": "25",
+        "B": "5",
+        "C": "625",
+        "D": "12.5"
+      },
+      "answer": "B",
+      "explanation": "√25.",
+      "id": "mathematics-dispersion-q8"
+    },
+    {
+      "text": "If every value is multiplied by 3, the standard deviation:",
+      "options": {
+        "A": "is multiplied by 9",
+        "B": "stays the same",
+        "C": "increases by 3",
+        "D": "is multiplied by 3"
+      },
+      "answer": "D",
+      "explanation": "SD × |k|.",
+      "id": "mathematics-dispersion-q9"
+    },
+    {
+      "text": "The variance of 2, 2, 2, 2 is:",
+      "options": {
+        "A": "0",
+        "B": "2",
+        "C": "4",
+        "D": "1"
+      },
+      "answer": "A",
+      "explanation": "No spread.",
+      "id": "mathematics-dispersion-q10"
+    },
+    {
+      "text": "Which measure is NOT affected by extreme values?",
+      "options": {
+        "A": "Range",
+        "B": "Interquartile range",
+        "C": "Mean",
+        "D": "Variance"
+      },
+      "answer": "B",
+      "explanation": "Middle 50%.",
+      "id": "mathematics-dispersion-q11"
+    },
+    {
+      "text": "Mean 50, SD 5. The coefficient of variation is:",
+      "options": {
+        "A": "10%",
+        "B": "5%",
+        "C": "250%",
+        "D": "45%"
+      },
+      "answer": "A",
+      "explanation": "5/50.",
+      "id": "mathematics-dispersion-q12"
+    },
+    {
+      "id": "mathematics-dispersion-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q36.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-dispersion-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q60.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-dispersion-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q59.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-dispersion-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q48.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-dispersion-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q44.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-dispersion-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q56.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "Dividing by ½ means multiplying by 2, which doubles the standard deviation to 2σ. Adding a constant does not change σ, and multiplying by ¼ gives σ/4.",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-dispersion-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q9.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "mathematics-dispersion-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q10.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "mathematics-dispersion-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q54.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "mathematics-dispersion-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q60.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "mathematics-dispersion-q23",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q7.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "Compare coefficients of variation (SD ÷ mean): X = 11/532 ≈ 2.07%, Y = 9/831 ≈ 1.08%, Z = 10/650 ≈ 1.54%. X is the most variable.",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-dispersion-q24",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q8.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-dispersion-q25",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q11.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-dispersion-q26",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q12.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-dispersion-q27",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q23.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-dispersion-q28",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q25.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "Coefficient of range = (80 − 54)/(80 + 54) = 26/134 ≈ 0.19.",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-dispersion-q29",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q27.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "Median = 50. The absolute deviations are 30, 17, 11, 10, 0, 3, 9, 15, 19, which add to 114, and 114 ÷ 9 ≈ 12.67.",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-dispersion-q30",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q28.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-dispersion-q31",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q31.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-dispersion-q32",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q54.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-dispersion-q33",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q55.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-dispersion-q34",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q60.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

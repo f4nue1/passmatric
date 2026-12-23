@@ -1,0 +1,321 @@
+{
+  "id": "physics-relative-velocity",
+  "summary": "How fast one moving object appears to move when seen from another moving object.",
+  "keyPoints": [
+    "The velocity of A relative to B is v_AB = v_A − v_B.",
+    "Objects moving in the same direction: relative speed = difference of speeds.",
+    "Objects moving in opposite directions: relative speed = sum of speeds.",
+    "For perpendicular velocities (e.g. a boat crossing a river), add them as vectors using Pythagoras.",
+    "A boat crosses a river in the shortest time by heading straight across; the current carries it downstream."
+  ],
+  "notes": [
+    {
+      "heading": "Relative velocity in one dimension",
+      "body": "v_AB = v_A − v_B is how A's motion looks to an observer riding on B.\n\nTwo cars on the same road at 80 km/h and 60 km/h in the same direction: the faster one gains on the slower at 20 km/h.\nIf they drive towards each other: the gap closes at 140 km/h."
+    },
+    {
+      "heading": "River crossing",
+      "body": "A boat heads straight across a river at speed v_b while the current flows at v_r.\n• Resultant speed relative to the bank = √(v_b² + v_r²).\n• Time to cross = river width ÷ v_b (the current does not change this).\n• Downstream drift = v_r × time.\n\nTo land directly opposite, the boat must point partly upstream so that its upstream component cancels the current."
+    },
+    {
+      "heading": "Relative velocity in two dimensions",
+      "body": "**Velocity of A relative to B**: v_AB = v_A − v_B (vector subtraction).\n\n**One dimension**:\n- Same direction: relative speed = difference (a car at 80 km/h overtaking a bus at 60 km/h approaches it at 20 km/h).\n- Opposite directions: relative speed = sum (two trains at 60 and 40 km/h approach each other at 100 km/h).\n\n**River crossing** (boat speed v_b relative to water, current v_w):\n- **Shortest time**: point the boat **straight across**. Time t = d/v_b; the boat drifts downstream by **v_w × t**. Resultant speed = √(v_b² + v_w²).\n- **Shortest path** (straight across): point the boat **upstream** at angle θ with sin θ = v_w/v_b (needs v_b > v_w). Crossing speed = √(v_b² − v_w²).\n\n**Rain and wind**: rain falling vertically appears slanted to a moving person; to keep dry you tilt the umbrella forward by angle tan α = v_person/v_rain.\n\n**Aircraft and wind**: ground velocity = air velocity + wind velocity (vector sum). A plane flying north at 300 km/h in an east wind of 40 km/h has ground speed √(300² + 40²) ≈ **303 km/h**."
+    },
+    {
+      "heading": "Relative velocity on roads and in the air",
+      "body": "**Velocity of A relative to B**: **v_AB = v_A − v_B** (vector subtraction). It is the velocity A appears to have to an observer moving with B.\n\n**Same direction** (one dimension): a car at 25 m/s overtakes a truck at 20 m/s → relative velocity = **5 m/s**. To pass a 15 m truck, the car must gain about 15 m plus its own length (say 4 m) plus safety gaps; at 5 m/s this takes about 4–6 s, during which the car covers over 100 m — why overtaking on narrow, winding roads is dangerous.\n\n**Opposite directions**: two buses approach each other at 20 m/s and 25 m/s → relative velocity = **45 m/s**. If they are 900 m apart, they meet after 900/45 = **20 s**. Head-on collisions are so destructive because relative speeds add.\n\n**Trains**: a passenger walking at 1.5 m/s towards the front of a train moving at 20 m/s has a velocity of 21.5 m/s relative to the ground; walking towards the back, 18.5 m/s.\n\n**Rain and moving observers**: rain falling vertically at 8 m/s appears to come at an angle to a cyclist riding at 6 m/s. Relative velocity of rain = √(8² + 6²) = **10 m/s**, at tan⁻¹(6/8) ≈ **37° from the vertical**, towards the cyclist — she should tilt her umbrella forward.\n\n**Aircraft and wind**: an aircraft with airspeed 200 km/h heading north in an 50 km/h easterly wind (blowing from east to west) has ground velocity √(200² + 50²) ≈ 206 km/h at about 14° west of north. To fly due north, the pilot must head slightly east."
+    },
+    {
+      "heading": "River crossing: two cases solved",
+      "body": "A boat moves at **v_b** relative to the water; the river flows at **v_r**; the river is **d** wide.\n\n**Case 1 — heading straight across** (shortest time):\n- Time to cross = **d/v_b** (the current does not affect it).\n- Drift downstream = v_r × t.\n- Resultant speed = √(v_b² + v_r²).\n- Example: d = 120 m, v_b = 4 m/s, v_r = 3 m/s → t = **30 s**; drift = **90 m**; resultant speed **5 m/s** at tan⁻¹(3/4) ≈ 37° downstream from straight across.\n\n**Case 2 — reaching the point directly opposite** (shortest path):\n- The boat must head **upstream** at angle θ from straight across with **sin θ = v_r/v_b** (only possible if v_b > v_r).\n- Speed across = v_b cos θ = √(v_b² − v_r²).\n- Example: v_b = 5 m/s, v_r = 3 m/s → sin θ = 0.6 → θ ≈ **37°** upstream; speed across = 4 m/s; for d = 120 m, t = **30 s**.\n- If v_r ≥ v_b, the boat cannot reach the opposite point.\n\n**Swimmer example**: a swimmer at 1.5 m/s heading straight across a 60 m river flowing at 2 m/s takes 40 s and lands 80 m downstream; resultant speed 2.5 m/s.\n\n**Exam tip**: draw a vector triangle — boat velocity + river velocity = resultant (ground) velocity — and label which angle is asked for."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Relative velocity",
+      "formula": "v_AB = v_A − v_B",
+      "where": "velocity of A as seen from B"
+    },
+    {
+      "name": "Perpendicular velocities",
+      "formula": "v = √(v₁² + v₂²)",
+      "where": "e.g. boat and current"
+    }
+  ],
+  "examples": [
+    {
+      "question": "A river is 120 m wide and flows at 3 m/s. A boat moves at 4 m/s relative to the water and heads straight across. Find the crossing time, drift and resultant speed.",
+      "solution": "t = 120/4 = 30 s. Drift = 3 × 30 = 90 m. Resultant speed = √(16 + 9) = 5 m/s."
+    },
+    {
+      "question": "For the same boat, in which direction should it head to land directly opposite, and how long will it take?",
+      "solution": "sin θ = 3/4 → θ ≈ 48.6° upstream from the straight-across line. Crossing speed = √(16 − 9) = √7 ≈ 2.65 m/s → t = 120/2.65 ≈ 45 s."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-relative-velocity-fc1",
+      "front": "Velocity of A relative to B",
+      "back": "v_AB = v_A − v_B."
+    },
+    {
+      "id": "physics-relative-velocity-fc2",
+      "front": "Relative speed: same direction",
+      "back": "The difference of the two speeds."
+    },
+    {
+      "id": "physics-relative-velocity-fc3",
+      "front": "Relative speed: opposite directions",
+      "back": "The sum of the two speeds."
+    },
+    {
+      "id": "physics-relative-velocity-fc4",
+      "front": "Boat speed 4 m/s across, current 3 m/s. Resultant speed?",
+      "back": "√(16 + 9) = 5 m/s."
+    },
+    {
+      "id": "physics-relative-velocity-fc5",
+      "front": "Does the current change the time to cross if the boat heads straight across?",
+      "back": "No. Time = width ÷ boat's speed across."
+    },
+    {
+      "id": "physics-relative-velocity-fc6",
+      "front": "How must a boat head to land straight opposite?",
+      "back": "Angled upstream so its upstream component cancels the current."
+    },
+    {
+      "id": "physics-relative-velocity-fc7",
+      "front": "Relative speed of objects moving toward each other",
+      "back": "Sum of speeds."
+    },
+    {
+      "id": "physics-relative-velocity-fc8",
+      "front": "Shortest crossing time",
+      "back": "Head straight across; t = d/v_boat."
+    },
+    {
+      "id": "physics-relative-velocity-fc9",
+      "front": "Shortest path across a river",
+      "back": "Head upstream with sin θ = v_water/v_boat."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Two trains run on parallel tracks in the same direction at 70 km/h and 50 km/h. What is their relative speed?",
+      "options": {
+        "A": "20 km/h",
+        "B": "120 km/h",
+        "C": "60 km/h",
+        "D": "35 km/h"
+      },
+      "answer": "A",
+      "explanation": "Same direction: 70 − 50 = 20 km/h.",
+      "id": "physics-relative-velocity-q1"
+    },
+    {
+      "text": "Two buses approach each other at 60 km/h and 40 km/h. How fast does the gap between them close?",
+      "options": {
+        "A": "20 km/h",
+        "B": "50 km/h",
+        "C": "2400 km/h",
+        "D": "100 km/h"
+      },
+      "answer": "D",
+      "explanation": "Opposite directions: speeds add, 60 + 40 = 100 km/h.",
+      "id": "physics-relative-velocity-q2"
+    },
+    {
+      "text": "A swimmer swims at 3 m/s straight across a river flowing at 4 m/s. What is the swimmer's speed relative to the bank?",
+      "options": {
+        "A": "1 m/s",
+        "B": "7 m/s",
+        "C": "5 m/s",
+        "D": "12 m/s"
+      },
+      "answer": "C",
+      "explanation": "Perpendicular velocities: √(3² + 4²) = 5 m/s.",
+      "id": "physics-relative-velocity-q3"
+    },
+    {
+      "text": "The river in the previous question is 60 m wide. How long does the crossing take?",
+      "options": {
+        "A": "12 s",
+        "B": "20 s",
+        "C": "15 s",
+        "D": "60 s"
+      },
+      "answer": "B",
+      "explanation": "Time = width ÷ speed across = 60 ÷ 3 = 20 s.",
+      "id": "physics-relative-velocity-q4"
+    },
+    {
+      "text": "How far downstream does that swimmer land?",
+      "options": {
+        "A": "60 m",
+        "B": "80 m",
+        "C": "45 m",
+        "D": "100 m"
+      },
+      "answer": "B",
+      "explanation": "Drift = current × time = 4 × 20 = 80 m.",
+      "id": "physics-relative-velocity-q5"
+    },
+    {
+      "text": "Two cars travel in the same direction at 90 and 70 km/h. Their relative speed is:",
+      "options": {
+        "A": "160 km/h",
+        "B": "20 km/h",
+        "C": "80 km/h",
+        "D": "0"
+      },
+      "answer": "B",
+      "explanation": "Difference.",
+      "id": "physics-relative-velocity-q6"
+    },
+    {
+      "text": "Two trains approach each other at 50 and 70 km/h. Relative speed:",
+      "options": {
+        "A": "20 km/h",
+        "B": "60 km/h",
+        "C": "35 km/h",
+        "D": "120 km/h"
+      },
+      "answer": "D",
+      "explanation": "Sum.",
+      "id": "physics-relative-velocity-q7"
+    },
+    {
+      "text": "A boat at 5 m/s heads across a 100 m river. Crossing time:",
+      "options": {
+        "A": "500 s",
+        "B": "25 s",
+        "C": "10 s",
+        "D": "20 s"
+      },
+      "answer": "D",
+      "explanation": "100/5.",
+      "id": "physics-relative-velocity-q8"
+    },
+    {
+      "text": "If the current in that river is 2 m/s, the boat drifts downstream:",
+      "options": {
+        "A": "10 m",
+        "B": "20 m",
+        "C": "40 m",
+        "D": "50 m"
+      },
+      "answer": "C",
+      "explanation": "2 × 20.",
+      "id": "physics-relative-velocity-q9"
+    },
+    {
+      "text": "A boat (6 m/s) heads straight across a river flowing at 8 m/s. Resultant speed:",
+      "options": {
+        "A": "10 m/s",
+        "B": "14 m/s",
+        "C": "2 m/s",
+        "D": "48 m/s"
+      },
+      "answer": "A",
+      "explanation": "√(36 + 64).",
+      "id": "physics-relative-velocity-q10"
+    },
+    {
+      "id": "physics-relative-velocity-q11",
+      "text": "A bird flies at 10 m/s to the south relative to the Earth. A wind blows at 4 m/s to the east relative to the Earth. What is the velocity of the bird relative to the wind?",
+      "options": {
+        "A": "6m/s in the direction of North-East",
+        "B": "10.8m/s in the direction of North-West",
+        "C": "6m/s in the direction of South-East",
+        "D": "10.8m/s in the direction of South-West"
+      },
+      "answer": "D",
+      "explanation": "v(bird rel. wind) = v(bird) − v(wind) = (−4 east, −10 north): magnitude √(16 + 100) ≈ 10.8 m/s towards the south-west.",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-relative-velocity-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q18.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "v_B − v_A = (11 − 5)î + (5 − 11)ĵ = 6î − 6ĵ.",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-relative-velocity-q13",
+      "text": "A bird flies south at 10 m/s relative to the Earth. A wind blows east at 4 m/s relative to the Earth. What is the bird's velocity relative to the wind?",
+      "options": {
+        "A": "6 m/s towards the north-east",
+        "B": "10.8 m/s towards the north-west",
+        "C": "6 m/s towards the south-east",
+        "D": "10.8 m/s towards the south-west"
+      },
+      "answer": "D",
+      "explanation": "v(bird rel. wind) = (0, −10) − (4, 0) = (−4, −10): about 10.8 m/s towards the south-west.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-relative-velocity-q14",
+      "text": "Two trains 18 km apart travel towards each other at 35 m/s and 25 m/s. How long before they meet?",
+      "options": {
+        "A": "300 s",
+        "B": "3000 s",
+        "C": "1800 s",
+        "D": "0.3 s"
+      },
+      "answer": "A",
+      "explanation": "18000/(35 + 25) = 300 s.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-relative-velocity-q15",
+      "text": "The distance between two particles decreases at 6 m/s when they move towards each other, and increases at 4 m/s when they move in the same direction (with the same speeds as before). What are their speeds?",
+      "options": {
+        "A": "5 m/s and 1 m/s",
+        "B": "4 m/s and 2 m/s",
+        "C": "4 m/s and 1 m/s",
+        "D": "5 m/s and 2 m/s"
+      },
+      "answer": "A",
+      "explanation": "u + v = 6 and u − v = 4, so u = 5 m/s and v = 1 m/s.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-relative-velocity-q16",
+      "text": "Car A travels at 60 km/h along a road and car B travels in the opposite direction at 80 km/h. What is the speed of car B relative to car A?",
+      "options": {
+        "A": "140 km/h",
+        "B": "20 km/h",
+        "C": "70 km/h",
+        "D": "50 km/h"
+      },
+      "answer": "A",
+      "explanation": "Moving in opposite directions, the relative speed is 60 + 80 = 140 km/h.",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-relative-velocity-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q2.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

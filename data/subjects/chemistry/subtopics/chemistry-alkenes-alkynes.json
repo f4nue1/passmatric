@@ -1,0 +1,269 @@
+{
+  "id": "chemistry-alkenes-alkynes",
+  "summary": "Unsaturated hydrocarbons: alkenes (C=C) and alkynes (C≡C), naming, geometric isomerism, preparation and addition reactions.",
+  "keyPoints": [
+    "Alkenes CₙH₂ₙ contain a C=C double bond; alkynes CₙH₂ₙ₋₂ contain a C≡C triple bond.",
+    "Naming: -ene or -yne, with the number of the first carbon of the multiple bond (but-1-ene, but-2-ene).",
+    "Alkenes show cis–trans (geometric) isomerism because rotation about C=C is restricted.",
+    "Unsaturated compounds undergo addition: hydrogenation, halogenation, hydrohalogenation, hydration.",
+    "Bromine water test: orange bromine water is decolourised by alkenes and alkynes but not alkanes."
+  ],
+  "notes": [
+    {
+      "heading": "Preparation",
+      "body": "Ethene: dehydration of ethanol with hot concentrated H₂SO₄ or Al₂O₃; cracking of large alkanes.\nEthyne (acetylene): calcium carbide + water: CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂."
+    },
+    {
+      "heading": "Addition reactions",
+      "body": "• H₂ (Ni catalyst): C₂H₄ + H₂ → C₂H₆ (hydrogenation, used to make margarine).\n• Br₂: C₂H₄ + Br₂ → CH₂BrCH₂Br (test for unsaturation).\n• HBr: gives bromoethane. Markovnikov's rule: H adds to the carbon that already has more H atoms.\n• H₂O (steam, H₃PO₄ catalyst): ethene → ethanol.\n• Polymerisation: many ethene molecules → poly(ethene)."
+    },
+    {
+      "heading": "Uses",
+      "body": "Ethene: making plastics, ripening fruit. Ethyne: oxy-acetylene welding torches (very hot flame)."
+    },
+    {
+      "heading": "Naming, isomerism and tests",
+      "body": "**Alkenes**: unsaturated, at least one **C=C**; general formula **CₙH₂ₙ** (ethene C₂H₄, propene C₃H₆, but-1-ene, but-2-ene).\n**Alkynes**: at least one **C≡C**; general formula **CₙH₂ₙ₋₂** (ethyne/acetylene C₂H₂).\n\n**Naming**: number the chain so the multiple bond gets the **lowest number**: CH₂=CHCH₂CH₃ is **but-1-ene**; CH₃CH=CHCH₃ is **but-2-ene**.\n\n**Isomerism**:\n- **Position isomers**: but-1-ene vs but-2-ene.\n- **Geometric (cis–trans) isomers**: because rotation about C=C is restricted. **cis**-but-2-ene (CH₃ groups on the same side) and **trans**-but-2-ene (opposite sides). Needs two different groups on each C of the double bond.\n\n**Tests for unsaturation**:\n- **Bromine water**: orange/brown → **colourless** (addition across C=C). Alkanes don't decolourise it (in the dark).\n- **Acidified KMnO₄** (Baeyer's test): purple → colourless.\n\n**Preparation**: ethene by **dehydration of ethanol** (conc. H₂SO₄ at 170°C or Al₂O₃) or cracking; ethyne from **calcium carbide + water**: CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂."
+    },
+    {
+      "heading": "Addition reactions and uses",
+      "body": "Alkenes undergo **addition reactions** — the π bond breaks and atoms add across the double bond.\n- **Hydrogenation**: CH₂=CH₂ + H₂ → CH₃CH₃ (Ni catalyst, ~150°C) — making margarine from vegetable oils.\n- **Halogenation**: CH₂=CH₂ + Br₂ → CH₂BrCH₂Br (1,2-dibromoethane).\n- **Hydrohalogenation**: CH₂=CH₂ + HBr → CH₃CH₂Br. For unsymmetrical alkenes, **Markovnikov's rule**: H adds to the carbon that already has **more H atoms** (propene + HBr → mainly 2-bromopropane).\n- **Hydration**: CH₂=CH₂ + H₂O → CH₃CH₂OH (steam, H₃PO₄ catalyst, 300°C, 60–70 atm) — industrial ethanol.\n- **Oxidation** with KMnO₄ → diols.\n- **Addition polymerisation**: n CH₂=CH₂ → (–CH₂–CH₂–)ₙ polyethene.\n\n**Alkynes** add twice: C₂H₂ + 2H₂ → C₂H₆; C₂H₂ + 2Br₂ → CHBr₂CHBr₂.\n\n**Uses**: ethene — plastics (polyethene, PVC), ethanol, **ripening fruit** (bananas); propene — polypropene; ethyne — **oxy-acetylene welding** (flame ~3 000°C)."
+    },
+    {
+      "heading": "Alkene isomerism and Markovnikov's rule",
+      "body": "**Alkenes** (CₙH₂ₙ) contain a **C=C double bond** — they are **unsaturated** and much more reactive than alkanes because the π bond is weaker and electron-rich.\n\n**Structural isomers** of C₄H₈: but-1-ene (CH₂=CHCH₂CH₃), but-2-ene (CH₃CH=CHCH₃), 2-methylpropene ((CH₃)₂C=CH₂), plus the cycloalkanes cyclobutane and methylcyclopropane (which are not alkenes — same formula, no double bond).\n\n**Geometric (cis–trans / E–Z) isomerism**: the double bond **cannot rotate**, so if each carbon of the C=C has two **different** groups, two arrangements exist:\n- ***cis*-but-2-ene**: both CH₃ groups on the **same side**.\n- ***trans*-but-2-ene**: CH₃ groups on **opposite sides**.\n- They have different physical properties (melting and boiling points). But-1-ene has no cis–trans isomers (one carbon has two H atoms).\n- **Trans fats** in some processed foods (from partial hydrogenation of oils) raise the risk of heart disease.\n\n**Markovnikov's rule**: when HX (or H₂O) adds to an **unsymmetrical** alkene, the **hydrogen** attaches to the carbon that **already has more hydrogens**, and X goes to the carbon with fewer.\n- Propene + HBr → **2-bromopropane** (major product) rather than 1-bromopropane.\n- Reason: the more stable (secondary) carbocation intermediate forms.\n- Propene + H₂O (acid catalyst) → mainly propan-2-ol.\n\n**Test for unsaturation**: bromine water changes from **orange/brown to colourless** with alkenes and alkynes (addition); acidified/alkaline KMnO₄ (purple) is decolourised (Baeyer's test).\n\n**Preparing ethene**: dehydration of ethanol with hot concentrated H₂SO₄ (about 170°C) or by passing ethanol vapour over heated Al₂O₃; industrially by **cracking**."
+    },
+    {
+      "heading": "Alkynes: ethyne and its reactions",
+      "body": "**Alkynes** (CₙH₂ₙ₋₂) contain a **C≡C triple bond** (1 σ + 2 π bonds); the two carbons and their attached atoms are **linear** (sp hybridised, 180°).\n\n**Ethyne (acetylene), C₂H₂**:\n- **Preparation**: calcium carbide + water: **CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂** — the gas used in older miners' and workshop lamps; collected over water.\n- Industrially from cracking hydrocarbons or from methane.\n\n**Reactions of alkynes** — addition, often in two stages (the triple bond becomes a double bond, then single):\n- **Hydrogenation**: C₂H₂ + H₂ → C₂H₄ (ethene) + H₂ → C₂H₆ (ethane) with Ni/Pt catalyst. With a 'poisoned' Lindlar catalyst the reaction stops at the alkene.\n- **Halogenation**: C₂H₂ + 2Br₂ → CHBr₂CHBr₂ (1,1,2,2-tetrabromoethane) — decolourises bromine water.\n- **Hydrogen halides**: C₂H₂ + HCl → CH₂=CHCl (**chloroethene, vinyl chloride** — the monomer for PVC).\n- **Hydration**: C₂H₂ + H₂O (HgSO₄/H₂SO₄ catalyst) → ethanal (via an unstable enol).\n- **Combustion**: 2C₂H₂ + 5O₂ → 4CO₂ + 2H₂O — the **oxy-acetylene flame** (about 3 000°C) is used for **welding and cutting steel**. In air it burns with a very smoky flame (high carbon content).\n\n**Acidity of terminal alkynes**: the H on a C≡C–H carbon is weakly acidic; ethyne reacts with sodium (forming sodium ethynide and H₂) and with ammoniacal silver nitrate (white precipitate of silver ethynide) — a test that distinguishes terminal alkynes from alkenes.\n\n**Naming**: ethyne, propyne, but-1-yne (HC≡CCH₂CH₃), but-2-yne (CH₃C≡CCH₃); number the chain to give the triple bond the lowest number."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-alkenes-alkynes-fc1",
+      "front": "General formula of alkenes",
+      "back": "CₙH₂ₙ."
+    },
+    {
+      "id": "chemistry-alkenes-alkynes-fc2",
+      "front": "General formula of alkynes",
+      "back": "CₙH₂ₙ₋₂."
+    },
+    {
+      "id": "chemistry-alkenes-alkynes-fc3",
+      "front": "Test for unsaturation",
+      "back": "Decolourises orange bromine water."
+    },
+    {
+      "id": "chemistry-alkenes-alkynes-fc4",
+      "front": "Hydrogenation",
+      "back": "Adding H₂ across a double bond using a nickel catalyst."
+    },
+    {
+      "id": "chemistry-alkenes-alkynes-fc5",
+      "front": "Markovnikov's rule",
+      "back": "H adds to the carbon of the double bond that already has more hydrogens."
+    },
+    {
+      "id": "chemistry-alkenes-alkynes-fc6",
+      "front": "Why do alkenes show cis–trans isomerism?",
+      "back": "No rotation about the C=C bond."
+    },
+    {
+      "id": "chemistry-alkenes-alkynes-fc7",
+      "front": "How is ethyne made in the lab?",
+      "back": "Calcium carbide + water."
+    },
+    {
+      "id": "chemistry-alkenes-alkynes-fc8",
+      "front": "Use of ethyne",
+      "back": "Oxy-acetylene welding."
+    },
+    {
+      "id": "chemistry-alkenes-alkynes-fc9",
+      "front": "Test for C=C",
+      "back": "Decolourises bromine water."
+    },
+    {
+      "id": "chemistry-alkenes-alkynes-fc10",
+      "front": "Hydrogenation catalyst",
+      "back": "Nickel."
+    },
+    {
+      "id": "chemistry-alkenes-alkynes-fc11",
+      "front": "Ethyne preparation",
+      "back": "CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which compound decolourises bromine water?",
+      "options": {
+        "A": "Ethane",
+        "B": "Propane",
+        "C": "Methane",
+        "D": "Propene"
+      },
+      "answer": "D",
+      "explanation": "Alkenes undergo addition with bromine.",
+      "id": "chemistry-alkenes-alkynes-q1"
+    },
+    {
+      "text": "Ethene + steam (with catalyst) gives:",
+      "options": {
+        "A": "ethanol",
+        "B": "ethane",
+        "C": "ethanoic acid",
+        "D": "ethyne"
+      },
+      "answer": "A",
+      "explanation": "Hydration of ethene.",
+      "id": "chemistry-alkenes-alkynes-q2"
+    },
+    {
+      "text": "What is the formula of propyne?",
+      "options": {
+        "A": "C₃H₆",
+        "B": "C₃H₈",
+        "C": "C₃H₄",
+        "D": "C₂H₂"
+      },
+      "answer": "C",
+      "explanation": "CₙH₂ₙ₋₂ with n = 3.",
+      "id": "chemistry-alkenes-alkynes-q3"
+    },
+    {
+      "text": "HBr adds to propene. By Markovnikov's rule the main product is:",
+      "options": {
+        "A": "1-bromopropane",
+        "B": "2-bromopropane",
+        "C": "propane",
+        "D": "1,2-dibromopropane"
+      },
+      "answer": "B",
+      "explanation": "H goes to CH₂, Br to the middle carbon.",
+      "id": "chemistry-alkenes-alkynes-q4"
+    },
+    {
+      "text": "Which can show cis–trans isomerism?",
+      "options": {
+        "A": "But-2-ene",
+        "B": "Ethene",
+        "C": "Propene",
+        "D": "But-1-ene"
+      },
+      "answer": "A",
+      "explanation": "Each carbon of the C=C has two different groups.",
+      "id": "chemistry-alkenes-alkynes-q5"
+    },
+    {
+      "text": "Vegetable oils are hardened into margarine by:",
+      "options": {
+        "A": "dehydration",
+        "B": "hydrogenation",
+        "C": "halogenation",
+        "D": "cracking"
+      },
+      "answer": "B",
+      "explanation": "Hydrogen is added across C=C bonds.",
+      "id": "chemistry-alkenes-alkynes-q6"
+    },
+    {
+      "text": "Which decolourises bromine water?",
+      "options": {
+        "A": "Ethene",
+        "B": "Ethane",
+        "C": "Methane",
+        "D": "Propane"
+      },
+      "answer": "A",
+      "explanation": "Unsaturated.",
+      "id": "chemistry-alkenes-alkynes-q7"
+    },
+    {
+      "text": "The product of ethene + H₂O (catalyst) is:",
+      "options": {
+        "A": "ethane",
+        "B": "ethanoic acid",
+        "C": "ethanol",
+        "D": "ethyne"
+      },
+      "answer": "C",
+      "explanation": "Hydration.",
+      "id": "chemistry-alkenes-alkynes-q8"
+    },
+    {
+      "text": "Propene + HBr gives mainly:",
+      "options": {
+        "A": "1-bromopropane",
+        "B": "2-bromopropane",
+        "C": "propane",
+        "D": "1,2-dibromopropane"
+      },
+      "answer": "B",
+      "explanation": "Markovnikov.",
+      "id": "chemistry-alkenes-alkynes-q9"
+    },
+    {
+      "text": "The formula of propyne is:",
+      "options": {
+        "A": "C₃H₄",
+        "B": "C₃H₆",
+        "C": "C₃H₈",
+        "D": "C₂H₂"
+      },
+      "answer": "A",
+      "explanation": "CₙH₂ₙ₋₂.",
+      "id": "chemistry-alkenes-alkynes-q10"
+    },
+    {
+      "text": "Cis–trans isomerism occurs in alkenes because:",
+      "options": {
+        "A": "they are saturated",
+        "B": "they have rings",
+        "C": "rotation about C=C is restricted",
+        "D": "they are polar"
+      },
+      "answer": "C",
+      "explanation": "π bond.",
+      "id": "chemistry-alkenes-alkynes-q11"
+    },
+    {
+      "text": "Ethyne is used in:",
+      "options": {
+        "A": "making margarine",
+        "B": "ripening fruit",
+        "C": "refrigeration",
+        "D": "welding"
+      },
+      "answer": "D",
+      "explanation": "Oxy-acetylene.",
+      "id": "chemistry-alkenes-alkynes-q12"
+    },
+    {
+      "id": "chemistry-alkenes-alkynes-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q14.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-alkenes-alkynes-q14",
+      "text": "Which of the following statements is TRUE about alkanes and alkenes?",
+      "options": {
+        "A": "Alkanes are unsaturated hydrocarbons, while alkenes are saturated hydrocarbons.",
+        "B": "Alkanes and alkenes are both saturated hydrocarbons.",
+        "C": "Alkanes are saturated hydrocarbons, while alkenes are unsaturated hydrocarbons.",
+        "D": "Alkanes and alkenes are both unsaturated hydrocarbons."
+      },
+      "answer": "C",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

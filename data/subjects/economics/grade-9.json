@@ -1,0 +1,183 @@
+{
+  "subject": "economics",
+  "grade": 9,
+  "book": "Economics Student Textbook, Grade 9 (new curriculum)",
+  "units": [
+    {
+      "number": 1,
+      "title": "Introducing Economics",
+      "sections": [
+        {
+          "number": "1.1",
+          "title": "Meaning of Economics"
+        },
+        {
+          "number": "1.2",
+          "title": "Branches of Economics"
+        },
+        {
+          "number": "1.3",
+          "title": "Methods and Approaches of Studying Economics"
+        },
+        {
+          "number": "1.4",
+          "title": "Decision-making Units"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "The Basic Economic Problems and Economic Systems",
+      "sections": [
+        {
+          "number": "2.1",
+          "title": "Scarcity, Choice and Opportunity Cost"
+        },
+        {
+          "number": "2.2",
+          "title": "Central Problems of Economies"
+        },
+        {
+          "number": "2.3",
+          "title": "Economic Systems"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Economic Resources and Markets",
+      "sections": [
+        {
+          "number": "3.1",
+          "title": "Types of Resources and Factor Payments"
+        },
+        {
+          "number": "3.2",
+          "title": "Renewable and Non-renewable Resources"
+        },
+        {
+          "number": "3.3",
+          "title": "Types of Markets"
+        },
+        {
+          "number": "3.4",
+          "title": "Circular Flow of Economic Activities"
+        },
+        {
+          "number": "3.5",
+          "title": "Land as an Economic Resource in Ethiopia"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Introduction to Demand and Supply",
+      "sections": [
+        {
+          "number": "4.1",
+          "title": "Concept of Demand"
+        },
+        {
+          "number": "4.2",
+          "title": "Concept of Supply"
+        },
+        {
+          "number": "4.3",
+          "title": "Market Equilibrium"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Introduction to Production and Cost",
+      "sections": [
+        {
+          "number": "5.1",
+          "title": "Production, Inputs and Outputs"
+        },
+        {
+          "number": "5.2",
+          "title": "Periods of Production"
+        },
+        {
+          "number": "5.3",
+          "title": "Cost of Production"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Introduction to Money",
+      "sections": [
+        {
+          "number": "6.1",
+          "title": "Definition of Money"
+        },
+        {
+          "number": "6.2",
+          "title": "Evolution of Money"
+        },
+        {
+          "number": "6.3",
+          "title": "Functions of Money"
+        },
+        {
+          "number": "6.4",
+          "title": "Demand and Supply of Money"
+        },
+        {
+          "number": "6.5",
+          "title": "Money and Electronic Money (e-money)"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Introduction to Macroeconomics",
+      "sections": [
+        {
+          "number": "7.1",
+          "title": "Macroeconomic Variables"
+        },
+        {
+          "number": "7.2",
+          "title": "Macroeconomic Goals"
+        },
+        {
+          "number": "7.3",
+          "title": "Macroeconomic Problems"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Basic Entrepreneurship",
+      "sections": [
+        {
+          "number": "8.1",
+          "title": "Enterprise, Entrepreneur and Entrepreneurship"
+        },
+        {
+          "number": "8.2",
+          "title": "Creativity and Innovation in Solving Local Problems"
+        },
+        {
+          "number": "8.3",
+          "title": "Entrepreneurial Attitudes, Behaviour and Mindset"
+        },
+        {
+          "number": "8.4",
+          "title": "Windows of Entrepreneurial Opportunity"
+        },
+        {
+          "number": "8.5",
+          "title": "Entrepreneurial Success, Teamwork and Diversity"
+        },
+        {
+          "number": "8.6",
+          "title": "Finance and Promotion of Entrepreneurship"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,753 @@
+{
+  "id": "mathematics-sequences",
+  "summary": "Sequences, general terms, recursive definitions, and arithmetic and geometric sequences.",
+  "keyPoints": [
+    "A sequence is a function whose domain is the natural numbers; aₙ is the nth term.",
+    "A sequence can be defined explicitly (aₙ = 2n + 1) or recursively (a₁ = 3, aₙ = aₙ₋₁ + 2).",
+    "Arithmetic sequence: constant difference d; aₙ = a₁ + (n − 1)d.",
+    "Geometric sequence: constant ratio r; aₙ = a₁ rⁿ⁻¹.",
+    "Arithmetic mean of a and b is (a + b)/2; geometric mean is √(ab)."
+  ],
+  "notes": [
+    {
+      "heading": "Examples",
+      "body": "3, 7, 11, 15, …: d = 4, a₂₀ = 3 + 19 × 4 = 79.\n2, 6, 18, 54, …: r = 3, a₆ = 2 × 3⁵ = 486."
+    },
+    {
+      "heading": "Fibonacci sequence",
+      "body": "1, 1, 2, 3, 5, 8, …: aₙ = aₙ₋₁ + aₙ₋₂. Its ratios approach the golden ratio ≈ 1.618."
+    },
+    {
+      "heading": "Arithmetic sequences",
+      "body": "An **arithmetic sequence (AP)** has a constant **common difference** d.\n- nth term: **aₙ = a₁ + (n − 1)d**\n- Three terms a, b, c are in AP if **2b = a + c** (b is the arithmetic mean).\n\nExample: 7, 11, 15, ... → d = 4 → a₂₀ = 7 + 19 × 4 = **83**.\n\nWhich term is 203? 7 + (n − 1)4 = 203 → n − 1 = 49 → **n = 50**."
+    },
+    {
+      "heading": "Geometric sequences",
+      "body": "A **geometric sequence (GP)** has a constant **common ratio** r.\n- nth term: **aₙ = a₁ rⁿ⁻¹**\n- Three terms a, b, c are in GP if **b² = ac** (b is the geometric mean).\n\nExample: 3, 6, 12, ... → r = 2 → a₈ = 3 × 2⁷ = **384**.\n\nExample: a₃ = 12 and a₆ = 96 → r³ = 8 → r = 2, a₁ = 3.\n\n**Recursive formulas**: aₙ = aₙ₋₁ + d (AP), aₙ = r·aₙ₋₁ (GP). **Fibonacci**: aₙ = aₙ₋₁ + aₙ₋₂ (1, 1, 2, 3, 5, 8, ...)."
+    },
+    {
+      "heading": "Describing sequences: formulas and recursion",
+      "body": "A **sequence** is an ordered list of numbers (terms) a₁, a₂, a₃, …; formally a function whose domain is the natural numbers. It may be **finite** or **infinite**.\n\n**Explicit (general term) formula**: aₙ in terms of n.\n- aₙ = 3n − 1 → 2, 5, 8, 11, …\n- aₙ = n² + 1 → 2, 5, 10, 17, …\n- aₙ = (−1)ⁿ/n → −1, ½, −⅓, ¼, … (alternating)\n\n**Recursive formula**: each term from the previous one(s), plus a starting value.\n- a₁ = 4, aₙ = aₙ₋₁ + 3 → 4, 7, 10, 13, …\n- a₁ = 2, aₙ = 3aₙ₋₁ → 2, 6, 18, 54, …\n- **Fibonacci**: F₁ = F₂ = 1, Fₙ = Fₙ₋₁ + Fₙ₋₂ → 1, 1, 2, 3, 5, 8, 13, 21, … The ratio of consecutive terms approaches the golden ratio φ ≈ 1.618.\n\n**Finding a formula from terms**:\n- Constant first differences → linear: 7, 11, 15, 19 → aₙ = 4n + 3.\n- Constant second differences → quadratic: 3, 6, 11, 18, 27 (differences 3, 5, 7, 9; second differences 2) → aₙ = n² + 2.\n- Constant ratio → geometric: 5, 10, 20, 40 → aₙ = 5·2ⁿ⁻¹.\n\n**Is a number a term?** Is 100 in aₙ = 3n + 4? 3n + 4 = 100 → n = 32 → yes, the 32nd term. Is 50? n = 46/3, not a whole number → no.\n\n**Behaviour**: increasing, decreasing, alternating, bounded; **convergent** if the terms approach a limit (aₙ = 1/n → 0), otherwise **divergent**."
+    },
+    {
+      "heading": "Arithmetic and geometric sequences: key problems",
+      "body": "**Arithmetic sequence (AP)**: constant **common difference** d = aₙ₊₁ − aₙ.\n- General term: **aₙ = a₁ + (n − 1)d**.\n- **Arithmetic mean**: if a, b, c are in AP then b = (a + c)/2.\n\n**Examples**:\n1. The 20th term of 7, 12, 17, …: 7 + 19 × 5 = **102**.\n2. a₅ = 18 and a₁₂ = 46: 7d = 28 → d = 4, a₁ = 2 → aₙ = 4n − 2.\n3. How many terms in 5, 9, 13, …, 201? 5 + (n − 1)4 = 201 → n = **50**.\n4. Insert 3 arithmetic means between 4 and 24: d = 20/4 = 5 → 9, 14, 19.\n\n**Geometric sequence (GP)**: constant **common ratio** r = aₙ₊₁/aₙ.\n- General term: **aₙ = a₁rⁿ⁻¹**.\n- **Geometric mean**: if a, b, c are in GP then b² = ac.\n\n**Examples**:\n1. The 8th term of 3, 6, 12, …: 3 × 2⁷ = **384**.\n2. a₂ = 12 and a₅ = 96: r³ = 8 → r = 2, a₁ = 6.\n3. The first term of 2, 6, 18, … that exceeds 10 000: 2 × 3ⁿ⁻¹ > 10 000 → 3ⁿ⁻¹ > 5 000 → n − 1 > log 5 000/log 3 ≈ 7.75 → **n = 9**.\n4. Geometric mean of 4 and 25 is √100 = 10.\n\n**Which type?** Check differences first (AP), then ratios (GP). 1, 4, 9, 16 is neither (squares).\n\n**Three numbers in AP**: write them as a − d, a, a + d (their sum is 3a). Three numbers in GP: a/r, a, ar (their product is a³). Example: three numbers in AP sum to 15 and multiply to 80 → a = 5, (5 − d)(5)(5 + d) = 80 → 25 − d² = 16 → d = 3 → **2, 5, 8**."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Arithmetic",
+      "formula": "aₙ = a₁ + (n − 1)d",
+      "where": ""
+    },
+    {
+      "name": "Geometric",
+      "formula": "aₙ = a₁rⁿ⁻¹",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "The 5th term of an AP is 17 and the 12th term is 45. Find a₁ and d.",
+      "solution": "a₁ + 4d = 17; a₁ + 11d = 45 → 7d = 28 → d = 4, a₁ = 1."
+    },
+    {
+      "question": "Find x if x, x + 4, 3x are in GP (x > 0).",
+      "solution": "(x + 4)² = 3x² → x² + 8x + 16 = 3x² → 2x² − 8x − 16 = 0 → x² − 4x − 8 = 0 → x = 2 + 2√3 (positive root)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-sequences-fc1",
+      "front": "Arithmetic sequence nth term",
+      "back": "aₙ = a₁ + (n − 1)d."
+    },
+    {
+      "id": "mathematics-sequences-fc2",
+      "front": "Geometric sequence nth term",
+      "back": "aₙ = a₁rⁿ⁻¹."
+    },
+    {
+      "id": "mathematics-sequences-fc3",
+      "front": "Common difference",
+      "back": "d = aₙ₊₁ − aₙ."
+    },
+    {
+      "id": "mathematics-sequences-fc4",
+      "front": "Common ratio",
+      "back": "r = aₙ₊₁ / aₙ."
+    },
+    {
+      "id": "mathematics-sequences-fc5",
+      "front": "Arithmetic mean of a and b",
+      "back": "(a + b)/2."
+    },
+    {
+      "id": "mathematics-sequences-fc6",
+      "front": "Geometric mean of a and b",
+      "back": "√(ab)."
+    },
+    {
+      "id": "mathematics-sequences-fc7",
+      "front": "Recursive definition",
+      "back": "Each term is defined from previous terms."
+    },
+    {
+      "id": "mathematics-sequences-fc8",
+      "front": "nth term of an AP",
+      "back": "a₁ + (n − 1)d."
+    },
+    {
+      "id": "mathematics-sequences-fc9",
+      "front": "nth term of a GP",
+      "back": "a₁rⁿ⁻¹."
+    },
+    {
+      "id": "mathematics-sequences-fc10",
+      "front": "Arithmetic mean of a and c",
+      "back": "(a + c)/2."
+    },
+    {
+      "id": "mathematics-sequences-fc11",
+      "front": "Geometric mean of a and c",
+      "back": "√(ac)."
+    }
+  ],
+  "questions": [
+    {
+      "text": "The 15th term of 5, 8, 11, … is:",
+      "options": {
+        "A": "50",
+        "B": "47",
+        "C": "45",
+        "D": "44"
+      },
+      "answer": "B",
+      "explanation": "5 + 14 × 3.",
+      "id": "mathematics-sequences-q1"
+    },
+    {
+      "text": "The 7th term of 3, −6, 12, … is:",
+      "options": {
+        "A": "192",
+        "B": "−192",
+        "C": "384",
+        "D": "96"
+      },
+      "answer": "A",
+      "explanation": "3 × (−2)⁶ = 192.",
+      "id": "mathematics-sequences-q2"
+    },
+    {
+      "text": "In an arithmetic sequence a₃ = 10 and a₇ = 22. d =",
+      "options": {
+        "A": "4",
+        "B": "2",
+        "C": "3",
+        "D": "12"
+      },
+      "answer": "C",
+      "explanation": "4d = 12.",
+      "id": "mathematics-sequences-q3"
+    },
+    {
+      "text": "The geometric mean of 4 and 25 is:",
+      "options": {
+        "A": "14.5",
+        "B": "10",
+        "C": "100",
+        "D": "29"
+      },
+      "answer": "B",
+      "explanation": "√100.",
+      "id": "mathematics-sequences-q4"
+    },
+    {
+      "text": "If a₁ = 2 and aₙ = 3aₙ₋₁ − 1, then a₃ =",
+      "options": {
+        "A": "14",
+        "B": "5",
+        "C": "17",
+        "D": "13"
+      },
+      "answer": "D",
+      "explanation": "a₂ = 5, a₃ = 14.",
+      "id": "mathematics-sequences-q5"
+    },
+    {
+      "text": "Which term of 7, 12, 17, … is 102?",
+      "options": {
+        "A": "19th",
+        "B": "21st",
+        "C": "20th",
+        "D": "18th"
+      },
+      "answer": "C",
+      "explanation": "7 + 5(n − 1) = 102 → n = 20.",
+      "id": "mathematics-sequences-q6"
+    },
+    {
+      "text": "The 10th term of 2, 5, 8, ... is:",
+      "options": {
+        "A": "32",
+        "B": "30",
+        "C": "29",
+        "D": "27"
+      },
+      "answer": "C",
+      "explanation": "2 + 27.",
+      "id": "mathematics-sequences-q7"
+    },
+    {
+      "text": "The 6th term of 2, 6, 18, ... is:",
+      "options": {
+        "A": "162",
+        "B": "1458",
+        "C": "324",
+        "D": "486"
+      },
+      "answer": "D",
+      "explanation": "2 × 3⁵.",
+      "id": "mathematics-sequences-q8"
+    },
+    {
+      "text": "Which term of 5, 9, 13, ... is 101?",
+      "options": {
+        "A": "24th",
+        "B": "26th",
+        "C": "20th",
+        "D": "25th"
+      },
+      "answer": "D",
+      "explanation": "5 + (n−1)4 = 101.",
+      "id": "mathematics-sequences-q9"
+    },
+    {
+      "text": "The common ratio of 81, 27, 9, ... is:",
+      "options": {
+        "A": "3",
+        "B": "−3",
+        "C": "1/3",
+        "D": "54"
+      },
+      "answer": "C",
+      "explanation": "27/81.",
+      "id": "mathematics-sequences-q10"
+    },
+    {
+      "id": "mathematics-sequences-q11",
+      "text": "If the kth term of a sequence is aₖ = (−1)ᵏ(2 − k)/(2k − 1), what is the next term aₖ₊₁ when k is even?",
+      "options": {
+        "A": "(k − 1)/(2k + 1)",
+        "B": "(3 − k)/(2k + 3)",
+        "C": "(k − 3)/(2k + 1)",
+        "D": "(1 − k)/(2k + 1)"
+      },
+      "answer": "A",
+      "explanation": "aₖ₊₁ = (−1)ᵏ⁺¹(1 − k)/(2k + 1). With k even, (−1)ᵏ⁺¹ = −1, giving (k − 1)/(2k + 1).",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequences-q12",
+      "text": "A geometric sequence {Gₙ} has G₁₀ = 192 and G₆ = 12. What is G₂?",
+      "options": {
+        "A": "3/2",
+        "B": "3/4",
+        "C": "3/8",
+        "D": "3/16"
+      },
+      "answer": "B",
+      "explanation": "r⁴ = 192/12 = 16, so G₂ = G₆/r⁴ = 12/16 = 3/4.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequences-q13",
+      "text": "Which of the following is a divergent sequence?",
+      "options": {
+        "A": "{(√2)⁻ⁿ}",
+        "B": "{5^(1/n)}",
+        "C": "{(π/3)ⁿ}",
+        "D": "{1 + (−1)ⁿ/7ⁿ}"
+      },
+      "answer": "C",
+      "explanation": "π/3 > 1, so (π/3)ⁿ grows without bound. The others tend to 0, 1 and 1.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequences-q14",
+      "text": "Let {aₙ} satisfy aₙ₊₁ = −naₙ with a₁ = 1. Which statement is NOT true?",
+      "options": {
+        "A": "a₃ = 2",
+        "B": "a₄ = −3",
+        "C": "aₙ > 0 if n is odd",
+        "D": "aₙ < 0 if n is even"
+      },
+      "answer": "B",
+      "explanation": "a₂ = −1, a₃ = 2, a₄ = −3 × 2 = −6, not −3.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequences-q15",
+      "text": "Let aₙ = n + cos nπ, n = 1, 2, 3, … Which statement is true?",
+      "options": {
+        "A": "The fifth term is 6.",
+        "B": "The tenth term is 9.",
+        "C": "a₇ + a₈ = 15",
+        "D": "a₇ − a₆ = 1"
+      },
+      "answer": "C",
+      "explanation": "aₙ = n + (−1)ⁿ: a₇ = 6 and a₈ = 9, so a₇ + a₈ = 15.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequences-q16",
+      "text": "What is the 50th term of 3, 10, 17, 24, 31, …?",
+      "options": {
+        "A": "310",
+        "B": "346",
+        "C": "510",
+        "D": "531"
+      },
+      "answer": "B",
+      "explanation": "3 + 49 × 7 = 346.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequences-q17",
+      "text": "Which of the following is a geometric sequence?",
+      "options": {
+        "A": "3, 1, 1/3, 1/9, 1/27, …",
+        "B": "1/2, −1/3, 1/4, −1/5, 1/6, …",
+        "C": "1, 3, 6, 10, 15, …",
+        "D": "−3, 6, −9, 12, −15, …"
+      },
+      "answer": "A",
+      "explanation": "Common ratio 1/3.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequences-q18",
+      "text": "The sequence {(n − 1)(2n + 1)/(1 − n²)} converges to:",
+      "options": {
+        "A": "−∞",
+        "B": "−2",
+        "C": "0",
+        "D": "1"
+      },
+      "answer": "B",
+      "explanation": "It simplifies to −(2n + 1)/(n + 1), which tends to −2.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequences-q19",
+      "text": "If aₙ = ((n + 3)/(n + 1))ⁿ, the limit of {aₙ} is:",
+      "options": {
+        "A": "1",
+        "B": "e/2",
+        "C": "e²",
+        "D": "∞"
+      },
+      "answer": "C",
+      "explanation": "(1 + 2/(n + 1))ⁿ → e².",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequences-q20",
+      "text": "Which of the following sequences is convergent?",
+      "options": {
+        "A": "1, 1/2, 1, 1/3, 1, 1/4, …",
+        "B": "{(−1)ⁿ}",
+        "C": "{10¹⁰⁹ − n/100}",
+        "D": "{sin(1/n)}"
+      },
+      "answer": "D",
+      "explanation": "sin(1/n) → sin 0 = 0.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequences-q21",
+      "text": "An arithmetic sequence has A₁ = −5 and A₅ = 15. What is A₁₁?",
+      "options": {
+        "A": "40",
+        "B": "50",
+        "C": "45",
+        "D": "55"
+      },
+      "answer": "C",
+      "explanation": "d = 5; A₁₁ = −5 + 10 × 5 = 45.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequences-q22",
+      "text": "The nth term of 1, −4, 9, −16, … is:",
+      "options": {
+        "A": "aₙ = (−2)ⁿ",
+        "B": "aₙ = (−1)ⁿn²",
+        "C": "aₙ = (−1)²ⁿn²",
+        "D": "aₙ = (−1)ⁿ⁻¹n²"
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequences-q23",
+      "text": "Which one is a convergent sequence?",
+      "options": {
+        "A": "{(5/3)ⁿ}",
+        "B": "{2n/(n + 1)}",
+        "C": "{n²/(n + 1)}",
+        "D": "{(−1)ⁿ/3}"
+      },
+      "answer": "B",
+      "explanation": "2n/(n + 1) → 2.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequences-q24",
+      "text": "Which relation holds for the sequence −10, −3, 4, 11, …?",
+      "options": {
+        "A": "aₙ = aₙ₋₁ − 8",
+        "B": "aₙ = aₙ₋₁ + 7",
+        "C": "aₙ = aₙ₋₁ − 7",
+        "D": "aₙ = aₙ₋₁ + 8"
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequences-q25",
+      "text": "The 1st and 4th terms of a geometric progression are 3 and 81. What is the common ratio?",
+      "options": {
+        "A": "3",
+        "B": "1/9",
+        "C": "9",
+        "D": "1/3"
+      },
+      "answer": "A",
+      "explanation": "r³ = 27.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequences-q26",
+      "text": "What is the fourth term of the sequence {cos(nπ/2)}?",
+      "options": {
+        "A": "0.5",
+        "B": "1",
+        "C": "−1",
+        "D": "0"
+      },
+      "answer": "B",
+      "explanation": "cos 2π = 1.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequences-q27",
+      "text": "Which of the following is a geometric sequence?",
+      "options": {
+        "A": "0.1, 0.11, 0.12, 0.13, …",
+        "B": "8, −4, 2, −1, …",
+        "C": "0.1, 0.01, 0.0011, 0.000111, …",
+        "D": "1, 1.5, 2.5, 3.5, …"
+      },
+      "answer": "B",
+      "explanation": "Common ratio −1/2.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequences-q28",
+      "text": "A sequence has a₁ = a₂ = 1 and aₙ = aₙ₋₁ + aₙ₋₂ for n ≥ 3. What is a₁₅?",
+      "options": {
+        "A": "377",
+        "B": "233",
+        "C": "987",
+        "D": "610"
+      },
+      "answer": "D",
+      "explanation": "1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequences-q29",
+      "text": "What is x in the sequence 23, 34, 56, 89, x, 188, …?",
+      "options": {
+        "A": "111",
+        "B": "100",
+        "C": "133",
+        "D": "144"
+      },
+      "answer": "C",
+      "explanation": "The differences are 11, 22, 33, 44, 55: 89 + 44 = 133.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequences-q30",
+      "text": "What are y and z in 1, −1/3, 1/7, −1/15, 1/31, −1/63, y, z, …?",
+      "options": {
+        "A": "1/129 and −1/227",
+        "B": "1/127 and −1/255",
+        "C": "1/129 and −1/255",
+        "D": "1/127 and −1/227"
+      },
+      "answer": "B",
+      "explanation": "The denominators are 2ⁿ − 1 and the signs alternate.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequences-q31",
+      "text": "Which term of the sequence 2187, 729, 243, … is 1/9?",
+      "options": {
+        "A": "11",
+        "B": "9",
+        "C": "10",
+        "D": "12"
+      },
+      "answer": "C",
+      "explanation": "aₙ = 3⁷ × 3⁻⁽ⁿ⁻¹⁾ = 3⁸⁻ⁿ = 3⁻², so n = 10.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequences-q32",
+      "text": "The fourth term of a G.P. is the square of its second term, and the first term is −3. What is the 7th term?",
+      "options": {
+        "A": "−3⁷",
+        "B": "3⁷",
+        "C": "−3⁸",
+        "D": "3⁸"
+      },
+      "answer": "A",
+      "explanation": "ar³ = a²r² gives r = a = −3, so a₇ = −3 × 3⁶ = −3⁷.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequences-q33",
+      "text": "A G.P. has first term 7, nth term 448 and sum of the first n terms 889. What is its fifth term?",
+      "options": {
+        "A": "112",
+        "B": "211",
+        "C": "114",
+        "D": "127"
+      },
+      "answer": "A",
+      "explanation": "Sₙ = (448r − 7)/(r − 1) = 889 gives r = 2, so a₅ = 7 × 2⁴ = 112.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequences-q34",
+      "text": "If the kth term of the arithmetic progression 25, 50, 75, 100, … is 1000, then k is:",
+      "options": {
+        "A": "20",
+        "B": "30",
+        "C": "40",
+        "D": "50"
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequences-q35",
+      "text": "Two arithmetic progressions have the same common difference. Their first terms are 3 and 8. What is the difference between their 100th terms?",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "3"
+      },
+      "answer": "B",
+      "explanation": "The same d cancels, so the gap stays 8 − 3 = 5.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequences-q36",
+      "text": "A geometric sequence has G₅ = −4 and G₁₀ = 1/8. What is G₁?",
+      "options": {
+        "A": "1/32",
+        "B": "−1/16",
+        "C": "−64",
+        "D": "−24"
+      },
+      "answer": "C",
+      "explanation": "r⁵ = −1/32, so r = −1/2 and G₁ = −4/(1/16) = −64.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequences-q37",
+      "text": "Which of the following is an arithmetic sequence?",
+      "options": {
+        "A": "aₙ = 5 − 2n",
+        "B": "aₙ = n² + 1",
+        "C": "aₙ = n²",
+        "D": "aₙ = (−1)ⁿ"
+      },
+      "answer": "A",
+      "explanation": "Constant difference −2.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequences-q38",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q18.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "mathematics-sequences-q39",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q19.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "mathematics-sequences-q40",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q21.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "mathematics-sequences-q41",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q34.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "mathematics-sequences-q42",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q1.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "Mulatu numbers (named after the Ethiopian mathematician Prof. Mulatu Lemma) start 4, 1 and then each term is the sum of the two before: 4, 1, 5, 6, 11, 17, 28, 45, 73, 118. The 10th term is 118.",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequences-q43",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q14.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "From aₚ = q and aₚ₊q = 0 the common difference is d = −1. Then a_q = aₚ + (q − p)d = q − q + p = p.",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequences-q44",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q15.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "A constant non-zero sequence is arithmetic (d = 0) and geometric (r = 1).",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequences-q45",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q18.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "a₃ = −1 + 2 + 3 = 4, a₄ = 6, a₅ = 19, a₆ = 37, a₇ = 37 + 38 + 7 = 82.",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequences-q46",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q42.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequences-q47",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q48.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

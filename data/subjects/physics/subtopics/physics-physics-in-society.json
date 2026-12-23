@@ -1,0 +1,280 @@
+{
+  "id": "physics-physics-in-society",
+  "summary": "Why physics matters to society, how physicists work together, how physics knowledge is built, careers that use physics, and where physics research is today.",
+  "keyPoints": [
+    "Physics drives technology: electricity, transport, communication, medicine, energy and agriculture.",
+    "Physicists share and check work through communities: universities, research institutes, societies and journals.",
+    "Physics knowledge is built by the scientific method: observe, ask, hypothesise, test, analyse, conclude, share.",
+    "A theory is a well-tested explanation; a law describes a pattern that is always observed.",
+    "Physics opens many careers: engineering, medicine, teaching, energy, aviation, IT, research."
+  ],
+  "notes": [
+    {
+      "heading": "Why physics matters to society",
+      "body": "Most modern technology began as physics:\n• Energy: hydroelectric dams such as GERD turn the energy of falling water into electricity.\n• Communication: phones, radio, TV and the internet use electromagnetic waves and electronics.\n• Transport: cars, trains and aircraft depend on mechanics, heat engines and materials.\n• Health: X-rays, ultrasound, CT and MRI scans, radiotherapy.\n• Agriculture and industry: pumps, irrigation, machines, weather forecasting, quality control and standards.\n\nPhysics also helps societies deal with problems such as energy shortages and climate change."
+    },
+    {
+      "heading": "Physics communities",
+      "body": "Physicists rarely work alone. They work in universities, research institutes, industry and national bodies. They form professional societies (for example the Ethiopian Physical Society), publish results in journals and present at conferences.\n\nThe roles of these communities include: sharing new results, checking each other's work (peer review), training new physicists, setting standards, and advising governments."
+    },
+    {
+      "heading": "How physics knowledge is made",
+      "body": "Physics advances through the scientific method:\n1. Observe something and ask a question.\n2. Form a hypothesis: a possible explanation that can be tested.\n3. Test it with a controlled experiment, changing one variable (the independent variable), measuring another (the dependent variable), and keeping the rest constant (controlled variables).\n4. Analyse the data (tables, graphs).\n5. Draw a conclusion, then share it so others can repeat the experiment.\n\nKey words:\n• Hypothesis: a testable guess.\n• Theory: a broad explanation supported by many experiments (for example the kinetic theory of matter).\n• Law: a statement of a pattern that is always observed, often as an equation (for example Newton's laws).\n• Model: a simplified picture used to explain or predict.\n\nScience is self-correcting: if new evidence disagrees with a theory, the theory is changed or replaced."
+    },
+    {
+      "heading": "Careers and current physics",
+      "body": "Studying physics prepares you for engineering (civil, electrical, mechanical), medicine and medical physics, teaching, aviation, telecommunications, IT, energy, meteorology, architecture and research.\n\nCurrent physics research includes: renewable energy (solar cells, wind), nanotechnology and new materials, lasers and photonics, space science and satellites, quantum computing, particle physics, and climate and Earth science."
+    },
+    {
+      "heading": "Physics and technology in Ethiopia",
+      "body": "Physics knowledge underpins many technologies central to Ethiopia's development:\n- **Electricity generation**: hydropower (GERD, Gibe III), wind farms (Adama, Ashegoda), geothermal (Aluto Langano) and solar — all rely on electromagnetic induction and energy conversion.\n- **Transport**: the electric **Addis Ababa light rail** and the **Addis–Djibouti electric railway**; Ethiopian Airlines (aerodynamics, jet engines, navigation).\n- **Communications**: mobile networks and the internet (electromagnetic waves, fibre optics, satellites); **Ethiopian Space Science and Geospatial Institute** (ESSGI), the **Entoto Observatory**, and the ETRSS-1 satellite (2019) for weather and crop monitoring.\n- **Health**: X-rays, ultrasound, CT and MRI scanners, radiotherapy (e.g. at Tikur Anbessa Hospital).\n- **Agriculture**: solar water pumps, irrigation, remote sensing.\n- **Construction**: physics of materials, structures, and earthquake safety (the Rift Valley is seismically active).\n\nThe **Ethiopian Physical Society** promotes physics education and research; universities such as Addis Ababa, Jimma, Bahir Dar and Mekelle train physicists and engineers."
+    },
+    {
+      "heading": "Physics, environment and ethics",
+      "body": "Physics helps society tackle environmental challenges:\n- **Renewable energy**: hydropower (GERD — about 5 150 MW installed capacity planned, Africa's largest dam), wind (Adama I and II, Ashegoda), geothermal (Aluto Langano, Corbetti, Tulu Moye) and **solar** home systems that light rural homes.\n- **Energy efficiency**: LED lighting, improved cookstoves (better heat transfer reduces firewood use), insulation.\n- **Climate science**: physical models of the atmosphere and oceans predict warming and rainfall changes; satellites monitor drought, forests and crops.\n- **Pollution monitoring**: instruments measure air quality, radiation and noise.\n\n**Ethical questions** arise from physics-based technologies:\n- **Nuclear weapons** versus peaceful nuclear energy and medicine.\n- **Radiation safety** for patients and workers.\n- **Electronic waste** from discarded phones and computers.\n- **Privacy** concerns from surveillance and communication technologies.\n- **Access**: making sure rural communities benefit from electricity and the internet.\nScientists have a responsibility to communicate honestly about benefits and risks."
+    },
+    {
+      "heading": "Physics in daily Ethiopian life",
+      "body": "- **Cooking**: a *mitad* (electric injera stove) uses the heating effect of current; clay pots and insulated baskets use conduction and insulation; pressure cookers raise the boiling point.\n- **Transport**: bajaj (three-wheelers), buses and trucks use engines (thermodynamics), brakes (friction), and tyres (pressure); the light rail and the Addis–Djibouti railway use electric motors.\n- **Communication**: mobile phones (radio waves and microwaves), Ethio Telecom and Safaricom towers, fibre optics.\n- **Farming**: water pumps, irrigation pressure, levers (ploughs, *maresha*), grain mills, solar dryers.\n- **Health**: thermometers, blood-pressure gauges, X-ray and ultrasound machines.\n- **Home**: electricity meters (kWh), fuses and circuit breakers, mirrors, spectacles.\nRecognising physics around you makes exam questions easier to understand."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-physics-in-society-fc1",
+      "front": "What is a hypothesis?",
+      "back": "A possible explanation that can be tested by experiment."
+    },
+    {
+      "id": "physics-physics-in-society-fc2",
+      "front": "Theory vs law",
+      "back": "A law describes a pattern that always happens (often as an equation). A theory explains why, and is supported by much evidence."
+    },
+    {
+      "id": "physics-physics-in-society-fc3",
+      "front": "Independent variable",
+      "back": "The variable the experimenter deliberately changes."
+    },
+    {
+      "id": "physics-physics-in-society-fc4",
+      "front": "Dependent variable",
+      "back": "The variable that is measured to see how it responds."
+    },
+    {
+      "id": "physics-physics-in-society-fc5",
+      "front": "Controlled variables",
+      "back": "Variables kept constant so the test is fair."
+    },
+    {
+      "id": "physics-physics-in-society-fc6",
+      "front": "What is peer review?",
+      "back": "Other scientists checking a piece of work before it is published."
+    },
+    {
+      "id": "physics-physics-in-society-fc7",
+      "front": "Name four areas of daily life that depend on physics",
+      "back": "Any of: energy/electricity, communication, transport, medicine, agriculture, weather forecasting."
+    },
+    {
+      "id": "physics-physics-in-society-fc8",
+      "front": "Physics principle behind generators",
+      "back": "Electromagnetic induction."
+    },
+    {
+      "id": "physics-physics-in-society-fc9",
+      "front": "Ethiopian observatory",
+      "back": "Entoto Observatory (near Addis Ababa)."
+    },
+    {
+      "id": "physics-physics-in-society-fc10",
+      "front": "Medical imaging using sound",
+      "back": "Ultrasound."
+    }
+  ],
+  "questions": [
+    {
+      "text": "In an experiment testing how the length of a pendulum affects its period, the length is the:",
+      "options": {
+        "A": "dependent variable",
+        "B": "controlled variable",
+        "C": "conclusion",
+        "D": "independent variable"
+      },
+      "answer": "D",
+      "explanation": "The length is what the experimenter changes on purpose, so it is the independent variable. The period is measured (dependent).",
+      "id": "physics-physics-in-society-q1"
+    },
+    {
+      "text": "A well-tested explanation of a wide range of observations is called a:",
+      "options": {
+        "A": "hypothesis",
+        "B": "guess",
+        "C": "theory",
+        "D": "variable"
+      },
+      "answer": "C",
+      "explanation": "A theory is broad and supported by many experiments. A hypothesis is a single testable idea.",
+      "id": "physics-physics-in-society-q2"
+    },
+    {
+      "text": "Which step comes immediately after forming a hypothesis?",
+      "options": {
+        "A": "Publishing the result",
+        "B": "Testing it with an experiment",
+        "C": "Making an observation",
+        "D": "Writing a law"
+      },
+      "answer": "B",
+      "explanation": "A hypothesis must be tested by experiment before any conclusion can be drawn.",
+      "id": "physics-physics-in-society-q3"
+    },
+    {
+      "text": "Checking of a scientist's work by other experts before publication is called:",
+      "options": {
+        "A": "peer review",
+        "B": "hypothesis",
+        "C": "observation",
+        "D": "modelling"
+      },
+      "answer": "A",
+      "explanation": "Peer review is how physics communities keep published work reliable.",
+      "id": "physics-physics-in-society-q4"
+    },
+    {
+      "text": "Which of the following is mainly an application of physics to energy production?",
+      "options": {
+        "A": "A school library",
+        "B": "A hydroelectric dam",
+        "C": "A coffee farm",
+        "D": "A history museum"
+      },
+      "answer": "B",
+      "explanation": "Hydroelectric dams convert the gravitational potential energy of water into electrical energy.",
+      "id": "physics-physics-in-society-q5"
+    },
+    {
+      "text": "Why should only one variable be changed at a time in an experiment?",
+      "options": {
+        "A": "So any change in the result can be linked to that variable",
+        "B": "To finish faster",
+        "C": "Because there is only one variable in nature",
+        "D": "To avoid using graphs"
+      },
+      "answer": "A",
+      "explanation": "If several variables change together you cannot tell which one caused the effect.",
+      "id": "physics-physics-in-society-q6"
+    },
+    {
+      "text": "If new, reliable evidence disagrees with an accepted theory, scientists should:",
+      "options": {
+        "A": "ignore the evidence",
+        "B": "stop doing experiments",
+        "C": "revise or replace the theory",
+        "D": "turn the theory into a law"
+      },
+      "answer": "C",
+      "explanation": "Science is self-correcting: theories change when evidence demands it.",
+      "id": "physics-physics-in-society-q7"
+    },
+    {
+      "text": "Fibre optic cables carry information using:",
+      "options": {
+        "A": "sound waves",
+        "B": "electric current only",
+        "C": "light (total internal reflection)",
+        "D": "magnetism"
+      },
+      "answer": "C",
+      "explanation": "TIR.",
+      "id": "physics-physics-in-society-q8"
+    },
+    {
+      "text": "The Addis–Djibouti railway is powered by:",
+      "options": {
+        "A": "diesel only",
+        "B": "electricity",
+        "C": "steam",
+        "D": "solar sails"
+      },
+      "answer": "B",
+      "explanation": "Electric.",
+      "id": "physics-physics-in-society-q9"
+    },
+    {
+      "text": "Which medical technology uses X-rays?",
+      "options": {
+        "A": "CT scan",
+        "B": "Ultrasound",
+        "C": "Stethoscope",
+        "D": "Thermometer"
+      },
+      "answer": "A",
+      "explanation": "CT.",
+      "id": "physics-physics-in-society-q10"
+    },
+    {
+      "text": "Ethiopia's satellite launched in 2019 is used mainly for:",
+      "options": {
+        "A": "TV broadcasting",
+        "B": "military weapons",
+        "C": "GPS",
+        "D": "Earth observation (weather, crops)"
+      },
+      "answer": "D",
+      "explanation": "ETRSS-1.",
+      "id": "physics-physics-in-society-q11"
+    },
+    {
+      "text": "Wind turbines convert:",
+      "options": {
+        "A": "heat into light",
+        "B": "kinetic energy of wind into electrical energy",
+        "C": "chemical into electrical",
+        "D": "nuclear into thermal"
+      },
+      "answer": "B",
+      "explanation": "Induction.",
+      "id": "physics-physics-in-society-q12"
+    },
+    {
+      "id": "physics-physics-in-society-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q3.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-physics-in-society-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q4.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-physics-in-society-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q11.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

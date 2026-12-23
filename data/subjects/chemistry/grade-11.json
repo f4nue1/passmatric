@@ -1,0 +1,163 @@
+{
+  "subject": "chemistry",
+  "grade": 11,
+  "book": "Chemistry Student Textbook, Grade 11 (new curriculum)",
+  "units": [
+    {
+      "number": 1,
+      "title": "Atomic Structure and Periodic Properties of the Elements",
+      "sections": [
+        {
+          "number": "1.1",
+          "title": "Introduction"
+        },
+        {
+          "number": "1.2",
+          "title": "Dalton's Atomic Theory and the Modern Atomic Theory"
+        },
+        {
+          "number": "1.3",
+          "title": "Early Experiments to Characterize the Atom"
+        },
+        {
+          "number": "1.4",
+          "title": "Make-up of the Nucleus"
+        },
+        {
+          "number": "1.5",
+          "title": "Electromagnetic Radiation and Atomic Spectra"
+        },
+        {
+          "number": "1.6",
+          "title": "The Quantum Mechanical Model of the Atom"
+        },
+        {
+          "number": "1.7",
+          "title": "Electronic Configurations and Orbital Diagrams"
+        },
+        {
+          "number": "1.8",
+          "title": "Electronic Configurations and the Periodic Table of the Elements"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Chemical Bonding",
+      "sections": [
+        {
+          "number": "2.1",
+          "title": "Introduction"
+        },
+        {
+          "number": "2.2",
+          "title": "Ionic Bonds"
+        },
+        {
+          "number": "2.3",
+          "title": "Covalent Bonds and Molecular Geometry"
+        },
+        {
+          "number": "2.4",
+          "title": "Metallic Bonding"
+        },
+        {
+          "number": "2.5",
+          "title": "Chemical Bonding Theories"
+        },
+        {
+          "number": "2.6",
+          "title": "Types of Crystal"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Physical States of Matter",
+      "sections": [
+        {
+          "number": "3.1",
+          "title": "Introduction"
+        },
+        {
+          "number": "3.2",
+          "title": "Kinetic Theory and Properties of Matter"
+        },
+        {
+          "number": "3.3",
+          "title": "The Gaseous State"
+        },
+        {
+          "number": "3.4",
+          "title": "The Liquid State"
+        },
+        {
+          "number": "3.5",
+          "title": "The Solid State"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Chemical Kinetics",
+      "sections": [
+        {
+          "number": "4.1",
+          "title": "Introduction"
+        },
+        {
+          "number": "4.2",
+          "title": "The Rate of a Reaction"
+        },
+        {
+          "number": "4.3",
+          "title": "Factors Affecting the Rate of a Chemical Reaction"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Chemical Equilibrium",
+      "sections": [
+        {
+          "number": "5.1",
+          "title": "Introduction"
+        },
+        {
+          "number": "5.2",
+          "title": "Chemical Equilibrium"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Some Important Oxygen-Containing Organic Compounds",
+      "sections": [
+        {
+          "number": "6.1",
+          "title": "Introduction"
+        },
+        {
+          "number": "6.2",
+          "title": "Alcohols and Ethers"
+        },
+        {
+          "number": "6.3",
+          "title": "Aldehydes and Ketones"
+        },
+        {
+          "number": "6.4",
+          "title": "Carboxylic Acids"
+        },
+        {
+          "number": "6.5",
+          "title": "Esters"
+        },
+        {
+          "number": "6.6",
+          "title": "Fats and Oils"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "id": "scholastic-aptitude-verbal-analogies",
+  "summary": "Solving word analogies by identifying the exact relationship in the first pair and applying it to the second.",
+  "keyPoints": [
+    "Format: A : B :: C : D, read 'A is to B as C is to D'.",
+    "Make a bridge sentence: 'A thermometer measures temperature' → 'A ___ measures ___'.",
+    "Keep the order: if the first pair is part : whole, the answer must also be part : whole.",
+    "Common types: synonym, antonym, part–whole, tool–function, worker–tool, cause–effect, degree, young–adult, category–member, product–source.",
+    "If two answers fit, make the bridge sentence more specific."
+  ],
+  "notes": [
+    {
+      "heading": "Examples",
+      "body": "Thermometer : Temperature :: Scale : Weight (measures).\nCaterpillar : Butterfly :: Tadpole : Frog (young stage).\nDrought : Famine :: Flood : Damage (cause–effect).\nWhisper : Shout :: Drizzle : Downpour (degree)."
+    },
+    {
+      "heading": "Traps",
+      "body": "Options that use the right words in the wrong order, or that share a topic but not the relationship."
+    },
+    {
+      "heading": "Relationship types to recognise",
+      "body": "- **Synonym**: brave : courageous\n- **Antonym**: generous : stingy\n- **Part : whole**: wheel : car; chapter : book\n- **Whole : part**: tree : branch\n- **Cause : effect**: virus : disease; study : success\n- **Worker : tool**: surgeon : scalpel; painter : brush\n- **Worker : product**: poet : poem; potter : pot\n- **Worker : place**: pilot : cockpit; judge : court\n- **Function**: knife : cut; pen : write\n- **Degree**: drizzle : downpour; whisper : shout; happy : ecstatic\n- **Young : adult**: kid : goat; foal : horse\n- **Male : female**: bull : cow; lion : lioness\n- **Group : member**: herd : cattle (cow); flock : sheep; swarm : bees\n- **Symbol : meaning**: dove : peace\n- **Measure**: thermometer : temperature; ammeter : current"
+    },
+    {
+      "heading": "Bridge sentences",
+      "body": "Make a precise **bridge sentence** for the first pair, then test each option.\n\nExample: *Hunger : food :: thirst : ?*\n- Bridge: *Hunger is satisfied by food.* → *Thirst is satisfied by **water***.\n\nExample: *Author : novel :: composer : ?*\n- Bridge: *An author creates a novel.* → *A composer creates a **symphony***.\n\nIf two options fit, make the bridge **more specific**: *A puppy is a young dog* → *a **kitten** is a young cat* (not 'small cat').\n\n**Order matters**: if the stem is *tool : worker*, the answer must also be *tool : worker*."
+    },
+    {
+      "heading": "Traps to avoid",
+      "body": "1. **Reversed order**: *calf : cow* ≠ *cow : calf*.\n2. **Same topic, different relationship**: *doctor : patient* vs *doctor : hospital*.\n3. **Weak associations**: words that 'go together' but don't share the exact relationship.\n4. **Word class mismatch**: noun : verb pairs must match noun : verb.\n5. **Degree confusion**: *warm : hot* (smaller : larger) — the answer must follow the same direction (*cool : cold*, not *cold : cool*)."
+    },
+    {
+      "heading": "Practice set: verbal analogies",
+      "body": "**Choose the pair that best expresses the same relationship** (answers below):\n\n1. **AUTHOR : NOVEL ::** (a) reader : book (b) composer : symphony (c) actor : stage (d) teacher : school\n2. **THIRSTY : DRINK ::** (a) tired : sleep (b) hungry : cook (c) cold : snow (d) happy : laugh\n3. **PETAL : FLOWER ::** (a) leaf : tree (b) branch : root (c) seed : fruit (d) grass : field\n4. **BRAVE : COWARDLY ::** (a) honest : truthful (b) wise : foolish (c) rich : wealthy (d) calm : quiet\n5. **ARCHITECT : BLUEPRINT ::** (a) builder : brick (b) chef : recipe (c) farmer : crop (d) tailor : needle\n6. **DROP : FLOOD ::** (a) spark : fire (b) wave : ocean (c) rain : cloud (d) river : lake\n7. **KNIFE : SHARP ::** (a) feather : light (b) rock : grey (c) water : cold (d) paper : white\n8. **SCALES : FISH ::** (a) wings : bird (b) feathers : bird (c) claws : cat (d) fins : shark\n9. **DOCTOR : DIAGNOSIS ::** (a) judge : verdict (b) lawyer : court (c) patient : illness (d) police : thief\n10. **ANNOYED : FURIOUS ::** (a) sad : happy (b) warm : hot (c) small : big (d) cold : ice\n\n**Answers and bridge sentences**:\n1. **(b)** — *An author creates a novel; a composer creates a symphony.* (creator : creation)\n2. **(a)** — *If you are thirsty, you drink; if you are tired, you sleep.* (need : action that satisfies it). (b) is weaker: when hungry you **eat**, not necessarily cook.\n3. **(a)** — *A petal is part of a flower; a leaf is part of a tree.* (part : whole)\n4. **(b)** — **antonyms**.\n5. **(b)** — *An architect prepares a blueprint (a plan) before building; a chef follows a recipe (a plan) before cooking.* (worker : plan used)\n6. **(a)** — *A drop is a tiny beginning that can grow into a flood; a spark can grow into a fire.* (small start : large result)\n7. **(a)** — *Sharpness is a defining characteristic of a knife; lightness is a defining characteristic of a feather.* (object : essential quality). Rock/water/paper colour or temperature are not defining.\n8. **(b)** — *Scales cover the body of a fish; feathers cover the body of a bird.* (body covering). Wings and fins are organs of movement, not coverings.\n9. **(a)** — *A doctor makes a diagnosis (professional judgement); a judge gives a verdict.* (professional : decision)\n10. **(b)** — *Furious is a stronger degree of annoyed; hot is a stronger degree of warm.* (degree). (a) and (c) are antonyms."
+    },
+    {
+      "heading": "Advanced analogy relationships and tips",
+      "body": "Beyond basic synonyms and antonyms, harder tests use more subtle relationships:\n\n**1. Lack of / absence**: *Bald : Hair ::* Barren : Fertility; Dark : Light; Silent : Sound. (*A bald head lacks hair.*)\n\n**2. Characteristic action**: *Bird : Fly ::* Fish : Swim; Snake : Slither; Kangaroo : Hop.\n\n**3. Sequence / stage**: *Caterpillar : Butterfly ::* Tadpole : Frog; Bud : Flower; Child : Adult.\n\n**4. Tool and user**: *Scalpel : Surgeon ::* Chisel : Sculptor; Stethoscope : Doctor; Gavel : Judge.\n\n**5. Product and raw material**: *Bread : Flour ::* Paper : Wood (pulp); Cheese : Milk; Glass : Sand; Butter : Cream.\n\n**6. Measuring instrument**: *Barometer : Pressure ::* Thermometer : Temperature; Odometer : Distance; Seismograph : Earthquakes; Hygrometer : Humidity; Anemometer : Wind speed.\n\n**7. Study of**: *Biology : Life ::* Geology : Rocks/Earth; Astronomy : Stars; Botany : Plants; Zoology : Animals; Entomology : Insects; Ornithology : Birds; Seismology : Earthquakes.\n\n**8. Group / collective**: *Sheep : Flock ::* Cattle : Herd; Fish : School; Bees : Swarm; Wolves : Pack; Lions : Pride.\n\n**9. Male / female / young**: *Bull : Cow : Calf ::* Ram : Ewe : Lamb; Stallion : Mare : Foal; Cock (rooster) : Hen : Chick.\n\n**10. Home**: *Bee : Hive ::* Bird : Nest; Horse : Stable; Dog : Kennel; Lion : Den; Spider : Web.\n\n**11. Symbol / representation**: *Dove : Peace ::* Scales : Justice; Red Cross : Medical aid.\n\n**Tips for difficult items**:\n- If **several options fit** your bridge sentence, make it **more precise** (*A knife cuts* → *A knife is a tool designed for cutting*).\n- Check the **direction**: *Calf : Cow* (young : adult) ≠ *Cow : Calf*.\n- Check the **word class**: if the first pair is noun : verb, the answer should also be noun : verb.\n- Don't be distracted by options that share a **topic** with the question (e.g. medical words) but not the **relationship**.\n- When stuck, **eliminate** pairs with no clear relationship at all — they cannot be correct."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "scholastic-aptitude-verbal-analogies-fc1",
+      "front": "Bridge sentence",
+      "back": "A sentence describing the relationship in the first pair."
+    },
+    {
+      "id": "scholastic-aptitude-verbal-analogies-fc2",
+      "front": "Thermometer : temperature :: barometer : ?",
+      "back": "pressure."
+    },
+    {
+      "id": "scholastic-aptitude-verbal-analogies-fc3",
+      "front": "Calf : cow :: foal : ?",
+      "back": "horse."
+    },
+    {
+      "id": "scholastic-aptitude-verbal-analogies-fc4",
+      "front": "Drizzle : downpour relationship",
+      "back": "Degree (small to large)."
+    },
+    {
+      "id": "scholastic-aptitude-verbal-analogies-fc5",
+      "front": "Why keep order in analogies?",
+      "back": "Reversed pairs show a different relationship."
+    },
+    {
+      "id": "scholastic-aptitude-verbal-analogies-fc6",
+      "front": "Flock : sheep :: swarm : ?",
+      "back": "bees."
+    },
+    {
+      "id": "scholastic-aptitude-verbal-analogies-fc7",
+      "front": "Poet : poem :: potter : ?",
+      "back": "pot."
+    },
+    {
+      "id": "scholastic-aptitude-verbal-analogies-fc8",
+      "front": "Drizzle : downpour :: whisper : ?",
+      "back": "shout."
+    },
+    {
+      "id": "scholastic-aptitude-verbal-analogies-fc9",
+      "front": "Foal : horse :: kid : ?",
+      "back": "goat."
+    },
+    {
+      "id": "scholastic-aptitude-verbal-analogies-fc10",
+      "front": "Ammeter : current :: voltmeter : ?",
+      "back": "voltage."
+    },
+    {
+      "id": "scholastic-aptitude-verbal-analogies-fc11",
+      "front": "Dove : peace (relationship)",
+      "back": "Symbol : meaning."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Pen : Write :: Knife : ___",
+      "options": {
+        "A": "Sharp",
+        "B": "Kitchen",
+        "C": "Metal",
+        "D": "Cut"
+      },
+      "answer": "D",
+      "explanation": "Tool : function.",
+      "id": "scholastic-aptitude-verbal-analogies-q1"
+    },
+    {
+      "text": "Lion : Pride :: Fish : ___",
+      "options": {
+        "A": "Water",
+        "B": "Fin",
+        "C": "School",
+        "D": "Sea"
+      },
+      "answer": "C",
+      "explanation": "A group of fish is a school.",
+      "id": "scholastic-aptitude-verbal-analogies-q2"
+    },
+    {
+      "text": "Hunger : Eat :: Thirst : ___",
+      "options": {
+        "A": "Water",
+        "B": "Drink",
+        "C": "Dry",
+        "D": "Cup"
+      },
+      "answer": "B",
+      "explanation": "Need : action.",
+      "id": "scholastic-aptitude-verbal-analogies-q3"
+    },
+    {
+      "text": "Kilogram : Mass :: Metre : ___",
+      "options": {
+        "A": "Weight",
+        "B": "Time",
+        "C": "Speed",
+        "D": "Length"
+      },
+      "answer": "D",
+      "explanation": "Unit : quantity.",
+      "id": "scholastic-aptitude-verbal-analogies-q4"
+    },
+    {
+      "text": "Painter : Brush :: Farmer : ___",
+      "options": {
+        "A": "Field",
+        "B": "Crop",
+        "C": "Plough",
+        "D": "Cow"
+      },
+      "answer": "C",
+      "explanation": "Worker : tool.",
+      "id": "scholastic-aptitude-verbal-analogies-q5"
+    },
+    {
+      "text": "Seed : Tree :: Egg : ___",
+      "options": {
+        "A": "Bird",
+        "B": "Shell",
+        "C": "Nest",
+        "D": "Yolk"
+      },
+      "answer": "A",
+      "explanation": "Develops into.",
+      "id": "scholastic-aptitude-verbal-analogies-q6"
+    },
+    {
+      "text": "Hunger : food :: thirst : ___",
+      "options": {
+        "A": "hot",
+        "B": "desert",
+        "C": "mouth",
+        "D": "drink/water"
+      },
+      "answer": "D",
+      "explanation": "Satisfied by.",
+      "id": "scholastic-aptitude-verbal-analogies-q7"
+    },
+    {
+      "text": "Surgeon : scalpel :: carpenter : ___",
+      "options": {
+        "A": "wood",
+        "B": "saw",
+        "C": "house",
+        "D": "table"
+      },
+      "answer": "B",
+      "explanation": "Tool.",
+      "id": "scholastic-aptitude-verbal-analogies-q8"
+    },
+    {
+      "text": "Kitten : cat :: puppy : ___",
+      "options": {
+        "A": "bark",
+        "B": "small",
+        "C": "dog",
+        "D": "pet"
+      },
+      "answer": "C",
+      "explanation": "Young.",
+      "id": "scholastic-aptitude-verbal-analogies-q9"
+    },
+    {
+      "text": "Herd : cattle :: pack : ___",
+      "options": {
+        "A": "wolves",
+        "B": "bees",
+        "C": "fish",
+        "D": "birds"
+      },
+      "answer": "A",
+      "explanation": "Group.",
+      "id": "scholastic-aptitude-verbal-analogies-q10"
+    },
+    {
+      "text": "Warm : hot :: cool : ___",
+      "options": {
+        "A": "warm",
+        "B": "cold",
+        "C": "ice",
+        "D": "breeze"
+      },
+      "answer": "B",
+      "explanation": "Degree.",
+      "id": "scholastic-aptitude-verbal-analogies-q11"
+    },
+    {
+      "text": "Judge : court :: teacher : ___",
+      "options": {
+        "A": "student",
+        "B": "book",
+        "C": "exam",
+        "D": "classroom"
+      },
+      "answer": "D",
+      "explanation": "Workplace.",
+      "id": "scholastic-aptitude-verbal-analogies-q12"
+    },
+    {
+      "id": "scholastic-aptitude-verbal-analogies-q13",
+      "text": "BIRD : NEST :: BEE : ?",
+      "options": {
+        "A": "Hive",
+        "B": "Honey",
+        "C": "Flower",
+        "D": "Sting"
+      },
+      "answer": "A",
+      "explanation": "A bird lives in a nest and a bee lives in a hive."
+    },
+    {
+      "id": "scholastic-aptitude-verbal-analogies-q14",
+      "text": "DOCTOR : HOSPITAL :: TEACHER : ?",
+      "options": {
+        "A": "Lesson",
+        "B": "Book",
+        "C": "Student",
+        "D": "School"
+      },
+      "answer": "D",
+      "explanation": "The pairs link a worker to their workplace."
+    },
+    {
+      "id": "scholastic-aptitude-verbal-analogies-q15",
+      "text": "HOT : COLD :: LIGHT : ?",
+      "options": {
+        "A": "Lamp",
+        "B": "Bright",
+        "C": "Dark",
+        "D": "Sun"
+      },
+      "answer": "C",
+      "explanation": "The pairs are opposites."
+    },
+    {
+      "id": "scholastic-aptitude-verbal-analogies-q16",
+      "text": "PEN : WRITE :: KNIFE : ?",
+      "options": {
+        "A": "Cut",
+        "B": "Sharp",
+        "C": "Kitchen",
+        "D": "Steel"
+      },
+      "answer": "A",
+      "explanation": "The pairs link a tool to what it is used for."
+    },
+    {
+      "id": "scholastic-aptitude-verbal-analogies-q17",
+      "text": "FINGER : HAND :: TOE : ?",
+      "options": {
+        "A": "Shoe",
+        "B": "Leg",
+        "C": "Nail",
+        "D": "Foot"
+      },
+      "answer": "D",
+      "explanation": "A finger is part of a hand and a toe is part of a foot."
+    },
+    {
+      "id": "scholastic-aptitude-verbal-analogies-q18",
+      "text": "AUTHOR : BOOK :: COMPOSER : ?",
+      "options": {
+        "A": "Singer",
+        "B": "Piano",
+        "C": "Music",
+        "D": "Orchestra"
+      },
+      "answer": "C",
+      "explanation": "An author creates a book and a composer creates music."
+    },
+    {
+      "id": "scholastic-aptitude-verbal-analogies-q19",
+      "text": "FISH : WATER :: CAMEL : ?",
+      "options": {
+        "A": "Caravan",
+        "B": "Hump",
+        "C": "Milk",
+        "D": "Desert"
+      },
+      "answer": "D",
+      "explanation": "Each animal is linked to the place it is adapted to live in."
+    },
+    {
+      "id": "scholastic-aptitude-verbal-analogies-q20",
+      "context": "Analogy: choose the option that best expresses a relationship similar to that of the stem.",
+      "text": "CALF : COW :: LAMB : ?",
+      "options": {
+        "A": "Sheep",
+        "B": "Horse",
+        "C": "Deer",
+        "D": "Goat"
+      },
+      "answer": "A",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-verbal-analogies-q21",
+      "text": "BOOK : PUBLISHER : : FILM : ?",
+      "options": {
+        "A": "Writer",
+        "B": "Editor",
+        "C": "Director",
+        "D": "Producer"
+      },
+      "answer": "D",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-verbal-analogies-q22",
+      "text": "TREMENDOUS: ENORMOUS::?",
+      "options": {
+        "A": "Sleep : Wake",
+        "B": "Draw : Paint",
+        "C": "Explore : Discover",
+        "D": "Think : Relate"
+      },
+      "answer": "C",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

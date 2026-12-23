@@ -1,0 +1,376 @@
+{
+  "id": "mathematics-probability",
+  "summary": "Experiments, sample spaces and events, probability of events, complementary, mutually exclusive and independent events, and conditional probability.",
+  "keyPoints": [
+    "P(E) = number of favourable outcomes / number of possible outcomes; 0 ≤ P(E) ≤ 1.",
+    "Complement: P(E′) = 1 − P(E).",
+    "Addition rule: P(A ∪ B) = P(A) + P(B) − P(A ∩ B); for mutually exclusive events P(A ∩ B) = 0.",
+    "Independent events: P(A ∩ B) = P(A) × P(B).",
+    "Conditional probability: P(A | B) = P(A ∩ B) / P(B)."
+  ],
+  "notes": [
+    {
+      "heading": "Sample spaces",
+      "body": "Tossing two coins: {HH, HT, TH, TT}. Rolling two dice: 36 outcomes; P(sum = 7) = 6/36 = 1/6.\nExperimental probability = frequency of the event / number of trials; it approaches theoretical probability with many trials."
+    },
+    {
+      "heading": "Examples",
+      "body": "A bag has 5 red and 3 blue balls. Two are drawn without replacement: P(both red) = (5/8)(4/7) = 5/14.\nWith replacement: (5/8)² = 25/64."
+    },
+    {
+      "heading": "Basic probability rules",
+      "body": "- P(E) = (number of favourable outcomes)/(total number of equally likely outcomes); 0 ≤ P(E) ≤ 1.\n- **Complement**: P(not E) = 1 − P(E).\n- **Addition rule**: P(A ∪ B) = P(A) + P(B) − P(A ∩ B). If **mutually exclusive**: P(A ∪ B) = P(A) + P(B).\n- **Independent events**: P(A ∩ B) = P(A) × P(B).\n- **Conditional probability**: P(A | B) = P(A ∩ B)/P(B).\n\nExample: a die is rolled. P(even or > 4) = P({2, 4, 5, 6}) = **4/6 = 2/3** (check: 3/6 + 2/6 − 1/6)."
+    },
+    {
+      "heading": "Two-stage experiments and tree diagrams",
+      "body": "**Tree diagrams**: multiply along branches, add between outcomes.\n\nExample: a bag has 3 red and 2 blue balls. Two are drawn **without replacement**.\n- P(both red) = 3/5 × 2/4 = **3/10**\n- P(one of each) = (3/5 × 2/4) + (2/5 × 3/4) = 6/20 + 6/20 = **3/5**\n\nWith replacement, the probabilities stay the same each draw: P(both red) = 3/5 × 3/5 = 9/25.\n\n**Two dice**: 36 outcomes. P(sum = 7) = 6/36 = **1/6**; P(sum = 12) = 1/36.\n**Coins**: 3 coins → 8 outcomes; P(exactly 2 heads) = 3/8.\n\nUsing combinations: P(2 aces from a 52-card deck) = ⁴C₂/⁵²C₂ = 6/1326 = 1/221."
+    },
+    {
+      "heading": "Rules: complement, addition and conditional probability",
+      "body": "**Probability** of an event E with equally likely outcomes: P(E) = (number of favourable outcomes)/(total outcomes). Always 0 ≤ P(E) ≤ 1; P(impossible) = 0; P(certain) = 1.\n\n**Complement**: P(not E) = P(E′) = 1 − P(E). P(at least one six in 3 rolls) = 1 − (5/6)³ = 91/216 ≈ 0.42.\n\n**Addition rule**: **P(A ∪ B) = P(A) + P(B) − P(A ∩ B)**.\n- From a deck of 52 cards: P(king or heart) = 4/52 + 13/52 − 1/52 = **16/52 = 4/13**.\n- **Mutually exclusive** events cannot happen together (P(A ∩ B) = 0), so P(A ∪ B) = P(A) + P(B). P(rolling 2 or 5) = 2/6.\n\n**Conditional probability**: P(A | B) = P(A ∩ B)/P(B) — the probability of A given that B has happened.\n- In a class, 60% study Biology, 25% study both Biology and Chemistry. P(Chemistry | Biology) = 0.25/0.6 ≈ **0.42**.\n- Two-way tables make this easy: of 40 students, 18 are girls, 12 of whom wear glasses. P(glasses | girl) = 12/18 = ⅔.\n\n**Multiplication rule**: P(A ∩ B) = P(A) × P(B | A).\n**Independent events**: one does not affect the other, so P(A ∩ B) = P(A) × P(B) and P(A | B) = P(A).\n- Tossing a coin and rolling a die: P(head and 6) = ½ × ⅙ = 1/12.\n- Independent vs mutually exclusive: events with non-zero probability can't be both.\n\n**Odds**: odds in favour of E = P(E) : P(E′). If P(E) = 0.2, odds in favour are 1 : 4.\n\n**Expected value**: E(X) = Σ x·P(x). A game pays 10 birr with probability 0.1 and costs 2 birr to play: expected gain = 10(0.1) − 2 = −1 birr per game."
+    },
+    {
+      "heading": "With and without replacement, and using counting",
+      "body": "**With replacement**: probabilities stay the same each draw (independent).\n**Without replacement**: the total (and possibly the favourable count) drops by one each draw (dependent).\n\n**Example**: a bag has 5 red and 3 blue balls. Two are drawn.\n- With replacement: P(both red) = 5/8 × 5/8 = **25/64**.\n- Without replacement: P(both red) = 5/8 × 4/7 = **20/56 = 5/14**.\n- P(one of each, without replacement) = P(RB) + P(BR) = 5/8 × 3/7 + 3/8 × 5/7 = 30/56 = **15/28**.\n- Check: P(both blue) = 3/8 × 2/7 = 6/56, and 20/56 + 30/56 + 6/56 = 1 ✓.\n\n**Tree diagrams**: multiply **along** branches, add **between** branches that give the same final event. Each set of branches from one point sums to 1.\n\n**Using combinations**: P = (ways to choose favourable)/(ways to choose any).\n- 3 cards from 52: P(all hearts) = ¹³C₃/⁵²C₃ = 286/22 100 ≈ **0.0129**.\n- A committee of 4 chosen at random from 6 men and 4 women: P(exactly 2 women) = ⁴C₂ × ⁶C₂/¹⁰C₄ = 6 × 15/210 = **3/7**.\n\n**Two dice**: 36 equally likely outcomes. P(sum = 7) = 6/36 = ⅙ (the most likely sum). P(sum ≥ 10) = 6/36. P(doubles) = ⅙.\n\n**Binomial probability**: n independent trials, success probability p: P(r successes) = ⁿCᵣ pʳ(1 − p)ⁿ⁻ʳ. P(exactly 2 heads in 5 tosses) = ¹⁰⁄₃₂ = **5/16**.\n\n**Experimental vs theoretical probability**: relative frequency = (number of times E occurred)/(number of trials). As the number of trials grows, relative frequency approaches the theoretical probability (law of large numbers).\n\n**Geometric probability**: a dart landing randomly on a 1 m square board hits a circle of radius 0.2 m with P = π(0.04)/1 ≈ 0.126."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Classical probability",
+      "formula": "P(E) = n(E)/n(S)",
+      "where": ""
+    },
+    {
+      "name": "Addition rule",
+      "formula": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)",
+      "where": ""
+    },
+    {
+      "name": "Conditional",
+      "formula": "P(A | B) = P(A ∩ B)/P(B)",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "P(A) = 0.5, P(B) = 0.4, P(A ∩ B) = 0.2. Find P(A ∪ B) and P(A | B). Are A and B independent?",
+      "solution": "P(A ∪ B) = 0.5 + 0.4 − 0.2 = 0.7. P(A | B) = 0.2/0.4 = 0.5 = P(A), so A and B are independent (also 0.5 × 0.4 = 0.2)."
+    },
+    {
+      "question": "Two dice are rolled. Find the probability that the sum is at least 10.",
+      "solution": "Sums 10: (4,6),(5,5),(6,4); 11: (5,6),(6,5); 12: (6,6) → 6 outcomes. P = 6/36 = 1/6."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-probability-fc1",
+      "front": "Probability of an event",
+      "back": "Favourable outcomes / total outcomes."
+    },
+    {
+      "id": "mathematics-probability-fc2",
+      "front": "Complement rule",
+      "back": "P(E′) = 1 − P(E)."
+    },
+    {
+      "id": "mathematics-probability-fc3",
+      "front": "Mutually exclusive events",
+      "back": "Cannot happen together: P(A ∩ B) = 0."
+    },
+    {
+      "id": "mathematics-probability-fc4",
+      "front": "Independent events",
+      "back": "P(A ∩ B) = P(A)P(B)."
+    },
+    {
+      "id": "mathematics-probability-fc5",
+      "front": "Conditional probability",
+      "back": "P(A | B) = P(A ∩ B)/P(B)."
+    },
+    {
+      "id": "mathematics-probability-fc6",
+      "front": "Outcomes when rolling two dice",
+      "back": "36."
+    },
+    {
+      "id": "mathematics-probability-fc7",
+      "front": "Addition rule",
+      "back": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)."
+    },
+    {
+      "id": "mathematics-probability-fc8",
+      "front": "P(not E)",
+      "back": "1 − P(E)."
+    },
+    {
+      "id": "mathematics-probability-fc9",
+      "front": "P(sum of 7 with two dice)",
+      "back": "1/6."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A die is rolled. P(a number greater than 4) =",
+      "options": {
+        "A": "1/3",
+        "B": "1/2",
+        "C": "2/3",
+        "D": "1/6"
+      },
+      "answer": "A",
+      "explanation": "{5, 6}.",
+      "id": "mathematics-probability-q1"
+    },
+    {
+      "text": "Two coins are tossed. P(at least one head) =",
+      "options": {
+        "A": "1/2",
+        "B": "1/4",
+        "C": "3/4",
+        "D": "1"
+      },
+      "answer": "C",
+      "explanation": "1 − P(TT).",
+      "id": "mathematics-probability-q2"
+    },
+    {
+      "text": "P(A) = 0.5, P(B) = 0.4, independent. P(A ∩ B) =",
+      "options": {
+        "A": "0.9",
+        "B": "0.1",
+        "C": "0.45",
+        "D": "0.2"
+      },
+      "answer": "D",
+      "explanation": "0.5 × 0.4.",
+      "id": "mathematics-probability-q3"
+    },
+    {
+      "text": "Two dice are rolled. P(sum = 10) =",
+      "options": {
+        "A": "1/12",
+        "B": "1/6",
+        "C": "1/9",
+        "D": "1/36"
+      },
+      "answer": "A",
+      "explanation": "(4,6), (5,5), (6,4): 3/36.",
+      "id": "mathematics-probability-q4"
+    },
+    {
+      "text": "P(A) = 0.6, P(B) = 0.5, P(A ∩ B) = 0.3. P(A ∪ B) =",
+      "options": {
+        "A": "1.1",
+        "B": "0.8",
+        "C": "0.3",
+        "D": "0.9"
+      },
+      "answer": "B",
+      "explanation": "0.6 + 0.5 − 0.3.",
+      "id": "mathematics-probability-q5"
+    },
+    {
+      "text": "P(A ∩ B) = 0.12 and P(B) = 0.4. P(A | B) =",
+      "options": {
+        "A": "0.3",
+        "B": "0.048",
+        "C": "0.52",
+        "D": "0.28"
+      },
+      "answer": "A",
+      "explanation": "0.12/0.4.",
+      "id": "mathematics-probability-q6"
+    },
+    {
+      "text": "A card is drawn from 52. P(king) =",
+      "options": {
+        "A": "1/52",
+        "B": "1/4",
+        "C": "4/13",
+        "D": "1/13"
+      },
+      "answer": "D",
+      "explanation": "4/52.",
+      "id": "mathematics-probability-q7"
+    },
+    {
+      "text": "A coin is tossed 3 times. P(all heads) =",
+      "options": {
+        "A": "1/8",
+        "B": "1/3",
+        "C": "3/8",
+        "D": "1/6"
+      },
+      "answer": "A",
+      "explanation": "(1/2)³.",
+      "id": "mathematics-probability-q8"
+    },
+    {
+      "text": "If P(rain) = 0.3, P(no rain) =",
+      "options": {
+        "A": "0.3",
+        "B": "1.3",
+        "C": "0",
+        "D": "0.7"
+      },
+      "answer": "D",
+      "explanation": "Complement.",
+      "id": "mathematics-probability-q9"
+    },
+    {
+      "text": "P(A) = 0.3, P(B) = 0.5, A and B mutually exclusive. P(A ∪ B) =",
+      "options": {
+        "A": "0.15",
+        "B": "0.65",
+        "C": "0.8",
+        "D": "0.2"
+      },
+      "answer": "C",
+      "explanation": "Add.",
+      "id": "mathematics-probability-q10"
+    },
+    {
+      "text": "A bag has 4 red and 6 green balls. Two drawn without replacement. P(both red) =",
+      "options": {
+        "A": "4/25",
+        "B": "2/15",
+        "C": "6/25",
+        "D": "1/5"
+      },
+      "answer": "B",
+      "explanation": "4/10 × 3/9.",
+      "id": "mathematics-probability-q11"
+    },
+    {
+      "text": "Two dice: P(doubles) =",
+      "options": {
+        "A": "1/36",
+        "B": "1/12",
+        "C": "1/3",
+        "D": "1/6"
+      },
+      "answer": "D",
+      "explanation": "6/36.",
+      "id": "mathematics-probability-q12"
+    },
+    {
+      "id": "mathematics-probability-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q35.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "9 of the 15 balls are not red: 9/15 = 3/5. (The worksheet key gives D, 2/5, which is the probability that the ball IS red.)",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-probability-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q37.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-probability-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q22.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-probability-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q45.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-probability-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q47.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-probability-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q33.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-probability-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q13.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-probability-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q47.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "mathematics-probability-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q50.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "id": "biology-immune-system",
+  "summary": "Defence against disease: barriers, phagocytes, lymphocytes and antibodies, types of immunity, vaccines, and immune disorders.",
+  "keyPoints": [
+    "First line of defence: skin, mucus, cilia, stomach acid, tears (lysozyme).",
+    "Second line: inflammation and phagocytes that engulf pathogens (non-specific).",
+    "Third line (specific): B lymphocytes make antibodies; T lymphocytes kill infected cells and help B cells.",
+    "Active immunity: your body makes antibodies (after infection or vaccination); passive immunity: antibodies are given (breast milk, injection).",
+    "Immune disorders: allergies, autoimmune diseases, immunodeficiency (HIV/AIDS)."
+  ],
+  "notes": [
+    {
+      "heading": "Antigens and antibodies",
+      "body": "An antigen is a foreign molecule that triggers an immune response. Antibodies are Y-shaped proteins that bind specific antigens, clumping pathogens and marking them for phagocytes. Memory cells give a faster, stronger secondary response."
+    },
+    {
+      "heading": "Vaccines",
+      "body": "A vaccine contains dead, weakened or parts of pathogens. It stimulates antibodies and memory cells without causing the disease. Ethiopia's routine programme includes BCG, polio, pentavalent, measles, rotavirus and pneumococcal vaccines. Herd immunity protects those who cannot be vaccinated."
+    },
+    {
+      "heading": "Types of immunity",
+      "body": "Natural active: after catching a disease. Artificial active: vaccination. Natural passive: antibodies from mother through placenta and breast milk. Artificial passive: antiserum injection (e.g. anti-rabies, antivenom). Passive immunity is quick but short-lived."
+    },
+    {
+      "heading": "Lines of defence",
+      "body": "**First line (non-specific barriers)**:\n- **Skin** — physical barrier.\n- **Mucus and cilia** in airways trap and sweep out microbes.\n- **Stomach acid** kills microbes in food.\n- **Tears and saliva** contain **lysozyme** (an enzyme that kills bacteria).\n- **Blood clotting** seals wounds.\n\n**Second line (non-specific)**:\n- **Phagocytes** engulf and digest pathogens (phagocytosis).\n- **Inflammation** (redness, swelling, heat) and **fever**.\n\n**Third line (specific immune response)** — **lymphocytes**:\n- **B lymphocytes** produce **antibodies** specific to each **antigen**. Antibodies clump pathogens (agglutination), neutralise toxins (antitoxins) and mark them for phagocytes.\n- **T lymphocytes**: helper T cells coordinate; killer T cells destroy infected cells.\n- **Memory cells** remain after infection → faster, stronger response next time (**immunity**)."
+    },
+    {
+      "heading": "Active vs passive immunity and vaccination",
+      "body": "- **Active immunity**: the body makes its own antibodies and memory cells — **long-lasting**.\n  - Natural: after catching a disease.\n  - Artificial: **vaccination**.\n- **Passive immunity**: ready-made antibodies are received — **short-term** (no memory cells).\n  - Natural: from mother via **placenta** and **breast milk** (colostrum).\n  - Artificial: antibody injections (antiserum/antivenom, e.g. for snake bite or rabies).\n\n**Vaccines** contain dead or weakened pathogens, inactivated toxins (toxoids) or parts of pathogens. They trigger a primary response and memory cells without causing illness.\n\n**Herd immunity**: when most people are vaccinated, disease spread is limited, protecting those who can't be vaccinated.\n\nEthiopia's routine childhood vaccines include BCG (TB), polio, pentavalent (DPT-HepB-Hib), PCV, rotavirus, measles, and HPV for girls.\n\n**Problems**: allergies (over-reaction to harmless antigens), autoimmune diseases, HIV/AIDS (destroys helper T cells), organ rejection."
+    },
+    {
+      "heading": "Phagocytes and lymphocytes: how they work",
+      "body": "**White blood cells (leucocytes)** defend the body.\n\n**Phagocytes** (neutrophils and macrophages) — **non-specific** defence:\n1. Attracted to the infection site by chemicals released by damaged cells and microbes.\n2. **Engulf** the pathogen (**phagocytosis**) into a vacuole.\n3. **Lysosomes** fuse with the vacuole and their enzymes digest the pathogen.\nPus contains dead phagocytes and bacteria. **Inflammation** (redness, heat, swelling, pain) brings more blood and phagocytes to the site; **fever** slows pathogen growth.\n\n**Lymphocytes** — **specific** immune response (made in bone marrow; mature in bone marrow (B cells) or thymus (T cells)):\n- **B lymphocytes** make **antibodies** — Y-shaped proteins whose binding sites fit one specific **antigen** (a molecule, usually a protein, on the pathogen's surface). Antibodies work by **agglutinating** (clumping) pathogens, **neutralising toxins** (antitoxins), marking pathogens for phagocytes, and bursting some bacteria.\n- **T helper cells** coordinate the response (the cells destroyed by HIV).\n- **T killer cells** destroy body cells infected with viruses and some cancer cells.\n- **Memory cells** remain for years after an infection.\n\n**Primary and secondary responses**:\n- **First exposure**: a slow response (days) with fewer antibodies — you may get ill.\n- **Second exposure**: memory cells respond **quickly** with a **much larger** amount of antibodies — the pathogen is destroyed before symptoms appear. This is **immunity**, and it explains why we usually catch measles or chickenpox only once."
+    },
+    {
+      "heading": "Vaccination schedule and immune disorders",
+      "body": "**How vaccines work**: a vaccine contains **antigens** from a pathogen that cannot cause disease — **weakened (attenuated)** live microbes (measles, oral polio, BCG), **killed** microbes, **toxoids** (inactivated toxins — tetanus, diphtheria), **subunits** (hepatitis B), or **mRNA** (some COVID-19 vaccines). The body makes antibodies and **memory cells**, so a later infection triggers a fast secondary response.\n\n**Herd immunity**: when a large proportion of a population is vaccinated, the pathogen cannot spread easily, protecting those who cannot be vaccinated (newborns, sick people). Smallpox was **eradicated** worldwide in 1980 (Ethiopia recorded among the last cases in 1976) and polio is close to eradication.\n\n**Ethiopia's routine immunisation** (Expanded Programme on Immunization) includes **BCG** and oral polio at birth; **pentavalent** (diphtheria, pertussis, tetanus, hepatitis B, *Haemophilus influenzae* type b), pneumococcal (PCV), **rotavirus** and polio at 6, 10 and 14 weeks; **measles** at 9 months and 15 months; and **HPV** vaccine for girls; tetanus vaccine for women of child-bearing age.\n\n**Passive immunity** (borrowed antibodies, short-lived — no memory cells):\n- **Natural**: antibodies cross the **placenta** and are in **breast milk** (especially colostrum).\n- **Artificial**: injected antibodies — **antivenom** for snakebite, **anti-rabies immunoglobulin**, tetanus antitoxin.\n\n**Immune system disorders**:\n- **Allergies**: an over-reaction to harmless antigens (pollen, dust, some foods) — hay fever, asthma, rashes; histamine release; treated with antihistamines.\n- **Autoimmune diseases**: the immune system attacks the body's own cells — type 1 diabetes, rheumatoid arthritis.\n- **Immunodeficiency**: weakened immunity — **HIV/AIDS**, malnutrition, chemotherapy.\n- **Transplant rejection**: the recipient's immune system attacks the donated organ — reduced by tissue matching and immunosuppressant drugs."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-immune-system-fc1",
+      "front": "First line of defence",
+      "back": "Physical and chemical barriers: skin, mucus, acid."
+    },
+    {
+      "id": "biology-immune-system-fc2",
+      "front": "Phagocytosis",
+      "back": "White blood cells engulfing and digesting pathogens."
+    },
+    {
+      "id": "biology-immune-system-fc3",
+      "front": "Antigen",
+      "back": "A foreign molecule that triggers an immune response."
+    },
+    {
+      "id": "biology-immune-system-fc4",
+      "front": "Antibody",
+      "back": "A protein made by B lymphocytes that binds a specific antigen."
+    },
+    {
+      "id": "biology-immune-system-fc5",
+      "front": "Active immunity",
+      "back": "The body makes its own antibodies and memory cells."
+    },
+    {
+      "id": "biology-immune-system-fc6",
+      "front": "Passive immunity",
+      "back": "Ready-made antibodies are received."
+    },
+    {
+      "id": "biology-immune-system-fc7",
+      "front": "How vaccines work",
+      "back": "They stimulate antibody and memory cell production without disease."
+    },
+    {
+      "id": "biology-immune-system-fc8",
+      "front": "Why is the secondary response faster?",
+      "back": "Memory cells recognise the antigen."
+    },
+    {
+      "id": "biology-immune-system-fc9",
+      "front": "Cells that make antibodies",
+      "back": "B lymphocytes."
+    },
+    {
+      "id": "biology-immune-system-fc10",
+      "front": "Memory cells",
+      "back": "Give a faster response on re-infection."
+    },
+    {
+      "id": "biology-immune-system-fc11",
+      "front": "Herd immunity",
+      "back": "Protection of a population when most are immune."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Antibodies are produced by:",
+      "options": {
+        "A": "red blood cells",
+        "B": "platelets",
+        "C": "phagocytes",
+        "D": "B lymphocytes"
+      },
+      "answer": "D",
+      "explanation": "B cells (plasma cells) make antibodies.",
+      "id": "biology-immune-system-q1"
+    },
+    {
+      "text": "A baby gets antibodies from breast milk. This is:",
+      "options": {
+        "A": "natural active immunity",
+        "B": "natural passive immunity",
+        "C": "artificial active immunity",
+        "D": "artificial passive immunity"
+      },
+      "answer": "B",
+      "explanation": "Ready-made antibodies from the mother.",
+      "id": "biology-immune-system-q2"
+    },
+    {
+      "text": "Vaccination provides:",
+      "options": {
+        "A": "artificial active immunity",
+        "B": "natural passive immunity",
+        "C": "no immunity",
+        "D": "artificial passive immunity"
+      },
+      "answer": "A",
+      "explanation": "The body makes its own antibodies.",
+      "id": "biology-immune-system-q3"
+    },
+    {
+      "text": "Which is part of the first line of defence?",
+      "options": {
+        "A": "Antibodies",
+        "B": "T cells",
+        "C": "Skin",
+        "D": "Memory cells"
+      },
+      "answer": "C",
+      "explanation": "A physical barrier.",
+      "id": "biology-immune-system-q4"
+    },
+    {
+      "text": "An allergy is:",
+      "options": {
+        "A": "a lack of immune response",
+        "B": "an overreaction of the immune system to a harmless substance",
+        "C": "a bacterial infection",
+        "D": "a vaccine"
+      },
+      "answer": "B",
+      "explanation": "E.g. hay fever caused by pollen.",
+      "id": "biology-immune-system-q5"
+    },
+    {
+      "text": "Immunity gained from vaccination is:",
+      "options": {
+        "A": "natural passive",
+        "B": "artificial active",
+        "C": "natural active",
+        "D": "artificial passive"
+      },
+      "answer": "B",
+      "explanation": "Body makes antibodies.",
+      "id": "biology-immune-system-q6"
+    },
+    {
+      "text": "Antibodies passed from mother to baby in breast milk give:",
+      "options": {
+        "A": "active immunity",
+        "B": "permanent immunity",
+        "C": "passive immunity",
+        "D": "no immunity"
+      },
+      "answer": "C",
+      "explanation": "Ready-made.",
+      "id": "biology-immune-system-q7"
+    },
+    {
+      "text": "Lysozyme in tears:",
+      "options": {
+        "A": "makes antibodies",
+        "B": "kills bacteria",
+        "C": "clots blood",
+        "D": "carries oxygen"
+      },
+      "answer": "B",
+      "explanation": "Enzyme.",
+      "id": "biology-immune-system-q8"
+    },
+    {
+      "text": "Phagocytes defend the body by:",
+      "options": {
+        "A": "making antibodies",
+        "B": "producing mucus",
+        "C": "engulfing pathogens",
+        "D": "releasing hormones"
+      },
+      "answer": "C",
+      "explanation": "Phagocytosis.",
+      "id": "biology-immune-system-q9"
+    },
+    {
+      "text": "Why is a second infection by the same pathogen usually milder?",
+      "options": {
+        "A": "The pathogen is weaker",
+        "B": "Antibiotics remain",
+        "C": "The skin is thicker",
+        "D": "Memory cells respond faster"
+      },
+      "answer": "D",
+      "explanation": "Memory.",
+      "id": "biology-immune-system-q10"
+    },
+    {
+      "text": "Antivenom for snake bite provides:",
+      "options": {
+        "A": "artificial passive immunity",
+        "B": "active immunity",
+        "C": "vaccination",
+        "D": "herd immunity"
+      },
+      "answer": "A",
+      "explanation": "Ready-made antibodies.",
+      "id": "biology-immune-system-q11"
+    },
+    {
+      "id": "biology-immune-system-q12",
+      "text": "Why people with HIV/AIDS get so many other infections? Because",
+      "options": {
+        "A": "More and more T- cells are invaded by the virus",
+        "B": "HIV/AIDS is a source of other pathogens that cause infection",
+        "C": "people with HIV/AIDS are immune to defend infection",
+        "D": "more and more T-cells are reproduced as a result of infection"
+      },
+      "answer": "A",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-immune-system-q13",
+      "text": "If an individual with blood type \"B\" receives a transfusion of type \"A\" blood, due to which antibodies is the most likely immune response?",
+      "options": {
+        "A": "Anti-A antibodies",
+        "B": "Anti-B antibodies",
+        "C": "Both Anti-A and Anti-B antibodies",
+        "D": "No immune response"
+      },
+      "answer": "A",
+      "explanation": "The official answer key gives B, which looks like a mistake; PassMatric worked out this answer. A person with blood group B has anti-A antibodies in their plasma. These attack the A antigens on the donated type A red cells, so the reaction is caused by anti-A antibodies.",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)",
+      "answerSource": "worked"
+    }
+  ]
+}

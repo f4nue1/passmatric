@@ -1,0 +1,363 @@
+{
+  "id": "physics-vector-products",
+  "summary": "Multiplying a vector by a scalar, the dot (scalar) product and the cross (vector) product.",
+  "keyPoints": [
+    "Multiplying a vector by a positive scalar changes its length; a negative scalar also reverses it.",
+    "Dot product: A·B = AB cos θ, which gives a scalar. Work is a dot product: W = F·d.",
+    "A·B = AxBx + AyBy + AzBz; perpendicular vectors have A·B = 0.",
+    "Cross product: |A × B| = AB sin θ, which gives a vector perpendicular to both (right-hand rule).",
+    "A × B = −(B × A); parallel vectors have A × B = 0. Torque is a cross product: τ = r × F."
+  ],
+  "notes": [
+    {
+      "heading": "Scalar times vector",
+      "body": "kA has magnitude |k|A. If k > 0 it points the same way as A; if k < 0 it points the opposite way.\n\nExample: F = ma. Mass is a positive scalar, so force and acceleration point the same way."
+    },
+    {
+      "heading": "Dot (scalar) product",
+      "body": "A·B = AB cos θ, where θ is the angle between A and B. The answer is a scalar.\n\n• θ = 0°: A·B = AB (largest)\n• θ = 90°: A·B = 0 (perpendicular)\n• θ = 180°: A·B = −AB\n\nWith components: A·B = AxBx + AyBy + AzBz. Since î·î = ĵ·ĵ = k̂·k̂ = 1 and î·ĵ = ĵ·k̂ = k̂·î = 0.\n\nThe dot product is commutative: A·B = B·A.\n\nUse it to find the angle between two vectors: cos θ = A·B ÷ (AB).\n\nPhysics example: work W = F·d = Fd cos θ. Only the part of the force along the motion does work."
+    },
+    {
+      "heading": "Cross (vector) product",
+      "body": "A × B is a vector with magnitude |A × B| = AB sin θ.\nIts direction is perpendicular to both A and B, given by the right-hand rule: point your fingers along A, curl them towards B, and your thumb shows A × B.\n\n• θ = 0° or 180° (parallel): A × B = 0\n• θ = 90°: |A × B| = AB (largest)\n\nOrder matters: A × B = −(B × A).\nUnit vectors: î × ĵ = k̂, ĵ × k̂ = î, k̂ × î = ĵ (and reversing the order gives a minus sign); î × î = 0.\n\nThe magnitude AB sin θ equals the area of the parallelogram formed by A and B.\n\nPhysics examples: torque τ = r × F; magnetic force F = qv × B."
+    },
+    {
+      "heading": "Dot product in physics: work and power",
+      "body": "The **scalar (dot) product** A · B = AB cos θ gives a **scalar**.\n\n**Work**: W = **F · s** = Fs cos θ.\n- A 40 N force pulls a box 5 m along the floor at 60° to the direction of motion: W = 40 × 5 × cos 60° = **100 J**.\n- Force **perpendicular** to the displacement does **no work** (θ = 90°): the centripetal force on a satellite in circular orbit, the normal force on a box sliding along a floor, carrying a bag horizontally at constant height (no work against gravity).\n- Force **opposite** to the displacement does **negative work** (θ = 180°): friction, or brakes slowing a car.\n\n**Power**: P = **F · v** = Fv cos θ. A car's engine provides 2 000 N of driving force at 25 m/s → P = **50 kW**.\n\n**Magnetic flux**: Φ = **B · A** = BA cos θ — maximum when the field is perpendicular to the coil's surface (parallel to the area vector).\n\n**Component form**: if A = (2, 3, 1) and B = (4, −1, 2), A · B = 8 − 3 + 2 = **7**. The angle between them: |A| = √14, |B| = √21 → cos θ = 7/√294 ≈ 0.408 → θ ≈ **66°**.\n\n**Properties**: commutative (A · B = B · A); A · A = A²; perpendicular vectors give 0."
+    },
+    {
+      "heading": "Cross product in physics: torque, magnetic force and angular momentum",
+      "body": "The **vector (cross) product** A × B has magnitude AB sin θ and direction **perpendicular to both** A and B, given by the **right-hand rule**: point your fingers along A, curl them towards B; your thumb points along A × B.\n\n**Torque (moment)**: **τ = r × F**, magnitude rF sin θ.\n- A 50 N force applied at the end of a 0.3 m spanner at 90°: τ = **15 N·m**. At 30°: τ = 0.3 × 50 × 0.5 = 7.5 N·m — pushing at right angles is most effective.\n- Direction is along the axis of rotation (anticlockwise rotation viewed from above → torque points up).\n\n**Magnetic force on a moving charge**: **F = q v × B**, magnitude qvB sin θ — zero when the charge moves along the field, maximum when perpendicular. Because F is perpendicular to v, it changes the direction but not the speed.\n\n**Force on a current-carrying wire**: **F = I L × B**, magnitude BIL sin θ (Fleming's left-hand rule gives the same direction).\n\n**Angular momentum**: **L = r × p**.\n\n**Properties**:\n- **Anticommutative**: A × B = −(B × A).\n- Parallel vectors give zero: A × A = 0.\n- **i** × **j** = **k**, **j** × **k** = **i**, **k** × **i** = **j**.\n- |A × B| equals the **area of the parallelogram** formed by A and B.\n\n**Comparison**: dot product → scalar, uses cos θ, maximum when parallel; cross product → vector, uses sin θ, maximum when perpendicular."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Dot product",
+      "formula": "A·B = AB cos θ = AxBx + AyBy + AzBz",
+      "where": "Gives a scalar"
+    },
+    {
+      "name": "Cross product",
+      "formula": "|A × B| = AB sin θ",
+      "where": "Direction: right-hand rule, perpendicular to A and B"
+    },
+    {
+      "name": "Unit vectors",
+      "formula": "î·î = 1, î·ĵ = 0;  î × ĵ = k̂, ĵ × k̂ = î, k̂ × î = ĵ",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "Find the angle between A = 3î + 4ĵ and B = 4î + 3ĵ.",
+      "solution": "A·B = 3×4 + 4×3 = 24.\nA = 5, B = 5.\ncos θ = 24 / 25 = 0.96, so θ ≈ 16°."
+    },
+    {
+      "question": "A = 2 m along +x and B = 3 N along +y. Find A × B.",
+      "solution": "|A × B| = 2 × 3 × sin 90° = 6.\nDirection: î × ĵ = k̂, so A × B = 6 k̂ (out of the page, along +z)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-vector-products-fc1",
+      "front": "Dot product formula",
+      "back": "A·B = AB cos θ = AxBx + AyBy + AzBz (a scalar)"
+    },
+    {
+      "id": "physics-vector-products-fc2",
+      "front": "Cross product magnitude",
+      "back": "|A × B| = AB sin θ (a vector, perpendicular to A and B)"
+    },
+    {
+      "id": "physics-vector-products-fc3",
+      "front": "Dot product of perpendicular vectors",
+      "back": "Zero."
+    },
+    {
+      "id": "physics-vector-products-fc4",
+      "front": "Cross product of parallel vectors",
+      "back": "Zero."
+    },
+    {
+      "id": "physics-vector-products-fc5",
+      "front": "Is the cross product commutative?",
+      "back": "No: A × B = −(B × A)."
+    },
+    {
+      "id": "physics-vector-products-fc6",
+      "front": "î × ĵ =",
+      "back": "k̂"
+    },
+    {
+      "id": "physics-vector-products-fc7",
+      "front": "Work as a vector product",
+      "back": "W = F·d = Fd cos θ (dot product)"
+    },
+    {
+      "id": "physics-vector-products-fc8",
+      "front": "Torque as a vector product",
+      "back": "τ = r × F (cross product)"
+    },
+    {
+      "id": "physics-vector-products-fc9",
+      "front": "Angle between two vectors",
+      "back": "cos θ = A·B / (AB)"
+    },
+    {
+      "id": "physics-vector-products-fc10",
+      "front": "Work as a dot product",
+      "back": "W = F · s = Fs cos θ."
+    },
+    {
+      "id": "physics-vector-products-fc11",
+      "front": "Torque as a cross product",
+      "back": "τ = r × F, magnitude rF sin θ."
+    }
+  ],
+  "questions": [
+    {
+      "text": "The dot product of two vectors is:",
+      "options": {
+        "A": "always a vector",
+        "B": "always zero",
+        "C": "always a scalar",
+        "D": "perpendicular to both vectors"
+      },
+      "answer": "C",
+      "explanation": "A·B = AB cos θ is a number (scalar).",
+      "id": "physics-vector-products-q1"
+    },
+    {
+      "text": "If A = 2î + 3ĵ and B = 4î − ĵ, then A·B is:",
+      "options": {
+        "A": "8",
+        "B": "11",
+        "C": "−3",
+        "D": "5"
+      },
+      "answer": "D",
+      "explanation": "A·B = (2)(4) + (3)(−1) = 8 − 3 = 5.",
+      "id": "physics-vector-products-q2"
+    },
+    {
+      "text": "Two non-zero vectors have A·B = 0. The angle between them is:",
+      "options": {
+        "A": "0°",
+        "B": "45°",
+        "C": "180°",
+        "D": "90°"
+      },
+      "answer": "D",
+      "explanation": "cos θ = 0 means θ = 90°.",
+      "id": "physics-vector-products-q3"
+    },
+    {
+      "text": "The magnitude of A × B is largest when the angle between A and B is:",
+      "options": {
+        "A": "0°",
+        "B": "45°",
+        "C": "90°",
+        "D": "180°"
+      },
+      "answer": "C",
+      "explanation": "|A × B| = AB sin θ, and sin θ is largest (1) at 90°.",
+      "id": "physics-vector-products-q4"
+    },
+    {
+      "text": "ĵ × î equals:",
+      "options": {
+        "A": "k̂",
+        "B": "−k̂",
+        "C": "0",
+        "D": "1"
+      },
+      "answer": "B",
+      "explanation": "î × ĵ = k̂, so reversing the order gives ĵ × î = −k̂.",
+      "id": "physics-vector-products-q5"
+    },
+    {
+      "text": "A force of 10 N moves a box 5 m. The force makes 60° with the direction of motion. The work done is:",
+      "options": {
+        "A": "25 J",
+        "B": "50 J",
+        "C": "43.3 J",
+        "D": "0 J"
+      },
+      "answer": "A",
+      "explanation": "W = Fd cos θ = 10 × 5 × cos 60° = 25 J.",
+      "id": "physics-vector-products-q6"
+    },
+    {
+      "text": "Which of the following is a cross product?",
+      "options": {
+        "A": "Work",
+        "B": "Power",
+        "C": "Kinetic energy",
+        "D": "Torque"
+      },
+      "answer": "D",
+      "explanation": "Torque τ = r × F is a vector product. Work is a dot product; power and kinetic energy are scalars.",
+      "id": "physics-vector-products-q7"
+    },
+    {
+      "text": "The dot product A · B equals:",
+      "options": {
+        "A": "AB sin θ",
+        "B": "A + B",
+        "C": "AB cos θ",
+        "D": "AB tan θ"
+      },
+      "answer": "C",
+      "explanation": "Scalar.",
+      "id": "physics-vector-products-q8"
+    },
+    {
+      "text": "The cross product of two parallel vectors is:",
+      "options": {
+        "A": "maximum",
+        "B": "zero",
+        "C": "AB",
+        "D": "1"
+      },
+      "answer": "B",
+      "explanation": "sin 0 = 0.",
+      "id": "physics-vector-products-q9"
+    },
+    {
+      "text": "If A = 3i + 4j and B = 2i − j, A · B =",
+      "options": {
+        "A": "10",
+        "B": "6",
+        "C": "−4",
+        "D": "2"
+      },
+      "answer": "D",
+      "explanation": "6 − 4.",
+      "id": "physics-vector-products-q10"
+    },
+    {
+      "text": "Which quantity is a cross product?",
+      "options": {
+        "A": "Torque",
+        "B": "Work",
+        "C": "Power",
+        "D": "Kinetic energy"
+      },
+      "answer": "A",
+      "explanation": "r × F.",
+      "id": "physics-vector-products-q11"
+    },
+    {
+      "text": "i × j =",
+      "options": {
+        "A": "−k",
+        "B": "0",
+        "C": "k",
+        "D": "1"
+      },
+      "answer": "C",
+      "explanation": "Right-hand rule.",
+      "id": "physics-vector-products-q12"
+    },
+    {
+      "id": "physics-vector-products-q13",
+      "text": "A force F = (3, 4) N acts at a displacement r = (4, 3) m. What are the magnitude and direction of the torque produced?",
+      "options": {
+        "A": "−7.0 N·m k̂",
+        "B": "−24.0 N·m k̂",
+        "C": "24.0 N·m k̂",
+        "D": "7.0 N·m k̂"
+      },
+      "answer": "D",
+      "explanation": "τ = r × F = (4)(4) − (3)(3) = 7 N·m in the +k̂ direction.",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-vector-products-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q4.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "|A × B| = AB sin 45° = 2 × 4 × (√2/2) = 4√2.",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-vector-products-q15",
+      "context": "Questions 7 and 8 are about the vectors A = 3i + 2j − 4k and B = 4i − 6j.",
+      "text": "What is the dot product A · B?",
+      "options": {
+        "A": "28",
+        "B": "−4",
+        "C": "−28",
+        "D": "Zero"
+      },
+      "answer": "D",
+      "explanation": "A · B = 3(4) + 2(−6) + (−4)(0) = 12 − 12 = 0.",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-vector-products-q16",
+      "context": "Questions 7 and 8 are about the vectors A = 3i + 2j − 4k and B = 4i − 6j.",
+      "text": "What is the cross product A × B?",
+      "options": {
+        "A": "24i + 16j + 26k",
+        "B": "7i − 4j − 4k",
+        "C": "−24i − 16j − 26k",
+        "D": "12i − 12j"
+      },
+      "answer": "C",
+      "explanation": "A × B = (2·0 − (−4)(−6))i − (3·0 − (−4)(4))j + (3(−6) − 2·4)k = −24i − 16j − 26k.",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-vector-products-q17",
+      "text": "Given that A · B = 0 and A × C = 0, what is the angle between B and C?",
+      "options": {
+        "A": "45°",
+        "B": "90°",
+        "C": "0°",
+        "D": "180°"
+      },
+      "answer": "B",
+      "explanation": "A · B = 0 means B ⟂ A; A × C = 0 means C ∥ A. So B ⟂ C.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-vector-products-q18",
+      "text": "If A = (î + 3k̂) m/s and B = (2ĵ + 3k̂) m/s, what is |A × B|?",
+      "options": {
+        "A": "√10 m/s",
+        "B": "√13 m/s",
+        "C": "7 m/s",
+        "D": "√130 m/s"
+      },
+      "answer": "C",
+      "explanation": "A × B = −6î − 3ĵ + 2k̂, so |A × B| = √(36 + 9 + 4) = 7. (The printed paper names both vectors A.)",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-vector-products-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q4.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "Scalar projection of A on B = A·B/|B| = 1, so A·B = 1 × 5 = 5.",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    }
+  ]
+}

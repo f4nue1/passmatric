@@ -1,0 +1,453 @@
+{
+  "id": "physics-mirrors-lenses",
+  "summary": "Images in plane and curved mirrors and in lenses: ray diagrams, the mirror and lens formula, magnification and power.",
+  "keyPoints": [
+    "A plane mirror gives a virtual, upright, laterally inverted image, as far behind the mirror as the object is in front.",
+    "Concave mirrors and convex lenses converge light; convex mirrors and concave lenses diverge it.",
+    "Mirror/lens formula: 1/f = 1/u + 1/v (real-is-positive convention). For mirrors f = R ÷ 2.",
+    "Magnification m = image height ÷ object height = v ÷ u.",
+    "Power of a lens P = 1/f (f in metres), unit dioptre (D); converging lenses have positive power."
+  ],
+  "notes": [
+    {
+      "heading": "Plane mirrors",
+      "body": "Image: same size, upright, virtual, laterally inverted (left and right swapped), same distance behind the mirror. Two mirrors at angle θ give 360/θ − 1 images."
+    },
+    {
+      "heading": "Curved mirrors",
+      "body": "Concave (converging): used in torches, car headlights (bulb at the focus gives a parallel beam), shaving and make-up mirrors (object inside f gives a magnified upright image), and solar cookers.\nConvex (diverging): always gives a smaller, upright, virtual image with a wide field of view: car side mirrors, shop security mirrors."
+    },
+    {
+      "heading": "Lenses",
+      "body": "Convex lens: object beyond 2F → small, inverted, real image (camera, eye). Object between F and 2F → magnified, inverted, real (projector). Object inside F → magnified, upright, virtual (magnifying glass).\nConcave lens: always smaller, upright, virtual.\n\nExample: object 30 cm from a convex lens with f = 10 cm: 1/v = 1/10 − 1/30 = 2/30 → v = 15 cm; m = 15/30 = 0.5 (real, inverted, half size)."
+    },
+    {
+      "heading": "Power",
+      "body": "P = 1/f. A lens of f = 25 cm = 0.25 m has P = +4 D. Diverging lenses have negative power. Powers of lenses in contact add."
+    },
+    {
+      "heading": "Mirror and lens equations with sign conventions",
+      "body": "**Mirror/lens formula**: **1/f = 1/u + 1/v** (real-is-positive convention: distances to real objects and real images are positive; virtual images have negative v).\n**Magnification**: m = v/u = image height/object height.\n\n**Concave mirror / convex lens** (converging, f positive):\n- Object beyond 2F → real, inverted, **diminished** image between F and 2F (camera, eye).\n- Object at 2F → real, inverted, same size at 2F.\n- Object between F and 2F → real, inverted, **magnified** beyond 2F (projector).\n- Object at F → image at infinity (torch/headlight reflector, searchlight).\n- Object inside F → **virtual, upright, magnified** (magnifying glass, shaving/make-up mirror).\n\n**Convex mirror / concave lens** (diverging, f negative): always **virtual, upright, diminished** — convex mirrors give a **wide field of view** (car wing mirrors, shop security mirrors, road bends).\n\n**Power of a lens** P = 1/f (f in metres), unit **dioptre (D)**: converging +, diverging −. A +4 D lens has f = 25 cm.\n\n**Mirror focal length** f = R/2 (R = radius of curvature)."
+    },
+    {
+      "heading": "Image formation by convex lenses and concave mirrors",
+      "body": "**Convex (converging) lens** — principal focus F at focal length f; image depends on the object distance u:\n- **u > 2f**: real, inverted, **diminished**, between f and 2f on the other side — **camera, eye**.\n- **u = 2f**: real, inverted, **same size**, at 2f — photocopier at 100%.\n- **f < u < 2f**: real, inverted, **magnified**, beyond 2f — **projector**, slide viewer, microscope objective.\n- **u = f**: image at infinity — spotlight, searchlight producing a parallel beam.\n- **u < f**: **virtual**, **upright**, magnified, on the same side as the object — **magnifying glass**.\n\n**Concave (converging) mirror** behaves similarly (real images in front of the mirror): object beyond C → diminished real image; at C → same size; between C and F → magnified real image; at F → parallel beam (**car headlights, torches**, solar cookers and dish aerials focus incoming parallel rays at F); inside F → virtual, upright, magnified (**shaving and make-up mirrors**, dentist's mirror).\n\n**Concave (diverging) lens** and **convex mirror** always give a **virtual, upright, diminished** image. Convex mirrors give a **wide field of view** — used as car wing mirrors, at blind corners and in shops for security.\n\n**Ray diagram rules** (lens):\n1. A ray parallel to the axis refracts through F (or appears to come from F for a diverging lens).\n2. A ray through the optical centre goes straight on.\n3. A ray through F emerges parallel to the axis."
+    },
+    {
+      "heading": "Lens formula worked examples",
+      "body": "**Lens/mirror formula**: **1/f = 1/u + 1/v**; magnification **m = v/u = image height/object height**.\nUsing the **real-is-positive** convention: converging lenses and concave mirrors have **positive f**; diverging lenses and convex mirrors have negative f; real distances are positive, virtual distances negative.\n\n**Example 1**: an object 30 cm from a convex lens of focal length 10 cm.\n1/v = 1/10 − 1/30 = 2/30 → **v = 15 cm** (real, on the other side); m = 15/30 = **0.5** (diminished, inverted).\n\n**Example 2 — magnifying glass**: object 6 cm from a convex lens with f = 10 cm.\n1/v = 1/10 − 1/6 = −4/60 → **v = −15 cm** (virtual, same side); m = 15/6 = **2.5** (upright, magnified).\n\n**Example 3 — projector**: a slide must be projected onto a screen 3.0 m away with a lens of f = 10 cm. 1/u = 1/10 − 1/300 = 29/300 → u ≈ **10.3 cm**; m = 300/10.3 ≈ **29** times.\n\n**Example 4 — diverging lens**: object 20 cm from a concave lens of f = −20 cm. 1/v = −1/20 − 1/20 = −1/10 → **v = −10 cm** (virtual); m = 0.5.\n\n**Example 5 — concave mirror**: object 15 cm from a concave mirror of f = 10 cm → v = 30 cm (real, in front), m = 2 (magnified, inverted).\n\n**Power of a lens**: **P = 1/f** (f in metres), unit **dioptre (D)**. f = +25 cm → P = **+4 D** (converging); f = −50 cm → **−2 D** (diverging). Lenses in contact: P = P₁ + P₂. Opticians prescribe spectacles in dioptres.\n\n**Finding f quickly**: focus a distant window or tree onto a screen — the lens-to-screen distance ≈ f."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Lens/mirror formula",
+      "formula": "1/f = 1/u + 1/v",
+      "where": ""
+    },
+    {
+      "name": "Magnification",
+      "formula": "m = v ÷ u",
+      "where": ""
+    },
+    {
+      "name": "Power",
+      "formula": "P = 1 ÷ f",
+      "where": "f in m; dioptre"
+    },
+    {
+      "name": "Mirror focal length",
+      "formula": "f = R ÷ 2",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "An object is placed 30 cm from a converging lens of focal length 10 cm. Find the image position, magnification and nature.",
+      "solution": "1/v = 1/10 − 1/30 = 2/30 → v = 15 cm. m = 15/30 = 0.5. Real, inverted, diminished."
+    },
+    {
+      "question": "An object is 5 cm from a magnifying glass of focal length 10 cm. Find the image.",
+      "solution": "1/v = 1/10 − 1/5 = −1/10 → v = −10 cm (virtual, same side as object). m = 10/5 = 2 → upright and twice the size."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-mirrors-lenses-fc1",
+      "front": "Image in a plane mirror",
+      "back": "Virtual, upright, same size, laterally inverted, same distance behind."
+    },
+    {
+      "id": "physics-mirrors-lenses-fc2",
+      "front": "Mirror/lens formula",
+      "back": "1/f = 1/u + 1/v."
+    },
+    {
+      "id": "physics-mirrors-lenses-fc3",
+      "front": "Focal length of a curved mirror",
+      "back": "f = R ÷ 2."
+    },
+    {
+      "id": "physics-mirrors-lenses-fc4",
+      "front": "Magnification",
+      "back": "m = v ÷ u = image height ÷ object height."
+    },
+    {
+      "id": "physics-mirrors-lenses-fc5",
+      "front": "Lens power",
+      "back": "P = 1/f (metres), unit dioptre."
+    },
+    {
+      "id": "physics-mirrors-lenses-fc6",
+      "front": "Why are convex mirrors used as car side mirrors?",
+      "back": "They give a wide field of view with upright images."
+    },
+    {
+      "id": "physics-mirrors-lenses-fc7",
+      "front": "Convex lens as a magnifying glass",
+      "back": "Object placed inside the focal length."
+    },
+    {
+      "id": "physics-mirrors-lenses-fc8",
+      "front": "Image formed by a concave lens",
+      "back": "Always virtual, upright and diminished."
+    },
+    {
+      "id": "physics-mirrors-lenses-fc9",
+      "front": "Lens/mirror formula",
+      "back": "1/f = 1/u + 1/v."
+    },
+    {
+      "id": "physics-mirrors-lenses-fc10",
+      "front": "Power of a lens",
+      "back": "P = 1/f (dioptres, f in metres)."
+    },
+    {
+      "id": "physics-mirrors-lenses-fc11",
+      "front": "Mirror used as a car wing mirror",
+      "back": "Convex (wide field of view)."
+    },
+    {
+      "id": "physics-mirrors-lenses-fc12",
+      "front": "Image from a magnifying glass",
+      "back": "Virtual, upright, magnified."
+    }
+  ],
+  "questions": [
+    {
+      "text": "An object is 20 cm from a convex lens of focal length 10 cm. Where is the image?",
+      "options": {
+        "A": "20 cm",
+        "B": "10 cm",
+        "C": "30 cm",
+        "D": "6.7 cm"
+      },
+      "answer": "A",
+      "explanation": "1/v = 1/10 − 1/20 = 1/20 → v = 20 cm (object at 2F gives image at 2F).",
+      "id": "physics-mirrors-lenses-q1"
+    },
+    {
+      "text": "What is the power of a lens with focal length 50 cm?",
+      "options": {
+        "A": "0.02 D",
+        "B": "2 D",
+        "C": "50 D",
+        "D": "0.5 D"
+      },
+      "answer": "B",
+      "explanation": "P = 1/0.5 m = 2 D.",
+      "id": "physics-mirrors-lenses-q2"
+    },
+    {
+      "text": "A person stands 2 m in front of a plane mirror. How far are they from their image?",
+      "options": {
+        "A": "1 m",
+        "B": "2 m",
+        "C": "0 m",
+        "D": "4 m"
+      },
+      "answer": "D",
+      "explanation": "The image is 2 m behind the mirror: 2 + 2 = 4 m.",
+      "id": "physics-mirrors-lenses-q3"
+    },
+    {
+      "text": "Which mirror is used as a car's side mirror?",
+      "options": {
+        "A": "Plane",
+        "B": "Concave",
+        "C": "Convex",
+        "D": "Parabolic concave"
+      },
+      "answer": "C",
+      "explanation": "Convex mirrors give a wide view.",
+      "id": "physics-mirrors-lenses-q4"
+    },
+    {
+      "text": "An image is 6 cm tall and the object is 2 cm tall. The magnification is:",
+      "options": {
+        "A": "0.33",
+        "B": "12",
+        "C": "4",
+        "D": "3"
+      },
+      "answer": "D",
+      "explanation": "m = 6 ÷ 2 = 3.",
+      "id": "physics-mirrors-lenses-q5"
+    },
+    {
+      "text": "To use a convex lens as a magnifying glass, the object is placed:",
+      "options": {
+        "A": "beyond 2F",
+        "B": "between F and the lens",
+        "C": "at 2F",
+        "D": "between F and 2F"
+      },
+      "answer": "B",
+      "explanation": "Inside F the image is virtual, upright and magnified.",
+      "id": "physics-mirrors-lenses-q6"
+    },
+    {
+      "text": "A lens of power +5 D has focal length:",
+      "options": {
+        "A": "5 cm",
+        "B": "20 cm",
+        "C": "50 cm",
+        "D": "0.5 cm"
+      },
+      "answer": "B",
+      "explanation": "1/5 m.",
+      "id": "physics-mirrors-lenses-q7"
+    },
+    {
+      "text": "An object at 2F of a converging lens gives an image that is:",
+      "options": {
+        "A": "virtual and upright",
+        "B": "magnified",
+        "C": "real, inverted, same size",
+        "D": "at infinity"
+      },
+      "answer": "C",
+      "explanation": "At 2F.",
+      "id": "physics-mirrors-lenses-q8"
+    },
+    {
+      "text": "The image in a plane mirror is:",
+      "options": {
+        "A": "real and inverted",
+        "B": "virtual, upright, same size",
+        "C": "magnified",
+        "D": "diminished"
+      },
+      "answer": "B",
+      "explanation": "Plane mirror.",
+      "id": "physics-mirrors-lenses-q9"
+    },
+    {
+      "text": "An object 20 cm from a converging lens (f = 15 cm) forms an image at:",
+      "options": {
+        "A": "8.6 cm",
+        "B": "35 cm",
+        "C": "5 cm",
+        "D": "60 cm"
+      },
+      "answer": "D",
+      "explanation": "1/15 − 1/20 = 1/60.",
+      "id": "physics-mirrors-lenses-q10"
+    },
+    {
+      "text": "Diverging lenses always form images that are:",
+      "options": {
+        "A": "real and inverted",
+        "B": "magnified",
+        "C": "virtual and diminished",
+        "D": "at F"
+      },
+      "answer": "C",
+      "explanation": "Virtual, smaller.",
+      "id": "physics-mirrors-lenses-q11"
+    },
+    {
+      "text": "A concave mirror of radius 40 cm has focal length:",
+      "options": {
+        "A": "20 cm",
+        "B": "40 cm",
+        "C": "80 cm",
+        "D": "10 cm"
+      },
+      "answer": "A",
+      "explanation": "R/2.",
+      "id": "physics-mirrors-lenses-q12"
+    },
+    {
+      "id": "physics-mirrors-lenses-q13",
+      "text": "PQ is a ray of light falling on a concave mirror, and rays 1–4 are possible reflected rays. Which ray shows the correct reflected direction?",
+      "image": "assets/images/questions/physics/physics-g12-practice-2014-oda-q2.png",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": "PQ passes through the focus F, so it reflects parallel to the principal axis: ray 2.",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-mirrors-lenses-q14",
+      "text": "An object is placed 40 cm in front of a concave mirror of focal length 20 cm. The image is:",
+      "options": {
+        "A": "Real, inverted and smaller",
+        "B": "Real and erect",
+        "C": "Real, inverted and the same size",
+        "D": "Virtual and inverted"
+      },
+      "answer": "C",
+      "explanation": "The object is at 2F (the centre of curvature), so the image is also at 2F, real, inverted and the same size.",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-mirrors-lenses-q15",
+      "text": "What are the position and nature of the image formed by the lens combination shown? (f₁ and f₂ are the focal lengths)",
+      "image": "assets/images/questions/physics/physics-g12-practice-2014-oda-q9.png",
+      "options": {
+        "A": "20/3 cm to the right of B, real",
+        "B": "40 cm to the right of B, real",
+        "C": "70 cm to the right of B, real",
+        "D": "70 cm to the left of B, virtual"
+      },
+      "answer": "C",
+      "explanation": "Lens A: 1/v = 1/5 − 1/20, v = 20/3 cm, which is 14/3 cm beyond B. Lens B (f = −5): 1/v = −1/5 + 3/14 = 1/70, so v = 70 cm to the right: real.",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-mirrors-lenses-q16",
+      "text": "The figure shows a real image formed by a biconvex lens. If the whole set-up is put under water without moving the object or the screen, what will be seen on the screen?",
+      "image": "assets/images/questions/physics/physics-g12-practice-2014-oda-q10.png",
+      "options": {
+        "A": "No change",
+        "B": "A magnified image",
+        "C": "The image disappears (it is no longer focused on the screen)",
+        "D": "An erect real image"
+      },
+      "answer": "C",
+      "explanation": "In water the lens's focal length increases a lot, so the image forms far beyond the screen.",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-mirrors-lenses-q17",
+      "text": "A point source S is a distance L in front of the centre of a plane mirror of width d hanging on a wall. A man walks along a line parallel to the mirror, a distance 2L from it, as shown. Over what distance can he see the image of S?",
+      "image": "assets/images/questions/physics/physics-g12-practice-2014-oda-q16.png",
+      "options": {
+        "A": "d/2",
+        "B": "d",
+        "C": "3d",
+        "D": "2d"
+      },
+      "answer": "C",
+      "explanation": "The image is L behind the mirror. Rays from it through the mirror edges spread out; at 3L from the image the width is d × 3L/L = 3d.",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-mirrors-lenses-q18",
+      "text": "A concave lens of focal length 20 cm forms an image half the size of a real object. How far is the object from the lens?",
+      "options": {
+        "A": "20 cm",
+        "B": "30 cm",
+        "C": "10 cm",
+        "D": "60 cm"
+      },
+      "answer": "A",
+      "explanation": "v = u/2 and 1/v − 1/u = −1/20 give 1/u = −1/20, so the object is 20 cm away.",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-mirrors-lenses-q19",
+      "text": "An object is 30 cm to the left of a diverging lens of focal length 20 cm. What are the nature and position of the image?",
+      "options": {
+        "A": "Inverted, enlarged",
+        "B": "60 cm to the right",
+        "C": "Erect, diminished",
+        "D": "12 cm to the left"
+      },
+      "answer": "B",
+      "explanation": "1/v = −1/20 − 1/30 = −1/12: a virtual, erect, diminished image 12 cm to the left (same side as the object).",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-mirrors-lenses-q20",
+      "text": "A convex mirror forms an image one-fourth the size of the object. The object is 0.5 m from the mirror. What is the magnitude of the mirror's focal length?",
+      "options": {
+        "A": "0.17 m",
+        "B": "1.5 m",
+        "C": "0.4 m",
+        "D": "0.25 m"
+      },
+      "answer": "A",
+      "explanation": "Image distance = 0.5/4 = 0.125 m behind the mirror. 1/f = 1/0.125 − 1/0.5 = 6, so f ≈ 0.17 m.",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-mirrors-lenses-q21",
+      "text": "A person 6 feet tall sees a full-size erect image of himself in a mirror only 2 feet high. The mirror must be:",
+      "options": {
+        "A": "Plane or convex",
+        "B": "Plane or concave",
+        "C": "Necessarily convex",
+        "D": "Necessarily concave"
+      },
+      "answer": "C",
+      "explanation": "Only a convex mirror gives an erect image small enough to fit in a 2-foot mirror. (A plane mirror would need to be at least 3 feet.)",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-mirrors-lenses-q22",
+      "text": "A concave mirror has a focal length of 20 cm. Where must an object be placed to give a real image magnified two times?",
+      "options": {
+        "A": "30 cm in front of the mirror",
+        "B": "10 cm in front of the mirror",
+        "C": "20 cm in front of the mirror",
+        "D": "15 cm in front of the mirror"
+      },
+      "answer": "A",
+      "explanation": "Real image: v = 2u. 1/20 = 1/u + 1/(2u) = 3/(2u), so u = 30 cm.",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-mirrors-lenses-q23",
+      "text": "A candle is placed in front of a thick plane mirror. Looking obliquely, several images are seen from the mirror's surfaces. Then:",
+      "options": {
+        "A": "The first image is brightest",
+        "B": "The second image is brightest",
+        "C": "The third image is brightest",
+        "D": "All images beyond the second are brightest"
+      },
+      "answer": "B",
+      "explanation": "The second image comes from the silvered back surface, which reflects most of the light.",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-mirrors-lenses-q24",
+      "text": "When a converging beam of light falls on a plane mirror, the image formed is:",
+      "options": {
+        "A": "Upright and real",
+        "B": "Upright and virtual",
+        "C": "Inverted and virtual",
+        "D": "Inverted and real"
+      },
+      "answer": "A",
+      "explanation": "A converging beam acts as a virtual object behind the mirror; the mirror forms a real, upright image in front of it.",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    }
+  ]
+}

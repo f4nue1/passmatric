@@ -1,0 +1,233 @@
+{
+  "subject": "history",
+  "grade": 12,
+  "book": "History Student Textbook, Grade 12 (new curriculum)",
+  "units": [
+    {
+      "number": 1,
+      "title": "Development of Capitalism and Nationalism, 1815–1914",
+      "sections": [
+        {
+          "number": "1.1",
+          "title": "Development of Capitalism"
+        },
+        {
+          "number": "1.2",
+          "title": "The Industrial Revolution"
+        },
+        {
+          "number": "1.3",
+          "title": "Nationalism"
+        },
+        {
+          "number": "1.4",
+          "title": "Unification of Italy"
+        },
+        {
+          "number": "1.5",
+          "title": "Unification of Germany"
+        },
+        {
+          "number": "1.6",
+          "title": "The American Civil War"
+        },
+        {
+          "number": "1.7",
+          "title": "The Eastern Question"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Africa and the Colonial Experience, 1880s–1960s",
+      "sections": [
+        {
+          "number": "2.1",
+          "title": "The Era of \"Legitimate Trade\" and Colonial Empires"
+        },
+        {
+          "number": "2.2",
+          "title": "African Resistance against Colonial Expansion"
+        },
+        {
+          "number": "2.3",
+          "title": "Colonial Administration and the Colonial States"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Social, Economic and Political Developments in Ethiopia, Mid-19th Century to 1941",
+      "sections": [
+        {
+          "number": "3.1",
+          "title": "Long-distance Trade and Peoples' Interaction in the 19th Century"
+        },
+        {
+          "number": "3.2",
+          "title": "Power Rivalry and Consolidation of Central Government, 1855–1913"
+        },
+        {
+          "number": "3.3",
+          "title": "Territorial Expansion and the Incorporation of Kingdoms"
+        },
+        {
+          "number": "3.4",
+          "title": "External Relations, Challenges and Threats"
+        },
+        {
+          "number": "3.5",
+          "title": "The Victory of Adwa"
+        },
+        {
+          "number": "3.6",
+          "title": "Religious Reforms"
+        },
+        {
+          "number": "3.7",
+          "title": "Power Struggle among the Ruling Elites, 1906–1935"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Society and Politics in the Age of World Wars, 1914–1945",
+      "sections": [
+        {
+          "number": "4.1",
+          "title": "World War I and Its Settlement"
+        },
+        {
+          "number": "4.2",
+          "title": "The Russian Revolution of 1917"
+        },
+        {
+          "number": "4.3",
+          "title": "The Interwar Period: Capitalist Economy, Fascism and Nazism"
+        },
+        {
+          "number": "4.4",
+          "title": "World War II"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Global and Regional Developments since 1945",
+      "sections": [
+        {
+          "number": "5.1",
+          "title": "The Aftermath and Consequences of World War II"
+        },
+        {
+          "number": "5.2",
+          "title": "The United Nations Organization"
+        },
+        {
+          "number": "5.3",
+          "title": "Post-war Global Socio-economic Recovery"
+        },
+        {
+          "number": "5.4",
+          "title": "Cold War Realities"
+        },
+        {
+          "number": "5.5",
+          "title": "Asia during the Cold War"
+        },
+        {
+          "number": "5.6",
+          "title": "The Middle East"
+        },
+        {
+          "number": "5.7",
+          "title": "The Dissolution of the Communist Bloc"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Ethiopia: Internal Developments and External Influences, 1941–1991",
+      "sections": [
+        {
+          "number": "6.1",
+          "title": "Restoration of Imperial Rule and External Influences"
+        },
+        {
+          "number": "6.2",
+          "title": "Socio-economic Conditions and Social Organizations"
+        },
+        {
+          "number": "6.3",
+          "title": "Consolidation of Autocracy and Opposition to the Monarchy"
+        },
+        {
+          "number": "6.4",
+          "title": "The 1974 Revolution: Fall of the Emperor and Rise of the Derg"
+        },
+        {
+          "number": "6.5",
+          "title": "Socio-economic and Political Reforms of the Military Regime"
+        },
+        {
+          "number": "6.6",
+          "title": "Decline and Fall of the Derg"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Africa since the 1960s",
+      "sections": [
+        {
+          "number": "7.1",
+          "title": "The Road to Independence and the Rise of Independent African States"
+        },
+        {
+          "number": "7.2",
+          "title": "Politics in Independent African States"
+        },
+        {
+          "number": "7.3",
+          "title": "Economy and Society in Independent Africa"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Post-1991 Developments in Ethiopia",
+      "sections": [
+        {
+          "number": "8.1",
+          "title": "The Transitional Government of Ethiopia"
+        },
+        {
+          "number": "8.2",
+          "title": "Ethiopia after the 1995 Constitution"
+        },
+        {
+          "number": "8.3",
+          "title": "Socio-economic Issues"
+        },
+        {
+          "number": "8.4",
+          "title": "Ethiopia's Role in Peacekeeping"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Indigenous Knowledge Systems and Heritages of Ethiopia",
+      "sections": [
+        {
+          "number": "9.1",
+          "title": "Indigenous Knowledge: Definition and Characteristics"
+        },
+        {
+          "number": "9.2",
+          "title": "Indigenous Knowledge and Development"
+        }
+      ]
+    }
+  ]
+}

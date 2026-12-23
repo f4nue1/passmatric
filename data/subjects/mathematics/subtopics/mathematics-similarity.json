@@ -1,0 +1,334 @@
+{
+  "id": "mathematics-similarity",
+  "summary": "Congruent and similar figures, tests for similar triangles (AA, SSS, SAS), and theorems such as the basic proportionality theorem.",
+  "keyPoints": [
+    "Congruent figures have the same shape and size; tests for triangles: SSS, SAS, ASA, AAS, RHS.",
+    "Similar figures have the same shape: corresponding angles equal and sides in the same ratio.",
+    "Triangle similarity tests: AA (two angles), SSS (three sides proportional), SAS (two sides proportional with equal included angle).",
+    "Basic proportionality (Thales): a line parallel to one side of a triangle divides the other two sides proportionally.",
+    "In a right triangle, the altitude to the hypotenuse creates two triangles similar to the original."
+  ],
+  "notes": [
+    {
+      "heading": "Using similarity",
+      "body": "If △ABC ~ △DEF with AB = 4, DE = 6 and BC = 5, then EF = 5 × 6/4 = 7.5.\nShadows: a 2 m pole casting a 3 m shadow and a tree casting a 12 m shadow at the same time → tree height = 8 m."
+    },
+    {
+      "heading": "Right-triangle relations",
+      "body": "With altitude h to hypotenuse divided into p and q: h² = pq; each leg² = (adjacent segment) × (hypotenuse)."
+    },
+    {
+      "heading": "Conditions for similar triangles",
+      "body": "Two triangles are **similar** if they have the same shape (corresponding angles equal, sides in the same ratio).\n\nTests:\n- **AA**: two pairs of equal angles.\n- **SSS**: all three pairs of sides in the same ratio.\n- **SAS**: two pairs of sides in the same ratio and the included angles equal.\n\nIf △ABC ~ △DEF with scale factor k = DE/AB, then every side of △DEF is k times the matching side of △ABC.\n\n**Basic proportionality (Thales) theorem**: a line parallel to one side of a triangle divides the other two sides proportionally: AD/DB = AE/EC."
+    },
+    {
+      "heading": "Right-triangle similarity and applications",
+      "body": "In a right triangle ABC (right angle at C) with altitude CD to the hypotenuse:\n- CD² = AD × DB\n- AC² = AD × AB\n- BC² = BD × AB\n\n**Heights by shadows**: a 1.5 m pole casts a 2 m shadow; at the same time a tree casts a 12 m shadow → tree height = 1.5 × 12/2 = **9 m**.\n\n**Angle bisector theorem**: the bisector of angle A divides BC in the ratio AB : AC."
+    },
+    {
+      "heading": "Congruence and similarity tests",
+      "body": "**Congruent** figures have the same shape **and** size (all corresponding sides and angles equal). **Similar** figures have the same shape — corresponding angles equal and corresponding sides **in proportion**.\n\n**Congruence tests for triangles**: SSS, SAS (included angle), ASA, AAS, and RHS (right angle–hypotenuse–side). **SSA is not a valid test** (the ambiguous case).\n\n**Similarity tests for triangles**:\n- **AA**: two pairs of equal angles (the third pair follows).\n- **SSS~**: all three pairs of sides in the same ratio.\n- **SAS~**: two pairs of sides in the same ratio with the included angles equal.\n\n**Scale factor** k = image length / original length. k > 1 enlargement; 0 < k < 1 reduction.\n\n**Naming matters**: if △ABC ~ △DEF, then A ↔ D, B ↔ E, C ↔ F and AB/DE = BC/EF = AC/DF.\n\n**Example**: △ABC ~ △PQR with AB = 6, BC = 8, AC = 10 and PQ = 9. k = 9/6 = 1.5 → QR = 12, PR = 15.\n\n**Basic proportionality (Thales) theorem**: a line parallel to one side of a triangle divides the other two sides proportionally. In △ABC with DE ∥ BC (D on AB, E on AC): AD/DB = AE/EC, and △ADE ~ △ABC.\n- If AD = 4, DB = 6, AE = 5, then EC = 7.5; and DE/BC = 4/10.\n\n**Angle bisector theorem**: the bisector of angle A divides BC in the ratio AB : AC.\n\n**Are all circles similar?** Yes. All squares? Yes. All rectangles? No. All isosceles triangles? No. All equilateral triangles? Yes."
+    },
+    {
+      "heading": "Right-triangle similarity and indirect measurement",
+      "body": "Drawing the altitude to the hypotenuse of a right triangle creates **three similar triangles**. For right △ABC (right angle at C) with altitude CD to hypotenuse AB:\n- **CD² = AD × DB** (the altitude is the geometric mean of the two segments).\n- **AC² = AD × AB** and **BC² = BD × AB**.\n\n**Example**: AD = 4, DB = 9 → CD = √36 = **6**; AC = √(4 × 13) = 2√13; BC = √(9 × 13) = 3√13. Check: AC² + BC² = 52 + 117 = 169 = 13² ✓.\n\n**Indirect measurement with shadows**: at the same moment, objects and their shadows form similar triangles.\n- A 1.5 m pole casts a 2 m shadow while a tree casts a 16 m shadow → tree height = 1.5 × 16/2 = **12 m**.\n\n**Mirror method**: a person (eyes 1.6 m high) stands 2 m from a mirror on the ground and sees the top of a building that is 25 m from the mirror → height = 1.6 × 25/2 = **20 m** (equal angles of incidence and reflection give similar triangles).\n\n**Measuring river width**: set up two similar triangles on one bank; the unknown width is found from a proportion.\n\n**Proof structure** for similarity questions:\n1. State the two triangles in corresponding order.\n2. Give the reasons for equal angles (vertically opposite, alternate, common angle, right angles).\n3. Conclude 'similar by AA' and write the ratio of sides.\n4. Solve the proportion.\n\n**Trap**: match sides by the angles **opposite** them, not by their position on the page."
+    }
+  ],
+  "examples": [
+    {
+      "question": "In △ABC, DE ∥ BC with D on AB and E on AC. AD = 4, DB = 6, AE = 5. Find EC.",
+      "solution": "AD/DB = AE/EC → 4/6 = 5/EC → EC = 7.5."
+    },
+    {
+      "question": "In right △ABC (C = 90°), the altitude CD divides the hypotenuse into AD = 4 and DB = 9. Find CD.",
+      "solution": "CD² = 4 × 9 = 36 → CD = 6."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-similarity-fc1",
+      "front": "Congruent",
+      "back": "Same shape and same size."
+    },
+    {
+      "id": "mathematics-similarity-fc2",
+      "front": "Similar",
+      "back": "Same shape; angles equal; sides proportional."
+    },
+    {
+      "id": "mathematics-similarity-fc3",
+      "front": "AA similarity",
+      "back": "Two pairs of equal angles prove triangles similar."
+    },
+    {
+      "id": "mathematics-similarity-fc4",
+      "front": "Basic proportionality theorem",
+      "back": "A line parallel to one side divides the other two sides proportionally."
+    },
+    {
+      "id": "mathematics-similarity-fc5",
+      "front": "RHS congruence",
+      "back": "Right angle, hypotenuse and one side equal."
+    },
+    {
+      "id": "mathematics-similarity-fc6",
+      "front": "Altitude to the hypotenuse",
+      "back": "h² = pq (product of the hypotenuse segments)."
+    },
+    {
+      "id": "mathematics-similarity-fc7",
+      "front": "Altitude to hypotenuse",
+      "back": "CD² = AD × DB."
+    },
+    {
+      "id": "mathematics-similarity-fc8",
+      "front": "Angle bisector theorem",
+      "back": "Divides the opposite side in ratio of adjacent sides."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which is NOT a congruence test?",
+      "options": {
+        "A": "SSS",
+        "B": "AAA",
+        "C": "SAS",
+        "D": "ASA"
+      },
+      "answer": "B",
+      "explanation": "AAA proves similarity only.",
+      "id": "mathematics-similarity-q1"
+    },
+    {
+      "text": "△ABC ~ △PQR, AB = 3, PQ = 9, BC = 4. QR =",
+      "options": {
+        "A": "12",
+        "B": "6",
+        "C": "4/3",
+        "D": "36"
+      },
+      "answer": "A",
+      "explanation": "Scale factor 3.",
+      "id": "mathematics-similarity-q2"
+    },
+    {
+      "text": "In △ABC, DE ∥ BC with D on AB, E on AC. AD = 2, DB = 3, AE = 4. EC =",
+      "options": {
+        "A": "5",
+        "B": "8/3",
+        "C": "6",
+        "D": "1.5"
+      },
+      "answer": "C",
+      "explanation": "AD/DB = AE/EC → 2/3 = 4/EC.",
+      "id": "mathematics-similarity-q3"
+    },
+    {
+      "text": "A 1.5 m student casts a 2 m shadow. A building casts a 40 m shadow. Its height is:",
+      "options": {
+        "A": "53.3 m",
+        "B": "20 m",
+        "C": "60 m",
+        "D": "30 m"
+      },
+      "answer": "D",
+      "explanation": "1.5/2 = h/40.",
+      "id": "mathematics-similarity-q4"
+    },
+    {
+      "text": "The altitude to the hypotenuse divides it into 4 and 9. The altitude is:",
+      "options": {
+        "A": "13",
+        "B": "36",
+        "C": "6",
+        "D": "√13"
+      },
+      "answer": "C",
+      "explanation": "h² = 36.",
+      "id": "mathematics-similarity-q5"
+    },
+    {
+      "text": "Triangles with sides 3, 4, 5 and 6, 8, 10 are similar by:",
+      "options": {
+        "A": "SSS",
+        "B": "AA",
+        "C": "SAS",
+        "D": "they are not similar"
+      },
+      "answer": "A",
+      "explanation": "Ratio 2.",
+      "id": "mathematics-similarity-q6"
+    },
+    {
+      "text": "A 2 m stick casts a 3 m shadow. A building casts a 30 m shadow. Its height is:",
+      "options": {
+        "A": "45 m",
+        "B": "20 m",
+        "C": "15 m",
+        "D": "10 m"
+      },
+      "answer": "B",
+      "explanation": "2 × 30/3.",
+      "id": "mathematics-similarity-q7"
+    },
+    {
+      "text": "DE ∥ BC, AD = 3, DB = 2, AE = 6. EC =",
+      "options": {
+        "A": "9",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": "C",
+      "explanation": "3/2 = 6/EC.",
+      "id": "mathematics-similarity-q8"
+    },
+    {
+      "text": "Altitude to the hypotenuse divides it into 2 and 8. The altitude is:",
+      "options": {
+        "A": "4",
+        "B": "10",
+        "C": "16",
+        "D": "6"
+      },
+      "answer": "A",
+      "explanation": "√16.",
+      "id": "mathematics-similarity-q9"
+    },
+    {
+      "text": "Scale factor 3: a side of 5 cm becomes:",
+      "options": {
+        "A": "8 cm",
+        "B": "45 cm",
+        "C": "15 cm",
+        "D": "5/3 cm"
+      },
+      "answer": "C",
+      "explanation": "5 × 3.",
+      "id": "mathematics-similarity-q10"
+    },
+    {
+      "id": "mathematics-similarity-q11",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q46.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-similarity-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q14.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-similarity-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q24.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-similarity-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q25.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-similarity-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q12.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-similarity-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q60.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "The altitude to the hypotenuse satisfies BD² = AD × DC = 16 × 9 = 144, so BD = 12 cm.",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-similarity-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q9.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "Two pairs of angles are congruent, so the third pair (∠ABC and ∠DCB) is congruent too. BC is the side between those angles and is shared, so ASA applies.",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-similarity-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q55.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "ABCD ~ CDEF with A→C, B→D, C→E, D→F, so the ratio is CD/AB = 8/10 = 0.8. CE corresponds to AC: CE = 0.8 × 12 = 9.6 cm.",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-similarity-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q7.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

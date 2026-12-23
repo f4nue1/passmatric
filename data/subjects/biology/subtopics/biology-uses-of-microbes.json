@@ -1,0 +1,321 @@
+{
+  "id": "biology-uses-of-microbes",
+  "summary": "Useful microorganisms in food, industry, agriculture, medicine and the environment; Ethiopian microbiologists.",
+  "keyPoints": [
+    "Food: yeast (injera, bread, tella, tej, areke), lactic acid bacteria (ergo/yoghurt, cheese, ayib).",
+    "Medicine: antibiotics, vaccines, insulin and other products from genetically engineered microbes.",
+    "Agriculture: nitrogen-fixing bacteria (Rhizobium), biofertilisers, biopesticides (Bt).",
+    "Environment: decomposers recycle nutrients; microbes treat sewage, make biogas and clean pollution.",
+    "Industry: ethanol, citric acid, enzymes, leather processing."
+  ],
+  "notes": [
+    {
+      "heading": "Fermented foods",
+      "body": "Teff dough for injera is fermented for 2–4 days by yeasts and lactic acid bacteria, giving its sour taste. Ergo (fermented milk) and ayib (cottage cheese) are made with lactic acid bacteria."
+    },
+    {
+      "heading": "Environment and agriculture",
+      "body": "Sewage treatment: bacteria break down organic matter in aerated tanks. Biogas digesters: methanogens convert manure into methane for cooking and slurry for fertiliser. Composting uses decomposers. Legumes such as faba bean, chickpea and lentil host Rhizobium in root nodules, enriching the soil.\nEthiopian researchers at institutions such as the Ethiopian Public Health Institute and universities study microbes for health, food and agriculture."
+    },
+    {
+      "heading": "Microbes in medicine and industry",
+      "body": "- **Antibiotics**: penicillin (*Penicillium* fungus), streptomycin (*Streptomyces* bacteria).\n- **Vaccines**: weakened or killed microbes or their parts stimulate immunity.\n- **Genetic engineering**: bacteria such as *E. coli* produce human **insulin**, growth hormone and some vaccines (hepatitis B).\n- **Enzymes**: from bacteria and fungi for washing powders, food processing, textiles.\n- **Biogas**: anaerobic bacteria digest cow dung and plant waste → **methane** for cooking and lighting (biogas digesters are promoted in rural Ethiopia), with slurry used as fertiliser.\n- **Bioethanol**: yeast ferments sugars (from molasses — e.g. at Ethiopian sugar factories) into ethanol fuel.\n- **Sewage treatment**: aerobic bacteria break down organic waste.\n- **Bioremediation**: microbes clean up oil spills and pollutants."
+    },
+    {
+      "heading": "Microbes in food and farming",
+      "body": "**Food**:\n- **Yeast**: bread (CO₂ makes dough rise), beer, *tella* and *tej* (honey wine) by alcoholic fermentation.\n- **Injera**: teff batter is fermented for 2–3 days by yeasts and lactic acid bacteria, giving the sour taste and bubbles ('eyes').\n- **Lactic acid bacteria**: yoghurt, cheese, *ergo* (fermented milk), *ayib* (cottage cheese).\n- **Vinegar**: *Acetobacter* oxidises ethanol to acetic acid.\n- **Single-cell protein**: microbes grown as protein-rich food or animal feed.\n\n**Farming**:\n- **Nitrogen fixation** (*Rhizobium* in legumes; biofertiliser inoculants).\n- **Decomposition and composting**: recycling nutrients.\n- **Silage**: fermented animal fodder.\n- **Biological pest control**: *Bacillus thuringiensis* (Bt) kills insect larvae."
+    },
+    {
+      "heading": "Traditional Ethiopian fermented foods and drinks",
+      "body": "Ethiopia has a rich tradition of fermentation that relies on microorganisms:\n- ***Injera***: teff flour batter is fermented for 2–3 days using a starter called ***ersho*** (liquid from a previous batch). Yeasts produce **CO₂** (the 'eyes' or holes) and lactic acid bacteria give the sour taste. Fermentation also improves digestibility and mineral availability.\n- ***Tella***: a traditional beer from barley or maize malt, *gesho* leaves (*Rhamnus prinoides*, for bitterness) and roasted cereals, fermented by yeasts.\n- ***Tej***: honey wine fermented by yeasts, flavoured with *gesho*.\n- ***Areke***: a distilled spirit made from fermented grain.\n- ***Ergo***: naturally soured milk by lactic acid bacteria, which convert lactose to **lactic acid** — the acid curdles the milk protein and preserves it.\n- ***Ayib***: cottage cheese from soured milk.\n- ***Kocho***: fermented starch from ***enset*** (false banana), buried in pits for weeks to months; feeds about 20 million people in southern Ethiopia.\n- ***Borde*** and ***shamita***: fermented cereal drinks.\n\n**Chemistry**: alcoholic fermentation (yeast): glucose → ethanol + CO₂ + a little energy. Lactic acid fermentation (bacteria): glucose → lactic acid."
+    },
+    {
+      "heading": "Microbes in industry, medicine and the environment",
+      "body": "**Medicine**:\n- **Antibiotics** from fungi (*Penicillium* → penicillin) and bacteria (*Streptomyces* → streptomycin, used against TB).\n- **Vaccines**: weakened or killed microbes, or parts of them, train the immune system.\n- **Genetically modified bacteria and yeast** make insulin, growth hormone and hepatitis B vaccine.\n- **Probiotics**: beneficial live bacteria in yoghurt.\n\n**Industry**:\n- Bread (yeast CO₂ makes dough rise), beer and wine.\n- **Enzymes** for washing powders, food and textiles.\n- Vinegar (acetic acid bacteria), citric acid (*Aspergillus niger*), vitamins.\n- **Bioethanol** from sugarcane molasses by yeast (blended with petrol in Ethiopia).\n- **Single-cell protein** for animal feed.\n\n**Agriculture**:\n- **Nitrogen fixation**: *Rhizobium* in legume nodules; farmers inoculate faba bean, chickpea and soybean seed with *Rhizobium* biofertiliser.\n- **Compost**: microbes decompose crop residues and manure into humus.\n- **Silage**: fermented green fodder for livestock in the dry season.\n- **Biological pest control**: *Bacillus thuringiensis* (Bt) kills caterpillars.\n\n**Environment**:\n- **Sewage treatment**: aerobic bacteria and protozoa break down organic matter (activated sludge, trickling filters); anaerobic digestion produces methane.\n- **Biogas**: methanogens convert dung into methane for cooking and lighting — tens of thousands of household digesters in rural Ethiopia.\n- **Bioremediation**: microbes clean up oil spills and toxic waste."
+    },
+    {
+      "heading": "Exam focus",
+      "body": "Link each product to its microbe and process: injera/tella → yeast (alcoholic fermentation, CO₂); ergo/ayib → lactic acid bacteria; penicillin → *Penicillium*; insulin → GM bacteria; biogas → methanogens; nodules → *Rhizobium*."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-uses-of-microbes-fc1",
+      "front": "Microbe used in making injera",
+      "back": "Yeast (with lactic acid bacteria)."
+    },
+    {
+      "id": "biology-uses-of-microbes-fc2",
+      "front": "Microbes in yoghurt and ergo",
+      "back": "Lactic acid bacteria."
+    },
+    {
+      "id": "biology-uses-of-microbes-fc3",
+      "front": "Nitrogen-fixing bacteria in legumes",
+      "back": "Rhizobium."
+    },
+    {
+      "id": "biology-uses-of-microbes-fc4",
+      "front": "Microbes that produce biogas",
+      "back": "Methanogens (archaea)."
+    },
+    {
+      "id": "biology-uses-of-microbes-fc5",
+      "front": "Bt",
+      "back": "Bacillus thuringiensis, used as a biopesticide."
+    },
+    {
+      "id": "biology-uses-of-microbes-fc6",
+      "front": "Role of decomposers",
+      "back": "Break down dead matter and recycle nutrients."
+    },
+    {
+      "id": "biology-uses-of-microbes-fc7",
+      "front": "Gas produced in biogas digesters",
+      "back": "Methane."
+    },
+    {
+      "id": "biology-uses-of-microbes-fc8",
+      "front": "Microbes fermenting injera batter",
+      "back": "Yeasts and lactic acid bacteria."
+    },
+    {
+      "id": "biology-uses-of-microbes-fc9",
+      "front": "Bacterium used to make vinegar",
+      "back": "Acetobacter."
+    },
+    {
+      "id": "biology-uses-of-microbes-fc10",
+      "front": "Microbe producing human insulin",
+      "back": "Genetically modified E. coli."
+    },
+    {
+      "id": "biology-uses-of-microbes-fc11",
+      "front": "Bt in pest control",
+      "back": "Bacillus thuringiensis kills insect larvae."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which microorganism is used to ferment teff dough for injera?",
+      "options": {
+        "A": "Plasmodium",
+        "B": "Rhizobium",
+        "C": "Yeast",
+        "D": "Penicillium"
+      },
+      "answer": "C",
+      "explanation": "Yeasts and lactic acid bacteria ferment the dough.",
+      "id": "biology-uses-of-microbes-q1"
+    },
+    {
+      "text": "Biogas is produced by:",
+      "options": {
+        "A": "aerobic bacteria",
+        "B": "methanogenic archaea",
+        "C": "fungi",
+        "D": "viruses"
+      },
+      "answer": "B",
+      "explanation": "They make methane without oxygen.",
+      "id": "biology-uses-of-microbes-q2"
+    },
+    {
+      "text": "Farmers grow faba beans to improve soil fertility because of:",
+      "options": {
+        "A": "fungi on leaves",
+        "B": "viruses in seeds",
+        "C": "yeast in soil",
+        "D": "Rhizobium in root nodules"
+      },
+      "answer": "D",
+      "explanation": "These bacteria fix nitrogen.",
+      "id": "biology-uses-of-microbes-q3"
+    },
+    {
+      "text": "Which product comes from a microorganism?",
+      "options": {
+        "A": "Penicillin",
+        "B": "Table salt",
+        "C": "Cement",
+        "D": "Glass"
+      },
+      "answer": "A",
+      "explanation": "Penicillium mould produces penicillin.",
+      "id": "biology-uses-of-microbes-q4"
+    },
+    {
+      "text": "In sewage treatment, microbes:",
+      "options": {
+        "A": "add pathogens",
+        "B": "break down organic waste",
+        "C": "make the water salty",
+        "D": "produce oil"
+      },
+      "answer": "B",
+      "explanation": "Bacteria decompose organic matter.",
+      "id": "biology-uses-of-microbes-q5"
+    },
+    {
+      "text": "Biogas mainly consists of:",
+      "options": {
+        "A": "oxygen",
+        "B": "nitrogen",
+        "C": "methane",
+        "D": "hydrogen"
+      },
+      "answer": "C",
+      "explanation": "Methane.",
+      "id": "biology-uses-of-microbes-q6"
+    },
+    {
+      "text": "Yoghurt and ergo are made using:",
+      "options": {
+        "A": "yeast",
+        "B": "viruses",
+        "C": "moulds only",
+        "D": "lactic acid bacteria"
+      },
+      "answer": "D",
+      "explanation": "Lactobacillus.",
+      "id": "biology-uses-of-microbes-q7"
+    },
+    {
+      "text": "Bread rises because yeast produces:",
+      "options": {
+        "A": "oxygen",
+        "B": "lactic acid",
+        "C": "nitrogen",
+        "D": "carbon dioxide"
+      },
+      "answer": "D",
+      "explanation": "CO₂.",
+      "id": "biology-uses-of-microbes-q8"
+    },
+    {
+      "text": "Human insulin is now produced mainly by:",
+      "options": {
+        "A": "extraction from pigs only",
+        "B": "genetically modified bacteria",
+        "C": "plants",
+        "D": "viruses"
+      },
+      "answer": "B",
+      "explanation": "Recombinant DNA.",
+      "id": "biology-uses-of-microbes-q9"
+    },
+    {
+      "text": "Which microbe produces the antibiotic penicillin?",
+      "options": {
+        "A": "A bacterium",
+        "B": "A virus",
+        "C": "A fungus",
+        "D": "A protozoan"
+      },
+      "answer": "C",
+      "explanation": "Penicillium.",
+      "id": "biology-uses-of-microbes-q10"
+    },
+    {
+      "text": "Tej (honey wine) is made by fermentation with:",
+      "options": {
+        "A": "yeast",
+        "B": "Rhizobium",
+        "C": "Acetobacter",
+        "D": "Plasmodium"
+      },
+      "answer": "A",
+      "explanation": "Alcoholic fermentation.",
+      "id": "biology-uses-of-microbes-q11"
+    },
+    {
+      "id": "biology-uses-of-microbes-q12",
+      "text": "Suppose you are a biotechnologist employee in company that process animal feed, which one of the following biotechnological knowledge you apply?",
+      "options": {
+        "A": "Production of Vitamin C by fermentation of Aspergillus niger.",
+        "B": "Production of Spirulina by culture of spiral shaped cyanobacteria.",
+        "C": "Production of Mycoprotein by fermentation of Fusarium venenatum.",
+        "D": "Production of Pruteen by mass culture of Methylophilus methylotrophus."
+      },
+      "answer": "D",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-uses-of-microbes-q13",
+      "context": "The following are stages in beer making:\n1. A strain of Saccharomyces is added and fermentation proceeds.\n2. Malted grain is crushed and mixed with hot water.\n3. Cereal grains are malted.\n4. A mixture of wort and hops is boiled.\n5. Wort is separated from the mix and hops are added.\n6. Yeast is removed and the beer is filtered, pasteurized and bottled.",
+      "text": "Which one is the correct sequence in making beer?",
+      "options": {
+        "A": "3→ 2→ 4 →5→ 1 →6",
+        "B": "3→ 2 →5 →1 →4 →6",
+        "C": "3→ 2 →1 →5→ 4→ 6",
+        "D": "3→ 2 →5 →4 →1→ 6"
+      },
+      "answer": "D",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-uses-of-microbes-q14",
+      "text": "In waste water treatment what does high BOD value indicates?",
+      "options": {
+        "A": "high level of degrading microbes",
+        "B": "less pollutant matter in water",
+        "C": "high level organic matter to degrade",
+        "D": "less variety of organic matter"
+      },
+      "answer": "C",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-uses-of-microbes-q15",
+      "text": "What is the primary function of the Archaea (methanogens) in a biogas fermenter?",
+      "options": {
+        "A": "Convert organic waste to alcohol",
+        "B": "Produce methane gas",
+        "C": "Break down raw organic waste into acids",
+        "D": "Filter the liquid feedstock"
+      },
+      "answer": "B",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-uses-of-microbes-q16",
+      "text": "What is the main role of Saccharomyces cerevisiae in bread making?",
+      "options": {
+        "A": "It kills pathogenic bacteria that cause bread mold",
+        "B": "It respires aerobically to produce CO2, which leavens the dough",
+        "C": "It adds protein to the flour, which raises the dough",
+        "D": "It prevents the dough from becoming elastic"
+      },
+      "answer": "B",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-uses-of-microbes-q17",
+      "text": "How does distillation affect the alcohol content in spirits compared to beer?",
+      "options": {
+        "A": "It lowers its alcohol content to 5%",
+        "B": "It keeps it the same as wine",
+        "C": "It raising its alcohol content to 40%-50%",
+        "D": "It removes all ethanol from the drink"
+      },
+      "answer": "C",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-uses-of-microbes-q18",
+      "text": "Why is Bio-transformation considered a better alternative to traditional chemical waste disposal?",
+      "options": {
+        "A": "It is more expensive but faster to degrade pollutant substances",
+        "B": "It uses organisms to degrade toxic pollutants into harmless substances.",
+        "C": "It creates more waste that can be recycled",
+        "D": "It only works on non-biodegradable materials"
+      },
+      "answer": "B",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

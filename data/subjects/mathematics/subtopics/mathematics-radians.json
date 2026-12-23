@@ -1,0 +1,269 @@
+{
+  "id": "mathematics-radians",
+  "summary": "Radian measure, converting between degrees and radians, arc length and sector area in radians.",
+  "keyPoints": [
+    "One radian is the angle subtended at the centre by an arc equal in length to the radius.",
+    "π radians = 180°; 1 rad ≈ 57.3°.",
+    "Degrees → radians: multiply by π/180; radians → degrees: multiply by 180/π.",
+    "Arc length s = rθ (θ in radians).",
+    "Sector area A = ½r²θ (θ in radians)."
+  ],
+  "notes": [
+    {
+      "heading": "Common conversions",
+      "body": "30° = π/6, 45° = π/4, 60° = π/3, 90° = π/2, 180° = π, 270° = 3π/2, 360° = 2π."
+    },
+    {
+      "heading": "Coterminal angles",
+      "body": "Angles that differ by 360° (2π) share the same terminal side, e.g. π/3 and 7π/3. Standard position: vertex at origin, initial side on the positive x-axis; anticlockwise is positive."
+    },
+    {
+      "heading": "Degrees and radians",
+      "body": "A **radian** is the angle at the centre subtended by an arc equal in length to the radius.\n- **π rad = 180°**; 1 rad ≈ 57.3°.\n- Degrees → radians: multiply by **π/180**.\n- Radians → degrees: multiply by **180/π**.\n\nCommon values: 30° = π/6, 45° = π/4, 60° = π/3, 90° = π/2, 120° = 2π/3, 135° = 3π/4, 150° = 5π/6, 180° = π, 270° = 3π/2, 360° = 2π."
+    },
+    {
+      "heading": "Angles in standard position",
+      "body": "- An angle in **standard position** has its vertex at the origin and initial side on the positive x-axis.\n- **Positive** angles go **anticlockwise**; negative angles go clockwise.\n- **Coterminal angles** share the same terminal side: θ ± 360°k (or θ ± 2πk). 420° and 60° are coterminal.\n- **Quadrants**: I (0°–90°), II (90°–180°), III (180°–270°), IV (270°–360°).\n- **Reference angle**: the acute angle between the terminal side and the x-axis: for 150° it is 30°; for 225° it is 45°; for 300° it is 60°.\n\n**Angular speed** ω = θ/t; linear speed v = rω."
+    },
+    {
+      "heading": "Why radians and how to convert",
+      "body": "A **radian** is the angle at the centre of a circle subtended by an arc **equal in length to the radius**. Since the circumference is 2πr, a full turn is **2π radians = 360°**.\n\n**Conversions**:\n- **π rad = 180°**, so 1 rad = 180°/π ≈ 57.3°, and 1° = π/180 ≈ 0.01745 rad.\n- Degrees → radians: multiply by π/180. 150° = 150π/180 = **5π/6**.\n- Radians → degrees: multiply by 180/π. 7π/4 = 7 × 45° = **315°**. 2 rad ≈ 114.6°.\n\n**Table to memorise**: 30° = π/6, 45° = π/4, 60° = π/3, 90° = π/2, 120° = 2π/3, 135° = 3π/4, 150° = 5π/6, 180° = π, 270° = 3π/2, 360° = 2π.\n\n**Why radians are used**: they make formulas simpler — arc length s = rθ and sector area A = ½r²θ (θ in radians), and in calculus d/dx(sin x) = cos x only when x is in radians.\n\n**Arc and sector examples** (r = 6 cm, θ = π/3):\n- Arc length s = 6 × π/3 = 2π ≈ 6.28 cm.\n- Sector area = ½ × 36 × π/3 = 6π ≈ 18.85 cm².\n\n**Angular speed** ω = θ/t (rad/s). A wheel turning at 120 revolutions per minute: ω = 120 × 2π/60 = **4π rad/s**. A point on the rim (r = 0.3 m) moves at v = rω = 1.2π ≈ 3.77 m/s.\n\n**Calculator tip**: switch to RAD mode for radian questions; sin(π/6) in degree mode gives the wrong value (≈ 0.0091)."
+    },
+    {
+      "heading": "Standard position, coterminal and reference angles",
+      "body": "An angle is in **standard position** when its vertex is at the origin and its initial side lies on the positive x-axis. Rotating **anticlockwise** gives a **positive** angle; **clockwise** gives a **negative** angle.\n\n**Quadrants**: I (0 to π/2), II (π/2 to π), III (π to 3π/2), IV (3π/2 to 2π). Angles whose terminal side lies on an axis (0, π/2, π, 3π/2) are **quadrantal angles**.\n\n**Coterminal angles** share a terminal side; they differ by multiples of 360° (2π).\n- 45°, 405°, −315° are coterminal.\n- π/3 + 2πk for any integer k.\n- To find the angle between 0 and 2π coterminal with 17π/4: subtract 2π twice → 17π/4 − 4π = **π/4**.\n- −5π/6 + 2π = **7π/6**.\n\n**Reference angle** α: the acute angle between the terminal side and the **x-axis**.\n- Quadrant II: α = π − θ (180° − θ). 150° → 30°.\n- Quadrant III: α = θ − π (θ − 180°). 225° → 45°.\n- Quadrant IV: α = 2π − θ (360° − θ). 5π/3 → π/3.\n\n**Using them to evaluate**: the value of a trig function at θ equals ± its value at the reference angle, with the sign set by the quadrant (CAST: All positive in I, Sine in II, Tan in III, Cos in IV).\n- sin(5π/6) = +sin(π/6) = ½.\n- cos(4π/3) = −cos(π/3) = −½.\n- tan(−π/4) = −1.\n\n**Unit circle**: the point at angle θ on the circle of radius 1 is (cos θ, sin θ). For θ = 2π/3 it is (−½, √3/2)."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Conversion",
+      "formula": "radians = degrees × π/180",
+      "where": ""
+    },
+    {
+      "name": "Arc length",
+      "formula": "s = rθ",
+      "where": "θ in radians"
+    },
+    {
+      "name": "Sector area",
+      "formula": "A = ½r²θ",
+      "where": "θ in radians"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Convert 225° to radians and 7π/6 to degrees.",
+      "solution": "225 × π/180 = 5π/4. 7π/6 × 180/π = 210°."
+    },
+    {
+      "question": "A wheel of radius 0.4 m turns at 5 rad/s. Find the linear speed of a point on its rim.",
+      "solution": "v = rω = 0.4 × 5 = 2 m/s."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-radians-fc1",
+      "front": "Radian",
+      "back": "Angle whose arc equals the radius."
+    },
+    {
+      "id": "mathematics-radians-fc2",
+      "front": "π radians in degrees",
+      "back": "180°."
+    },
+    {
+      "id": "mathematics-radians-fc3",
+      "front": "Convert 120° to radians",
+      "back": "2π/3."
+    },
+    {
+      "id": "mathematics-radians-fc4",
+      "front": "Convert 3π/4 to degrees",
+      "back": "135°."
+    },
+    {
+      "id": "mathematics-radians-fc5",
+      "front": "Arc length formula",
+      "back": "s = rθ."
+    },
+    {
+      "id": "mathematics-radians-fc6",
+      "front": "Sector area formula",
+      "back": "A = ½r²θ."
+    },
+    {
+      "id": "mathematics-radians-fc7",
+      "front": "Coterminal angles",
+      "back": "Angles differing by multiples of 360°."
+    },
+    {
+      "id": "mathematics-radians-fc8",
+      "front": "π rad in degrees",
+      "back": "180°."
+    },
+    {
+      "id": "mathematics-radians-fc9",
+      "front": "1 radian in degrees",
+      "back": "≈ 57.3°."
+    },
+    {
+      "id": "mathematics-radians-fc10",
+      "front": "Reference angle of 210°",
+      "back": "30°."
+    },
+    {
+      "id": "mathematics-radians-fc11",
+      "front": "Linear speed from angular speed",
+      "back": "v = rω."
+    }
+  ],
+  "questions": [
+    {
+      "text": "150° in radians is:",
+      "options": {
+        "A": "5π/6",
+        "B": "3π/4",
+        "C": "2π/3",
+        "D": "5π/3"
+      },
+      "answer": "A",
+      "explanation": "150 × π/180.",
+      "id": "mathematics-radians-q1"
+    },
+    {
+      "text": "5π/3 radians in degrees is:",
+      "options": {
+        "A": "150°",
+        "B": "300°",
+        "C": "330°",
+        "D": "240°"
+      },
+      "answer": "B",
+      "explanation": "5 × 60°.",
+      "id": "mathematics-radians-q2"
+    },
+    {
+      "text": "Arc length when r = 6 cm and θ = π/3:",
+      "options": {
+        "A": "2π cm",
+        "B": "3π cm",
+        "C": "π cm",
+        "D": "6π cm"
+      },
+      "answer": "A",
+      "explanation": "6 × π/3.",
+      "id": "mathematics-radians-q3"
+    },
+    {
+      "text": "Sector area with r = 4 and θ = π/2:",
+      "options": {
+        "A": "8π",
+        "B": "2π",
+        "C": "4π",
+        "D": "16π"
+      },
+      "answer": "C",
+      "explanation": "½ × 16 × π/2.",
+      "id": "mathematics-radians-q4"
+    },
+    {
+      "text": "Which angle is coterminal with 45°?",
+      "options": {
+        "A": "135°",
+        "B": "−45°",
+        "C": "225°",
+        "D": "405°"
+      },
+      "answer": "D",
+      "explanation": "45 + 360.",
+      "id": "mathematics-radians-q5"
+    },
+    {
+      "text": "120° in radians is:",
+      "options": {
+        "A": "2π/3",
+        "B": "π/3",
+        "C": "3π/4",
+        "D": "5π/6"
+      },
+      "answer": "A",
+      "explanation": "120π/180.",
+      "id": "mathematics-radians-q6"
+    },
+    {
+      "text": "3π/2 rad in degrees is:",
+      "options": {
+        "A": "135°",
+        "B": "300°",
+        "C": "270°",
+        "D": "240°"
+      },
+      "answer": "C",
+      "explanation": "3 × 90.",
+      "id": "mathematics-radians-q7"
+    },
+    {
+      "text": "An angle coterminal with 30° is:",
+      "options": {
+        "A": "330°",
+        "B": "390°",
+        "C": "210°",
+        "D": "150°"
+      },
+      "answer": "B",
+      "explanation": "30 + 360.",
+      "id": "mathematics-radians-q8"
+    },
+    {
+      "text": "The reference angle of 315° is:",
+      "options": {
+        "A": "135°",
+        "B": "15°",
+        "C": "60°",
+        "D": "45°"
+      },
+      "answer": "D",
+      "explanation": "360 − 315.",
+      "id": "mathematics-radians-q9"
+    },
+    {
+      "text": "An angle of 200° lies in quadrant:",
+      "options": {
+        "A": "I",
+        "B": "II",
+        "C": "III",
+        "D": "IV"
+      },
+      "answer": "C",
+      "explanation": "180–270.",
+      "id": "mathematics-radians-q10"
+    },
+    {
+      "id": "mathematics-radians-q11",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q32.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-radians-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q13.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    }
+  ]
+}

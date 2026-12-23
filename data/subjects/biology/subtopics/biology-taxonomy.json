@@ -1,0 +1,243 @@
+{
+  "id": "biology-taxonomy",
+  "summary": "Classifying living things: why and how organisms are grouped, taxonomic ranks, binomial nomenclature and dichotomous keys.",
+  "keyPoints": [
+    "Taxonomy is the science of naming, describing and classifying organisms.",
+    "Ranks from largest to smallest: Domain, Kingdom, Phylum, Class, Order, Family, Genus, Species.",
+    "Carolus Linnaeus introduced binomial nomenclature: genus + species (Homo sapiens).",
+    "A species is a group of organisms that can interbreed to produce fertile offspring.",
+    "Dichotomous keys identify organisms using pairs of contrasting statements."
+  ],
+  "notes": [
+    {
+      "heading": "Why classify?",
+      "body": "To organise the huge variety of life, make identification easier, show evolutionary relationships and give organisms universal names."
+    },
+    {
+      "heading": "Binomial nomenclature",
+      "body": "Rules: genus starts with a capital letter, species with a small letter, written in italics (or underlined when handwritten). Examples: Homo sapiens (humans), Coffea arabica (coffee), Eragrostis tef (teff), Theropithecus gelada (gelada baboon), Canis simensis (Ethiopian wolf)."
+    },
+    {
+      "heading": "Hierarchy and keys",
+      "body": "Memory aid: 'Dear King Philip Came Over For Good Soup'. Organisms in the same genus are more closely related than those only in the same family.\nThree domains: Bacteria, Archaea, Eukarya.\nA dichotomous key: 1a Has wings → go to 2; 1b No wings → go to 3… and so on."
+    },
+    {
+      "heading": "The classification hierarchy",
+      "body": "Organisms are classified into ranks from broadest to most specific:\n**Domain → Kingdom → Phylum → Class → Order → Family → Genus → Species**\n(memory aid: '**D**ear **K**ing **P**hilip **C**ame **O**ver **F**or **G**ood **S**oup').\n\nExample — human:\n- Domain: Eukarya\n- Kingdom: Animalia\n- Phylum: Chordata\n- Class: Mammalia\n- Order: Primates\n- Family: Hominidae\n- Genus: *Homo*\n- Species: *Homo sapiens*\n\nThe closer two organisms are in the hierarchy (e.g. same genus), the more characteristics they share.\n\n**Three domains** (Carl Woese, 1990): **Bacteria, Archaea, Eukarya**."
+    },
+    {
+      "heading": "Species, binomial names and keys",
+      "body": "**Species**: a group of organisms that can **interbreed** to produce **fertile offspring**. (A horse and donkey produce a mule, which is sterile — so they are different species.)\n\n**Binomial nomenclature** (Linnaeus):\n- Two names: **Genus** (capital letter) + **species** (lowercase), *in italics* (underlined when handwritten).\n- Examples: *Homo sapiens* (human), *Coffea arabica* (coffee), *Eragrostis tef* (teff), *Canis simensis* (Ethiopian wolf), *Plasmodium falciparum* (malaria parasite), *Theropithecus gelada* (gelada).\n- Advantages: universal, avoids confusion from local names.\n\n**Dichotomous key**: a series of paired choices (1a/1b) based on observable features that leads to the identity of an organism."
+    },
+    {
+      "heading": "Taxonomic ranks with a worked example",
+      "body": "Organisms are grouped into a hierarchy of ranks, from the broadest to the most specific: **Domain → Kingdom → Phylum (Division in plants) → Class → Order → Family → Genus → Species**. A memory aid: **D**ear **K**ing **P**hilip **C**ame **O**ver **F**or **G**ood **S**oup.\n\n**Human**: Eukarya → Animalia → Chordata → Mammalia → Primates → Hominidae → *Homo* → *Homo sapiens*.\n**Ethiopian wolf**: Eukarya → Animalia → Chordata → Mammalia → Carnivora → Canidae → *Canis* → *Canis simensis*.\n**Coffee**: Eukarya → Plantae → Magnoliophyta (angiosperms) → Magnoliopsida (dicots) → Gentianales → Rubiaceae → *Coffea* → *Coffea arabica* (native to south-western Ethiopia).\n\nAs you move **down** the hierarchy, groups contain **fewer** organisms that share **more** features. Members of the same genus are more closely related than members of the same family.\n\n**Three-domain system** (Carl Woese, 1990): **Bacteria**, **Archaea** and **Eukarya**, based on differences in ribosomal RNA."
+    },
+    {
+      "heading": "Species concept and naming rules",
+      "body": "A **species** is a group of organisms that can interbreed in nature to produce **fertile offspring**. A horse and a donkey can mate, but the mule is sterile — so they are separate species.\n\n**Rules of binomial nomenclature** (Linnaeus):\n1. Two Latin(ised) words: **Genus** + **specific epithet** — *Panthera leo* (lion).\n2. The genus begins with a capital letter; the species name is all lowercase.\n3. The name is written in *italics* when typed, or **underlined** when handwritten.\n4. After the first use, the genus may be abbreviated: *P. leo*.\n5. Each name is unique worldwide, avoiding confusion between local names (the same plant may have different names in Amharic, Afaan Oromo and Tigrinya).\n\n**Examples**: teff *Eragrostis tef*; *enset* *Ensete ventricosum*; gelada *Theropithecus gelada*; walia ibex *Capra walie*; malaria parasite *Plasmodium falciparum*.\n\n**Subspecies and varieties** add a third name (trinomial): *Gorilla gorilla gorilla*."
+    },
+    {
+      "heading": "Using and constructing dichotomous keys",
+      "body": "A **dichotomous key** identifies organisms by a series of paired, opposite statements; at each step you choose one of the two options.\n\n**Example key** for five animals:\n1a. Has legs → go to 2\n1b. No legs → snake\n2a. Has six legs → go to 3\n2b. Has more than six legs → spider (eight legs)\n3a. Has wings → housefly\n3b. No wings → ant (worker)\n\n**Tips for constructing a key**:\n- Use clear, **observable** features (number of legs, presence of wings, leaf shape) — not size or colour, which vary.\n- Each step divides the group into **two**.\n- Write the statements as true opposites ('has wings' / 'has no wings').\n- Number each step and check that every organism ends up with its own name.\n\n**Other identification tools**: field guides, herbarium specimens (pressed plants at the National Herbarium, Addis Ababa University), and **DNA barcoding**, which compares a short standard gene sequence.\n\n**Phylogenetic trees (cladograms)** show evolutionary relationships: organisms sharing a more recent common ancestor sit on nearby branches."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-taxonomy-fc1",
+      "front": "Taxonomy",
+      "back": "The science of naming and classifying organisms."
+    },
+    {
+      "id": "biology-taxonomy-fc2",
+      "front": "Order of taxonomic ranks",
+      "back": "Domain, Kingdom, Phylum, Class, Order, Family, Genus, Species."
+    },
+    {
+      "id": "biology-taxonomy-fc3",
+      "front": "Binomial nomenclature",
+      "back": "Two-part scientific name: Genus species."
+    },
+    {
+      "id": "biology-taxonomy-fc4",
+      "front": "Who introduced binomial nomenclature?",
+      "back": "Carolus Linnaeus."
+    },
+    {
+      "id": "biology-taxonomy-fc5",
+      "front": "Species",
+      "back": "Organisms that can interbreed and produce fertile offspring."
+    },
+    {
+      "id": "biology-taxonomy-fc6",
+      "front": "Scientific name of teff",
+      "back": "Eragrostis tef."
+    },
+    {
+      "id": "biology-taxonomy-fc7",
+      "front": "Dichotomous key",
+      "back": "An identification key using pairs of contrasting choices."
+    },
+    {
+      "id": "biology-taxonomy-fc8",
+      "front": "Classification order",
+      "back": "Domain, Kingdom, Phylum, Class, Order, Family, Genus, Species."
+    },
+    {
+      "id": "biology-taxonomy-fc9",
+      "front": "Three domains",
+      "back": "Bacteria, Archaea, Eukarya."
+    },
+    {
+      "id": "biology-taxonomy-fc10",
+      "front": "Species definition",
+      "back": "Organisms that interbreed to produce fertile offspring."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which is written correctly?",
+      "options": {
+        "A": "homo sapiens",
+        "B": "Homo sapiens",
+        "C": "Homo Sapiens",
+        "D": "HOMO SAPIENS"
+      },
+      "answer": "B",
+      "explanation": "Genus capitalised, species lower case, italics.",
+      "id": "biology-taxonomy-q1"
+    },
+    {
+      "text": "Which rank contains the most different organisms?",
+      "options": {
+        "A": "Kingdom",
+        "B": "Species",
+        "C": "Genus",
+        "D": "Family"
+      },
+      "answer": "A",
+      "explanation": "Higher ranks are broader.",
+      "id": "biology-taxonomy-q2"
+    },
+    {
+      "text": "A horse and a donkey produce a sterile mule. Horses and donkeys are:",
+      "options": {
+        "A": "the same species",
+        "B": "the same individual",
+        "C": "different kingdoms",
+        "D": "different species"
+      },
+      "answer": "D",
+      "explanation": "Their offspring are not fertile.",
+      "id": "biology-taxonomy-q3"
+    },
+    {
+      "text": "The rank directly above genus is:",
+      "options": {
+        "A": "species",
+        "B": "order",
+        "C": "family",
+        "D": "class"
+      },
+      "answer": "C",
+      "explanation": "…Family, Genus, Species.",
+      "id": "biology-taxonomy-q4"
+    },
+    {
+      "text": "Two organisms in the same genus must also be in the same:",
+      "options": {
+        "A": "species",
+        "B": "family",
+        "C": "variety",
+        "D": "population"
+      },
+      "answer": "B",
+      "explanation": "Each genus belongs to one family.",
+      "id": "biology-taxonomy-q5"
+    },
+    {
+      "text": "Which rank is broader than 'family'?",
+      "options": {
+        "A": "Genus",
+        "B": "Order",
+        "C": "Species",
+        "D": "None"
+      },
+      "answer": "B",
+      "explanation": "Order above family.",
+      "id": "biology-taxonomy-q6"
+    },
+    {
+      "text": "The correct way to write the scientific name of coffee is:",
+      "options": {
+        "A": "Coffea arabica (in italics)",
+        "B": "Coffea Arabica",
+        "C": "coffea arabica",
+        "D": "COFFEA ARABICA"
+      },
+      "answer": "A",
+      "explanation": "Binomial rules.",
+      "id": "biology-taxonomy-q7"
+    },
+    {
+      "text": "A mule is sterile, showing that horses and donkeys are:",
+      "options": {
+        "A": "the same species",
+        "B": "the same genus only by chance",
+        "C": "different species",
+        "D": "plants"
+      },
+      "answer": "C",
+      "explanation": "Species definition.",
+      "id": "biology-taxonomy-q8"
+    },
+    {
+      "text": "Who introduced binomial nomenclature?",
+      "options": {
+        "A": "Darwin",
+        "B": "Mendel",
+        "C": "Woese",
+        "D": "Linnaeus"
+      },
+      "answer": "D",
+      "explanation": "Linnaeus.",
+      "id": "biology-taxonomy-q9"
+    },
+    {
+      "text": "Humans belong to the class:",
+      "options": {
+        "A": "Primates",
+        "B": "Mammalia",
+        "C": "Chordata",
+        "D": "Hominidae"
+      },
+      "answer": "B",
+      "explanation": "Class.",
+      "id": "biology-taxonomy-q10"
+    },
+    {
+      "text": "The three-domain system was proposed by:",
+      "options": {
+        "A": "Linnaeus",
+        "B": "Carl Woese",
+        "C": "Darwin",
+        "D": "Whittaker"
+      },
+      "answer": "B",
+      "explanation": "1990.",
+      "id": "biology-taxonomy-q11"
+    },
+    {
+      "id": "biology-taxonomy-q12",
+      "text": "In scientific name Canis simensis, what simensis refers to?",
+      "options": {
+        "A": "Genus",
+        "B": "Family",
+        "C": "Order",
+        "D": "Species"
+      },
+      "answer": "D",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

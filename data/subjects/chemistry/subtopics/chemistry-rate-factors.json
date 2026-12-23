@@ -1,0 +1,352 @@
+{
+  "id": "chemistry-rate-factors",
+  "summary": "Factors that change reaction rate: concentration, pressure, temperature, surface area, catalysts and light.",
+  "keyPoints": [
+    "Higher concentration (or gas pressure) gives more collisions per second.",
+    "Higher temperature makes particles faster, so more collisions have energy ≥ Eₐ; a 10 °C rise often roughly doubles the rate.",
+    "Larger surface area (powder instead of lumps) exposes more particles to collisions.",
+    "A catalyst speeds up a reaction by providing a pathway with lower activation energy and is not used up.",
+    "Enzymes are biological catalysts; inhibitors slow reactions."
+  ],
+  "notes": [
+    {
+      "heading": "Concentration and surface area",
+      "body": "Marble chips in 2 M acid react faster than in 1 M. Powdered marble reacts faster than chips. Fine flour dust can explode because of its huge surface area."
+    },
+    {
+      "heading": "Temperature",
+      "body": "Temperature increases both the collision frequency and, more importantly, the fraction of particles with energy above Eₐ (shown by the Maxwell–Boltzmann distribution). Food keeps longer in a fridge because decay reactions slow down."
+    },
+    {
+      "heading": "Catalysts",
+      "body": "Examples: iron in the Haber process (NH₃), V₂O₅ in the contact process (H₂SO₄), platinum in catalytic converters, MnO₂ decomposing H₂O₂. Catalysts do not change ΔH or the position of equilibrium; they speed up forward and reverse reactions equally.\nHomogeneous catalysts are in the same phase as reactants; heterogeneous ones are in a different phase."
+    },
+    {
+      "heading": "Collision theory explanations",
+      "body": "A reaction occurs only when particles **collide** with enough energy (**≥ Eₐ**) and the **correct orientation**. Anything that increases the frequency of **successful (effective) collisions** increases the rate.\n\n- **Concentration (or pressure for gases)** ↑ → more particles per volume → **more frequent collisions**.\n- **Surface area** ↑ (powder vs lumps) → more particles exposed → more collisions. Powdered CaCO₃ reacts faster with HCl than marble chips; coal dust and flour dust can explode.\n- **Temperature** ↑ → particles move faster → more frequent collisions **and**, more importantly, a much **larger fraction of particles have energy ≥ Eₐ**. Rule of thumb: rate roughly **doubles for every 10°C rise**.\n- **Catalyst** → provides an **alternative pathway with lower Eₐ** → more particles can react; the catalyst is **not used up** and is chemically unchanged at the end.\n- **Nature of reactants**: ionic reactions in solution are very fast; reactions breaking strong covalent bonds are slower.\n- **Light**: some reactions are photochemical (photosynthesis, H₂ + Cl₂ explosion, silver halide in photography)."
+    },
+    {
+      "heading": "Catalysts in industry and biology",
+      "body": "**Homogeneous catalysts**: same phase as the reactants (e.g. H⁺ in esterification; enzymes in solution).\n**Heterogeneous catalysts**: different phase, usually solids catalysing gas reactions — reactants **adsorb** onto the surface, bonds weaken, products **desorb**.\n\n**Industrial examples**:\n- **Iron** (Fe) — Haber process (NH₃).\n- **Vanadium(V) oxide** (V₂O₅) — Contact process (H₂SO₄).\n- **Platinum/rhodium** — catalytic converters in cars (convert CO, NOₓ and unburnt hydrocarbons into CO₂, N₂, H₂O); also the Ostwald process (HNO₃).\n- **Nickel** (Ni) — hydrogenation of vegetable oils to make margarine.\n- **Zeolites** — catalytic cracking of petroleum.\n- **MnO₂** — decomposition of H₂O₂ in the lab.\n\n**Enzymes** are biological catalysts — very specific, work at mild temperatures and pH.\n\n**Inhibitors** (negative catalysts) slow reactions: food preservatives, antioxidants, corrosion inhibitors.\n\nCatalysts **do not change ΔH** or the position of equilibrium — they help equilibrium be reached faster."
+    },
+    {
+      "heading": "Rate factors in everyday life and experiments",
+      "body": "**Concentration / pressure**: more particles per unit volume → more frequent collisions.\n- Concentrated acid dissolves limestone faster than dilute acid.\n- Higher pressure speeds gas reactions (Haber process at 200 atm).\n- Pure oxygen makes things burn much more fiercely than air (21% O₂) — why oxygen cylinders in hospitals are kept away from flames.\n\n**Surface area (particle size)**: smaller pieces expose more particles to collisions.\n- Powdered marble reacts faster with acid than marble chips.\n- Chopped wood and kindling catch fire faster than logs; finely ground teff flour cooks quickly.\n- **Dust explosions** in flour mills, grain silos and coal mines: fine particles suspended in air burn almost instantly.\n- Chewing food increases surface area for digestive enzymes; crushed tablets act faster.\n\n**Temperature**: particles move faster → collide more often **and** more collisions exceed Eₐ (the main effect).\n- Refrigerators and freezers slow food spoilage; pressure cookers (higher temperature) cook faster — especially valuable at high altitude where water boils at about 92°C.\n- Fevers speed up the body's reactions.\n\n**Catalysts**: provide an alternative route with lower Eₐ; not used up.\n- **Enzymes** (biological catalysts): amylase in saliva, yeast enzymes in injera and bread making and in brewing *tella* and *tej*; catalase breaking down H₂O₂.\n- **Industrial catalysts**: iron (Haber), V₂O₅ (Contact), nickel (making margarine), platinum/rhodium (catalytic converters), zeolites (cracking crude oil).\n\n**Light**: some reactions are started or speeded up by light — photosynthesis, the reaction of methane with chlorine, the darkening of silver halides in photography, fading of dyes, and decomposition of hydrogen peroxide (stored in brown bottles).\n\n**Experiment design example**: to investigate temperature, react the same volume and concentration of sodium thiosulfate with HCl at 20, 30, 40, 50 and 60°C, timing the disappearing cross; plot 1/time against temperature — the curve rises steeply.\n\n**Inhibitors** (negative catalysts or 'poisons') slow reactions: preservatives in food, rust inhibitors, and lead compounds poisoning catalytic converters."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-rate-factors-fc1",
+      "front": "Effect of concentration on rate",
+      "back": "More concentrated → more collisions → faster."
+    },
+    {
+      "id": "chemistry-rate-factors-fc2",
+      "front": "Effect of temperature on rate",
+      "back": "Higher temperature → more particles exceed Eₐ → faster."
+    },
+    {
+      "id": "chemistry-rate-factors-fc3",
+      "front": "Why does powder react faster than lumps?",
+      "back": "Larger surface area for collisions."
+    },
+    {
+      "id": "chemistry-rate-factors-fc4",
+      "front": "How does a catalyst work?",
+      "back": "It provides a pathway with lower activation energy."
+    },
+    {
+      "id": "chemistry-rate-factors-fc5",
+      "front": "Is a catalyst used up?",
+      "back": "No, it is regenerated at the end."
+    },
+    {
+      "id": "chemistry-rate-factors-fc6",
+      "front": "Catalyst in the Haber process",
+      "back": "Iron."
+    },
+    {
+      "id": "chemistry-rate-factors-fc7",
+      "front": "Does a catalyst change ΔH?",
+      "back": "No."
+    },
+    {
+      "id": "chemistry-rate-factors-fc8",
+      "front": "How a catalyst works",
+      "back": "Provides a pathway with lower activation energy."
+    },
+    {
+      "id": "chemistry-rate-factors-fc9",
+      "front": "Catalyst in the Contact process",
+      "back": "Vanadium(V) oxide."
+    },
+    {
+      "id": "chemistry-rate-factors-fc10",
+      "front": "Why powders react faster",
+      "back": "Larger surface area."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which change does NOT increase the rate of a reaction?",
+      "options": {
+        "A": "Raising temperature",
+        "B": "Using powder instead of lumps",
+        "C": "Diluting the acid",
+        "D": "Adding a catalyst"
+      },
+      "answer": "C",
+      "explanation": "Dilution lowers concentration and collision frequency.",
+      "id": "chemistry-rate-factors-q1"
+    },
+    {
+      "text": "A catalyst increases rate by:",
+      "options": {
+        "A": "increasing the activation energy",
+        "B": "increasing ΔH",
+        "C": "increasing the concentration",
+        "D": "lowering the activation energy"
+      },
+      "answer": "D",
+      "explanation": "It provides an alternative route with lower Eₐ.",
+      "id": "chemistry-rate-factors-q2"
+    },
+    {
+      "text": "Food stays fresh longer in a refrigerator because:",
+      "options": {
+        "A": "bacteria die",
+        "B": "low temperature slows reactions",
+        "C": "concentration increases",
+        "D": "a catalyst is added"
+      },
+      "answer": "B",
+      "explanation": "Decay reactions slow down when cold.",
+      "id": "chemistry-rate-factors-q3"
+    },
+    {
+      "text": "Which reacts fastest with 1 M HCl at 25 °C?",
+      "options": {
+        "A": "One large zinc lump",
+        "B": "Zinc granules",
+        "C": "Zinc foil rolled tightly",
+        "D": "Zinc powder"
+      },
+      "answer": "D",
+      "explanation": "Powder has the greatest surface area.",
+      "id": "chemistry-rate-factors-q4"
+    },
+    {
+      "text": "Enzymes are:",
+      "options": {
+        "A": "inorganic catalysts",
+        "B": "reactants",
+        "C": "biological catalysts",
+        "D": "inhibitors only"
+      },
+      "answer": "C",
+      "explanation": "Proteins that speed up reactions in living things.",
+      "id": "chemistry-rate-factors-q5"
+    },
+    {
+      "text": "Increasing temperature increases the rate mainly because:",
+      "options": {
+        "A": "more particles have energy ≥ Eₐ",
+        "B": "activation energy decreases",
+        "C": "particles get larger",
+        "D": "the catalyst works better"
+      },
+      "answer": "A",
+      "explanation": "Energy distribution.",
+      "id": "chemistry-rate-factors-q6"
+    },
+    {
+      "text": "Powdered marble reacts faster with acid than marble chips because of:",
+      "options": {
+        "A": "higher temperature",
+        "B": "higher concentration",
+        "C": "a catalyst",
+        "D": "larger surface area"
+      },
+      "answer": "D",
+      "explanation": "Surface area.",
+      "id": "chemistry-rate-factors-q7"
+    },
+    {
+      "text": "A catalyst:",
+      "options": {
+        "A": "is used up in the reaction",
+        "B": "changes ΔH",
+        "C": "shifts equilibrium",
+        "D": "lowers activation energy"
+      },
+      "answer": "D",
+      "explanation": "Alternative pathway.",
+      "id": "chemistry-rate-factors-q8"
+    },
+    {
+      "text": "Catalytic converters in cars use:",
+      "options": {
+        "A": "platinum and rhodium",
+        "B": "iron",
+        "C": "nickel",
+        "D": "copper"
+      },
+      "answer": "A",
+      "explanation": "Pt/Rh.",
+      "id": "chemistry-rate-factors-q9"
+    },
+    {
+      "text": "Which catalyst is used to harden vegetable oils into margarine?",
+      "options": {
+        "A": "Fe",
+        "B": "Ni",
+        "C": "V₂O₅",
+        "D": "Pt"
+      },
+      "answer": "B",
+      "explanation": "Hydrogenation.",
+      "id": "chemistry-rate-factors-q10"
+    },
+    {
+      "text": "Increasing the concentration of a reactant increases rate because:",
+      "options": {
+        "A": "particles move faster",
+        "B": "Eₐ falls",
+        "C": "collisions are more frequent",
+        "D": "the reaction becomes exothermic"
+      },
+      "answer": "C",
+      "explanation": "More particles.",
+      "id": "chemistry-rate-factors-q11"
+    },
+    {
+      "id": "chemistry-rate-factors-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q7.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-rate-factors-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q25.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-rate-factors-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q27.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-rate-factors-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q34.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-rate-factors-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q37.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-rate-factors-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q38.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-rate-factors-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q39.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-rate-factors-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q41.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-rate-factors-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q42.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-rate-factors-q21",
+      "text": "Why does power zinc react faster with hydrochloric acid than a solid block?",
+      "options": {
+        "A": "Powdered zinc has lower energy",
+        "B": "Powdered zinc has a higher surface area for collision",
+        "C": "The solid block has more atoms",
+        "D": "Solid blocks dissolved faster"
+      },
+      "answer": "B",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

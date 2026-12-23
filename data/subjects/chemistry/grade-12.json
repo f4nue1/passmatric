@@ -1,0 +1,121 @@
+{
+  "subject": "chemistry",
+  "grade": 12,
+  "book": "Chemistry Student Textbook, Grade 12 (new curriculum)",
+  "units": [
+    {
+      "number": 1,
+      "title": "Acid–Base Equilibria",
+      "sections": [
+        {
+          "number": "1.1",
+          "title": "Acid–Base Concepts"
+        },
+        {
+          "number": "1.2",
+          "title": "Ionic Equilibria of Weak Acids and Bases"
+        },
+        {
+          "number": "1.3",
+          "title": "Common Ion Effect and Buffer Solutions"
+        },
+        {
+          "number": "1.4",
+          "title": "Hydrolysis of Salts"
+        },
+        {
+          "number": "1.5",
+          "title": "Acid–Base Indicators and Titrations"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Electrochemistry",
+      "sections": [
+        {
+          "number": "2.1",
+          "title": "Oxidation–Reduction Reactions"
+        },
+        {
+          "number": "2.2",
+          "title": "Electrolysis of Aqueous Solutions"
+        },
+        {
+          "number": "2.3",
+          "title": "Quantitative Aspects of Electrolysis"
+        },
+        {
+          "number": "2.4",
+          "title": "Industrial Application of Electrolysis"
+        },
+        {
+          "number": "2.5",
+          "title": "Voltaic Cells"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Industrial Chemistry",
+      "sections": [
+        {
+          "number": "3.1",
+          "title": "Introduction"
+        },
+        {
+          "number": "3.2",
+          "title": "Natural Resources and Industry"
+        },
+        {
+          "number": "3.3",
+          "title": "Manufacturing of Valuable Products/Chemicals"
+        },
+        {
+          "number": "3.4",
+          "title": "Some Manufacturing Industries in Ethiopia"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Polymers",
+      "sections": [
+        {
+          "number": "4.1",
+          "title": "Introduction to Polymers"
+        },
+        {
+          "number": "4.2",
+          "title": "Polymerization Reactions"
+        },
+        {
+          "number": "4.3",
+          "title": "Classification of Polymers"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Introduction to Environmental Chemistry",
+      "sections": [
+        {
+          "number": "5.1",
+          "title": "Introduction"
+        },
+        {
+          "number": "5.2",
+          "title": "Environmental Pollution"
+        },
+        {
+          "number": "5.3",
+          "title": "Global Warming and Climate Change"
+        },
+        {
+          "number": "5.4",
+          "title": "Green Chemistry and Cleaner Production"
+        }
+      ]
+    }
+  ]
+}

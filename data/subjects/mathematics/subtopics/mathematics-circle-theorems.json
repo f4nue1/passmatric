@@ -1,0 +1,257 @@
+{
+  "id": "mathematics-circle-theorems",
+  "summary": "Angles formed by intersecting chords, secants and tangents, and power-of-a-point relations for segment lengths.",
+  "keyPoints": [
+    "Two chords intersecting inside a circle: angle = ½(sum of intercepted arcs).",
+    "Two secants, two tangents, or a secant and tangent meeting outside: angle = ½(difference of intercepted arcs).",
+    "Tangent–chord angle = ½(intercepted arc).",
+    "Intersecting chords: AE × EB = CE × ED.",
+    "Secant–secant: PA × PB = PC × PD; tangent–secant: PT² = PA × PB."
+  ],
+  "notes": [
+    {
+      "heading": "Examples",
+      "body": "Chords intersect with arcs 70° and 110°: angle = ½(180°) = 90°.\nTwo secants from P intercept arcs 120° and 40°: angle P = ½(80°) = 40°.\nChords: AE = 4, EB = 6, CE = 3 → ED = 8."
+    },
+    {
+      "heading": "Angle theorems",
+      "body": "1. **Angle at the centre** is **twice** the angle at the circumference subtended by the same arc.\n2. **Angles in the same segment** (subtended by the same arc) are **equal**.\n3. **Angle in a semicircle** is **90°** (Thales).\n4. **Opposite angles of a cyclic quadrilateral** add up to **180°**.\n5. The **exterior angle** of a cyclic quadrilateral equals the **interior opposite** angle.\n6. **Alternate segment theorem**: tangent–chord angle = angle in the alternate segment.\n7. Equal chords subtend equal angles at the centre."
+    },
+    {
+      "heading": "Using the theorems: worked reasoning",
+      "body": "Example 1: Angle AOB at the centre = 130°. Angle ACB at the circumference (same arc, major segment) = 130°/2 = **65°**.\n\nExample 2: ABCD is cyclic with ∠A = 75°, ∠B = 110°. Then ∠C = 180° − 75° = **105°**, ∠D = 180° − 110° = **70°**.\n\nExample 3: AB is a diameter and C is on the circle with ∠CAB = 35°. Then ∠ACB = 90°, so ∠CBA = **55°**.\n\nAlways **state the reason** (theorem) for each step in proofs."
+    },
+    {
+      "heading": "Angles formed by chords, secants and tangents",
+      "body": "**1. Two chords intersecting inside the circle**: the angle formed is **half the sum** of the intercepted arcs.\n∠ = ½(arc₁ + arc₂). If chords cut off arcs of 70° and 110°, the angle between them is **90°**.\n\n**2. Two secants, two tangents, or a secant and a tangent meeting outside the circle**: the angle is **half the difference** of the intercepted arcs.\n∠ = ½(far arc − near arc). Secants cutting off arcs of 120° and 40° meet at **40°**.\n- Two tangents from P: if the minor arc between the contact points is 130°, the major arc is 230° → ∠P = ½(230 − 130) = **50°**. (Equivalently, ∠P = 180° − central angle.)\n\n**3. Tangent and chord at the point of contact**: the angle is **half the intercepted arc** (this is the alternate segment theorem in arc form).\n\n**4. Inscribed angle**: half its intercepted arc. **Central angle**: equal to its arc.\n\n**Summary rule**: vertex at the centre → equal to the arc; vertex **on** the circle → half the arc; vertex **inside** → half the sum; vertex **outside** → half the difference."
+    },
+    {
+      "heading": "Segment-length theorems and practice",
+      "body": "**Intersecting chords theorem**: if chords AB and CD meet at P inside the circle, **PA × PB = PC × PD**.\n- PA = 4, PB = 9, PC = 6 → PD = 36/6 = **6**.\n\n**Secant–secant theorem** (from an external point P): **PA × PB = PC × PD**, where A, C are the near points and B, D the far points (whole secant × external part).\n- PA = 5, AB = 7 (so PB = 12), PC = 6 → PD = 60/6 = 10 → CD = **4**.\n\n**Tangent–secant theorem**: if PT is a tangent and a secant through P meets the circle at A and B: **PT² = PA × PB**.\n- PA = 4, PB = 16 → PT = **8**.\n- PT = 12, PA = 8 → PB = 18 → chord AB = **10**.\n\n**Power of a point**: all these say the product PA × PB is the same for every line through P. For an external point at distance d from the centre: PT² = d² − r².\n\n**Worked combined problem**: from P, a tangent PT = 6 and a secant through the centre O meets the circle at A (near) and B (far), with PA = 4. PT² = PA × PB → 36 = 4 × PB → PB = 9 → diameter AB = 5 → **radius 2.5**.\n\n**Exam strategy**:\n1. Identify where the vertex/intersection point lies (inside, on, or outside the circle).\n2. Choose the matching angle or length rule.\n3. Label lengths carefully: for secants always use the **whole** secant and its **external** part, not the chord inside.\n\n**Check** your answer is reasonable — a length inside a circle can never exceed the diameter."
+    },
+    {
+      "heading": "One-line reminders",
+      "body": "Centre: angle = arc. On circle: ½ arc. Inside: ½(sum). Outside: ½(difference). Chords: PA·PB = PC·PD. Tangent: PT² = PA·PB. Tangents from one point are equal."
+    }
+  ],
+  "examples": [
+    {
+      "question": "O is the centre. ∠ACB = 48° at the circumference. Find the reflex angle AOB.",
+      "solution": "∠AOB = 2 × 48° = 96°. Reflex ∠AOB = 360° − 96° = 264°."
+    },
+    {
+      "question": "A cyclic quadrilateral has angles 3x, 2x, 4x and y in order. Find x and y.",
+      "solution": "Opposite angles: 3x + 4x = 180° → x = 180/7 ≈ 25.7°. Then 2x + y = 180° → y = 180° − 360/7 ≈ 128.6°."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-circle-theorems-fc1",
+      "front": "Angle of intersecting chords",
+      "back": "½(sum of intercepted arcs)."
+    },
+    {
+      "id": "mathematics-circle-theorems-fc2",
+      "front": "Angle formed outside the circle",
+      "back": "½(difference of intercepted arcs)."
+    },
+    {
+      "id": "mathematics-circle-theorems-fc3",
+      "front": "Tangent–chord angle",
+      "back": "½ of the intercepted arc."
+    },
+    {
+      "id": "mathematics-circle-theorems-fc4",
+      "front": "Intersecting chords theorem",
+      "back": "AE × EB = CE × ED."
+    },
+    {
+      "id": "mathematics-circle-theorems-fc5",
+      "front": "Tangent–secant theorem",
+      "back": "PT² = PA × PB."
+    },
+    {
+      "id": "mathematics-circle-theorems-fc6",
+      "front": "Angle at the centre vs circumference",
+      "back": "Centre angle = 2 × circumference angle."
+    },
+    {
+      "id": "mathematics-circle-theorems-fc7",
+      "front": "Angle in a semicircle",
+      "back": "90°."
+    },
+    {
+      "id": "mathematics-circle-theorems-fc8",
+      "front": "Opposite angles of a cyclic quadrilateral",
+      "back": "Sum to 180°."
+    },
+    {
+      "id": "mathematics-circle-theorems-fc9",
+      "front": "Angles in the same segment",
+      "back": "Are equal."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Two chords intersect inside a circle, intercepting arcs of 80° and 60°. The angle is:",
+      "options": {
+        "A": "140°",
+        "B": "10°",
+        "C": "20°",
+        "D": "70°"
+      },
+      "answer": "D",
+      "explanation": "½(140°).",
+      "id": "mathematics-circle-theorems-q1"
+    },
+    {
+      "text": "Two tangents from P intercept arcs of 250° and 110°. Angle P =",
+      "options": {
+        "A": "140°",
+        "B": "180°",
+        "C": "70°",
+        "D": "55°"
+      },
+      "answer": "C",
+      "explanation": "½(250 − 110).",
+      "id": "mathematics-circle-theorems-q2"
+    },
+    {
+      "text": "Chords AB and CD meet at E. AE = 3, EB = 8, CE = 4. ED =",
+      "options": {
+        "A": "5",
+        "B": "6",
+        "C": "32/3",
+        "D": "2"
+      },
+      "answer": "B",
+      "explanation": "3 × 8 = 4 × ED.",
+      "id": "mathematics-circle-theorems-q3"
+    },
+    {
+      "text": "From P, a tangent PT and a secant meeting the circle at A and B with PA = 4, PB = 9. PT =",
+      "options": {
+        "A": "13",
+        "B": "36",
+        "C": "6",
+        "D": "5"
+      },
+      "answer": "C",
+      "explanation": "PT² = 36.",
+      "id": "mathematics-circle-theorems-q4"
+    },
+    {
+      "text": "A tangent–chord angle intercepts an arc of 130°. The angle is:",
+      "options": {
+        "A": "130°",
+        "B": "65°",
+        "C": "260°",
+        "D": "50°"
+      },
+      "answer": "B",
+      "explanation": "Half the arc.",
+      "id": "mathematics-circle-theorems-q5"
+    },
+    {
+      "text": "The angle at the centre is 100°. The angle at the circumference on the same arc is:",
+      "options": {
+        "A": "100°",
+        "B": "200°",
+        "C": "80°",
+        "D": "50°"
+      },
+      "answer": "D",
+      "explanation": "Half.",
+      "id": "mathematics-circle-theorems-q6"
+    },
+    {
+      "text": "In a cyclic quadrilateral, one angle is 70°. The opposite angle is:",
+      "options": {
+        "A": "110°",
+        "B": "70°",
+        "C": "290°",
+        "D": "20°"
+      },
+      "answer": "A",
+      "explanation": "Supplementary.",
+      "id": "mathematics-circle-theorems-q7"
+    },
+    {
+      "text": "An angle in a semicircle is:",
+      "options": {
+        "A": "90°",
+        "B": "45°",
+        "C": "60°",
+        "D": "180°"
+      },
+      "answer": "A",
+      "explanation": "Thales.",
+      "id": "mathematics-circle-theorems-q8"
+    },
+    {
+      "text": "AB is a diameter and ∠CAB = 40°. ∠CBA =",
+      "options": {
+        "A": "40°",
+        "B": "90°",
+        "C": "140°",
+        "D": "50°"
+      },
+      "answer": "D",
+      "explanation": "90 − 40.",
+      "id": "mathematics-circle-theorems-q9"
+    },
+    {
+      "text": "The exterior angle of a cyclic quadrilateral equals the:",
+      "options": {
+        "A": "adjacent interior angle",
+        "B": "interior opposite angle",
+        "C": "angle at the centre",
+        "D": "reflex angle"
+      },
+      "answer": "B",
+      "explanation": "Theorem.",
+      "id": "mathematics-circle-theorems-q10"
+    },
+    {
+      "id": "mathematics-circle-theorems-q11",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q23.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-circle-theorems-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q57.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-circle-theorems-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q59.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "The radii OA and OB are perpendicular to the tangents, so in quadrilateral OAPB, m(∠APB) = 360° − 90° − 90° − 110° = 70°.",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    }
+  ]
+}

@@ -1,0 +1,355 @@
+{
+  "id": "chemistry-stoichiometry",
+  "summary": "Using balanced equations to calculate amounts of reactants and products, limiting reactant, theoretical and percentage yield.",
+  "keyPoints": [
+    "Coefficients in a balanced equation give mole ratios.",
+    "Steps: mass → moles (÷ M) → mole ratio → moles of product → mass (× M).",
+    "The limiting reactant is used up first and decides how much product forms; the other is in excess.",
+    "Theoretical yield is the maximum product calculated; actual yield is what is obtained.",
+    "Percentage yield = actual ÷ theoretical × 100%."
+  ],
+  "notes": [
+    {
+      "heading": "Mass–mass calculation",
+      "body": "How much CO₂ comes from burning 16 g of CH₄?\nCH₄ + 2O₂ → CO₂ + 2H₂O.\n16 g ÷ 16 g/mol = 1 mol CH₄ → 1 mol CO₂ → 44 g."
+    },
+    {
+      "heading": "Limiting reactant",
+      "body": "2H₂ + O₂ → 2H₂O, with 4 mol H₂ and 3 mol O₂. 4 mol H₂ needs only 2 mol O₂, so H₂ is limiting and 1 mol O₂ is in excess. Water formed = 4 mol."
+    },
+    {
+      "heading": "Yield",
+      "body": "Reasons actual yield is lower: incomplete reactions, side reactions, losses during filtering and transferring. Example: theoretical 50 g, actual 40 g → 80% yield."
+    },
+    {
+      "heading": "Mole ratio method",
+      "body": "**Stoichiometry** uses balanced equations to calculate amounts of reactants and products.\n\n**Steps (mass → mass)**:\n1. Write the **balanced equation**.\n2. Convert the given mass to **moles** (n = m/M).\n3. Use the **mole ratio** from the coefficients.\n4. Convert moles of the unknown to **mass** (m = n × M), volume or particles.\n\nExample: what mass of CO₂ forms when 50 g of CaCO₃ is heated?\nCaCO₃ → CaO + CO₂\n- n(CaCO₃) = 50/100 = 0.50 mol\n- Ratio 1 : 1 → n(CO₂) = 0.50 mol\n- m(CO₂) = 0.50 × 44 = **22 g** (or 0.50 × 22.4 = 11.2 L at STP)."
+    },
+    {
+      "heading": "Limiting reactant and percentage yield",
+      "body": "**Limiting reactant**: the reactant that is **used up first** and limits the amount of product. The other is **in excess**.\n**Method**: convert each reactant to moles, divide by its coefficient; the **smallest value** identifies the limiting reactant.\n\nExample: 4 g H₂ and 16 g O₂ react: 2H₂ + O₂ → 2H₂O.\n- n(H₂) = 4/2 = 2 mol → 2/2 = 1\n- n(O₂) = 16/32 = 0.5 mol → 0.5/1 = 0.5 ← **O₂ is limiting**.\n- n(H₂O) = 2 × 0.5 = 1 mol = **18 g**. H₂ left over = 2 − 1 = 1 mol (2 g).\n\n**Percentage yield** = (actual yield ÷ theoretical yield) × 100.\nReasons yield < 100%: incomplete/reversible reactions, side reactions, loss during transfer, filtering or purification, impure reactants.\n\n**Atom economy** = (molar mass of desired product ÷ total molar mass of all products) × 100 — a green chemistry measure."
+    },
+    {
+      "heading": "Reacting masses and gas volumes: worked set",
+      "body": "**General method**: (1) balanced equation → (2) convert what you know to **moles** → (3) use the **mole ratio** → (4) convert moles to what's asked (mass, volume, particles, concentration).\n\n**Example 1 — mass to mass**: what mass of CO₂ forms when 50 g of CaCO₃ is heated? CaCO₃ → CaO + CO₂.\nn(CaCO₃) = 50/100 = 0.50 mol → n(CO₂) = 0.50 mol → mass = 0.50 × 44 = **22 g**.\n\n**Example 2 — mass to gas volume**: what volume of hydrogen (STP) is produced when 6.5 g of zinc reacts with excess HCl? Zn + 2HCl → ZnCl₂ + H₂.\nn(Zn) = 6.5/65 = 0.10 mol → n(H₂) = 0.10 mol → V = **2.24 L**.\n\n**Example 3 — gas to gas** (same T and P, use volumes directly): what volume of oxygen is needed to burn 10 L of propane? C₃H₈ + 5O₂ → 3CO₂ + 4H₂O → **50 L** of O₂, producing 30 L of CO₂.\n\n**Example 4 — fertiliser**: how much ammonia can be made from 56 tonnes of nitrogen? N₂ + 3H₂ → 2NH₃. 28 t N₂ → 34 t NH₃ (ratio by mass), so 56 t → **68 t** of NH₃ (using tonnes works like grams when the ratio is by mass).\n\n**Example 5 — mass of reactant needed**: how much iron(III) oxide is needed to make 112 kg of iron? Fe₂O₃ + 3CO → 2Fe + 3CO₂. 2 × 56 = 112 kg Fe comes from 1 mol-unit of Fe₂O₃ = 160 kg → **160 kg** Fe₂O₃.\n\n**Example 6 — atom economy**: atom economy = (mass of desired product ÷ total mass of all products) × 100. For CaCO₃ → CaO + CO₂, making CaO: 56/100 × 100 = **56%**. Addition reactions (like the Haber process) have 100% atom economy — a green chemistry goal."
+    },
+    {
+      "heading": "Limiting reagent and yield: harder examples",
+      "body": "**Limiting reagent**: the reactant that runs out first and so decides how much product forms; the other is **in excess**.\n**Method**: convert each reactant to moles, divide by its coefficient in the equation — the **smallest** value identifies the limiting reagent.\n\n**Example 1**: 4.0 g of H₂ reacts with 16 g of O₂. 2H₂ + O₂ → 2H₂O.\n- n(H₂) = 2.0 mol (÷2 = 1.0); n(O₂) = 0.50 mol (÷1 = 0.50) → **O₂ is limiting**.\n- Water formed = 2 × 0.50 = 1.0 mol = **18 g**.\n- H₂ used = 1.0 mol; H₂ left over = 1.0 mol = **2.0 g** in excess.\n\n**Example 2**: 10.0 g of aluminium reacts with 35.5 g of chlorine. 2Al + 3Cl₂ → 2AlCl₃.\n- n(Al) = 10/27 = 0.370 (÷2 = 0.185); n(Cl₂) = 35.5/71 = 0.500 (÷3 = 0.167) → **Cl₂ is limiting**.\n- n(AlCl₃) = 0.500 × 2/3 = 0.333 mol → mass = 0.333 × 133.5 ≈ **44.5 g**.\n\n**Percentage yield** = (actual yield ÷ theoretical yield) × 100.\n- If 40.0 g of AlCl₃ is actually collected: 40.0/44.5 × 100 ≈ **90%**.\n\n**Why yields are below 100%**: reversible reactions don't go to completion; side reactions make other products; product is lost during filtering, transferring, crystallising or purifying; reactants may be impure.\n\n**Reverse yield problem**: a process gives 75% yield. What mass of ethene (C₂H₄) is needed to make 46 kg of ethanol (C₂H₅OH)? C₂H₄ + H₂O → C₂H₅OH. Theoretical requirement = 28 kg (for 46 kg at 100%) → at 75%, need 28/0.75 ≈ **37.3 kg**.\n\n**Purity**: if a 20 g sample of impure limestone gives 4.4 g of CO₂, n(CO₂) = 0.10 → CaCO₃ = 10 g → **50% pure**."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Percentage yield",
+      "formula": "% yield = actual ÷ theoretical × 100",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "6.5 g of zinc reacts with excess HCl: Zn + 2HCl → ZnCl₂ + H₂. Find the volume of H₂ at STP. (Zn = 65)",
+      "solution": "n(Zn) = 6.5/65 = 0.10 mol → n(H₂) = 0.10 mol → V = 0.10 × 22.4 = 2.24 L."
+    },
+    {
+      "question": "In making iron, 16.0 kg of Fe₂O₃ gives 10.0 kg of iron. Fe₂O₃ + 3CO → 2Fe + 3CO₂. Find the percentage yield. (Fe = 56)",
+      "solution": "M(Fe₂O₃) = 160. n = 16 000/160 = 100 mol → n(Fe) = 200 mol → theoretical mass = 200 × 56 = 11 200 g = 11.2 kg.\n% yield = 10.0/11.2 × 100 ≈ 89.3%."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-stoichiometry-fc1",
+      "front": "What do coefficients in an equation tell you?",
+      "back": "The mole ratio of reactants and products."
+    },
+    {
+      "id": "chemistry-stoichiometry-fc2",
+      "front": "Limiting reactant",
+      "back": "The reactant completely used up; it limits the amount of product."
+    },
+    {
+      "id": "chemistry-stoichiometry-fc3",
+      "front": "Excess reactant",
+      "back": "The reactant left over after the reaction."
+    },
+    {
+      "id": "chemistry-stoichiometry-fc4",
+      "front": "Theoretical yield",
+      "back": "The maximum amount of product calculated from the equation."
+    },
+    {
+      "id": "chemistry-stoichiometry-fc5",
+      "front": "Percentage yield",
+      "back": "Actual ÷ theoretical × 100%."
+    },
+    {
+      "id": "chemistry-stoichiometry-fc6",
+      "front": "Why is actual yield usually less than theoretical?",
+      "back": "Incomplete reaction, side reactions, losses in handling."
+    },
+    {
+      "id": "chemistry-stoichiometry-fc7",
+      "front": "First step in stoichiometry",
+      "back": "Write a balanced equation."
+    },
+    {
+      "id": "chemistry-stoichiometry-fc8",
+      "front": "Why yields are below 100%",
+      "back": "Incomplete reaction, side reactions, losses."
+    },
+    {
+      "id": "chemistry-stoichiometry-fc9",
+      "front": "Atom economy",
+      "back": "Desired product mass ÷ total product mass × 100."
+    }
+  ],
+  "questions": [
+    {
+      "text": "N₂ + 3H₂ → 2NH₃. How many moles of NH₃ form from 6 mol of H₂ (excess N₂)?",
+      "options": {
+        "A": "4",
+        "B": "2",
+        "C": "3",
+        "D": "6"
+      },
+      "answer": "A",
+      "explanation": "3 mol H₂ → 2 mol NH₃, so 6 → 4.",
+      "id": "chemistry-stoichiometry-q1"
+    },
+    {
+      "text": "How many grams of water form when 4 g of H₂ burns completely? (2H₂ + O₂ → 2H₂O)",
+      "options": {
+        "A": "18 g",
+        "B": "36 g",
+        "C": "9 g",
+        "D": "4 g"
+      },
+      "answer": "B",
+      "explanation": "4 g = 2 mol H₂ → 2 mol H₂O = 36 g.",
+      "id": "chemistry-stoichiometry-q2"
+    },
+    {
+      "text": "2Mg + O₂ → 2MgO with 3 mol Mg and 1 mol O₂. The limiting reactant is:",
+      "options": {
+        "A": "Mg",
+        "B": "MgO",
+        "C": "O₂",
+        "D": "Neither"
+      },
+      "answer": "C",
+      "explanation": "1 mol O₂ reacts with only 2 mol Mg.",
+      "id": "chemistry-stoichiometry-q3"
+    },
+    {
+      "text": "A reaction should give 20 g of product but gives 15 g. Percentage yield?",
+      "options": {
+        "A": "133%",
+        "B": "25%",
+        "C": "75%",
+        "D": "5%"
+      },
+      "answer": "C",
+      "explanation": "15 ÷ 20 × 100 = 75%.",
+      "id": "chemistry-stoichiometry-q4"
+    },
+    {
+      "text": "CaCO₃ → CaO + CO₂. How much CaO comes from 50 g CaCO₃? (CaCO₃ = 100, CaO = 56)",
+      "options": {
+        "A": "56 g",
+        "B": "28 g",
+        "C": "50 g",
+        "D": "22 g"
+      },
+      "answer": "B",
+      "explanation": "50 g = 0.5 mol → 0.5 mol CaO = 28 g.",
+      "id": "chemistry-stoichiometry-q5"
+    },
+    {
+      "text": "How many moles of O₂ are needed to burn 2 mol of CH₄? (CH₄ + 2O₂ → CO₂ + 2H₂O)",
+      "options": {
+        "A": "2",
+        "B": "1",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "D",
+      "explanation": "1 : 2.",
+      "id": "chemistry-stoichiometry-q6"
+    },
+    {
+      "text": "Mass of MgO formed from 12 g Mg (2Mg + O₂ → 2MgO; Mg = 24):",
+      "options": {
+        "A": "40 g",
+        "B": "24 g",
+        "C": "20 g",
+        "D": "10 g"
+      },
+      "answer": "C",
+      "explanation": "0.5 mol × 40.",
+      "id": "chemistry-stoichiometry-q7"
+    },
+    {
+      "text": "2 mol N₂ and 3 mol H₂ react (N₂ + 3H₂ → 2NH₃). The limiting reactant is:",
+      "options": {
+        "A": "N₂",
+        "B": "NH₃",
+        "C": "H₂",
+        "D": "neither"
+      },
+      "answer": "C",
+      "explanation": "H₂: 3/3 = 1 < 2.",
+      "id": "chemistry-stoichiometry-q8"
+    },
+    {
+      "text": "Theoretical yield 50 g, actual 40 g. % yield:",
+      "options": {
+        "A": "125%",
+        "B": "40%",
+        "C": "90%",
+        "D": "80%"
+      },
+      "answer": "D",
+      "explanation": "40/50.",
+      "id": "chemistry-stoichiometry-q9"
+    },
+    {
+      "text": "From the previous N₂/H₂ example, moles of NH₃ formed:",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "3",
+        "D": "6"
+      },
+      "answer": "A",
+      "explanation": "3 H₂ → 2 NH₃.",
+      "id": "chemistry-stoichiometry-q10"
+    },
+    {
+      "text": "Volume of CO₂ at STP from 1 mol of C burned completely:",
+      "options": {
+        "A": "11.2 L",
+        "B": "22.4 L",
+        "C": "44.8 L",
+        "D": "24 L"
+      },
+      "answer": "B",
+      "explanation": "1 mol.",
+      "id": "chemistry-stoichiometry-q11"
+    },
+    {
+      "id": "chemistry-stoichiometry-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q37.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-stoichiometry-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q39.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-stoichiometry-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q64.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-stoichiometry-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q15.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-stoichiometry-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q79.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-stoichiometry-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q96.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-stoichiometry-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q8.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-stoichiometry-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q42.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-stoichiometry-q20",
+      "text": "A student performs a reaction with two reactants and finds that the actual yield is significantly lower than expected. Which approach would best help them determine whether a reactant was limiting or in excess?",
+      "options": {
+        "A": "Calculate the theoretical yield based on stoichiometry and compare it with the actual yield.",
+        "B": "Measure the temperature change of the reaction to assess reactant consumption",
+        "C": "Weigh only one reactant before and after the reaction and assume the other is limiting.",
+        "D": "Estimate the product yield visually to determine whether the reaction reached completion."
+      },
+      "answer": "A",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

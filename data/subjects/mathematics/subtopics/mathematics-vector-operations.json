@@ -1,0 +1,283 @@
+{
+  "id": "mathematics-vector-operations",
+  "summary": "Adding and subtracting vectors (triangle and parallelogram laws), scalar multiplication, parallel vectors, and position vectors.",
+  "keyPoints": [
+    "Add vectors by adding components: (a, b) + (c, d) = (a + c, b + d).",
+    "Triangle law: AB + BC = AC; parallelogram law: the diagonal gives the sum.",
+    "Scalar multiplication k(a, b) = (ka, kb) scales the length by |k| and reverses direction if k < 0.",
+    "Vectors are parallel if one is a scalar multiple of the other.",
+    "Position vector of point P is OP; AB = OB − OA; midpoint of AB has position vector ½(a + b)."
+  ],
+  "notes": [
+    {
+      "heading": "Examples",
+      "body": "u = (2, 3), v = (−1, 4): u + v = (1, 7); 2u − v = (5, 2).\n(4, −6) and (−2, 3) are parallel: (4, −6) = −2(−2, 3)."
+    },
+    {
+      "heading": "Collinearity",
+      "body": "A, B, C are collinear if AB = k·AC for some scalar k."
+    },
+    {
+      "heading": "Addition, subtraction and scalar multiplication",
+      "body": "- **Addition**: add components: (2, 3) + (4, −1) = (6, 2). Geometrically: **triangle law** (head to tail) or **parallelogram law**.\n- **Subtraction**: **a** − **b** = **a** + (−**b**).\n- **Scalar multiplication**: k(x, y) = (kx, ky). k > 0 keeps direction; k < 0 reverses it; |k**a**| = |k||**a**|.\n\nProperties: **a** + **b** = **b** + **a**; (**a** + **b**) + **c** = **a** + (**b** + **c**); k(**a** + **b**) = k**a** + k**b**.\n\nIn a triangle ABC: AB⃗ + BC⃗ = AC⃗ (and AB⃗ + BC⃗ + CA⃗ = **0**)."
+    },
+    {
+      "heading": "Parallel vectors and collinearity",
+      "body": "- **a** and **b** are **parallel** if **b** = k**a** for some scalar k (components proportional).\n  (2, −3) and (−6, 9) are parallel (k = −3).\n- Points A, B, C are **collinear** if AB⃗ = k AC⃗ (they share a point and are parallel).\n\nExample: A(1, 1), B(3, 5), C(4, 7). AB⃗ = (2, 4), AC⃗ = (3, 6) = 1.5 AB⃗ → **collinear**.\n\n**Section formula with vectors**: P divides AB in ratio m : n → OP⃗ = (n OA⃗ + m OB⃗)/(m + n)."
+    },
+    {
+      "heading": "Algebra of vectors",
+      "body": "**Addition**: add components. (2, 5) + (−3, 1) = (−1, 6).\n- Geometrically: **triangle law** (head-to-tail) or **parallelogram law** (both from the same point; the diagonal is the sum).\n**Subtraction**: u − v = u + (−v). (2, 5) − (−3, 1) = (5, 4). Geometrically, u − v goes from the tip of v to the tip of u.\n**Scalar multiplication**: k(x, y) = (kx, ky). 3(2, −1) = (6, −3). |kv| = |k||v|.\n\n**Properties**: u + v = v + u; (u + v) + w = u + (v + w); k(u + v) = ku + kv; v + (−v) = 0.\n\n**Linear combinations**: with a = (1, 2) and b = (3, −1), 2a − 3b = (2, 4) − (9, −3) = **(−7, 7)**.\n\n**Expressing a vector in terms of two others**: write (5, 3) = p(1, 2) + q(3, −1): p + 3q = 5 and 2p − q = 3 → q = 1, p = 2. So (5, 3) = 2a + b.\n\n**Position vectors**: if A and B have position vectors a and b, then **AB→ = b − a**.\n- Midpoint M of AB: **m = ½(a + b)**.\n- Point dividing AB in ratio m : n: **p = (n·a + m·b)/(m + n)**. For AP : PB = 1 : 3, p = (3a + b)/4.\n- Centroid of a triangle: g = (a + b + c)/3.\n\n**Magnitude of a sum**: |u + v| ≤ |u| + |v| (triangle inequality), with equality only when u and v point the same way."
+    },
+    {
+      "heading": "Collinearity and geometric proofs with vectors",
+      "body": "**Collinear points**: A, B, C are collinear if AB→ = k AC→ for some scalar k (the vectors are parallel **and** share point A).\n- A(1, 2), B(3, 6), C(6, 12): AB→ = (2, 4), AC→ = (5, 10) = 2.5 AB→ → collinear, and AB : BC = 2 : 3.\n\n**Worked proof — midpoint theorem**: in △OAB let OA→ = a, OB→ = b, with M and N the midpoints of OA and OB. Then MN→ = ON→ − OM→ = ½b − ½a = ½(b − a) = ½AB→. So **MN is parallel to AB and half its length**.\n\n**Worked proof — diagonals of a parallelogram bisect each other**: in parallelogram OACB with OA→ = a and OB→ = b, OC→ = a + b. The midpoint of OC has position ½(a + b); the midpoint of AB has position ½(a + b). They are the same point ✓.\n\n**Typical exam structure**:\n1. Express each needed vector in terms of the given vectors a and b (go along known paths).\n2. Simplify.\n3. Show one vector is a multiple of another to prove parallel lines or collinear points.\n\n**Example**: OA→ = a, OB→ = b; P lies on AB with AP : PB = 2 : 1. OP→ = a + ⅔(b − a) = ⅓a + ⅔b. If OQ→ = 3OP→ = a + 2b, then OQ→ is a multiple of OP→, so O, P and Q are collinear with OQ = 3 OP.\n\n**Equating coefficients**: if a and b are non-parallel and pa + qb = 3a − 2b, then **p = 3, q = −2** — this lets you solve for unknown ratios where two lines intersect.\n\n**Vectors in 3D** work identically: (1, 2, 3) + (4, −1, 0) = (5, 1, 3)."
+    }
+  ],
+  "examples": [
+    {
+      "question": "a = (3, −2), b = (−1, 4). Find 2a − 3b and |a + b|.",
+      "solution": "2a − 3b = (6, −4) − (−3, 12) = (9, −16).\na + b = (2, 2), |a + b| = √8 = 2√2."
+    },
+    {
+      "question": "For what value of k are (k, 6) and (2, 3) parallel?",
+      "solution": "k/2 = 6/3 → k = 4."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-vector-operations-fc1",
+      "front": "Sum of (a, b) and (c, d)",
+      "back": "(a + c, b + d)."
+    },
+    {
+      "id": "mathematics-vector-operations-fc2",
+      "front": "Triangle law",
+      "back": "AB + BC = AC."
+    },
+    {
+      "id": "mathematics-vector-operations-fc3",
+      "front": "Effect of multiplying by −1",
+      "back": "Reverses direction."
+    },
+    {
+      "id": "mathematics-vector-operations-fc4",
+      "front": "Parallel vectors",
+      "back": "One is a scalar multiple of the other."
+    },
+    {
+      "id": "mathematics-vector-operations-fc5",
+      "front": "Vector AB using position vectors",
+      "back": "b − a."
+    },
+    {
+      "id": "mathematics-vector-operations-fc6",
+      "front": "Position vector of midpoint of AB",
+      "back": "½(a + b)."
+    },
+    {
+      "id": "mathematics-vector-operations-fc7",
+      "front": "Parallel vectors condition",
+      "back": "b = ka (components proportional)."
+    },
+    {
+      "id": "mathematics-vector-operations-fc8",
+      "front": "Collinear points",
+      "back": "AB⃗ is a scalar multiple of AC⃗."
+    },
+    {
+      "id": "mathematics-vector-operations-fc9",
+      "front": "Effect of negative scalar",
+      "back": "Reverses direction."
+    }
+  ],
+  "questions": [
+    {
+      "text": "If u = (3, −2) and v = (1, 5), then 2u + v =",
+      "options": {
+        "A": "(4, 3)",
+        "B": "(5, 8)",
+        "C": "(7, −9)",
+        "D": "(7, 1)"
+      },
+      "answer": "D",
+      "explanation": "(6, −4) + (1, 5).",
+      "id": "mathematics-vector-operations-q1"
+    },
+    {
+      "text": "Which vector is parallel to (2, −3)?",
+      "options": {
+        "A": "(4, 6)",
+        "B": "(−6, 9)",
+        "C": "(3, −2)",
+        "D": "(2, 3)"
+      },
+      "answer": "B",
+      "explanation": "−3 × (2, −3).",
+      "id": "mathematics-vector-operations-q2"
+    },
+    {
+      "text": "AB + BC + CA =",
+      "options": {
+        "A": "0 (zero vector)",
+        "B": "2AC",
+        "C": "AB",
+        "D": "3AB"
+      },
+      "answer": "A",
+      "explanation": "Returning to the start.",
+      "id": "mathematics-vector-operations-q3"
+    },
+    {
+      "text": "Position vectors a = (1, 4), b = (5, 0). The midpoint has position vector:",
+      "options": {
+        "A": "(6, 4)",
+        "B": "(4, −4)",
+        "C": "(3, 2)",
+        "D": "(2, 3)"
+      },
+      "answer": "C",
+      "explanation": "½(6, 4).",
+      "id": "mathematics-vector-operations-q4"
+    },
+    {
+      "text": "For which k are (k, 6) and (2, 3) parallel?",
+      "options": {
+        "A": "1",
+        "B": "3",
+        "C": "9",
+        "D": "4"
+      },
+      "answer": "D",
+      "explanation": "(k, 6) = 2(2, 3).",
+      "id": "mathematics-vector-operations-q5"
+    },
+    {
+      "text": "(1, 4) + (3, −2) =",
+      "options": {
+        "A": "(−2, 6)",
+        "B": "(4, 2)",
+        "C": "(3, −8)",
+        "D": "(4, 6)"
+      },
+      "answer": "B",
+      "explanation": "Add components.",
+      "id": "mathematics-vector-operations-q6"
+    },
+    {
+      "text": "3(2, −1) =",
+      "options": {
+        "A": "(5, 2)",
+        "B": "(6, 3)",
+        "C": "(2, −3)",
+        "D": "(6, −3)"
+      },
+      "answer": "D",
+      "explanation": "Multiply each.",
+      "id": "mathematics-vector-operations-q7"
+    },
+    {
+      "text": "Which vector is parallel to (4, −2)?",
+      "options": {
+        "A": "(2, 1)",
+        "B": "(4, 2)",
+        "C": "(−6, 3)",
+        "D": "(1, 2)"
+      },
+      "answer": "C",
+      "explanation": "k = −1.5.",
+      "id": "mathematics-vector-operations-q8"
+    },
+    {
+      "text": "AB⃗ + BC⃗ + CA⃗ =",
+      "options": {
+        "A": "2AC⃗",
+        "B": "AB⃗",
+        "C": "BC⃗",
+        "D": "0"
+      },
+      "answer": "D",
+      "explanation": "Closed triangle.",
+      "id": "mathematics-vector-operations-q9"
+    },
+    {
+      "text": "If (k, 4) ∥ (3, 6), then k =",
+      "options": {
+        "A": "2",
+        "B": "1",
+        "C": "8",
+        "D": "4.5"
+      },
+      "answer": "A",
+      "explanation": "k/3 = 4/6.",
+      "id": "mathematics-vector-operations-q10"
+    },
+    {
+      "id": "mathematics-vector-operations-q11",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q56.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-vector-operations-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q1.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-vector-operations-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q14.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-vector-operations-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q51.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "PR − PQ = QR, and in parallelogram PQRS, QR = PS.",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-vector-operations-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q8.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

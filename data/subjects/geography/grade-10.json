@@ -1,0 +1,187 @@
+{
+  "subject": "geography",
+  "grade": 10,
+  "book": "Geography Student Textbook, Grade 10 (new curriculum)",
+  "units": [
+    {
+      "number": 1,
+      "title": "Landforms of Africa",
+      "sections": [
+        {
+          "number": "1.1",
+          "title": "Overview of the World's Major Landforms"
+        },
+        {
+          "number": "1.2",
+          "title": "Location and Related Features of Africa"
+        },
+        {
+          "number": "1.3",
+          "title": "Major Landforms of Africa"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Climate of Africa",
+      "sections": [
+        {
+          "number": "2.1",
+          "title": "Overview of World Climatic Regions and Types"
+        },
+        {
+          "number": "2.2",
+          "title": "Climate Types and Zones of Africa"
+        },
+        {
+          "number": "2.3",
+          "title": "Benefits of Climate for the Life of People in Africa"
+        },
+        {
+          "number": "2.4",
+          "title": "Climate Change and Its Challenges to Africa's Development Vision"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Natural Resource Base of Africa",
+      "sections": [
+        {
+          "number": "3.1",
+          "title": "Overview of Major Natural Resources of the World"
+        },
+        {
+          "number": "3.2",
+          "title": "Major Drainage and Water Resources in Africa"
+        },
+        {
+          "number": "3.3",
+          "title": "Main Types of Soils and Mineral Resources in Africa"
+        },
+        {
+          "number": "3.4",
+          "title": "Major Vegetation and Wildlife of Africa"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Population of Africa",
+      "sections": [
+        {
+          "number": "4.1",
+          "title": "Overview of World Population Growth and Size"
+        },
+        {
+          "number": "4.2",
+          "title": "Africa's Major Demographic Trends"
+        },
+        {
+          "number": "4.3",
+          "title": "Population Structure"
+        },
+        {
+          "number": "4.4",
+          "title": "Distribution and Density of Africa's Population"
+        },
+        {
+          "number": "4.5",
+          "title": "Urban and Rural Settlement Patterns in Africa"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Major Economic and Cultural Activities of Africa",
+      "sections": [
+        {
+          "number": "5.1",
+          "title": "Overview of Employment Structure in the World"
+        },
+        {
+          "number": "5.2",
+          "title": "Major Economic Activities in Africa"
+        },
+        {
+          "number": "5.3",
+          "title": "Possible Solutions to the Problem of Unemployment"
+        },
+        {
+          "number": "5.4",
+          "title": "Africa's Agenda 2063 and Its Implications"
+        },
+        {
+          "number": "5.5",
+          "title": "Agenda 2063 and the Sustainable Development Goals (SDGs)"
+        },
+        {
+          "number": "5.6",
+          "title": "Linguistic and Religious Diversity in Africa"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Human–Natural Environment Interactions",
+      "sections": [
+        {
+          "number": "6.1",
+          "title": "Overview of Global Population Change"
+        },
+        {
+          "number": "6.2",
+          "title": "Human–Environment Relationship"
+        },
+        {
+          "number": "6.3",
+          "title": "Indigenous Knowledge in Conservation of Natural Resources in Africa"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Geographic Issues and Public Concerns in Africa",
+      "sections": [
+        {
+          "number": "7.1",
+          "title": "Unplanned Urbanization"
+        },
+        {
+          "number": "7.2",
+          "title": "Migration: Factors and Impacts on Africa"
+        },
+        {
+          "number": "7.3",
+          "title": "Coastal Pollution in Africa"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Geospatial Information and Data Processing",
+      "sections": [
+        {
+          "number": "8.1",
+          "title": "Basic Concepts of Geospatial Information"
+        },
+        {
+          "number": "8.2",
+          "title": "Sources and Tools of Geographic Data"
+        },
+        {
+          "number": "8.3",
+          "title": "Geographic Data Representations"
+        },
+        {
+          "number": "8.4",
+          "title": "Advances in Mapmaking and the Birth of GIS"
+        },
+        {
+          "number": "8.5",
+          "title": "Making and Interpreting Graphs, Charts and Diagrams"
+        }
+      ]
+    }
+  ]
+}

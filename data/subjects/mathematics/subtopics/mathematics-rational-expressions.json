@@ -1,0 +1,212 @@
+{
+  "id": "mathematics-rational-expressions",
+  "summary": "Rational expressions: simplifying, multiplying, dividing, adding and subtracting, and partial fractions.",
+  "keyPoints": [
+    "A rational expression is P(x)/Q(x) with Q(x) ≠ 0.",
+    "Simplify by factorising and cancelling common factors (never cancel terms).",
+    "Multiply numerators and denominators; to divide, multiply by the reciprocal.",
+    "To add or subtract, use the least common denominator (LCD).",
+    "Partial fractions split a fraction into simpler ones, e.g. 1/((x − 1)(x + 1)) = ½/(x − 1) − ½/(x + 1)."
+  ],
+  "notes": [
+    {
+      "heading": "Examples",
+      "body": "(x² − 9)/(x² + 5x + 6) = (x − 3)(x + 3)/((x + 2)(x + 3)) = (x − 3)/(x + 2), x ≠ −3, −2.\n1/x + 2/(x + 1) = (x + 1 + 2x)/(x(x + 1)) = (3x + 1)/(x(x + 1))."
+    },
+    {
+      "heading": "Restrictions",
+      "body": "State values that make any original denominator zero; they remain excluded after cancelling."
+    },
+    {
+      "heading": "Simplifying rational expressions",
+      "body": "A **rational expression** is P(x)/Q(x), Q(x) ≠ 0.\n1. **Factorise** numerator and denominator completely.\n2. **Cancel** common **factors** (not terms!).\n3. State **restrictions** (values that make the original denominator zero).\n\nExample: (x² − 9)/(x² + 5x + 6) = (x − 3)(x + 3)/((x + 2)(x + 3)) = **(x − 3)/(x + 2)**, x ≠ −2, −3.\n\n✗ (x + 5)/5 ≠ x (you cannot cancel terms)."
+    },
+    {
+      "heading": "Operations",
+      "body": "- **Multiply**: factorise, cancel, multiply.\n- **Divide**: multiply by the reciprocal.\n- **Add/subtract**: find the **LCD**, rewrite each fraction, combine numerators.\n\nExample: 2/(x − 1) + 3/(x + 2) = [2(x + 2) + 3(x − 1)]/((x − 1)(x + 2)) = **(5x + 1)/((x − 1)(x + 2))**.\n\n**Complex fractions**: multiply top and bottom by the LCD of all small fractions:\n(1 + 1/x)/(1 − 1/x²) = (x² + x)/(x² − 1) = x(x + 1)/((x − 1)(x + 1)) = **x/(x − 1)**."
+    },
+    {
+      "heading": "Restrictions and simplification",
+      "body": "A **rational expression** is a quotient of polynomials, P(x)/Q(x), with Q(x) ≠ 0.\n\n**Restrictions (excluded values)**: any x that makes the **original** denominator zero, found **before** cancelling.\n- (x² − 9)/(x² − x − 6) = (x − 3)(x + 3)/[(x − 3)(x + 2)] = (x + 3)/(x + 2), with **x ≠ 3, −2**. Even though (x − 3) cancels, x = 3 is still excluded (it becomes a 'hole' in the graph).\n\n**Simplifying steps**:\n1. Factorise numerator and denominator completely.\n2. Cancel common **factors** (never common terms).\n3. State restrictions.\n\n**Traps**:\n- (x + 5)/5 ≠ x — you cannot cancel terms that are added.\n- (a − b)/(b − a) = −1, because b − a = −(a − b). So (4 − x)/(x² − 16) = −(x − 4)/[(x − 4)(x + 4)] = −1/(x + 4).\n- (x² + 4) does not factor over the reals.\n\n**Examples**:\n- (2x² + 7x + 3)/(4x² − 1) = (2x + 1)(x + 3)/[(2x + 1)(2x − 1)] = (x + 3)/(2x − 1), x ≠ ±½.\n- (x³ − 8)/(x² − 4) = (x − 2)(x² + 2x + 4)/[(x − 2)(x + 2)] = (x² + 2x + 4)/(x + 2), x ≠ ±2.\n\n**Equivalent expressions**: two rational expressions are equivalent on a domain if they give the same value for every allowed x."
+    },
+    {
+      "heading": "Operations with worked examples",
+      "body": "**Multiplying**: factor everything, cancel, then multiply.\n(x² − 4)/(x² + x) × (x + 1)/(x − 2) = (x − 2)(x + 2)/[x(x + 1)] × (x + 1)/(x − 2) = **(x + 2)/x**.\n\n**Dividing**: multiply by the reciprocal of the divisor.\n(x² − 1)/(3x) ÷ (x + 1)/(6x²) = (x − 1)(x + 1)/(3x) × 6x²/(x + 1) = **2x(x − 1)**. (Restrictions: x ≠ 0, −1.)\n\n**Adding/subtracting**: find the **least common denominator (LCD)** — the product of each distinct factor to its highest power.\n- 3/(x − 2) + 5/(x + 1) = [3(x + 1) + 5(x − 2)]/[(x − 2)(x + 1)] = **(8x − 7)/[(x − 2)(x + 1)]**.\n- 2/(x² − 9) − 1/(x² − 3x) = 2/[(x − 3)(x + 3)] − 1/[x(x − 3)] → LCD x(x − 3)(x + 3) → [2x − (x + 3)]/[x(x − 3)(x + 3)] = (x − 3)/[x(x − 3)(x + 3)] = **1/[x(x + 3)]**.\n\n**Watch the minus sign**: subtracting a numerator with several terms needs brackets: a/(x) − (b + c)/x = (a − b − c)/x.\n\n**Complex fractions**: multiply top and bottom by the LCD of all the small fractions.\n(1 + 1/x)/(1 − 1/x²) → multiply by x²: (x² + x)/(x² − 1) = x(x + 1)/[(x − 1)(x + 1)] = **x/(x − 1)**.\n\n**Partial fractions (reverse of adding)**: 5/[(x − 1)(x + 4)] = A/(x − 1) + B/(x + 4) → 5 = A(x + 4) + B(x − 1); x = 1 gives A = 1; x = −4 gives B = −1."
+    }
+  ],
+  "examples": [
+    {
+      "question": "Simplify (x² − 4x)/(x² − 16).",
+      "solution": "x(x − 4)/((x − 4)(x + 4)) = x/(x + 4), x ≠ ±4."
+    },
+    {
+      "question": "Simplify 1/(x − 3) − 1/(x + 3).",
+      "solution": "[(x + 3) − (x − 3)]/((x − 3)(x + 3)) = 6/(x² − 9)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-rational-expressions-fc1",
+      "front": "Rational expression",
+      "back": "A ratio of two polynomials with nonzero denominator."
+    },
+    {
+      "id": "mathematics-rational-expressions-fc2",
+      "front": "Simplifying",
+      "back": "Factorise and cancel common factors."
+    },
+    {
+      "id": "mathematics-rational-expressions-fc3",
+      "front": "Dividing rational expressions",
+      "back": "Multiply by the reciprocal of the divisor."
+    },
+    {
+      "id": "mathematics-rational-expressions-fc4",
+      "front": "Adding rational expressions",
+      "back": "Use the LCD."
+    },
+    {
+      "id": "mathematics-rational-expressions-fc5",
+      "front": "Partial fractions",
+      "back": "Writing a fraction as a sum of simpler fractions."
+    },
+    {
+      "id": "mathematics-rational-expressions-fc6",
+      "front": "Simplify (x² − 1)/(x − 1)",
+      "back": "x + 1, x ≠ 1."
+    },
+    {
+      "id": "mathematics-rational-expressions-fc7",
+      "front": "Restriction of a rational expression",
+      "back": "Values making the denominator zero."
+    },
+    {
+      "id": "mathematics-rational-expressions-fc8",
+      "front": "Can you cancel terms in a sum?",
+      "back": "No — only common factors."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Simplify (x² − 4)/(x² − x − 2).",
+      "options": {
+        "A": "(x − 2)/(x + 1)",
+        "B": "x + 2",
+        "C": "(x + 2)/(x + 1)",
+        "D": "(x + 2)/(x − 1)"
+      },
+      "answer": "C",
+      "explanation": "(x − 2)(x + 2)/((x − 2)(x + 1)).",
+      "id": "mathematics-rational-expressions-q1"
+    },
+    {
+      "text": "2/x − 1/(x + 2) =",
+      "options": {
+        "A": "1/(x(x + 2))",
+        "B": "(x − 4)/(x(x + 2))",
+        "C": "1/2",
+        "D": "(x + 4)/(x(x + 2))"
+      },
+      "answer": "D",
+      "explanation": "(2x + 4 − x)/(x(x + 2)).",
+      "id": "mathematics-rational-expressions-q2"
+    },
+    {
+      "text": "(x/3) ÷ (x²/6) =",
+      "options": {
+        "A": "x/2",
+        "B": "x³/18",
+        "C": "2/x",
+        "D": "6x"
+      },
+      "answer": "C",
+      "explanation": "(x/3)(6/x²) = 2/x.",
+      "id": "mathematics-rational-expressions-q3"
+    },
+    {
+      "text": "If 3/((x − 1)(x + 2)) = A/(x − 1) + B/(x + 2), then A =",
+      "options": {
+        "A": "−1",
+        "B": "1",
+        "C": "3",
+        "D": "1/3"
+      },
+      "answer": "B",
+      "explanation": "At x = 1: 3 = 3A.",
+      "id": "mathematics-rational-expressions-q4"
+    },
+    {
+      "text": "Which value is excluded from (x + 1)/(x² − 9)?",
+      "options": {
+        "A": "3",
+        "B": "−1",
+        "C": "0",
+        "D": "1"
+      },
+      "answer": "A",
+      "explanation": "x² − 9 = 0 at ±3.",
+      "id": "mathematics-rational-expressions-q5"
+    },
+    {
+      "text": "Simplify (x² − 1)/(x − 1).",
+      "options": {
+        "A": "x − 1",
+        "B": "x",
+        "C": "1",
+        "D": "x + 1"
+      },
+      "answer": "D",
+      "explanation": "(x−1)(x+1)/(x−1).",
+      "id": "mathematics-rational-expressions-q6"
+    },
+    {
+      "text": "The restriction of (x + 2)/(x² − 25) is:",
+      "options": {
+        "A": "x ≠ −2",
+        "B": "x ≠ 5",
+        "C": "x ≠ ±5",
+        "D": "x ≠ 25"
+      },
+      "answer": "C",
+      "explanation": "Denominator zero.",
+      "id": "mathematics-rational-expressions-q7"
+    },
+    {
+      "text": "2/x + 3/x² =",
+      "options": {
+        "A": "(2x + 3)/x²",
+        "B": "5/x³",
+        "C": "5/x²",
+        "D": "(2 + 3x)/x²"
+      },
+      "answer": "A",
+      "explanation": "LCD x².",
+      "id": "mathematics-rational-expressions-q8"
+    },
+    {
+      "text": "Simplify (2x + 6)/(x² + 3x).",
+      "options": {
+        "A": "2",
+        "B": "(2x + 6)/x",
+        "C": "6/x",
+        "D": "2/x"
+      },
+      "answer": "D",
+      "explanation": "2(x+3)/(x(x+3)).",
+      "id": "mathematics-rational-expressions-q9"
+    },
+    {
+      "id": "mathematics-rational-expressions-q10",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q35.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

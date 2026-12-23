@@ -1,0 +1,288 @@
+{
+  "id": "economics-economic-growth",
+  "summary": "Economic growth: meaning, measurement (growth rate of real GDP), sources of growth, and the limitations of GDP as a welfare measure.",
+  "keyPoints": [
+    "Economic growth is a sustained increase in real GDP (or real GDP per capita) over time.",
+    "Growth rate = (real GDP this year − real GDP last year) ÷ real GDP last year × 100.",
+    "Sources: more capital (investment), more and better-educated labour (human capital), technology, natural resources, institutions and good governance.",
+    "The rule of 70: years to double = 70 ÷ growth rate.",
+    "GDP is limited as a welfare measure: it ignores income distribution, non-market activity, leisure, environmental damage and quality of life."
+  ],
+  "notes": [
+    {
+      "heading": "Example",
+      "body": "Real GDP rises from 2000 to 2160 → growth = 160/2000 × 100 = 8%. At 7% growth, GDP doubles in about 10 years."
+    },
+    {
+      "heading": "Ethiopia",
+      "body": "Ethiopia was one of the world's fastest-growing economies from 2004 to 2019, with real GDP growth often around 10% per year, led by public investment, agriculture and services."
+    },
+    {
+      "heading": "Sources of growth in detail",
+      "body": "Growth comes from **more inputs** or **better use of inputs (productivity)**:\n1. **Physical capital accumulation** — machines, factories, infrastructure (requires saving and investment).\n2. **Labour** — population growth and higher participation.\n3. **Human capital** — education, training, health.\n4. **Technology and innovation** — new methods and products (main source of long-run growth).\n5. **Natural resources** — land, minerals, water (Ethiopia's hydropower).\n6. **Institutions** — property rights, rule of law, stable government, low corruption.\n7. **Entrepreneurship** and **trade** (access to larger markets)."
+    },
+    {
+      "heading": "Growth models (simple ideas)",
+      "body": "- **Harrod–Domar**: growth rate = saving rate ÷ capital-output ratio (g = s/k). More saving and investment → faster growth.\n  Example: s = 20%, k = 4 → g = 5%.\n- **Solow model**: capital accumulation faces diminishing returns; long-run growth per person depends on **technological progress**.\n- **Endogenous growth**: investment in human capital and research creates ongoing growth.\n\nThese explain why poor countries need investment, education and technology transfer."
+    },
+    {
+      "heading": "Costs and limits of GDP growth",
+      "body": "Costs of growth:\n- environmental damage (pollution, deforestation, climate change)\n- depletion of non-renewable resources\n- inequality if gains are not shared\n- urban congestion, loss of traditional lifestyles\n\nGDP limits as a welfare measure:\n- ignores **non-market** activity (household work, subsistence)\n- ignores **distribution**\n- ignores **leisure** and quality of life\n- ignores **environmental** costs\n- **defensive spending** (e.g. on crime prevention) raises GDP\n\nAlternatives: GDP per capita (PPP), HDI, Genuine Progress Indicator, Gross National Happiness."
+    },
+    {
+      "heading": "Measuring growth: rates, the rule of 70 and per capita growth",
+      "body": "**Economic growth** is a sustained **increase in a country's real output** (real GDP) over time. It is usually expressed as an **annual percentage growth rate of real GDP**.\n\n**Growth rate formula**:\n\n**Growth rate = (Real GDP this year – Real GDP last year) ÷ Real GDP last year × 100**\n\n- **Example**: real GDP rises from 4 000 to 4 280 billion birr → growth = 280 / 4 000 × 100 = **7%**.\n\n**Per capita growth**: living standards depend on **real GDP per person**.\n- **Per capita growth ≈ real GDP growth – population growth**.\n- **Example**: Ethiopia's real GDP grows by **7%** and the population grows by about **2.5%** → per capita income grows by roughly **4.5%**.\n- If population grows faster than output, average living standards **fall** even though the economy is growing.\n\n**The rule of 70**: the number of years it takes for a variable to **double** ≈ **70 ÷ growth rate**.\n- At **10%** growth (Ethiopia's average in the 2000s–2010s), real GDP doubles in about **7 years**.\n- At **7%** — about **10 years**; at **2%** — about **35 years**.\n- Small differences in growth rates make huge differences over decades.\n\n**Actual vs potential growth**:\n- **Actual growth**: the increase in real output actually produced (movement toward the PPF or rising utilisation of resources, plus shifts).\n- **Potential growth**: an increase in the economy's **productive capacity** — an **outward shift of the PPF** (or the LRAS curve) — due to more or better resources and technology.\n- Actual growth can exceed potential growth temporarily (when recovering from a recession), but long-run growth requires potential growth.\n\n**Economic growth vs economic development**: growth is a **quantitative** increase in output; development is a broader **qualitative** improvement in living standards — health, education, poverty reduction, freedom and structural change. Growth is necessary but not sufficient for development.\n\n**Ethiopia's growth record**: after decades of stagnation and famine, Ethiopia achieved **double-digit growth** (around 10% per year on official figures) from about 2004 to 2019 — among the fastest in the world — slowing in the early 2020s due to COVID-19, conflict, drought and macroeconomic imbalances."
+    },
+    {
+      "heading": "Quick check: economic growth",
+      "body": "1. GDP rises from 500 to 540 billion birr in real terms. What is the growth rate? *(8%.)*\n2. Real GDP grows 6% and population 3%. Roughly how fast does income per head grow? *(About 3%.)*\n3. Using the rule of 70, how long does an economy growing at 5% take to double? *(About 14 years.)*\n4. Name two sources of potential growth. *(More capital or labour, better technology, improved human capital.)*\n5. Why can high GDP growth coexist with rising poverty? *(Unequal distribution, population growth, growth in sectors employing few poor people.)*"
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Growth rate",
+      "formula": "g = (GDP₂ − GDP₁)/GDP₁ × 100",
+      "where": ""
+    },
+    {
+      "name": "Rule of 70",
+      "formula": "Doubling time ≈ 70 / g",
+      "where": ""
+    },
+    {
+      "name": "Harrod–Domar growth",
+      "formula": "g = s / k",
+      "where": "s saving rate, k capital-output ratio"
+    },
+    {
+      "name": "Per capita growth",
+      "formula": "≈ GDP growth − population growth",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "Using Harrod–Domar, a country saves 15% of GDP and its capital-output ratio is 3. (a) Find the growth rate. (b) If population grows at 2.5%, what is per capita growth?",
+      "solution": "(a) g = s/k = 15%/3 = 5%.\n(b) Per capita growth ≈ 5% − 2.5% = 2.5%."
+    },
+    {
+      "question": "Real GDP per capita is 1000 USD and grows at 7% per year. About how long until it reaches 2000 USD?",
+      "solution": "Rule of 70: 70/7 = 10 years."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "economics-economic-growth-fc1",
+      "front": "Economic growth",
+      "back": "Sustained increase in real GDP."
+    },
+    {
+      "id": "economics-economic-growth-fc2",
+      "front": "Growth rate formula",
+      "back": "(GDP₂ − GDP₁) ÷ GDP₁ × 100."
+    },
+    {
+      "id": "economics-economic-growth-fc3",
+      "front": "Rule of 70",
+      "back": "Years to double = 70 ÷ growth rate."
+    },
+    {
+      "id": "economics-economic-growth-fc4",
+      "front": "Sources of growth",
+      "back": "Capital, labour, technology, resources, institutions."
+    },
+    {
+      "id": "economics-economic-growth-fc5",
+      "front": "Limitation of GDP",
+      "back": "Ignores distribution, environment and non-market activity."
+    },
+    {
+      "id": "economics-economic-growth-fc6",
+      "front": "Human capital",
+      "back": "Skills and knowledge of workers."
+    },
+    {
+      "id": "economics-economic-growth-fc7",
+      "front": "Harrod–Domar formula",
+      "back": "g = s/k."
+    },
+    {
+      "id": "economics-economic-growth-fc8",
+      "front": "Main source of long-run growth in the Solow model",
+      "back": "Technological progress."
+    },
+    {
+      "id": "economics-economic-growth-fc9",
+      "front": "Endogenous growth theory",
+      "back": "Growth driven by human capital and research."
+    },
+    {
+      "id": "economics-economic-growth-fc10",
+      "front": "Per capita growth",
+      "back": "GDP growth minus population growth (approximately)."
+    },
+    {
+      "id": "economics-economic-growth-fc11",
+      "front": "Defensive expenditure",
+      "back": "Spending to prevent harm (raises GDP without raising welfare)."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Real GDP rises from 500 to 550. The growth rate is:",
+      "options": {
+        "A": "10%",
+        "B": "5%",
+        "C": "50%",
+        "D": "55%"
+      },
+      "answer": "A",
+      "explanation": "50/500.",
+      "id": "economics-economic-growth-q1"
+    },
+    {
+      "text": "At a 5% growth rate, GDP doubles in about:",
+      "options": {
+        "A": "5 years",
+        "B": "35 years",
+        "C": "70 years",
+        "D": "14 years"
+      },
+      "answer": "D",
+      "explanation": "70/5.",
+      "id": "economics-economic-growth-q2"
+    },
+    {
+      "text": "Which is a limitation of GDP as a welfare measure?",
+      "options": {
+        "A": "It measures output",
+        "B": "It ignores income distribution",
+        "C": "It uses prices",
+        "D": "It counts final goods"
+      },
+      "answer": "B",
+      "explanation": "Distribution ignored.",
+      "id": "economics-economic-growth-q3"
+    },
+    {
+      "text": "Investment in education increases:",
+      "options": {
+        "A": "human capital",
+        "B": "physical capital",
+        "C": "natural resources",
+        "D": "inflation"
+      },
+      "answer": "A",
+      "explanation": "Human capital.",
+      "id": "economics-economic-growth-q4"
+    },
+    {
+      "text": "Economic growth is best measured by changes in:",
+      "options": {
+        "A": "nominal GDP",
+        "B": "money supply",
+        "C": "real GDP",
+        "D": "CPI"
+      },
+      "answer": "C",
+      "explanation": "Real GDP.",
+      "id": "economics-economic-growth-q5"
+    },
+    {
+      "text": "Saving rate 24%, capital-output ratio 4. Harrod–Domar growth is:",
+      "options": {
+        "A": "96%",
+        "B": "20%",
+        "C": "28%",
+        "D": "6%"
+      },
+      "answer": "D",
+      "explanation": "24/4.",
+      "id": "economics-economic-growth-q6"
+    },
+    {
+      "text": "GDP grows 6% and population 3%. Per capita growth is about:",
+      "options": {
+        "A": "9%",
+        "B": "2%",
+        "C": "18%",
+        "D": "3%"
+      },
+      "answer": "D",
+      "explanation": "6 − 3.",
+      "id": "economics-economic-growth-q7"
+    },
+    {
+      "text": "Which is a cost of economic growth?",
+      "options": {
+        "A": "Environmental damage",
+        "B": "More jobs",
+        "C": "Higher incomes",
+        "D": "Better infrastructure"
+      },
+      "answer": "A",
+      "explanation": "Externality.",
+      "id": "economics-economic-growth-q8"
+    },
+    {
+      "text": "In the Solow model, long-run growth per person depends mainly on:",
+      "options": {
+        "A": "population growth",
+        "B": "technological progress",
+        "C": "money supply",
+        "D": "exports only"
+      },
+      "answer": "B",
+      "explanation": "Technology.",
+      "id": "economics-economic-growth-q9"
+    },
+    {
+      "text": "Which institution supports growth?",
+      "options": {
+        "A": "Weak property rights",
+        "B": "Corruption",
+        "C": "Rule of law",
+        "D": "Civil war"
+      },
+      "answer": "C",
+      "explanation": "Institutions.",
+      "id": "economics-economic-growth-q10"
+    },
+    {
+      "id": "economics-economic-growth-q11",
+      "text": "Economic growth is usually measured by the increase in",
+      "options": {
+        "A": "The price level",
+        "B": "The nominal money supply",
+        "C": "Population",
+        "D": "Real GDP"
+      },
+      "answer": "D",
+      "explanation": "Real GDP removes the effect of price changes."
+    },
+    {
+      "id": "economics-economic-growth-q12",
+      "text": "Real GDP grows by 6% and population by 3%. Real GDP per person grows by about",
+      "options": {
+        "A": "2%",
+        "B": "3%",
+        "C": "9%",
+        "D": "18%"
+      },
+      "answer": "B",
+      "explanation": "Per capita growth ≈ 6% − 3% = 3%."
+    },
+    {
+      "id": "economics-economic-growth-q13",
+      "text": "A reasonable measure of the standard of living in a country is suggested to be:",
+      "options": {
+        "A": "Real GDP per person.",
+        "B": "The growth rate of nominal GDP per person. .",
+        "C": "Nominal GDP per person.",
+        "D": "Real GDP"
+      },
+      "answer": "A",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "subject": "english",
+  "grade": 12,
+  "book": "English Student Textbook, Grade 12 (new curriculum)",
+  "units": [
+    {
+      "number": 1,
+      "title": "Sustainable Development",
+      "sections": [
+        {
+          "number": "1D.1",
+          "title": "Contextual Meaning"
+        },
+        {
+          "number": "1D.2",
+          "title": "Using the Correct Form of Words"
+        },
+        {
+          "number": "1D.3",
+          "title": "Verbal Reasoning"
+        },
+        {
+          "number": "1E.1",
+          "title": "Comparing and Contrasting Devices"
+        },
+        {
+          "number": "1E.2",
+          "title": "Sentence Fragments"
+        },
+        {
+          "number": "1F.1",
+          "title": "Rearranging Words and Phrases into Sentences"
+        },
+        {
+          "number": "1F.3",
+          "title": "Compare-and-Contrast Paragraph"
+        },
+        {
+          "number": "1F.4",
+          "title": "Writing a Paragraph from a Chart"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Time Management",
+      "sections": [
+        {
+          "number": "2E.1",
+          "title": "Expressing Result"
+        },
+        {
+          "number": "2E.2",
+          "title": "Wishes"
+        },
+        {
+          "number": "2E.3",
+          "title": "Gerunds"
+        },
+        {
+          "number": "2F.1",
+          "title": "Run-on Sentences"
+        },
+        {
+          "number": "2F.2",
+          "title": "Jumbled Paragraphs"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Evidence on Traffic Accidents",
+      "sections": [
+        {
+          "number": "3D.2",
+          "title": "Antonyms"
+        },
+        {
+          "number": "3E.1",
+          "title": "Tense Balance in Conditional Sentences"
+        },
+        {
+          "number": "3E.2",
+          "title": "Participles and Participle Phrases"
+        },
+        {
+          "number": "3E.3",
+          "title": "Misplaced Modifiers"
+        },
+        {
+          "number": "3F.2",
+          "title": "Writing a Narrative Essay"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Natural Resource Management",
+      "sections": [
+        {
+          "number": "4D.2",
+          "title": "Analogy"
+        },
+        {
+          "number": "4D.3",
+          "title": "Phrasal Verbs"
+        },
+        {
+          "number": "4E.1",
+          "title": "Adverbial Clauses of Time"
+        },
+        {
+          "number": "4F.1",
+          "title": "Dangling Modifiers"
+        },
+        {
+          "number": "4F.2",
+          "title": "Expository Essay Writing"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Mechanized Agriculture",
+      "sections": [
+        {
+          "number": "5E.1",
+          "title": "Verbals: Gerunds, Infinitives and Participles"
+        },
+        {
+          "number": "5E.2",
+          "title": "Variations in Conditional Sentences"
+        },
+        {
+          "number": "5F.1",
+          "title": "Editing Wordiness"
+        },
+        {
+          "number": "5F.2",
+          "title": "Descriptive Essay"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Green Economies",
+      "sections": [
+        {
+          "number": "6D.2",
+          "title": "Analogies Based on Function"
+        },
+        {
+          "number": "6E.1",
+          "title": "Relative Pronouns"
+        },
+        {
+          "number": "6F.1",
+          "title": "Faulty Parallelism"
+        },
+        {
+          "number": "6F.2",
+          "title": "Comparing Two Pie Charts"
+        },
+        {
+          "number": "6F.3",
+          "title": "Essay Writing"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "National Pride",
+      "sections": [
+        {
+          "number": "7E.1",
+          "title": "Direct and Indirect Speech"
+        },
+        {
+          "number": "7E.3",
+          "title": "Vague Pronoun Reference"
+        },
+        {
+          "number": "7F.1",
+          "title": "Punctuation"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Telemedicine",
+      "sections": [
+        {
+          "number": "8D.2",
+          "title": "Cloze Test"
+        },
+        {
+          "number": "8D.4",
+          "title": "Commonly Confused Words"
+        },
+        {
+          "number": "8E.1",
+          "title": "Active and Passive Voice"
+        },
+        {
+          "number": "8E.2",
+          "title": "Verbs and Prepositions"
+        },
+        {
+          "number": "8E.3",
+          "title": "Pronoun and Adverb Changes in Reported Speech"
+        },
+        {
+          "number": "8F.1",
+          "title": "Argumentative Essay"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Conflict Management",
+      "sections": [
+        {
+          "number": "9D.1",
+          "title": "Word Relationships"
+        },
+        {
+          "number": "9E.1",
+          "title": "Verb Patterns with \"wish\""
+        },
+        {
+          "number": "9E.2",
+          "title": "Faulty Subject–Verb Agreement"
+        },
+        {
+          "number": "9E.3",
+          "title": "Tense Changes in Reported Speech"
+        },
+        {
+          "number": "9F.1",
+          "title": "Punctuation (Review)"
+        },
+        {
+          "number": "9F.3",
+          "title": "Application Letter"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Robotics",
+      "sections": [
+        {
+          "number": "10D.1",
+          "title": "Words Related to Robotics"
+        },
+        {
+          "number": "10E.1",
+          "title": "Common Mistakes in Sentence Writing"
+        },
+        {
+          "number": "10F.2",
+          "title": "Curriculum Vitae"
+        }
+      ]
+    }
+  ]
+}

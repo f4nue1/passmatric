@@ -1,0 +1,344 @@
+{
+  "id": "biology-microbes-disease",
+  "summary": "Normal microbiota, how infectious diseases spread, and controlling microorganisms (sterilisation, disinfection, antibiotics).",
+  "keyPoints": [
+    "Normal microbiota are harmless or helpful microbes living on and in the body (skin, gut).",
+    "Pathogens are disease-causing microbes; transmission is by air, water, food, contact, vectors (mosquitoes, flies) and body fluids.",
+    "Water-borne diseases: cholera, typhoid, amoebic dysentery, giardiasis; air-borne: TB, influenza, measles, COVID-19.",
+    "Microbes are controlled by heat (boiling, autoclaving, pasteurisation), chemicals (disinfectants, antiseptics), radiation, drying and cold.",
+    "Antibiotics kill or stop bacteria; misuse leads to antibiotic resistance."
+  ],
+  "notes": [
+    {
+      "heading": "Normal microbiota",
+      "body": "Gut bacteria help digest food, make vitamin K and some B vitamins, and compete with pathogens. Antibiotics can disturb them and cause diarrhoea."
+    },
+    {
+      "heading": "Spread and prevention",
+      "body": "Koch's postulates link a specific microbe to a disease. Prevention: safe water, latrines and hand washing (cholera, typhoid), bed nets (malaria), covering coughs and ventilation (TB), cooking food properly, vaccination."
+    },
+    {
+      "heading": "Control methods",
+      "body": "Sterilisation kills all microbes and spores (autoclave at 121 °C under pressure). Pasteurisation heats milk to about 72 °C for 15 s to kill most pathogens. Disinfectants are used on surfaces; antiseptics on skin. Preserving food: drying, salting, smoking, refrigeration, sugar.\nAntibiotic resistance: bacteria with resistance genes survive and multiply. Always finish the full course and never use antibiotics for viral infections."
+    },
+    {
+      "heading": "How pathogens cause disease and Koch's postulates",
+      "body": "**Pathogens** (disease-causing microbes): bacteria, viruses, fungi, protozoa (and parasitic worms).\n\nHow they harm the body:\n- **Damage cells** directly (viruses burst cells; *Plasmodium* destroys red blood cells).\n- Produce **toxins** (cholera toxin causes severe watery diarrhoea; tetanus toxin causes muscle spasms).\n\n**Koch's postulates** (to prove a microbe causes a disease):\n1. The microbe is found in all cases of the disease.\n2. It can be isolated and grown in pure culture.\n3. The cultured microbe causes the disease when introduced into a healthy host.\n4. The same microbe is re-isolated from the new host.\n\n**Incubation period**: time between infection and symptoms."
+    },
+    {
+      "heading": "Major bacterial diseases in Ethiopia",
+      "body": "- **Tuberculosis (TB)** — *Mycobacterium tuberculosis*; airborne droplets; persistent cough (2+ weeks), weight loss, night sweats; treated with a 6-month course of antibiotics (DOTS); BCG vaccine at birth.\n- **Cholera** — *Vibrio cholerae*; contaminated water; severe watery diarrhoea, dehydration; treat with **ORS**; prevent with clean water, sanitation, oral cholera vaccine.\n- **Typhoid** — *Salmonella typhi*; contaminated food/water; high fever.\n- **Trachoma** — *Chlamydia trachomatis*; eye-to-eye contact and flies; leading infectious cause of blindness (Ethiopia has a high burden). **SAFE strategy**: Surgery, Antibiotics, Facial cleanliness, Environmental improvement.\n- **Leprosy** — *Mycobacterium leprae*; damages skin and nerves; curable with multidrug therapy.\n- **Tetanus**, **pneumonia**, **meningitis** (meningitis belt in western Ethiopia).\n\n**Antibiotic resistance** develops when antibiotics are misused (not finishing the course, using them for viral infections)."
+    },
+    {
+      "heading": "Modes of transmission with Ethiopian examples",
+      "body": "**How pathogens spread**:\n- **Airborne droplets** (coughing, sneezing): TB, influenza, COVID-19, measles, meningitis (the 'meningitis belt' includes western Ethiopia).\n- **Contaminated water and food (faecal–oral)**: cholera, typhoid, amoebic dysentery, giardiasis, polio, hepatitis A, intestinal worms.\n- **Direct contact**: trachoma (by hands, cloths and **flies** — Ethiopia has one of the highest trachoma burdens; controlled by the **SAFE** strategy: Surgery, Antibiotics, Facial cleanliness, Environmental improvement), scabies, ringworm.\n- **Sexual contact**: HIV, syphilis, gonorrhoea, hepatitis B.\n- **Blood** (needles, transfusions): HIV, hepatitis B and C.\n- **Vectors** (animals that carry pathogens): mosquitoes (malaria, dengue, yellow fever), tsetse flies (trypanosomiasis), sandflies (leishmaniasis), lice (relapsing fever, typhus), snails (schistosomiasis).\n- **Animals to humans (zoonoses)**: rabies (dogs), anthrax and brucellosis (livestock, raw milk), bovine TB.\n- **Mother to child**: HIV, syphilis, hepatitis B.\n\n**Breaking the chain**: treat the source (patients), block transmission (handwashing, latrines, clean water, bed nets, condoms) and protect the host (vaccines, good nutrition)."
+    },
+    {
+      "heading": "Antibiotics, resistance and public health",
+      "body": "**Antibiotics** kill bacteria or stop their growth by targeting structures humans lack — bacterial **cell walls** (penicillin), **70S ribosomes** (tetracycline, streptomycin), or bacterial enzymes. They do **not** work against viruses.\n\n**Antibiotic resistance**: random **mutations** give a few bacteria resistance; when antibiotics are used, sensitive bacteria die and resistant ones survive and multiply (**natural selection**). Resistance genes can also spread between bacteria on **plasmids**.\n- **Causes**: using antibiotics for viral infections (colds), not finishing the course, self-medication with drugs bought without prescription, poor-quality drugs, and overuse in livestock.\n- **Examples**: MRSA, multidrug-resistant TB (MDR-TB), resistant gonorrhoea.\n- **Prevention**: take antibiotics only when prescribed, finish the course, never share them, practise infection control in hospitals, and develop new drugs.\n\n**Other control methods**:\n- **Vaccination** — Ethiopia's Expanded Programme on Immunization.\n- **Antiseptics** (on living tissue: alcohol, iodine) and **disinfectants** (on surfaces: bleach).\n- **Sterilisation** of instruments by autoclaving.\n- **Quarantine and isolation** of infectious patients.\n- **Water treatment**: boiling, chlorination (e.g. 'Wuha Agar' tablets), filtration.\n- **Sanitation**: latrines, safe waste disposal, ending open defecation.\n- **Health education** through the Health Extension Programme."
+    },
+    {
+      "heading": "Exam focus",
+      "body": "For any disease, be able to state: the pathogen type (virus, bacterium, protozoan, fungus, worm), how it spreads, main symptoms, and one prevention and one treatment. Example — cholera: bacterium *Vibrio cholerae*; contaminated water; severe watery diarrhoea; prevent with clean water and latrines; treat with ORS (plus antibiotics)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-microbes-disease-fc1",
+      "front": "Normal microbiota",
+      "back": "Microbes that normally live on and in the body without harm."
+    },
+    {
+      "id": "biology-microbes-disease-fc2",
+      "front": "Pathogen",
+      "back": "A disease-causing microorganism."
+    },
+    {
+      "id": "biology-microbes-disease-fc3",
+      "front": "Vector",
+      "back": "An organism that carries a pathogen, e.g. a mosquito."
+    },
+    {
+      "id": "biology-microbes-disease-fc4",
+      "front": "Two water-borne diseases",
+      "back": "Cholera and typhoid."
+    },
+    {
+      "id": "biology-microbes-disease-fc5",
+      "front": "Sterilisation",
+      "back": "Killing all microorganisms including spores."
+    },
+    {
+      "id": "biology-microbes-disease-fc6",
+      "front": "Pasteurisation",
+      "back": "Heating milk to about 72 °C for 15 s to kill pathogens."
+    },
+    {
+      "id": "biology-microbes-disease-fc7",
+      "front": "Antiseptic vs disinfectant",
+      "back": "Antiseptic: on living tissue. Disinfectant: on surfaces and objects."
+    },
+    {
+      "id": "biology-microbes-disease-fc8",
+      "front": "How antibiotic resistance spreads",
+      "back": "Resistant bacteria survive treatment and multiply."
+    },
+    {
+      "id": "biology-microbes-disease-fc9",
+      "front": "Koch's postulates purpose",
+      "back": "To prove a specific microbe causes a disease."
+    },
+    {
+      "id": "biology-microbes-disease-fc10",
+      "front": "TB vaccine",
+      "back": "BCG."
+    },
+    {
+      "id": "biology-microbes-disease-fc11",
+      "front": "SAFE strategy is for",
+      "back": "Trachoma."
+    },
+    {
+      "id": "biology-microbes-disease-fc12",
+      "front": "Main cause of antibiotic resistance",
+      "back": "Misuse/overuse of antibiotics."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Cholera is mainly spread through:",
+      "options": {
+        "A": "mosquito bites",
+        "B": "coughing",
+        "C": "sexual contact",
+        "D": "contaminated water"
+      },
+      "answer": "D",
+      "explanation": "It is a water-borne disease.",
+      "id": "biology-microbes-disease-q1"
+    },
+    {
+      "text": "An autoclave sterilises equipment using:",
+      "options": {
+        "A": "steam under pressure",
+        "B": "ultraviolet light",
+        "C": "alcohol",
+        "D": "freezing"
+      },
+      "answer": "A",
+      "explanation": "121 °C under pressure kills spores.",
+      "id": "biology-microbes-disease-q2"
+    },
+    {
+      "text": "Which practice helps prevent antibiotic resistance?",
+      "options": {
+        "A": "Stopping antibiotics when you feel better",
+        "B": "Completing the full course",
+        "C": "Using antibiotics for colds",
+        "D": "Sharing antibiotics"
+      },
+      "answer": "B",
+      "explanation": "Incomplete courses allow resistant bacteria to survive.",
+      "id": "biology-microbes-disease-q3"
+    },
+    {
+      "text": "Tuberculosis is mainly transmitted by:",
+      "options": {
+        "A": "contaminated food",
+        "B": "insect bites",
+        "C": "air droplets",
+        "D": "blood transfusion"
+      },
+      "answer": "C",
+      "explanation": "TB spreads through coughing and sneezing.",
+      "id": "biology-microbes-disease-q4"
+    },
+    {
+      "text": "Helpful gut bacteria produce:",
+      "options": {
+        "A": "insulin",
+        "B": "haemoglobin",
+        "C": "cholesterol",
+        "D": "vitamin K"
+      },
+      "answer": "D",
+      "explanation": "They also make some B vitamins.",
+      "id": "biology-microbes-disease-q5"
+    },
+    {
+      "text": "Tuberculosis is spread mainly through:",
+      "options": {
+        "A": "contaminated water",
+        "B": "mosquito bites",
+        "C": "airborne droplets",
+        "D": "sexual contact"
+      },
+      "answer": "C",
+      "explanation": "Cough.",
+      "id": "biology-microbes-disease-q6"
+    },
+    {
+      "text": "Oral rehydration solution is the key treatment for:",
+      "options": {
+        "A": "TB",
+        "B": "cholera",
+        "C": "malaria",
+        "D": "leprosy"
+      },
+      "answer": "B",
+      "explanation": "Dehydration.",
+      "id": "biology-microbes-disease-q7"
+    },
+    {
+      "text": "Trachoma mainly affects the:",
+      "options": {
+        "A": "eyes",
+        "B": "lungs",
+        "C": "skin",
+        "D": "liver"
+      },
+      "answer": "A",
+      "explanation": "Blindness.",
+      "id": "biology-microbes-disease-q8"
+    },
+    {
+      "text": "The time between infection and the appearance of symptoms is the:",
+      "options": {
+        "A": "immunity period",
+        "B": "recovery period",
+        "C": "carrier stage",
+        "D": "incubation period"
+      },
+      "answer": "D",
+      "explanation": "Incubation.",
+      "id": "biology-microbes-disease-q9"
+    },
+    {
+      "text": "Which practice increases antibiotic resistance?",
+      "options": {
+        "A": "Completing the full course",
+        "B": "Vaccination",
+        "C": "Hand washing",
+        "D": "Taking antibiotics for viral colds"
+      },
+      "answer": "D",
+      "explanation": "Misuse.",
+      "id": "biology-microbes-disease-q10"
+    },
+    {
+      "text": "Cholera bacteria cause disease mainly by producing:",
+      "options": {
+        "A": "spores in blood",
+        "B": "skin lesions",
+        "C": "a toxin causing watery diarrhoea",
+        "D": "brain inflammation"
+      },
+      "answer": "C",
+      "explanation": "Toxin.",
+      "id": "biology-microbes-disease-q11"
+    },
+    {
+      "id": "biology-microbes-disease-q12",
+      "text": "The following are ways in which normal microbiota exclude pathogens and contribute to health of an individuals",
+      "options": {
+        "A": "provide binding sites for pathogens",
+        "B": "affecting adaptive immunity",
+        "C": "both live together as friend",
+        "D": "consuming available nutrients"
+      },
+      "answer": "D",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-microbes-disease-q13",
+      "text": "What is the mode of transmission of disease that infects the region of the gut?",
+      "options": {
+        "A": "Droplet infection",
+        "B": "Direct contact",
+        "C": "Eating contaminated food",
+        "D": "Blood- to - blood contact"
+      },
+      "answer": "C",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-microbes-disease-q14",
+      "text": "In which sterilization method items to be sterilized are kept in the chamber and are exposed to free- flowing steam at 100ºC for 20 minutes, for each of the three consecutive days?",
+      "options": {
+        "A": "Flaming",
+        "B": "Tyndallization",
+        "C": "Incineration",
+        "D": "pasteurization"
+      },
+      "answer": "B",
+      "explanation": "The official answer key gives D, which looks like a mistake; PassMatric worked out this answer. Exposing items to free-flowing steam at 100 °C for 20 minutes on three days in a row is tyndallization (intermittent sterilization). Spores that germinate between heatings are killed on the next day.",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-microbes-disease-q15",
+      "text": "Which one of the following mechanism of microbial control is antisepsis?",
+      "options": {
+        "A": "applying a solution of 5% bleaches to examining table",
+        "B": "boiling food utensil used by a sick person",
+        "C": "Immersing thermometers in an isopropyl alcohol solution between uses.",
+        "D": "preparing the skin before surgical incisions with iodine compounds"
+      },
+      "answer": "D",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-microbes-disease-q16",
+      "text": "What is the primary role of normal microbiota in protecting the host?",
+      "options": {
+        "A": "They produce antibiotics that kill the host's cells.",
+        "B": "They help in the replication of viruses.",
+        "C": "They increase the host's body temperature.",
+        "D": "They compete with pathogens for space and nutrients."
+      },
+      "answer": "D",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-microbes-disease-q17",
+      "text": "If you apply 5% bleach to a table to kill microbes, you are performing:",
+      "options": {
+        "A": "Disinfection",
+        "B": "Sanitization",
+        "C": "Antiseptics",
+        "D": "Sterilization"
+      },
+      "answer": "A",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-microbes-disease-q18",
+      "text": "A scientist injects a healthy lab mouse with a pure culture of a asuspected pathogen and the mouse subsequently develops a disease. Which Koch's Postulates is directly demonstrated by this step?",
+      "options": {
+        "A": "Postulate I",
+        "B": "Postulate II",
+        "C": "Postulate III",
+        "D": "Postulate IV"
+      },
+      "answer": "C",
+      "explanation": "Koch's third postulate: the pathogen from a pure culture should cause the same disease when put into a healthy, susceptible host.",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-microbes-disease-q19",
+      "text": "Formulate an argument for why \"Sanitization\" is different from \"Sterilization.\"",
+      "options": {
+        "A": "They are exactly the same.",
+        "B": "Sterilization is only for food, Sanitization used only for tools.",
+        "C": "Sanitization kills all life; sterilization reduces microbes to safe levels.",
+        "D": "Sanitization reduces microbes to safe levels; sterilization kills all microbes"
+      },
+      "answer": "D",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

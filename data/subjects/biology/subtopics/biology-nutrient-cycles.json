@@ -1,0 +1,278 @@
+{
+  "id": "biology-nutrient-cycles",
+  "summary": "Cycling of materials in ecosystems: carbon, nitrogen and water cycles, and the role of decomposers.",
+  "keyPoints": [
+    "Unlike energy, materials are recycled within ecosystems.",
+    "Carbon cycle: photosynthesis removes CO₂; respiration, decomposition and combustion release it.",
+    "Nitrogen cycle: fixation (Rhizobium, lightning), nitrification (Nitrosomonas, Nitrobacter), assimilation, ammonification (decomposers), denitrification.",
+    "Water cycle: evaporation, transpiration, condensation, precipitation, run-off and infiltration.",
+    "Decomposers (bacteria and fungi) break down dead organisms and wastes, returning nutrients to the soil."
+  ],
+  "notes": [
+    {
+      "heading": "Carbon cycle",
+      "body": "Carbon is stored in organisms, the atmosphere, oceans, fossil fuels and limestone rocks. Deforestation and burning fossil fuels increase atmospheric CO₂.",
+      "image": "assets/images/notes/biology/carbon-cycle.svg"
+    },
+    {
+      "heading": "Nitrogen cycle",
+      "body": "Plants need nitrates to make proteins. Animals get nitrogen by eating plants. Decomposers turn proteins and urea into ammonium. Nitrifying bacteria (aerobic) turn ammonium into nitrite then nitrate. Denitrifying bacteria in waterlogged soils turn nitrate back to N₂. Farmers add nitrogen with manure, fertilisers and legume rotation."
+    },
+    {
+      "heading": "Water cycle",
+      "body": "Forests return water to the air by transpiration and help rainfall; cutting them increases run-off and erosion."
+    },
+    {
+      "heading": "The carbon cycle in detail",
+      "body": "**Processes removing CO₂ from the air**:\n- **Photosynthesis** by plants and algae (carbon → glucose, starch, cellulose).\n- Dissolving in oceans.\n\n**Processes returning CO₂ to the air**:\n- **Respiration** by plants, animals and decomposers.\n- **Decomposition** of dead organisms and wastes by bacteria and fungi.\n- **Combustion** of fossil fuels (coal, oil, gas) and wood/charcoal.\n- Volcanic eruptions.\n\n**Carbon stores (sinks)**: atmosphere, oceans, fossil fuels, forests, soil, limestone rocks.\n\n**Human impact**: burning fossil fuels and **deforestation** increase atmospheric CO₂ (from ~280 ppm before 1800 to over 420 ppm today) → enhanced greenhouse effect → **global warming**. Planting trees (e.g. Ethiopia's **Green Legacy Initiative**, billions of seedlings since 2019) increases carbon uptake."
+    },
+    {
+      "heading": "The nitrogen cycle in detail",
+      "body": "Nitrogen gas (N₂, 78% of air) cannot be used directly by most organisms. It is needed to make **proteins** and **nucleic acids**.\n\n**Steps**:\n1. **Nitrogen fixation**: N₂ → ammonia/nitrates\n   - By **nitrogen-fixing bacteria** — free-living (*Azotobacter*) or in legume root nodules (*Rhizobium*).\n   - By **lightning**.\n   - Industrially (**Haber process** → fertilisers like urea and DAP).\n2. **Assimilation**: plants absorb **nitrates** to make proteins; animals eat plants.\n3. **Ammonification (decomposition)**: decomposers turn proteins in dead organisms and urea into **ammonium**.\n4. **Nitrification**: **nitrifying bacteria** convert ammonium → **nitrites** (*Nitrosomonas*) → **nitrates** (*Nitrobacter*). Needs oxygen (aerated soil).\n5. **Denitrification**: **denitrifying bacteria** convert nitrates back to N₂ — in **waterlogged, anaerobic** soils.\n\n**Farming practices**: growing legumes (beans, peas, chickpeas, faba beans) in **crop rotation** improves soil nitrogen; ploughing aerates soil; draining waterlogged soils reduces denitrification. Excess fertiliser can cause **eutrophication** of lakes."
+    },
+    {
+      "heading": "Human effects on the carbon and nitrogen cycles",
+      "body": "**The carbon cycle in brief**: CO₂ is removed from the air by **photosynthesis** and returned by **respiration** (plants, animals and decomposers), **combustion** of fuels and wood, and volcanoes. Carbon is stored for long periods in **fossil fuels** (coal, oil, gas formed from ancient organisms), **limestone**, oceans, soils and forests.\n\n**Human effects on carbon**:\n- **Burning fossil fuels** (vehicles, industry, power stations) adds CO₂ — atmospheric CO₂ has risen from about 280 ppm before the industrial revolution to over **420 ppm** today.\n- **Deforestation** removes a carbon sink, and burning or rotting the wood releases CO₂. Ethiopia's forest cover fell sharply in the 20th century.\n- **Livestock and rice paddies** release methane, another greenhouse gas.\n- Results: **global warming** and **ocean acidification**.\n- Solutions: renewable energy (Ethiopia's electricity is mainly hydro, wind and geothermal), **reforestation** (Green Legacy), protecting forests, efficient stoves.\n\n**Human effects on nitrogen**:\n- **Artificial fertilisers** (urea, DAP/NPS) made by the Haber process add large amounts of nitrogen to farmland, increasing yields.\n- Excess fertiliser washes into lakes and rivers → **eutrophication**: algae bloom → light blocked → plants die → decomposers use up the oxygen → **fish die**. Lake Koka and other Rift Valley lakes face this problem, together with water hyacinth spreading on **Lake Tana**.\n- Burning fuels releases nitrogen oxides (acid rain, smog).\n- **Better practices**: correct fertiliser amounts, legume rotation, compost and manure, buffer strips of vegetation along rivers."
+    },
+    {
+      "heading": "Phosphorus cycle and the role of microorganisms",
+      "body": "**The phosphorus cycle** has **no gaseous stage** (unlike carbon and nitrogen) and is very slow.\n1. Phosphate is released from rocks by **weathering**.\n2. Plants absorb phosphate ions from soil and use them for **DNA, ATP and phospholipids**.\n3. Animals obtain phosphorus by eating plants.\n4. Decomposers return phosphate to the soil from dead bodies and wastes.\n5. Some phosphate washes into seas and becomes sediment, forming new rock over millions of years.\nPhosphate is often a **limiting nutrient** in soils; phosphate fertilisers come from mined rock, a non-renewable resource. Runoff of phosphate also causes eutrophication.\n\n**Microorganisms in the nitrogen cycle — summary**:\n- **Nitrogen-fixing bacteria**: convert N₂ gas → ammonium/ammonia. Free-living (*Azotobacter*) or in root nodules of legumes (*Rhizobium*) — beans, peas, chickpeas, lentils, faba beans, and trees like *Acacia*. Lightning and the Haber process also fix nitrogen.\n- **Decomposers (putrefying bacteria and fungi)**: proteins and urea in dead matter and wastes → **ammonium (ammonification)**.\n- **Nitrifying bacteria** (aerobic): ammonium → nitrite (*Nitrosomonas*) → **nitrate** (*Nitrobacter*). Plants absorb mostly nitrate.\n- **Denitrifying bacteria** (anaerobic, in waterlogged soils): nitrate → N₂ gas, reducing soil fertility — why draining and ploughing waterlogged soils (**aeration**) helps crops.\n\n**The water cycle** links all cycles: evaporation, transpiration, condensation, precipitation, infiltration and runoff carry dissolved nutrients through ecosystems. Forests increase infiltration and reduce flooding and soil erosion."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-nutrient-cycles-fc1",
+      "front": "Do energy and nutrients both cycle?",
+      "back": "No: nutrients cycle, energy flows through and is lost as heat."
+    },
+    {
+      "id": "biology-nutrient-cycles-fc2",
+      "front": "Process removing CO₂ from the air",
+      "back": "Photosynthesis."
+    },
+    {
+      "id": "biology-nutrient-cycles-fc3",
+      "front": "Three processes releasing CO₂",
+      "back": "Respiration, decomposition, combustion."
+    },
+    {
+      "id": "biology-nutrient-cycles-fc4",
+      "front": "Nitrogen fixation",
+      "back": "Converting N₂ gas into nitrogen compounds."
+    },
+    {
+      "id": "biology-nutrient-cycles-fc5",
+      "front": "Nitrification",
+      "back": "Bacteria convert ammonium to nitrite then nitrate."
+    },
+    {
+      "id": "biology-nutrient-cycles-fc6",
+      "front": "Denitrification",
+      "back": "Bacteria convert nitrates back to N₂ (waterlogged soil)."
+    },
+    {
+      "id": "biology-nutrient-cycles-fc7",
+      "front": "Role of decomposers",
+      "back": "Break down dead matter and return nutrients to the soil."
+    },
+    {
+      "id": "biology-nutrient-cycles-fc8",
+      "front": "Process removing CO₂ from air",
+      "back": "Photosynthesis."
+    },
+    {
+      "id": "biology-nutrient-cycles-fc9",
+      "front": "Bacteria converting ammonium to nitrates",
+      "back": "Nitrifying bacteria (Nitrosomonas, Nitrobacter)."
+    },
+    {
+      "id": "biology-nutrient-cycles-fc10",
+      "front": "Denitrification occurs in",
+      "back": "Waterlogged, anaerobic soils."
+    },
+    {
+      "id": "biology-nutrient-cycles-fc11",
+      "front": "Why farmers grow legumes in rotation",
+      "back": "Nitrogen-fixing bacteria enrich soil."
+    },
+    {
+      "id": "biology-nutrient-cycles-fc12",
+      "front": "Green Legacy Initiative",
+      "back": "Ethiopia's mass tree-planting campaign since 2019."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which organisms convert ammonium compounds into nitrates?",
+      "options": {
+        "A": "Denitrifying bacteria",
+        "B": "Nitrifying bacteria",
+        "C": "Fungi",
+        "D": "Plants"
+      },
+      "answer": "B",
+      "explanation": "Nitrosomonas and Nitrobacter.",
+      "id": "biology-nutrient-cycles-q1"
+    },
+    {
+      "text": "Waterlogged soils lose nitrogen because of:",
+      "options": {
+        "A": "nitrification",
+        "B": "fixation",
+        "C": "denitrification",
+        "D": "photosynthesis"
+      },
+      "answer": "C",
+      "explanation": "Anaerobic bacteria release N₂.",
+      "id": "biology-nutrient-cycles-q2"
+    },
+    {
+      "text": "Which process returns water to the air from plants?",
+      "options": {
+        "A": "Condensation",
+        "B": "Transpiration",
+        "C": "Infiltration",
+        "D": "Precipitation"
+      },
+      "answer": "B",
+      "explanation": "Water evaporates from leaves.",
+      "id": "biology-nutrient-cycles-q3"
+    },
+    {
+      "text": "Burning fossil fuels affects the carbon cycle by:",
+      "options": {
+        "A": "adding CO₂ to the atmosphere",
+        "B": "removing CO₂",
+        "C": "fixing nitrogen",
+        "D": "stopping photosynthesis"
+      },
+      "answer": "A",
+      "explanation": "Stored carbon is released as CO₂.",
+      "id": "biology-nutrient-cycles-q4"
+    },
+    {
+      "text": "Without decomposers:",
+      "options": {
+        "A": "energy would increase",
+        "B": "plants would grow faster",
+        "C": "nutrients would stay locked in dead organisms",
+        "D": "CO₂ would disappear"
+      },
+      "answer": "C",
+      "explanation": "Recycling would stop.",
+      "id": "biology-nutrient-cycles-q5"
+    },
+    {
+      "text": "Which process returns carbon to the atmosphere?",
+      "options": {
+        "A": "Photosynthesis",
+        "B": "Fossilisation",
+        "C": "Respiration",
+        "D": "Absorption by oceans"
+      },
+      "answer": "C",
+      "explanation": "CO₂ released.",
+      "id": "biology-nutrient-cycles-q6"
+    },
+    {
+      "text": "Nitrogen-fixing bacteria in root nodules are:",
+      "options": {
+        "A": "Nitrobacter",
+        "B": "denitrifying bacteria",
+        "C": "Rhizobium",
+        "D": "Penicillium"
+      },
+      "answer": "C",
+      "explanation": "Legumes.",
+      "id": "biology-nutrient-cycles-q7"
+    },
+    {
+      "text": "Denitrifying bacteria convert nitrates into:",
+      "options": {
+        "A": "ammonia",
+        "B": "proteins",
+        "C": "nitrites only",
+        "D": "nitrogen gas"
+      },
+      "answer": "D",
+      "explanation": "N₂.",
+      "id": "biology-nutrient-cycles-q8"
+    },
+    {
+      "text": "Plants absorb nitrogen mainly as:",
+      "options": {
+        "A": "nitrates",
+        "B": "nitrogen gas",
+        "C": "proteins",
+        "D": "urea gas"
+      },
+      "answer": "A",
+      "explanation": "Nitrates.",
+      "id": "biology-nutrient-cycles-q9"
+    },
+    {
+      "text": "Deforestation increases atmospheric CO₂ because:",
+      "options": {
+        "A": "trees release oxygen",
+        "B": "fewer trees remove CO₂ and burning releases it",
+        "C": "soil absorbs more",
+        "D": "it increases photosynthesis"
+      },
+      "answer": "B",
+      "explanation": "Less uptake.",
+      "id": "biology-nutrient-cycles-q10"
+    },
+    {
+      "text": "Nitrification requires:",
+      "options": {
+        "A": "anaerobic conditions",
+        "B": "lightning",
+        "C": "sunlight",
+        "D": "oxygen (aerated soil)"
+      },
+      "answer": "D",
+      "explanation": "Aerobic bacteria.",
+      "id": "biology-nutrient-cycles-q11"
+    },
+    {
+      "id": "biology-nutrient-cycles-q12",
+      "text": "Which biogeochemical cycle does NOT include a major path in which the substance cycles through the atmosphere?",
+      "options": {
+        "A": "Water cycle",
+        "B": "Carbon cycle",
+        "C": "Nitrogen cycle",
+        "D": "Phosphorous cycle"
+      },
+      "answer": "D",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-nutrient-cycles-q13",
+      "text": "Human activities, such as the burning of fossil fuels, move carbon through the carbon cycle. Which other processes also participate in the carbon cycle?",
+      "options": {
+        "A": "Biological process only",
+        "B": "Chemical processes only",
+        "C": "Geochemical processes only",
+        "D": "A combination of biological, geological, and chemical processes"
+      },
+      "answer": "D",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-nutrient-cycles-q14",
+      "text": "Predict what would happen to the global carbon cycle if all decomposer fungi and bacteria were removed from ecosystems.",
+      "options": {
+        "A": "Carbon dioxide levels in atmosphere would increase.",
+        "B": "Carbon dioxide levels in atmosphere would decrease",
+        "C": "Plants would grow faster due to high CO2 in atmosphere",
+        "D": "Nothing would change on CO2 level in atmosphere."
+      },
+      "answer": "B",
+      "explanation": "Decomposers release CO₂ when they respire as they break down dead matter. Without them, carbon would stay locked in dead organisms, so less CO₂ would return to the air and atmospheric CO₂ would fall over time.",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

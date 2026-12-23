@@ -1,0 +1,407 @@
+{
+  "id": "mathematics-central-tendency",
+  "summary": "Measures of central tendency: mean, median and mode for ungrouped and grouped data, and choosing the best measure.",
+  "keyPoints": [
+    "Mean x̄ = Σx / n; for frequency data x̄ = Σfx / Σf (use midpoints for grouped data).",
+    "Median is the middle value of ordered data: position (n + 1)/2.",
+    "Mode is the most frequent value; data can be bimodal or have no mode.",
+    "Grouped median = L + ((n/2 − CF)/f) × w; grouped mode = L + (d₁/(d₁ + d₂)) × w.",
+    "The median is better than the mean when data have extreme values (outliers)."
+  ],
+  "notes": [
+    {
+      "heading": "Example",
+      "body": "Data 3, 5, 7, 7, 8, 12: mean = 42/6 = 7, median = (7 + 7)/2 = 7, mode = 7.\nAdding 30 to the data raises the mean to 72/7 ≈ 10.3 but the median only to 7."
+    },
+    {
+      "heading": "Weighted and combined means",
+      "body": "Combined mean = (n₁x̄₁ + n₂x̄₂)/(n₁ + n₂). If 20 boys average 60 and 30 girls average 70, the class mean is 66."
+    },
+    {
+      "heading": "Mean, median and mode",
+      "body": "- **Mean** x̄ = Σx/n (or Σfx/Σf for a frequency table).\n- **Median**: middle value of ordered data. Position = (n + 1)/2. For even n, average the two middle values.\n- **Mode**: most frequent value (can be none, one or several).\n\nExample: 4, 7, 7, 9, 12, 15 → mean = 54/6 = **9**; median = (7 + 9)/2 = **8**; mode = **7**.\n\n**Effect of outliers**: the mean is affected strongly; the median and mode are not. Use the **median** for skewed data like incomes."
+    },
+    {
+      "heading": "Mean from a frequency table and grouped data",
+      "body": "**Ungrouped frequency table**: x̄ = Σfx/Σf.\nScores 1, 2, 3, 4 with frequencies 3, 5, 8, 4 → Σfx = 3 + 10 + 24 + 16 = 53; Σf = 20 → x̄ = **2.65**.\n\n**Grouped data**: use **class midpoints** as x.\n\n**Median of grouped data**: Median = L + [(n/2 − CF)/f] × h, where L = lower boundary of the median class, CF = cumulative frequency before it, f = its frequency, h = class width.\n\n**Mode of grouped data**: Mode = L + [d₁/(d₁ + d₂)] × h, where d₁ = f(modal) − f(before), d₂ = f(modal) − f(after).\n\n**Combined mean**: (n₁x̄₁ + n₂x̄₂)/(n₁ + n₂)."
+    },
+    {
+      "heading": "Choosing the right average",
+      "body": "**Mean** (x̄ = Σx/n): uses every value; best for symmetric data without outliers; affected strongly by **extreme values**.\n**Median**: the middle value of ordered data (average of the two middle values if n is even); **resistant to outliers**; best for skewed data such as incomes or house prices.\n**Mode**: the most frequent value; the only average for **categorical** data (most popular shoe size or favourite team); there may be no mode, or more than one (bimodal).\n\n**Effect of an outlier**: salaries (thousand birr) 8, 9, 9, 10, 11, 60.\n- Mean = 107/6 ≈ 17.8 — misleading, higher than five of the six salaries.\n- Median = (9 + 10)/2 = **9.5** — more representative.\n- Mode = 9.\n\n**Effects of changing data**:\n- Adding a constant k to every value adds k to the mean, median and mode.\n- Multiplying every value by k multiplies all three by k.\n- Adding one new value equal to the mean leaves the mean unchanged.\n\n**Finding a missing value**: the mean of 5 numbers is 12; four of them are 10, 14, 9, 15. Total = 60 → missing = 60 − 48 = **12**.\n**New value**: the mean of 10 scores is 70. A new score of 92 is added → new mean = (700 + 92)/11 = **72**.\n**Removing a value**: the mean of 8 numbers is 15; removing one gives a mean of 14 → removed = 120 − 98 = **22**.\n\n**Relationship and skew**: symmetric → mean ≈ median ≈ mode; positively skewed (long right tail) → mean > median > mode; negatively skewed → mean < median < mode. Empirical rule: mean − mode ≈ 3(mean − median)."
+    },
+    {
+      "heading": "Means from frequency tables, step by step",
+      "body": "**Ungrouped frequency table**: x̄ = **Σfx/Σf**.\n\nNumber of children per family: x = 0, 1, 2, 3, 4 with f = 5, 8, 12, 4, 1.\n- Σf = 30; Σfx = 0 + 8 + 24 + 12 + 4 = 48 → mean = **1.6**.\n- Median: the 15th and 16th values both lie at x = 2 (cf: 5, 13, 25…) → **2**.\n- Mode = **2**.\n\n**Grouped data**: use the **class marks** as x — the result is an estimate.\nAges of 50 workers:\n- 20–29: f = 8, mark 24.5 → fx = 196\n- 30–39: f = 15, mark 34.5 → 517.5\n- 40–49: f = 17, mark 44.5 → 756.5\n- 50–59: f = 10, mark 54.5 → 545\n- Σfx = 2 015 → mean ≈ 2 015/50 = **40.3 years**.\n\n**Assumed mean (coding) shortcut**: choose A = 44.5 and d = x − A: −20, −10, 0, 10 → Σfd = −160 − 150 + 0 + 100 = −210 → mean = 44.5 − 210/50 = **40.3** ✓. Dividing d by the class width (u = d/10) makes the arithmetic even smaller.\n\n**Weighted mean**: x̄ = Σwx/Σw. A student scores 80 in a test worth 30% and 70 in an exam worth 70%: 0.3 × 80 + 0.7 × 70 = **73**.\nCGPA example: courses of 3, 4 and 2 credits with grade points 4, 3 and 2 → (12 + 12 + 4)/9 ≈ **3.11**.\n\n**Combined mean**: class A (30 students, mean 65) and class B (20 students, mean 75): (1 950 + 1 500)/50 = **69**.\n\n**Other means** (for reference): geometric mean ⁿ√(x₁x₂…xₙ) for growth rates; harmonic mean n/Σ(1/x) for average speeds over equal distances."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Mean",
+      "formula": "x̄ = Σfx / Σf",
+      "where": ""
+    },
+    {
+      "name": "Grouped median",
+      "formula": "L + ((n/2 − CF)/f) × w",
+      "where": ""
+    },
+    {
+      "name": "Grouped mode",
+      "formula": "L + (d₁/(d₁ + d₂)) × w",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "The mean of 5 numbers is 12. Four of them are 10, 8, 15 and 14. Find the fifth.",
+      "solution": "Total = 60. Fifth = 60 − 47 = 13."
+    },
+    {
+      "question": "Class A (30 students) has mean 70; class B (20 students) has mean 80. Find the combined mean.",
+      "solution": "(30 × 70 + 20 × 80)/50 = (2100 + 1600)/50 = 74."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-central-tendency-fc1",
+      "front": "Mean",
+      "back": "Sum of values ÷ number of values."
+    },
+    {
+      "id": "mathematics-central-tendency-fc2",
+      "front": "Median",
+      "back": "Middle value of ordered data."
+    },
+    {
+      "id": "mathematics-central-tendency-fc3",
+      "front": "Mode",
+      "back": "Most frequent value."
+    },
+    {
+      "id": "mathematics-central-tendency-fc4",
+      "front": "Mean of a frequency table",
+      "back": "Σfx / Σf."
+    },
+    {
+      "id": "mathematics-central-tendency-fc5",
+      "front": "Grouped median formula",
+      "back": "L + ((n/2 − CF)/f) × w."
+    },
+    {
+      "id": "mathematics-central-tendency-fc6",
+      "front": "Best average with outliers",
+      "back": "Median."
+    },
+    {
+      "id": "mathematics-central-tendency-fc7",
+      "front": "Combined mean",
+      "back": "(n₁x̄₁ + n₂x̄₂)/(n₁ + n₂)."
+    },
+    {
+      "id": "mathematics-central-tendency-fc8",
+      "front": "Mean from a frequency table",
+      "back": "Σfx/Σf."
+    },
+    {
+      "id": "mathematics-central-tendency-fc9",
+      "front": "Median position",
+      "back": "(n + 1)/2."
+    },
+    {
+      "id": "mathematics-central-tendency-fc10",
+      "front": "Average least affected by outliers",
+      "back": "Median (or mode)."
+    }
+  ],
+  "questions": [
+    {
+      "text": "The median of 4, 9, 2, 7, 5 is:",
+      "options": {
+        "A": "7",
+        "B": "4",
+        "C": "5.4",
+        "D": "5"
+      },
+      "answer": "D",
+      "explanation": "Ordered: 2, 4, 5, 7, 9.",
+      "id": "mathematics-central-tendency-q1"
+    },
+    {
+      "text": "The mean of 6, 8, 10, 12, 14 is:",
+      "options": {
+        "A": "10",
+        "B": "12",
+        "C": "9",
+        "D": "50"
+      },
+      "answer": "A",
+      "explanation": "50/5.",
+      "id": "mathematics-central-tendency-q2"
+    },
+    {
+      "text": "The mode of 2, 3, 3, 5, 5, 5, 7 is:",
+      "options": {
+        "A": "5",
+        "B": "3",
+        "C": "7",
+        "D": "4.3"
+      },
+      "answer": "A",
+      "explanation": "5 appears three times.",
+      "id": "mathematics-central-tendency-q3"
+    },
+    {
+      "text": "The mean of 5 numbers is 12. If one number 20 is removed, the new mean is:",
+      "options": {
+        "A": "8",
+        "B": "12",
+        "C": "11",
+        "D": "10"
+      },
+      "answer": "D",
+      "explanation": "(60 − 20)/4.",
+      "id": "mathematics-central-tendency-q4"
+    },
+    {
+      "text": "25 students average 70 and 15 students average 78. The combined mean is:",
+      "options": {
+        "A": "74",
+        "B": "72",
+        "C": "73",
+        "D": "75"
+      },
+      "answer": "C",
+      "explanation": "(1750 + 1170)/40 = 73.",
+      "id": "mathematics-central-tendency-q5"
+    },
+    {
+      "text": "Which average is most affected by an extreme value?",
+      "options": {
+        "A": "Median",
+        "B": "Mean",
+        "C": "Mode",
+        "D": "None"
+      },
+      "answer": "B",
+      "explanation": "It uses every value.",
+      "id": "mathematics-central-tendency-q6"
+    },
+    {
+      "text": "The mean of 3, 5, 7, 9, 11 is:",
+      "options": {
+        "A": "35",
+        "B": "5",
+        "C": "7",
+        "D": "9"
+      },
+      "answer": "C",
+      "explanation": "35/5.",
+      "id": "mathematics-central-tendency-q7"
+    },
+    {
+      "text": "The median of 2, 9, 4, 7, 5 is:",
+      "options": {
+        "A": "4",
+        "B": "7",
+        "C": "5.4",
+        "D": "5"
+      },
+      "answer": "D",
+      "explanation": "2, 4, 5, 7, 9.",
+      "id": "mathematics-central-tendency-q8"
+    },
+    {
+      "text": "The mode of 3, 4, 4, 5, 6, 6, 6, 8 is:",
+      "options": {
+        "A": "6",
+        "B": "4",
+        "C": "5",
+        "D": "8"
+      },
+      "answer": "A",
+      "explanation": "Three times.",
+      "id": "mathematics-central-tendency-q9"
+    },
+    {
+      "text": "The median of 1, 3, 5, 7, 9, 11 is:",
+      "options": {
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "5.5"
+      },
+      "answer": "B",
+      "explanation": "(5 + 7)/2.",
+      "id": "mathematics-central-tendency-q10"
+    },
+    {
+      "text": "Which average is best for incomes with a few very rich people?",
+      "options": {
+        "A": "Mean",
+        "B": "Range",
+        "C": "Sum",
+        "D": "Median"
+      },
+      "answer": "D",
+      "explanation": "Robust.",
+      "id": "mathematics-central-tendency-q11"
+    },
+    {
+      "text": "Mean of 10 numbers is 6. If 4 is added to each, the new mean is:",
+      "options": {
+        "A": "6",
+        "B": "24",
+        "C": "10",
+        "D": "64"
+      },
+      "answer": "C",
+      "explanation": "Shifts by 4.",
+      "id": "mathematics-central-tendency-q12"
+    },
+    {
+      "id": "mathematics-central-tendency-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q5.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-central-tendency-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q6.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-central-tendency-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q10.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-central-tendency-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q46.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-central-tendency-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q30.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-central-tendency-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q32.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-central-tendency-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q57.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "Frequencies: 4100 → 2, 4700 → 4, 5000 → 4, 5300 → 7, 5600 → 3. The lowest salary (4100) is earned by 2 of 20 workers, which is 10%, not 20%. 70% earn more than 4900 Birr (4 + 7 + 3 = 14).",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-central-tendency-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q45.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-central-tendency-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q46.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-central-tendency-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q11.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "mathematics-central-tendency-q23",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q40.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

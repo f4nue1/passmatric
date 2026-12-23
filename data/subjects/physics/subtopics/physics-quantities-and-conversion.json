@@ -1,0 +1,285 @@
+{
+  "id": "physics-quantities-and-conversion",
+  "summary": "Fundamental and derived quantities, scalars and vectors, and converting between units.",
+  "keyPoints": [
+    "A physical quantity is anything measurable, written as a number and a unit.",
+    "Fundamental (base) quantities cannot be expressed in terms of others; derived quantities are built from them.",
+    "Derived units come from formulas: area m², volume m³, density kg/m³, speed m/s, force N = kg·m/s².",
+    "Scalars have magnitude only; vectors have magnitude and direction.",
+    "To convert, multiply by a conversion factor equal to 1, e.g. (1000 m / 1 km)."
+  ],
+  "notes": [
+    {
+      "heading": "Fundamental and derived quantities",
+      "body": "A physical quantity is anything we can measure. It is written as a number times a unit (5 kg).\n\nFundamental quantities are the seven SI base quantities. They are measured directly and do not depend on other quantities.\n\nDerived quantities are made by combining fundamental quantities. Their units are derived units:\n• Area = length × width → m²\n• Volume = length × width × height → m³\n• Density = mass ÷ volume → kg/m³\n• Speed = distance ÷ time → m/s\n• Acceleration = change in velocity ÷ time → m/s²\n• Force = mass × acceleration → kg·m/s² = newton (N)\n• Work/energy = force × displacement → N·m = kg·m²/s² = joule (J)\n• Power = work ÷ time → J/s = watt (W)\n• Pressure = force ÷ area → N/m² = pascal (Pa)"
+    },
+    {
+      "heading": "Scalars and vectors",
+      "body": "A scalar has size (magnitude) only: distance, speed, mass, time, temperature, energy, work, power, volume, density.\n\nA vector has magnitude and direction: displacement, velocity, acceleration, force, weight, momentum.\n\n'50 km/h' is a speed (scalar). '50 km/h east' is a velocity (vector).\n\nA vector is written in bold (F) or with an arrow above the letter."
+    },
+    {
+      "heading": "Converting units",
+      "body": "Multiply by a fraction that equals 1, arranged so the unwanted unit cancels.\n\n• Length: 1 km = 1000 m; 1 m = 100 cm = 1000 mm\n• Mass: 1 kg = 1000 g; 1 tonne = 1000 kg\n• Time: 1 h = 60 min = 3600 s\n• Area: 1 m² = (100 cm)² = 10 000 cm² = 10⁴ cm²\n• Volume: 1 m³ = 10⁶ cm³ = 1000 L; 1 L = 1000 cm³ = 1000 mL\n• Speed: 1 km/h = 1000 m ÷ 3600 s = 1/3.6 m/s. To go from km/h to m/s, divide by 3.6; from m/s to km/h, multiply by 3.6.\n• Density: 1 g/cm³ = 1000 kg/m³\n\nCommon mistake: for area and volume the conversion factor is squared or cubed."
+    },
+    {
+      "heading": "Dimensional analysis",
+      "body": "Every physical quantity can be expressed in terms of **base dimensions**: mass [M], length [L], time [T] (plus current [I], temperature [Θ], amount [N], luminous intensity [J]).\n- Velocity: [L T⁻¹]\n- Acceleration: [L T⁻²]\n- Force (ma): [M L T⁻²]\n- Energy/work (Fs): [M L² T⁻²]\n- Power (E/t): [M L² T⁻³]\n- Pressure (F/A): [M L⁻¹ T⁻²]\n- Density: [M L⁻³]\n\n**Uses of dimensional analysis**:\n1. **Check equations**: both sides (and every added term) must have the same dimensions. s = ut + ½at²: [L] = [L T⁻¹][T] + [L T⁻²][T²] = [L] ✓.\n2. **Derive relationships** (up to a constant): the period of a pendulum depends on length l and g: T ∝ lᵃgᵇ → [T] = [L]ᵃ[L T⁻²]ᵇ → b = −½, a = ½ → **T ∝ √(l/g)** (the actual formula is T = 2π√(l/g)).\n3. **Convert units**.\n\nLimitation: it cannot find dimensionless constants (like 2π or ½) and doesn't work for trig/log functions."
+    },
+    {
+      "heading": "Converting area, volume, speed and density units",
+      "body": "**Squared and cubed units must be converted with squared and cubed factors**:\n- 1 m = 100 cm → **1 m² = 10 000 cm²** (10⁴) → **1 m³ = 1 000 000 cm³** (10⁶).\n- 1 cm³ = 1 mL; 1 dm³ = 1 L = 1 000 cm³; 1 m³ = 1 000 L.\n- 1 km² = 10⁶ m²; 1 hectare = 10 000 m².\n\n**Speed**: 1 m/s = 3.6 km/h.\n- 72 km/h ÷ 3.6 = **20 m/s**; 15 m/s × 3.6 = **54 km/h**.\n\n**Density**: 1 g/cm³ = 1 000 kg/m³.\n\n**Time**: 1 h = 3 600 s; 1 day = 86 400 s; 1 year ≈ 3.15 × 10⁷ s.\n\n**Energy and power**: 1 kWh = 3.6 × 10⁶ J; 1 kW = 1 000 W; 1 calorie ≈ 4.2 J; 1 eV = 1.6 × 10⁻¹⁹ J.\n\n**Method — chain of conversion factors**: multiply by fractions equal to 1 so that unwanted units cancel.\nExample: 90 km/h = 90 km/h × (1 000 m/1 km) × (1 h/3 600 s) = **25 m/s**.\nExample: 2.5 g/cm³ = 2.5 g/cm³ × (1 kg/1 000 g) × (10⁶ cm³/1 m³) = **2 500 kg/m³**.\n\n**Prefix conversions**: 4.7 µF = 4.7 × 10⁻⁶ F; 350 nm = 3.5 × 10⁻⁷ m; 2.4 GHz = 2.4 × 10⁹ Hz; 15 mA = 0.015 A.\n\n**Exam trap**: converting 5 cm² to m² gives 5 × 10⁻⁴ m², not 0.05 m²."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Speed conversion",
+      "formula": "1 km/h = 1/3.6 m/s",
+      "where": "km/h → m/s: divide by 3.6\nm/s → km/h: multiply by 3.6"
+    },
+    {
+      "name": "Area conversion",
+      "formula": "1 m² = 10⁴ cm² = 10⁶ mm²",
+      "where": "Square the length factor"
+    },
+    {
+      "name": "Volume conversion",
+      "formula": "1 m³ = 10⁶ cm³ = 1000 L",
+      "where": "Cube the length factor; 1 L = 1000 cm³"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Convert 72 km/h to m/s.",
+      "solution": "72 km/h × (1000 m / 1 km) × (1 h / 3600 s) = 72 000 / 3600 = 20 m/s.\nShortcut: 72 ÷ 3.6 = 20 m/s."
+    },
+    {
+      "question": "A block is 2 cm × 3 cm × 5 cm and has a mass of 81 g. Find its density in kg/m³.",
+      "solution": "Volume = 2 × 3 × 5 = 30 cm³.\nDensity = 81 g ÷ 30 cm³ = 2.7 g/cm³.\nSince 1 g/cm³ = 1000 kg/m³, density = 2700 kg/m³ (this is aluminium)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-quantities-and-conversion-fc1",
+      "front": "Fundamental quantity",
+      "back": "A base quantity that cannot be defined in terms of other quantities (e.g. length, mass, time)."
+    },
+    {
+      "id": "physics-quantities-and-conversion-fc2",
+      "front": "Derived quantity",
+      "back": "A quantity made by combining fundamental quantities (e.g. speed, density, force)."
+    },
+    {
+      "id": "physics-quantities-and-conversion-fc3",
+      "front": "Newton in base units",
+      "back": "1 N = 1 kg·m/s²"
+    },
+    {
+      "id": "physics-quantities-and-conversion-fc4",
+      "front": "Joule in base units",
+      "back": "1 J = 1 kg·m²/s²"
+    },
+    {
+      "id": "physics-quantities-and-conversion-fc5",
+      "front": "Unit of pressure",
+      "back": "Pascal: 1 Pa = 1 N/m²"
+    },
+    {
+      "id": "physics-quantities-and-conversion-fc6",
+      "front": "Scalar or vector: speed, displacement, energy, force",
+      "back": "Speed: scalar. Displacement: vector. Energy: scalar. Force: vector."
+    },
+    {
+      "id": "physics-quantities-and-conversion-fc7",
+      "front": "km/h → m/s",
+      "back": "Divide by 3.6 (e.g. 72 km/h = 20 m/s)."
+    },
+    {
+      "id": "physics-quantities-and-conversion-fc8",
+      "front": "1 m² in cm²",
+      "back": "10 000 cm² (10⁴)"
+    },
+    {
+      "id": "physics-quantities-and-conversion-fc9",
+      "front": "1 g/cm³ in kg/m³",
+      "back": "1000 kg/m³"
+    },
+    {
+      "id": "physics-quantities-and-conversion-fc10",
+      "front": "1 L in cm³",
+      "back": "1000 cm³"
+    },
+    {
+      "id": "physics-quantities-and-conversion-fc11",
+      "front": "Dimensions of force",
+      "back": "[M L T⁻²]."
+    },
+    {
+      "id": "physics-quantities-and-conversion-fc12",
+      "front": "Dimensions of energy",
+      "back": "[M L² T⁻²]."
+    },
+    {
+      "id": "physics-quantities-and-conversion-fc13",
+      "front": "Limitation of dimensional analysis",
+      "back": "Cannot find dimensionless constants."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which of the following is a derived quantity?",
+      "options": {
+        "A": "Time",
+        "B": "Mass",
+        "C": "Length",
+        "D": "Density"
+      },
+      "answer": "D",
+      "explanation": "Density = mass/volume, so it is built from other quantities.",
+      "id": "physics-quantities-and-conversion-q1"
+    },
+    {
+      "text": "Which group contains only vector quantities?",
+      "options": {
+        "A": "Displacement, velocity, force",
+        "B": "Speed, mass, time",
+        "C": "Distance, energy, power",
+        "D": "Temperature, work, volume"
+      },
+      "answer": "A",
+      "explanation": "Displacement, velocity and force all have direction.",
+      "id": "physics-quantities-and-conversion-q2"
+    },
+    {
+      "text": "The newton expressed in SI base units is:",
+      "options": {
+        "A": "kg·m/s",
+        "B": "kg·m²/s²",
+        "C": "kg/m·s²",
+        "D": "kg·m/s²"
+      },
+      "answer": "D",
+      "explanation": "F = ma, so N = kg × m/s².",
+      "id": "physics-quantities-and-conversion-q3"
+    },
+    {
+      "text": "A car travels at 90 km/h. What is its speed in m/s?",
+      "options": {
+        "A": "32.4 m/s",
+        "B": "15 m/s",
+        "C": "25 m/s",
+        "D": "250 m/s"
+      },
+      "answer": "C",
+      "explanation": "90 ÷ 3.6 = 25 m/s.",
+      "id": "physics-quantities-and-conversion-q4"
+    },
+    {
+      "text": "A floor has an area of 3 m². What is this in cm²?",
+      "options": {
+        "A": "30 000 cm²",
+        "B": "300 cm²",
+        "C": "3000 cm²",
+        "D": "3 × 10⁶ cm²"
+      },
+      "answer": "A",
+      "explanation": "1 m² = 10⁴ cm², so 3 m² = 3 × 10⁴ = 30 000 cm².",
+      "id": "physics-quantities-and-conversion-q5"
+    },
+    {
+      "text": "The density of water is 1 g/cm³. In kg/m³ this is:",
+      "options": {
+        "A": "1 kg/m³",
+        "B": "1000 kg/m³",
+        "C": "10 kg/m³",
+        "D": "100 kg/m³"
+      },
+      "answer": "B",
+      "explanation": "1 g/cm³ = 10⁻³ kg / 10⁻⁶ m³ = 1000 kg/m³.",
+      "id": "physics-quantities-and-conversion-q6"
+    },
+    {
+      "text": "Which unit is equivalent to the joule?",
+      "options": {
+        "A": "N/m",
+        "B": "W/s",
+        "C": "kg·m²/s²",
+        "D": "kg·m/s"
+      },
+      "answer": "C",
+      "explanation": "J = N·m = (kg·m/s²)·m = kg·m²/s².",
+      "id": "physics-quantities-and-conversion-q7"
+    },
+    {
+      "text": "2.5 hours is equal to how many seconds?",
+      "options": {
+        "A": "9000 s",
+        "B": "150 s",
+        "C": "900 s",
+        "D": "15 000 s"
+      },
+      "answer": "A",
+      "explanation": "2.5 × 3600 = 9000 s.",
+      "id": "physics-quantities-and-conversion-q8"
+    },
+    {
+      "text": "The dimensions of pressure are:",
+      "options": {
+        "A": "[M L T⁻²]",
+        "B": "[M L² T⁻²]",
+        "C": "[M L⁻¹ T⁻²]",
+        "D": "[M L⁻³]"
+      },
+      "answer": "C",
+      "explanation": "F/A.",
+      "id": "physics-quantities-and-conversion-q9"
+    },
+    {
+      "text": "Which equation is dimensionally incorrect?",
+      "options": {
+        "A": "v = u + at",
+        "B": "v = u + as",
+        "C": "s = ut + ½at²",
+        "D": "v² = u² + 2as"
+      },
+      "answer": "B",
+      "explanation": "[L T⁻¹] ≠ [L² T⁻²].",
+      "id": "physics-quantities-and-conversion-q10"
+    },
+    {
+      "text": "The dimensions of power are:",
+      "options": {
+        "A": "[M L² T⁻³]",
+        "B": "[M L² T⁻²]",
+        "C": "[M L T⁻¹]",
+        "D": "[M L⁻¹ T⁻¹]"
+      },
+      "answer": "A",
+      "explanation": "J/s.",
+      "id": "physics-quantities-and-conversion-q11"
+    },
+    {
+      "text": "5 g/cm³ in kg/m³ is:",
+      "options": {
+        "A": "500 kg/m³",
+        "B": "0.005 kg/m³",
+        "C": "50 kg/m³",
+        "D": "5 000 kg/m³"
+      },
+      "answer": "D",
+      "explanation": "× 1 000.",
+      "id": "physics-quantities-and-conversion-q12"
+    },
+    {
+      "text": "Momentum has dimensions:",
+      "options": {
+        "A": "[M L T⁻¹]",
+        "B": "[M L T⁻²]",
+        "C": "[M L² T⁻¹]",
+        "D": "[L T⁻¹]"
+      },
+      "answer": "A",
+      "explanation": "mv.",
+      "id": "physics-quantities-and-conversion-q13"
+    }
+  ]
+}

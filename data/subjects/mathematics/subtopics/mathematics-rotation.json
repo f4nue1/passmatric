@@ -1,0 +1,208 @@
+{
+  "id": "mathematics-rotation",
+  "summary": "Rotations about the origin and other points, composition of transformations, and applications of transformations.",
+  "keyPoints": [
+    "Rotation 90° anticlockwise about O: (x, y) → (−y, x).",
+    "Rotation 180° about O: (x, y) → (−x, −y).",
+    "Rotation 90° clockwise (270° anticlockwise) about O: (x, y) → (y, −x).",
+    "General rotation by θ about O: (x, y) → (x cos θ − y sin θ, x sin θ + y cos θ).",
+    "Rotations are isometries and preserve orientation; a composition of two reflections in intersecting lines is a rotation."
+  ],
+  "notes": [
+    {
+      "heading": "Rotation about another point",
+      "body": "Translate the centre to the origin, rotate, then translate back. Rotating (5, 3) by 90° about (2, 1): relative point (3, 2) → (−2, 3) → (0, 4)."
+    },
+    {
+      "heading": "Applications",
+      "body": "Transformations describe symmetry in patterns, designs (e.g. traditional Ethiopian crosses and basketry), computer graphics and motion. A figure has rotational symmetry of order n if it looks the same after rotations of 360°/n."
+    },
+    {
+      "heading": "Rotations about the origin",
+      "body": "A rotation turns a figure about a **centre** by an **angle** (anticlockwise = positive).\n\nAbout the origin:\n- **90° anticlockwise**: (x, y) → **(−y, x)**\n- **180°**: (x, y) → **(−x, −y)**\n- **270° anticlockwise** (= 90° clockwise): (x, y) → **(y, −x)**\n- General angle θ: (x, y) → (x cos θ − y sin θ, x sin θ + y cos θ)\n\nRotation is an **isometry** (preserves size and shape) and preserves orientation.\n\nExample: (3, 1) rotated 90° anticlockwise → (−1, 3)."
+    },
+    {
+      "heading": "Rotation about another point and symmetry",
+      "body": "To rotate about a point C(a, b):\n1. **Translate** so C moves to the origin: (x − a, y − b).\n2. **Rotate** about the origin.\n3. **Translate back**: add (a, b).\n\nExample: rotate P(5, 3) by 90° anticlockwise about C(2, 1): (3, 2) → (−2, 3) → **(0, 4)**.\n\n**Rotational symmetry**: a figure has order n if it looks the same n times in one full turn. Square: order 4; equilateral triangle: order 3; regular hexagon: order 6; rectangle: order 2."
+    },
+    {
+      "heading": "Rotation rules about the origin and other centres",
+      "body": "A **rotation** turns every point through a fixed angle about a fixed point (the **centre**). Positive angles are **anticlockwise**. To describe a rotation fully, give the **centre, angle and direction**.\n\n**About the origin**:\n- 90° anticlockwise: (x, y) → (−y, x).\n- 180°: (x, y) → (−x, −y).\n- 270° anticlockwise (= 90° clockwise): (x, y) → (y, −x).\n- General angle θ: (x, y) → (x cos θ − y sin θ, x sin θ + y cos θ).\n\n**Examples**: (3, 1) rotated 90° anticlockwise → (−1, 3); 180° → (−3, −1); 90° clockwise → (1, −3).\n(2, 0) rotated 60°: (2 cos 60°, 2 sin 60°) = (1, √3).\n\n**About another centre (a, b)**:\n1. Translate so the centre is at the origin: subtract (a, b).\n2. Apply the origin rule.\n3. Translate back: add (a, b).\nExample: rotate P(5, 3) by 90° anticlockwise about C(2, 1). P − C = (3, 2) → (−2, 3) → add C → **(0, 4)**.\n\n**Finding the centre** of a rotation from an object and image: draw the perpendicular bisectors of two segments joining corresponding points (AA′ and BB′); they meet at the centre. The angle is ∠ACA′.\n\n**Properties**: preserves lengths, angles and **orientation**; only the centre is fixed; the image is congruent to the object; a rotation of 360° is the identity."
+    },
+    {
+      "heading": "Rotational symmetry and combining transformations",
+      "body": "**Rotational symmetry of order n**: a figure looks the same n times during a full turn (smallest angle 360°/n).\n- Equilateral triangle: order 3 (120°). Square: order 4. Regular pentagon: 5. Parallelogram: order 2. Letters S, N, Z: order 2. A circle: infinite order.\n- A regular n-gon has n lines of symmetry **and** rotational symmetry of order n.\n\n**Combining transformations** (apply them in the order given — order matters):\n- Reflect P(2, 5) in the x-axis → (2, −5), then rotate 90° anticlockwise about O → (5, 2). Note that the single transformation (x, y) → (y, x) is a reflection in y = x.\n- Two rotations about the same centre add their angles: 30° then 50° = 80°.\n- Reflection in the x-axis then the y-axis = rotation of 180° about the origin.\n\n**Matrices of transformations** (link to the matrices topic):\n- Rotation by θ: [[cos θ, −sin θ], [sin θ, cos θ]]. 90°: [[0, −1], [1, 0]].\n- Reflection in the x-axis: [[1, 0], [0, −1]]; in y = x: [[0, 1], [1, 0]].\n- Enlargement scale k about O: [[k, 0], [0, k]].\nThe composite of two transformations is the **product** of their matrices (the first one applied goes on the right).\n\n**Enlargement (dilation)** (not an isometry): centre O, scale factor k: (x, y) → (kx, ky). Lengths × |k|, areas × k². A negative k gives an image on the opposite side of the centre (equivalent to enlargement plus a 180° rotation).\n\n**Applications**: designs in Ethiopian crosses, *tibeb* weaving patterns and church window art use rotational and reflective symmetry; gears and wheels rely on rotation; computer graphics move images with these rules."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Rotation by θ about O",
+      "formula": "(x cos θ − y sin θ, x sin θ + y cos θ)",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "Rotate the point (−2, 5) by 180° about the origin, then by 90° anticlockwise.",
+      "solution": "180°: (2, −5). Then 90° anticlockwise: (5, 2)."
+    },
+    {
+      "question": "Rotate (1, 0) by 60° anticlockwise about the origin.",
+      "solution": "(cos 60°, sin 60°) = (1/2, √3/2)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-rotation-fc1",
+      "front": "90° anticlockwise about O",
+      "back": "(x, y) → (−y, x)."
+    },
+    {
+      "id": "mathematics-rotation-fc2",
+      "front": "180° about O",
+      "back": "(x, y) → (−x, −y)."
+    },
+    {
+      "id": "mathematics-rotation-fc3",
+      "front": "90° clockwise about O",
+      "back": "(x, y) → (y, −x)."
+    },
+    {
+      "id": "mathematics-rotation-fc4",
+      "front": "General rotation formula",
+      "back": "(x cos θ − y sin θ, x sin θ + y cos θ)."
+    },
+    {
+      "id": "mathematics-rotation-fc5",
+      "front": "Do rotations preserve orientation?",
+      "back": "Yes."
+    },
+    {
+      "id": "mathematics-rotation-fc6",
+      "front": "Order of rotational symmetry of a square",
+      "back": "4."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Rotating (3, 1) by 90° anticlockwise about O gives:",
+      "options": {
+        "A": "(1, −3)",
+        "B": "(−3, −1)",
+        "C": "(−1, 3)",
+        "D": "(1, 3)"
+      },
+      "answer": "C",
+      "explanation": "(−y, x).",
+      "id": "mathematics-rotation-q1"
+    },
+    {
+      "text": "Rotating (−2, 5) by 180° about O gives:",
+      "options": {
+        "A": "(5, −2)",
+        "B": "(2, −5)",
+        "C": "(−5, 2)",
+        "D": "(2, 5)"
+      },
+      "answer": "B",
+      "explanation": "(−x, −y).",
+      "id": "mathematics-rotation-q2"
+    },
+    {
+      "text": "Rotating (4, 0) by 90° clockwise about O gives:",
+      "options": {
+        "A": "(0, −4)",
+        "B": "(0, 4)",
+        "C": "(−4, 0)",
+        "D": "(4, 0)"
+      },
+      "answer": "A",
+      "explanation": "(y, −x).",
+      "id": "mathematics-rotation-q3"
+    },
+    {
+      "text": "The order of rotational symmetry of an equilateral triangle is:",
+      "options": {
+        "A": "1",
+        "B": "3",
+        "C": "2",
+        "D": "6"
+      },
+      "answer": "B",
+      "explanation": "Rotations of 120°.",
+      "id": "mathematics-rotation-q4"
+    },
+    {
+      "text": "Reflecting in the x-axis and then in the y-axis is equivalent to:",
+      "options": {
+        "A": "a translation",
+        "B": "reflection in y = x",
+        "C": "rotation by 180° about O",
+        "D": "rotation by 90°"
+      },
+      "answer": "C",
+      "explanation": "(x, y) → (x, −y) → (−x, −y).",
+      "id": "mathematics-rotation-q5"
+    },
+    {
+      "text": "Rotate (4, 2) 90° anticlockwise about O:",
+      "options": {
+        "A": "(2, −4)",
+        "B": "(−4, −2)",
+        "C": "(−2, 4)",
+        "D": "(2, 4)"
+      },
+      "answer": "C",
+      "explanation": "(−y, x).",
+      "id": "mathematics-rotation-q6"
+    },
+    {
+      "text": "Rotate (−3, 5) by 180° about O:",
+      "options": {
+        "A": "(5, −3)",
+        "B": "(−5, 3)",
+        "C": "(3, 5)",
+        "D": "(3, −5)"
+      },
+      "answer": "D",
+      "explanation": "(−x, −y).",
+      "id": "mathematics-rotation-q7"
+    },
+    {
+      "text": "Rotate (1, 6) 90° clockwise about O:",
+      "options": {
+        "A": "(−6, 1)",
+        "B": "(6, −1)",
+        "C": "(−1, −6)",
+        "D": "(6, 1)"
+      },
+      "answer": "B",
+      "explanation": "(y, −x).",
+      "id": "mathematics-rotation-q8"
+    },
+    {
+      "text": "The order of rotational symmetry of a regular hexagon is:",
+      "options": {
+        "A": "6",
+        "B": "3",
+        "C": "2",
+        "D": "12"
+      },
+      "answer": "A",
+      "explanation": "Six positions.",
+      "id": "mathematics-rotation-q9"
+    },
+    {
+      "text": "Rotating (3, 1) by 90° anticlockwise about (1, 1) gives:",
+      "options": {
+        "A": "(−1, 3)",
+        "B": "(3, 3)",
+        "C": "(1, 3)",
+        "D": "(1, −1)"
+      },
+      "answer": "C",
+      "explanation": "(2,0) → (0,2) → (1,3).",
+      "id": "mathematics-rotation-q10"
+    }
+  ]
+}

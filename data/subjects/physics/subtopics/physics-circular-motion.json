@@ -1,0 +1,846 @@
+{
+  "id": "physics-circular-motion",
+  "summary": "Uniform circular motion: period, frequency, angular speed, and the centripetal force that keeps objects on a circle.",
+  "keyPoints": [
+    "In uniform circular motion the speed is constant but the direction (so the velocity) keeps changing.",
+    "Period T = time for one revolution; frequency f = 1 ÷ T (Hz).",
+    "Linear speed v = 2πr ÷ T = ωr, where ω = 2π ÷ T is the angular speed (rad/s).",
+    "Centripetal acceleration a = v² ÷ r = ω²r, directed towards the centre.",
+    "Centripetal force F = mv² ÷ r is provided by another force: tension, friction, gravity or a normal force."
+  ],
+  "notes": [
+    {
+      "heading": "Describing circular motion",
+      "body": "Angles in circular motion are measured in radians: one full turn = 2π rad.\nω = θ ÷ t; for one revolution ω = 2π ÷ T = 2πf.\nv = ωr: points further from the centre move faster."
+    },
+    {
+      "heading": "Centripetal acceleration and force",
+      "body": "Because the velocity changes direction, there is an acceleration towards the centre: a_c = v²/r.\nBy Newton's second law, a net force F_c = mv²/r must act towards the centre.\n\nWhat provides it:\n• A stone on a string: the tension.\n• A car on a bend: friction between tyres and road.\n• The Moon: Earth's gravity.\n• An electron around a nucleus: electric attraction.\n\nIf the force disappears (the string breaks), the object flies off along the tangent, in a straight line."
+    },
+    {
+      "heading": "Period, frequency and angular speed",
+      "body": "- **Period T**: time for one revolution (s). **Frequency f** = 1/T (Hz, rev/s).\n- **Angular speed ω** = Δθ/Δt = 2π/T = 2πf (rad/s).\n- **Linear (tangential) speed** v = 2πr/T = **ωr**.\n- **Centripetal acceleration**: a = v²/r = ω²r, directed towards the centre.\n- **Centripetal force**: F = mv²/r = mω²r.\n\nExample: a stone of mass 0.2 kg whirled on a 0.5 m string at 2 rev/s:\n- ω = 2π × 2 = 12.6 rad/s; v = 12.6 × 0.5 = 6.3 m/s.\n- F = 0.2 × 6.3²/0.5 ≈ **15.8 N** (the tension).\n\n**Converting rpm**: 600 rpm = 10 rev/s → ω = 20π ≈ 62.8 rad/s.\n\nThe centripetal force is **not a new kind of force** — it is provided by an existing force:\n- Tension (stone on a string), friction (car turning on a flat road), gravity (satellites, Moon), normal force component (banked road, loop-the-loop), electric force (electron around nucleus)."
+    },
+    {
+      "heading": "Applications: cars on bends, vertical circles and banking",
+      "body": "**Car on a flat bend**: friction provides the centripetal force: μmg ≥ mv²/r → **v_max = √(μgr)**. Wet roads lower μ and the safe speed.\nExample: r = 50 m, μ = 0.8 (g = 10) → v_max = √400 = **20 m/s (72 km/h)**.\n\n**Banked roads/tracks** (angle θ, no friction needed at the design speed): **tan θ = v²/(rg)**.\n\n**Vertical circle** (bucket of water, roller coaster loop):\n- At the **top**: T + mg = mv²/r. Minimum speed to keep the string taut (T = 0): **v_min = √(gr)**.\n- At the **bottom**: T − mg = mv²/r → tension is greatest here.\n\n**'Centrifugal force'** is not a real force — passengers feel thrown outward because their inertia tends to keep them moving in a straight line while the car turns.\n\n**Uses**: centrifuges (separating blood cells and plasma; cream from milk), spin dryers in washing machines, cyclists leaning into turns, satellite orbits."
+    },
+    {
+      "heading": "Circular motion problems solved",
+      "body": "**Key formulas**: v = 2πr/T = ωr; centripetal acceleration a = v²/r = ω²r; centripetal force F = mv²/r = mω²r (always towards the centre).\n\n**Example 1 — stone on a string**: a 0.2 kg stone whirls horizontally in a circle of radius 0.5 m at 2 revolutions per second.\n- T = 0.5 s → v = 2π(0.5)/0.5 ≈ **6.28 m/s**.\n- a = v²/r ≈ 39.4/0.5 ≈ **79 m/s²**.\n- Tension (provides the centripetal force) = 0.2 × 79 ≈ **15.8 N**.\n- If the string breaks, the stone flies off along the **tangent** (Newton's first law), not outwards.\n\n**Example 2 — car on a flat bend**: friction provides the centripetal force: μmg ≥ mv²/r → **v_max = √(μgr)**. For μ = 0.6 and r = 50 m: v_max = √300 ≈ **17 m/s (62 km/h)**. On a wet road (μ = 0.3), only about 12 m/s. Mass doesn't matter.\n\n**Example 3 — banked track** (no friction needed): tan θ = v²/(rg). For v = 20 m/s and r = 100 m: tan θ = 0.4 → θ ≈ **22°**.\n\n**Example 4 — vertical circle** (bucket of water, roller coaster): at the top, gravity plus tension provide the centripetal force: T + mg = mv²/r. The minimum speed at the top (T = 0) is **v = √(gr)** — for r = 1 m, about 3.2 m/s; slower than this and the water falls out. At the bottom, T − mg = mv²/r, so the tension is greatest there.\n\n**Example 5 — satellites**: gravity provides the centripetal force (see gravitation).\n\n**'Centrifugal force' is not a real force**: the outward feeling in a turning bus is your body's inertia trying to continue in a straight line."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Angular speed",
+      "formula": "ω = 2π ÷ T = 2πf",
+      "where": "rad/s"
+    },
+    {
+      "name": "Linear speed",
+      "formula": "v = ωr = 2πr ÷ T",
+      "where": ""
+    },
+    {
+      "name": "Centripetal acceleration",
+      "formula": "a = v² ÷ r = ω²r",
+      "where": ""
+    },
+    {
+      "name": "Centripetal force",
+      "formula": "F = mv² ÷ r",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "A 1 000 kg car rounds a bend of radius 40 m at 10 m/s. Find the centripetal force and the minimum coefficient of friction needed (g = 10).",
+      "solution": "F = mv²/r = 1 000 × 100/40 = 2 500 N. μ = F/(mg) = 2 500/10 000 = 0.25."
+    },
+    {
+      "question": "What is the minimum speed at the top of a vertical loop of radius 2.5 m (g = 10)?",
+      "solution": "v = √(gr) = √25 = 5 m/s."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-circular-motion-fc1",
+      "front": "Why is uniform circular motion accelerated?",
+      "back": "The direction of velocity keeps changing."
+    },
+    {
+      "id": "physics-circular-motion-fc2",
+      "front": "Period and frequency",
+      "back": "T = time for one revolution; f = 1 ÷ T."
+    },
+    {
+      "id": "physics-circular-motion-fc3",
+      "front": "Angular speed",
+      "back": "ω = 2π ÷ T = 2πf, in rad/s."
+    },
+    {
+      "id": "physics-circular-motion-fc4",
+      "front": "Linear and angular speed",
+      "back": "v = ωr."
+    },
+    {
+      "id": "physics-circular-motion-fc5",
+      "front": "Centripetal acceleration",
+      "back": "a = v² ÷ r, towards the centre."
+    },
+    {
+      "id": "physics-circular-motion-fc6",
+      "front": "Centripetal force",
+      "back": "F = mv² ÷ r."
+    },
+    {
+      "id": "physics-circular-motion-fc7",
+      "front": "What provides centripetal force for a car on a bend?",
+      "back": "Friction between the tyres and the road."
+    },
+    {
+      "id": "physics-circular-motion-fc8",
+      "front": "What happens if a whirling stone's string breaks?",
+      "back": "It moves off in a straight line along the tangent."
+    },
+    {
+      "id": "physics-circular-motion-fc9",
+      "front": "Angular speed and linear speed",
+      "back": "v = ωr."
+    },
+    {
+      "id": "physics-circular-motion-fc10",
+      "front": "Maximum speed on a flat bend",
+      "back": "√(μgr)."
+    },
+    {
+      "id": "physics-circular-motion-fc11",
+      "front": "Minimum speed at top of vertical circle",
+      "back": "√(gr)."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A wheel turns 10 times in 2 s. What is its period?",
+      "options": {
+        "A": "5 s",
+        "B": "20 s",
+        "C": "0.2 s",
+        "D": "2 s"
+      },
+      "answer": "C",
+      "explanation": "T = time ÷ revolutions = 2 ÷ 10 = 0.2 s.",
+      "id": "physics-circular-motion-q1"
+    },
+    {
+      "text": "A 0.5 kg stone moves at 4 m/s in a circle of radius 2 m. What is the centripetal force?",
+      "options": {
+        "A": "1 N",
+        "B": "8 N",
+        "C": "16 N",
+        "D": "4 N"
+      },
+      "answer": "D",
+      "explanation": "F = mv²/r = 0.5 × 16 ÷ 2 = 4 N.",
+      "id": "physics-circular-motion-q2"
+    },
+    {
+      "text": "In which direction does centripetal acceleration point?",
+      "options": {
+        "A": "Towards the centre",
+        "B": "Along the tangent",
+        "C": "Away from the centre",
+        "D": "Upwards"
+      },
+      "answer": "A",
+      "explanation": "It always points to the centre of the circle.",
+      "id": "physics-circular-motion-q3"
+    },
+    {
+      "text": "What provides the centripetal force keeping the Moon in orbit?",
+      "options": {
+        "A": "Earth's gravity",
+        "B": "Friction",
+        "C": "Air pressure",
+        "D": "Magnetic force"
+      },
+      "answer": "A",
+      "explanation": "The gravitational pull of the Earth acts towards Earth's centre.",
+      "id": "physics-circular-motion-q4"
+    },
+    {
+      "text": "If the speed of an object in a circle doubles (same radius), the centripetal force:",
+      "options": {
+        "A": "doubles",
+        "B": "halves",
+        "C": "stays the same",
+        "D": "quadruples"
+      },
+      "answer": "D",
+      "explanation": "F ∝ v², so it becomes 4 times larger.",
+      "id": "physics-circular-motion-q5"
+    },
+    {
+      "text": "A 2 kg object moves in a circle of radius 2 m at 4 m/s. Centripetal force:",
+      "options": {
+        "A": "16 N",
+        "B": "8 N",
+        "C": "4 N",
+        "D": "32 N"
+      },
+      "answer": "A",
+      "explanation": "2 × 16/2.",
+      "id": "physics-circular-motion-q6"
+    },
+    {
+      "text": "The centripetal force on a satellite orbiting Earth is provided by:",
+      "options": {
+        "A": "gravity",
+        "B": "friction",
+        "C": "tension",
+        "D": "air resistance"
+      },
+      "answer": "A",
+      "explanation": "Gravity.",
+      "id": "physics-circular-motion-q7"
+    },
+    {
+      "text": "A wheel turns at 5 rev/s. Its period is:",
+      "options": {
+        "A": "5 s",
+        "B": "0.2 s",
+        "C": "10π s",
+        "D": "2 s"
+      },
+      "answer": "B",
+      "explanation": "1/f.",
+      "id": "physics-circular-motion-q8"
+    },
+    {
+      "text": "If speed doubles on the same circle, centripetal force:",
+      "options": {
+        "A": "doubles",
+        "B": "halves",
+        "C": "quadruples",
+        "D": "stays the same"
+      },
+      "answer": "C",
+      "explanation": "∝ v².",
+      "id": "physics-circular-motion-q9"
+    },
+    {
+      "text": "The direction of centripetal acceleration is:",
+      "options": {
+        "A": "tangential",
+        "B": "outward",
+        "C": "upward",
+        "D": "towards the centre"
+      },
+      "answer": "D",
+      "explanation": "Centre-seeking.",
+      "id": "physics-circular-motion-q10"
+    },
+    {
+      "text": "Angular speed of an object with period 2 s:",
+      "options": {
+        "A": "2π rad/s",
+        "B": "π rad/s",
+        "C": "0.5 rad/s",
+        "D": "4π rad/s"
+      },
+      "answer": "B",
+      "explanation": "2π/2.",
+      "id": "physics-circular-motion-q11"
+    },
+    {
+      "id": "physics-circular-motion-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q24.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q29.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "v² = 2g(r/2) = gr, so a = v²/r = g.",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q30.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "At the top, v_min = √(gr): it depends on the radius but not on the mass.",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q31.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q35.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q17",
+      "text": "Which of the following is wrong about circular motion?",
+      "options": {
+        "A": "When a body is moving in a horizontal circle, the speed remains constant.",
+        "B": "When a body is moving in a vertical circle, the speed remains constant.",
+        "C": "When a body is moving in a horizontal circle, the velocity changes.",
+        "D": "When a body is moving in a vertical circle, the speed does not remain constant."
+      },
+      "answer": "B",
+      "explanation": "In a vertical circle gravity speeds the body up on the way down and slows it on the way up.",
+      "source": "Physics Grade 11 Unit 3 Worksheet: Motion (Kush Academy)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q18",
+      "text": "A particle moves in a circular path of radius r with speed v. If its speed is halved while it travels along the same circle, its centripetal acceleration is:",
+      "options": {
+        "A": "Halved",
+        "B": "Doubled",
+        "C": "Quadrupled",
+        "D": "Quartered"
+      },
+      "answer": "D",
+      "explanation": "a = v²/r, so halving v divides a by 4.",
+      "source": "Physics Grade 11 Unit 3 Worksheet: Motion (Kush Academy)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q19",
+      "text": "A woman swings a bucket of water in a vertical circle of radius 0.9 m. The mass of the bucket and water is 5 kg. What is the minimum speed at the top of the circle if no water is to spill out? (g = 10 m/s²)",
+      "options": {
+        "A": "0",
+        "B": "1 m/s",
+        "C": "3 m/s",
+        "D": "9 m/s"
+      },
+      "answer": "C",
+      "explanation": "At the top, mg = mv²/r, so v = √(gr) = √9 = 3 m/s.",
+      "source": "Physics Grade 11 Unit 3 Worksheet: Motion (Kush Academy)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q20",
+      "text": "An astronaut in an orbiting spacecraft attaches a mass m to a string and whirls it in uniform circular motion of radius R at speed v, with string tension F. If the mass, radius and speed were all doubled, the tension needed would be:",
+      "options": {
+        "A": "F",
+        "B": "2F",
+        "C": "4F",
+        "D": "8F"
+      },
+      "answer": "C",
+      "explanation": "F = mv²/R → (2m)(2v)²/(2R) = 4mv²/R = 4F.",
+      "source": "Physics Grade 11 Unit 3 Worksheet: Motion (Kush Academy)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q15.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "To just complete the circle, v_bottom = √(5gr) = √25 = 5 m/s.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q22.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q23",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q30.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q24",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q32.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "tan θ = v²/(rg): r = 13.5²/(10 × 0.577) ≈ 31.6 m.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q25",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q39.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q26",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q42.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q27",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q46.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q28",
+      "text": "An aircraft flies a horizontal loop of radius 1 km at a steady 900 km/h. What is the ratio of its centripetal acceleration to g? (g = 9.8 m/s²)",
+      "options": {
+        "A": "1 : 6.38",
+        "B": "6.38 : 1",
+        "C": "2.25 : 9.8",
+        "D": "2.5 : 9.8"
+      },
+      "answer": "B",
+      "explanation": "v = 250 m/s, a = 250²/1000 = 62.5 m/s², and 62.5/9.8 ≈ 6.38.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q29",
+      "text": "A ball on a string is whirled in a horizontal circle of radius 5 m at 10 m/s. What is its acceleration?",
+      "options": {
+        "A": "20 m/s²",
+        "B": "10 m/s²",
+        "C": "30 m/s²",
+        "D": "40 m/s²"
+      },
+      "answer": "A",
+      "explanation": "a = v²/r = 100/5 = 20 m/s².",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q30",
+      "text": "A 2 kg body on a smooth surface is tied to a 3 m string and whirled in a horizontal circle at 60 revolutions per minute. What is its centripetal acceleration?",
+      "options": {
+        "A": "118.4 m/s²",
+        "B": "1.18 m/s²",
+        "C": "2.368 m/s²",
+        "D": "23.68 m/s²"
+      },
+      "answer": "A",
+      "explanation": "ω = 2π rad/s, a = ω²r = 4π² × 3 ≈ 118.4 m/s².",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q31",
+      "text": "A 0.1 kg body moves on a circular path of diameter 1.0 m at 10 revolutions per 31.4 s. What is the centripetal force on it?",
+      "options": {
+        "A": "0.2 N",
+        "B": "0.4 N",
+        "C": "2 N",
+        "D": "4 N"
+      },
+      "answer": "A",
+      "explanation": "ω = 2π × 10/31.4 = 2 rad/s, r = 0.5 m, F = mω²r = 0.1 × 4 × 0.5 = 0.2 N.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q32",
+      "text": "In which type of motion is the centripetal acceleration non-zero while the tangential acceleration is zero?",
+      "options": {
+        "A": "Uniform translational motion",
+        "B": "Uniform circular motion",
+        "C": "Accelerated translational motion",
+        "D": "Non-uniform circular motion"
+      },
+      "answer": "B",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q33",
+      "text": "Which is an example of a body moving with constant speed but still accelerating?",
+      "options": {
+        "A": "A body moving on a straight road",
+        "B": "A body moving on a straight railway track",
+        "C": "A body moving in a circular path",
+        "D": "A body falling in a viscous fluid"
+      },
+      "answer": "C",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q34",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q17.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "v = √(μgr) = √(0.1 × 10 × 100) = 10 m/s.",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q35",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q29.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q36",
+      "text": "A 10 kg toy car moves in a circle of radius 1 m at 4 m/s. Find the centripetal force.",
+      "options": {
+        "A": "120 N",
+        "B": "150 N",
+        "C": "160 N",
+        "D": "200 N"
+      },
+      "answer": "C",
+      "explanation": "F = mv²/r = 10 × 16/1 = 160 N.",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-circular-motion-q37",
+      "text": "A 4 kg toy car moves in a circle of radius 2 m at 2 m/s. Find the centripetal force.",
+      "options": {
+        "A": "12 N",
+        "B": "15 N",
+        "C": "6 N",
+        "D": "8 N"
+      },
+      "answer": "D",
+      "explanation": "F = mv²/r = 4 × 4/2 = 8 N.",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-circular-motion-q38",
+      "text": "A particle rotates with angular velocity 4 rad/s on a circle of radius 20 m. What is its tangential velocity?",
+      "options": {
+        "A": "80 m/s",
+        "B": "2.5 m/s",
+        "C": "40 m/s",
+        "D": "0.4 m/s"
+      },
+      "answer": "A",
+      "explanation": "v = ωr = 4 × 20 = 80 m/s.",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-circular-motion-q39",
+      "text": "Uniform circular motion is:",
+      "options": {
+        "A": "Motion with constant velocity",
+        "B": "Motion with acceleration of constant magnitude",
+        "C": "Motion in one dimension",
+        "D": "Motion in which the net force is constant"
+      },
+      "answer": "B",
+      "explanation": "The speed and so v²/r are constant, but the direction of the acceleration keeps changing.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q40",
+      "text": "A particle moves in a circle, covering equal angles in equal times. Its velocity vector:",
+      "options": {
+        "A": "Changes in magnitude only",
+        "B": "Remains constant",
+        "C": "Changes in direction only",
+        "D": "Changes in both magnitude and direction"
+      },
+      "answer": "C",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q41",
+      "text": "A ball on a string is whirled in a horizontal circle of radius r. If the radius becomes 4r with the same centripetal force, the new speed is:",
+      "options": {
+        "A": "One quarter of the original",
+        "B": "Twice the original",
+        "C": "Half the original",
+        "D": "Four times the original"
+      },
+      "answer": "B",
+      "explanation": "F = mv²/r constant: v² ∝ r, so v doubles.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q42",
+      "text": "A boy swings a bucket of water (total mass 5 kg) in a vertical circle of radius 0.9 m. What is the minimum speed at the top so that no water spills? (g = 10 m/s²)",
+      "options": {
+        "A": "1 m/s",
+        "B": "0 m/s",
+        "C": "9 m/s",
+        "D": "3 m/s"
+      },
+      "answer": "D",
+      "explanation": "v = √(gr) = √9 = 3 m/s.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q43",
+      "text": "A boy swings a ball on a string in a vertical circle of radius 0.5 m. What minimum speed at the bottom lets it go all the way round? (g = 10 m/s²)",
+      "options": {
+        "A": "5 m/s",
+        "B": "√5 m/s",
+        "C": "√15 m/s",
+        "D": "2√5 m/s"
+      },
+      "answer": "A",
+      "explanation": "v_bottom = √(5gr) = √25 = 5 m/s.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q44",
+      "text": "Which is an example of a body moving at constant speed that still has acceleration?",
+      "options": {
+        "A": "A body moving on a straight road",
+        "B": "A body moving in a circular path",
+        "C": "A body moving on a straight railway track",
+        "D": "A body falling through a viscous fluid such as air or water"
+      },
+      "answer": "B",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q45",
+      "text": "A body moves at uniform speed in a circle of radius 1 m, making 12 rotations in 3 s. What is its centripetal acceleration in m/s²?",
+      "options": {
+        "A": "36π²",
+        "B": "64π²",
+        "C": "72π²",
+        "D": "144π²"
+      },
+      "answer": "B",
+      "explanation": "f = 4 Hz, ω = 8π rad/s, a = ω²r = 64π².",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q46",
+      "text": "A body on a 1.5 m string makes 3 revolutions per second in a horizontal circle. How far does it travel along the circle in 5 s?",
+      "options": {
+        "A": "60π m",
+        "B": "30π m",
+        "C": "12π m",
+        "D": "45π m"
+      },
+      "answer": "D",
+      "explanation": "15 revolutions × 2π × 1.5 m = 45π m.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q47",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q6.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q48",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q14.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q49",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q16.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "a = v²/r, so halving v makes a one quarter.",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q50",
+      "text": "Question 18 (shown above). Note: none of the printed options is exactly right. Choose D, and read it as 'It changes by a factor of 4' (it becomes one quarter).",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q18.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "The friction provides the centripetal force: f = mv²/r. If v is halved, f becomes m(v/2)²/r = ¼ · mv²/r. So the required friction is reduced to one quarter, not quadrupled. The official key gives D (quadrupled), which would be true if the speed were doubled.",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q51",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q11.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "ω = 3000 × 2π/60 ≈ 314 rad/s, so a = ω²r ≈ 98,700 × 0.10 ≈ 9,900 m/s², about 10,000 m/s².",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q52",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q28.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-circular-motion-q53",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q31.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "v = 18 km/h = 5 m/s; tan θ = v²/(rg) = 25/1000 = 1/40.",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

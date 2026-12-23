@@ -1,0 +1,212 @@
+{
+  "id": "physics-thermometers",
+  "summary": "How thermometers work: liquid-in-glass, clinical, thermocouple and resistance thermometers.",
+  "keyPoints": [
+    "A thermometer uses a thermometric property that changes steadily with temperature.",
+    "Liquid-in-glass thermometers use the expansion of mercury or alcohol.",
+    "Mercury: wide range, does not wet glass, good conductor; alcohol: lower freezing point (−115 °C), good for cold places.",
+    "A clinical thermometer (35–42 °C) has a narrow constriction so the reading stays after removal.",
+    "Thermocouples and resistance thermometers use electrical properties and suit very high or rapidly changing temperatures."
+  ],
+  "notes": [
+    {
+      "heading": "Thermometric properties",
+      "body": "Any property that changes regularly with temperature: the length of a liquid column, the resistance of a wire, the voltage of a thermocouple, the pressure of a gas at constant volume, or the colour of a hot body."
+    },
+    {
+      "heading": "Liquid-in-glass thermometers",
+      "body": "Mercury freezes at −39 °C and boils at 357 °C; it is opaque and easy to read and responds quickly. Alcohol freezes at −115 °C, so it is used in very cold climates, but it boils at 78 °C.\n\nSensitivity is increased with a narrow bore and a thin-walled bulb."
+    },
+    {
+      "heading": "Clinical and other thermometers",
+      "body": "Clinical thermometer: range about 35–42 °C, with a constriction that stops the mercury flowing back. Normal body temperature ≈ 37 °C. Digital thermometers now often replace mercury ones.\nThermocouple: two different metals joined; the voltage depends on the temperature difference. Good for furnaces and quick changes.\nResistance thermometer (platinum): very accurate."
+    },
+    {
+      "heading": "Choosing and calibrating thermometers",
+      "body": "**Desirable features of a thermometric property**: varies **continuously and measurably** with temperature, changes **uniformly** (linearly), and has a useful range.\n\n**Types and ranges**:\n- **Mercury-in-glass**: −39°C to 357°C; uniform expansion, opaque (easy to see), doesn't wet glass, good conductor (responds quickly). Toxic if broken.\n- **Alcohol-in-glass**: −115°C to 78°C; for **very cold** places; needs dye; cheaper and safer.\n- **Clinical thermometer**: 35–42°C; has a **constriction (kink)** so the reading stays until shaken; narrow bore for sensitivity. Digital and infrared (forehead) thermometers are now common.\n- **Thermocouple**: two different metals joined; emf depends on temperature difference; wide range (up to ~1 500°C), fast response, small — used in furnaces and engines.\n- **Resistance thermometer** (platinum): accurate over wide range.\n- **Thermistor**: resistance falls sharply as temperature rises — electronic thermometers.\n- **Constant-volume gas thermometer**: very accurate; used for calibration.\n- **Pyrometer**: measures very high temperatures from emitted radiation.\n\n**Sensitivity** increases with a **narrow capillary** and **large bulb**; **quick response** with a **thin-walled bulb**."
+    },
+    {
+      "heading": "Comparing thermometer types",
+      "body": "**Thermometric property**: a physical property that changes steadily and measurably with temperature.\n\n- **Liquid-in-glass (mercury or alcohol)**: expansion of a liquid. Simple and cheap.\n  - **Mercury**: −39°C to 357°C; opaque and easy to see; conducts heat well and responds quickly; expands evenly; does not wet glass. Toxic — being phased out under the Minamata Convention.\n  - **Alcohol (coloured)**: −115°C to 78°C — suitable for very cold places; expands more (more sensitive), but boils at 78°C, wets glass and may separate.\n- **Clinical thermometer**: range about **35–42°C**; a **narrow constriction** above the bulb stops the liquid flowing back, so the reading can be taken after removing it from the body; very fine bore for sensitivity. Shake it down before use. **Digital** clinical and **infrared** forehead/ear thermometers are now common and avoid mercury.\n- **Thermocouple**: two different metal wires joined; a temperature difference between the junctions produces a small **voltage (emf)**. Wide range (up to about 1 500°C), very fast response, small (measures temperature at a point), can be read remotely by a meter or computer — used in furnaces, engines and kilns.\n- **Resistance thermometer (platinum)** and **thermistor**: electrical resistance changes with temperature. Thermistors (semiconductor) change resistance greatly — sensitive, used in digital thermometers, car engines and fire alarms.\n- **Constant-volume gas thermometer**: pressure of a fixed mass of gas; very accurate, used as a standard, but bulky and slow.\n- **Bimetallic strip thermometer**: two metals expanding by different amounts bend a coiled strip that moves a pointer — oven and room thermometers.\n- **Pyrometer (infrared)**: measures radiation from very hot objects without contact."
+    },
+    {
+      "heading": "Sensitivity, range, responsiveness and linearity",
+      "body": "**Range**: the span from the lowest to the highest temperature a thermometer can measure. Choose a thermometer whose range covers the temperatures needed (a clinical thermometer is useless for boiling water).\n\n**Sensitivity**: how much the reading changes for a small temperature change.\nTo make a liquid-in-glass thermometer **more sensitive**:\n- Use a **narrower capillary bore** — the same volume of expansion makes a longer thread.\n- Use a **larger bulb** (more liquid to expand) — but this slows response.\n- Use a liquid that **expands more** (alcohol rather than mercury).\n\n**Responsiveness (speed of response)**: how quickly the thermometer reaches the temperature of what it measures. Improved by **thin glass walls** around the bulb and a liquid that conducts heat well (mercury), and a small bulb. Thermocouples respond fastest because their junctions are tiny.\n\n**Linearity**: whether equal temperature changes give equal changes in reading (evenly spaced scale). Mercury expands fairly evenly; thermistors are very non-linear (need calibration charts or electronics).\n\n**Calibration**: marking the scale using fixed points and dividing the interval equally, or comparing with a standard thermometer.\n\n**Reading accurately**: read at eye level to avoid parallax; leave the bulb fully immersed long enough; stir liquids; don't touch the bulb.\n\n**Exam question style**: 'Why is mercury not suitable for measuring −50°C?' → Mercury freezes at −39°C. 'Why does a clinical thermometer have a constriction?' → To prevent the mercury returning to the bulb so the maximum temperature can be read after removal."
+    }
+  ],
+  "examples": [
+    {
+      "question": "The length of a mercury thread is 4 cm at 0°C and 24 cm at 100°C. What is the temperature when the length is 13 cm?",
+      "solution": "T = (13 − 4)/(24 − 4) × 100 = 9/20 × 100 = 45°C."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-thermometers-fc1",
+      "front": "Thermometric property",
+      "back": "A physical property that changes steadily with temperature."
+    },
+    {
+      "id": "physics-thermometers-fc2",
+      "front": "Why use alcohol in very cold regions?",
+      "back": "It freezes at −115 °C, much lower than mercury (−39 °C)."
+    },
+    {
+      "id": "physics-thermometers-fc3",
+      "front": "Purpose of the constriction in a clinical thermometer",
+      "back": "Stops the mercury returning so the reading can be read later."
+    },
+    {
+      "id": "physics-thermometers-fc4",
+      "front": "Range of a clinical thermometer",
+      "back": "About 35 °C to 42 °C."
+    },
+    {
+      "id": "physics-thermometers-fc5",
+      "front": "Thermocouple",
+      "back": "Two different metals joined; the voltage depends on temperature difference."
+    },
+    {
+      "id": "physics-thermometers-fc6",
+      "front": "Normal human body temperature",
+      "back": "About 37 °C."
+    },
+    {
+      "id": "physics-thermometers-fc7",
+      "front": "Why alcohol thermometers are used in very cold places",
+      "back": "Alcohol freezes at −115°C."
+    },
+    {
+      "id": "physics-thermometers-fc8",
+      "front": "Thermometer for furnace temperatures",
+      "back": "Thermocouple (or pyrometer)."
+    },
+    {
+      "id": "physics-thermometers-fc9",
+      "front": "How to increase thermometer sensitivity",
+      "back": "Narrow capillary bore."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which is a thermometric property?",
+      "options": {
+        "A": "Mass of a solid",
+        "B": "Resistance of a metal wire",
+        "C": "Colour of a liquid at room temperature",
+        "D": "Volume of a sealed rigid box"
+      },
+      "answer": "B",
+      "explanation": "Resistance changes regularly with temperature.",
+      "id": "physics-thermometers-q1"
+    },
+    {
+      "text": "Alcohol is preferred to mercury for measuring very low temperatures because:",
+      "options": {
+        "A": "it boils at a low temperature",
+        "B": "it is opaque",
+        "C": "it is denser",
+        "D": "it has a lower freezing point"
+      },
+      "answer": "D",
+      "explanation": "Alcohol stays liquid down to about −115 °C.",
+      "id": "physics-thermometers-q2"
+    },
+    {
+      "text": "The constriction in a clinical thermometer:",
+      "options": {
+        "A": "makes it more sensitive",
+        "B": "keeps the reading after the thermometer is removed",
+        "C": "increases its range",
+        "D": "lets it measure high temperatures"
+      },
+      "answer": "B",
+      "explanation": "The mercury thread breaks at the constriction and stays in place.",
+      "id": "physics-thermometers-q3"
+    },
+    {
+      "text": "Which thermometer is best for measuring the temperature inside a furnace?",
+      "options": {
+        "A": "Clinical thermometer",
+        "B": "Alcohol thermometer",
+        "C": "Mercury thermometer",
+        "D": "Thermocouple"
+      },
+      "answer": "D",
+      "explanation": "Thermocouples work at very high temperatures and respond quickly.",
+      "id": "physics-thermometers-q4"
+    },
+    {
+      "text": "A thermometer's sensitivity is increased by using:",
+      "options": {
+        "A": "a wider bore",
+        "B": "a thicker bulb wall",
+        "C": "a narrower bore",
+        "D": "less mercury"
+      },
+      "answer": "C",
+      "explanation": "A small expansion makes a long movement in a narrow tube.",
+      "id": "physics-thermometers-q5"
+    },
+    {
+      "text": "Which thermometer is best for measuring −60°C?",
+      "options": {
+        "A": "Mercury",
+        "B": "Clinical",
+        "C": "Alcohol",
+        "D": "None"
+      },
+      "answer": "C",
+      "explanation": "Mercury freezes at −39°C.",
+      "id": "physics-thermometers-q6"
+    },
+    {
+      "text": "A clinical thermometer has a range of about:",
+      "options": {
+        "A": "35–42°C",
+        "B": "0–100°C",
+        "C": "−10–110°C",
+        "D": "20–60°C"
+      },
+      "answer": "A",
+      "explanation": "Body temperatures.",
+      "id": "physics-thermometers-q7"
+    },
+    {
+      "text": "A thermocouple works by producing:",
+      "options": {
+        "A": "expansion",
+        "B": "light",
+        "C": "pressure",
+        "D": "an emf"
+      },
+      "answer": "D",
+      "explanation": "Thermoelectric.",
+      "id": "physics-thermometers-q8"
+    },
+    {
+      "text": "Resistance thread: 10 Ω at 0°C, 30 Ω at 100°C. At 18 Ω the temperature is:",
+      "options": {
+        "A": "40°C",
+        "B": "18°C",
+        "C": "60°C",
+        "D": "80°C"
+      },
+      "answer": "A",
+      "explanation": "8/20 × 100.",
+      "id": "physics-thermometers-q9"
+    },
+    {
+      "text": "A thin-walled bulb makes a thermometer:",
+      "options": {
+        "A": "more accurate range",
+        "B": "less sensitive",
+        "C": "respond quickly",
+        "D": "cheaper only"
+      },
+      "answer": "C",
+      "explanation": "Faster heat transfer.",
+      "id": "physics-thermometers-q10"
+    }
+  ]
+}

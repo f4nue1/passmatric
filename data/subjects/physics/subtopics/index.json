@@ -1,0 +1,253 @@
+{
+  "note": "Made by tools/check-content.py. Don't edit by hand: run the script after changing content.",
+  "subtopics": {
+    "physics-what-is-physics": {
+      "flashcards": 13,
+      "questions": 18
+    },
+    "physics-physics-in-society": {
+      "flashcards": 10,
+      "questions": 15
+    },
+    "physics-physics-applications": {
+      "flashcards": 10,
+      "questions": 24
+    },
+    "physics-units-and-measurement": {
+      "flashcards": 14,
+      "questions": 31
+    },
+    "physics-quantities-and-conversion": {
+      "flashcards": 13,
+      "questions": 13
+    },
+    "physics-scalars-and-vectors": {
+      "flashcards": 11,
+      "questions": 20
+    },
+    "physics-vector-addition": {
+      "flashcards": 11,
+      "questions": 26
+    },
+    "physics-vector-components": {
+      "flashcards": 9,
+      "questions": 17
+    },
+    "physics-vector-products": {
+      "flashcards": 11,
+      "questions": 19
+    },
+    "physics-describing-motion": {
+      "flashcards": 10,
+      "questions": 32
+    },
+    "physics-acceleration": {
+      "flashcards": 10,
+      "questions": 23
+    },
+    "physics-equations-of-motion": {
+      "flashcards": 11,
+      "questions": 30
+    },
+    "physics-motion-graphs": {
+      "flashcards": 9,
+      "questions": 27
+    },
+    "physics-vertical-motion": {
+      "flashcards": 11,
+      "questions": 25
+    },
+    "physics-relative-velocity": {
+      "flashcards": 9,
+      "questions": 17
+    },
+    "physics-newtons-laws": {
+      "flashcards": 12,
+      "questions": 45
+    },
+    "physics-friction": {
+      "flashcards": 11,
+      "questions": 26
+    },
+    "physics-equilibrium": {
+      "flashcards": 9,
+      "questions": 45
+    },
+    "physics-work-energy-power": {
+      "flashcards": 12,
+      "questions": 53
+    },
+    "physics-conservation-of-energy": {
+      "flashcards": 10,
+      "questions": 31
+    },
+    "physics-momentum": {
+      "flashcards": 10,
+      "questions": 50
+    },
+    "physics-types-of-machines": {
+      "flashcards": 11,
+      "questions": 13
+    },
+    "physics-machine-efficiency": {
+      "flashcards": 9,
+      "questions": 12
+    },
+    "physics-projectile-motion": {
+      "flashcards": 11,
+      "questions": 43
+    },
+    "physics-circular-motion": {
+      "flashcards": 11,
+      "questions": 53
+    },
+    "physics-rotational-motion": {
+      "flashcards": 10,
+      "questions": 60
+    },
+    "physics-gravitation": {
+      "flashcards": 11,
+      "questions": 41
+    },
+    "physics-density": {
+      "flashcards": 8,
+      "questions": 11
+    },
+    "physics-elasticity": {
+      "flashcards": 9,
+      "questions": 17
+    },
+    "physics-fluid-pressure": {
+      "flashcards": 9,
+      "questions": 33
+    },
+    "physics-buoyancy": {
+      "flashcards": 9,
+      "questions": 18
+    },
+    "physics-fluid-flow": {
+      "flashcards": 7,
+      "questions": 33
+    },
+    "physics-temperature": {
+      "flashcards": 11,
+      "questions": 26
+    },
+    "physics-thermometers": {
+      "flashcards": 9,
+      "questions": 10
+    },
+    "physics-heat-transfer": {
+      "flashcards": 11,
+      "questions": 46
+    },
+    "physics-thermal-expansion": {
+      "flashcards": 10,
+      "questions": 14
+    },
+    "physics-calorimetry": {
+      "flashcards": 12,
+      "questions": 21
+    },
+    "physics-oscillations": {
+      "flashcards": 12,
+      "questions": 32
+    },
+    "physics-wave-properties": {
+      "flashcards": 12,
+      "questions": 48
+    },
+    "physics-sound": {
+      "flashcards": 10,
+      "questions": 28
+    },
+    "physics-electric-charge": {
+      "flashcards": 11,
+      "questions": 15
+    },
+    "physics-coulombs-law": {
+      "flashcards": 10,
+      "questions": 36
+    },
+    "physics-potential-capacitors": {
+      "flashcards": 10,
+      "questions": 57
+    },
+    "physics-current-ohms-law": {
+      "flashcards": 12,
+      "questions": 35
+    },
+    "physics-resistor-circuits": {
+      "flashcards": 12,
+      "questions": 33
+    },
+    "physics-electrical-safety": {
+      "flashcards": 11,
+      "questions": 10
+    },
+    "physics-magnetic-fields": {
+      "flashcards": 12,
+      "questions": 14
+    },
+    "physics-current-and-magnetism": {
+      "flashcards": 11,
+      "questions": 17
+    },
+    "physics-magnetic-force": {
+      "flashcards": 11,
+      "questions": 26
+    },
+    "physics-induction": {
+      "flashcards": 10,
+      "questions": 42
+    },
+    "physics-transformers": {
+      "flashcards": 11,
+      "questions": 21
+    },
+    "physics-em-waves": {
+      "flashcards": 12,
+      "questions": 22
+    },
+    "physics-reflection-refraction": {
+      "flashcards": 12,
+      "questions": 22
+    },
+    "physics-mirrors-lenses": {
+      "flashcards": 12,
+      "questions": 24
+    },
+    "physics-eye-instruments": {
+      "flashcards": 12,
+      "questions": 14
+    },
+    "physics-colour": {
+      "flashcards": 10,
+      "questions": 12
+    },
+    "physics-semiconductors-diodes": {
+      "flashcards": 12,
+      "questions": 17
+    },
+    "physics-transistors": {
+      "flashcards": 12,
+      "questions": 13
+    },
+    "physics-logic-gates": {
+      "flashcards": 12,
+      "questions": 16
+    },
+    "physics-nucleus": {
+      "flashcards": 13,
+      "questions": 13
+    },
+    "physics-radioactivity": {
+      "flashcards": 13,
+      "questions": 21
+    },
+    "physics-nuclear-energy": {
+      "flashcards": 13,
+      "questions": 13
+    }
+  }
+}

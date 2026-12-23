@@ -1,0 +1,267 @@
+{
+  "id": "economics-demand",
+  "summary": "Demand, the law of demand, the demand schedule and curve, determinants of demand, and movements along vs shifts of the demand curve.",
+  "keyPoints": [
+    "Demand is the quantity of a good consumers are willing and able to buy at each price in a given period.",
+    "Law of demand: ceteris paribus, as price rises, quantity demanded falls (inverse relationship).",
+    "Determinants (shift factors): income, prices of related goods (substitutes and complements), tastes, population, expectations.",
+    "A change in price causes a movement along the curve; a change in another determinant shifts the curve.",
+    "Market demand is the horizontal sum of individual demands."
+  ],
+  "notes": [
+    {
+      "heading": "Related goods",
+      "body": "Substitutes (tea and coffee): a rise in the price of one increases demand for the other. Complements (car and fuel): a rise in the price of one decreases demand for the other."
+    },
+    {
+      "heading": "Exceptions to the law of demand",
+      "body": "Giffen goods, Veblen (prestige) goods, expectations of future price rises, and necessities in emergencies."
+    },
+    {
+      "heading": "Individual and market demand",
+      "body": "**Demand schedule** for teff (kg per week):\n\n- Price 60 birr: Abebe 4, Sara 6 → market 10\n- Price 50 birr: Abebe 6, Sara 8 → market 14\n- Price 40 birr: Abebe 8, Sara 11 → market 19\n\nThe **market demand** is the **horizontal sum** of individual quantities at each price.\n\n**Demand function**: Qd = f(P, Y, Py, T, N, E) — own price, income, prices of related goods, tastes, number of buyers, expectations. A linear form is Qd = a − bP."
+    },
+    {
+      "heading": "Why the demand curve slopes downward",
+      "body": "1. **Law of diminishing marginal utility**: each extra unit is worth less, so consumers buy more only at lower prices.\n2. **Substitution effect**: a lower price makes the good cheaper relative to substitutes.\n3. **Income effect**: a lower price increases real income.\n4. **New buyers** enter the market at lower prices.\n5. **Multiple uses**: at low prices the good is used for less important purposes too."
+    },
+    {
+      "heading": "Change in quantity demanded vs change in demand",
+      "body": "- **Change in quantity demanded** = movement **along** the curve, caused only by the good's **own price**. ('Extension' when price falls, 'contraction' when price rises.)\n- **Change in demand** = **shift** of the whole curve, caused by other factors.\n  - **Increase in demand** (shift right): higher income (normal good), higher price of a substitute, lower price of a complement, favourable tastes, more buyers, expected future price rise.\n  - **Decrease in demand** (shift left): the opposite."
+    },
+    {
+      "heading": "Determinants of demand and the demand function",
+      "body": "**Demand** is the quantity of a good or service that consumers are **willing and able** to buy at various prices during a given period, *ceteris paribus*. Desire alone is not demand — it must be backed by **purchasing power**.\n\n**The law of demand**: other things being equal, as the **price** of a good **rises**, the **quantity demanded falls**, and as price falls, quantity demanded rises — an **inverse relationship**.\n\n**Demand function**: Qd = f(P, Pr, Y, T, E, N, …) where:\n- **P** — the good's own price (causes movement **along** the curve).\n- **Pr** — prices of **related goods**: **substitutes** (goods used in place of each other — tea and coffee, teff and wheat) — if the price of a substitute rises, demand for this good **increases**; **complements** (goods used together — cars and fuel, phones and mobile data) — if the price of a complement rises, demand for this good **decreases**.\n- **Y** — consumers' **income**: for **normal goods**, demand rises with income; for **inferior goods**, demand falls as income rises.\n- **T** — **tastes and preferences** (fashion, advertising, health information).\n- **E** — **expectations** of future prices or income (if people expect prices to rise, they buy more now).\n- **N** — **number of buyers / population** and its structure (age, urbanisation).\n- Others: season and weather (umbrellas in the rainy season; demand for sheep before holidays such as Easter, Eid al-Adha and New Year), credit availability, government policy (taxes, subsidies).\n\n**Linear demand equation**: **Qd = a – bP**, where *a* is the quantity demanded when the price is zero and *b* shows how much Qd falls per one-birr rise in price.\n- Example: Qd = 100 – 5P. At P = 4, Qd = 80; at P = 10, Qd = 50; at P = 20, Qd = 0.\n- A change in any non-price determinant changes *a* and **shifts** the curve."
+    },
+    {
+      "heading": "Reading demand schedules and shifts: practice",
+      "body": "**Demand schedule** for injera in a small town (per day):\n\n- Price 30 birr → 200 injera\n- Price 25 birr → 260\n- Price 20 birr → 320\n- Price 15 birr → 380\n\nPlotting these points gives a **downward-sloping demand curve**.\n\n**Market demand**: if a town has two consumers — A demands 5 units at P = 10 and 3 at P = 20; B demands 7 at P = 10 and 4 at P = 20 — market demand is **12 at P = 10** and **7 at P = 20** (horizontal summation).\n\n**Movement along vs shift — practice questions**:\n1. The price of coffee rises → **movement along** the coffee demand curve (contraction of quantity demanded).\n2. The price of sugar rises → demand for tea (a complement of sugar) **shifts left**.\n3. The price of tea rises → demand for coffee (a substitute) **shifts right**.\n4. Incomes rise → demand for teff (normal good) **shifts right**; demand for low-quality maize flour (if inferior) **shifts left**.\n5. A health campaign shows that a drink is harmful → demand **shifts left** (tastes).\n6. People expect fuel prices to rise next week → demand for fuel today **shifts right**.\n7. Population of Addis Ababa grows → demand for housing **shifts right**.\n\n**Terms**:\n- **Extension (expansion) of demand**: quantity demanded rises because price falls.\n- **Contraction of demand**: quantity demanded falls because price rises.\n- **Increase in demand**: the whole curve shifts **right** — more is demanded at every price.\n- **Decrease in demand**: the curve shifts **left**.\n\n**Types of demand**:\n- **Joint (complementary) demand**: goods demanded together.\n- **Derived demand**: demand for a factor of production (e.g. demand for construction workers is derived from demand for buildings).\n- **Composite demand**: a good with several uses (e.g. maize for food, animal feed and brewing).\n- **Competitive demand**: demand for substitutes.\n\n**Exam tip**: an equation like Qd = 100 – 5P + 2Y shows that income also matters — if Y rises from 10 to 15, the curve shifts right by 10 units at every price."
+    }
+  ],
+  "examples": [
+    {
+      "question": "Qd = 120 − 3P. (a) Find quantity demanded at P = 20. (b) At what price is Qd zero? (c) If income rises and the demand becomes Qd = 150 − 3P, what is Qd at P = 20?",
+      "solution": "(a) Qd = 120 − 60 = 60.\n(b) 0 = 120 − 3P → P = 40.\n(c) Qd = 150 − 60 = 90 — demand has increased (shifted right)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "economics-demand-fc1",
+      "front": "Demand",
+      "back": "Quantity consumers are willing and able to buy at each price."
+    },
+    {
+      "id": "economics-demand-fc2",
+      "front": "Law of demand",
+      "back": "Price and quantity demanded move in opposite directions."
+    },
+    {
+      "id": "economics-demand-fc3",
+      "front": "Effect of a price change",
+      "back": "Movement along the demand curve."
+    },
+    {
+      "id": "economics-demand-fc4",
+      "front": "Effect of an income rise on a normal good",
+      "back": "Demand curve shifts right."
+    },
+    {
+      "id": "economics-demand-fc5",
+      "front": "Substitutes",
+      "back": "Goods used in place of each other (tea and coffee)."
+    },
+    {
+      "id": "economics-demand-fc6",
+      "front": "Complements",
+      "back": "Goods used together (car and fuel)."
+    },
+    {
+      "id": "economics-demand-fc7",
+      "front": "Veblen good",
+      "back": "Prestige good whose demand may rise with price."
+    },
+    {
+      "id": "economics-demand-fc8",
+      "front": "Market demand",
+      "back": "Horizontal sum of individual demands."
+    },
+    {
+      "id": "economics-demand-fc9",
+      "front": "Extension of demand",
+      "back": "More bought because the good's price fell."
+    },
+    {
+      "id": "economics-demand-fc10",
+      "front": "Increase in demand",
+      "back": "Rightward shift of the demand curve."
+    },
+    {
+      "id": "economics-demand-fc11",
+      "front": "Effect of an expected future price rise",
+      "back": "Current demand increases."
+    },
+    {
+      "id": "economics-demand-fc12",
+      "front": "Linear demand function",
+      "back": "Qd = a − bP."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A rise in the price of coffee will ___ the demand for tea (a substitute).",
+      "options": {
+        "A": "decrease",
+        "B": "increase",
+        "C": "not change",
+        "D": "eliminate"
+      },
+      "answer": "B",
+      "explanation": "Substitutes.",
+      "id": "economics-demand-q1"
+    },
+    {
+      "text": "A change in the price of a good itself causes:",
+      "options": {
+        "A": "a shift of the demand curve",
+        "B": "a shift of supply",
+        "C": "no change",
+        "D": "a movement along the demand curve"
+      },
+      "answer": "D",
+      "explanation": "Movement along.",
+      "id": "economics-demand-q2"
+    },
+    {
+      "text": "If the price of fuel rises, demand for cars will:",
+      "options": {
+        "A": "decrease",
+        "B": "increase",
+        "C": "stay the same",
+        "D": "become infinite"
+      },
+      "answer": "A",
+      "explanation": "Complements.",
+      "id": "economics-demand-q3"
+    },
+    {
+      "text": "Which shifts the demand curve to the right?",
+      "options": {
+        "A": "A rise in the good's price",
+        "B": "An increase in consumer income (normal good)",
+        "C": "A fall in population",
+        "D": "Higher price of complements"
+      },
+      "answer": "B",
+      "explanation": "More income.",
+      "id": "economics-demand-q4"
+    },
+    {
+      "text": "The law of demand describes a(n) ___ relationship between price and quantity demanded.",
+      "options": {
+        "A": "direct",
+        "B": "zero",
+        "C": "inverse",
+        "D": "random"
+      },
+      "answer": "C",
+      "explanation": "Inverse.",
+      "id": "economics-demand-q5"
+    },
+    {
+      "text": "Qd = 80 − 2P. At P = 15, quantity demanded is:",
+      "options": {
+        "A": "50",
+        "B": "65",
+        "C": "30",
+        "D": "110"
+      },
+      "answer": "A",
+      "explanation": "80 − 30.",
+      "id": "economics-demand-q6"
+    },
+    {
+      "text": "A fall in the price of a complement causes demand for the good to:",
+      "options": {
+        "A": "decrease",
+        "B": "increase",
+        "C": "stay the same",
+        "D": "become zero"
+      },
+      "answer": "B",
+      "explanation": "Shift right.",
+      "id": "economics-demand-q7"
+    },
+    {
+      "text": "Which causes a movement along the demand curve?",
+      "options": {
+        "A": "Change in the good's own price",
+        "B": "Change in income",
+        "C": "Change in tastes",
+        "D": "Change in population"
+      },
+      "answer": "A",
+      "explanation": "Own price.",
+      "id": "economics-demand-q8"
+    },
+    {
+      "text": "If two consumers demand 5 and 7 units at a price, market demand is:",
+      "options": {
+        "A": "2",
+        "B": "35",
+        "C": "6",
+        "D": "12"
+      },
+      "answer": "D",
+      "explanation": "Sum.",
+      "id": "economics-demand-q9"
+    },
+    {
+      "text": "Qd = 120 − 3P. Qd equals zero when P is:",
+      "options": {
+        "A": "30",
+        "B": "60",
+        "C": "40",
+        "D": "120"
+      },
+      "answer": "C",
+      "explanation": "120/3.",
+      "id": "economics-demand-q10"
+    },
+    {
+      "id": "economics-demand-q11",
+      "text": "The law of demand states that, other things being equal,",
+      "options": {
+        "A": "Price and quantity demanded move in the same direction",
+        "B": "Price and quantity demanded move in opposite directions",
+        "C": "Demand never changes",
+        "D": "Supply always equals demand"
+      },
+      "answer": "B",
+      "explanation": "A higher price lowers quantity demanded and a lower price raises it."
+    },
+    {
+      "id": "economics-demand-q12",
+      "text": "Which of the following shifts the demand curve for tea to the right?",
+      "options": {
+        "A": "A fall in the price of tea",
+        "B": "A rise in the price of sugar, a complement",
+        "C": "A rise in the price of coffee, a substitute",
+        "D": "A fall in income when tea is a normal good"
+      },
+      "answer": "C",
+      "explanation": "Dearer coffee makes people switch to tea. A change in tea's own price only moves along the curve."
+    },
+    {
+      "id": "economics-demand-q13",
+      "text": "A good whose demand falls when consumers' income rises is",
+      "options": {
+        "A": "A normal good",
+        "B": "A complementary good",
+        "C": "A luxury good",
+        "D": "An inferior good"
+      },
+      "answer": "D",
+      "explanation": "People buy less of inferior goods as they become richer."
+    }
+  ]
+}

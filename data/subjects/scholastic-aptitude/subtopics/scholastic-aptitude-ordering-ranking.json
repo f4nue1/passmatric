@@ -1,0 +1,314 @@
+{
+  "id": "scholastic-aptitude-ordering-ranking",
+  "summary": "Ordering and ranking people or objects by position, height, age or score, and linear and circular seating arrangements.",
+  "keyPoints": [
+    "Total in a row = position from left + position from right − 1.",
+    "Draw a line or circle and place the fixed facts first.",
+    "In circular seating facing the centre, a person's right is anticlockwise and left is clockwise.",
+    "Translate comparison statements into inequalities: A > B > C.",
+    "Use all clues; sometimes one clue fixes everything else."
+  ],
+  "notes": [
+    {
+      "heading": "Examples",
+      "body": "Abel is 7th from the left and 10th from the right. Total = 7 + 10 − 1 = 16.\nA is taller than B; C is shorter than B; D is taller than A. Order: D > A > B > C; tallest D."
+    },
+    {
+      "heading": "Seating tips",
+      "body": "Identify who sits at the ends or opposite each other, then fill in neighbours."
+    },
+    {
+      "heading": "Ranking from top and bottom",
+      "body": "If a person is **r-th from the top** and **s-th from the bottom**, then:\n**Total = r + s − 1**.\n\nExamples:\n- Sara is 12th from the top and 18th from the bottom → total = 12 + 18 − 1 = **29** students.\n- In a class of 40, Abel is 15th from the top → from the bottom he is 40 − 15 + 1 = **26th**.\n- **Interchanging positions**: if A (10th from left) and B (15th from right) swap and A becomes 18th from the left, then total = 18 + 15 − 1 = **32**."
+    },
+    {
+      "heading": "Comparison ordering puzzles",
+      "body": "Turn statements into a **line diagram** with > and <.\n\nExample: *A is taller than B. C is shorter than B. D is taller than A.* → D > A > B > C → **tallest D, shortest C**.\n\nTips:\n- Write each relation as an inequality.\n- Combine them into one chain.\n- If the chain is incomplete, the answer may be **'cannot be determined'**.\n- Watch for words: *older/younger, heavier/lighter, richer/poorer, before/after*.\n\nExample: *P scored more than Q but less than R. S scored less than Q.* → R > P > Q > S → **2nd highest is P**."
+    },
+    {
+      "heading": "Seating arrangements",
+      "body": "**Linear (row)**:\n- Decide which way people face (north/south) — 'left' and 'right' depend on it.\n- Place the most **definite** clue first (e.g. *A sits at the extreme left*).\n- 'Between' means immediately next to both.\n\n**Circular**:\n- If everyone faces the **centre**, their **left = clockwise**, right = anticlockwise.\n- In a circle of n people, each person has exactly 2 neighbours.\n\nExample: *Five friends sit in a row facing north. B is in the middle. A is at the left end. C is to the right of B but not at the end. E is next to A.* → Order: **A, E, B, C, D**."
+    },
+    {
+      "heading": "Practice set: ordering and ranking",
+      "body": "**Solve each problem** (answers below):\n\n1. In a class of 40 students, Meron is 12th from the top. What is her rank from the bottom?\n2. In a row of children, Abel is 9th from the left and 14th from the right. How many children are in the row?\n3. A is taller than B. C is shorter than B. D is taller than A. Who is the shortest? Who is the tallest?\n4. Five friends — P, Q, R, S, T — finished a race. Q finished before R but after T. S finished after R. P finished first. In what order did they finish?\n5. In a queue, Dawit is 7th from the front and Kebede is 10th from the back. There are 3 people between them. What is the minimum possible number of people in the queue?\n6. Hanna scored more than Lily but less than Ruth. Sara scored more than Ruth. Who scored the second highest?\n\n**Answers**:\n1. Rank from bottom = total − rank from top + 1 = 40 − 12 + 1 = **29th**.\n2. Total = left position + right position − 1 = 9 + 14 − 1 = **22**.\n3. Order: D > A > B > C. **C** is the shortest; **D** is the tallest.\n4. P first; T before Q before R; S after R. → **P, T, Q, R, S**.\n5. Try both arrangements. **Case 1 — Dawit ahead**: Kebede is 7 + 3 + 1 = 11th from the front, so total = 11 + 10 − 1 = 20. **Case 2 — Kebede ahead**: Kebede is 7 − 3 − 1 = 3rd from the front, so total = 3 + 10 − 1 = 12. The minimum is **12**.\n6. Order: Sara > Ruth > Hanna > Lily → **Ruth** is second.\n\n**Key formulas**:\n- **Total** = (position from one end) + (position from the other end) − 1.\n- **Position from the other end** = total − position + 1.\n- **People between** two persons = difference in positions − 1.\n\n**Note on Q5**: 'minimum possible' questions require you to consider **both** arrangements (who is ahead) and choose the smaller valid total. Draw the queue to check."
+    },
+    {
+      "heading": "Practice: circular and linear seating arrangements",
+      "body": "**Linear arrangement**: *Six friends — A, B, C, D, E, F — sit in a row facing north. C sits at one end. B sits next to C. D sits at the other end. E sits between A and D. Who sits in the middle positions?*\n\n**Solution**:\n- Positions 1–6 (left to right). C at an end — try position 1. B next to C → position 2. D at the other end → position 6. E between A and D → E at 5, A at 4. F takes the remaining position 3.\n- Order: **C B F A E D**. The middle positions (3 and 4) are **F and A**.\n- (If C were at position 6, the order would be the mirror image: D E A F B C — same middle pair.)\n\n**Circular arrangement**: *Six people — P, Q, R, S, T, U — sit around a round table facing the centre. P sits opposite S. Q sits to the immediate right of P. R sits opposite Q. T is next to S.*\n\n**Solution** (number seats 1–6 clockwise; when facing the centre, your **right** is the **anticlockwise** direction):\n- Place P at seat 1, so S (opposite) is at seat 4.\n- Q is to P's immediate right → seat 6 (anticlockwise from 1).\n- R is opposite Q → seat 3.\n- T is next to S → seat 5 (seat 3 is taken).\n- U takes the remaining seat 2.\n- Clockwise order: **P(1), U(2), R(3), S(4), T(5), Q(6)**.\n- Questions: *Who sits between R and T?* → **S**. *Who is opposite U?* → seat 5 → **T**.\n\n**Tips for seating puzzles**:\n1. **Start with the most definite clue** (someone at an end, two people opposite each other).\n2. **Draw** a line or circle and fill in fixed positions first.\n3. In circles **facing the centre**: right = anticlockwise, left = clockwise. If facing **outwards**, this is reversed.\n4. In rows facing **north**, right = your right on paper; facing **south**, it is reversed.\n5. Consider **all possible cases** when a clue allows two positions, and eliminate using later clues.\n6. 'Immediate' or 'next to' means **adjacent**; 'second to the left' means skip one seat."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "scholastic-aptitude-ordering-ranking-fc1",
+      "front": "Total in a row from positions",
+      "back": "Left + right − 1."
+    },
+    {
+      "id": "scholastic-aptitude-ordering-ranking-fc2",
+      "front": "Position from the right",
+      "back": "Total − left position + 1."
+    },
+    {
+      "id": "scholastic-aptitude-ordering-ranking-fc3",
+      "front": "First step in seating problems",
+      "back": "Place the fixed or most definite clues."
+    },
+    {
+      "id": "scholastic-aptitude-ordering-ranking-fc4",
+      "front": "In a circle facing inward, right means",
+      "back": "Anticlockwise."
+    },
+    {
+      "id": "scholastic-aptitude-ordering-ranking-fc5",
+      "front": "Total from ranks",
+      "back": "r + s − 1."
+    },
+    {
+      "id": "scholastic-aptitude-ordering-ranking-fc6",
+      "front": "Rank from bottom in a class of n",
+      "back": "n − r + 1."
+    },
+    {
+      "id": "scholastic-aptitude-ordering-ranking-fc7",
+      "front": "Ordering puzzle method",
+      "back": "Combine inequalities into one chain."
+    },
+    {
+      "id": "scholastic-aptitude-ordering-ranking-fc8",
+      "front": "Facing the centre: left is",
+      "back": "Clockwise."
+    },
+    {
+      "id": "scholastic-aptitude-ordering-ranking-fc9",
+      "front": "Seating: start with",
+      "back": "The most definite clue."
+    },
+    {
+      "id": "scholastic-aptitude-ordering-ranking-fc10",
+      "front": "If the chain is incomplete",
+      "back": "Answer may be 'cannot be determined'."
+    }
+  ],
+  "questions": [
+    {
+      "text": "In a row, Selam is 5th from the left and 12th from the right. How many people are in the row?",
+      "options": {
+        "A": "16",
+        "B": "17",
+        "C": "15",
+        "D": "18"
+      },
+      "answer": "A",
+      "explanation": "5 + 12 − 1.",
+      "id": "scholastic-aptitude-ordering-ranking-q1"
+    },
+    {
+      "text": "A > B, C > A, B > D. Who is the smallest?",
+      "options": {
+        "A": "A",
+        "B": "B",
+        "C": "D",
+        "D": "C"
+      },
+      "answer": "C",
+      "explanation": "C > A > B > D.",
+      "id": "scholastic-aptitude-ordering-ranking-q2"
+    },
+    {
+      "text": "In a class of 40, Dawit ranks 9th from the top. His rank from the bottom is:",
+      "options": {
+        "A": "31",
+        "B": "30",
+        "C": "33",
+        "D": "32"
+      },
+      "answer": "D",
+      "explanation": "40 − 9 + 1.",
+      "id": "scholastic-aptitude-ordering-ranking-q3"
+    },
+    {
+      "text": "Five friends sit in a row. B is in the middle; A is at the left end; C is next to A. D is not next to B. Who is at the right end?",
+      "options": {
+        "A": "E",
+        "B": "D",
+        "C": "C",
+        "D": "B"
+      },
+      "answer": "B",
+      "explanation": "A C B _ _: D cannot be 4th, so D is 5th.",
+      "id": "scholastic-aptitude-ordering-ranking-q4"
+    },
+    {
+      "text": "P is older than Q but younger than R. S is older than R. Who is the oldest?",
+      "options": {
+        "A": "P",
+        "B": "Q",
+        "C": "S",
+        "D": "R"
+      },
+      "answer": "C",
+      "explanation": "S > R > P > Q.",
+      "id": "scholastic-aptitude-ordering-ranking-q5"
+    },
+    {
+      "text": "Meron is 7th from the top and 14th from the bottom. How many students are there?",
+      "options": {
+        "A": "21",
+        "B": "20",
+        "C": "19",
+        "D": "22"
+      },
+      "answer": "B",
+      "explanation": "7 + 14 − 1.",
+      "id": "scholastic-aptitude-ordering-ranking-q6"
+    },
+    {
+      "text": "In a class of 50, Kebede is 20th from the top. His rank from the bottom is:",
+      "options": {
+        "A": "30th",
+        "B": "29th",
+        "C": "31st",
+        "D": "21st"
+      },
+      "answer": "C",
+      "explanation": "50 − 20 + 1.",
+      "id": "scholastic-aptitude-ordering-ranking-q7"
+    },
+    {
+      "text": "A > B, C > A, D < B. Who is the smallest?",
+      "options": {
+        "A": "D",
+        "B": "A",
+        "C": "B",
+        "D": "C"
+      },
+      "answer": "A",
+      "explanation": "C > A > B > D.",
+      "id": "scholastic-aptitude-ordering-ranking-q8"
+    },
+    {
+      "text": "Five people sit in a row: A at the left end, B in the middle. How many people sit between A and B?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3"
+      },
+      "answer": "B",
+      "explanation": "Position 1 and 3.",
+      "id": "scholastic-aptitude-ordering-ranking-q9"
+    },
+    {
+      "text": "If in a row Lulit is 9th from the left and 12th from the right, the row has:",
+      "options": {
+        "A": "21",
+        "B": "20",
+        "C": "19",
+        "D": "22"
+      },
+      "answer": "B",
+      "explanation": "9 + 12 − 1.",
+      "id": "scholastic-aptitude-ordering-ranking-q10"
+    },
+    {
+      "id": "scholastic-aptitude-ordering-ranking-q11",
+      "text": "In a row of 30 students, Kebede is 12th from the left. What is his position from the right?",
+      "options": {
+        "A": "17th",
+        "B": "18th",
+        "C": "19th",
+        "D": "20th"
+      },
+      "answer": "C",
+      "explanation": "Position from right = 30 − 12 + 1 = 19."
+    },
+    {
+      "id": "scholastic-aptitude-ordering-ranking-q12",
+      "text": "Almaz is 7th from the top and 28th from the bottom in her class. How many students are in the class?",
+      "options": {
+        "A": "33",
+        "B": "34",
+        "C": "35",
+        "D": "36"
+      },
+      "answer": "B",
+      "explanation": "Total = 7 + 28 − 1 = 34 (Almaz is counted twice)."
+    },
+    {
+      "id": "scholastic-aptitude-ordering-ranking-q13",
+      "text": "Box A is heavier than B, B is heavier than C, D is heavier than A, and E is lighter than C. Which box is the heaviest?",
+      "options": {
+        "A": "A",
+        "B": "D",
+        "C": "B",
+        "D": "E"
+      },
+      "answer": "B",
+      "explanation": "The order from heaviest to lightest is D, A, B, C, E."
+    },
+    {
+      "id": "scholastic-aptitude-ordering-ranking-q14",
+      "text": "Arrange in a logical order: 1. Adult 2. Baby 3. Child 4. Teenager",
+      "options": {
+        "A": "2, 3, 4, 1",
+        "B": "1, 2, 3, 4",
+        "C": "3, 2, 4, 1",
+        "D": "2, 4, 3, 1"
+      },
+      "answer": "A",
+      "explanation": "The stages of life run baby, child, teenager, adult."
+    },
+    {
+      "id": "scholastic-aptitude-ordering-ranking-q15",
+      "text": "If the day before yesterday was Monday, what day will the day after tomorrow be?",
+      "options": {
+        "A": "Friday",
+        "B": "Thursday",
+        "C": "Saturday",
+        "D": "Wednesday"
+      },
+      "answer": "A",
+      "explanation": "Today is Wednesday, so the day after tomorrow is Friday."
+    },
+    {
+      "id": "scholastic-aptitude-ordering-ranking-q16",
+      "context": "Questions 21–23: Keneni has to study four books (English, Physics, Chemistry and Biology) on four different days from Thursday to Sunday.\nChemistry is studied on a day before the day of English.\nBiology is studied on a day after the day of Physics.",
+      "text": "Which of the following is a correct order of books?",
+      "options": {
+        "A": "Chemistry, Biology, English, Physics",
+        "B": "Biology, Chemistry, English, Physics",
+        "C": "Physics, Chemistry, Biology, English",
+        "D": "English, Chemistry, Biology, Physics"
+      },
+      "answer": "C",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-ordering-ranking-q17",
+      "context": "Questions 21–23: Keneni has to study four books (English, Physics, Chemistry and Biology) on four different days from Thursday to Sunday.\nChemistry is studied on a day before the day of English.\nBiology is studied on a day after the day of Physics.",
+      "text": "If Keneni studies Chemistry on Saturday, which subject has she studied on Thursday?",
+      "options": {
+        "A": "Physics",
+        "B": "English",
+        "C": "Biology",
+        "D": "Either Physics or English"
+      },
+      "answer": "A",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-ordering-ranking-q18",
+      "context": "Questions 21–23: Keneni has to study four books (English, Physics, Chemistry and Biology) on four different days from Thursday to Sunday.\nChemistry is studied on a day before the day of English.\nBiology is studied on a day after the day of Physics.",
+      "text": "Which one of the following is NOT possible?",
+      "options": {
+        "A": "Chemistry on Thursday",
+        "B": "Physics on Sunday",
+        "C": "Physics on Thursday",
+        "D": "Biology on Saturday"
+      },
+      "answer": "B",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

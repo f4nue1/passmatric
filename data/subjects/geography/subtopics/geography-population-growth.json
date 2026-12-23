@@ -1,0 +1,343 @@
+{
+  "id": "geography-population-growth",
+  "summary": "Population concepts, sources of population data, measures of fertility, mortality and growth, and population growth in Ethiopia, Africa and the world.",
+  "keyPoints": [
+    "Population data come from censuses, vital registration, sample surveys (e.g. DHS) and estimates; Ethiopia held censuses in 1984, 1994 and 2007.",
+    "Crude birth rate (CBR) and crude death rate (CDR) are per 1000 people per year.",
+    "Natural increase rate = (CBR − CDR)/10 in percent; doubling time ≈ 70 ÷ growth rate (%).",
+    "Total fertility rate (TFR) is the average number of children a woman would have in her lifetime.",
+    "Ethiopia's population is over 120 million, the second largest in Africa after Nigeria; world population passed 8 billion in 2022."
+  ],
+  "notes": [
+    {
+      "heading": "Factors of growth",
+      "body": "Births (fertility) and deaths (mortality) give natural change; migration adds or subtracts. High fertility in Ethiopia is linked to early marriage, low contraceptive use, rural lifestyles and the value of children for labour and security. Mortality has fallen because of better health care, vaccination and food security."
+    },
+    {
+      "heading": "Calculations",
+      "body": "CBR 32, CDR 7 → natural increase = 2.5%. Doubling time = 70 ÷ 2.5 = 28 years."
+    },
+    {
+      "heading": "World and Ethiopian population trends",
+      "body": "- World population: 1 billion (about 1800) → 2 billion (1927) → 4 billion (1974) → **8 billion (November 2022)**; projected about 9.7 billion by 2050.\n- Most growth is now in **Sub-Saharan Africa** and South Asia.\n- **Ethiopia**: censuses in **1984** (about 42.6 million), **1994** (53.5 million), **2007** (73.8 million); now estimated at about **125–130 million** — second most populous in Africa after Nigeria.\n- Ethiopia's growth rate was about **2.6%** per year in recent years; total fertility rate fell from about 7 (1990) to about 4."
+    },
+    {
+      "heading": "The demographic transition model (DTM)",
+      "body": "1. **Stage 1 (high stationary)**: high birth and death rates; slow growth (pre-industrial societies).\n2. **Stage 2 (early expanding)**: death rate falls fast (better health, food, sanitation); birth rate stays high → **rapid growth**.\n3. **Stage 3 (late expanding)**: birth rate falls (education, family planning, urbanisation); growth slows.\n4. **Stage 4 (low stationary)**: low birth and death rates; stable population.\n5. **Stage 5**: birth rate below death rate → decline (Japan, parts of Europe).\n\nEthiopia is in **late stage 2 / early stage 3**."
+    },
+    {
+      "heading": "Rate calculations",
+      "body": "- **Crude birth rate (CBR)** = births per year ÷ population × 1000.\n- **Crude death rate (CDR)** = deaths ÷ population × 1000.\n- **Rate of natural increase (RNI)** = (CBR − CDR) ÷ 10, in %.\n- **Growth rate** = RNI ± net migration rate.\n- **Doubling time** ≈ 70 ÷ growth rate (%).\n- **Total fertility rate (TFR)**: average number of children per woman; **replacement level ≈ 2.1**."
+    },
+    {
+      "heading": "Components of population change and key rates",
+      "body": "**Population change** in an area is determined by **births**, **deaths** and **migration**:\n\n**Population change = (Births – Deaths) + (Immigrants – Emigrants)**\n\n- **Natural increase** = births – deaths.\n- **Net migration** = immigrants – emigrants.\n\n**Key rates (usually per 1 000 people per year)**:\n- **Crude birth rate (CBR)** = (number of live births ÷ total population) × 1 000.\n- **Crude death rate (CDR)** = (number of deaths ÷ total population) × 1 000.\n- **Rate of natural increase (RNI)** = (CBR – CDR) ÷ 10 → expressed as a **percentage**.\n- **Total fertility rate (TFR)**: the average number of children a woman would have during her reproductive years (15–49) at current age-specific fertility rates. **Replacement-level fertility** ≈ **2.1** children per woman.\n- **Infant mortality rate (IMR)**: deaths of infants under 1 year per 1 000 live births — a key indicator of health and development.\n- **Life expectancy at birth**: average number of years a newborn is expected to live.\n\n**Worked example**: a country of 120 million has 3.6 million births and 0.72 million deaths in a year.\n- CBR = (3.6 / 120) × 1 000 = **30 per 1 000**.\n- CDR = (0.72 / 120) × 1 000 = **6 per 1 000**.\n- RNI = (30 – 6) ÷ 10 = **2.4%** per year.\n- **Doubling time** ≈ 70 ÷ growth rate = 70 ÷ 2.4 ≈ **29 years**.\n\n**Ethiopia's population**: roughly **22–24 million** around 1960 (estimates), **39.9 million (1984 census)**, **53.5 million (1994 census)**, **73.8 million (2007 census)**, and an estimated **over 120 million** in the 2020s — making it **Africa's second most populous country** after Nigeria. The fourth national census has been delayed. The growth rate is about **2.5–2.6%** per year; the TFR fell from about **7** in the 1990s to about **4** by the late 2010s (lower in urban areas, about 2 in Addis Ababa; higher in rural areas and pastoral regions)."
+    },
+    {
+      "heading": "Population growth: world trends and the debate over consequences",
+      "body": "**World population growth**:\n- About **1 billion** around **1800**; **2 billion** (1927); **3 billion** (1960); **4 billion** (1974); **5 billion** (1987); **6 billion** (1999); **7 billion** (2011); **8 billion** (November **2022**).\n- The **fastest growth rate** was in the **1960s** (about 2.1% per year); it has since fallen to below 1% per year.\n- The UN projects a peak of roughly **10.3 billion** in the **2080s**, followed by a slight decline.\n- Most future growth will occur in **sub-Saharan Africa**, whose population may roughly **double** by 2050. **India** overtook **China** as the most populous country in **2023**.\n\n**Factors affecting fertility (birth rates)**:\n- **High fertility**: early marriage, low education of women, children as labour and old-age security, high infant mortality (parents have more children to ensure some survive), religious and cultural values, limited access to contraception, rural lifestyles.\n- **Lower fertility**: female education and employment, urbanisation, access to family planning, lower infant mortality, higher costs of raising children, later marriage.\n\n**Factors affecting mortality (death rates)**: medical advances (vaccines, antibiotics), clean water and sanitation, better nutrition, health services; high mortality results from famine, epidemics, war, poverty and poor healthcare.\n\n**Consequences of rapid population growth (developing countries)**:\n- **Pressure on resources**: land fragmentation, deforestation, soil degradation, water scarcity.\n- **High dependency ratio**: many children relative to working adults — pressure on schools and health services.\n- **Unemployment**: millions of young people entering the labour market each year.\n- **Urban problems**: slums, congestion, inadequate services.\n- **Food insecurity** if food production lags.\n\n**Potential benefits — the demographic dividend**: when fertility falls, the share of working-age people rises relative to dependants. If those workers are **educated, healthy and employed**, saving and investment increase and growth accelerates — as happened in East Asia. Ethiopia aims to capture this dividend through education, health, family planning and job creation.\n\n**Theories**: **Malthus** (pessimistic — population outruns food, leading to 'checks' such as famine), **Boserup** (optimistic — population pressure stimulates agricultural innovation), and the **demographic transition model**."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Natural increase",
+      "formula": "NIR = (CBR − CDR)/10 %",
+      "where": ""
+    },
+    {
+      "name": "Doubling time",
+      "formula": "≈ 70 ÷ r",
+      "where": "r in %"
+    }
+  ],
+  "examples": [
+    {
+      "question": "A country has a population of 10 million, 350 000 births and 80 000 deaths in a year. Find CBR, CDR, RNI and doubling time.",
+      "solution": "CBR = 350 000/10 000 000 × 1000 = 35 per 1000.\nCDR = 80 000/10 000 000 × 1000 = 8 per 1000.\nRNI = (35 − 8)/10 = 2.7%.\nDoubling time ≈ 70/2.7 ≈ 26 years."
+    },
+    {
+      "question": "Ethiopia's population is 120 million and grows at 2.5% per year. Estimate the population after one year and the doubling time.",
+      "solution": "Increase = 120 × 0.025 = 3 million → 123 million.\nDoubling time ≈ 70/2.5 = 28 years."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "geography-population-growth-fc1",
+      "front": "Census",
+      "back": "An official count of a whole population at a given time."
+    },
+    {
+      "id": "geography-population-growth-fc2",
+      "front": "Crude birth rate",
+      "back": "Births per 1000 people per year."
+    },
+    {
+      "id": "geography-population-growth-fc3",
+      "front": "Natural increase rate",
+      "back": "(CBR − CDR)/10 %."
+    },
+    {
+      "id": "geography-population-growth-fc4",
+      "front": "Doubling time",
+      "back": "≈ 70 ÷ growth rate (%)."
+    },
+    {
+      "id": "geography-population-growth-fc5",
+      "front": "Total fertility rate",
+      "back": "Average number of children per woman in her lifetime."
+    },
+    {
+      "id": "geography-population-growth-fc6",
+      "front": "Most populous country in Africa",
+      "back": "Nigeria (Ethiopia is second)."
+    },
+    {
+      "id": "geography-population-growth-fc7",
+      "front": "Ethiopia's last national census",
+      "back": "2007."
+    },
+    {
+      "id": "geography-population-growth-fc8",
+      "front": "World population reached 8 billion",
+      "back": "November 2022."
+    },
+    {
+      "id": "geography-population-growth-fc9",
+      "front": "Ethiopia's 2007 census population",
+      "back": "About 73.8 million."
+    },
+    {
+      "id": "geography-population-growth-fc10",
+      "front": "DTM stage with rapid growth",
+      "back": "Stage 2."
+    },
+    {
+      "id": "geography-population-growth-fc11",
+      "front": "Replacement-level fertility",
+      "back": "About 2.1 children per woman."
+    },
+    {
+      "id": "geography-population-growth-fc12",
+      "front": "RNI formula",
+      "back": "(CBR − CDR) ÷ 10, in %."
+    },
+    {
+      "id": "geography-population-growth-fc13",
+      "front": "Ethiopia's DTM stage",
+      "back": "Late stage 2 / early stage 3."
+    }
+  ],
+  "questions": [
+    {
+      "text": "If CBR = 35 and CDR = 10, the natural increase rate is:",
+      "options": {
+        "A": "25%",
+        "B": "3.5%",
+        "C": "4.5%",
+        "D": "2.5%"
+      },
+      "answer": "D",
+      "explanation": "(35 − 10)/10.",
+      "id": "geography-population-growth-q1"
+    },
+    {
+      "text": "A population growing at 2% a year doubles in about:",
+      "options": {
+        "A": "20 years",
+        "B": "35 years",
+        "C": "70 years",
+        "D": "50 years"
+      },
+      "answer": "B",
+      "explanation": "70 ÷ 2.",
+      "id": "geography-population-growth-q2"
+    },
+    {
+      "text": "Ethiopia's most recent national census was held in:",
+      "options": {
+        "A": "2007",
+        "B": "1984",
+        "C": "1994",
+        "D": "2017"
+      },
+      "answer": "A",
+      "explanation": "2007.",
+      "id": "geography-population-growth-q3"
+    },
+    {
+      "text": "Which country has the largest population in Africa?",
+      "options": {
+        "A": "Ethiopia",
+        "B": "Egypt",
+        "C": "Nigeria",
+        "D": "DR Congo"
+      },
+      "answer": "C",
+      "explanation": "Nigeria.",
+      "id": "geography-population-growth-q4"
+    },
+    {
+      "text": "The average number of children a woman has is the:",
+      "options": {
+        "A": "CBR",
+        "B": "CDR",
+        "C": "IMR",
+        "D": "TFR"
+      },
+      "answer": "D",
+      "explanation": "Total fertility rate.",
+      "id": "geography-population-growth-q5"
+    },
+    {
+      "text": "CBR 40, CDR 10. The RNI is:",
+      "options": {
+        "A": "30%",
+        "B": "4%",
+        "C": "3%",
+        "D": "0.3%"
+      },
+      "answer": "C",
+      "explanation": "30/10.",
+      "id": "geography-population-growth-q6"
+    },
+    {
+      "text": "A growth rate of 3.5% gives a doubling time of about:",
+      "options": {
+        "A": "10 years",
+        "B": "20 years",
+        "C": "35 years",
+        "D": "70 years"
+      },
+      "answer": "B",
+      "explanation": "70/3.5.",
+      "id": "geography-population-growth-q7"
+    },
+    {
+      "text": "In DTM stage 2, the main change is a:",
+      "options": {
+        "A": "fall in birth rate",
+        "B": "rise in death rate",
+        "C": "stable population",
+        "D": "fall in death rate"
+      },
+      "answer": "D",
+      "explanation": "Health improvements.",
+      "id": "geography-population-growth-q8"
+    },
+    {
+      "text": "Ethiopia's last full census (as of 2024) was held in:",
+      "options": {
+        "A": "1994",
+        "B": "2007",
+        "C": "2017",
+        "D": "2022"
+      },
+      "answer": "B",
+      "explanation": "2007.",
+      "id": "geography-population-growth-q9"
+    },
+    {
+      "text": "A TFR of 2.1 represents:",
+      "options": {
+        "A": "rapid growth",
+        "B": "decline",
+        "C": "replacement level",
+        "D": "doubling"
+      },
+      "answer": "C",
+      "explanation": "Replacement.",
+      "id": "geography-population-growth-q10"
+    },
+    {
+      "text": "Population 5 million, births 200 000. CBR is:",
+      "options": {
+        "A": "40 per 1000",
+        "B": "4 per 1000",
+        "C": "400 per 1000",
+        "D": "25 per 1000"
+      },
+      "answer": "A",
+      "explanation": "200 000/5 000 000 × 1000.",
+      "id": "geography-population-growth-q11"
+    },
+    {
+      "id": "geography-population-growth-q12",
+      "text": "What does the term \"demographic transition\" describe?",
+      "options": {
+        "A": "Shift from high birth/death rates to low",
+        "B": "Urbanization trends",
+        "C": "Migration patterns",
+        "D": "Aging population"
+      },
+      "answer": "A",
+      "source": "Geography Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "geography-population-growth-q13",
+      "text": "Which of the following pairs of continents have contrasting population situations?",
+      "options": {
+        "A": "Europe and North America",
+        "B": "Africa and Asia",
+        "C": "Asia and Oceania",
+        "D": "Africa and North America"
+      },
+      "answer": "C",
+      "source": "Geography Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "geography-population-growth-q14",
+      "context": "Questions 88–93 are based on the demographic data of a hypothetical region in the table.",
+      "text": "What is the rate of natural increase (RNI) in the region?",
+      "image": "assets/images/questions/geography/geography-model-2017-oeb-population-table.png",
+      "options": {
+        "A": "1.2%",
+        "B": "3.2%",
+        "C": "2.7%",
+        "D": "2.0%"
+      },
+      "answer": "C",
+      "explanation": "RNI = (births − deaths) ÷ population = (45,000 − 18,000) ÷ 10,000,000 = 0.0027, i.e. 2.7 per 1,000 (0.27%). The paper's options give this as 2.7, so C is the intended answer.",
+      "source": "Geography Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "geography-population-growth-q15",
+      "context": "Questions 88–93 are based on the demographic data of a hypothetical region in the table.",
+      "text": "What is the Infant mortality rate (IMR) of the region?",
+      "image": "assets/images/questions/geography/geography-model-2017-oeb-population-table.png",
+      "options": {
+        "A": "55/1000",
+        "B": "66.4/1000",
+        "C": "44.4/1000",
+        "D": "12/1000"
+      },
+      "answer": "C",
+      "explanation": "IMR = infant deaths ÷ live births × 1000 = 2,000 ÷ 45,000 × 1000 ≈ 44.4 per 1000.",
+      "source": "Geography Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "geography-population-growth-q16",
+      "text": "Assuming a region's population grows at a natural increase rate of 2.7% annually with no net migration, how many years will it take for the population to double?",
+      "options": {
+        "A": "70 years",
+        "B": "35 years",
+        "C": "26 years",
+        "D": "46 years"
+      },
+      "answer": "C",
+      "explanation": "Doubling time ≈ 70 ÷ growth rate (%) = 70 ÷ 2.7 ≈ 26 years.",
+      "source": "Geography Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "geography-population-growth-q17",
+      "text": "Among the major global population clusters, which one accounts for the smallest percentage of the world's total population?",
+      "options": {
+        "A": "European cluster",
+        "B": "East Asian cluster",
+        "C": "North East America cluster",
+        "D": "South Asian cluster"
+      },
+      "answer": "C",
+      "source": "Geography Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

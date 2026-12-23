@@ -1,0 +1,962 @@
+{
+  "subject": "chemistry",
+  "topics": [
+    {
+      "id": "chemistry-intro",
+      "title": "Chemistry and Its Importance",
+      "summary": "What chemistry studies, how it connects to other sciences, and its role in Ethiopian industry and daily life.",
+      "subtopics": [
+        {
+          "id": "chemistry-what-is-chemistry",
+          "title": "What chemistry is and how it relates to other sciences",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 1,
+              "sections": [
+                "1.1",
+                "1.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-chemistry-in-society",
+          "title": "Chemistry in production, society and Ethiopian industries",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 1,
+              "sections": [
+                "1.3",
+                "1.4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemistry-measurement",
+      "title": "Measurement and the Scientific Method",
+      "summary": "SI units, measurement and uncertainty in chemistry, and how chemists work by experiment.",
+      "subtopics": [
+        {
+          "id": "chemistry-chem-measurement",
+          "title": "Measurements and units in chemistry",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 2,
+              "sections": [
+                "2.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-experimental-science",
+          "title": "Chemistry as an experimental science",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 2,
+              "sections": [
+                "2.2"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemistry-atomic-structure",
+      "title": "Atomic Structure",
+      "summary": "From Dalton's atomic theory to the quantum-mechanical atom: particles, isotopes, spectra and electron configurations.",
+      "subtopics": [
+        {
+          "id": "chemistry-atomic-theories",
+          "title": "Atomic theories and the laws of chemical combination",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 3,
+              "sections": [
+                "3.1",
+                "3.2",
+                "3.3"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 1,
+              "sections": [
+                "1.1",
+                "1.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-subatomic-particles",
+          "title": "Discovery of the electron, nucleus and neutron",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 3,
+              "sections": [
+                "3.4"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 1,
+              "sections": [
+                "1.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-isotopes",
+          "title": "Composition of the atom, atomic mass and isotopes",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 3,
+              "sections": [
+                "3.5"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 1,
+              "sections": [
+                "1.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-atomic-spectra",
+          "title": "Electromagnetic radiation, atomic spectra and the Bohr model",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 1,
+              "sections": [
+                "1.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-quantum-model",
+          "title": "Quantum numbers, orbitals and electron configurations",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 1,
+              "sections": [
+                "1.6",
+                "1.7"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodic-table",
+      "title": "The Periodic Table",
+      "summary": "How the elements came to be classified, the modern periodic table and its trends.",
+      "subtopics": [
+        {
+          "id": "chemistry-periodic-history",
+          "title": "History of periodic classification and Mendeleev's table",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 4,
+              "sections": [
+                "4.1",
+                "4.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-modern-periodic-table",
+          "title": "The modern periodic table",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 4,
+              "sections": [
+                "4.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-periodic-trends",
+          "title": "Periodic trends and electron configuration",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 4,
+              "sections": [
+                "4.4"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 1,
+              "sections": [
+                "1.8"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemistry-bonding",
+      "title": "Chemical Bonding",
+      "summary": "Why atoms bond; ionic, covalent and metallic bonds; molecular shapes, intermolecular forces and bonding theories.",
+      "subtopics": [
+        {
+          "id": "chemistry-ionic-bonding",
+          "title": "The octet rule and ionic bonding",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 5,
+              "sections": [
+                "5.1",
+                "5.2"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 2,
+              "sections": [
+                "2.1",
+                "2.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-covalent-bonding",
+          "title": "Covalent bonding, molecular geometry and intermolecular forces",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 5,
+              "sections": [
+                "5.3"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 2,
+              "sections": [
+                "2.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-metallic-bonding",
+          "title": "Metallic bonding and types of crystals",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 5,
+              "sections": [
+                "5.4"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 2,
+              "sections": [
+                "2.4",
+                "2.6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-bonding-theories",
+          "title": "Valence bond and molecular orbital theories",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 2,
+              "sections": [
+                "2.5"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemistry-reactions",
+      "title": "Chemical Reactions and Stoichiometry",
+      "summary": "Writing and balancing equations, types of reactions, redox, the mole and reaction calculations.",
+      "subtopics": [
+        {
+          "id": "chemistry-chemical-equations",
+          "title": "Chemical equations and types of reactions",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 1,
+              "sections": [
+                "1.1",
+                "1.2",
+                "1.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-redox",
+          "title": "Oxidation–reduction reactions and balancing redox equations",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 1,
+              "sections": [
+                "1.4"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 2,
+              "sections": [
+                "2.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-mole-concept",
+          "title": "Formula mass, the mole and chemical formulas",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 1,
+              "sections": [
+                "1.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-stoichiometry",
+          "title": "Stoichiometry: limiting reactant and yield",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 1,
+              "sections": [
+                "1.6"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemistry-states-of-matter",
+      "title": "Physical States of Matter",
+      "summary": "Kinetic theory, the gas laws, and the properties of liquids and solids.",
+      "subtopics": [
+        {
+          "id": "chemistry-kinetic-theory",
+          "title": "Kinetic theory and properties of matter",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 3,
+              "sections": [
+                "3.1",
+                "3.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-gases",
+          "title": "The gaseous state and the gas laws",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 3,
+              "sections": [
+                "3.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-liquids-solids",
+          "title": "Liquids and solids",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 3,
+              "sections": [
+                "3.4",
+                "3.5"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemistry-solutions",
+      "title": "Solutions",
+      "summary": "Mixtures, how substances dissolve, solubility, concentration units and solution calculations.",
+      "subtopics": [
+        {
+          "id": "chemistry-solution-process",
+          "title": "Mixtures, the solution process and solubility",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 2,
+              "sections": [
+                "2.1",
+                "2.2",
+                "2.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-concentration",
+          "title": "Concentration of solutions and preparing solutions",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 2,
+              "sections": [
+                "2.4",
+                "2.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-solution-stoichiometry",
+          "title": "Solution stoichiometry",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 2,
+              "sections": [
+                "2.6"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemistry-inorganic-compounds",
+      "title": "Important Inorganic Compounds",
+      "summary": "Oxides, acids, bases and salts: their properties, preparation and uses.",
+      "subtopics": [
+        {
+          "id": "chemistry-oxides",
+          "title": "Oxides",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 3,
+              "sections": [
+                "3.1",
+                "3.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-acids-bases",
+          "title": "Acids and bases",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 3,
+              "sections": [
+                "3.3",
+                "3.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-salts",
+          "title": "Salts",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 3,
+              "sections": [
+                "3.5"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemistry-kinetics",
+      "title": "Chemical Kinetics",
+      "summary": "How fast reactions go, how rate is measured and what changes it.",
+      "subtopics": [
+        {
+          "id": "chemistry-reaction-rate",
+          "title": "The rate of a reaction",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 4,
+              "sections": [
+                "4.1",
+                "4.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-rate-factors",
+          "title": "Factors affecting reaction rate",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 4,
+              "sections": [
+                "4.3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium",
+      "title": "Chemical Equilibrium",
+      "summary": "Reversible reactions, the equilibrium constant and Le Chatelier's principle.",
+      "subtopics": [
+        {
+          "id": "chemistry-chemical-equilibrium",
+          "title": "Chemical equilibrium, Kc and Le Chatelier's principle",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 5,
+              "sections": [
+                "5.1",
+                "5.2"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemistry-acid-base-equilibria",
+      "title": "Acid–Base Equilibria",
+      "summary": "Acid–base theories, pH, weak acids and bases, buffers, salt hydrolysis and titrations.",
+      "subtopics": [
+        {
+          "id": "chemistry-acid-base-concepts",
+          "title": "Arrhenius, Brønsted–Lowry and Lewis acids and bases",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 1,
+              "sections": [
+                "1.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-ph-weak-acids",
+          "title": "Ionization of water, pH and weak acids and bases",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 1,
+              "sections": [
+                "1.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-buffers-hydrolysis",
+          "title": "Common ion effect, buffers and salt hydrolysis",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 1,
+              "sections": [
+                "1.3",
+                "1.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-titrations",
+          "title": "Indicators and acid–base titrations",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 1,
+              "sections": [
+                "1.5"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemistry-electrochemistry",
+      "title": "Electrochemistry",
+      "summary": "Energy from reactions, voltaic cells, electrolysis and Faraday's laws.",
+      "subtopics": [
+        {
+          "id": "chemistry-voltaic-cells",
+          "title": "Energy changes and electrochemical (voltaic) cells",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 4,
+              "sections": [
+                "4.1",
+                "4.2",
+                "4.3"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 2,
+              "sections": [
+                "2.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-electrolysis",
+          "title": "Electrolysis",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 4,
+              "sections": [
+                "4.4"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 2,
+              "sections": [
+                "2.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-faraday-laws",
+          "title": "Faraday's laws and industrial uses of electrolysis",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 2,
+              "sections": [
+                "2.3",
+                "2.4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemistry-metals-nonmetals",
+      "title": "Metals and Nonmetals",
+      "summary": "General properties of metals and how important metals and nonmetals are produced.",
+      "subtopics": [
+        {
+          "id": "chemistry-metals",
+          "title": "Properties and production of metals",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 5,
+              "sections": [
+                "5.1",
+                "5.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-nonmetals",
+          "title": "Production of important nonmetals",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 5,
+              "sections": [
+                "5.3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons",
+      "title": "Hydrocarbons",
+      "summary": "Alkanes, alkenes, alkynes and benzene, and natural sources such as petroleum and natural gas.",
+      "subtopics": [
+        {
+          "id": "chemistry-alkanes",
+          "title": "Introduction to organic chemistry and alkanes",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 6,
+              "sections": [
+                "6.1",
+                "6.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-alkenes-alkynes",
+          "title": "Alkenes and alkynes",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 6,
+              "sections": [
+                "6.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-benzene",
+          "title": "Aromatic hydrocarbons: benzene",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 6,
+              "sections": [
+                "6.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-petroleum",
+          "title": "Natural sources of hydrocarbons",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 6,
+              "sections": [
+                "6.5"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemistry-oxygen-compounds",
+      "title": "Oxygen-containing Organic Compounds and Polymers",
+      "summary": "Alcohols, ethers, aldehydes, ketones, acids, esters, fats and oils, and polymers.",
+      "subtopics": [
+        {
+          "id": "chemistry-alcohols-ethers",
+          "title": "Alcohols and ethers",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 6,
+              "sections": [
+                "6.1",
+                "6.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-aldehydes-ketones",
+          "title": "Aldehydes and ketones",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 6,
+              "sections": [
+                "6.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-carboxylic-acids",
+          "title": "Carboxylic acids",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 6,
+              "sections": [
+                "6.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-esters-fats",
+          "title": "Esters, fats and oils",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 6,
+              "sections": [
+                "6.5",
+                "6.6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-polymers",
+          "title": "Polymers",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 4,
+              "sections": [
+                "4.1",
+                "4.2",
+                "4.3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemistry-industrial",
+      "title": "Industrial Chemistry",
+      "summary": "Natural resources, manufacture of key chemicals, and manufacturing industries in Ethiopia.",
+      "subtopics": [
+        {
+          "id": "chemistry-resources-industry",
+          "title": "Natural resources and industry",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 3,
+              "sections": [
+                "3.1",
+                "3.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-manufacturing",
+          "title": "Manufacture of ammonia, nitric acid, fertilizers, sulphuric acid and alkalis",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 3,
+              "sections": [
+                "3.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-ethiopian-industries",
+          "title": "Manufacturing industries in Ethiopia",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 3,
+              "sections": [
+                "3.4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemistry-environmental",
+      "title": "Environmental Chemistry",
+      "summary": "Natural cycles, pollution of air, water and land, climate change and green chemistry.",
+      "subtopics": [
+        {
+          "id": "chemistry-environment-cycles",
+          "title": "The environment and natural cycles",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 5,
+              "sections": [
+                "5.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-pollution",
+          "title": "Air, water and land pollution",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 5,
+              "sections": [
+                "5.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chemistry-climate-green",
+          "title": "Global warming, climate change and green chemistry",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 5,
+              "sections": [
+                "5.3",
+                "5.4"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

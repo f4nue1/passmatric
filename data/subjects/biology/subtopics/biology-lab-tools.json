@@ -1,0 +1,263 @@
+{
+  "id": "biology-lab-tools",
+  "summary": "Tools of a biologist: the light microscope and its use, magnification, and safety in the biology laboratory.",
+  "keyPoints": [
+    "The compound light microscope uses an eyepiece and objective lenses to magnify specimens.",
+    "Total magnification = eyepiece magnification × objective magnification.",
+    "Electron microscopes give much higher magnification and resolution than light microscopes.",
+    "Resolution is the ability to see two close points as separate.",
+    "Lab safety: wear protective clothing, handle glassware and sharp tools carefully, never eat in the lab, and dispose of biological waste properly."
+  ],
+  "notes": [
+    {
+      "heading": "Parts of the microscope",
+      "body": "Eyepiece (ocular), objective lenses (×4, ×10, ×40, ×100), revolving nosepiece, stage with clips, diaphragm (controls light), mirror or lamp, coarse and fine focus knobs, arm and base.\nAlways start with the lowest power, focus with the coarse knob, then switch to higher power and use only the fine knob."
+    },
+    {
+      "heading": "Magnification and size",
+      "body": "Eyepiece ×10 and objective ×40 → total ×400.\nActual size = image size ÷ magnification. 1 mm = 1000 μm.\nLight microscope: up to about ×1500. Electron microscope: over ×500 000; specimens must be dead."
+    },
+    {
+      "heading": "Other tools and safety",
+      "body": "Hand lens, dissecting kit, Petri dishes, test tubes, quadrats, pooters, sweep nets. Follow safety rules, report accidents, and wash hands after handling specimens."
+    },
+    {
+      "heading": "Using the light microscope correctly",
+      "body": "1. Carry the microscope with **two hands** (one on the arm, one under the base).\n2. Start with the **lowest-power objective** (×4 or ×10).\n3. Place the slide on the stage and clip it.\n4. Use the **coarse focus** to bring the image into view, then the **fine focus** for sharpness.\n5. Move to higher power and use only the **fine focus**.\n6. Adjust light with the **diaphragm**.\n\n**Preparing a wet mount**: place the specimen (e.g. onion epidermis) in a drop of water or stain (iodine for plant cells, methylene blue for cheek cells), lower the cover slip at an angle to avoid **air bubbles**.\n\n**Electron microscopes** (TEM, SEM) give much higher magnification and resolution (about 0.1–1 nm) but need dead, specially prepared specimens."
+    },
+    {
+      "heading": "Magnification calculations",
+      "body": "- **Total magnification** = eyepiece × objective (×10 × ×40 = **×400**).\n- **Magnification = image size ÷ actual size** (I = A × M → 'I AM' triangle).\n- Units: 1 mm = 1 000 µm; 1 µm = 1 000 nm.\n\nExample: a cell measures 20 mm in a drawing magnified ×400. Actual size = 20 ÷ 400 = 0.05 mm = **50 µm**.\n\n**Resolution**: ability to distinguish two close points as separate. Light microscope resolution ≈ 0.2 µm."
+    },
+    {
+      "heading": "Preparing slides and drawing specimens",
+      "body": "**Making a temporary wet mount** (e.g. onion epidermis):\n1. Place a drop of water or stain on a clean slide.\n2. Peel a thin layer of onion epidermis with forceps and lay it flat in the drop.\n3. Add a drop of **iodine** (stains starch and nuclei) or **methylene blue** (for cheek cells).\n4. Lower a coverslip at an angle with a mounted needle to avoid **air bubbles**.\n5. Remove excess liquid with filter paper.\n\n**Biological drawings**:\n- Use a sharp **pencil**; clear, continuous lines; no shading.\n- Draw large (at least half a page) and in proportion.\n- Label lines with a ruler, not crossing, ending exactly on the structure.\n- Give a **title** and the **magnification** (e.g. ×400).\n\n**Calculating actual size**: actual size = image size ÷ magnification. A cell drawn 40 mm wide at ×400 is 40/400 = 0.1 mm = **100 µm**.\n**Units**: 1 mm = 1 000 µm; 1 µm = 1 000 nm. Most cells are 10–100 µm; bacteria about 1–5 µm; viruses 20–300 nm (only visible with an electron microscope)."
+    },
+    {
+      "heading": "Electron microscopes and other laboratory equipment",
+      "body": "**Light microscope**: uses light and glass lenses; maximum magnification about ×1 500, **resolution** about 200 nm; can view living cells and colours.\n**Electron microscope**: uses beams of electrons and electromagnets; magnification over ×500 000, resolution about 0.1–1 nm; specimens must be dead and in a vacuum; images are black and white (false colour can be added).\n- **TEM** (transmission): electrons pass through thin sections — shows internal structures such as mitochondria and ribosomes.\n- **SEM** (scanning): electrons bounce off surfaces — 3D images of surfaces (insect eyes, pollen grains).\n\n**Magnification vs resolution**: magnification is how many times bigger the image is; resolution is the ability to distinguish two points close together. Increasing magnification without better resolution just gives a bigger blur.\n\n**Other equipment**: hand lens (×10), dissecting microscope (low power, 3D view), beakers, test tubes, measuring cylinders, pipettes, Petri dishes, Bunsen burner, water bath, thermometer, balance, centrifuge (separates cell parts by density), autoclave (sterilises with high-pressure steam), and a quadrat/pooter for fieldwork.\n\n**Safety rules**: wear a lab coat and goggles, never taste chemicals, tie back long hair, report breakages, wash hands after handling specimens or microbes, and dispose of sharps and cultures properly."
+    },
+    {
+      "heading": "Common exam calculations",
+      "body": "- Total magnification = eyepiece × objective (×10 × ×40 = ×400).\n- Actual size = image size ÷ magnification; magnification = image ÷ actual size.\n- Convert units first: 25 mm image of a 50 µm cell → 25 000 µm ÷ 50 µm = ×500."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Magnification",
+      "formula": "M = eyepiece × objective",
+      "where": ""
+    },
+    {
+      "name": "Actual size",
+      "formula": "actual = image ÷ magnification",
+      "where": "1 mm = 1000 μm"
+    }
+  ],
+  "examples": [
+    {
+      "question": "An image of a mitochondrion is 30 mm long. Its actual length is 3 µm. Find the magnification.",
+      "solution": "30 mm = 30 000 µm. M = 30 000 ÷ 3 = ×10 000."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-lab-tools-fc1",
+      "front": "Total magnification",
+      "back": "Eyepiece × objective magnification."
+    },
+    {
+      "id": "biology-lab-tools-fc2",
+      "front": "Function of the diaphragm",
+      "back": "Controls the amount of light reaching the specimen."
+    },
+    {
+      "id": "biology-lab-tools-fc3",
+      "front": "Function of the fine focus knob",
+      "back": "Sharpens the image at high power."
+    },
+    {
+      "id": "biology-lab-tools-fc4",
+      "front": "Resolution",
+      "back": "Ability to distinguish two close points as separate."
+    },
+    {
+      "id": "biology-lab-tools-fc5",
+      "front": "Advantage of the electron microscope",
+      "back": "Much higher magnification and resolution."
+    },
+    {
+      "id": "biology-lab-tools-fc6",
+      "front": "Actual size formula",
+      "back": "Image size ÷ magnification."
+    },
+    {
+      "id": "biology-lab-tools-fc7",
+      "front": "I AM triangle",
+      "back": "Image = Actual × Magnification."
+    },
+    {
+      "id": "biology-lab-tools-fc8",
+      "front": "1 mm in µm",
+      "back": "1 000 µm."
+    },
+    {
+      "id": "biology-lab-tools-fc9",
+      "front": "Stain for plant cells",
+      "back": "Iodine solution."
+    },
+    {
+      "id": "biology-lab-tools-fc10",
+      "front": "Which focus knob at high power?",
+      "back": "Fine focus only."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A microscope has a ×10 eyepiece and a ×40 objective. Total magnification?",
+      "options": {
+        "A": "×50",
+        "B": "×4",
+        "C": "×30",
+        "D": "×400"
+      },
+      "answer": "D",
+      "explanation": "10 × 40 = 400.",
+      "id": "biology-lab-tools-q1"
+    },
+    {
+      "text": "Which part controls the amount of light reaching the specimen?",
+      "options": {
+        "A": "Eyepiece",
+        "B": "Stage clip",
+        "C": "Diaphragm",
+        "D": "Coarse knob"
+      },
+      "answer": "C",
+      "explanation": "The diaphragm adjusts light.",
+      "id": "biology-lab-tools-q2"
+    },
+    {
+      "text": "At high power you should focus using the:",
+      "options": {
+        "A": "coarse focus knob",
+        "B": "mirror",
+        "C": "nosepiece",
+        "D": "fine focus knob"
+      },
+      "answer": "D",
+      "explanation": "The coarse knob could crash the lens into the slide.",
+      "id": "biology-lab-tools-q3"
+    },
+    {
+      "text": "An image is 20 mm long at ×400. Actual size?",
+      "options": {
+        "A": "0.05 mm",
+        "B": "8000 mm",
+        "C": "0.5 mm",
+        "D": "5 mm"
+      },
+      "answer": "A",
+      "explanation": "20 ÷ 400 = 0.05 mm (50 μm).",
+      "id": "biology-lab-tools-q4"
+    },
+    {
+      "text": "Which microscope can show the inside of a mitochondrion in detail?",
+      "options": {
+        "A": "Hand lens",
+        "B": "Electron microscope",
+        "C": "Light microscope",
+        "D": "Dissecting microscope"
+      },
+      "answer": "B",
+      "explanation": "Electron microscopes have the resolution needed.",
+      "id": "biology-lab-tools-q5"
+    },
+    {
+      "text": "Eyepiece ×10 and objective ×40 give total magnification:",
+      "options": {
+        "A": "×50",
+        "B": "×4000",
+        "C": "×400",
+        "D": "×30"
+      },
+      "answer": "C",
+      "explanation": "10 × 40.",
+      "id": "biology-lab-tools-q6"
+    },
+    {
+      "text": "An image is 5 mm; magnification ×100. Actual size:",
+      "options": {
+        "A": "500 µm",
+        "B": "50 µm",
+        "C": "0.5 µm",
+        "D": "5 µm"
+      },
+      "answer": "B",
+      "explanation": "0.05 mm.",
+      "id": "biology-lab-tools-q7"
+    },
+    {
+      "text": "When focusing at high power, you should use:",
+      "options": {
+        "A": "the fine focus",
+        "B": "the coarse focus",
+        "C": "the diaphragm only",
+        "D": "the mirror only"
+      },
+      "answer": "A",
+      "explanation": "Fine focus.",
+      "id": "biology-lab-tools-q8"
+    },
+    {
+      "text": "Air bubbles under a cover slip are avoided by:",
+      "options": {
+        "A": "dropping it flat",
+        "B": "lowering it at an angle",
+        "C": "pressing hard",
+        "D": "using no water"
+      },
+      "answer": "B",
+      "explanation": "Technique.",
+      "id": "biology-lab-tools-q9"
+    },
+    {
+      "text": "Which microscope gives the highest resolution?",
+      "options": {
+        "A": "Hand lens",
+        "B": "Light microscope",
+        "C": "Stereo microscope",
+        "D": "Electron microscope"
+      },
+      "answer": "D",
+      "explanation": "Electron beam.",
+      "id": "biology-lab-tools-q10"
+    },
+    {
+      "id": "biology-lab-tools-q11",
+      "text": "One meter is equal to:",
+      "options": {
+        "A": "1000 millimeters",
+        "B": "1 millimeter",
+        "C": "10 kilometers",
+        "D": "10 millimeter"
+      },
+      "answer": "A",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-lab-tools-q12",
+      "text": "Which of the above comparison of electron and light microscope is CORRECT?",
+      "image": "assets/images/questions/biology/biology-model-2017-oeb-q2.png",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "B",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

@@ -1,0 +1,317 @@
+{
+  "id": "chemistry-redox",
+  "summary": "Oxidation and reduction: electron transfer, oxidation numbers, oxidizing and reducing agents, and balancing redox equations.",
+  "keyPoints": [
+    "Oxidation is loss of electrons (or gain of oxygen, loss of hydrogen); reduction is gain of electrons (OIL RIG).",
+    "Oxidation number rules: elements = 0; monatomic ions = their charge; O usually −2; H usually +1; the sum in a compound is 0.",
+    "Oxidation means an increase in oxidation number; reduction a decrease.",
+    "The oxidizing agent is reduced; the reducing agent is oxidized.",
+    "Redox equations are balanced by the half-reaction (ion–electron) or oxidation-number method."
+  ],
+  "notes": [
+    {
+      "heading": "Oxidation numbers",
+      "body": "Find Mn in KMnO₄: +1 + Mn + 4(−2) = 0 → Mn = +7. S in H₂SO₄: 2 + S − 8 = 0 → S = +6. In peroxides (H₂O₂) O is −1; in metal hydrides (NaH) H is −1."
+    },
+    {
+      "heading": "Identifying redox",
+      "body": "Zn + Cu²⁺ → Zn²⁺ + Cu: Zn 0 → +2 (oxidized, reducing agent); Cu +2 → 0 (reduced, oxidizing agent).\nCommon oxidizing agents: O₂, Cl₂, KMnO₄, K₂Cr₂O₇, H₂O₂. Reducing agents: H₂, C, CO, reactive metals.\nDisproportionation: the same element is both oxidized and reduced (2H₂O₂ → 2H₂O + O₂)."
+    },
+    {
+      "heading": "Balancing by half-reactions (acid solution)",
+      "body": "1. Split into oxidation and reduction halves.\n2. Balance atoms other than O and H.\n3. Balance O with H₂O, then H with H⁺.\n4. Balance charge with electrons.\n5. Multiply so electrons cancel; add.\nExample: MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O, and Fe²⁺ → Fe³⁺ + e⁻ (×5)."
+    },
+    {
+      "heading": "Oxidation number rules and practice",
+      "body": "**Rules for assigning oxidation numbers**:\n1. Uncombined elements = **0** (Na, O₂, Cl₂).\n2. Monatomic ion = its charge (Na⁺ = +1, Cl⁻ = −1).\n3. **O** is usually **−2** (−1 in peroxides like H₂O₂; +2 in OF₂).\n4. **H** is usually **+1** (−1 in metal hydrides like NaH).\n5. Group 1 = +1, group 2 = +2, F = −1 always.\n6. The sum = 0 for a neutral compound, = the charge for an ion.\n\nExamples:\n- S in H₂SO₄: 2(+1) + S + 4(−2) = 0 → **S = +6**.\n- Mn in KMnO₄: +1 + Mn − 8 = 0 → **Mn = +7**.\n- Cr in Cr₂O₇²⁻: 2Cr − 14 = −2 → **Cr = +6**.\n- N in NH₄⁺: N + 4 = +1 → **N = −3**.\n\n**OIL RIG**: **O**xidation **I**s **L**oss (of electrons) / increase in oxidation number; **R**eduction **I**s **G**ain / decrease.\n- **Oxidising agent**: gets reduced (takes electrons) — O₂, Cl₂, KMnO₄, K₂Cr₂O₇, conc. HNO₃.\n- **Reducing agent**: gets oxidised (gives electrons) — metals, H₂, C, CO."
+    },
+    {
+      "heading": "Balancing redox equations in basic solution and disproportionation",
+      "body": "**Half-reaction method (acidic solution)** — summary: balance atoms other than O and H → add **H₂O** for O → add **H⁺** for H → add **e⁻** for charge → equalise electrons → add and cancel.\n\n**In basic solution**: balance as if acidic, then **add OH⁻ to both sides** to neutralise each H⁺ (H⁺ + OH⁻ → H₂O), and cancel water.\nExample: MnO₄⁻ + I⁻ → MnO₂ + I₂ (basic):\n- Reduction: MnO₄⁻ + 4H⁺ + 3e⁻ → MnO₂ + 2H₂O\n- Oxidation: 2I⁻ → I₂ + 2e⁻\n- ×2 and ×3: 2MnO₄⁻ + 8H⁺ + 6I⁻ → 2MnO₂ + 3I₂ + 4H₂O\n- Add 8OH⁻: **2MnO₄⁻ + 4H₂O + 6I⁻ → 2MnO₂ + 3I₂ + 8OH⁻**\n\n**Disproportionation**: the same element is both oxidised and reduced.\n- Cl₂ + 2NaOH → NaCl + NaOCl + H₂O (Cl: 0 → −1 and +1) — making bleach.\n- 2H₂O₂ → 2H₂O + O₂ (O: −1 → −2 and 0).\n\n**Redox titrations**: KMnO₄ (purple → colourless Mn²⁺, acts as its own indicator) with Fe²⁺: MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O (mole ratio **1 : 5**)."
+    },
+    {
+      "heading": "Redox in everyday life and industry",
+      "body": "**OIL RIG**: **O**xidation **I**s **L**oss (of electrons), **R**eduction **I**s **G**ain. Oxidation also means gaining oxygen, losing hydrogen, or an increase in oxidation number.\n- **Oxidising agent**: gets **reduced** (accepts electrons) — e.g. O₂, Cl₂, KMnO₄, K₂Cr₂O₇, H₂O₂, concentrated HNO₃.\n- **Reducing agent**: gets **oxidised** (donates electrons) — e.g. metals, H₂, C, CO, H₂S, SO₂.\n\n**Everyday redox**:\n- **Combustion** of wood, charcoal, kerosene and LPG (fuel oxidised, oxygen reduced).\n- **Respiration**: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O (glucose oxidised); **photosynthesis** is the reverse (CO₂ reduced).\n- **Rusting**: 4Fe + 3O₂ + xH₂O → 2Fe₂O₃·xH₂O (iron oxidised).\n- **Bleaching** with sodium hypochlorite (*berekina* bleach) — oxidises coloured compounds.\n- **Batteries** — redox reactions produce electricity; **charging** a car battery reverses them.\n- **Browning of cut fruit** (oxidation by enzymes and air); antioxidants like vitamin C slow it.\n- **Breathalyser tests**: orange dichromate(VI) is reduced to green Cr³⁺ by ethanol.\n- **Photography** and **developing films**.\n\n**Industrial redox**:\n- **Extracting metals**: iron oxide reduced by CO in a blast furnace; aluminium oxide reduced by electrolysis; copper from sulfide ores.\n- **Haber process** (N₂ reduced to NH₃), **Contact process** (SO₂ oxidised to SO₃).\n- **Chlorine production** by electrolysis of brine (Cl⁻ oxidised).\n- **Water treatment**: chlorine oxidises bacteria and organic matter.\n\n**Redox titrations**: potassium manganate(VII) (purple, self-indicating — becomes colourless Mn²⁺ in acid) is used to find the concentration of Fe²⁺, H₂O₂ or ethanedioate: MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O — mole ratio **1 : 5**.\n\n**Example**: 20.0 mL of 0.020 M KMnO₄ reacts with 25.0 mL of Fe²⁺ solution. Moles MnO₄⁻ = 4.0 × 10⁻⁴ → moles Fe²⁺ = 2.0 × 10⁻³ → [Fe²⁺] = **0.080 M**."
+    }
+  ],
+  "examples": [
+    {
+      "question": "Identify the oxidising and reducing agents: Fe₂O₃ + 3CO → 2Fe + 3CO₂.",
+      "solution": "Fe: +3 → 0 (reduced), so Fe₂O₃ is the oxidising agent. C: +2 → +4 (oxidised), so CO is the reducing agent."
+    },
+    {
+      "question": "20.0 mL of 0.020 M KMnO₄ reacts with Fe²⁺ solution. How many moles of Fe²⁺ reacted?",
+      "solution": "n(MnO₄⁻) = 0.020 × 0.0200 = 4.0 × 10⁻⁴ mol. Ratio 1 : 5 → n(Fe²⁺) = 2.0 × 10⁻³ mol."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-redox-fc1",
+      "front": "OIL RIG",
+      "back": "Oxidation Is Loss, Reduction Is Gain (of electrons)."
+    },
+    {
+      "id": "chemistry-redox-fc2",
+      "front": "Oxidation number of an uncombined element",
+      "back": "Zero."
+    },
+    {
+      "id": "chemistry-redox-fc3",
+      "front": "Oxidation number of Mn in KMnO₄",
+      "back": "+7."
+    },
+    {
+      "id": "chemistry-redox-fc4",
+      "front": "Oxidizing agent",
+      "back": "The substance that is reduced (accepts electrons)."
+    },
+    {
+      "id": "chemistry-redox-fc5",
+      "front": "Reducing agent",
+      "back": "The substance that is oxidized (donates electrons)."
+    },
+    {
+      "id": "chemistry-redox-fc6",
+      "front": "Disproportionation",
+      "back": "One element is both oxidized and reduced in the same reaction."
+    },
+    {
+      "id": "chemistry-redox-fc7",
+      "front": "Oxidation number of O in H₂O₂",
+      "back": "−1."
+    },
+    {
+      "id": "chemistry-redox-fc8",
+      "front": "Oxidising agent",
+      "back": "Substance that is reduced (gains electrons)."
+    },
+    {
+      "id": "chemistry-redox-fc9",
+      "front": "MnO₄⁻ : Fe²⁺ mole ratio",
+      "back": "1 : 5."
+    }
+  ],
+  "questions": [
+    {
+      "text": "What is the oxidation number of Cr in K₂Cr₂O₇?",
+      "options": {
+        "A": "+3",
+        "B": "+6",
+        "C": "+7",
+        "D": "+12"
+      },
+      "answer": "B",
+      "explanation": "2(+1) + 2Cr + 7(−2) = 0 → Cr = +6.",
+      "id": "chemistry-redox-q1"
+    },
+    {
+      "text": "In 2Na + Cl₂ → 2NaCl, which is oxidized?",
+      "options": {
+        "A": "Na",
+        "B": "Cl₂",
+        "C": "NaCl",
+        "D": "Neither"
+      },
+      "answer": "A",
+      "explanation": "Na goes from 0 to +1 (loses an electron).",
+      "id": "chemistry-redox-q2"
+    },
+    {
+      "text": "In CuO + H₂ → Cu + H₂O, the oxidizing agent is:",
+      "options": {
+        "A": "H₂",
+        "B": "Cu",
+        "C": "CuO",
+        "D": "H₂O"
+      },
+      "answer": "C",
+      "explanation": "CuO is reduced (Cu +2 → 0), so it is the oxidizing agent.",
+      "id": "chemistry-redox-q3"
+    },
+    {
+      "text": "Reduction can be described as:",
+      "options": {
+        "A": "loss of electrons",
+        "B": "gain of electrons",
+        "C": "gain of oxygen",
+        "D": "increase in oxidation number"
+      },
+      "answer": "B",
+      "explanation": "RIG: reduction is gain.",
+      "id": "chemistry-redox-q4"
+    },
+    {
+      "text": "How many electrons are needed in the half-equation MnO₄⁻ → Mn²⁺?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "7",
+        "D": "5"
+      },
+      "answer": "D",
+      "explanation": "Mn changes from +7 to +2.",
+      "id": "chemistry-redox-q5"
+    },
+    {
+      "text": "Which is NOT a redox reaction?",
+      "options": {
+        "A": "Mg + 2HCl → MgCl₂ + H₂",
+        "B": "2H₂ + O₂ → 2H₂O",
+        "C": "NaOH + HCl → NaCl + H₂O",
+        "D": "Fe₂O₃ + 3CO → 2Fe + 3CO₂"
+      },
+      "answer": "C",
+      "explanation": "No oxidation numbers change in neutralisation.",
+      "id": "chemistry-redox-q6"
+    },
+    {
+      "text": "The oxidation number of S in SO₂ is:",
+      "options": {
+        "A": "+4",
+        "B": "+2",
+        "C": "+6",
+        "D": "−2"
+      },
+      "answer": "A",
+      "explanation": "S − 4 = 0.",
+      "id": "chemistry-redox-q7"
+    },
+    {
+      "text": "The oxidation number of Cr in K₂Cr₂O₇ is:",
+      "options": {
+        "A": "+3",
+        "B": "+7",
+        "C": "+12",
+        "D": "+6"
+      },
+      "answer": "D",
+      "explanation": "2 + 2Cr − 14 = 0.",
+      "id": "chemistry-redox-q8"
+    },
+    {
+      "text": "In Zn + Cu²⁺ → Zn²⁺ + Cu, the reducing agent is:",
+      "options": {
+        "A": "Cu²⁺",
+        "B": "Zn²⁺",
+        "C": "Cu",
+        "D": "Zn"
+      },
+      "answer": "D",
+      "explanation": "Zn loses electrons.",
+      "id": "chemistry-redox-q9"
+    },
+    {
+      "text": "The oxidation number of O in H₂O₂ is:",
+      "options": {
+        "A": "−2",
+        "B": "0",
+        "C": "−1",
+        "D": "+1"
+      },
+      "answer": "C",
+      "explanation": "Peroxide.",
+      "id": "chemistry-redox-q10"
+    },
+    {
+      "text": "Cl₂ + 2NaOH → NaCl + NaOCl + H₂O is an example of:",
+      "options": {
+        "A": "neutralisation only",
+        "B": "disproportionation",
+        "C": "decomposition",
+        "D": "combustion"
+      },
+      "answer": "B",
+      "explanation": "Cl: 0 → −1, +1.",
+      "id": "chemistry-redox-q11"
+    },
+    {
+      "text": "Reduction is:",
+      "options": {
+        "A": "gain of electrons",
+        "B": "loss of electrons",
+        "C": "gain of oxygen",
+        "D": "increase in oxidation number"
+      },
+      "answer": "A",
+      "explanation": "RIG.",
+      "id": "chemistry-redox-q12"
+    },
+    {
+      "id": "chemistry-redox-q13",
+      "text": "Which of the following is correct about oxidation-reduction reaction?",
+      "options": {
+        "A": "Oxidation reaction is takes place by losing of electron",
+        "B": "Electron is always transferred from oxidizing agent to reducing agent",
+        "C": "Reduction is takes place by increasing its oxidation number",
+        "D": "The reaction is takes place without transferring of electron."
+      },
+      "answer": "A",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-redox-q14",
+      "text": "A species that acts as an oxidizing agent in a redox reaction is itself:",
+      "options": {
+        "A": "Oxidized and loses electrons.",
+        "B": "Reduced and gains electrons.",
+        "C": "Reduced and loses electrons.",
+        "D": "Oxidized and gains electrons."
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-redox-q15",
+      "text": "What is the oxidation state of Manganese (Mn) in the permanganate ion, MnO4 -?",
+      "options": {
+        "A": "+2",
+        "B": "+4",
+        "C": "+6",
+        "D": "+7"
+      },
+      "answer": "D",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-redox-q16",
+      "text": "When balancing redox reactions in acidic solution, after balancing atoms other than O and H, oxygen atoms are typically balanced by adding:",
+      "options": {
+        "A": "H2O molecules to the side deficient in oxygen.",
+        "B": "OH- ions to the side deficient in oxygen.",
+        "C": "O2 gas to the side deficient in oxygen.",
+        "D": "Electrons to the side deficient in oxygen."
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-redox-q17",
+      "text": "When a substance undergoes reduction, its oxidation number will typically:",
+      "options": {
+        "A": "Increase.",
+        "B": "Decrease.",
+        "C": "Remain the same.",
+        "D": "Become zero."
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-redox-q18",
+      "text": "Which of the following reactions is an example of an oxidation-reduction reaction?",
+      "options": {
+        "A": "HCl(aq) + NaOH(aq) → NaCl(aq) + H2O(l)",
+        "B": "AgNO3(aq) + NaCl(aq) → AgCl(s) + NaNO3(aq)",
+        "C": "Zn(s) + CuSO4(aq) → ZnSO4(aq) + Cu(s)",
+        "D": "CaCO3(s) → CaO(s) + CO2(g)"
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

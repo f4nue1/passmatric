@@ -1,0 +1,344 @@
+{
+  "id": "mathematics-frequency-curves-sampling",
+  "summary": "Frequency curves (symmetric and skewed, normal curve), and sampling techniques: random, systematic, stratified and cluster sampling.",
+  "keyPoints": [
+    "A symmetric distribution has mean = median = mode; the normal curve is bell-shaped.",
+    "Positively (right) skewed: long tail to the right, mean > median > mode.",
+    "Negatively (left) skewed: long tail to the left, mean < median < mode.",
+    "In a normal distribution about 68% of data lie within 1σ of the mean, 95% within 2σ and 99.7% within 3σ.",
+    "Sampling methods: simple random, systematic (every kth), stratified (by subgroups), cluster (whole groups); convenience sampling may be biased."
+  ],
+  "notes": [
+    {
+      "heading": "Sampling details",
+      "body": "Simple random: every member has an equal chance (lottery, random numbers). Systematic: choose a random start, then every kth item. Stratified: divide the population into strata (e.g. regions, grades) and sample from each in proportion. Cluster: randomly choose whole groups (e.g. schools)."
+    },
+    {
+      "heading": "Bias and errors",
+      "body": "Sampling error is the natural difference between a sample statistic and the population parameter. Bias comes from poor methods (non-response, leading questions, unrepresentative samples). Larger, random samples reduce error."
+    },
+    {
+      "heading": "Shapes of distributions",
+      "body": "- **Symmetric (normal, bell-shaped)**: mean = median = mode.\n- **Positively (right) skewed**: long tail to the **right**; mean > median > mode (e.g. incomes).\n- **Negatively (left) skewed**: long tail to the **left**; mean < median < mode (e.g. scores on an easy test).\n- **Uniform**: all values equally frequent.\n- **Bimodal**: two peaks.\n\n**Normal distribution** (empirical rule): about **68%** of data within 1 SD of the mean, **95%** within 2 SD, **99.7%** within 3 SD."
+    },
+    {
+      "heading": "Ogives and percentiles",
+      "body": "An **ogive** (cumulative frequency curve) plots cumulative frequency against **upper class boundaries**.\n- **Median**: read at CF = n/2.\n- **Q₁** at n/4, **Q₃** at 3n/4; IQR = Q₃ − Q₁.\n- **Percentile** Pₖ at CF = kn/100 (P₉₀ → 90% of the data is below it).\n\n**Sampling errors and bias**:\n- **Sampling error**: natural difference between a sample statistic and the population parameter (smaller with larger samples).\n- **Bias**: systematic error — e.g. surveying only urban households about rural incomes, leading questions, low response rates."
+    },
+    {
+      "heading": "Shapes of distributions and what they tell us",
+      "body": "A **frequency curve** is a smooth curve drawn through a frequency polygon; it shows the overall **shape** of a distribution.\n\n**Symmetric (bell-shaped / normal)**: the left and right halves mirror each other; mean = median = mode at the centre. Examples: heights of adults, measurement errors, many exam scores.\n\n**Positively (right) skewed**: a long tail to the **right**; most values are low with a few very high ones. Mean > median > mode. Examples: household income, number of cars per family, waiting times.\n\n**Negatively (left) skewed**: a long tail to the **left**. Mean < median < mode. Examples: scores on a very easy test, age at retirement.\n\n**Other shapes**:\n- **Uniform (rectangular)**: all values about equally frequent (rolling a fair die many times).\n- **Bimodal**: two peaks — often means two different groups have been mixed (e.g. heights of men and women together).\n- **J-shaped / reverse J**: frequency rises or falls steadily.\n\n**Pearson's coefficient of skewness** = 3(mean − median)/σ: positive → right skew, negative → left skew, near 0 → roughly symmetric.\nMean 52, median 48, σ = 10 → skewness = 1.2 (positively skewed).\n\n**Kurtosis** describes peakedness: tall and narrow (leptokurtic) vs flat (platykurtic).\n\n**Reading an ogive**: a steep section means many values in that range; a flat section means few. The median is at n/2 on the cumulative-frequency axis and percentiles at the matching fractions."
+    },
+    {
+      "heading": "Sampling methods and avoiding bias",
+      "body": "A **population** is the whole group of interest; a **sample** is the part actually studied. A **parameter** describes a population (μ, σ); a **statistic** describes a sample (x̄, s).\n\n**Why sample?** A census is costly and slow; some tests destroy the item (testing light bulbs to failure); a well-chosen sample can be very accurate.\n\n**Random (probability) sampling methods**:\n- **Simple random**: every member has an equal chance — lottery method or random number tables/generators.\n- **Systematic**: choose every k-th item after a random start (k = N/n). From 1 000 students choosing 50: k = 20; start at random between 1 and 20, e.g. 7, 27, 47, …\n- **Stratified**: split the population into groups (strata) such as grade or gender, then sample from each **in proportion**. A school has 600 boys and 400 girls; a sample of 50 → **30 boys and 20 girls**.\n- **Cluster**: divide into clusters (e.g. kebeles or classrooms), randomly select whole clusters, and survey everyone in them — cheap for spread-out populations.\n- **Multi-stage**: regions → woredas → households.\n\n**Non-random methods**:\n- **Convenience**: whoever is easy to reach (biased).\n- **Quota**: fill fixed numbers per category, not randomly chosen.\n- **Purposive/judgement** and **snowball** (participants recruit others — used for hard-to-reach groups).\n\n**Sources of bias and error**:\n- **Selection bias**: an unrepresentative sample (surveying only students in Addis Ababa about national exam preparation).\n- **Non-response bias**: people who reply differ from those who don't.\n- **Response bias**: leading questions, or people giving socially acceptable answers.\n- **Sampling error**: natural variation between samples — it decreases as the sample size increases.\n\n**Good practice**: random selection, a large enough sample, neutral questions, and follow-up of non-responders."
+    }
+  ],
+  "examples": [
+    {
+      "question": "Test scores are normally distributed with mean 60 and SD 8. What percentage of students scored between 44 and 76?",
+      "solution": "44 = 60 − 2(8), 76 = 60 + 2(8) → within 2 SD → about 95%."
+    },
+    {
+      "question": "In an ogive for 80 students, at which cumulative frequencies do you read Q₁, the median and Q₃?",
+      "solution": "Q₁ at 20, median at 40, Q₃ at 60."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-frequency-curves-sampling-fc1",
+      "front": "Normal curve",
+      "back": "Symmetric bell-shaped distribution."
+    },
+    {
+      "id": "mathematics-frequency-curves-sampling-fc2",
+      "front": "Positively skewed",
+      "back": "Tail to the right; mean > median."
+    },
+    {
+      "id": "mathematics-frequency-curves-sampling-fc3",
+      "front": "Negatively skewed",
+      "back": "Tail to the left; mean < median."
+    },
+    {
+      "id": "mathematics-frequency-curves-sampling-fc4",
+      "front": "68–95–99.7 rule",
+      "back": "Percent of data within 1, 2, 3 standard deviations."
+    },
+    {
+      "id": "mathematics-frequency-curves-sampling-fc5",
+      "front": "Stratified sampling",
+      "back": "Sampling from each subgroup in proportion."
+    },
+    {
+      "id": "mathematics-frequency-curves-sampling-fc6",
+      "front": "Systematic sampling",
+      "back": "Selecting every kth member after a random start."
+    },
+    {
+      "id": "mathematics-frequency-curves-sampling-fc7",
+      "front": "Cluster sampling",
+      "back": "Randomly selecting whole groups."
+    },
+    {
+      "id": "mathematics-frequency-curves-sampling-fc8",
+      "front": "Symmetric distribution",
+      "back": "Mean = median = mode."
+    },
+    {
+      "id": "mathematics-frequency-curves-sampling-fc9",
+      "front": "Positive skew",
+      "back": "Tail to the right; mean > median."
+    },
+    {
+      "id": "mathematics-frequency-curves-sampling-fc10",
+      "front": "Empirical rule (2 SD)",
+      "back": "About 95% of data."
+    },
+    {
+      "id": "mathematics-frequency-curves-sampling-fc11",
+      "front": "Ogive uses",
+      "back": "Upper class boundaries."
+    },
+    {
+      "id": "mathematics-frequency-curves-sampling-fc12",
+      "front": "Sampling bias",
+      "back": "Systematic error in how a sample is chosen."
+    }
+  ],
+  "questions": [
+    {
+      "text": "In a positively skewed distribution:",
+      "options": {
+        "A": "mean < median",
+        "B": "mean = median",
+        "C": "mean > median",
+        "D": "mode > mean"
+      },
+      "answer": "C",
+      "explanation": "The long right tail pulls the mean up.",
+      "id": "mathematics-frequency-curves-sampling-q1"
+    },
+    {
+      "text": "Scores are normal with mean 60 and σ = 10. About what percentage score between 50 and 70?",
+      "options": {
+        "A": "50%",
+        "B": "95%",
+        "C": "99.7%",
+        "D": "68%"
+      },
+      "answer": "D",
+      "explanation": "Within 1σ.",
+      "id": "mathematics-frequency-curves-sampling-q2"
+    },
+    {
+      "text": "Selecting every 10th student from a list after a random start is:",
+      "options": {
+        "A": "random sampling",
+        "B": "stratified sampling",
+        "C": "systematic sampling",
+        "D": "cluster sampling"
+      },
+      "answer": "C",
+      "explanation": "Fixed interval.",
+      "id": "mathematics-frequency-curves-sampling-q3"
+    },
+    {
+      "text": "A school samples students from each grade in proportion to grade size. This is:",
+      "options": {
+        "A": "cluster",
+        "B": "stratified",
+        "C": "convenience",
+        "D": "systematic"
+      },
+      "answer": "B",
+      "explanation": "Grades are strata.",
+      "id": "mathematics-frequency-curves-sampling-q4"
+    },
+    {
+      "text": "For a symmetric distribution:",
+      "options": {
+        "A": "mean > mode",
+        "B": "median < mode",
+        "C": "mode is undefined",
+        "D": "mean = median = mode"
+      },
+      "answer": "D",
+      "explanation": "All coincide.",
+      "id": "mathematics-frequency-curves-sampling-q5"
+    },
+    {
+      "text": "Incomes in a country are usually:",
+      "options": {
+        "A": "positively skewed",
+        "B": "symmetric",
+        "C": "negatively skewed",
+        "D": "uniform"
+      },
+      "answer": "A",
+      "explanation": "Few very high.",
+      "id": "mathematics-frequency-curves-sampling-q6"
+    },
+    {
+      "text": "In a normal distribution, about 68% of data lie within:",
+      "options": {
+        "A": "2 SD",
+        "B": "3 SD",
+        "C": "the IQR",
+        "D": "1 SD of the mean"
+      },
+      "answer": "D",
+      "explanation": "Empirical rule.",
+      "id": "mathematics-frequency-curves-sampling-q7"
+    },
+    {
+      "text": "For a negatively skewed distribution:",
+      "options": {
+        "A": "mean < median",
+        "B": "mean > median",
+        "C": "mean = mode",
+        "D": "no mode"
+      },
+      "answer": "A",
+      "explanation": "Tail left.",
+      "id": "mathematics-frequency-curves-sampling-q8"
+    },
+    {
+      "text": "With 120 data values, the median on an ogive is read at CF =",
+      "options": {
+        "A": "30",
+        "B": "90",
+        "C": "60",
+        "D": "120"
+      },
+      "answer": "C",
+      "explanation": "n/2.",
+      "id": "mathematics-frequency-curves-sampling-q9"
+    },
+    {
+      "text": "Surveying only students in the library about how much they read is likely to be:",
+      "options": {
+        "A": "unbiased",
+        "B": "biased",
+        "C": "random",
+        "D": "a census"
+      },
+      "answer": "B",
+      "explanation": "Selection bias.",
+      "id": "mathematics-frequency-curves-sampling-q10"
+    },
+    {
+      "id": "mathematics-frequency-curves-sampling-q11",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q24.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "mathematics-frequency-curves-sampling-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q6.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "Sampling interval k = N/n = 54000/6000 = 9. After unit 4 the next is 4 + 9 = 13.",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-frequency-curves-sampling-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q24.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-frequency-curves-sampling-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q29.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-frequency-curves-sampling-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q30.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "Q₃ − median = 20 = median − Q₁, so Bowley's skewness is 0 and the distribution is symmetrical.",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-frequency-curves-sampling-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q45.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-frequency-curves-sampling-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q47.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-frequency-curves-sampling-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q50.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

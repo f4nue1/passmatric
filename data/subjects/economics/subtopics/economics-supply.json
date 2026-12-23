@@ -1,0 +1,238 @@
+{
+  "id": "economics-supply",
+  "summary": "Supply, the law of supply, the supply schedule and curve, determinants of supply, and shifts vs movements.",
+  "keyPoints": [
+    "Supply is the quantity producers are willing and able to sell at each price in a given period.",
+    "Law of supply: ceteris paribus, as price rises, quantity supplied rises (direct relationship).",
+    "Determinants: cost of inputs, technology, prices of related goods, number of sellers, taxes and subsidies, expectations, weather.",
+    "A change in price → movement along the supply curve; other determinants → shift of the curve.",
+    "Market supply is the horizontal sum of individual firms' supplies."
+  ],
+  "notes": [
+    {
+      "heading": "Shifts",
+      "body": "Supply increases (shifts right) with better technology, lower input costs, subsidies, more firms or good weather. Supply decreases (shifts left) with higher costs, taxes, drought or fewer firms."
+    },
+    {
+      "heading": "Exceptions",
+      "body": "Some goods have fixed supply (land, antiques); labour supply may bend backward at high wages."
+    },
+    {
+      "heading": "Why the supply curve slopes upward",
+      "body": "1. **Profit motive**: higher prices make production more profitable.\n2. **Rising marginal cost**: producing more usually costs more per extra unit (law of diminishing returns), so producers need a higher price.\n3. **New producers** enter when prices are high.\n4. Producers shift resources from other goods to this one."
+    },
+    {
+      "heading": "Supply function and schedule",
+      "body": "**Supply function**: Qs = f(P, C, T, Pr, N, E, W) — own price, input costs, technology, prices of related goods, number of firms, expectations, weather, taxes/subsidies.\n\nA linear form: Qs = c + dP (d > 0).\n\nExample: Qs = −20 + 4P\n- P = 10 → Qs = 20\n- P = 15 → Qs = 40\n- P = 5 → Qs = 0 (minimum price at which producers start supplying)."
+    },
+    {
+      "heading": "Related goods in supply",
+      "body": "- **Competitive supply** (substitutes in production): land can grow teff **or** wheat. If the price of wheat rises, farmers switch, so the **supply of teff falls**.\n- **Joint supply**: two goods produced together — beef and hides, petrol and diesel. If more beef is produced (because its price rises), the **supply of hides rises**.\n\nExpectations: if sellers expect prices to rise, they may **hold back** supply now (current supply falls)."
+    },
+    {
+      "heading": "Determinants of supply and the supply function",
+      "body": "**Supply** is the quantity of a good or service that producers are **willing and able** to offer for sale at various prices during a given period, *ceteris paribus*.\n\n**The law of supply**: other things being equal, as the **price rises**, the **quantity supplied rises**, and as price falls, quantity supplied falls — a **direct (positive) relationship**.\n\n**Supply function**: Qs = f(P, C, T, Pr, G, E, N, W, …):\n- **P** — the good's own price (movement **along** the supply curve).\n- **C** — **costs of production** (prices of inputs: wages, raw materials, fuel, fertiliser, rent, interest). Higher costs → supply **decreases** (shifts left).\n- **T** — **technology**: better technology lowers costs and **increases** supply (e.g. improved seeds, irrigation, mechanisation).\n- **Pr** — prices of **other goods** the firm could produce: if the price of teff rises, farmers may shift land from wheat to teff, reducing the supply of wheat (**competitive supply**); **joint supply** — producing beef also produces hides, so more beef means more hides.\n- **G** — **government policy**: taxes (indirect taxes reduce supply), **subsidies** (increase supply), regulations, quotas, import restrictions.\n- **E** — producers' **expectations** of future prices: if they expect prices to rise, they may hold back supply now (hoarding).\n- **N** — **number of sellers** in the market.\n- **W** — **weather and natural conditions**, especially important for agriculture: drought reduces supply; good rains increase it.\n- Others: political stability, conflict and transport disruptions (roads blocked), and the prices of foreign currency for imported inputs.\n\n**Linear supply equation**: **Qs = c + dP** (with d > 0).\n- Example: Qs = –20 + 10P. At P = 4, Qs = 20; at P = 10, Qs = 80. At P = 2, Qs = 0 (the minimum price at which sellers supply anything)."
+    },
+    {
+      "heading": "Supply in practice: schedules, shifts and time periods",
+      "body": "**Supply schedule** for tomatoes in a market:\n\n- Price 10 birr/kg → 100 kg\n- Price 15 birr/kg → 150 kg\n- Price 20 birr/kg → 200 kg\n- Price 25 birr/kg → 250 kg\n\nPlotting these points gives an **upward-sloping supply curve**.\n\n**Market supply**: the **horizontal sum** of the supply curves of all individual sellers.\n\n**Movement along vs shift — practice**:\n1. The price of coffee rises → **extension** of supply (movement up the curve).\n2. Fertiliser prices rise → supply of maize **shifts left**.\n3. A new irrigation scheme → supply of vegetables **shifts right**.\n4. Government imposes a tax per unit → supply **shifts left (upward)** by the amount of the tax.\n5. Government gives a subsidy per unit → supply **shifts right (downward)**.\n6. Drought → agricultural supply **shifts left**.\n7. More firms enter the market → supply **shifts right**.\n\n**Terms**:\n- **Extension / contraction of supply**: change in quantity supplied caused by a change in the good's own price.\n- **Increase / decrease in supply**: shift of the entire curve caused by non-price factors.\n\n**Supply and time**:\n- **Market (very short) period**: supply is fixed — e.g. fish already brought to market or perishable vegetables on a market day; the supply curve is **vertical (perfectly inelastic)**.\n- **Short run**: firms can increase output by using existing factories more intensively (more labour, overtime), but cannot build new capacity.\n- **Long run**: all factors can change — new firms enter, new plants are built — so supply is **more elastic**.\n\n**Exceptions to the law of supply** (backward-bending or unusual supply):\n- **Labour supply**: at very high wages, some workers may choose **more leisure** and work fewer hours (the income effect outweighs the substitution effect).\n- **Agricultural products** in the short run, where output depends on weather rather than price.\n- **Perishable goods** that must be sold quickly, even at low prices.\n- **Sellers in urgent need of cash** may sell more when prices fall.\n- **Expectations**: if prices are expected to fall further, sellers may sell more now."
+    }
+  ],
+  "examples": [
+    {
+      "question": "Qs = −10 + 5P. (a) Find Qs at P = 8. (b) At what price does supply start? (c) After a subsidy supply becomes Qs = 5 + 5P. Find Qs at P = 8.",
+      "solution": "(a) Qs = −10 + 40 = 30.\n(b) 0 = −10 + 5P → P = 2.\n(c) Qs = 5 + 40 = 45 — supply increased (shifted right) by 15 at every price."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "economics-supply-fc1",
+      "front": "Supply",
+      "back": "Quantity producers are willing and able to sell at each price."
+    },
+    {
+      "id": "economics-supply-fc2",
+      "front": "Law of supply",
+      "back": "Price and quantity supplied move in the same direction."
+    },
+    {
+      "id": "economics-supply-fc3",
+      "front": "Effect of improved technology on supply",
+      "back": "Supply shifts right."
+    },
+    {
+      "id": "economics-supply-fc4",
+      "front": "Effect of a tax on producers",
+      "back": "Supply shifts left."
+    },
+    {
+      "id": "economics-supply-fc5",
+      "front": "Effect of drought on agricultural supply",
+      "back": "Supply shifts left."
+    },
+    {
+      "id": "economics-supply-fc6",
+      "front": "Market supply",
+      "back": "Sum of all firms' supplies at each price."
+    },
+    {
+      "id": "economics-supply-fc7",
+      "front": "Competitive supply",
+      "back": "Goods that compete for the same resources (teff or wheat)."
+    },
+    {
+      "id": "economics-supply-fc8",
+      "front": "Joint supply",
+      "back": "Goods produced together (beef and hides)."
+    },
+    {
+      "id": "economics-supply-fc9",
+      "front": "Linear supply function",
+      "back": "Qs = c + dP."
+    },
+    {
+      "id": "economics-supply-fc10",
+      "front": "Effect of expected price rise on current supply",
+      "back": "Current supply falls (sellers hold stock)."
+    },
+    {
+      "id": "economics-supply-fc11",
+      "front": "Why supply slopes upward",
+      "back": "Higher prices increase profit and cover rising marginal cost."
+    }
+  ],
+  "questions": [
+    {
+      "text": "The law of supply states that as price rises, quantity supplied:",
+      "options": {
+        "A": "falls",
+        "B": "rises",
+        "C": "stays constant",
+        "D": "becomes zero"
+      },
+      "answer": "B",
+      "explanation": "Direct relationship.",
+      "id": "economics-supply-q1"
+    },
+    {
+      "text": "Which shifts the supply curve to the right?",
+      "options": {
+        "A": "Higher input costs",
+        "B": "New taxes",
+        "C": "Drought",
+        "D": "Better technology"
+      },
+      "answer": "D",
+      "explanation": "Lower costs.",
+      "id": "economics-supply-q2"
+    },
+    {
+      "text": "A drought affecting teff production will:",
+      "options": {
+        "A": "decrease teff supply",
+        "B": "increase teff supply",
+        "C": "increase teff demand",
+        "D": "not affect supply"
+      },
+      "answer": "A",
+      "explanation": "Shifts left.",
+      "id": "economics-supply-q3"
+    },
+    {
+      "text": "A government subsidy to producers:",
+      "options": {
+        "A": "decreases supply",
+        "B": "has no effect",
+        "C": "increases supply",
+        "D": "shifts demand left"
+      },
+      "answer": "C",
+      "explanation": "Lower cost.",
+      "id": "economics-supply-q4"
+    },
+    {
+      "text": "A change in the good's own price causes:",
+      "options": {
+        "A": "a shift in supply",
+        "B": "a movement along the supply curve",
+        "C": "a shift in demand",
+        "D": "a new market"
+      },
+      "answer": "B",
+      "explanation": "Movement along.",
+      "id": "economics-supply-q5"
+    },
+    {
+      "text": "Qs = −10 + 5P. At P = 6, quantity supplied is:",
+      "options": {
+        "A": "30",
+        "B": "20",
+        "C": "40",
+        "D": "10"
+      },
+      "answer": "B",
+      "explanation": "−10 + 30.",
+      "id": "economics-supply-q6"
+    },
+    {
+      "text": "If the price of wheat rises, the supply of teff (grown on the same land) will:",
+      "options": {
+        "A": "increase",
+        "B": "stay the same",
+        "C": "decrease",
+        "D": "become infinite"
+      },
+      "answer": "C",
+      "explanation": "Competitive supply.",
+      "id": "economics-supply-q7"
+    },
+    {
+      "text": "Beef and hides are an example of:",
+      "options": {
+        "A": "competitive supply",
+        "B": "complements in demand",
+        "C": "substitutes",
+        "D": "joint supply"
+      },
+      "answer": "D",
+      "explanation": "Joint.",
+      "id": "economics-supply-q8"
+    },
+    {
+      "text": "If sellers expect prices to rise next month, current supply:",
+      "options": {
+        "A": "falls",
+        "B": "rises",
+        "C": "is unaffected",
+        "D": "doubles"
+      },
+      "answer": "A",
+      "explanation": "Hold back.",
+      "id": "economics-supply-q9"
+    },
+    {
+      "text": "An increase in input costs shifts the supply curve:",
+      "options": {
+        "A": "right",
+        "B": "up along it",
+        "C": "nowhere",
+        "D": "left"
+      },
+      "answer": "D",
+      "explanation": "Decrease.",
+      "id": "economics-supply-q10"
+    },
+    {
+      "id": "economics-supply-q11",
+      "text": "Which of the following shifts the supply curve to the left?",
+      "options": {
+        "A": "An improvement in technology",
+        "B": "A fall in input prices",
+        "C": "A subsidy to producers",
+        "D": "A rise in input prices"
+      },
+      "answer": "D",
+      "explanation": "Higher input costs reduce what firms are willing to supply at each price."
+    }
+  ]
+}

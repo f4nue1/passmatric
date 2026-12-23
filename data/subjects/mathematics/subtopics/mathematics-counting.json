@@ -1,0 +1,301 @@
+{
+  "id": "mathematics-counting",
+  "summary": "The fundamental counting principle, factorial notation, permutations and combinations, and their applications.",
+  "keyPoints": [
+    "Multiplication principle: if one task can be done in m ways and another in n ways, both can be done in m × n ways.",
+    "n! = n × (n − 1) × … × 1; 0! = 1.",
+    "Permutations (order matters): P(n, r) = n!/(n − r)!.",
+    "Combinations (order does not matter): C(n, r) = n!/(r!(n − r)!).",
+    "Arrangements of n objects with repeats: n!/(p! q! …); circular arrangements: (n − 1)!."
+  ],
+  "notes": [
+    {
+      "heading": "Examples",
+      "body": "Number of 3-digit codes using digits 0–9 with repetition: 10³ = 1000.\nChoose a president and secretary from 8 people: P(8, 2) = 56.\nChoose a committee of 3 from 8: C(8, 3) = 56.\nArrangements of MATRIC: 6! = 720; of LETTER: 6!/(2!2!) = 180."
+    },
+    {
+      "heading": "Properties",
+      "body": "C(n, r) = C(n, n − r); C(n, 0) = C(n, n) = 1; P(n, r) = r! C(n, r)."
+    },
+    {
+      "heading": "Counting principles",
+      "body": "- **Multiplication principle**: if one task can be done in m ways and another in n ways, both can be done in **m × n** ways. (3 shirts × 4 trousers = 12 outfits.)\n- **Addition principle**: if tasks are **mutually exclusive** (either/or), add: m + n.\n- **Factorial**: n! = n × (n − 1) × ... × 1; 0! = 1. (5! = 120.)\n\nExample: how many 3-digit numbers can be formed from 1–9 with no repetition? 9 × 8 × 7 = **504**. With repetition: 9³ = 729."
+    },
+    {
+      "heading": "Permutations and combinations",
+      "body": "**Permutation** (order **matters**): ⁿPᵣ = n!/(n − r)!\n- Arranging 3 of 5 books on a shelf: ⁵P₃ = 60.\n- Arrangements of n objects with repeats: n!/(p!q!...). 'LETTER' → 6!/(2!2!) = **180**.\n- Circular arrangements of n people: (n − 1)!.\n\n**Combination** (order **doesn't matter**): ⁿCᵣ = n!/[r!(n − r)!]\n- Choosing a committee of 3 from 8: ⁸C₃ = **56**.\n- ⁿCᵣ = ⁿCₙ₋ᵣ; ⁿC₀ = ⁿCₙ = 1.\n\nKey words: arrange, order, position, rank → **permutation**; choose, select, committee, group → **combination**."
+    },
+    {
+      "heading": "Counting principles with examples",
+      "body": "**Multiplication (fundamental) principle**: if one task can be done in m ways and a second, independent task in n ways, both can be done in **m × n** ways.\n- 4 shirts and 3 trousers → 12 outfits.\n- A code of 3 digits (0–9, repetition allowed): 10³ = 1 000. Without repetition: 10 × 9 × 8 = 720.\n- Ethiopian-style plate numbers with 2 letters and 4 digits: 26² × 10⁴ = 6 760 000.\n\n**Addition principle**: if a task can be done in m ways **or** n ways (with no overlap), there are **m + n** ways. Travelling from Addis to Adama by 3 bus companies or 2 train times: 5 choices.\n\n**Factorial**: n! = n × (n − 1) × … × 1; 0! = 1. 5! = 120. Simplify 10!/8! = 10 × 9 = 90.\n\n**Restrictions — handle them first**:\n- How many 4-digit numbers (no repeated digits) are **even**? Last digit 0: 9 × 8 × 7 = 504. Last digit 2, 4, 6 or 8 (4 choices): first digit can't be 0 or the last digit → 8 × 8 × 7 × 4 = 1 792. Total **2 296**.\n- How many 3-digit numbers greater than 500 use digits 1–9 without repetition? The first digit must be 5–9 (5 choices); then 8 and 7 choices remain → 5 × 8 × 7 = **280**.\n\n**Complement counting**: 'at least one' = total − none. 4-letter strings from A–Z with at least one vowel: 26⁴ − 21⁴ = 456 976 − 194 481 = **262 495**.\n\n**Tree diagrams and tables** help list outcomes when numbers are small."
+    },
+    {
+      "heading": "Permutations vs combinations: deciding and solving",
+      "body": "**Permutations** — order **matters** (arrangements, rankings, positions, codes):\n**ⁿPᵣ = n!/(n − r)!**\n- President, secretary and treasurer from 10 people: ¹⁰P₃ = 720.\n- Arranging all letters of MATH: 4! = 24.\n\n**Combinations** — order does **not** matter (committees, selections, hands of cards):\n**ⁿCᵣ = n!/[r!(n − r)!]**\n- A committee of 3 from 10: ¹⁰C₃ = 120 (= 720/3!).\n- Choosing 5 questions from 8: ⁸C₅ = 56.\n\n**Key facts**: ⁿCᵣ = ⁿCₙ₋ᵣ; ⁿC₀ = ⁿCₙ = 1; ⁿPᵣ = r! × ⁿCᵣ.\n\n**Repeated letters**: arrangements of n objects with groups of identical ones = n!/(p! q! …).\n- MISSISSIPPI: 11!/(4! 4! 2!) = **34 650**.\n- BANANA: 6!/(3! 2!) = 60.\n\n**Mixed selections**: a committee of 2 men and 3 women from 6 men and 5 women: ⁶C₂ × ⁵C₃ = 15 × 10 = **150**.\n'At least 2 women' in a committee of 4 from 5 men and 4 women: exactly 2 women ⁴C₂·⁵C₂ + ⁴C₃·⁵C₁ + ⁴C₄ = 60 + 20 + 1 = **81**.\n\n**Arrangements with conditions**:\n- 5 people in a row with A and B **together**: treat AB as one unit → 4! × 2! = 48.\n- A and B **not together**: 5! − 48 = 72.\n- **Circular arrangements**: (n − 1)! — 6 people around a table: 120.\n\n**Geometry**: lines through 10 points (no three collinear) = ¹⁰C₂ = 45; triangles = ¹⁰C₃ = 120; diagonals of an n-gon = ⁿC₂ − n.\n\n**Decision tip**: ask 'If I swap two chosen items, is it a different outcome?' Yes → permutation; no → combination."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Permutations",
+      "formula": "P(n, r) = n!/(n − r)!",
+      "where": ""
+    },
+    {
+      "name": "Combinations",
+      "formula": "C(n, r) = n!/(r!(n − r)!)",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "A committee of 2 men and 3 women is chosen from 5 men and 6 women. In how many ways?",
+      "solution": "⁵C₂ × ⁶C₃ = 10 × 20 = 200 ways."
+    },
+    {
+      "question": "In how many ways can 6 students sit in a row if two particular students must sit together?",
+      "solution": "Treat the pair as one unit: 5! arrangements × 2! within the pair = 120 × 2 = 240."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-counting-fc1",
+      "front": "Fundamental counting principle",
+      "back": "Multiply the number of choices for each stage."
+    },
+    {
+      "id": "mathematics-counting-fc2",
+      "front": "0!",
+      "back": "1."
+    },
+    {
+      "id": "mathematics-counting-fc3",
+      "front": "Permutation formula",
+      "back": "P(n, r) = n!/(n − r)!."
+    },
+    {
+      "id": "mathematics-counting-fc4",
+      "front": "Combination formula",
+      "back": "C(n, r) = n!/(r!(n − r)!)."
+    },
+    {
+      "id": "mathematics-counting-fc5",
+      "front": "When to use permutations",
+      "back": "When order matters."
+    },
+    {
+      "id": "mathematics-counting-fc6",
+      "front": "Circular arrangements of n objects",
+      "back": "(n − 1)!."
+    },
+    {
+      "id": "mathematics-counting-fc7",
+      "front": "C(n, r) = C(n, ?)",
+      "back": "C(n, n − r)."
+    },
+    {
+      "id": "mathematics-counting-fc8",
+      "front": "ⁿPᵣ",
+      "back": "n!/(n − r)!."
+    },
+    {
+      "id": "mathematics-counting-fc9",
+      "front": "ⁿCᵣ",
+      "back": "n!/[r!(n − r)!]."
+    },
+    {
+      "id": "mathematics-counting-fc10",
+      "front": "Circular arrangements of n",
+      "back": "(n − 1)!."
+    },
+    {
+      "id": "mathematics-counting-fc11",
+      "front": "Arrangements of 'BOOK'",
+      "back": "4!/2! = 12."
+    }
+  ],
+  "questions": [
+    {
+      "text": "5! =",
+      "options": {
+        "A": "120",
+        "B": "60",
+        "C": "24",
+        "D": "720"
+      },
+      "answer": "A",
+      "explanation": "5 × 4 × 3 × 2 × 1.",
+      "id": "mathematics-counting-q1"
+    },
+    {
+      "text": "P(6, 2) =",
+      "options": {
+        "A": "15",
+        "B": "12",
+        "C": "36",
+        "D": "30"
+      },
+      "answer": "D",
+      "explanation": "6 × 5.",
+      "id": "mathematics-counting-q2"
+    },
+    {
+      "text": "C(7, 3) =",
+      "options": {
+        "A": "210",
+        "B": "35",
+        "C": "21",
+        "D": "42"
+      },
+      "answer": "B",
+      "explanation": "7·6·5/6.",
+      "id": "mathematics-counting-q3"
+    },
+    {
+      "text": "How many ways can 4 students sit in a row of 4 chairs?",
+      "options": {
+        "A": "24",
+        "B": "16",
+        "C": "4",
+        "D": "12"
+      },
+      "answer": "A",
+      "explanation": "4!.",
+      "id": "mathematics-counting-q4"
+    },
+    {
+      "text": "A student has 3 shirts and 4 trousers. Number of outfits:",
+      "options": {
+        "A": "7",
+        "B": "24",
+        "C": "12",
+        "D": "81"
+      },
+      "answer": "C",
+      "explanation": "3 × 4.",
+      "id": "mathematics-counting-q5"
+    },
+    {
+      "text": "The number of arrangements of the letters of BOOK is:",
+      "options": {
+        "A": "24",
+        "B": "6",
+        "C": "4",
+        "D": "12"
+      },
+      "answer": "D",
+      "explanation": "4!/2!.",
+      "id": "mathematics-counting-q6"
+    },
+    {
+      "text": "⁶P₂ =",
+      "options": {
+        "A": "15",
+        "B": "12",
+        "C": "30",
+        "D": "36"
+      },
+      "answer": "C",
+      "explanation": "6 × 5.",
+      "id": "mathematics-counting-q7"
+    },
+    {
+      "text": "⁷C₃ =",
+      "options": {
+        "A": "210",
+        "B": "35",
+        "C": "21",
+        "D": "42"
+      },
+      "answer": "B",
+      "explanation": "7×6×5/6.",
+      "id": "mathematics-counting-q8"
+    },
+    {
+      "text": "Number of ways to arrange the letters of 'MATH':",
+      "options": {
+        "A": "12",
+        "B": "16",
+        "C": "4",
+        "D": "24"
+      },
+      "answer": "D",
+      "explanation": "4!.",
+      "id": "mathematics-counting-q9"
+    },
+    {
+      "text": "How many handshakes occur when 10 people each shake hands once?",
+      "options": {
+        "A": "90",
+        "B": "100",
+        "C": "45",
+        "D": "20"
+      },
+      "answer": "C",
+      "explanation": "¹⁰C₂.",
+      "id": "mathematics-counting-q10"
+    },
+    {
+      "text": "Number of arrangements of 'APPLE':",
+      "options": {
+        "A": "60",
+        "B": "120",
+        "C": "24",
+        "D": "30"
+      },
+      "answer": "A",
+      "explanation": "5!/2!.",
+      "id": "mathematics-counting-q11"
+    },
+    {
+      "text": "5 people sit around a round table. Number of arrangements:",
+      "options": {
+        "A": "120",
+        "B": "60",
+        "C": "5",
+        "D": "24"
+      },
+      "answer": "D",
+      "explanation": "(5 − 1)!.",
+      "id": "mathematics-counting-q12"
+    },
+    {
+      "id": "mathematics-counting-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q13.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "mathematics-counting-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q14.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "mathematics-counting-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q17.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

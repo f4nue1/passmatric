@@ -1,0 +1,221 @@
+{
+  "id": "mathematics-matrix-basics",
+  "summary": "Matrices: order, types (row, column, square, zero, identity, diagonal, symmetric), equality, addition, scalar multiplication, matrix multiplication and the transpose.",
+  "keyPoints": [
+    "An m × n matrix has m rows and n columns; aᵢⱼ is the entry in row i, column j.",
+    "Matrices of the same order are added entry by entry; kA multiplies every entry by k.",
+    "AB is defined only if columns of A = rows of B; an (m × n)(n × p) product is m × p.",
+    "Matrix multiplication is generally not commutative: AB ≠ BA.",
+    "Transpose Aᵀ swaps rows and columns; (AB)ᵀ = BᵀAᵀ; A is symmetric if Aᵀ = A."
+  ],
+  "notes": [
+    {
+      "heading": "Multiplying",
+      "body": "Entry (i, j) of AB = row i of A · column j of B.\n[1 2; 3 4] × [5; 6] = [1·5 + 2·6; 3·5 + 4·6] = [17; 39]."
+    },
+    {
+      "heading": "Special matrices",
+      "body": "Identity I has 1s on the main diagonal and 0s elsewhere: AI = IA = A. Zero matrix O: A + O = A. Diagonal matrix: nonzero entries only on the main diagonal. Upper triangular: zeros below the diagonal."
+    },
+    {
+      "heading": "Matrix definitions and operations",
+      "body": "A **matrix** is a rectangular array of numbers. **Order** = rows × columns (m × n).\n- **Addition/subtraction**: only for matrices of the **same order**; add corresponding entries.\n- **Scalar multiplication**: multiply every entry.\n- **Transpose** Aᵀ: rows become columns; (Aᵀ)ᵀ = A; (AB)ᵀ = BᵀAᵀ.\n- **Equality**: same order and all corresponding entries equal.\n\nTypes: **square**, **row**, **column**, **zero**, **diagonal**, **identity I** (1s on the diagonal), **symmetric** (A = Aᵀ), **upper/lower triangular**."
+    },
+    {
+      "heading": "Matrix multiplication",
+      "body": "AB is defined only if **columns of A = rows of B**. If A is m × n and B is n × p, then AB is **m × p**.\n\nEntry (i, j) of AB = row i of A · column j of B.\n\nExample: A = [[1, 2], [3, 4]], B = [[5, 6], [7, 8]]:\nAB = [[1×5 + 2×7, 1×6 + 2×8], [3×5 + 4×7, 3×6 + 4×8]] = **[[19, 22], [43, 50]]**.\n\nProperties:\n- In general **AB ≠ BA** (not commutative).\n- A(BC) = (AB)C; A(B + C) = AB + AC.\n- AI = IA = A."
+    },
+    {
+      "heading": "Matrix vocabulary and arithmetic",
+      "body": "A **matrix** is a rectangular array of numbers. Its **order** (size) is m × n: m rows and n columns. The entry in row i, column j is aᵢⱼ.\n\n**Types**:\n- Row matrix (1 × n), column matrix (m × 1), square matrix (n × n).\n- Zero matrix O (all entries 0).\n- Diagonal matrix (non-zero entries only on the main diagonal).\n- **Identity matrix I** (1s on the diagonal, 0s elsewhere): AI = IA = A.\n- Scalar matrix (kI).\n- Upper/lower triangular.\n- **Transpose** Aᵀ: rows become columns. A **symmetric** matrix has Aᵀ = A.\n\n**Equality**: same order and every corresponding entry equal. [[x + 1, 4], [3, y]] = [[5, 4], [3, −2]] → x = 4, y = −2.\n\n**Addition/subtraction**: only for matrices of the **same order**; add entry by entry.\n[[1, 2], [3, 4]] + [[5, −1], [0, 2]] = [[6, 1], [3, 6]].\n\n**Scalar multiplication**: multiply every entry. 3[[2, −1], [0, 4]] = [[6, −3], [0, 12]].\n\n**Solving matrix equations**: 2X + [[1, 0], [2, 3]] = [[5, 4], [0, 7]] → 2X = [[4, 4], [−2, 4]] → X = [[2, 2], [−1, 2]].\n\n**Properties**: A + B = B + A; (A + B) + C = A + (B + C); k(A + B) = kA + kB; (Aᵀ)ᵀ = A; (A + B)ᵀ = Aᵀ + Bᵀ.\n\n**Uses**: storing data tables (e.g. sales of three products in four shops), transformations in geometry, solving systems of equations, computer graphics, and networks."
+    },
+    {
+      "heading": "Matrix multiplication in detail",
+      "body": "**When is AB defined?** The number of **columns of A** must equal the number of **rows of B**. If A is m × n and B is n × p, then AB is **m × p**.\n\n**Rule**: entry (i, j) of AB = (row i of A) · (column j of B) — multiply corresponding entries and add.\n\n**Example**: A = [[1, 2], [3, 4]], B = [[5, 6], [7, 8]].\n- AB = [[1·5 + 2·7, 1·6 + 2·8], [3·5 + 4·7, 3·6 + 4·8]] = [[19, 22], [43, 50]].\n- BA = [[5 + 18, 10 + 24], [7 + 24, 14 + 32]] = [[23, 34], [31, 46]].\n- So **AB ≠ BA** in general — matrix multiplication is **not commutative**.\n\n**Non-square example**: (2 × 3)(3 × 1): [[1, 0, 2], [−1, 3, 1]] × [[3], [1], [2]] = [[3 + 0 + 4], [−3 + 3 + 2]] = [[7], [2]].\n\n**Properties that do hold**: (AB)C = A(BC); A(B + C) = AB + AC; AI = IA = A; (AB)ᵀ = BᵀAᵀ.\n\n**Surprises**:\n- AB = O does **not** mean A = O or B = O. [[1, 1], [1, 1]] × [[1, −1], [−1, 1]] = O.\n- AB = AC does not imply B = C (unless A is invertible).\n- (A + B)² = A² + AB + BA + B², not A² + 2AB + B².\n\n**Powers**: A² = AA (only for square matrices). For A = [[1, 1], [0, 1]], A² = [[1, 2], [0, 1]] and Aⁿ = [[1, n], [0, 1]].\n\n**Practical example**: a shop sells 10 shirts and 5 trousers on Monday and 8 and 7 on Tuesday, at prices 300 and 500 birr. Revenue = [[10, 5], [8, 7]] × [[300], [500]] = [[5 500], [5 900]] birr."
+    }
+  ],
+  "examples": [
+    {
+      "question": "A = [[2, −1], [0, 3]], B = [[1, 4], [2, −2]]. Find 2A − B.",
+      "solution": "2A = [[4, −2], [0, 6]]. 2A − B = [[3, −6], [−2, 8]]."
+    },
+    {
+      "question": "A is 2 × 3 and B is 3 × 4. What is the order of AB? Is BA defined?",
+      "solution": "AB is 2 × 4. BA would need the columns of B (4) to equal the rows of A (2), so BA is not defined."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-matrix-basics-fc1",
+      "front": "Order of a matrix",
+      "back": "Rows × columns."
+    },
+    {
+      "id": "mathematics-matrix-basics-fc2",
+      "front": "Condition for AB to exist",
+      "back": "Columns of A = rows of B."
+    },
+    {
+      "id": "mathematics-matrix-basics-fc3",
+      "front": "Order of (2 × 3)(3 × 4)",
+      "back": "2 × 4."
+    },
+    {
+      "id": "mathematics-matrix-basics-fc4",
+      "front": "Is AB = BA in general?",
+      "back": "No."
+    },
+    {
+      "id": "mathematics-matrix-basics-fc5",
+      "front": "Identity matrix",
+      "back": "1s on the main diagonal, 0s elsewhere."
+    },
+    {
+      "id": "mathematics-matrix-basics-fc6",
+      "front": "Transpose",
+      "back": "Rows become columns."
+    },
+    {
+      "id": "mathematics-matrix-basics-fc7",
+      "front": "Symmetric matrix",
+      "back": "Aᵀ = A."
+    },
+    {
+      "id": "mathematics-matrix-basics-fc8",
+      "front": "(AB)ᵀ",
+      "back": "BᵀAᵀ."
+    },
+    {
+      "id": "mathematics-matrix-basics-fc9",
+      "front": "Order of AB (m × n times n × p)",
+      "back": "m × p."
+    },
+    {
+      "id": "mathematics-matrix-basics-fc10",
+      "front": "Is matrix multiplication commutative?",
+      "back": "No, in general AB ≠ BA."
+    }
+  ],
+  "questions": [
+    {
+      "text": "If A is 3 × 2 and B is 2 × 5, then AB is:",
+      "options": {
+        "A": "3 × 5",
+        "B": "2 × 2",
+        "C": "5 × 3",
+        "D": "undefined"
+      },
+      "answer": "A",
+      "explanation": "Outer dimensions.",
+      "id": "mathematics-matrix-basics-q1"
+    },
+    {
+      "text": "[2 1; 0 3] + [1 −1; 4 2] =",
+      "options": {
+        "A": "[1 2; −4 1]",
+        "B": "[3 0; 4 5]",
+        "C": "[3 0; 4 6]",
+        "D": "[2 −1; 0 6]"
+      },
+      "answer": "B",
+      "explanation": "Add entries.",
+      "id": "mathematics-matrix-basics-q2"
+    },
+    {
+      "text": "[1 2; 3 4] × [1 0; 0 1] =",
+      "options": {
+        "A": "[1 0; 0 4]",
+        "B": "[2 2; 3 5]",
+        "C": "[1 0; 0 1]",
+        "D": "[1 2; 3 4]"
+      },
+      "answer": "D",
+      "explanation": "Multiplying by I.",
+      "id": "mathematics-matrix-basics-q3"
+    },
+    {
+      "text": "[1 2] × [3; 4] =",
+      "options": {
+        "A": "[3 8]",
+        "B": "[3; 8]",
+        "C": "[11]",
+        "D": "[4 6]"
+      },
+      "answer": "C",
+      "explanation": "1·3 + 2·4.",
+      "id": "mathematics-matrix-basics-q4"
+    },
+    {
+      "text": "The transpose of [1 2 3; 4 5 6] has order:",
+      "options": {
+        "A": "2 × 3",
+        "B": "3 × 2",
+        "C": "3 × 3",
+        "D": "6 × 1"
+      },
+      "answer": "B",
+      "explanation": "Rows and columns swap.",
+      "id": "mathematics-matrix-basics-q5"
+    },
+    {
+      "text": "If A is 3 × 2 and B is 2 × 5, AB is:",
+      "options": {
+        "A": "2 × 2",
+        "B": "3 × 5",
+        "C": "5 × 3",
+        "D": "undefined"
+      },
+      "answer": "B",
+      "explanation": "m × p.",
+      "id": "mathematics-matrix-basics-q6"
+    },
+    {
+      "text": "[[1, 2], [3, 4]] + [[0, 1], [1, 0]] =",
+      "options": {
+        "A": "[[1, 3], [4, 4]]",
+        "B": "[[1, 2], [3, 4]]",
+        "C": "[[0, 2], [3, 0]]",
+        "D": "[[1, 1], [1, 1]]"
+      },
+      "answer": "A",
+      "explanation": "Add entries.",
+      "id": "mathematics-matrix-basics-q7"
+    },
+    {
+      "text": "[[1, 0], [0, 1]] is the:",
+      "options": {
+        "A": "zero matrix",
+        "B": "transpose",
+        "C": "inverse of all matrices",
+        "D": "identity matrix"
+      },
+      "answer": "D",
+      "explanation": "I.",
+      "id": "mathematics-matrix-basics-q8"
+    },
+    {
+      "text": "[[1, 2]] × [[3], [4]] =",
+      "options": {
+        "A": "[[3, 8]]",
+        "B": "[[3], [8]]",
+        "C": "[[11]]",
+        "D": "undefined"
+      },
+      "answer": "C",
+      "explanation": "3 + 8.",
+      "id": "mathematics-matrix-basics-q9"
+    },
+    {
+      "text": "The transpose of [[1, 2, 3]] is a:",
+      "options": {
+        "A": "1 × 3 matrix",
+        "B": "3 × 1 matrix",
+        "C": "3 × 3 matrix",
+        "D": "scalar"
+      },
+      "answer": "B",
+      "explanation": "Row → column.",
+      "id": "mathematics-matrix-basics-q10"
+    }
+  ]
+}

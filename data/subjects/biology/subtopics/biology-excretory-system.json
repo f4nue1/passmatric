@@ -1,0 +1,231 @@
+{
+  "id": "biology-excretory-system",
+  "summary": "Excretion in humans: the kidneys and urine formation, other excretory organs, and kidney disorders.",
+  "keyPoints": [
+    "Excretion removes metabolic wastes: CO₂ (lungs), urea and excess water and salts (kidneys), sweat (skin), bile pigments (liver).",
+    "Urea is made in the liver from excess amino acids (deamination).",
+    "Each kidney has about a million nephrons.",
+    "Urine formation: ultrafiltration in the glomerulus, selective reabsorption (glucose, water, salts) in the tubules, and secretion.",
+    "Kidney failure is treated by dialysis or transplant."
+  ],
+  "notes": [
+    {
+      "heading": "The urinary system",
+      "body": "Kidneys → ureters → bladder → urethra. Renal artery brings blood with urea; renal vein carries cleaned blood away."
+    },
+    {
+      "heading": "The nephron",
+      "body": "Bowman's capsule surrounds the glomerulus, where high pressure forces water, glucose, salts and urea into the capsule (ultrafiltration). In the proximal tubule all glucose and much water and salt are reabsorbed. The loop of Henle concentrates urine. The collecting duct reabsorbs water under the control of ADH.\nGlucose in urine suggests diabetes; protein suggests kidney damage.",
+      "image": "assets/images/notes/biology/nephron.svg"
+    },
+    {
+      "heading": "Disorders",
+      "body": "Kidney stones, infections, kidney failure (from diabetes, high blood pressure). Dialysis uses a partially permeable membrane and dialysis fluid to remove urea from the blood."
+    },
+    {
+      "heading": "How the nephron makes urine",
+      "body": "Each kidney has about **one million nephrons**.\n1. **Ultrafiltration** (in the **glomerulus** inside **Bowman's capsule**): high blood pressure forces small molecules — water, glucose, salts, urea, amino acids — out of the blood. Blood cells and large proteins stay in the blood.\n2. **Selective reabsorption** (in the **proximal convoluted tubule**): **all glucose**, amino acids, most salts and much water are reabsorbed into the blood (partly by **active transport**).\n3. **Loop of Henle**: creates a salt gradient that helps reabsorb water.\n4. **Distal tubule and collecting duct**: water reabsorption controlled by **ADH** (osmoregulation).\n5. Urine (water, urea, excess salts) → **ureter** → **bladder** → **urethra**.\n\n**Glucose in urine** is a sign of **diabetes** (blood glucose too high for reabsorption)."
+    },
+    {
+      "heading": "Excretory organs and kidney care",
+      "body": "**Excretory organs and their wastes**:\n- **Lungs**: CO₂ and water vapour.\n- **Kidneys**: urea, excess water and salts (urine).\n- **Skin**: sweat (water, salts, a little urea).\n- **Liver**: makes **urea** by deamination of excess amino acids; breaks down haemoglobin into **bile pigments**.\n\n**Kidney failure** treatments:\n- **Dialysis**: blood passes through a machine where waste diffuses across a partially permeable membrane into dialysis fluid (which has the normal blood concentration of glucose and salts, but no urea).\n- **Kidney transplant**: risk of **rejection** — needs tissue matching and immunosuppressant drugs.\n\n**Kidney stones**: crystals of calcium salts; drink plenty of water.\n**Keeping kidneys healthy**: drink enough water, limit salt, control blood pressure and diabetes, avoid overuse of painkillers."
+    },
+    {
+      "heading": "Excretion versus egestion and the main waste products",
+      "body": "**Excretion** is the removal of **waste products of metabolism** (made by cells) and of substances in excess. **Egestion** is the removal of **undigested food** (faeces) — it is *not* excretion, because faeces were never part of the body's chemistry (bile pigments in faeces are an exception — they are excretory).\n\n**Excretory organs and products**:\n- **Lungs**: carbon dioxide and water vapour (from respiration).\n- **Kidneys**: **urea**, excess water and salts, and drugs/toxins — in **urine**.\n- **Skin**: sweat (water, salts, a little urea) — mainly for temperature control.\n- **Liver**: makes **urea** from excess amino acids (**deamination**) and breaks down old red blood cells into **bile pigments** (bilirubin), excreted in bile.\n\n**Why excretion matters**: CO₂ dissolves to form acid that lowers blood pH; ammonia and urea are **toxic** in high concentration; excess water or salts upset osmotic balance and blood pressure.\n\n**Nitrogenous waste in different animals**:\n- **Ammonia**: very toxic and very soluble — needs lots of water to dilute it; excreted by fish and many aquatic invertebrates.\n- **Urea**: less toxic, soluble — mammals and amphibians.\n- **Uric acid**: almost insoluble paste, needs very little water — birds, reptiles and insects (adaptation to save water and for development inside shelled eggs).\n\n**Composition of urine**: about 95% water, about 2% urea, plus salts (NaCl), creatinine and pigments. Normal urine contains **no glucose and no protein** — glucose suggests diabetes; protein suggests kidney damage or pre-eclampsia in pregnancy."
+    },
+    {
+      "heading": "Ultrafiltration, reabsorption and water regulation",
+      "body": "Each kidney has about **one million nephrons**.\n\n**1. Ultrafiltration** (in the **Bowman's capsule** around the **glomerulus**):\n- The afferent arteriole entering the glomerulus is **wider** than the efferent arteriole leaving it, creating **high blood pressure**.\n- Small molecules — water, glucose, amino acids, salts, urea — are forced out into the capsule, forming **glomerular filtrate**.\n- Blood cells and large **proteins** stay in the blood (too big to pass the filter).\n- About **180 litres** of filtrate is formed per day, but only about **1.5 litres** of urine.\n\n**2. Selective reabsorption** (mainly in the **proximal convoluted tubule**):\n- **All glucose** and amino acids are reabsorbed by **active transport** (cells have many mitochondria and microvilli).\n- Most water and salts are reabsorbed.\n- If blood glucose is very high (untreated diabetes), carriers are saturated and glucose appears in urine.\n\n**3. Loop of Henle**: creates a high salt concentration in the medulla, helping water reabsorption — desert animals have long loops.\n\n**4. Distal tubule and collecting duct**: final adjustment of water and salts; secretion of some substances (H⁺, drugs).\n\n**Osmoregulation by ADH** (negative feedback):\n- **Dehydration** (sweating, little drinking): the **hypothalamus** detects concentrated blood → the **pituitary** releases more **ADH** → collecting ducts become **more permeable** → more water reabsorbed → **small volume of concentrated (dark) urine**.\n- **Too much water**: less ADH → **large volume of dilute (pale) urine**.\n- Alcohol inhibits ADH, which is why drinking causes frequent urination and dehydration.\n\n**Kidney failure** treatment: **dialysis** (blood passes through a machine where wastes diffuse out across a partially permeable membrane into dialysis fluid with the right concentration of glucose and salts) or a **kidney transplant** (needs tissue matching and immunosuppressive drugs)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-excretory-system-fc1",
+      "front": "Excretion",
+      "back": "Removal of waste products of metabolism."
+    },
+    {
+      "id": "biology-excretory-system-fc2",
+      "front": "Where is urea made?",
+      "back": "In the liver."
+    },
+    {
+      "id": "biology-excretory-system-fc3",
+      "front": "Functional unit of the kidney",
+      "back": "The nephron."
+    },
+    {
+      "id": "biology-excretory-system-fc4",
+      "front": "Ultrafiltration",
+      "back": "Filtering of blood under pressure in the glomerulus."
+    },
+    {
+      "id": "biology-excretory-system-fc5",
+      "front": "What is completely reabsorbed in a healthy kidney?",
+      "back": "Glucose."
+    },
+    {
+      "id": "biology-excretory-system-fc6",
+      "front": "Tube from kidney to bladder",
+      "back": "Ureter."
+    },
+    {
+      "id": "biology-excretory-system-fc7",
+      "front": "Treatment for kidney failure",
+      "back": "Dialysis or a kidney transplant."
+    },
+    {
+      "id": "biology-excretory-system-fc8",
+      "front": "Excretory organs",
+      "back": "Kidneys, lungs, skin, liver."
+    },
+    {
+      "id": "biology-excretory-system-fc9",
+      "front": "Ultrafiltration site",
+      "back": "Glomerulus (in Bowman's capsule)."
+    },
+    {
+      "id": "biology-excretory-system-fc10",
+      "front": "Where glucose is reabsorbed",
+      "back": "Proximal convoluted tubule."
+    },
+    {
+      "id": "biology-excretory-system-fc11",
+      "front": "Hormone controlling water reabsorption",
+      "back": "ADH."
+    },
+    {
+      "id": "biology-excretory-system-fc12",
+      "front": "Organ that makes urea",
+      "back": "Liver."
+    },
+    {
+      "id": "biology-excretory-system-fc13",
+      "front": "Dialysis principle",
+      "back": "Wastes diffuse across a partially permeable membrane."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Urea is produced in the:",
+      "options": {
+        "A": "kidneys",
+        "B": "bladder",
+        "C": "liver",
+        "D": "lungs"
+      },
+      "answer": "C",
+      "explanation": "By deamination of excess amino acids.",
+      "id": "biology-excretory-system-q1"
+    },
+    {
+      "text": "Ultrafiltration happens in the:",
+      "options": {
+        "A": "loop of Henle",
+        "B": "collecting duct",
+        "C": "bladder",
+        "D": "glomerulus and Bowman's capsule"
+      },
+      "answer": "D",
+      "explanation": "High pressure filters the blood.",
+      "id": "biology-excretory-system-q2"
+    },
+    {
+      "text": "In a healthy person, which substance is NOT normally found in urine?",
+      "options": {
+        "A": "Water",
+        "B": "Glucose",
+        "C": "Urea",
+        "D": "Salts"
+      },
+      "answer": "B",
+      "explanation": "All glucose is reabsorbed.",
+      "id": "biology-excretory-system-q3"
+    },
+    {
+      "text": "Which organ excretes carbon dioxide?",
+      "options": {
+        "A": "Lungs",
+        "B": "Kidney",
+        "C": "Skin",
+        "D": "Liver"
+      },
+      "answer": "A",
+      "explanation": "CO₂ is breathed out.",
+      "id": "biology-excretory-system-q4"
+    },
+    {
+      "text": "Urine is carried from the bladder out of the body by the:",
+      "options": {
+        "A": "ureter",
+        "B": "renal vein",
+        "C": "urethra",
+        "D": "nephron"
+      },
+      "answer": "C",
+      "explanation": "The urethra.",
+      "id": "biology-excretory-system-q5"
+    },
+    {
+      "text": "Ultrafiltration occurs in the:",
+      "options": {
+        "A": "loop of Henle",
+        "B": "collecting duct",
+        "C": "bladder",
+        "D": "glomerulus"
+      },
+      "answer": "D",
+      "explanation": "High pressure.",
+      "id": "biology-excretory-system-q6"
+    },
+    {
+      "text": "Which is normally NOT found in urine of a healthy person?",
+      "options": {
+        "A": "Urea",
+        "B": "Glucose",
+        "C": "Water",
+        "D": "Salts"
+      },
+      "answer": "B",
+      "explanation": "All reabsorbed.",
+      "id": "biology-excretory-system-q7"
+    },
+    {
+      "text": "Urine passes from the kidney to the bladder through the:",
+      "options": {
+        "A": "ureter",
+        "B": "urethra",
+        "C": "renal artery",
+        "D": "nephron"
+      },
+      "answer": "A",
+      "explanation": "Ureter.",
+      "id": "biology-excretory-system-q8"
+    },
+    {
+      "text": "Dialysis fluid contains no:",
+      "options": {
+        "A": "glucose",
+        "B": "salts",
+        "C": "water",
+        "D": "urea"
+      },
+      "answer": "D",
+      "explanation": "Gradient for urea.",
+      "id": "biology-excretory-system-q9"
+    },
+    {
+      "id": "biology-excretory-system-q10",
+      "text": "Kidney is one of the main organs responsible for osmoregulation. When the water level in the body is high, how kidneys respond to this change?",
+      "options": {
+        "A": "The kidney releases a large amount of hypotonic urine.",
+        "B": "The kidney produces a low amount of hypertonic urine.",
+        "C": "High volume of water is reabsorbed by the kidneys.",
+        "D": "The kidney produce small amount of diluted urine."
+      },
+      "answer": "A",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

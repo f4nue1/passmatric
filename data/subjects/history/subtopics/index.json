@@ -1,0 +1,293 @@
+{
+  "note": "Made by tools/check-content.py. Don't edit by hand: run the script after changing content.",
+  "subtopics": {
+    "history-what-is-history": {
+      "flashcards": 9,
+      "questions": 17
+    },
+    "history-human-evolution": {
+      "flashcards": 13,
+      "questions": 12
+    },
+    "history-emergence-of-states": {
+      "flashcards": 9,
+      "questions": 12
+    },
+    "history-ancient-africa": {
+      "flashcards": 12,
+      "questions": 13
+    },
+    "history-ancient-asia": {
+      "flashcards": 11,
+      "questions": 14
+    },
+    "history-ancient-europe": {
+      "flashcards": 10,
+      "questions": 14
+    },
+    "history-ancient-latin-america": {
+      "flashcards": 10,
+      "questions": 12
+    },
+    "history-christianity": {
+      "flashcards": 10,
+      "questions": 10
+    },
+    "history-peoples-of-the-horn": {
+      "flashcards": 11,
+      "questions": 12
+    },
+    "history-pre-aksumite": {
+      "flashcards": 11,
+      "questions": 12
+    },
+    "history-aksum": {
+      "flashcards": 12,
+      "questions": 15
+    },
+    "history-zagwe": {
+      "flashcards": 10,
+      "questions": 13
+    },
+    "history-shewa-damot": {
+      "flashcards": 12,
+      "questions": 10
+    },
+    "history-medieval-europe": {
+      "flashcards": 11,
+      "questions": 13
+    },
+    "history-medieval-asia": {
+      "flashcards": 12,
+      "questions": 13
+    },
+    "history-early-capitalism": {
+      "flashcards": 8,
+      "questions": 13
+    },
+    "history-renaissance-reformation": {
+      "flashcards": 10,
+      "questions": 11
+    },
+    "history-enlightenment": {
+      "flashcards": 10,
+      "questions": 10
+    },
+    "history-african-peoples": {
+      "flashcards": 10,
+      "questions": 11
+    },
+    "history-north-africa-islam": {
+      "flashcards": 10,
+      "questions": 12
+    },
+    "history-west-africa": {
+      "flashcards": 12,
+      "questions": 16
+    },
+    "history-central-east-south-africa": {
+      "flashcards": 12,
+      "questions": 13
+    },
+    "history-african-trade": {
+      "flashcards": 10,
+      "questions": 11
+    },
+    "history-african-contacts": {
+      "flashcards": 11,
+      "questions": 10
+    },
+    "history-slave-trade": {
+      "flashcards": 11,
+      "questions": 12
+    },
+    "history-legitimate-trade": {
+      "flashcards": 12,
+      "questions": 13
+    },
+    "history-explorers-missionaries": {
+      "flashcards": 12,
+      "questions": 13
+    },
+    "history-solomonic-kingdom": {
+      "flashcards": 13,
+      "questions": 16
+    },
+    "history-muslim-sultanates": {
+      "flashcards": 10,
+      "questions": 12
+    },
+    "history-adal-wars": {
+      "flashcards": 11,
+      "questions": 14
+    },
+    "history-southern-states": {
+      "flashcards": 11,
+      "questions": 14
+    },
+    "history-population-movements": {
+      "flashcards": 11,
+      "questions": 14
+    },
+    "history-gadaa-egalitarian": {
+      "flashcards": 12,
+      "questions": 13
+    },
+    "history-regional-states": {
+      "flashcards": 12,
+      "questions": 12
+    },
+    "history-gondar": {
+      "flashcards": 11,
+      "questions": 12
+    },
+    "history-zemene-mesafint": {
+      "flashcards": 12,
+      "questions": 14
+    },
+    "history-industrial-revolution": {
+      "flashcards": 12,
+      "questions": 15
+    },
+    "history-american-revolution": {
+      "flashcards": 12,
+      "questions": 12
+    },
+    "history-french-revolution": {
+      "flashcards": 12,
+      "questions": 13
+    },
+    "history-napoleon": {
+      "flashcards": 12,
+      "questions": 14
+    },
+    "history-capitalism": {
+      "flashcards": 10,
+      "questions": 13
+    },
+    "history-nationalism": {
+      "flashcards": 12,
+      "questions": 13
+    },
+    "history-civil-war-eastern-question": {
+      "flashcards": 12,
+      "questions": 14
+    },
+    "history-colonial-motives": {
+      "flashcards": 11,
+      "questions": 13
+    },
+    "history-scramble": {
+      "flashcards": 12,
+      "questions": 11
+    },
+    "history-colonial-rule": {
+      "flashcards": 12,
+      "questions": 16
+    },
+    "history-african-resistance": {
+      "flashcards": 12,
+      "questions": 12
+    },
+    "history-long-distance-trade": {
+      "flashcards": 11,
+      "questions": 14
+    },
+    "history-modern-state": {
+      "flashcards": 13,
+      "questions": 20
+    },
+    "history-adwa": {
+      "flashcards": 12,
+      "questions": 18
+    },
+    "history-elite-power-struggle": {
+      "flashcards": 12,
+      "questions": 15
+    },
+    "history-italian-occupation": {
+      "flashcards": 14,
+      "questions": 17
+    },
+    "history-world-war-one": {
+      "flashcards": 13,
+      "questions": 16
+    },
+    "history-russian-revolution": {
+      "flashcards": 13,
+      "questions": 13
+    },
+    "history-interwar": {
+      "flashcards": 13,
+      "questions": 16
+    },
+    "history-world-war-two": {
+      "flashcards": 13,
+      "questions": 16
+    },
+    "history-un-postwar": {
+      "flashcards": 13,
+      "questions": 12
+    },
+    "history-cold-war": {
+      "flashcards": 13,
+      "questions": 14
+    },
+    "history-asia-cold-war": {
+      "flashcards": 13,
+      "questions": 11
+    },
+    "history-middle-east": {
+      "flashcards": 13,
+      "questions": 11
+    },
+    "history-soviet-collapse": {
+      "flashcards": 12,
+      "questions": 11
+    },
+    "history-imperial-restoration": {
+      "flashcards": 12,
+      "questions": 12
+    },
+    "history-imperial-opposition": {
+      "flashcards": 12,
+      "questions": 12
+    },
+    "history-revolution-1974": {
+      "flashcards": 14,
+      "questions": 13
+    },
+    "history-fall-of-derg": {
+      "flashcards": 12,
+      "questions": 11
+    },
+    "history-african-independence": {
+      "flashcards": 13,
+      "questions": 15
+    },
+    "history-independent-africa": {
+      "flashcards": 12,
+      "questions": 11
+    },
+    "history-transitional-government": {
+      "flashcards": 13,
+      "questions": 12
+    },
+    "history-nile-socioeconomic": {
+      "flashcards": 12,
+      "questions": 11
+    },
+    "history-peacekeeping": {
+      "flashcards": 12,
+      "questions": 10
+    },
+    "history-indigenous-knowledge": {
+      "flashcards": 12,
+      "questions": 10
+    },
+    "history-heritages": {
+      "flashcards": 12,
+      "questions": 12
+    }
+  }
+}

@@ -1,0 +1,327 @@
+{
+  "subject": "english",
+  "grade": 10,
+  "book": "English Student Textbook, Grade 10 (new curriculum)",
+  "units": [
+    {
+      "number": 1,
+      "title": "Population Growth",
+      "sections": [
+        {
+          "number": "1.2.1",
+          "title": "Pronouncing Short Vowels, Long Vowels and Diphthongs"
+        },
+        {
+          "number": "1.2.2",
+          "title": "Small Talk: Asking for Opinions"
+        },
+        {
+          "number": "1.3.3",
+          "title": "Word Formation"
+        },
+        {
+          "number": "1.3.4",
+          "title": "Phrasal Verbs"
+        },
+        {
+          "number": "1.4.1",
+          "title": "Degrees of Comparison"
+        },
+        {
+          "number": "1.4.2",
+          "title": "Simple Present and Present Perfect Tenses"
+        },
+        {
+          "number": "1.4.3",
+          "title": "Relative Pronouns"
+        },
+        {
+          "number": "1.5.1",
+          "title": "Guided Writing"
+        },
+        {
+          "number": "1.5.2",
+          "title": "Punctuation"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Travel Behaviours",
+      "sections": [
+        {
+          "number": "2.2.2",
+          "title": "Giving Advice and Warnings"
+        },
+        {
+          "number": "2.3.2",
+          "title": "Phrasal Verbs"
+        },
+        {
+          "number": "2.4.1",
+          "title": "Simple Past Tense"
+        },
+        {
+          "number": "2.5.1",
+          "title": "Writing Different Types of Sentences"
+        },
+        {
+          "number": "2.5.2",
+          "title": "Summarizing a Text"
+        },
+        {
+          "number": "2.5.3",
+          "title": "Describing People"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Punctuality",
+      "sections": [
+        {
+          "number": "3.2.2",
+          "title": "Expressing Personal Thoughts and Beliefs"
+        },
+        {
+          "number": "3.2.3",
+          "title": "Using \"so\" and \"neither\""
+        },
+        {
+          "number": "3.4.1",
+          "title": "Word Formation: Conversion"
+        },
+        {
+          "number": "3.4.2",
+          "title": "Phrasal Verbs"
+        },
+        {
+          "number": "3.5.1",
+          "title": "Adverbs of Time and Frequency"
+        },
+        {
+          "number": "3.5.2",
+          "title": "Adverbs of Manner"
+        },
+        {
+          "number": "3.5.3",
+          "title": "Simple Present Tense (Review)"
+        },
+        {
+          "number": "3.5.4",
+          "title": "Prepositions"
+        },
+        {
+          "number": "3.6.1",
+          "title": "Punctuation"
+        },
+        {
+          "number": "3.6.2",
+          "title": "Writing a Narrative Paragraph"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Tourism",
+      "sections": [
+        {
+          "number": "4.2.1",
+          "title": "Pronouncing Plural Endings -s and -es"
+        },
+        {
+          "number": "4.2.4",
+          "title": "Expressing Agreement and Disagreement"
+        },
+        {
+          "number": "4.3.1",
+          "title": "Finding the Main Idea of a Paragraph"
+        },
+        {
+          "number": "4.3.2",
+          "title": "Inference Questions"
+        },
+        {
+          "number": "4.4.1",
+          "title": "Word Formation"
+        },
+        {
+          "number": "4.5.1",
+          "title": "Future: \"be going to\" and \"will\""
+        },
+        {
+          "number": "4.5.2",
+          "title": "Present Continuous Tense"
+        },
+        {
+          "number": "4.5.4",
+          "title": "Clauses of Result"
+        },
+        {
+          "number": "4.6.1",
+          "title": "Report Writing"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Honey Production",
+      "sections": [
+        {
+          "number": "5.4.2",
+          "title": "Phrasal Verbs"
+        },
+        {
+          "number": "5.5.1",
+          "title": "Simple Present Active and Passive Sentences"
+        },
+        {
+          "number": "5.5.2",
+          "title": "Subject–Verb Agreement"
+        },
+        {
+          "number": "5.5.3",
+          "title": "Using \"do\" and \"make\""
+        },
+        {
+          "number": "5.6.1",
+          "title": "Writing a Topic Sentence"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Migration",
+      "sections": [
+        {
+          "number": "6.4.1",
+          "title": "Word Formation"
+        },
+        {
+          "number": "6.5.1",
+          "title": "Present Perfect, Simple Past and Past Perfect (Review)"
+        },
+        {
+          "number": "6.5.2",
+          "title": "Using Prepositions"
+        },
+        {
+          "number": "6.5.3",
+          "title": "Adverb Clauses of Purpose"
+        },
+        {
+          "number": "6.6.1",
+          "title": "Summary Writing"
+        },
+        {
+          "number": "6.6.2",
+          "title": "Interpreting Graphs"
+        },
+        {
+          "number": "6.6.3",
+          "title": "Spelling Rules"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Branding Ethiopia and National Identity",
+      "sections": [
+        {
+          "number": "7.4.1",
+          "title": "Word Formation: Prefixes and Suffixes"
+        },
+        {
+          "number": "7.5.1",
+          "title": "Conditional Sentences"
+        },
+        {
+          "number": "7.5.2",
+          "title": "Direct and Reported Speech"
+        },
+        {
+          "number": "7.6.1",
+          "title": "Argumentative Essay"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Traditional Medicine",
+      "sections": [
+        {
+          "number": "8.4.1",
+          "title": "Types of Word Formation Processes"
+        },
+        {
+          "number": "8.5.1",
+          "title": "Quantifiers"
+        },
+        {
+          "number": "8.5.2",
+          "title": "Clauses of Reason"
+        },
+        {
+          "number": "8.5.3",
+          "title": "Clauses of Manner"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Multilingualism",
+      "sections": [
+        {
+          "number": "9.4.1",
+          "title": "Writing an Informal Letter"
+        },
+        {
+          "number": "9.4.2",
+          "title": "Writing a Formal Letter"
+        },
+        {
+          "number": "9.5.4",
+          "title": "State Verbs: Thoughts and Opinions"
+        },
+        {
+          "number": "9.6.1",
+          "title": "Word Formation: Borrowing"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Digital versus Satellite Television",
+      "sections": [
+        {
+          "number": "10.5.1",
+          "title": "Connectors of Comparison and Contrast"
+        },
+        {
+          "number": "10.5.2",
+          "title": "Modal Auxiliaries: ought to, should, must, have to"
+        },
+        {
+          "number": "10.5.3",
+          "title": "Direct and Indirect Objects"
+        },
+        {
+          "number": "10.5.4",
+          "title": "Transitive and Intransitive Verbs"
+        },
+        {
+          "number": "10.6.1",
+          "title": "Rearranging Sentences of a Paragraph"
+        },
+        {
+          "number": "10.6.3",
+          "title": "Confusing Words"
+        },
+        {
+          "number": "10.6.4",
+          "title": "Writing Expository Texts"
+        }
+      ]
+    }
+  ]
+}

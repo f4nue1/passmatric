@@ -1,0 +1,364 @@
+{
+  "id": "mathematics-lines",
+  "summary": "Slope of a line, forms of the equation of a line, parallel and perpendicular lines, and distance from a point to a line.",
+  "keyPoints": [
+    "Slope m = (y₂ − y₁)/(x₂ − x₁) = tan θ, where θ is the angle of inclination.",
+    "Slope–intercept: y = mx + b; point–slope: y − y₁ = m(x − x₁); general: Ax + By + C = 0 (slope −A/B).",
+    "Parallel lines have equal slopes; perpendicular lines have m₁ × m₂ = −1.",
+    "Horizontal lines y = k have slope 0; vertical lines x = k have undefined slope.",
+    "Distance from (x₀, y₀) to Ax + By + C = 0: |Ax₀ + By₀ + C| / √(A² + B²)."
+  ],
+  "notes": [
+    {
+      "heading": "Examples",
+      "body": "Line through (1, 2) and (3, 8): m = 3; y − 2 = 3(x − 1) → y = 3x − 1.\nLine perpendicular to y = 2x + 5 through (4, 1): m = −½ → y = −½x + 3."
+    },
+    {
+      "heading": "Intercept form",
+      "body": "x/a + y/b = 1 has x-intercept a and y-intercept b."
+    },
+    {
+      "heading": "Forms of the equation of a line",
+      "body": "- **Slope-intercept**: y = mx + c (m = slope, c = y-intercept).\n- **Point-slope**: y − y₁ = m(x − x₁).\n- **Two-point**: m = (y₂ − y₁)/(x₂ − x₁).\n- **General form**: ax + by + c = 0 → slope = −a/b.\n- **Intercept form**: x/a + y/b = 1 (x-intercept a, y-intercept b).\n- **Horizontal** line: y = k (slope 0). **Vertical**: x = k (undefined slope).\n\nAngle of inclination θ: m = tan θ. (m = 1 → θ = 45°.)"
+    },
+    {
+      "heading": "Parallel and perpendicular lines",
+      "body": "- **Parallel**: equal slopes m₁ = m₂.\n- **Perpendicular**: m₁ × m₂ = −1 (negative reciprocals: 2 and −1/2).\n\nExample: Find the line through (1, 4) perpendicular to y = 3x − 2.\n- Perpendicular slope = −1/3.\n- y − 4 = −1/3 (x − 1) → **y = −x/3 + 13/3** (or x + 3y − 13 = 0).\n\n**Distance from a point (x₀, y₀) to a line ax + by + c = 0**: d = |ax₀ + by₀ + c|/√(a² + b²)."
+    },
+    {
+      "heading": "Slope and the forms of a line",
+      "body": "**Slope (gradient)** m = rise/run = (y₂ − y₁)/(x₂ − x₁) = tan θ, where θ is the angle the line makes with the positive x-axis.\n- m > 0 rises left to right; m < 0 falls; m = 0 horizontal; vertical lines have **undefined** slope.\n- Through (2, 3) and (6, 11): m = 8/4 = 2.\n- A line at 45° has m = 1; at 135°, m = −1.\n\n**Forms of the equation**:\n- **Slope–intercept**: y = mx + c (c = y-intercept).\n- **Point–slope**: y − y₁ = m(x − x₁).\n- **Two-point**: (y − y₁)/(y₂ − y₁) = (x − x₁)/(x₂ − x₁).\n- **Intercept form**: x/a + y/b = 1 (x-intercept a, y-intercept b).\n- **General form**: Ax + By + C = 0, slope = −A/B, y-intercept = −C/B.\n- Horizontal: y = k. Vertical: x = h.\n\n**Example**: line through (−1, 4) with slope −3: y − 4 = −3(x + 1) → **y = −3x + 1** → general form 3x + y − 1 = 0.\n\n**Example**: line through (2, −1) and (5, 8): m = 3 → y + 1 = 3(x − 2) → y = 3x − 7.\n\n**Example**: intercepts 4 and −6: x/4 + y/(−6) = 1 → 3x − 2y = 12.\n\n**Converting**: 4x − 2y + 6 = 0 → y = 2x + 3 → slope 2, y-intercept 3, x-intercept −1.5.\n\n**Collinearity check**: (1, 1), (3, 5), (5, 9) — slopes 2 and 2 → collinear."
+    },
+    {
+      "heading": "Parallel, perpendicular, distance to a line and angles",
+      "body": "**Parallel lines** have equal slopes: m₁ = m₂.\n**Perpendicular lines**: m₁ × m₂ = **−1** (negative reciprocals), except a horizontal/vertical pair.\n\n**Example**: line through (3, −2) parallel to 2x − y + 5 = 0 (slope 2): y + 2 = 2(x − 3) → **y = 2x − 8**.\n**Example**: perpendicular to y = −⅓x + 4 through (1, 2): slope 3 → **y = 3x − 1**.\n\n**Perpendicular bisector** of A(1, 2) and B(5, 6): midpoint (3, 4), slope AB = 1 → perpendicular slope −1 → y − 4 = −(x − 3) → **y = −x + 7**.\n\n**Intersection of two lines**: solve the equations together. y = 2x − 1 and x + y = 8 → 3x − 1 = 8 → x = 3, y = 5 → **(3, 5)**.\n\n**Perpendicular distance** from point (x₀, y₀) to line Ax + By + C = 0:\n**d = |Ax₀ + By₀ + C| / √(A² + B²)**.\n- From (2, 1) to 3x + 4y − 20 = 0: |6 + 4 − 20|/5 = **2**.\n- Distance between parallel lines 3x + 4y + 5 = 0 and 3x + 4y − 15 = 0: |5 − (−15)|/5 = 4.\n\n**Angle between two lines**: tan θ = |(m₁ − m₂)/(1 + m₁m₂)|. For slopes 2 and −3: tan θ = |5/(−5)| = 1 → θ = **45°**.\n\n**Finding k**: kx + 2y = 5 is perpendicular to 3x − y = 1 (slope 3) → −k/2 × 3 = −1 → k = ⅔.\n\n**Applications**: linear cost models (C = 50x + 2 000), conversion lines (°F = 1.8°C + 32 has slope 1.8), and the altitudes, medians and perpendicular bisectors of triangles in coordinate geometry."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Slope",
+      "formula": "m = (y₂ − y₁)/(x₂ − x₁)",
+      "where": ""
+    },
+    {
+      "name": "Point–slope",
+      "formula": "y − y₁ = m(x − x₁)",
+      "where": ""
+    },
+    {
+      "name": "Point–line distance",
+      "formula": "|Ax₀ + By₀ + C|/√(A² + B²)",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "Find the equation of the line through (2, −1) and (4, 5).",
+      "solution": "m = (5 − (−1))/(4 − 2) = 6/2 = 3. y + 1 = 3(x − 2) → y = 3x − 7."
+    },
+    {
+      "question": "Find the distance from (3, 4) to the line 3x + 4y − 5 = 0.",
+      "solution": "d = |9 + 16 − 5|/√(9 + 16) = 20/5 = 4."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-lines-fc1",
+      "front": "Slope formula",
+      "back": "(y₂ − y₁)/(x₂ − x₁)."
+    },
+    {
+      "id": "mathematics-lines-fc2",
+      "front": "Point–slope form",
+      "back": "y − y₁ = m(x − x₁)."
+    },
+    {
+      "id": "mathematics-lines-fc3",
+      "front": "Parallel lines",
+      "back": "Equal slopes."
+    },
+    {
+      "id": "mathematics-lines-fc4",
+      "front": "Perpendicular lines",
+      "back": "m₁m₂ = −1."
+    },
+    {
+      "id": "mathematics-lines-fc5",
+      "front": "Slope of Ax + By + C = 0",
+      "back": "−A/B."
+    },
+    {
+      "id": "mathematics-lines-fc6",
+      "front": "Slope of a vertical line",
+      "back": "Undefined."
+    },
+    {
+      "id": "mathematics-lines-fc7",
+      "front": "Distance from point to line",
+      "back": "|Ax₀ + By₀ + C| / √(A² + B²)."
+    },
+    {
+      "id": "mathematics-lines-fc8",
+      "front": "Slope of ax + by + c = 0",
+      "back": "−a/b."
+    },
+    {
+      "id": "mathematics-lines-fc9",
+      "front": "Perpendicular slopes",
+      "back": "m₁m₂ = −1."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Slope of the line through (2, −1) and (5, 8):",
+      "options": {
+        "A": "1/3",
+        "B": "3",
+        "C": "−3",
+        "D": "7/3"
+      },
+      "answer": "B",
+      "explanation": "9/3.",
+      "id": "mathematics-lines-q1"
+    },
+    {
+      "text": "A line perpendicular to 3x − 4y + 1 = 0 has slope:",
+      "options": {
+        "A": "−4/3",
+        "B": "3/4",
+        "C": "4/3",
+        "D": "−3/4"
+      },
+      "answer": "A",
+      "explanation": "Given slope 3/4.",
+      "id": "mathematics-lines-q2"
+    },
+    {
+      "text": "Equation of the line with slope −2 through (1, 4):",
+      "options": {
+        "A": "y = −2x + 4",
+        "B": "y = −2x + 6",
+        "C": "y = 2x + 2",
+        "D": "y = −2x − 6"
+      },
+      "answer": "B",
+      "explanation": "y − 4 = −2(x − 1).",
+      "id": "mathematics-lines-q3"
+    },
+    {
+      "text": "Distance from (0, 0) to 3x + 4y − 10 = 0:",
+      "options": {
+        "A": "10",
+        "B": "5",
+        "C": "10/7",
+        "D": "2"
+      },
+      "answer": "D",
+      "explanation": "10/5.",
+      "id": "mathematics-lines-q4"
+    },
+    {
+      "text": "For which k are y = kx + 1 and y = 4x − 3 parallel?",
+      "options": {
+        "A": "−4",
+        "B": "−1/4",
+        "C": "4",
+        "D": "1/4"
+      },
+      "answer": "C",
+      "explanation": "Equal slopes.",
+      "id": "mathematics-lines-q5"
+    },
+    {
+      "text": "The angle of inclination of y = x + 2 is:",
+      "options": {
+        "A": "45°",
+        "B": "30°",
+        "C": "60°",
+        "D": "90°"
+      },
+      "answer": "A",
+      "explanation": "tan θ = 1.",
+      "id": "mathematics-lines-q6"
+    },
+    {
+      "text": "The slope of the line through (1, 2) and (3, 8) is:",
+      "options": {
+        "A": "2",
+        "B": "6",
+        "C": "1/3",
+        "D": "3"
+      },
+      "answer": "D",
+      "explanation": "6/2.",
+      "id": "mathematics-lines-q7"
+    },
+    {
+      "text": "The slope of a line perpendicular to y = −4x + 1 is:",
+      "options": {
+        "A": "1/4",
+        "B": "4",
+        "C": "−1/4",
+        "D": "−4"
+      },
+      "answer": "A",
+      "explanation": "Negative reciprocal.",
+      "id": "mathematics-lines-q8"
+    },
+    {
+      "text": "The y-intercept of 2x + 3y = 12 is:",
+      "options": {
+        "A": "6",
+        "B": "4",
+        "C": "12",
+        "D": "2"
+      },
+      "answer": "B",
+      "explanation": "x = 0.",
+      "id": "mathematics-lines-q9"
+    },
+    {
+      "text": "Which line is parallel to y = 2x + 5?",
+      "options": {
+        "A": "y = −2x + 5",
+        "B": "y = x/2",
+        "C": "y = 2x − 3",
+        "D": "y = 5"
+      },
+      "answer": "C",
+      "explanation": "Same slope.",
+      "id": "mathematics-lines-q10"
+    },
+    {
+      "text": "The line with x-intercept 3 and y-intercept −6 is:",
+      "options": {
+        "A": "x/3 + y/6 = 1",
+        "B": "3x − 6y = 1",
+        "C": "x − y = 3",
+        "D": "x/3 − y/6 = 1"
+      },
+      "answer": "D",
+      "explanation": "Intercept form.",
+      "id": "mathematics-lines-q11"
+    },
+    {
+      "id": "mathematics-lines-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q11.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-lines-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q8.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-lines-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q30.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-lines-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q31.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-lines-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q57.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "3x + ½y = 11 has slope −6. Through (1, 2): y − 2 = −6(x − 1), i.e. 6x + y = 8.",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-lines-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q44.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-lines-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q45.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-lines-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q25.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-lines-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q58.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

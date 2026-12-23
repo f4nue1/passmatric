@@ -1,0 +1,421 @@
+{
+  "id": "economics-macro-challenges",
+  "summary": "Economic growth, inflation (types, causes, effects, measurement), unemployment (types), and the business cycle.",
+  "keyPoints": [
+    "Inflation is a sustained rise in the general price level; it reduces the purchasing power of money.",
+    "Demand-pull inflation: too much spending chasing too few goods; cost-push inflation: rising production costs (wages, fuel, imports).",
+    "Unemployment types: frictional (between jobs), structural (skills mismatch), cyclical (recession), seasonal.",
+    "Unemployment rate = unemployed ÷ labour force × 100.",
+    "The business cycle has four phases: expansion (boom), peak, contraction (recession), and trough."
+  ],
+  "notes": [
+    {
+      "heading": "Effects of inflation",
+      "body": "Hurts people on fixed incomes and savers, redistributes from lenders to borrowers, creates uncertainty, makes exports less competitive. Hyperinflation is extremely rapid inflation."
+    },
+    {
+      "heading": "Example",
+      "body": "Labour force 50 million, unemployed 4 million → unemployment rate = 4/50 × 100 = 8%.\nDeflation is a fall in the general price level."
+    },
+    {
+      "heading": "Measuring inflation and its causes in Ethiopia",
+      "body": "Inflation is measured with the **Consumer Price Index (CPI)**, compiled in Ethiopia by the **Ethiopian Statistics Service**. Food has a large weight in the basket.\n\nCauses of Ethiopian inflation:\n- rapid **money supply growth** (government borrowing from the central bank)\n- **food supply shocks** (drought, conflict)\n- **currency depreciation** raising import prices (fuel, fertilizer)\n- rising **global prices**\n- strong demand from public investment\n- expectations of further price rises"
+    },
+    {
+      "heading": "Costs of unemployment",
+      "body": "- **Individuals**: lost income, poverty, loss of skills, stress, social exclusion.\n- **Economy**: lost output (economy inside its PPF), lower tax revenue, higher welfare spending.\n- **Society**: crime, migration, political instability, brain drain.\n\nWays to reduce unemployment: expansionary policies (for cyclical), training and education (structural), job information services (frictional), support for small enterprises and agriculture, industrial parks."
+    },
+    {
+      "heading": "The business cycle in detail",
+      "body": "1. **Expansion/recovery**: output, employment and income rise; confidence grows.\n2. **Peak/boom**: output at its highest; inflation pressure; shortages of labour.\n3. **Contraction/recession**: output falls for at least two quarters; unemployment rises. A deep, long recession is a **depression** (e.g. 1929–33).\n4. **Trough**: lowest point before recovery.\n\nCauses: changes in investment and confidence, government policy, external shocks (oil prices, pandemics like COVID-19), financial crises."
+    },
+    {
+      "heading": "Types and causes of unemployment and inflation",
+      "body": "**Types of unemployment**:\n- **Frictional**: people temporarily between jobs or new entrants searching for work (e.g. fresh graduates). Usually short-term.\n- **Structural**: mismatch between workers' skills or locations and available jobs — due to changes in technology or the structure of the economy (e.g. decline of an industry). Long-term; requires retraining.\n- **Cyclical (demand-deficient)**: caused by a fall in aggregate demand during a **recession**.\n- **Seasonal**: in industries that depend on seasons — e.g. agricultural workers after harvest, tourism workers in the low season.\n- **Disguised unemployment**: more people work than are needed, so the marginal product of some workers is near zero — common in **family farms** in rural Ethiopia, where removing some workers would not reduce output.\n- **Underemployment**: working fewer hours than desired or in jobs below one's skill level.\n- **Technological**: machines replacing workers.\n\n**Unemployment in Ethiopia**: urban unemployment is relatively high (especially among **young people and women**), while rural areas suffer from underemployment and disguised unemployment. Each year, **millions of young people** enter the labour market. Causes: rapid population growth, slow growth of formal jobs, skills mismatch between education and the labour market, and limited access to land and credit.\n\n**Types of inflation by cause**:\n- **Demand-pull inflation**: aggregate demand grows faster than aggregate supply — 'too much money chasing too few goods'. Causes: rapid growth of money supply, government deficit spending, rising exports, credit expansion.\n- **Cost-push inflation**: rising production costs push prices up — higher wages, fuel and imported input prices, devaluation of the currency, supply shocks (drought, conflict blocking transport).\n- **Built-in (wage–price spiral) inflation**: workers demand higher wages to keep up with prices; firms raise prices to cover wages.\n- **Imported inflation**: higher world prices (fuel, fertiliser, wheat).\n\n**By rate**: **creeping** (1–3%), **walking/trotting** (3–10%), **galloping** (double or triple digits), and **hyperinflation** (above about 50% per month — e.g. Zimbabwe 2007–2009, Germany 1923)."
+    },
+    {
+      "heading": "Policies against unemployment and inflation",
+      "body": "**Policies to reduce unemployment**:\n- **Demand-side (for cyclical unemployment)**: **expansionary fiscal policy** (more government spending, lower taxes) and **expansionary monetary policy** (lower interest rates, more credit).\n- **Supply-side (for structural unemployment)**: **technical and vocational education and training (TVET)**, matching education to labour-market needs, job-search assistance and information (employment exchanges), improving labour mobility, supporting entrepreneurship and **micro and small enterprises (MSEs)** with credit, working premises and training.\n- **Labour-intensive industrialisation**: industrial parks, construction, agro-processing.\n- **Public works programmes**: e.g. the **Productive Safety Net Programme (PSNP)** employs people on community projects (soil and water conservation, roads) in return for food or cash; the **Urban Productive Safety Net Programme** (from 2017).\n- Ethiopia's **Jobs Creation Commission** (2018) aimed to coordinate job-creation strategies; programmes for overseas employment (e.g. regulated labour migration to the Middle East).\n\n**Policies to control inflation**:\n- **Contractionary monetary policy**: raise interest rates (the NBE's policy rate), increase the reserve requirement, limit credit growth, sell government securities, and **reduce central bank lending to the government**.\n- **Contractionary fiscal policy**: cut government spending, raise taxes, reduce the budget deficit.\n- **Supply-side measures**: increase production (especially food — improved seeds, irrigation, fertiliser), reduce bottlenecks in transport and distribution, and improve competition in markets.\n- **Direct controls**: price controls on basic goods, subsidies, and distribution through consumer cooperatives — may provide short-term relief but can cause shortages.\n- **Imports of essential goods** (e.g. wheat, edible oil, sugar) to increase supply.\n- **Exchange rate stability**.\n\n**Effects of inflation (summary)**:\n- **Losers**: people on **fixed incomes** (pensioners, salaried workers whose wages lag behind prices), savers and **lenders** (if interest rates are below inflation), the poor (who spend most of their income on food).\n- **Gainers**: **borrowers** (debts lose real value), owners of real assets (land, houses), and in some cases the government (higher nominal tax revenue).\n- **Wider effects**: uncertainty reduces investment, exports become less competitive, money loses its store-of-value function, people shift savings into real assets and foreign currency, and inequality may rise."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Unemployment rate",
+      "formula": "u = (Unemployed / Labour force) × 100",
+      "where": ""
+    },
+    {
+      "name": "Inflation rate",
+      "formula": "π = (CPI₂ − CPI₁)/CPI₁ × 100",
+      "where": ""
+    },
+    {
+      "name": "Labour force participation rate",
+      "formula": "LFPR = (Labour force / Working-age population) × 100",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "A CPI basket cost 2500 birr in the base year, 3000 in 2023 and 3450 in 2024. Find the CPI for 2023 and 2024 and the inflation rate in 2024.",
+      "solution": "CPI 2023 = 3000/2500 × 100 = 120.\nCPI 2024 = 3450/2500 × 100 = 138.\nInflation 2024 = (138 − 120)/120 × 100 = 15%."
+    },
+    {
+      "question": "Population 100 million; working-age 60 million; labour force 45 million; employed 40.5 million. Find the unemployment rate and the labour force participation rate.",
+      "solution": "Unemployed = 45 − 40.5 = 4.5 million.\nUnemployment rate = 4.5/45 × 100 = 10%.\nParticipation rate = 45/60 × 100 = 75%."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "economics-macro-challenges-fc1",
+      "front": "Inflation",
+      "back": "Sustained rise in the general price level."
+    },
+    {
+      "id": "economics-macro-challenges-fc2",
+      "front": "Demand-pull inflation",
+      "back": "Caused by excess aggregate demand."
+    },
+    {
+      "id": "economics-macro-challenges-fc3",
+      "front": "Cost-push inflation",
+      "back": "Caused by rising production costs."
+    },
+    {
+      "id": "economics-macro-challenges-fc4",
+      "front": "Structural unemployment",
+      "back": "Mismatch between workers' skills and available jobs."
+    },
+    {
+      "id": "economics-macro-challenges-fc5",
+      "front": "Cyclical unemployment",
+      "back": "Unemployment caused by a recession."
+    },
+    {
+      "id": "economics-macro-challenges-fc6",
+      "front": "Unemployment rate formula",
+      "back": "Unemployed ÷ labour force × 100."
+    },
+    {
+      "id": "economics-macro-challenges-fc7",
+      "front": "Four phases of the business cycle",
+      "back": "Expansion, peak, contraction, trough."
+    },
+    {
+      "id": "economics-macro-challenges-fc8",
+      "front": "Ethiopian body that compiles the CPI",
+      "back": "Ethiopian Statistics Service."
+    },
+    {
+      "id": "economics-macro-challenges-fc9",
+      "front": "Recession definition",
+      "back": "Fall in real GDP for at least two consecutive quarters."
+    },
+    {
+      "id": "economics-macro-challenges-fc10",
+      "front": "Depression",
+      "back": "A very deep and long recession."
+    },
+    {
+      "id": "economics-macro-challenges-fc11",
+      "front": "Labour force",
+      "back": "Employed + unemployed people actively seeking work."
+    },
+    {
+      "id": "economics-macro-challenges-fc12",
+      "front": "Hyperinflation",
+      "back": "Extremely rapid inflation (often >50% per month)."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Inflation caused by a rise in fuel prices is:",
+      "options": {
+        "A": "demand-pull",
+        "B": "deflation",
+        "C": "cost-push",
+        "D": "structural"
+      },
+      "answer": "C",
+      "explanation": "Cost increase.",
+      "id": "economics-macro-challenges-q1"
+    },
+    {
+      "text": "If the labour force is 40 million and 6 million are unemployed, the unemployment rate is:",
+      "options": {
+        "A": "6%",
+        "B": "40%",
+        "C": "24%",
+        "D": "15%"
+      },
+      "answer": "D",
+      "explanation": "6/40 = 15%.",
+      "id": "economics-macro-challenges-q2"
+    },
+    {
+      "text": "Unemployment due to a mismatch of skills is:",
+      "options": {
+        "A": "structural",
+        "B": "frictional",
+        "C": "seasonal",
+        "D": "cyclical"
+      },
+      "answer": "A",
+      "explanation": "Structural.",
+      "id": "economics-macro-challenges-q3"
+    },
+    {
+      "text": "Inflation tends to hurt:",
+      "options": {
+        "A": "borrowers",
+        "B": "people on fixed incomes",
+        "C": "people with rising wages",
+        "D": "exporters only"
+      },
+      "answer": "B",
+      "explanation": "Lost purchasing power.",
+      "id": "economics-macro-challenges-q4"
+    },
+    {
+      "text": "The phase of the business cycle when output falls is:",
+      "options": {
+        "A": "expansion",
+        "B": "peak",
+        "C": "boom",
+        "D": "contraction (recession)"
+      },
+      "answer": "D",
+      "explanation": "Recession.",
+      "id": "economics-macro-challenges-q5"
+    },
+    {
+      "text": "Workers temporarily between jobs are:",
+      "options": {
+        "A": "structurally unemployed",
+        "B": "cyclically unemployed",
+        "C": "frictionally unemployed",
+        "D": "not in the labour force"
+      },
+      "answer": "C",
+      "explanation": "Frictional.",
+      "id": "economics-macro-challenges-q6"
+    },
+    {
+      "text": "Labour force 50 million, employed 46 million. Unemployment rate is:",
+      "options": {
+        "A": "8%",
+        "B": "4%",
+        "C": "46%",
+        "D": "92%"
+      },
+      "answer": "A",
+      "explanation": "4/50.",
+      "id": "economics-macro-challenges-q7"
+    },
+    {
+      "text": "CPI rises from 120 to 150. The inflation rate is:",
+      "options": {
+        "A": "30%",
+        "B": "25%",
+        "C": "20%",
+        "D": "150%"
+      },
+      "answer": "B",
+      "explanation": "30/120.",
+      "id": "economics-macro-challenges-q8"
+    },
+    {
+      "text": "Which policy best reduces structural unemployment?",
+      "options": {
+        "A": "Lower interest rates",
+        "B": "Higher taxes",
+        "C": "Training and education",
+        "D": "Price controls"
+      },
+      "answer": "C",
+      "explanation": "Skills.",
+      "id": "economics-macro-challenges-q9"
+    },
+    {
+      "text": "Government borrowing from the central bank tends to cause:",
+      "options": {
+        "A": "deflation",
+        "B": "inflation",
+        "C": "unemployment only",
+        "D": "trade surplus"
+      },
+      "answer": "B",
+      "explanation": "Money growth.",
+      "id": "economics-macro-challenges-q10"
+    },
+    {
+      "text": "The highest point of the business cycle is the:",
+      "options": {
+        "A": "trough",
+        "B": "recession",
+        "C": "recovery",
+        "D": "peak"
+      },
+      "answer": "D",
+      "explanation": "Peak.",
+      "id": "economics-macro-challenges-q11"
+    },
+    {
+      "text": "Working-age population 80 million, labour force 60 million. Participation rate is:",
+      "options": {
+        "A": "75%",
+        "B": "60%",
+        "C": "80%",
+        "D": "133%"
+      },
+      "answer": "A",
+      "explanation": "60/80.",
+      "id": "economics-macro-challenges-q12"
+    },
+    {
+      "id": "economics-macro-challenges-q13",
+      "text": "A labour force of 50 million includes 5 million unemployed people. The unemployment rate is",
+      "options": {
+        "A": "5%",
+        "B": "10%",
+        "C": "20%",
+        "D": "45%"
+      },
+      "answer": "B",
+      "explanation": "Unemployment rate = 5 ÷ 50 × 100 = 10%."
+    },
+    {
+      "id": "economics-macro-challenges-q14",
+      "text": "If a government prints more money to pay for war time expenses, what kind of inflation is this likely to cause?",
+      "options": {
+        "A": "Demand-pull inflation",
+        "B": "Cost-push inflation",
+        "C": "Currency-induced inflation",
+        "D": "Structural inflation"
+      },
+      "answer": "C",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-macro-challenges-q15",
+      "text": "If a country is in the contraction phase of the business cycle, what would you expect to happen to employment?",
+      "options": {
+        "A": "Unemployment will decrease",
+        "B": "Unemployment will increase",
+        "C": "Employment will stabilize",
+        "D": "Employment will increase"
+      },
+      "answer": "B",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-macro-challenges-q16",
+      "text": "Which of the following is considered creeping inflation?",
+      "options": {
+        "A": "Prices rise at a rate of 3% or less annually",
+        "B": "Prices rise rapidly at 10-20% annually",
+        "C": "Prices double every 15 hours",
+        "D": "Prices rise over 50% per month"
+      },
+      "answer": "A",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-macro-challenges-q17",
+      "text": "Occasionally, rapidly rising prices for basic inputs such as energy result in higher prices for many goods and services. The resulting inflation is best categorized as:",
+      "options": {
+        "A": "Cost Pull",
+        "B": "Cost Push",
+        "C": "Demand pull",
+        "D": "Demand Push"
+      },
+      "answer": "B",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-macro-challenges-q18",
+      "text": "The type of unemployment that occur due to absence of vacancies is:",
+      "options": {
+        "A": "Cyclical unemployment.",
+        "B": "Frictional unemployment",
+        "C": "Seasonal unemployment.",
+        "D": "Structural unemployment"
+      },
+      "answer": "D",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-macro-challenges-q19",
+      "text": "Sisay voluntarily quit his job as an insurance agent to return to school full-time to earn a BA degree. With Di- ploma in hand he is now searching for a position in management. Sisay presently is:",
+      "options": {
+        "A": "Cyclically unemployed.",
+        "B": "Frictionally unemployed",
+        "C": "structurally unemployed",
+        "D": "seasonally unemployed"
+      },
+      "answer": "B",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-macro-challenges-q20",
+      "text": "To be officially unemployed a person must:",
+      "options": {
+        "A": "Be waiting to be called back from a layoff.",
+        "B": "Be 23 years of age or older.",
+        "C": "has just lost a job.",
+        "D": "be in the labor force"
+      },
+      "answer": "D",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-macro-challenges-q21",
+      "text": "The natural rate of unemployment is:",
+      "options": {
+        "A": "Higher than the full-employment rate of unemployment.",
+        "B": "Lower than the full-employment rate of unemployment.",
+        "C": "Found by dividing total unemployment by the size of the labor force.",
+        "D": "That rate of unemployment occurring when the economy is at its potential output."
+      },
+      "answer": "D",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-macro-challenges-q22",
+      "text": "Business cycle shows short run fluctuations in:",
+      "options": {
+        "A": "GDP and GNP",
+        "B": "Employment and output",
+        "C": "interest rate and investment",
+        "D": "Aggregate demand and supply"
+      },
+      "answer": "B",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-macro-challenges-q23",
+      "text": "Which of the following marks as beginning of business cycle?",
+      "options": {
+        "A": "Trough",
+        "B": "recovery",
+        "C": "peak",
+        "D": "recession"
+      },
+      "answer": "A",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-macro-challenges-q24",
+      "text": "Suppose the Ethiopian Population is estimated to be 120 million in the year 2016 E.C. The number of children below the age of 14 is 30 million while the number of the elder ones above the age of 65 is 10 million. If the to- tal number of economically inactive population is 5 million whereas those people who are unemployed are 20 million. Then what are the total number of labour force and the employment rate, respectively?",
+      "options": {
+        "A": "20 million & 27%",
+        "B": "73 million & 75 %",
+        "C": "75 million & 73%",
+        "D": "27 million & 20%"
+      },
+      "answer": "C",
+      "explanation": "Working-age population = 120 − 30 (under 14) − 10 (over 65) = 80 million. Labour force = 80 − 5 (economically inactive) = 75 million. Employed = 75 − 20 = 55 million, so the employment rate = 55 ÷ 75 ≈ 73%.",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

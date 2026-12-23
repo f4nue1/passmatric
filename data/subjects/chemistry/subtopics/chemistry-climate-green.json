@@ -1,0 +1,245 @@
+{
+  "id": "chemistry-climate-green",
+  "summary": "The greenhouse effect, global warming and climate change, and the principles of green chemistry.",
+  "keyPoints": [
+    "Greenhouse gases (CO₂, CH₄, N₂O, water vapour, CFCs) trap infrared radiation and keep Earth warm.",
+    "Extra greenhouse gases from human activity cause global warming (enhanced greenhouse effect).",
+    "Effects: rising temperatures, melting ice, rising sea levels, droughts, floods and loss of biodiversity.",
+    "Mitigation: renewable energy, energy efficiency, reforestation (e.g. Ethiopia's Green Legacy), reducing methane.",
+    "Green chemistry designs products and processes that reduce or eliminate hazardous substances."
+  ],
+  "notes": [
+    {
+      "heading": "Greenhouse effect",
+      "body": "Sunlight reaches Earth and warms the surface, which re-emits infrared radiation. Greenhouse gases absorb some of it and re-emit it, warming the lower atmosphere. Without this natural effect Earth would be about −18 °C on average."
+    },
+    {
+      "heading": "Climate change",
+      "body": "Since about 1850, CO₂ has risen from about 280 ppm to over 420 ppm, mainly from burning fossil fuels and deforestation. Methane comes from livestock, rice fields and landfills. Ethiopia faces more variable rainfall and drought. The Paris Agreement (2015) aims to keep warming well below 2 °C."
+    },
+    {
+      "heading": "Green chemistry principles",
+      "body": "Prevent waste rather than treat it; maximise atom economy; use less hazardous chemicals and safer solvents; use renewable feedstocks; design for energy efficiency and for degradation; use catalysts. Atom economy = mass of desired product ÷ total mass of reactants × 100."
+    },
+    {
+      "heading": "Carbon footprint and reducing emissions",
+      "body": "**Carbon footprint**: total greenhouse gas emissions caused by a person, product or activity, expressed as CO₂ equivalent.\n\n**Global warming potential (GWP)** compared with CO₂ (= 1) over 100 years: methane ≈ 28, nitrous oxide ≈ 265, some CFCs/HFCs thousands.\n\n**Ways to reduce emissions**:\n- Renewable energy (hydro, solar, wind, geothermal) instead of fossil fuels.\n- Energy efficiency: LED bulbs, efficient cookstoves, insulation.\n- Electric and public transport; cycling and walking.\n- Reducing deforestation; tree planting.\n- Better livestock and manure management (biogas).\n- **Carbon capture and storage (CCS)**: capturing CO₂ from power stations and storing it underground.\n- Reducing waste; recycling.\n\n**Ocean acidification**: oceans absorb CO₂ → CO₂ + H₂O → H₂CO₃ ⇌ H⁺ + HCO₃⁻ → lower pH harms coral and shellfish (shells of CaCO₃ dissolve)."
+    },
+    {
+      "heading": "The 12 principles of green chemistry (key ones explained)",
+      "body": "**Green chemistry** designs products and processes that reduce or eliminate hazardous substances (Anastas and Warner, 1998).\n1. **Prevent waste** rather than treat it.\n2. **Atom economy**: maximise incorporation of reactant atoms into the product.\n   - Atom economy = M(desired product) ÷ M(all products) × 100.\n   - Addition reactions have **100%** atom economy.\n3. Less hazardous syntheses.\n4. Design safer chemicals.\n5. **Safer solvents** (water, supercritical CO₂ instead of toxic organic solvents).\n6. **Energy efficiency** (reactions at room temperature and pressure).\n7. **Renewable feedstocks** (plant materials instead of petroleum).\n8. Reduce unnecessary steps (derivatives).\n9. **Catalysts** rather than stoichiometric reagents.\n10. **Design for degradation** (biodegradable products).\n11. Real-time pollution monitoring.\n12. Safer chemistry to prevent accidents.\n\nExample: making ethanol by **hydration of ethene** (C₂H₄ + H₂O → C₂H₅OH) has 100% atom economy; **fermentation** (C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂) has 92/180 = **51%** but uses a renewable feedstock."
+    },
+    {
+      "heading": "Green chemistry in practice and Ethiopia's climate actions",
+      "body": "**Green chemistry** designs products and processes that reduce or eliminate hazardous substances. Practical examples:\n- **Atom economy**: addition reactions (100% atom economy, e.g. ethene + water → ethanol) waste no atoms; substitution and elimination reactions produce waste by-products.\n- **Catalysts instead of stoichiometric reagents**: enzymes in detergents work at low temperatures, saving energy; zeolite catalysts in refineries.\n- **Safer solvents**: water, supercritical CO₂ (used to decaffeinate coffee — relevant to coffee-producing countries) instead of toxic organic solvents.\n- **Renewable feedstocks**: bioethanol, biodiesel, bioplastics (PLA from starch), and chemicals from plant waste (bagasse, coffee husks) instead of petroleum.\n- **Design for degradation**: biodegradable detergents and plastics.\n- **Energy efficiency**: reactions at room temperature and pressure; using waste heat; solar-powered processes.\n- **Waste prevention**: recycling solvents and catalysts; converting by-products into useful products (molasses → ethanol; spent grain → feed).\n- **Real-time monitoring** to prevent pollution and accidents.\n\n**Calculating atom economy**: making hydrogen by CH₄ + H₂O → CO + 3H₂: atom economy for H₂ = 6/(28 + 6) × 100 ≈ **17.6%** (the CO is usually used further).\n\n**Carbon footprint**: the total greenhouse gases (as CO₂ equivalents) caused by a person, product or activity. Burning 1 litre of petrol releases about 2.3 kg of CO₂; electricity from hydropower has a much lower footprint than from diesel generators.\n\n**Ethiopia's climate actions**: the **Climate Resilient Green Economy (CRGE)** strategy (2011) aims for middle-income status with net-zero growth in emissions; the **Green Legacy Initiative** has planted billions of tree seedlings since 2019; renewable electricity (over 95% from hydro, wind and geothermal); restrictions on importing fossil-fuel private vehicles (2024) to promote electric vehicles; improved cookstoves and biogas; and watershed restoration.\n\n**Individual actions**: save electricity, use public transport or walk, plant and protect trees, reduce waste and reuse/recycle, avoid burning plastics, and use efficient stoves."
+    },
+    {
+      "heading": "Quick check",
+      "body": "Which gas is the largest contributor to human-caused warming? **Carbon dioxide** — from burning fossil fuels and deforestation."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Atom economy",
+      "formula": "% = mass of desired product ÷ total mass of reactants × 100",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "Calculate the atom economy for making CaO from CaCO₃: CaCO₃ → CaO + CO₂ (CaO = 56, CO₂ = 44).",
+      "solution": "Atom economy = 56/(56 + 44) × 100 = 56%."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-climate-green-fc1",
+      "front": "Greenhouse gases",
+      "back": "CO₂, CH₄, N₂O, water vapour, CFCs."
+    },
+    {
+      "id": "chemistry-climate-green-fc2",
+      "front": "Enhanced greenhouse effect",
+      "back": "Extra warming due to human-added greenhouse gases."
+    },
+    {
+      "id": "chemistry-climate-green-fc3",
+      "front": "Main human source of CO₂",
+      "back": "Burning fossil fuels (and deforestation)."
+    },
+    {
+      "id": "chemistry-climate-green-fc4",
+      "front": "Sources of methane",
+      "back": "Livestock, rice paddies, landfills."
+    },
+    {
+      "id": "chemistry-climate-green-fc5",
+      "front": "Green chemistry",
+      "back": "Designing chemical processes to reduce or eliminate hazardous substances."
+    },
+    {
+      "id": "chemistry-climate-green-fc6",
+      "front": "Atom economy",
+      "back": "Mass of desired product ÷ total mass of reactants × 100."
+    },
+    {
+      "id": "chemistry-climate-green-fc7",
+      "front": "Ethiopia's tree-planting programme",
+      "back": "The Green Legacy initiative."
+    },
+    {
+      "id": "chemistry-climate-green-fc8",
+      "front": "Carbon footprint",
+      "back": "Total greenhouse gas emissions of a person, product or activity."
+    },
+    {
+      "id": "chemistry-climate-green-fc9",
+      "front": "Atom economy formula",
+      "back": "M(desired product) ÷ M(all products) × 100."
+    },
+    {
+      "id": "chemistry-climate-green-fc10",
+      "front": "Atom economy of addition reactions",
+      "back": "100%."
+    },
+    {
+      "id": "chemistry-climate-green-fc11",
+      "front": "Ocean acidification cause",
+      "back": "Absorbed CO₂ forms carbonic acid."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which gas contributes most to the enhanced greenhouse effect from human activity?",
+      "options": {
+        "A": "Oxygen",
+        "B": "Carbon dioxide",
+        "C": "Nitrogen",
+        "D": "Argon"
+      },
+      "answer": "B",
+      "explanation": "CO₂ from fossil fuels is the largest contributor.",
+      "id": "chemistry-climate-green-q1"
+    },
+    {
+      "text": "Greenhouse gases warm the Earth by absorbing:",
+      "options": {
+        "A": "ultraviolet radiation",
+        "B": "visible light",
+        "C": "infrared radiation",
+        "D": "X-rays"
+      },
+      "answer": "C",
+      "explanation": "They trap heat radiated from Earth's surface.",
+      "id": "chemistry-climate-green-q2"
+    },
+    {
+      "text": "Which action helps reduce climate change?",
+      "options": {
+        "A": "Planting trees",
+        "B": "Burning more coal",
+        "C": "Clearing forests",
+        "D": "Using more petrol cars"
+      },
+      "answer": "A",
+      "explanation": "Trees absorb CO₂.",
+      "id": "chemistry-climate-green-q3"
+    },
+    {
+      "text": "A reaction makes 40 g of desired product from 100 g of reactants. Atom economy?",
+      "options": {
+        "A": "60%",
+        "B": "40%",
+        "C": "100%",
+        "D": "140%"
+      },
+      "answer": "B",
+      "explanation": "40 ÷ 100 × 100 = 40%.",
+      "id": "chemistry-climate-green-q4"
+    },
+    {
+      "text": "A principle of green chemistry is to:",
+      "options": {
+        "A": "treat waste after making it",
+        "B": "use more toxic solvents",
+        "C": "prevent waste in the first place",
+        "D": "avoid catalysts"
+      },
+      "answer": "C",
+      "explanation": "Prevention is better than clean-up.",
+      "id": "chemistry-climate-green-q5"
+    },
+    {
+      "text": "Which reaction type has 100% atom economy?",
+      "options": {
+        "A": "Addition",
+        "B": "Substitution",
+        "C": "Elimination",
+        "D": "Decomposition"
+      },
+      "answer": "A",
+      "explanation": "Single product.",
+      "id": "chemistry-climate-green-q6"
+    },
+    {
+      "text": "Methane's global warming potential compared with CO₂ is:",
+      "options": {
+        "A": "lower",
+        "B": "about 28 times higher",
+        "C": "equal",
+        "D": "zero"
+      },
+      "answer": "B",
+      "explanation": "Stronger GHG.",
+      "id": "chemistry-climate-green-q7"
+    },
+    {
+      "text": "Which is a green chemistry principle?",
+      "options": {
+        "A": "Use more toxic solvents",
+        "B": "Increase waste",
+        "C": "Use non-renewable feedstocks only",
+        "D": "Use catalysts"
+      },
+      "answer": "D",
+      "explanation": "Catalysis.",
+      "id": "chemistry-climate-green-q8"
+    },
+    {
+      "text": "Ocean acidification harms:",
+      "options": {
+        "A": "desert plants",
+        "B": "birds only",
+        "C": "coral and shellfish",
+        "D": "fungi"
+      },
+      "answer": "C",
+      "explanation": "CaCO₃ shells.",
+      "id": "chemistry-climate-green-q9"
+    },
+    {
+      "text": "Atom economy of fermentation (C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂) is about:",
+      "options": {
+        "A": "100%",
+        "B": "25%",
+        "C": "75%",
+        "D": "51%"
+      },
+      "answer": "D",
+      "explanation": "92/180.",
+      "id": "chemistry-climate-green-q10"
+    },
+    {
+      "text": "Carbon capture and storage aims to:",
+      "options": {
+        "A": "store CO₂ underground",
+        "B": "release more CO₂",
+        "C": "make fertilisers",
+        "D": "produce oxygen"
+      },
+      "answer": "A",
+      "explanation": "CCS.",
+      "id": "chemistry-climate-green-q11"
+    }
+  ]
+}

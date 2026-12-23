@@ -1,0 +1,363 @@
+{
+  "id": "scholastic-aptitude-reading-reasoning",
+  "summary": "Reading short passages and reasoning about them: main idea, inference, assumptions and conclusions.",
+  "keyPoints": [
+    "Answer only from information in the passage, not outside knowledge.",
+    "Main idea questions: choose the option that covers the whole passage, not just one detail.",
+    "Inference questions: choose what must be true based on the passage.",
+    "Eliminate options that are too extreme (always, never, all) unless the passage says so.",
+    "Read the question first, then the passage, to know what to look for."
+  ],
+  "notes": [
+    {
+      "heading": "Practice passage",
+      "body": "'Teff is a tiny grain grown mainly in Ethiopia. It is rich in iron and fibre and contains no gluten. Its popularity is growing abroad among people who cannot eat wheat.'\nMain idea: teff's nutritional qualities and growing popularity. Inference: some people abroad cannot eat gluten."
+    },
+    {
+      "heading": "Question types",
+      "body": "Main idea, detail, vocabulary, inference, tone, purpose, strengthen/weaken."
+    },
+    {
+      "heading": "Types of reading reasoning questions",
+      "body": "1. **Main idea / best title**: what the whole passage is about.\n2. **Detail**: stated facts — *According to the passage...*\n3. **Inference**: what must be true based on the passage — *It can be inferred...*\n4. **Assumption**: an unstated idea the author takes for granted.\n5. **Strengthen/weaken**: which new fact supports or undermines the argument.\n6. **Conclusion**: what logically follows.\n7. **Author's tone/purpose**.\n8. **Vocabulary in context**.\n\nKey rule: answers must be supported by the **passage**, not by your own opinions or outside knowledge."
+    },
+    {
+      "heading": "Spotting wrong answers",
+      "body": "Wrong options are often:\n- **Too extreme**: uses *always, never, all, none, only, completely* when the passage is moderate.\n- **Out of scope**: brings in ideas not discussed.\n- **Opposite**: says the reverse of the passage.\n- **True but irrelevant**: a true fact that doesn't answer the question.\n- **Distorted**: mixes up details from different parts.\n\nPrefer moderate words like *some, may, often, can* when the passage is cautious."
+    },
+    {
+      "heading": "Practice passage with reasoning questions",
+      "body": "**Read the passage and answer the questions** (answers below):\n\n*A town council noticed that the number of road accidents on Main Street had risen sharply over two years. During the same period, the number of vehicles in the town had increased by 40%, and the council had also removed several speed bumps to reduce traffic jams. One councillor argued that the removal of the speed bumps was the main cause of the accidents and proposed reinstalling them. Another councillor pointed out that most of the accidents had occurred at night, on a section of the street where several street lights had stopped working, and argued that repairing the lights would be more effective.*\n\n1. Which of the following, if true, would most **strengthen** the first councillor's argument?\n   (a) The number of cars in the town is expected to keep rising.\n   (b) Accidents increased mainly on the sections where speed bumps were removed.\n   (c) Street lights are expensive to repair.\n   (d) Most drivers prefer roads without speed bumps.\n2. Which of the following, if true, would most **weaken** the first councillor's argument?\n   (a) Speed bumps reduce traffic speed.\n   (b) Accidents also increased sharply on streets where no speed bumps were ever installed.\n   (c) Some residents complained about traffic jams.\n   (d) The council has enough money to reinstall the speed bumps.\n3. What **assumption** does the second councillor make?\n4. What **alternative explanation** for the increase in accidents does the passage mention that neither councillor focuses on?\n5. Which conclusion is best supported by the passage?\n   (a) Speed bumps cause traffic jams.\n   (b) More than one factor may have contributed to the rise in accidents.\n   (c) Street lights are the only cause of accidents.\n   (d) The council should ban cars from Main Street.\n\n**Answers**:\n1. **(b)** — links the increase specifically to the removal of speed bumps.\n2. **(b)** — if accidents rose equally where nothing changed, another cause (such as more vehicles) is likely.\n3. That the **lack of street lighting** contributed to the night-time accidents (i.e., poor visibility caused them), and that the timing and location are not just coincidence.\n4. The **40% increase in vehicles** — more traffic could itself cause more accidents.\n5. **(b)** — the passage presents several possible causes; (c) is too extreme, and (a) and (d) are not supported."
+    },
+    {
+      "heading": "Avoiding common reasoning errors in reading questions",
+      "body": "Reading reasoning questions test whether you can judge **what the passage actually supports**. Wrong options usually fall into recognisable types:\n\n**1. Too extreme**: uses absolute words not justified by the passage — *always, never, all, none, only, completely, must, proves*. If the passage says *often* or *many*, an option saying *always* or *all* is wrong.\n\n**2. Out of scope**: introduces information **not in the passage**, even if it is true in real life. Answer only from the text.\n\n**3. Opposite / reversed**: states the opposite of what the passage says, or reverses cause and effect.\n\n**4. True but irrelevant**: a correct statement from the passage that does **not answer the question** asked.\n\n**5. Partly correct**: begins correctly but includes an error (*Rainfall increased, causing lower crop yields* — when the passage said yields rose).\n\n**Key logical errors (fallacies) to recognise in arguments**:\n- **Correlation ≠ causation**: two things happening together does not prove one causes the other. (*Ice cream sales and drowning both rise in summer — hot weather causes both.*)\n- **Hasty generalisation**: drawing a broad conclusion from too few examples. (*Two students from that school were rude, so all its students are rude.*)\n- **False cause (post hoc)**: assuming that because B followed A, A caused B.\n- **Either–or (false dilemma)**: presenting only two options when more exist.\n- **Ignoring alternative explanations**: as in the speed-bump passage.\n- **Unrepresentative sample**: a survey of only one group used to describe everyone.\n- **Appeal to popularity**: *Everyone believes it, so it must be true.*\n- **Personal attack (ad hominem)**: attacking the person instead of the argument.\n\n**Question types and what they need**:\n- **Main point / conclusion** → the claim the rest supports.\n- **Inference** → something that **must** or is very likely to be true based on the text.\n- **Assumption** → an unstated idea the argument **depends on**. Test: if you negate it, does the argument fall apart?\n- **Strengthen / weaken** → new information that makes the conclusion more / less likely.\n- **Flaw** → the error in the reasoning.\n\n**Method**: read the question **first**, then the passage; identify the **conclusion** and **evidence**; predict the answer; then eliminate options using the error types above."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "scholastic-aptitude-reading-reasoning-fc1",
+      "front": "Main idea answers",
+      "back": "Cover the whole passage."
+    },
+    {
+      "id": "scholastic-aptitude-reading-reasoning-fc2",
+      "front": "Inference",
+      "back": "Something that must be true based on the passage."
+    },
+    {
+      "id": "scholastic-aptitude-reading-reasoning-fc3",
+      "front": "Extreme words to beware of",
+      "back": "always, never, all, none."
+    },
+    {
+      "id": "scholastic-aptitude-reading-reasoning-fc4",
+      "front": "Should outside knowledge be used?",
+      "back": "No, use only the passage."
+    },
+    {
+      "id": "scholastic-aptitude-reading-reasoning-fc5",
+      "front": "Inference question",
+      "back": "What must be true based on the passage."
+    },
+    {
+      "id": "scholastic-aptitude-reading-reasoning-fc6",
+      "front": "Assumption",
+      "back": "Unstated idea the author takes for granted."
+    },
+    {
+      "id": "scholastic-aptitude-reading-reasoning-fc7",
+      "front": "Too-extreme option",
+      "back": "Uses always, never, all, only."
+    },
+    {
+      "id": "scholastic-aptitude-reading-reasoning-fc8",
+      "front": "Out-of-scope option",
+      "back": "Brings in ideas not in the passage."
+    },
+    {
+      "id": "scholastic-aptitude-reading-reasoning-fc9",
+      "front": "Basis for answers",
+      "back": "The passage, not outside knowledge."
+    },
+    {
+      "id": "scholastic-aptitude-reading-reasoning-fc10",
+      "front": "Weaken question",
+      "back": "Find a fact that undermines the argument."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Passage: 'All students in the club play chess. Hana is in the club.' What follows?",
+      "options": {
+        "A": "Hana is the best player.",
+        "B": "Only Hana plays chess.",
+        "C": "Hana does not play chess.",
+        "D": "Hana plays chess."
+      },
+      "answer": "D",
+      "explanation": "Direct deduction.",
+      "id": "scholastic-aptitude-reading-reasoning-q1"
+    },
+    {
+      "text": "Passage on teff above: which is a valid inference?",
+      "options": {
+        "A": "Teff contains gluten.",
+        "B": "Teff is grown only in Europe.",
+        "C": "Teff has no nutrients.",
+        "D": "Some people abroad avoid wheat."
+      },
+      "answer": "D",
+      "explanation": "People who cannot eat wheat.",
+      "id": "scholastic-aptitude-reading-reasoning-q2"
+    },
+    {
+      "text": "Which answer choice is often wrong in reading tests?",
+      "options": {
+        "A": "One supported by the text",
+        "B": "One with extreme words like 'always'",
+        "C": "One that summarises the passage",
+        "D": "One that restates a detail"
+      },
+      "answer": "B",
+      "explanation": "Extreme claims are rarely supported.",
+      "id": "scholastic-aptitude-reading-reasoning-q3"
+    },
+    {
+      "text": "'Since the dam was built, the town has had electricity at night.' This suggests the dam:",
+      "options": {
+        "A": "caused floods",
+        "B": "stopped farming",
+        "C": "generates power",
+        "D": "is old"
+      },
+      "answer": "C",
+      "explanation": "Electricity after the dam.",
+      "id": "scholastic-aptitude-reading-reasoning-q4"
+    },
+    {
+      "text": "A main idea question asks for:",
+      "options": {
+        "A": "the central point of the whole passage",
+        "B": "a small detail",
+        "C": "the meaning of one word",
+        "D": "the author's name"
+      },
+      "answer": "A",
+      "explanation": "Central point.",
+      "id": "scholastic-aptitude-reading-reasoning-q5"
+    },
+    {
+      "text": "Using the practice passage, what reduces the risk of crop failure?",
+      "options": {
+        "A": "Planting only teff",
+        "B": "Moving to cities",
+        "C": "Waiting for belg rains",
+        "D": "Small-scale irrigation and drought-tolerant seeds"
+      },
+      "answer": "D",
+      "explanation": "Stated.",
+      "id": "scholastic-aptitude-reading-reasoning-q6"
+    },
+    {
+      "text": "Which can be inferred from the practice passage?",
+      "options": {
+        "A": "All farmers are rich",
+        "B": "Kiremt never fails",
+        "C": "Credit could help poor farmers adopt technology",
+        "D": "Irrigation is free"
+      },
+      "answer": "C",
+      "explanation": "Inference.",
+      "id": "scholastic-aptitude-reading-reasoning-q7"
+    },
+    {
+      "text": "An option saying 'farmers never suffer from drought' is wrong because it is:",
+      "options": {
+        "A": "too moderate",
+        "B": "the main idea",
+        "C": "an assumption",
+        "D": "too extreme and contradicts the passage"
+      },
+      "answer": "D",
+      "explanation": "Extreme.",
+      "id": "scholastic-aptitude-reading-reasoning-q8"
+    },
+    {
+      "text": "The tone of the practice passage is best described as:",
+      "options": {
+        "A": "informative",
+        "B": "angry",
+        "C": "humorous",
+        "D": "sarcastic"
+      },
+      "answer": "A",
+      "explanation": "Neutral.",
+      "id": "scholastic-aptitude-reading-reasoning-q9"
+    },
+    {
+      "text": "A statement that is true in general but not discussed in the passage is:",
+      "options": {
+        "A": "the main idea",
+        "B": "an inference",
+        "C": "out of scope",
+        "D": "a detail"
+      },
+      "answer": "C",
+      "explanation": "Out of scope.",
+      "id": "scholastic-aptitude-reading-reasoning-q10"
+    },
+    {
+      "id": "scholastic-aptitude-reading-reasoning-q11",
+      "text": "\"Coffee was first used in the Kaffa region. Today it is grown in many countries, but Ethiopia remains one of Africa's largest producers.\" Which statement is supported by the passage?",
+      "options": {
+        "A": "Ethiopia is one of Africa's largest coffee producers",
+        "B": "Coffee is grown only in Ethiopia",
+        "C": "Kaffa no longer grows coffee",
+        "D": "Ethiopia is the world's only coffee exporter"
+      },
+      "answer": "A",
+      "explanation": "The passage says this directly. The other statements go beyond or contradict it."
+    },
+    {
+      "id": "scholastic-aptitude-reading-reasoning-q12",
+      "text": "\"The meeting will be cancelled if fewer than ten people register. The meeting was not cancelled.\" Which of the following must be true?",
+      "options": {
+        "A": "Exactly ten people registered",
+        "B": "Fewer than ten people registered",
+        "C": "At least ten people registered",
+        "D": "Nobody registered"
+      },
+      "answer": "C",
+      "explanation": "If fewer than ten had registered, the meeting would have been cancelled. It was not, so at least ten registered."
+    },
+    {
+      "id": "scholastic-aptitude-reading-reasoning-q13",
+      "text": "\"Trees reduce soil erosion, provide shade, give fruit and wood, and absorb carbon dioxide. Planting trees therefore helps both people and the environment.\" What is the main idea?",
+      "options": {
+        "A": "Trees have many benefits for people and the environment",
+        "B": "Trees only give fruit",
+        "C": "Carbon dioxide is useful",
+        "D": "Trees cause soil erosion"
+      },
+      "answer": "A",
+      "explanation": "Every sentence supports the idea that trees are useful in many ways."
+    },
+    {
+      "id": "scholastic-aptitude-reading-reasoning-q14",
+      "text": "\"Sadly, the river that once gave life to the village is now a dry bed of stones.\" The writer's tone is",
+      "options": {
+        "A": "Humorous",
+        "B": "Joyful",
+        "C": "Regretful",
+        "D": "Indifferent"
+      },
+      "answer": "C",
+      "explanation": "\"Sadly\" and the contrast with the past show regret and sorrow."
+    },
+    {
+      "id": "scholastic-aptitude-reading-reasoning-q15",
+      "context": "Passage I\n\nMary Jonson was an obstinate and isolated child, who spent her early years in the lush landscapes of India. Following the death of her neglectful parents, she was sent to live with her reclusive uncle, Mr. Craven, in an enormous, deserted mansion in England. Initially, Mary was disinterested in her surroundings, sulking in her loneliness. However, a fateful discovery of a hidden door in the garden wall sparked her curiosity.\n\nAs Mary offered into the long-forgotten garden, she encountered a wild, untamed world filled with neglected flora. Driven by a newfound purpose, she diligently nurtured the garden back to life, transforming it into a sanctuary of vibrant colors and charming scents. Through this process, she not only fostered the garden’s revival but also cultivated friendships that helped her discover the joys of companionship, resilience, and personal growth.",
+      "text": "How Mary Jonson is initially characterized in the passage?",
+      "options": {
+        "A": "Stubborn and solitary",
+        "B": "Energetic and curious",
+        "C": "Cheerful and sociable",
+        "D": "Compassionate and friendly"
+      },
+      "answer": "A",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-reading-reasoning-q16",
+      "context": "Passage I\n\nMary Jonson was an obstinate and isolated child, who spent her early years in the lush landscapes of India. Following the death of her neglectful parents, she was sent to live with her reclusive uncle, Mr. Craven, in an enormous, deserted mansion in England. Initially, Mary was disinterested in her surroundings, sulking in her loneliness. However, a fateful discovery of a hidden door in the garden wall sparked her curiosity.\n\nAs Mary offered into the long-forgotten garden, she encountered a wild, untamed world filled with neglected flora. Driven by a newfound purpose, she diligently nurtured the garden back to life, transforming it into a sanctuary of vibrant colors and charming scents. Through this process, she not only fostered the garden’s revival but also cultivated friendships that helped her discover the joys of companionship, resilience, and personal growth.",
+      "text": "What event led to Mary's relocation to her uncle's mansion?",
+      "options": {
+        "A": "A family reunion",
+        "B": "Her desire for adventure",
+        "C": "The death of her parents",
+        "D": "A travel to England for vacation"
+      },
+      "answer": "C",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-reading-reasoning-q17",
+      "context": "Passage I\n\nMary Jonson was an obstinate and isolated child, who spent her early years in the lush landscapes of India. Following the death of her neglectful parents, she was sent to live with her reclusive uncle, Mr. Craven, in an enormous, deserted mansion in England. Initially, Mary was disinterested in her surroundings, sulking in her loneliness. However, a fateful discovery of a hidden door in the garden wall sparked her curiosity.\n\nAs Mary offered into the long-forgotten garden, she encountered a wild, untamed world filled with neglected flora. Driven by a newfound purpose, she diligently nurtured the garden back to life, transforming it into a sanctuary of vibrant colors and charming scents. Through this process, she not only fostered the garden’s revival but also cultivated friendships that helped her discover the joys of companionship, resilience, and personal growth.",
+      "text": "What does Mary find within the hidden garden?",
+      "options": {
+        "A": "A magical fountain",
+        "B": "An overgrown, neglected space",
+        "C": "A place filled with animated animals",
+        "D": "A structured and organized landscape"
+      },
+      "answer": "B",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-reading-reasoning-q18",
+      "context": "Passage I\n\nMary Jonson was an obstinate and isolated child, who spent her early years in the lush landscapes of India. Following the death of her neglectful parents, she was sent to live with her reclusive uncle, Mr. Craven, in an enormous, deserted mansion in England. Initially, Mary was disinterested in her surroundings, sulking in her loneliness. However, a fateful discovery of a hidden door in the garden wall sparked her curiosity.\n\nAs Mary offered into the long-forgotten garden, she encountered a wild, untamed world filled with neglected flora. Driven by a newfound purpose, she diligently nurtured the garden back to life, transforming it into a sanctuary of vibrant colors and charming scents. Through this process, she not only fostered the garden’s revival but also cultivated friendships that helped her discover the joys of companionship, resilience, and personal growth.",
+      "text": "What transformation occurs in Mary as she cares for the garden?",
+      "options": {
+        "A": "She gains a reputation as a gardener",
+        "B": "She learns about gardening techniques",
+        "C": "She becomes wealthier and more powerful",
+        "D": "She discovers feelings of companionship and resilience"
+      },
+      "answer": "D",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-reading-reasoning-q19",
+      "context": "Passage II\n\nEvery year, millions of monarch butterflies embark on an incredible migration from North America to central Mexico. This journey can span up to 3,000 miles, making it one of the longest migrations of any insect species. Monarchs travel in groups, known as clusters, and rely on specific environmental cues to guide them, such as temperature and the position of the sun.\n\nAs they migrate, monarchs face numerous trials, including predators and changes in weather. They must find food sources, typically nectar from flowers, to sustain their journey. Interestingly, these butterflies are not born knowing the migration route; instead, it is believed they inherit the knowledge through instinct passed down from previous generations.\n\nUpon reaching their wintering grounds, the monarchs gather in vast numbers, covering the trees in a breathtaking display. This phenomenon not only underscores the resilience of the species but also highlights the importance of preserving their habitat. Protecting these migration pathways is crucial for the survival of monarchs, as environmental changes threaten their annual journey.",
+      "text": "What distinguishes the migration of monarch butterflies from those of other insect species?",
+      "options": {
+        "A": "It happens only in small clusters.",
+        "B": "It relies solely on the position of the sun.",
+        "C": "It occurs without the need for food sources.",
+        "D": "It spans up to 3,000 miles, making it one of the longest migrations."
+      },
+      "answer": "D",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-reading-reasoning-q20",
+      "context": "Passage II\n\nEvery year, millions of monarch butterflies embark on an incredible migration from North America to central Mexico. This journey can span up to 3,000 miles, making it one of the longest migrations of any insect species. Monarchs travel in groups, known as clusters, and rely on specific environmental cues to guide them, such as temperature and the position of the sun.\n\nAs they migrate, monarchs face numerous trials, including predators and changes in weather. They must find food sources, typically nectar from flowers, to sustain their journey. Interestingly, these butterflies are not born knowing the migration route; instead, it is believed they inherit the knowledge through instinct passed down from previous generations.\n\nUpon reaching their wintering grounds, the monarchs gather in vast numbers, covering the trees in a breathtaking display. This phenomenon not only underscores the resilience of the species but also highlights the importance of preserving their habitat. Protecting these migration pathways is crucial for the survival of monarchs, as environmental changes threaten their annual journey.",
+      "text": "Which of the following best describes the challenges faced by monarch butterflies during migration?",
+      "options": {
+        "A": "Lack of instinct on the migration route.",
+        "B": "Sufficient food supply and safe climates.",
+        "C": "Overpopulation at their wintering grounds.",
+        "D": "Predators, adverse weather, and the search for nectar."
+      },
+      "answer": "D",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-reading-reasoning-q21",
+      "context": "Passage II\n\nEvery year, millions of monarch butterflies embark on an incredible migration from North America to central Mexico. This journey can span up to 3,000 miles, making it one of the longest migrations of any insect species. Monarchs travel in groups, known as clusters, and rely on specific environmental cues to guide them, such as temperature and the position of the sun.\n\nAs they migrate, monarchs face numerous trials, including predators and changes in weather. They must find food sources, typically nectar from flowers, to sustain their journey. Interestingly, these butterflies are not born knowing the migration route; instead, it is believed they inherit the knowledge through instinct passed down from previous generations.\n\nUpon reaching their wintering grounds, the monarchs gather in vast numbers, covering the trees in a breathtaking display. This phenomenon not only underscores the resilience of the species but also highlights the importance of preserving their habitat. Protecting these migration pathways is crucial for the survival of monarchs, as environmental changes threaten their annual journey.",
+      "text": "In what way is the knowledge of the migration route significant for the monarch butterflies?",
+      "options": {
+        "A": "It allows them to adapt to new climates.",
+        "B": "It is vital for their survival during migration.",
+        "C": "It enables them to find better feeding grounds.",
+        "D": "It guarantees the success of their breeding cycle."
+      },
+      "answer": "B",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-reading-reasoning-q22",
+      "context": "Passage II\n\nEvery year, millions of monarch butterflies embark on an incredible migration from North America to central Mexico. This journey can span up to 3,000 miles, making it one of the longest migrations of any insect species. Monarchs travel in groups, known as clusters, and rely on specific environmental cues to guide them, such as temperature and the position of the sun.\n\nAs they migrate, monarchs face numerous trials, including predators and changes in weather. They must find food sources, typically nectar from flowers, to sustain their journey. Interestingly, these butterflies are not born knowing the migration route; instead, it is believed they inherit the knowledge through instinct passed down from previous generations.\n\nUpon reaching their wintering grounds, the monarchs gather in vast numbers, covering the trees in a breathtaking display. This phenomenon not only underscores the resilience of the species but also highlights the importance of preserving their habitat. Protecting these migration pathways is crucial for the survival of monarchs, as environmental changes threaten their annual journey.",
+      "text": "Based on the passage, what can be inferred about the role of environmental changes on the migration of monarch butterflies?",
+      "options": {
+        "A": "Environmental changes have no significant impact on the migration of monarch butterflies.",
+        "B": "Monarch butterflies are capable of adapting their migration routes quickly in response to environmental changes.",
+        "C": "The survival of monarch butterflies during their migration is at risk due to environmental changes, making habitat preservation essential.",
+        "D": "Monarch butterflies rely solely on instinct for their migration and do not require external environmental cues."
+      },
+      "answer": "C",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

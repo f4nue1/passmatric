@@ -1,0 +1,816 @@
+{
+  "id": "chemistry-atomic-spectra",
+  "summary": "Electromagnetic radiation, atomic emission spectra, and the Bohr model of the hydrogen atom.",
+  "keyPoints": [
+    "Light is electromagnetic radiation: c = λν, and each photon has energy E = hν.",
+    "Heated atoms emit light only at certain wavelengths, giving a line spectrum unique to each element.",
+    "Bohr model: electrons move in fixed energy levels (n = 1, 2, 3…) and do not radiate while in them.",
+    "An electron that drops from a higher to a lower level emits a photon with ΔE = hν.",
+    "Hydrogen lines: Lyman series (to n = 1, ultraviolet), Balmer series (to n = 2, visible)."
+  ],
+  "notes": [
+    {
+      "heading": "Electromagnetic radiation",
+      "body": "Wavelength λ and frequency ν are related by c = λν (c = 3 × 10⁸ m/s). Shorter wavelength means higher frequency and energy. Planck: energy comes in packets (quanta), E = hν, h = 6.63 × 10⁻³⁴ J·s."
+    },
+    {
+      "heading": "Continuous and line spectra",
+      "body": "White light gives a continuous spectrum. A hot gas of one element gives bright lines at particular colours (emission spectrum); cool gas absorbs the same wavelengths (absorption spectrum). Flame tests use this: sodium yellow, potassium lilac, calcium brick-red, copper blue-green, lithium crimson."
+    },
+    {
+      "heading": "Bohr model",
+      "body": "Energy of level n in hydrogen: Eₙ = −13.6/n² eV. Electrons absorb energy to jump up (excitation) and emit photons when they fall back. Because levels are fixed, only certain photon energies appear, explaining the line spectrum.\nLimitation: it works well only for hydrogen and one-electron ions."
+    },
+    {
+      "heading": "Wave properties of light and photon energy",
+      "body": "Light is **electromagnetic radiation** with wave and particle properties.\n- **Wavelength (λ)**: distance between crests (m, nm).\n- **Frequency (ν or f)**: waves per second (Hz).\n- **Speed of light** c = λν = **3.00 × 10⁸ m/s**.\n- **Energy of a photon**: E = hν = hc/λ, with **Planck's constant h = 6.63 × 10⁻³⁴ J·s**.\n\nShorter wavelength → higher frequency → **higher energy**.\n\n**Electromagnetic spectrum** (increasing energy): radio → microwave → infrared → **visible (red 700 nm … violet 400 nm)** → ultraviolet → X-rays → gamma rays.\n\nExample: photon of λ = 600 nm: E = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) ÷ (600 × 10⁻⁹) = **3.32 × 10⁻¹⁹ J**."
+    },
+    {
+      "heading": "The hydrogen spectrum and Bohr's energy levels",
+      "body": "**Bohr's model of hydrogen**:\n- Electrons occupy fixed energy levels: Eₙ = **−2.18 × 10⁻¹⁸ J / n²** (or −13.6 eV/n²).\n- When an electron **absorbs** energy it jumps to a higher level (excited state); when it **falls back**, it **emits** a photon of energy ΔE = E_high − E_low = hν.\n- Because levels are fixed, only certain wavelengths are emitted → **line spectrum** (each element has a unique 'fingerprint').\n\n**Hydrogen series**:\n- **Lyman** (transitions to n = 1): ultraviolet.\n- **Balmer** (to n = 2): **visible** (red line 656 nm from n = 3 → 2).\n- **Paschen** (to n = 3): infrared.\n\n**Uses**: flame tests (Na yellow, K lilac, Ca brick-red, Cu blue-green, Li crimson, Ba apple-green), identifying elements in stars, neon signs, fireworks.\n\n**Limitations of Bohr's model**: works only for one-electron species (H, He⁺); cannot explain spectra of multi-electron atoms or chemical bonding."
+    },
+    {
+      "heading": "Photon energy and spectrum calculations",
+      "body": "**Wave relationships**: **c = λf** (c = 3.00 × 10⁸ m/s); photon energy **E = hf = hc/λ** (h = 6.63 × 10⁻³⁴ J·s).\n\n**Example 1**: red light with λ = 656 nm.\n- f = 3.00 × 10⁸/656 × 10⁻⁹ ≈ **4.57 × 10¹⁴ Hz**.\n- E = 6.63 × 10⁻³⁴ × 4.57 × 10¹⁴ ≈ **3.03 × 10⁻¹⁹ J** per photon.\n- Per mole of photons: × 6.02 × 10²³ ≈ **182 kJ/mol**.\n\n**Example 2**: which photon has more energy — UV at 250 nm or infrared at 1 000 nm? E ∝ 1/λ, so the UV photon has **4 times** as much energy — why UV can break chemical bonds in skin and DNA, but infrared only warms.\n\n**Example 3 — hydrogen energy levels**: Eₙ = −2.18 × 10⁻¹⁸/n² J (or −13.6/n² eV).\n- Electron falls from n = 3 to n = 2: ΔE = 2.18 × 10⁻¹⁸ (1/4 − 1/9) = **3.03 × 10⁻¹⁹ J** → λ = hc/ΔE ≈ **656 nm** (the red line in the Balmer series).\n- Ionisation energy from n = 1: 2.18 × 10⁻¹⁸ J per atom = **1 312 kJ/mol**.\n\n**Series of hydrogen lines**:\n- **Lyman** (falls to n = 1): ultraviolet.\n- **Balmer** (to n = 2): visible — red 656 nm, blue-green 486 nm, violet 434 nm and 410 nm.\n- **Paschen** (to n = 3): infrared.\n- Lines get **closer together** at higher energies and converge at a limit (corresponding to ionisation).\n\n**Emission vs absorption spectra**: emission = bright lines on a dark background (from hot, excited gases); absorption = dark lines on a continuous spectrum at the **same wavelengths** (gas absorbing light passing through it). The Sun's spectrum has dark lines that revealed its elements — helium was discovered in the Sun this way (1868) before it was found on Earth."
+    },
+    {
+      "heading": "Flame tests and practical uses of spectra",
+      "body": "**Flame tests**: heating a metal compound in a non-luminous Bunsen flame excites electrons; as they fall back to lower levels they emit light of characteristic colours.\n- **Lithium**: crimson red.\n- **Sodium**: intense **yellow-orange** (589 nm) — street lamps.\n- **Potassium**: lilac (pale purple) — easily masked by sodium; view through blue cobalt glass.\n- **Calcium**: brick (orange) red.\n- **Strontium**: crimson/scarlet red.\n- **Barium**: apple (pale) green.\n- **Copper(II)**: blue-green.\n\n**Method**: clean a nichrome or platinum wire by dipping in concentrated HCl and heating until no colour appears; dip in HCl again and then the solid sample; hold in the edge of the blue flame.\n\n**Fireworks** use these metal salts for colours — strontium for red, barium for green, sodium for yellow, copper for blue.\n\n**Atomic absorption and emission spectroscopy**: measure the intensity of characteristic lines to find **how much** of a metal is present — used to test drinking water for lead and arsenic, soils for nutrients, blood for trace metals, and food for contaminants.\n\n**Astronomy**: spectra of stars reveal their composition, temperature and motion (red shift shows galaxies moving away — evidence for the expanding universe).\n\n**Neon signs and lighting**: electric discharges through gases — neon glows red-orange, mercury vapour blue-white, sodium yellow.\n\n**Why line spectra prove energy levels**: if electrons could have any energy, atoms would emit all wavelengths (a continuous spectrum). Only specific lines appear, so electron energies must be **quantised** — Bohr's key insight."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Wave relation",
+      "formula": "c = λν",
+      "where": ""
+    },
+    {
+      "name": "Photon energy",
+      "formula": "E = hν",
+      "where": "h = 6.63 × 10⁻³⁴ J·s"
+    },
+    {
+      "name": "Hydrogen levels",
+      "formula": "Eₙ = −13.6 ÷ n² eV",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "Calculate the energy emitted when an electron in hydrogen falls from n = 3 to n = 2.",
+      "solution": "ΔE = 2.18 × 10⁻¹⁸ (1/2² − 1/3²) = 2.18 × 10⁻¹⁸ × (1/4 − 1/9) = 2.18 × 10⁻¹⁸ × 5/36 ≈ 3.03 × 10⁻¹⁹ J.\nλ = hc/ΔE = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) ÷ 3.03 × 10⁻¹⁹ ≈ 6.56 × 10⁻⁷ m = 656 nm (red)."
+    },
+    {
+      "question": "Find the frequency of radiation with wavelength 500 nm.",
+      "solution": "ν = c/λ = 3.00 × 10⁸ ÷ 5.00 × 10⁻⁷ = 6.00 × 10¹⁴ Hz."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-atomic-spectra-fc1",
+      "front": "Relation between speed, wavelength and frequency",
+      "back": "c = λν."
+    },
+    {
+      "id": "chemistry-atomic-spectra-fc2",
+      "front": "Photon energy",
+      "back": "E = hν."
+    },
+    {
+      "id": "chemistry-atomic-spectra-fc3",
+      "front": "Line spectrum",
+      "back": "Light emitted at only certain wavelengths, unique to each element."
+    },
+    {
+      "id": "chemistry-atomic-spectra-fc4",
+      "front": "Bohr's main idea",
+      "back": "Electrons occupy fixed energy levels and emit/absorb photons when they move between them."
+    },
+    {
+      "id": "chemistry-atomic-spectra-fc5",
+      "front": "Hydrogen energy levels",
+      "back": "Eₙ = −13.6/n² eV."
+    },
+    {
+      "id": "chemistry-atomic-spectra-fc6",
+      "front": "Balmer series",
+      "back": "Transitions down to n = 2; visible light."
+    },
+    {
+      "id": "chemistry-atomic-spectra-fc7",
+      "front": "Flame colour of sodium",
+      "back": "Yellow."
+    },
+    {
+      "id": "chemistry-atomic-spectra-fc8",
+      "front": "Limitation of the Bohr model",
+      "back": "It only explains one-electron atoms like hydrogen."
+    },
+    {
+      "id": "chemistry-atomic-spectra-fc9",
+      "front": "Photon energy formula",
+      "back": "E = hν = hc/λ."
+    },
+    {
+      "id": "chemistry-atomic-spectra-fc10",
+      "front": "Planck's constant",
+      "back": "6.63 × 10⁻³⁴ J·s."
+    },
+    {
+      "id": "chemistry-atomic-spectra-fc11",
+      "front": "Balmer series lands on",
+      "back": "n = 2 (visible light)."
+    },
+    {
+      "id": "chemistry-atomic-spectra-fc12",
+      "front": "Why line spectra occur",
+      "back": "Electrons occupy fixed energy levels."
+    }
+  ],
+  "questions": [
+    {
+      "text": "When an electron falls from n = 3 to n = 2 in hydrogen, it:",
+      "options": {
+        "A": "emits a photon",
+        "B": "absorbs a photon",
+        "C": "leaves the atom",
+        "D": "becomes a proton"
+      },
+      "answer": "A",
+      "explanation": "Moving to a lower energy level releases energy as light.",
+      "id": "chemistry-atomic-spectra-q1"
+    },
+    {
+      "text": "Which has the highest photon energy?",
+      "options": {
+        "A": "Violet light",
+        "B": "Red light",
+        "C": "Green light",
+        "D": "Infrared"
+      },
+      "answer": "A",
+      "explanation": "Violet has the highest frequency of these.",
+      "id": "chemistry-atomic-spectra-q2"
+    },
+    {
+      "text": "The Lyman series of hydrogen lies in the:",
+      "options": {
+        "A": "infrared",
+        "B": "ultraviolet",
+        "C": "visible",
+        "D": "radio region"
+      },
+      "answer": "B",
+      "explanation": "Transitions to n = 1 release large energies.",
+      "id": "chemistry-atomic-spectra-q3"
+    },
+    {
+      "text": "A compound gives a lilac flame. It probably contains:",
+      "options": {
+        "A": "sodium",
+        "B": "copper",
+        "C": "calcium",
+        "D": "potassium"
+      },
+      "answer": "D",
+      "explanation": "Potassium gives a lilac flame.",
+      "id": "chemistry-atomic-spectra-q4"
+    },
+    {
+      "text": "Why do elements give line spectra rather than continuous spectra?",
+      "options": {
+        "A": "Atoms absorb all colours",
+        "B": "Light travels in straight lines",
+        "C": "Electrons have only certain allowed energies",
+        "D": "Nuclei vibrate"
+      },
+      "answer": "C",
+      "explanation": "Only fixed energy differences, so only certain wavelengths.",
+      "id": "chemistry-atomic-spectra-q5"
+    },
+    {
+      "text": "Which has the highest energy?",
+      "options": {
+        "A": "Red light",
+        "B": "Infrared",
+        "C": "Ultraviolet",
+        "D": "Radio waves"
+      },
+      "answer": "C",
+      "explanation": "Shortest λ.",
+      "id": "chemistry-atomic-spectra-q6"
+    },
+    {
+      "text": "Electron transitions ending at n = 1 in hydrogen produce the:",
+      "options": {
+        "A": "Balmer series",
+        "B": "Paschen series",
+        "C": "visible spectrum",
+        "D": "Lyman series"
+      },
+      "answer": "D",
+      "explanation": "UV.",
+      "id": "chemistry-atomic-spectra-q7"
+    },
+    {
+      "text": "The flame colour of potassium is:",
+      "options": {
+        "A": "yellow",
+        "B": "lilac",
+        "C": "brick-red",
+        "D": "green"
+      },
+      "answer": "B",
+      "explanation": "Lilac.",
+      "id": "chemistry-atomic-spectra-q8"
+    },
+    {
+      "text": "If wavelength doubles, photon energy:",
+      "options": {
+        "A": "halves",
+        "B": "doubles",
+        "C": "stays the same",
+        "D": "quadruples"
+      },
+      "answer": "A",
+      "explanation": "E ∝ 1/λ.",
+      "id": "chemistry-atomic-spectra-q9"
+    },
+    {
+      "text": "Bohr's model works well only for:",
+      "options": {
+        "A": "hydrogen-like (one-electron) species",
+        "B": "all atoms",
+        "C": "metals",
+        "D": "noble gases"
+      },
+      "answer": "A",
+      "explanation": "Limitation.",
+      "id": "chemistry-atomic-spectra-q10"
+    },
+    {
+      "text": "When an electron drops to a lower level, the atom:",
+      "options": {
+        "A": "absorbs a photon",
+        "B": "loses a proton",
+        "C": "becomes an ion",
+        "D": "emits a photon"
+      },
+      "answer": "D",
+      "explanation": "Emission.",
+      "id": "chemistry-atomic-spectra-q11"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q12",
+      "text": "Electromagnetic radiation travels through a vacuum at approximately:",
+      "options": {
+        "A": "3.0 × 10⁶ m/s",
+        "B": "3.0 × 10⁸ m/s",
+        "C": "3.0 × 10⁵ m/s",
+        "D": "3.0 × 10¹⁰ m/s"
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q13",
+      "text": "Which electromagnetic radiation has the highest frequency?",
+      "options": {
+        "A": "Radio waves",
+        "B": "Microwaves",
+        "C": "Visible light",
+        "D": "Gamma rays"
+      },
+      "answer": "D",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q14",
+      "text": "The SI unit of frequency is:",
+      "options": {
+        "A": "Metre",
+        "B": "Joule",
+        "C": "Hertz",
+        "D": "Newton"
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q15",
+      "text": "The relationship between wavelength and frequency is:",
+      "options": {
+        "A": "Directly proportional",
+        "B": "Inversely proportional",
+        "C": "Equal",
+        "D": "Unrelated"
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q16",
+      "text": "The energy of a photon is given by:",
+      "options": {
+        "A": "E = mc²",
+        "B": "E = hν",
+        "C": "E = mv",
+        "D": "E = F × d"
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q17",
+      "text": "Who proposed the quantum theory of energy?",
+      "options": {
+        "A": "Max Planck",
+        "B": "Dalton",
+        "C": "Rutherford",
+        "D": "Chadwick"
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q18",
+      "text": "Which scientist explained the photoelectric effect using photons?",
+      "options": {
+        "A": "Einstein",
+        "B": "Bohr",
+        "C": "Thomson",
+        "D": "Chadwick"
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q19",
+      "text": "The visible line spectrum of hydrogen is produced when electrons:",
+      "options": {
+        "A": "Remain in the same energy level",
+        "B": "Move between energy levels",
+        "C": "Leave the nucleus",
+        "D": "Become protons"
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q20",
+      "text": "According to Bohr's model, electrons occupy:",
+      "options": {
+        "A": "Random energy levels",
+        "B": "Fixed energy levels",
+        "C": "The nucleus",
+        "D": "Only one energy level"
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q21",
+      "text": "All electromagnetic waves travel at the same speed in a vacuum.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": "A",
+      "explanation": "All travel at c = 3.0 × 10⁸ m/s.",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q22",
+      "text": "Wavelength and frequency are directly proportional.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": "B",
+      "explanation": "c = λν, so wavelength and frequency are inversely proportional.",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q23",
+      "text": "Energy is emitted when an electron moves from a higher energy level to a lower energy level.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q24",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q21.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q25",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q22.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q26",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q23.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q27",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q24.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q28",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q25.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q29",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q27.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q30",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q29.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q31",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q30.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q32",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q31.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q33",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q32.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q34",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q33.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q35",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q34.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q36",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q35.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q37",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q36.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q38",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q39.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q39",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q40.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q40",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q42.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q41",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q43.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q42",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q45.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q43",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q46.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q44",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q48.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q45",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q49.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q46",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q50.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q47",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q51.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q48",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q52.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q49",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q53.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q50",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q27.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q51",
+      "text": "[Grade 11 Model Exam] According to Bragg's equation (nλ = 2d sin θ), X-ray diffraction occurs when:",
+      "options": {
+        "A": "The path difference between X-rays reflected from adjacent crystal planes equals an integer multiple of the wavelength.",
+        "B": "X-rays are completely absorbed by core electrons.",
+        "C": "The crystal is melted into a liquid.",
+        "D": "Electrons are ejected from the crystal surface."
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q52",
+      "text": "Which of the following statements best explains the relationship between electrons energy levels and the emission spectra of atoms?",
+      "options": {
+        "A": "Electrons absorb energy on jumping from lower to higher energy level",
+        "B": "Electron emit energy on revolving around the nucleus",
+        "C": "Electron absorb energy on revolving around the nucleus",
+        "D": "The emission spectra are unrelated to electron transitions but depend on atomic size."
+      },
+      "answer": "A",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q53",
+      "text": "A radio station broadcasts at a frequency of 100 MHz. What is the wavelength of the radio waves? (Speed of light, c = 3.00 × 10⁸ m/s)",
+      "options": {
+        "A": "3.0 × 10⁻² m",
+        "B": "3.0 m",
+        "C": "3.0 × 10⁶ m",
+        "D": "3.0 × 10⁻³ m"
+      },
+      "answer": "B",
+      "explanation": "λ = c/f = (3.00 × 10⁸ m/s) ÷ (100 × 10⁶ Hz) = 3.0 m.",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-atomic-spectra-q54",
+      "text": "The photoelectric effect can be observed when:",
+      "options": {
+        "A": "Light with low intensity shined on a metal surface.",
+        "B": "Light of sufficient frequency shining and ejects electrons from a metal",
+        "C": "Electrons jump to higher energy levels when exposed to light",
+        "D": "The intensity of light is increased with decreasing frequency"
+      },
+      "answer": "B",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

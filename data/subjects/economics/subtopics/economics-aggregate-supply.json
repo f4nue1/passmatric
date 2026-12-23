@@ -1,0 +1,309 @@
+{
+  "id": "economics-aggregate-supply",
+  "summary": "Aggregate supply (short run and long run), macroeconomic equilibrium, and demand and supply shocks.",
+  "keyPoints": [
+    "Aggregate supply (AS) is the total output firms are willing to produce at each price level.",
+    "Short-run AS (SRAS) slopes upward because some input prices (wages) are sticky.",
+    "Long-run AS (LRAS) is vertical at potential (full-employment) output; it depends on resources, technology and productivity.",
+    "Macroeconomic equilibrium occurs where AD intersects AS, determining the price level and real output.",
+    "Shocks: a demand shock shifts AD; a supply shock (e.g. oil price rise, drought) shifts SRAS, possibly causing stagflation."
+  ],
+  "notes": [
+    {
+      "heading": "Shifts of AS",
+      "body": "SRAS shifts left with higher wages, oil prices, taxes on production or bad harvests; it shifts right with lower costs or better technology. LRAS shifts right with more capital, labour, education and technology."
+    },
+    {
+      "heading": "Stagflation",
+      "body": "A leftward shift of SRAS raises prices and lowers output at the same time — inflation with stagnation (as in the 1970s oil shocks)."
+    },
+    {
+      "heading": "Shapes of the AS curve",
+      "body": "**Keynesian AS** (reverse-L shape):\n- **horizontal** at low output (spare capacity, unemployment) — more AD raises output without raising prices\n- **upward-sloping** as capacity fills (bottlenecks)\n- **vertical** at full employment — more AD only raises prices\n\n**Classical/long-run AS**: **vertical** at potential output — in the long run output depends on resources and technology, not on the price level."
+    },
+    {
+      "heading": "Equilibrium and gaps",
+      "body": "- **Recessionary (deflationary) gap**: equilibrium output < full-employment output → unemployment.\n- **Inflationary gap**: AD pushes equilibrium beyond full-employment output → inflation.\n\nShocks:\n- **Positive demand shock** (e.g. export boom): P ↑, Y ↑ (short run).\n- **Negative supply shock** (drought, oil price rise): SRAS ← → P ↑, Y ↓ (stagflation).\n- **Positive supply shock** (good harvest, new technology): P ↓, Y ↑."
+    },
+    {
+      "heading": "Supply-side policies",
+      "body": "Policies to shift **LRAS** right (increase productive capacity):\n- education and training (human capital)\n- infrastructure (roads, power, telecom)\n- research and technology\n- privatisation and deregulation\n- lower taxes to boost incentives\n- labour market flexibility\n- improving agricultural productivity\n\nThese raise output **without** inflation, but take a long time."
+    },
+    {
+      "heading": "Short-run and long-run aggregate supply",
+      "body": "**Aggregate supply (AS)** is the **total real output** (goods and services) that all producers in an economy are willing and able to supply at different **general price levels**, in a given period.\n\n**Short-run aggregate supply (SRAS)**: slopes **upward** — a higher price level leads firms to increase output, because:\n- In the short run, some **input costs (especially wages) are fixed** by contracts or slow to adjust ('sticky wages'), so when output prices rise, **profit margins** increase and firms produce more.\n- Firms may mistake a general price rise for an increase in demand for their own product (misperceptions).\n\n**Long-run aggregate supply (LRAS)**: in the long run, wages and other input prices fully adjust to the price level. Output is determined by the economy's **productive capacity** — the quantity and quality of resources and technology — not by prices. So the **classical LRAS curve is vertical** at the **full-employment (potential) level of output (Yf)**.\n\n**Keynesian AS curve** — three ranges:\n1. **Horizontal (Keynesian) range**: at low output with high unemployment and spare capacity, output can rise **without** price increases.\n2. **Intermediate (upward-sloping) range**: as the economy approaches full capacity, bottlenecks appear — some resources become scarce, costs rise — so output and prices both rise.\n3. **Vertical (classical) range**: at full employment, output cannot rise further; extra demand only raises **prices**.\n\n**Factors shifting SRAS**:\n- **Costs of production**: wages, raw material prices, **fuel and energy prices**, import prices (affected by the exchange rate). Higher costs → SRAS shifts **left**.\n- **Indirect taxes** (VAT, excise) → left; **subsidies** → right.\n- **Productivity** changes.\n- **Supply shocks**: drought, conflict, pandemics → left; good harvests → right.\n\n**Factors shifting LRAS (long-run growth)**:\n- **Quantity of resources**: population/labour force growth, capital accumulation (investment), discovery of natural resources.\n- **Quality of resources**: education, training and health (human capital).\n- **Technology** and innovation.\n- **Institutions**: property rights, rule of law, efficient markets, infrastructure."
+    },
+    {
+      "heading": "AD–AS equilibrium, gaps and supply shocks",
+      "body": "**Macroeconomic equilibrium**: where **AD = AS**, determining the equilibrium **price level** and **real output**.\n\n**Output gaps**:\n- **Recessionary (deflationary) gap**: equilibrium output is **below** full-employment output — unemployment and spare capacity. Policy response: **expansionary** fiscal or monetary policy to increase AD.\n- **Inflationary gap**: AD pushes output **above** potential in the short run — pressure on resources raises prices. Policy response: **contractionary** policies to reduce AD.\n\n**Effects of shifts — summary**:\n- **AD increases** (shift right): higher output and higher prices in the short run (demand-pull). Near full capacity, mostly higher prices.\n- **AD decreases**: lower output, higher unemployment, lower inflation (or deflation).\n- **SRAS decreases** (negative supply shock — e.g. oil price rise, drought): **higher prices AND lower output** at the same time → **stagflation** (stagnation + inflation). This creates a policy dilemma: expanding AD to restore output worsens inflation; contracting AD to fight inflation worsens unemployment.\n- **SRAS increases** (e.g. good harvest, lower fuel prices): lower prices and higher output — the best outcome.\n- **LRAS increases** (long-run growth): higher potential output with less inflationary pressure.\n\n**Historical examples of stagflation**:\n- The **1970s oil shocks** (1973 and 1979) caused stagflation in many countries.\n- **Ethiopia**: drought years, conflict disrupting production and transport, and rising world fuel and fertiliser prices (e.g. 2008 and 2022) have reduced supply and pushed inflation higher while slowing growth.\n\n**Worked illustration**: suppose Ethiopia's economy is at equilibrium with real GDP of 5 000 (billion birr, constant prices) and a price index of 100, with potential GDP of 5 200. There is a **recessionary gap** of 200. If the multiplier is 2, the government would need to raise spending by about **100** to close the gap (ignoring price effects) — in practice more, because some of the extra demand raises prices rather than output.\n\n**Supply-side policies** aim to shift LRAS right: investment in education and health, infrastructure (roads, power, telecom), research and technology, privatisation and deregulation, reducing red tape, labour-market reforms, and tax incentives for investment."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "economics-aggregate-supply-fc1",
+      "front": "Aggregate supply",
+      "back": "Total output firms produce at each price level."
+    },
+    {
+      "id": "economics-aggregate-supply-fc2",
+      "front": "Shape of SRAS",
+      "back": "Upward sloping."
+    },
+    {
+      "id": "economics-aggregate-supply-fc3",
+      "front": "Shape of LRAS",
+      "back": "Vertical at potential output."
+    },
+    {
+      "id": "economics-aggregate-supply-fc4",
+      "front": "Macroeconomic equilibrium",
+      "back": "Where AD = AS."
+    },
+    {
+      "id": "economics-aggregate-supply-fc5",
+      "front": "Stagflation",
+      "back": "Rising prices with falling output."
+    },
+    {
+      "id": "economics-aggregate-supply-fc6",
+      "front": "Cause of leftward SRAS shift",
+      "back": "Higher input costs (e.g. oil)."
+    },
+    {
+      "id": "economics-aggregate-supply-fc7",
+      "front": "Cause of rightward LRAS shift",
+      "back": "Better technology, more resources."
+    },
+    {
+      "id": "economics-aggregate-supply-fc8",
+      "front": "Keynesian AS horizontal section",
+      "back": "Spare capacity — more AD raises output, not prices."
+    },
+    {
+      "id": "economics-aggregate-supply-fc9",
+      "front": "Recessionary gap",
+      "back": "Equilibrium output below full employment."
+    },
+    {
+      "id": "economics-aggregate-supply-fc10",
+      "front": "Inflationary gap",
+      "back": "Demand pushes beyond full-employment output."
+    },
+    {
+      "id": "economics-aggregate-supply-fc11",
+      "front": "Positive supply shock example",
+      "back": "Good harvest or new technology."
+    },
+    {
+      "id": "economics-aggregate-supply-fc12",
+      "front": "Aim of supply-side policies",
+      "back": "Shift LRAS right — more capacity without inflation."
+    }
+  ],
+  "questions": [
+    {
+      "text": "The long-run aggregate supply curve is:",
+      "options": {
+        "A": "horizontal",
+        "B": "vertical",
+        "C": "downward sloping",
+        "D": "U-shaped"
+      },
+      "answer": "B",
+      "explanation": "At potential output.",
+      "id": "economics-aggregate-supply-q1"
+    },
+    {
+      "text": "A sharp rise in oil prices shifts SRAS:",
+      "options": {
+        "A": "right",
+        "B": "left",
+        "C": "not at all",
+        "D": "vertically up only in the long run"
+      },
+      "answer": "B",
+      "explanation": "Higher costs.",
+      "id": "economics-aggregate-supply-q2"
+    },
+    {
+      "text": "Stagflation means:",
+      "options": {
+        "A": "high growth and low inflation",
+        "B": "deflation with growth",
+        "C": "full employment",
+        "D": "inflation with falling output"
+      },
+      "answer": "D",
+      "explanation": "Stagnation + inflation.",
+      "id": "economics-aggregate-supply-q3"
+    },
+    {
+      "text": "Improved technology shifts LRAS:",
+      "options": {
+        "A": "left",
+        "B": "nowhere",
+        "C": "right",
+        "D": "down"
+      },
+      "answer": "C",
+      "explanation": "Higher potential.",
+      "id": "economics-aggregate-supply-q4"
+    },
+    {
+      "text": "Macroeconomic equilibrium is where:",
+      "options": {
+        "A": "AD = AS",
+        "B": "C = I",
+        "C": "X = M",
+        "D": "G = T"
+      },
+      "answer": "A",
+      "explanation": "Intersection.",
+      "id": "economics-aggregate-supply-q5"
+    },
+    {
+      "text": "On the horizontal part of Keynesian AS, an increase in AD causes:",
+      "options": {
+        "A": "more output without inflation",
+        "B": "only inflation",
+        "C": "stagflation",
+        "D": "lower output"
+      },
+      "answer": "A",
+      "explanation": "Spare capacity.",
+      "id": "economics-aggregate-supply-q6"
+    },
+    {
+      "text": "A good harvest is a:",
+      "options": {
+        "A": "negative supply shock",
+        "B": "positive supply shock",
+        "C": "demand shock",
+        "D": "monetary shock"
+      },
+      "answer": "B",
+      "explanation": "Shifts SRAS right.",
+      "id": "economics-aggregate-supply-q7"
+    },
+    {
+      "text": "When equilibrium output is below full employment, there is a(n):",
+      "options": {
+        "A": "inflationary gap",
+        "B": "trade gap",
+        "C": "recessionary gap",
+        "D": "budget gap"
+      },
+      "answer": "C",
+      "explanation": "Recessionary.",
+      "id": "economics-aggregate-supply-q8"
+    },
+    {
+      "text": "Which is a supply-side policy?",
+      "options": {
+        "A": "Raising interest rates",
+        "B": "Cutting government spending",
+        "C": "Printing money",
+        "D": "Investing in education and training"
+      },
+      "answer": "D",
+      "explanation": "Human capital.",
+      "id": "economics-aggregate-supply-q9"
+    },
+    {
+      "text": "On a vertical AS curve, more AD leads to:",
+      "options": {
+        "A": "more output",
+        "B": "lower prices",
+        "C": "higher prices only",
+        "D": "lower output"
+      },
+      "answer": "C",
+      "explanation": "Full capacity.",
+      "id": "economics-aggregate-supply-q10"
+    },
+    {
+      "id": "economics-aggregate-supply-q11",
+      "text": "A sharp rise in world oil prices shifts the short-run aggregate supply curve",
+      "options": {
+        "A": "To the left",
+        "B": "To the right",
+        "C": "Not at all",
+        "D": "To a vertical position"
+      },
+      "answer": "A",
+      "explanation": "Higher production costs reduce output at every price level."
+    },
+    {
+      "id": "economics-aggregate-supply-q12",
+      "text": "Stagflation is a combination of",
+      "options": {
+        "A": "High growth and low inflation",
+        "B": "Low inflation and low unemployment",
+        "C": "High inflation and high unemployment",
+        "D": "Deflation and fast growth"
+      },
+      "answer": "C",
+      "explanation": "A leftward shift of aggregate supply raises prices and lowers output at the same time."
+    },
+    {
+      "id": "economics-aggregate-supply-q13",
+      "text": "Which of the following curves does NOT appear in the AS-AD model?",
+      "options": {
+        "A": "Short run Aggregate supply",
+        "B": "Aggregate demand",
+        "C": "long run Aggregate supply",
+        "D": "long run Aggregate demand"
+      },
+      "answer": "D",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-aggregate-supply-q14",
+      "text": "How long run aggregate supply curve can shift?",
+      "options": {
+        "A": "Due to a short run change in investment",
+        "B": "Due to a short run change in demand",
+        "C": "Due to a long run change in consumption",
+        "D": "Due to a long run change in investment"
+      },
+      "answer": "D",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-aggregate-supply-q15",
+      "text": "Why is the Short run aggregate supply curve upward sloping?",
+      "options": {
+        "A": "Because wages are flexible in the short run",
+        "B": "Because firms produce more as prices rise",
+        "C": "Because of the misperception theory",
+        "D": "Because workers are always fully employed"
+      },
+      "answer": "B",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-aggregate-supply-q16",
+      "text": "How should policy makers respond to a persistent supply-side shock that reduces aggregate supply in the short run?",
+      "options": {
+        "A": "Increase government spending to stimulate demand",
+        "B": "Reduce taxes to encourage production",
+        "C": "Raise interest rates to decrease inflation",
+        "D": "Keep monetary policy unchanged"
+      },
+      "answer": "B",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-aggregate-supply-q17",
+      "text": "What is the Potential difference between long-run and short-run aggregate supply (LRAS and SRAS)?",
+      "options": {
+        "A": "LRAS is vertical, and SRAS is upward-sloping",
+        "B": "LRAS is horizontal, and SRAS is downward-sloping",
+        "C": "LRAS represents full employment, while SRAS reflects changes in the price level",
+        "D": "LRAS depends on the price level, and SRAS depends on the level of output"
+      },
+      "answer": "A",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

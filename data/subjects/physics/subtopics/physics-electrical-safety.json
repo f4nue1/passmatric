@@ -1,0 +1,226 @@
+{
+  "id": "physics-electrical-safety",
+  "summary": "Using electricity safely at home: fuses, circuit breakers, earthing, plug wiring and the dangers of electric shock.",
+  "keyPoints": [
+    "A fuse melts and breaks the circuit when the current is too large; choose a rating just above the normal current.",
+    "A circuit breaker does the same job but can be reset.",
+    "The earth wire connects metal casings to the ground so a fault current flows safely and blows the fuse.",
+    "Fuses and switches go in the live wire.",
+    "Hazards: damaged insulation, overloaded sockets, water near electricity, and touching live wires."
+  ],
+  "notes": [
+    {
+      "heading": "Fuses and circuit breakers",
+      "body": "Fuse rating: calculate I = P/V and choose the next size up. A 1000 W iron on 220 V draws about 4.5 A, so use a 5 A fuse. Too large a fuse will not protect the appliance.\nCircuit breakers use an electromagnet to trip the switch; residual current devices (RCDs) trip when live and neutral currents differ, protecting people from shock."
+    },
+    {
+      "heading": "Mains wiring",
+      "body": "Live wire: carries the alternating voltage (about 220 V in Ethiopia, 50 Hz). Neutral: return path at about 0 V. Earth: safety wire.\nCommon colour code: live brown, neutral blue, earth green-and-yellow.\nSwitches and fuses must be in the live wire so the appliance is disconnected from the high voltage when off."
+    },
+    {
+      "heading": "Earthing and double insulation",
+      "body": "If a live wire touches a metal casing, the earth wire gives a low-resistance path; a large current flows and the fuse blows. Appliances with plastic cases (double insulated) do not need an earth wire."
+    },
+    {
+      "heading": "Safety rules",
+      "body": "Never touch switches with wet hands; do not overload sockets; replace damaged cables; switch off before repairs; keep children away from sockets. In a shock emergency, switch off the supply first or push the person away with a dry insulator."
+    },
+    {
+      "heading": "Choosing fuses and calculating current",
+      "body": "**Fuse**: a thin wire that **melts** when the current exceeds its rating, breaking the circuit and preventing overheating and fires. Fitted in the **live** wire.\n**Choosing a fuse**: calculate the normal current I = P/V, then choose the **next standard rating above** it (common ratings: 3 A, 5 A, 13 A).\n- 220 V, 1 000 W iron → I = 4.5 A → **5 A fuse**.\n- 220 V, 2 200 W kettle → I = 10 A → **13 A fuse**.\n- 220 V, 60 W lamp → 0.27 A → **3 A fuse**.\n\n**Circuit breakers (MCBs)**: switch off automatically on overload and can be **reset**; faster than fuses. **RCDs/ELCBs** (residual-current devices) detect a tiny imbalance between live and neutral (current leaking to earth, e.g. through a person) and trip within ~30 ms — protect against electrocution.\n\n**Ethiopian mains supply**: **220–230 V, 50 Hz** AC.\n\n**Current through the body**: ~1 mA felt; ~10 mA muscles can't let go; ~50–100 mA can stop the heart. Wet skin greatly lowers body resistance — never touch switches with wet hands."
+    },
+    {
+      "heading": "Common hazards and first aid",
+      "body": "**Hazards**:\n- **Damaged insulation** or frayed cables — exposed live wires.\n- **Overloaded sockets** (too many appliances on one adapter) → overheating and fire.\n- **Water near electricity** (bathrooms, outdoor wiring in the rainy season).\n- **Illegal connections** and poorly installed wiring — a common cause of fires.\n- Touching **fallen power lines** — stay at least 10 m away and report to EEU.\n- Children inserting objects into sockets.\n\n**Safety features**:\n- **Earth wire** (green/yellow) connects metal casings to earth — a fault sends a large current to earth and blows the fuse.\n- **Double insulation** (symbol: square within a square) — plastic casings, no earth needed.\n- **Switches in the live wire** so the appliance is dead when switched off.\n- Correct wire colours: **live — brown** (older: red), **neutral — blue** (black), **earth — green/yellow**.\n\n**First aid for electric shock**: **switch off the supply first**, or push the person away with a dry non-conducting object (wooden stick); do not touch them directly; call for help; check breathing; start CPR if needed; treat burns."
+    },
+    {
+      "heading": "Electricity bills and safe use at home",
+      "body": "**Electrical energy** used: E = Pt. In kilowatt-hours: **E (kWh) = P (kW) × t (h)**. 1 kWh = 3.6 MJ = one 'unit' on the bill.\n\n**Example**: a household uses each day:\n- *Mitad* (injera stove) 3 kW for 1 h = 3 kWh.\n- Electric kettle 2 kW for 0.25 h = 0.5 kWh.\n- Fridge (average) 0.15 kW for 24 h = 3.6 kWh.\n- Five 10 W LED bulbs for 5 h = 0.25 kWh.\n- TV 0.1 kW for 4 h = 0.4 kWh.\nTotal ≈ **7.75 kWh/day** ≈ 232 kWh/month. Multiply by the tariff per kWh to get the bill (Ethiopian Electric Utility uses block tariffs — higher rates for higher consumption).\n\n**Saving energy**: switch off lights and appliances, use LED bulbs (a 10 W LED gives about the same light as a 60 W filament bulb), fridges with good seals away from heat, full loads in washing machines, and solar water heaters.\n\n**Fuse rating**: choose a fuse slightly **above** the normal current: I = P/V. A 2 000 W kettle on 230 V draws about 8.7 A → use a **13 A** fuse; a 100 W lamp draws about 0.43 A → a **3 A** fuse.\n\n**Effects of electric current on the body** (approximate): 1 mA — tingling; 10–20 mA — muscles contract, may be unable to let go; 50–100 mA — can stop the heart (ventricular fibrillation). Wet skin greatly lowers body resistance, which is why electricity and water are a deadly combination.\n\n**Safe practices**:\n- Don't overload sockets with many adaptors (overheating and fire).\n- Replace damaged cables and plugs; don't run cables under carpets.\n- Never touch switches or appliances with wet hands; keep appliances away from water.\n- Don't climb electricity poles or fly kites near overhead lines; report fallen lines to the utility.\n- Avoid illegal connections — they cause fires and electrocutions.\n- Switch off at the mains before repairs; use a qualified electrician.\n- **First aid**: switch off the supply first or push the person away with a dry wooden object; never touch them directly; call for help and start CPR if trained."
+    }
+  ],
+  "examples": [
+    {
+      "question": "A household circuit rated 220 V has a 15 A circuit breaker. Can it supply a 2 000 W heater, a 1 500 W mitad and a 100 W TV at the same time?",
+      "solution": "Total power = 3 600 W → I = 3 600/220 ≈ 16.4 A > 15 A → the breaker will trip. Not all three together."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-electrical-safety-fc1",
+      "front": "Purpose of a fuse",
+      "back": "To melt and break the circuit if the current is too large."
+    },
+    {
+      "id": "physics-electrical-safety-fc2",
+      "front": "Advantage of a circuit breaker",
+      "back": "It can be reset instead of replaced."
+    },
+    {
+      "id": "physics-electrical-safety-fc3",
+      "front": "Purpose of the earth wire",
+      "back": "Provides a safe path to ground for fault currents, so the fuse blows and the casing is not live."
+    },
+    {
+      "id": "physics-electrical-safety-fc4",
+      "front": "Which wire should the fuse and switch be in?",
+      "back": "The live wire."
+    },
+    {
+      "id": "physics-electrical-safety-fc5",
+      "front": "Mains voltage and frequency in Ethiopia",
+      "back": "About 220 V, 50 Hz."
+    },
+    {
+      "id": "physics-electrical-safety-fc6",
+      "front": "Choosing a fuse for a 1100 W, 220 V appliance",
+      "back": "I = 5 A, so a slightly larger fuse (e.g. 6 A or 13 A if only standard sizes)."
+    },
+    {
+      "id": "physics-electrical-safety-fc7",
+      "front": "Double insulation",
+      "back": "A plastic casing that cannot become live, so no earth wire is needed."
+    },
+    {
+      "id": "physics-electrical-safety-fc8",
+      "front": "Fuse is placed in which wire?",
+      "back": "Live wire."
+    },
+    {
+      "id": "physics-electrical-safety-fc9",
+      "front": "Colour of the earth wire",
+      "back": "Green and yellow."
+    },
+    {
+      "id": "physics-electrical-safety-fc10",
+      "front": "RCD function",
+      "back": "Cuts off supply when current leaks to earth."
+    },
+    {
+      "id": "physics-electrical-safety-fc11",
+      "front": "First step if someone gets an electric shock",
+      "back": "Switch off the supply."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A 2200 W heater runs on 220 V. Which fuse is most suitable?",
+      "options": {
+        "A": "3 A",
+        "B": "5 A",
+        "C": "30 A",
+        "D": "13 A"
+      },
+      "answer": "D",
+      "explanation": "I = 2200 ÷ 220 = 10 A; the next standard size above is 13 A.",
+      "id": "physics-electrical-safety-q1"
+    },
+    {
+      "text": "The earth wire is connected to:",
+      "options": {
+        "A": "the metal casing of an appliance",
+        "B": "the live terminal",
+        "C": "the neutral wire",
+        "D": "the fuse only"
+      },
+      "answer": "A",
+      "explanation": "So a fault current flows to ground instead of through a person.",
+      "id": "physics-electrical-safety-q2"
+    },
+    {
+      "text": "Why should a switch be placed in the live wire?",
+      "options": {
+        "A": "To save energy",
+        "B": "To make the fuse blow",
+        "C": "So the appliance is not connected to high voltage when switched off",
+        "D": "Because neutral is dangerous"
+      },
+      "answer": "C",
+      "explanation": "With the switch in the neutral, the appliance would still be live when off.",
+      "id": "physics-electrical-safety-q3"
+    },
+    {
+      "text": "Which is a hazard?",
+      "options": {
+        "A": "Using a correctly rated fuse",
+        "B": "Plugging many appliances into one socket",
+        "C": "Earthing a metal kettle",
+        "D": "Using double-insulated tools"
+      },
+      "answer": "B",
+      "explanation": "Overloading draws too much current and can cause fires.",
+      "id": "physics-electrical-safety-q4"
+    },
+    {
+      "text": "What should you do first if someone is getting an electric shock?",
+      "options": {
+        "A": "Pull them with bare hands",
+        "B": "Switch off the supply",
+        "C": "Pour water on them",
+        "D": "Call them loudly"
+      },
+      "answer": "B",
+      "explanation": "Breaking the supply is the safe first step.",
+      "id": "physics-electrical-safety-q5"
+    },
+    {
+      "text": "A 220 V, 880 W appliance should have a fuse rated:",
+      "options": {
+        "A": "3 A",
+        "B": "5 A",
+        "C": "13 A",
+        "D": "30 A"
+      },
+      "answer": "B",
+      "explanation": "4 A normal.",
+      "id": "physics-electrical-safety-q6"
+    },
+    {
+      "text": "A circuit breaker is better than a fuse because it:",
+      "options": {
+        "A": "never trips",
+        "B": "uses more power",
+        "C": "is cheaper",
+        "D": "can be reset"
+      },
+      "answer": "D",
+      "explanation": "Resettable.",
+      "id": "physics-electrical-safety-q7"
+    },
+    {
+      "text": "Switches must be fitted in the:",
+      "options": {
+        "A": "neutral wire",
+        "B": "earth wire",
+        "C": "live wire",
+        "D": "any wire"
+      },
+      "answer": "C",
+      "explanation": "Dead when off.",
+      "id": "physics-electrical-safety-q8"
+    },
+    {
+      "text": "Double-insulated appliances do not need a(n):",
+      "options": {
+        "A": "earth wire",
+        "B": "fuse",
+        "C": "plug",
+        "D": "switch"
+      },
+      "answer": "A",
+      "explanation": "Plastic casing.",
+      "id": "physics-electrical-safety-q9"
+    },
+    {
+      "text": "The colour of the live wire in modern wiring is:",
+      "options": {
+        "A": "blue",
+        "B": "brown",
+        "C": "green/yellow",
+        "D": "black"
+      },
+      "answer": "B",
+      "explanation": "Brown.",
+      "id": "physics-electrical-safety-q10"
+    }
+  ]
+}

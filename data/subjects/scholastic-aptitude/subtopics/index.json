@@ -1,0 +1,77 @@
+{
+  "note": "Made by tools/check-content.py. Don't edit by hand: run the script after changing content.",
+  "subtopics": {
+    "scholastic-aptitude-synonyms-antonyms": {
+      "flashcards": 12,
+      "questions": 25
+    },
+    "scholastic-aptitude-verbal-analogies": {
+      "flashcards": 11,
+      "questions": 22
+    },
+    "scholastic-aptitude-sentence-completion": {
+      "flashcards": 10,
+      "questions": 26
+    },
+    "scholastic-aptitude-odd-one-out": {
+      "flashcards": 10,
+      "questions": 22
+    },
+    "scholastic-aptitude-reading-reasoning": {
+      "flashcards": 10,
+      "questions": 22
+    },
+    "scholastic-aptitude-deduction": {
+      "flashcards": 10,
+      "questions": 18
+    },
+    "scholastic-aptitude-arguments": {
+      "flashcards": 10,
+      "questions": 17
+    },
+    "scholastic-aptitude-coding-decoding": {
+      "flashcards": 11,
+      "questions": 17
+    },
+    "scholastic-aptitude-ordering-ranking": {
+      "flashcards": 10,
+      "questions": 18
+    },
+    "scholastic-aptitude-blood-relations-directions": {
+      "flashcards": 12,
+      "questions": 19
+    },
+    "scholastic-aptitude-number-sense": {
+      "flashcards": 12,
+      "questions": 27
+    },
+    "scholastic-aptitude-fractions-percentages": {
+      "flashcards": 10,
+      "questions": 21
+    },
+    "scholastic-aptitude-ratio-proportion": {
+      "flashcards": 9,
+      "questions": 21
+    },
+    "scholastic-aptitude-word-problems": {
+      "flashcards": 10,
+      "questions": 23
+    },
+    "scholastic-aptitude-data-interpretation": {
+      "flashcards": 11,
+      "questions": 21
+    },
+    "scholastic-aptitude-number-series": {
+      "flashcards": 12,
+      "questions": 17
+    },
+    "scholastic-aptitude-figure-patterns": {
+      "flashcards": 10,
+      "questions": 12
+    },
+    "scholastic-aptitude-spatial": {
+      "flashcards": 11,
+      "questions": 15
+    }
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "id": "physics-density",
+  "summary": "Density and relative density: how much mass is packed into a given volume, and how to measure it.",
+  "keyPoints": [
+    "Density ρ = mass ÷ volume; SI unit kg/m³ (1 g/cm³ = 1000 kg/m³).",
+    "Water has a density of 1000 kg/m³ (1 g/cm³).",
+    "Relative density = density of substance ÷ density of water; it has no unit.",
+    "The volume of an irregular solid is found by displacement of water (measuring cylinder or overflow can).",
+    "An object floats in a liquid if its average density is less than that of the liquid."
+  ],
+  "notes": [
+    {
+      "heading": "Density",
+      "body": "ρ = m ÷ V. Iron (7900 kg/m³) is denser than wood (about 600 kg/m³), so a small iron block can weigh more than a large block of wood.\n\nUnit change: 1 g/cm³ = 1000 kg/m³. Most substances become less dense when heated because they expand."
+    },
+    {
+      "heading": "Measuring density",
+      "body": "Regular solid: measure length × width × height for the volume, and the mass on a balance.\nIrregular solid: lower it into a measuring cylinder; the rise in the water level is its volume.\nLiquid: weigh an empty cylinder, add a known volume, weigh again."
+    },
+    {
+      "heading": "Relative density",
+      "body": "RD = ρ_substance ÷ ρ_water = mass of substance ÷ mass of an equal volume of water. Mercury has RD 13.6: it is 13.6 times as dense as water."
+    },
+    {
+      "heading": "Density calculations and applications",
+      "body": "**ρ = m/V**; units kg/m³ (SI) or g/cm³; **1 g/cm³ = 1 000 kg/m³**.\nTypical densities: air 1.2 kg/m³; ice 920; water **1 000**; aluminium 2 700; iron 7 900; copper 8 900; lead 11 300; mercury 13 600; gold 19 300 kg/m³.\n\n**Measuring density**:\n- **Regular solid**: measure dimensions (ruler/vernier) → V; mass on a balance.\n- **Irregular solid**: **displacement method** — volume = rise in water level in a measuring cylinder (or overflow/eureka can).\n- **Liquid**: mass of empty and filled measuring cylinder; or a **density bottle**.\n- **Hydrometer**: floats higher in denser liquids — tests battery acid, milk purity, alcohol content.\n\n**Relative density (specific gravity)** = density of substance ÷ density of water (no units). Gold: 19.3.\n\n**Mixtures**: density of a mixture = total mass ÷ total volume. Mixing 100 cm³ of water (100 g) with 100 cm³ of alcohol (80 g, ρ = 0.8 g/cm³) → ρ ≈ 180/200 = **0.9 g/cm³** (assuming volumes add).\n\n**Applications**: checking purity of gold or detecting adulterated milk/honey; ships and balloons; separating materials (panning gold, winnowing teff — chaff is less dense); oil floats on water (oil spills)."
+    },
+    {
+      "heading": "Density of everyday materials and why it matters",
+      "body": "**Density ρ = m/V** (kg/m³ or g/cm³; 1 g/cm³ = 1 000 kg/m³).\n\n**Typical densities**:\n- Air ≈ 1.2 kg/m³ (at sea level; less at high altitude — the air in Addis Ababa at about 2 400 m is roughly 25% less dense).\n- Cork ≈ 240; wood 500–900; ice **917**; petrol ≈ 750; kerosene ≈ 800; cooking oil ≈ 920.\n- **Pure water 1 000** (maximum at 4°C); sea water ≈ 1 025; the very salty water of Lake Afdera and the Danakil ponds is denser still.\n- Glass ≈ 2 500; aluminium 2 700; iron/steel ≈ 7 900; copper 8 900; lead 11 300; mercury **13 600**; gold **19 300**.\n\n**Why it matters**:\n- **Floating and sinking**: objects less dense than a liquid float in it (wood and ice in water; oil on water — oil spills spread on the surface).\n- **Detecting fake gold or metals**: measure mass and volume — pure gold must have ρ ≈ 19.3 g/cm³ (Archimedes' crown story).\n- **Choosing materials**: aluminium alloys for aircraft (light but strong); lead for radiation shielding (dense).\n- **Convection** in liquids and gases: warm fluids expand, become less dense and rise.\n- **Hot-air balloons** rise because the hot air inside is less dense than the cooler air outside.\n- **Milk testing**: a lactometer detects watered-down milk because water lowers the milk's density.\n\n**Density changes**: most substances become less dense when heated (they expand) and when they melt; water is an exception between 0°C and 4°C, and ice floats because it is less dense than water."
+    },
+    {
+      "heading": "Measuring density: regular, irregular and liquid samples",
+      "body": "**Regular solid** (cube, cuboid, cylinder): measure the mass with a balance; measure the dimensions with a ruler, vernier caliper or micrometer; calculate the volume (cuboid V = l × w × h; cylinder V = πr²h).\n- Example: a metal cube of side 2.0 cm and mass 21.6 g → V = 8.0 cm³ → ρ = **2.7 g/cm³** (aluminium).\n\n**Irregular solid** (stone, key):\n- **Displacement method**: put water in a measuring cylinder (read V₁ at the bottom of the meniscus, eye level), lower the object in on a thread, read V₂. Volume = V₂ − V₁.\n- For larger objects, use a **eureka (displacement/overflow) can**: fill to the spout, lower the object, collect the overflow in a measuring cylinder.\n- Example: a stone of mass 75 g raises the water from 50 cm³ to 80 cm³ → V = 30 cm³ → ρ = **2.5 g/cm³**.\n- For objects that float (cork), use a sinker: measure the volume of the sinker alone and the sinker plus cork; subtract.\n\n**Liquids**: weigh an empty measuring cylinder (or density bottle), add a known volume of liquid, weigh again. Mass of liquid ÷ volume = density.\n- Example: empty cylinder 120 g; with 50 cm³ of oil 166 g → ρ = 46/50 = **0.92 g/cm³**.\n- A **density bottle** holds an exact volume (e.g. 50 cm³) for more accurate results.\n- A **hydrometer** floats in the liquid and reads density directly (sinks deeper in less dense liquids) — used for battery acid, milk and alcohol.\n\n**Sources of error**: air bubbles on the object, parallax when reading the meniscus, water absorbed by porous objects, and splashing in the eureka can."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Density",
+      "formula": "ρ = m ÷ V",
+      "where": "kg/m³"
+    },
+    {
+      "name": "Relative density",
+      "formula": "RD = ρ ÷ ρ_water",
+      "where": "no unit"
+    }
+  ],
+  "examples": [
+    {
+      "question": "A stone of mass 150 g is lowered into a measuring cylinder; the water level rises from 40 cm³ to 100 cm³. Find the stone's density in g/cm³ and kg/m³.",
+      "solution": "V = 60 cm³. ρ = 150/60 = 2.5 g/cm³ = 2 500 kg/m³."
+    },
+    {
+      "question": "A gold ring of mass 38.6 g has a volume of 2.5 cm³. Is it pure gold (19.3 g/cm³)?",
+      "solution": "ρ = 38.6/2.5 = 15.4 g/cm³ < 19.3 → not pure gold (alloyed)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-density-fc1",
+      "front": "Density formula",
+      "back": "ρ = m ÷ V."
+    },
+    {
+      "id": "physics-density-fc2",
+      "front": "SI unit of density",
+      "back": "kg/m³."
+    },
+    {
+      "id": "physics-density-fc3",
+      "front": "Density of water",
+      "back": "1000 kg/m³ = 1 g/cm³."
+    },
+    {
+      "id": "physics-density-fc4",
+      "front": "Relative density",
+      "back": "Density of the substance ÷ density of water (no unit)."
+    },
+    {
+      "id": "physics-density-fc5",
+      "front": "How to find the volume of a stone",
+      "back": "Displacement: the rise in water level in a measuring cylinder."
+    },
+    {
+      "id": "physics-density-fc6",
+      "front": "Convert 2.7 g/cm³ to kg/m³",
+      "back": "2700 kg/m³."
+    },
+    {
+      "id": "physics-density-fc7",
+      "front": "Displacement method measures",
+      "back": "Volume of an irregular solid."
+    },
+    {
+      "id": "physics-density-fc8",
+      "front": "Hydrometer",
+      "back": "Instrument measuring liquid density by how high it floats."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A block has a mass of 600 g and a volume of 200 cm³. What is its density?",
+      "options": {
+        "A": "0.33 g/cm³",
+        "B": "120 000 g/cm³",
+        "C": "3 g/cm³",
+        "D": "400 g/cm³"
+      },
+      "answer": "C",
+      "explanation": "ρ = m ÷ V = 600 ÷ 200 = 3 g/cm³.",
+      "id": "physics-density-q1"
+    },
+    {
+      "text": "A stone is lowered into a cylinder and the water rises from 50 cm³ to 70 cm³. The stone's volume is:",
+      "options": {
+        "A": "50 cm³",
+        "B": "20 cm³",
+        "C": "70 cm³",
+        "D": "120 cm³"
+      },
+      "answer": "B",
+      "explanation": "Volume = rise in water level = 70 − 50 = 20 cm³.",
+      "id": "physics-density-q2"
+    },
+    {
+      "text": "Express 0.8 g/cm³ in kg/m³.",
+      "options": {
+        "A": "0.8 kg/m³",
+        "B": "8 kg/m³",
+        "C": "80 kg/m³",
+        "D": "800 kg/m³"
+      },
+      "answer": "D",
+      "explanation": "Multiply by 1000: 800 kg/m³.",
+      "id": "physics-density-q3"
+    },
+    {
+      "text": "The relative density of a liquid is 1.2. Its density is:",
+      "options": {
+        "A": "1200 kg/m³",
+        "B": "1.2 kg/m³",
+        "C": "120 kg/m³",
+        "D": "12 000 kg/m³"
+      },
+      "answer": "A",
+      "explanation": "ρ = RD × 1000 = 1200 kg/m³.",
+      "id": "physics-density-q4"
+    },
+    {
+      "text": "Which will float in water (ρ = 1000 kg/m³)?",
+      "options": {
+        "A": "Cork, 240 kg/m³",
+        "B": "Iron, 7900 kg/m³",
+        "C": "Glass, 2500 kg/m³",
+        "D": "Aluminium, 2700 kg/m³"
+      },
+      "answer": "A",
+      "explanation": "Only cork is less dense than water.",
+      "id": "physics-density-q5"
+    },
+    {
+      "text": "A 2 kg block has a volume of 0.001 m³. Its density:",
+      "options": {
+        "A": "500 kg/m³",
+        "B": "2 000 kg/m³",
+        "C": "0.002 kg/m³",
+        "D": "2 kg/m³"
+      },
+      "answer": "B",
+      "explanation": "2/0.001.",
+      "id": "physics-density-q6"
+    },
+    {
+      "text": "2.7 g/cm³ in kg/m³ is:",
+      "options": {
+        "A": "27 kg/m³",
+        "B": "270 kg/m³",
+        "C": "2 700 kg/m³",
+        "D": "27 000 kg/m³"
+      },
+      "answer": "C",
+      "explanation": "× 1 000.",
+      "id": "physics-density-q7"
+    },
+    {
+      "text": "Which will float on water?",
+      "options": {
+        "A": "Iron (7 900 kg/m³)",
+        "B": "Ice (920 kg/m³)",
+        "C": "Aluminium (2 700 kg/m³)",
+        "D": "Copper"
+      },
+      "answer": "B",
+      "explanation": "Less dense.",
+      "id": "physics-density-q8"
+    },
+    {
+      "text": "A liquid's relative density is 0.8. Its density is:",
+      "options": {
+        "A": "80 kg/m³",
+        "B": "8 000 kg/m³",
+        "C": "0.8 kg/m³",
+        "D": "800 kg/m³"
+      },
+      "answer": "D",
+      "explanation": "0.8 × 1 000.",
+      "id": "physics-density-q9"
+    },
+    {
+      "text": "A hydrometer floats lower in a liquid that is:",
+      "options": {
+        "A": "less dense",
+        "B": "denser",
+        "C": "hotter",
+        "D": "coloured"
+      },
+      "answer": "A",
+      "explanation": "Sinks more.",
+      "id": "physics-density-q10"
+    },
+    {
+      "text": "Volume of 540 g of aluminium (2.7 g/cm³):",
+      "options": {
+        "A": "1 458 cm³",
+        "B": "20 cm³",
+        "C": "200 cm³",
+        "D": "540 cm³"
+      },
+      "answer": "C",
+      "explanation": "540/2.7.",
+      "id": "physics-density-q11"
+    }
+  ]
+}

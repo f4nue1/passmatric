@@ -1,0 +1,370 @@
+{
+  "id": "mathematics-derivatives",
+  "summary": "Limits, the derivative as a rate of change and slope of a tangent, and differentiation rules (power, sum, product, quotient, chain).",
+  "keyPoints": [
+    "lim(x→a) f(x) is the value f(x) approaches as x approaches a.",
+    "The derivative f′(x) = lim(h→0) [f(x + h) − f(x)]/h is the slope of the tangent and the instantaneous rate of change.",
+    "Power rule: d/dx xⁿ = nxⁿ⁻¹; constants have derivative 0.",
+    "Product rule (uv)′ = u′v + uv′; quotient rule (u/v)′ = (u′v − uv′)/v²; chain rule [f(g(x))]′ = f′(g(x))·g′(x).",
+    "Standard derivatives: (sin x)′ = cos x, (cos x)′ = −sin x, (eˣ)′ = eˣ, (ln x)′ = 1/x."
+  ],
+  "notes": [
+    {
+      "heading": "Limits",
+      "body": "lim(x→2) (x² − 4)/(x − 2) = lim (x + 2) = 4. lim(x→∞) (3x + 1)/(x − 2) = 3. lim(x→0) sin x / x = 1.\nA function is continuous at a if lim(x→a) f(x) = f(a)."
+    },
+    {
+      "heading": "Examples",
+      "body": "f(x) = 3x⁴ − 5x² + 7 → f′(x) = 12x³ − 10x.\ny = (2x + 1)⁵ → y′ = 10(2x + 1)⁴.\nTangent to y = x² at (3, 9): slope 6 → y = 6x − 9."
+    },
+    {
+      "heading": "Limits and the definition of the derivative",
+      "body": "**Limit**: lim(x→a) f(x) is the value f(x) approaches as x approaches a.\n- Substitute directly if possible: lim(x→2) (x² + 1) = 5.\n- **0/0** form: factorise and cancel: lim(x→3) (x² − 9)/(x − 3) = lim (x + 3) = **6**.\n- lim(x→∞) of rational functions: divide by the highest power: lim (3x² + 1)/(2x² − x) = **3/2**.\n- Special limit: lim(x→0) sin x/x = 1.\n\n**Derivative** (first principles): f′(x) = lim(h→0) [f(x + h) − f(x)]/h — the slope of the tangent / instantaneous rate of change."
+    },
+    {
+      "heading": "Differentiation rules",
+      "body": "- **Power rule**: d/dx(xⁿ) = nxⁿ⁻¹\n- **Constant**: d/dx(c) = 0; d/dx(cf) = cf′\n- **Sum**: (f ± g)′ = f′ ± g′\n- **Product**: (fg)′ = f′g + fg′\n- **Quotient**: (f/g)′ = (f′g − fg′)/g²\n- **Chain rule**: d/dx f(g(x)) = f′(g(x)) · g′(x)\n\nStandard derivatives: (sin x)′ = cos x; (cos x)′ = −sin x; (eˣ)′ = eˣ; (ln x)′ = 1/x; (aˣ)′ = aˣ ln a.\n\nExamples:\n- (3x⁴ − 5x + 2)′ = 12x³ − 5\n- (√x)′ = 1/(2√x)\n- ((2x + 1)⁵)′ = 5(2x + 1)⁴ × 2 = 10(2x + 1)⁴\n- (x² sin x)′ = 2x sin x + x² cos x"
+    },
+    {
+      "heading": "Limits: evaluating and special cases",
+      "body": "The **limit** lim (x→a) f(x) = L means f(x) gets as close as we like to L as x approaches a (from both sides), regardless of the value at a itself.\n\n**Methods**:\n1. **Direct substitution** (for polynomials and continuous functions): lim (x→2) (x² + 3x) = 10.\n2. **Factor and cancel** for 0/0 forms: lim (x→3) (x² − 9)/(x − 3) = lim (x + 3) = **6**.\n3. **Rationalise** for roots: lim (x→0) (√(x + 4) − 2)/x = lim x/[x(√(x + 4) + 2)] = **¼**.\n4. **Limits at infinity**: divide by the highest power. lim (x→∞) (3x² + 1)/(2x² − x) = **3/2**. lim (x→∞) (x + 1)/(x² + 5) = 0.\n5. **Special limit**: lim (x→0) (sin x)/x = 1 (x in radians).\n\n**One-sided limits**: lim (x→0⁺) 1/x = +∞ and lim (x→0⁻) 1/x = −∞, so lim (x→0) 1/x does not exist. A limit exists only if the left and right limits are equal.\n\n**Continuity**: f is continuous at a if f(a) is defined, the limit exists, and lim f(x) = f(a). Polynomials are continuous everywhere; rational functions are continuous except where the denominator is 0.\n\n**Example**: for what k is f(x) = {x² + k for x < 1; 3x for x ≥ 1} continuous? 1 + k = 3 → **k = 2**.\n\n**Limit laws**: the limit of a sum/product/quotient is the sum/product/quotient of the limits (when they exist and the denominator limit ≠ 0)."
+    },
+    {
+      "heading": "Differentiation from first principles and more rules",
+      "body": "**Definition**: f′(x) = lim (h→0) [f(x + h) − f(x)]/h — the **gradient of the tangent** and the **instantaneous rate of change**.\n\n**From first principles**: f(x) = x² + 3x.\n[f(x + h) − f(x)]/h = [(x + h)² + 3(x + h) − x² − 3x]/h = (2xh + h² + 3h)/h = 2x + h + 3 → **f′(x) = 2x + 3**.\n\n**Rules**:\n- Power rule: d/dx(xⁿ) = nxⁿ⁻¹ (any real n). d/dx(√x) = 1/(2√x); d/dx(1/x) = −1/x².\n- Constant multiple and sum rules.\n- **Product rule**: (uv)′ = u′v + uv′. d/dx[x²(3x − 1)] = 2x(3x − 1) + 3x² = 9x² − 2x.\n- **Quotient rule**: (u/v)′ = (u′v − uv′)/v². d/dx[(x + 1)/(x − 1)] = [(x − 1) − (x + 1)]/(x − 1)² = −2/(x − 1)².\n- **Chain rule**: d/dx f(g(x)) = f′(g(x))·g′(x). d/dx(2x + 1)⁵ = 5(2x + 1)⁴ × 2 = 10(2x + 1)⁴.\n- Standard derivatives: (sin x)′ = cos x; (cos x)′ = −sin x; (eˣ)′ = eˣ; (ln x)′ = 1/x.\n\n**Tangent and normal lines**: for y = x³ − 2x at x = 1: y = −1, slope = 3(1) − 2 = 1 → tangent **y = x − 2**; normal slope −1 → y = −x.\n\n**Higher derivatives**: f″(x) is the derivative of f′(x). For f(x) = x⁴ − 2x²: f′ = 4x³ − 4x, f″ = 12x² − 4.\n\n**Differentiability**: a function is not differentiable at corners (y = |x| at 0), cusps, jumps or vertical tangents.\n\n**Notation**: f′(x), dy/dx, y′, d/dx[f(x)]."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Definition",
+      "formula": "f′(x) = lim(h→0) [f(x+h) − f(x)]/h",
+      "where": ""
+    },
+    {
+      "name": "Power rule",
+      "formula": "d/dx xⁿ = nxⁿ⁻¹",
+      "where": ""
+    },
+    {
+      "name": "Chain rule",
+      "formula": "dy/dx = dy/du · du/dx",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "Find the equation of the tangent to y = x³ − 2x at x = 1.",
+      "solution": "y(1) = −1. y′ = 3x² − 2 → y′(1) = 1. Tangent: y + 1 = 1(x − 1) → y = x − 2."
+    },
+    {
+      "question": "Differentiate y = (x² + 1)/(x − 1).",
+      "solution": "Quotient rule: y′ = [2x(x − 1) − (x² + 1)(1)]/(x − 1)² = (x² − 2x − 1)/(x − 1)²."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-derivatives-fc1",
+      "front": "Derivative definition",
+      "back": "f′(x) = lim(h→0) [f(x + h) − f(x)]/h."
+    },
+    {
+      "id": "mathematics-derivatives-fc2",
+      "front": "Power rule",
+      "back": "d/dx xⁿ = nxⁿ⁻¹."
+    },
+    {
+      "id": "mathematics-derivatives-fc3",
+      "front": "Product rule",
+      "back": "(uv)′ = u′v + uv′."
+    },
+    {
+      "id": "mathematics-derivatives-fc4",
+      "front": "Quotient rule",
+      "back": "(u/v)′ = (u′v − uv′)/v²."
+    },
+    {
+      "id": "mathematics-derivatives-fc5",
+      "front": "Chain rule",
+      "back": "d/dx f(g(x)) = f′(g(x))g′(x)."
+    },
+    {
+      "id": "mathematics-derivatives-fc6",
+      "front": "Derivative of sin x",
+      "back": "cos x."
+    },
+    {
+      "id": "mathematics-derivatives-fc7",
+      "front": "Derivative of eˣ",
+      "back": "eˣ."
+    },
+    {
+      "id": "mathematics-derivatives-fc8",
+      "front": "lim(x→0) sin x / x",
+      "back": "1."
+    },
+    {
+      "id": "mathematics-derivatives-fc9",
+      "front": "d/dx (ln x)",
+      "back": "1/x."
+    }
+  ],
+  "questions": [
+    {
+      "text": "lim(x→3) (x² − 9)/(x − 3) =",
+      "options": {
+        "A": "0",
+        "B": "3",
+        "C": "undefined",
+        "D": "6"
+      },
+      "answer": "D",
+      "explanation": "x + 3 at x = 3.",
+      "id": "mathematics-derivatives-q1"
+    },
+    {
+      "text": "If f(x) = 4x³ − 2x + 1, f′(x) =",
+      "options": {
+        "A": "12x² − 2",
+        "B": "12x² + 1",
+        "C": "4x² − 2",
+        "D": "12x³ − 2"
+      },
+      "answer": "A",
+      "explanation": "Power rule.",
+      "id": "mathematics-derivatives-q2"
+    },
+    {
+      "text": "The derivative of y = (3x − 1)⁴ is:",
+      "options": {
+        "A": "12(3x − 1)³",
+        "B": "4(3x − 1)³",
+        "C": "(3x − 1)³",
+        "D": "3(3x − 1)⁴"
+      },
+      "answer": "A",
+      "explanation": "Chain rule.",
+      "id": "mathematics-derivatives-q3"
+    },
+    {
+      "text": "The slope of y = x³ at x = 2 is:",
+      "options": {
+        "A": "8",
+        "B": "12",
+        "C": "6",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": "3x² = 12.",
+      "id": "mathematics-derivatives-q4"
+    },
+    {
+      "text": "d/dx (x sin x) =",
+      "options": {
+        "A": "cos x",
+        "B": "x cos x",
+        "C": "sin x − x cos x",
+        "D": "sin x + x cos x"
+      },
+      "answer": "D",
+      "explanation": "Product rule.",
+      "id": "mathematics-derivatives-q5"
+    },
+    {
+      "text": "lim(x→∞) (5x² + 1)/(2x² − 3) =",
+      "options": {
+        "A": "0",
+        "B": "∞",
+        "C": "5/2",
+        "D": "−1/3"
+      },
+      "answer": "C",
+      "explanation": "Ratio of leading coefficients.",
+      "id": "mathematics-derivatives-q6"
+    },
+    {
+      "text": "d/dx (5x³) =",
+      "options": {
+        "A": "5x²",
+        "B": "15x³",
+        "C": "15x²",
+        "D": "3x²"
+      },
+      "answer": "C",
+      "explanation": "Power rule.",
+      "id": "mathematics-derivatives-q7"
+    },
+    {
+      "text": "lim(x→2) (x² − 4)/(x − 2) =",
+      "options": {
+        "A": "0",
+        "B": "2",
+        "C": "undefined",
+        "D": "4"
+      },
+      "answer": "D",
+      "explanation": "x + 2.",
+      "id": "mathematics-derivatives-q8"
+    },
+    {
+      "text": "d/dx (sin 3x) =",
+      "options": {
+        "A": "cos 3x",
+        "B": "3 cos 3x",
+        "C": "−3 cos 3x",
+        "D": "3 sin 3x"
+      },
+      "answer": "B",
+      "explanation": "Chain rule.",
+      "id": "mathematics-derivatives-q9"
+    },
+    {
+      "text": "The slope of y = x² at x = 4 is:",
+      "options": {
+        "A": "16",
+        "B": "8",
+        "C": "4",
+        "D": "2"
+      },
+      "answer": "B",
+      "explanation": "2x.",
+      "id": "mathematics-derivatives-q10"
+    },
+    {
+      "text": "d/dx (e^(2x)) =",
+      "options": {
+        "A": "e^(2x)",
+        "B": "2xe^(2x−1)",
+        "C": "2e^(2x)",
+        "D": "e²"
+      },
+      "answer": "C",
+      "explanation": "Chain rule.",
+      "id": "mathematics-derivatives-q11"
+    },
+    {
+      "text": "lim(x→∞) (4x + 1)/(2x − 3) =",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "−1/3",
+        "D": "∞"
+      },
+      "answer": "A",
+      "explanation": "4/2.",
+      "id": "mathematics-derivatives-q12"
+    },
+    {
+      "id": "mathematics-derivatives-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q26.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "mathematics-derivatives-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q48.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "mathematics-derivatives-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q20.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "f′(x) = −3x²√(x + 5) + (1 − x³)/(2√(x + 5)), so f′(−1) = −6 + ½ = −11/2. The normal slope is 2/11: y − 4 = (2/11)(x + 1), i.e. 11y − 2x = 46.",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-derivatives-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q35.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "F′(x) = 2f′(2x + 2)g(1 − x²) − 2x f(2x + 2)g′(1 − x²), so F′(0) = 2(4)(−5) − 0 = −40.",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-derivatives-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q36.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-derivatives-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q43.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "f(1) = 2 and f(4) = 8 − 16 + 16 − 2 = 6, so (6 − 2)/(4 − 1) = 4/3.",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-derivatives-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q44.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-derivatives-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q46.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

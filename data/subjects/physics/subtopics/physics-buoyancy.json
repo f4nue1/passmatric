@@ -1,0 +1,338 @@
+{
+  "id": "physics-buoyancy",
+  "summary": "Upthrust and Archimedes' principle, and the law of flotation.",
+  "keyPoints": [
+    "A fluid pushes up on any object in it; this upward force is the upthrust (buoyant force).",
+    "Archimedes' principle: upthrust = weight of fluid displaced = ρ_fluid × V_displaced × g.",
+    "Apparent weight in a fluid = true weight − upthrust.",
+    "Law of flotation: a floating body displaces its own weight of fluid.",
+    "Ships, hydrometers, submarines and hot-air balloons all work by buoyancy."
+  ],
+  "notes": [
+    {
+      "heading": "Archimedes' principle",
+      "body": "When an object is partly or fully immersed in a fluid, it feels an upthrust equal to the weight of the fluid it pushes aside.\n\nA stone weighs 5 N in air and 3 N in water: upthrust = 2 N, which is the weight of the water displaced."
+    },
+    {
+      "heading": "Floating and sinking",
+      "body": "• Weight > upthrust when fully immersed: it sinks.\n• Weight = upthrust: it floats.\nA steel ship floats because its hollow shape displaces a large volume of water, so its average density is less than water.\n\nA floating object sinks deeper in fresh water than in salt water (less dense), which is why ships have load lines."
+    },
+    {
+      "heading": "Applications",
+      "body": "• Hydrometer: floats lower in less dense liquids; used to test milk and battery acid.\n• Submarine: lets water into ballast tanks to sink, pumps it out to rise.\n• Hot-air balloon: hot air is less dense than the surrounding air."
+    },
+    {
+      "heading": "Upthrust calculations and floating objects",
+      "body": "**Upthrust (buoyant force)** = weight of fluid displaced = **ρ_fluid × V_submerged × g**.\n\n**Apparent weight** (weight in fluid) = true weight − upthrust.\nExample: a stone weighs 5.0 N in air and 3.0 N in water → upthrust = 2.0 N → volume = 2.0/(1 000 × 10) = 2 × 10⁻⁴ m³ → density = 5.0/(10 × 2 × 10⁻⁴) = **2 500 kg/m³**. (Shortcut: relative density = weight in air ÷ loss of weight = 5/2 = 2.5.)\n\n**Law of flotation**: a floating object displaces its **own weight** of fluid (upthrust = weight).\n- Fraction submerged = ρ_object/ρ_fluid. Ice (920) in seawater (1 025): ~**90%** submerged — 'tip of the iceberg'.\n- A ship floats lower in fresh water than in denser sea water (Plimsoll lines mark safe loading).\n- Lake Afdera and other salt lakes in Afar are very dense — people float easily.\n\n**Submarines** change their average density by filling ballast tanks with water (sink) or air (rise). **Fish** use swim bladders.\n**Hot-air balloons** rise because hot air is less dense than the surrounding air; **helium balloons** likewise."
+    },
+    {
+      "heading": "Floating objects, ships and hydrometers",
+      "body": "**Law of flotation**: a floating object displaces its **own weight** of fluid. (Upthrust = weight of the object.)\n\n**Fraction submerged** = ρ_object/ρ_liquid.\n- Ice (917 kg/m³) in fresh water → about **92%** is under water — hence 'the tip of the iceberg'.\n- A block of wood (600 kg/m³) floats with 60% submerged.\n- In denser salt water, the same object floats higher — swimmers float easily in very salty lakes.\n\n**Ships**: a steel ship floats because its hollow shape displaces a large volume of water — the **average density** of the ship (steel + air inside) is less than water. Loading cargo makes it sink deeper. The **Plimsoll line** marks safe loading levels for different waters (fresh water, sea water, tropical, winter).\n\n**Submarines and fish**: a submarine floods ballast tanks with water to dive (increase weight) and blows water out with compressed air to surface. Fish adjust the gas in their **swim bladder**.\n\n**Hot-air and helium balloons**: rise when the upthrust from the displaced air exceeds the total weight; as they rise the air becomes thinner, upthrust falls, and they settle at a height where the forces balance.\n\n**Hydrometer**: a weighted glass float with a narrow stem; it sinks **deeper in less dense liquids**, so the smallest density values are at the top of the stem and the largest at the bottom; used to check battery acid, milk (lactometer), alcohol content and sugar in brewing.\n\n**Stability of boats**: a low centre of gravity (heavy keel, cargo low down) keeps boats upright — overloaded boats on lakes are dangerous."
+    },
+    {
+      "heading": "Upthrust calculations with full working",
+      "body": "**Archimedes' principle**: the upthrust on an object wholly or partly immersed in a fluid equals the **weight of fluid displaced**: **U = ρ_fluid × V_displaced × g**.\n\n**Example 1 — spring balance**: a stone weighs 6.0 N in air and 3.6 N when fully immersed in water.\n- Upthrust = 6.0 − 3.6 = **2.4 N** (the 'apparent loss of weight').\n- Volume of water displaced = U/(ρg) = 2.4/(1 000 × 10) = **2.4 × 10⁻⁴ m³** (240 cm³) = volume of the stone.\n- Mass = 0.6 kg → density = 0.6/2.4 × 10⁻⁴ = **2 500 kg/m³**.\n- **Relative density** = weight in air ÷ loss of weight in water = 6.0/2.4 = **2.5**.\n\n**Example 2 — same stone in oil** (ρ = 800 kg/m³): upthrust = 800 × 2.4 × 10⁻⁴ × 10 = 1.92 N → apparent weight = **4.08 N**.\n\n**Example 3 — floating block**: a wooden block 0.5 m × 0.4 m × 0.2 m (density 600 kg/m³) floats in water. Weight = 600 × 0.04 × 10 = 240 N. Volume submerged = 240/(1 000 × 10) = 0.024 m³ → depth submerged = 0.024/(0.5 × 0.4) = **0.12 m** (60% of 0.2 m).\n- Extra load that would sink it completely: full upthrust = 1 000 × 0.04 × 10 = 400 N → extra **160 N**.\n\n**Example 4 — balloon**: a helium balloon of volume 3 m³ in air (ρ = 1.2 kg/m³): upthrust = 1.2 × 3 × 10 = **36 N**. If the balloon, helium and basket weigh 20 N, the net upward force is 16 N.\n\n**Sinking condition**: an object sinks if its weight > maximum upthrust (i.e. ρ_object > ρ_fluid)."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Upthrust",
+      "formula": "U = ρ_fluid V g",
+      "where": "V = volume displaced"
+    },
+    {
+      "name": "Apparent weight",
+      "formula": "W_app = W − U",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "A wooden block of volume 0.002 m³ and density 600 kg/m³ floats in water. Find its weight, the upthrust and the volume submerged (g = 10).",
+      "solution": "Weight = 600 × 0.002 × 10 = 12 N. Floating → upthrust = 12 N. V_sub = 12/(1 000 × 10) = 0.0012 m³ (60% submerged)."
+    },
+    {
+      "question": "A metal object weighs 8 N in air and 6 N when fully immersed in a liquid of density 800 kg/m³. Find its volume (g = 10).",
+      "solution": "Upthrust = 2 N = 800 × V × 10 → V = 2.5 × 10⁻⁴ m³."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-buoyancy-fc1",
+      "front": "Upthrust",
+      "back": "The upward force a fluid exerts on an object in it."
+    },
+    {
+      "id": "physics-buoyancy-fc2",
+      "front": "Archimedes' principle",
+      "back": "Upthrust = weight of fluid displaced."
+    },
+    {
+      "id": "physics-buoyancy-fc3",
+      "front": "Apparent weight",
+      "back": "True weight − upthrust."
+    },
+    {
+      "id": "physics-buoyancy-fc4",
+      "front": "Law of flotation",
+      "back": "A floating body displaces its own weight of fluid."
+    },
+    {
+      "id": "physics-buoyancy-fc5",
+      "front": "Why does a steel ship float?",
+      "back": "Its hollow shape displaces a large weight of water, so average density < water."
+    },
+    {
+      "id": "physics-buoyancy-fc6",
+      "front": "Hydrometer",
+      "back": "An instrument that floats to measure the density of a liquid."
+    },
+    {
+      "id": "physics-buoyancy-fc7",
+      "front": "Does a ship float higher in sea water or river water?",
+      "back": "Sea water (it is denser)."
+    },
+    {
+      "id": "physics-buoyancy-fc8",
+      "front": "Fraction of a floating object submerged",
+      "back": "ρ_object/ρ_fluid."
+    },
+    {
+      "id": "physics-buoyancy-fc9",
+      "front": "How submarines sink",
+      "back": "Fill ballast tanks with water to increase average density."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A metal block weighs 12 N in air and 8 N in water. What is the upthrust?",
+      "options": {
+        "A": "20 N",
+        "B": "8 N",
+        "C": "1.5 N",
+        "D": "4 N"
+      },
+      "answer": "D",
+      "explanation": "Upthrust = 12 − 8 = 4 N.",
+      "id": "physics-buoyancy-q1"
+    },
+    {
+      "text": "An object of volume 0.002 m³ is fully submerged in water. Upthrust? (ρ = 1000 kg/m³, g = 10 N/kg)",
+      "options": {
+        "A": "2 N",
+        "B": "20 N",
+        "C": "200 N",
+        "D": "0.02 N"
+      },
+      "answer": "B",
+      "explanation": "U = ρVg = 1000 × 0.002 × 10 = 20 N.",
+      "id": "physics-buoyancy-q2"
+    },
+    {
+      "text": "A floating log weighs 300 N. What weight of water does it displace?",
+      "options": {
+        "A": "Exactly 300 N",
+        "B": "Less than 300 N",
+        "C": "More than 300 N",
+        "D": "Zero"
+      },
+      "answer": "A",
+      "explanation": "By the law of flotation, a floating body displaces its own weight.",
+      "id": "physics-buoyancy-q3"
+    },
+    {
+      "text": "A submarine dives by:",
+      "options": {
+        "A": "pumping water out of its tanks",
+        "B": "heating the air inside",
+        "C": "letting water into its ballast tanks",
+        "D": "reducing its volume"
+      },
+      "answer": "C",
+      "explanation": "Extra water increases its weight above the upthrust.",
+      "id": "physics-buoyancy-q4"
+    },
+    {
+      "text": "Why does a hot-air balloon rise?",
+      "options": {
+        "A": "Hot air is denser than cold air",
+        "B": "Gravity is weaker higher up",
+        "C": "The basket is light",
+        "D": "Hot air is less dense than the surrounding air"
+      },
+      "answer": "D",
+      "explanation": "The upthrust from the cooler, denser air exceeds the balloon's total weight.",
+      "id": "physics-buoyancy-q5"
+    },
+    {
+      "text": "An object weighs 10 N in air and 7 N in water. Upthrust:",
+      "options": {
+        "A": "17 N",
+        "B": "7 N",
+        "C": "10 N",
+        "D": "3 N"
+      },
+      "answer": "D",
+      "explanation": "10 − 7.",
+      "id": "physics-buoyancy-q6"
+    },
+    {
+      "text": "A floating 50 N log experiences an upthrust of:",
+      "options": {
+        "A": "0 N",
+        "B": "100 N",
+        "C": "50 N",
+        "D": "25 N"
+      },
+      "answer": "C",
+      "explanation": "Flotation.",
+      "id": "physics-buoyancy-q7"
+    },
+    {
+      "text": "A ship moving from a river into the sea will:",
+      "options": {
+        "A": "sink lower",
+        "B": "rise slightly",
+        "C": "stay the same",
+        "D": "sink completely"
+      },
+      "answer": "B",
+      "explanation": "Denser water.",
+      "id": "physics-buoyancy-q8"
+    },
+    {
+      "text": "An object with density 500 kg/m³ floats in water with what fraction submerged?",
+      "options": {
+        "A": "1/2",
+        "B": "1/4",
+        "C": "2/3",
+        "D": "all"
+      },
+      "answer": "A",
+      "explanation": "500/1 000.",
+      "id": "physics-buoyancy-q9"
+    },
+    {
+      "text": "Relative density of a stone weighing 6 N in air and 4 N in water:",
+      "options": {
+        "A": "1.5",
+        "B": "2",
+        "C": "0.67",
+        "D": "3"
+      },
+      "answer": "D",
+      "explanation": "6/2.",
+      "id": "physics-buoyancy-q10"
+    },
+    {
+      "text": "Hot-air balloons rise because hot air is:",
+      "options": {
+        "A": "denser than cold air",
+        "B": "heavier",
+        "C": "less dense than cold air",
+        "D": "magnetic"
+      },
+      "answer": "C",
+      "explanation": "Lower density.",
+      "id": "physics-buoyancy-q11"
+    },
+    {
+      "id": "physics-buoyancy-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q37.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-buoyancy-q13",
+      "text": "A cube of wood (density 0.75 g/cm³) floats in water (1 g/cm³). What fraction of it is above the water?",
+      "options": {
+        "A": "1/8",
+        "B": "1/4",
+        "C": "1/2",
+        "D": "3/4"
+      },
+      "answer": "B",
+      "explanation": "3/4 is submerged, so 1/4 is above.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-buoyancy-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q56.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "physics-buoyancy-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q59.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "physics-buoyancy-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q33.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-buoyancy-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q52.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "Buoyant force = 50 − 30 = 20 N, so V = 20/(1000 × 10) = 2 × 10⁻³ m³. Mass = 5 kg, so density = 5/0.002 = 2500 kg/m³.",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-buoyancy-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q53.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "The wood (volume 1/300 m³) gets a net upward force of 33.3 − 20 = 13.3 N. The stone (1.2 × 10⁻³ m³) gets a net downward force of 30 − 12 = 18 N. Together they sink with a = 4.67/5 ≈ 0.93 m/s², so for the stone: T = 18 − 3(0.93) ≈ 15 N. The closest option is 16 N; the question's numbers do not give an exact option.",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

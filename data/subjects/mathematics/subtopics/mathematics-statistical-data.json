@@ -1,0 +1,272 @@
+{
+  "id": "mathematics-statistical-data",
+  "summary": "Statistics and its uses, types of data (qualitative, quantitative, discrete, continuous), methods of collecting data, and presenting data.",
+  "keyPoints": [
+    "Statistics is the collection, organisation, presentation, analysis and interpretation of data.",
+    "Qualitative (categorical) data describe qualities (colour, region); quantitative data are numbers.",
+    "Discrete data are counted (number of students); continuous data are measured (height, time).",
+    "Primary data are collected first-hand (questionnaires, interviews, observation, experiments); secondary data come from existing sources.",
+    "Data can be presented with tables, bar charts, pie charts, line graphs, pictographs and stem-and-leaf plots."
+  ],
+  "notes": [
+    {
+      "heading": "Population and sample",
+      "body": "A population is the whole group of interest; a sample is a part of it. A parameter describes a population; a statistic describes a sample."
+    },
+    {
+      "heading": "Pie chart angles",
+      "body": "Angle for a category = (frequency / total) × 360°. If 15 of 60 students walk to school, the angle is 90°."
+    },
+    {
+      "heading": "Types of data and sampling",
+      "body": "- **Qualitative (categorical)**: non-numerical — colour, religion, region.\n- **Quantitative**: numerical — **discrete** (counted: number of children) or **continuous** (measured: height, weight, time).\n- **Primary data**: collected directly (survey, experiment). **Secondary data**: from existing sources (census, reports).\n- **Population**: the whole group; **sample**: a part of it.\n- **Parameter** describes a population; **statistic** describes a sample.\n\nSampling methods: simple random, systematic (every k-th), stratified (by groups in proportion), cluster, convenience (may be biased)."
+    },
+    {
+      "heading": "Presenting data",
+      "body": "- **Frequency table** with tally marks.\n- **Bar graph** (categories, gaps between bars).\n- **Histogram** (continuous data, no gaps; area ∝ frequency).\n- **Pie chart**: angle = (frequency/total) × 360°.\n- **Line graph** (time series).\n- **Stem-and-leaf plot**: keeps the actual values.\n- **Frequency polygon** and **ogive** (cumulative frequency).\n\nExample: of 120 students, 30 prefer football → pie angle = 30/120 × 360° = **90°**.\n\nMisleading graphs: truncated axes, unequal intervals, 3D distortion."
+    },
+    {
+      "heading": "Collecting data: methods and good questionnaires",
+      "body": "**Statistics** is the science of collecting, organising, presenting, analysing and interpreting data to make decisions.\n\n**Primary data** are collected first-hand for a purpose (surveys, interviews, experiments, observation). **Secondary data** were collected by someone else (Central Statistics Service reports, Ministry of Education records, published research, websites).\n- Primary: accurate for your purpose but costly and slow.\n- Secondary: cheap and quick but may be outdated or not quite match your question.\n\n**Methods of collecting**:\n- **Questionnaire**: many people cheaply; risk of low response.\n- **Interview**: detailed answers and clarification; time-consuming; interviewer bias possible.\n- **Observation**: e.g. counting vehicles at a junction in Addis Ababa.\n- **Experiment**: controlled testing, e.g. comparing fertilisers on teff plots.\n- **Census**: every member of the population (Ethiopia's national census). **Sample survey**: a subset.\n\n**Writing good questions**:\n1. Clear and short, one idea per question.\n2. Not leading ('Don't you agree that…?' is biased).\n3. Provide non-overlapping answer options covering every case: 0–2, 3–5, 6–8, 9 or more hours.\n4. Avoid personal or sensitive questions unless needed, and keep responses anonymous.\n5. **Pilot** the questionnaire on a few people first.\n\n**Variables**: **qualitative (categorical)** — blood group, region, favourite subject (nominal), or exam grade A–F (ordinal, has an order). **Quantitative** — **discrete** (counted: number of siblings) or **continuous** (measured: height, time, mass)."
+    },
+    {
+      "heading": "Presenting data: choosing and reading charts",
+      "body": "**Frequency table**: lists each value (or class) with its frequency (tally marks help when counting).\n\n**Bar chart**: categorical or discrete data; bars of equal width with **gaps**; height = frequency. A compound or multiple bar chart compares groups (e.g. boys and girls).\n\n**Pie chart**: shows parts of a whole. Angle = (frequency/total) × 360°.\n- In a survey of 120 students, 30 prefer Biology → angle = 30/120 × 360° = **90°**.\n- Reading back: a 54° sector in a survey of 200 represents 54/360 × 200 = **30** people.\n\n**Pictogram**: symbols represent a fixed number (one symbol = 10 people); needs a key.\n\n**Line graph**: shows change over **time** (monthly rainfall in Bahir Dar, exchange rates).\n\n**Histogram**: continuous grouped data; bars **touch**; with unequal class widths the area (not the height) shows frequency, using frequency density = frequency ÷ class width.\n\n**Stem-and-leaf plot**: keeps the actual values and shows the shape. Data 23, 27, 31, 35, 35, 42 → 2 | 3 7; 3 | 1 5 5; 4 | 2. The median and mode can be read directly.\n\n**Scatter plot**: two quantitative variables, showing **correlation** (positive, negative or none). Correlation does not prove causation.\n\n**Misleading graphs**: a vertical axis that does not start at zero exaggerates differences; 3D pie charts distort sizes; missing labels or scales hide meaning. Always read the axes and the key.\n\n**Choosing a display**: proportions → pie chart; comparing categories → bar chart; trends over time → line graph; distribution of continuous data → histogram."
+    },
+    {
+      "heading": "Key vocabulary recap",
+      "body": "Population, sample, census, variable, observation, frequency, primary/secondary data, qualitative/quantitative, discrete/continuous, nominal/ordinal. Know one example of each — exam questions often ask you to classify a variable such as 'shoe size' (discrete quantitative) or 'region of birth' (qualitative nominal)."
+    },
+    {
+      "heading": "Exam reminder",
+      "body": "When asked to 'organise' data, build a frequency table with tallies first; then choose a chart that fits the data type."
+    }
+  ],
+  "examples": [
+    {
+      "question": "A survey of 200 households shows: 80 use firewood, 50 charcoal, 40 electricity, 30 kerosene. Find the pie chart angles.",
+      "solution": "Firewood 80/200 × 360 = 144°; charcoal 90°; electricity 72°; kerosene 54°. (Total 360°.)"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-statistical-data-fc1",
+      "front": "Statistics",
+      "back": "Collecting, organising, presenting, analysing and interpreting data."
+    },
+    {
+      "id": "mathematics-statistical-data-fc2",
+      "front": "Qualitative data",
+      "back": "Non-numerical categories."
+    },
+    {
+      "id": "mathematics-statistical-data-fc3",
+      "front": "Discrete data",
+      "back": "Countable values."
+    },
+    {
+      "id": "mathematics-statistical-data-fc4",
+      "front": "Continuous data",
+      "back": "Measured values that can take any value in a range."
+    },
+    {
+      "id": "mathematics-statistical-data-fc5",
+      "front": "Primary data",
+      "back": "Data collected first-hand."
+    },
+    {
+      "id": "mathematics-statistical-data-fc6",
+      "front": "Pie chart angle",
+      "back": "(frequency / total) × 360°."
+    },
+    {
+      "id": "mathematics-statistical-data-fc7",
+      "front": "Sample",
+      "back": "A subset of a population."
+    },
+    {
+      "id": "mathematics-statistical-data-fc8",
+      "front": "Parameter vs statistic",
+      "back": "Population measure vs sample measure."
+    },
+    {
+      "id": "mathematics-statistical-data-fc9",
+      "front": "Stratified sampling",
+      "back": "Sample from each group in proportion."
+    }
+  ],
+  "questions": [
+    {
+      "text": "The heights of students are:",
+      "options": {
+        "A": "qualitative",
+        "B": "continuous",
+        "C": "discrete",
+        "D": "categorical"
+      },
+      "answer": "B",
+      "explanation": "Height is measured.",
+      "id": "mathematics-statistical-data-q1"
+    },
+    {
+      "text": "The number of books in a bag is:",
+      "options": {
+        "A": "continuous",
+        "B": "qualitative",
+        "C": "discrete",
+        "D": "nominal"
+      },
+      "answer": "C",
+      "explanation": "It is counted.",
+      "id": "mathematics-statistical-data-q2"
+    },
+    {
+      "text": "In a pie chart of 72 students, 18 chose Maths. The angle is:",
+      "options": {
+        "A": "90°",
+        "B": "72°",
+        "C": "18°",
+        "D": "60°"
+      },
+      "answer": "A",
+      "explanation": "18/72 × 360.",
+      "id": "mathematics-statistical-data-q3"
+    },
+    {
+      "text": "Data from a government census report used by a researcher is:",
+      "options": {
+        "A": "primary",
+        "B": "qualitative only",
+        "C": "experimental",
+        "D": "secondary"
+      },
+      "answer": "D",
+      "explanation": "Collected by someone else.",
+      "id": "mathematics-statistical-data-q4"
+    },
+    {
+      "text": "Which is qualitative data?",
+      "options": {
+        "A": "Age",
+        "B": "Weight",
+        "C": "Score",
+        "D": "Blood type"
+      },
+      "answer": "D",
+      "explanation": "A category.",
+      "id": "mathematics-statistical-data-q5"
+    },
+    {
+      "text": "The number of goals scored in a match is:",
+      "options": {
+        "A": "continuous",
+        "B": "qualitative",
+        "C": "discrete",
+        "D": "categorical"
+      },
+      "answer": "C",
+      "explanation": "Counted.",
+      "id": "mathematics-statistical-data-q6"
+    },
+    {
+      "text": "Height of students is:",
+      "options": {
+        "A": "discrete",
+        "B": "continuous",
+        "C": "qualitative",
+        "D": "nominal"
+      },
+      "answer": "B",
+      "explanation": "Measured.",
+      "id": "mathematics-statistical-data-q7"
+    },
+    {
+      "text": "A frequency of 45 out of 180 gives a pie angle of:",
+      "options": {
+        "A": "90°",
+        "B": "45°",
+        "C": "25°",
+        "D": "180°"
+      },
+      "answer": "A",
+      "explanation": "45/180 × 360.",
+      "id": "mathematics-statistical-data-q8"
+    },
+    {
+      "text": "Census data used by a student is:",
+      "options": {
+        "A": "primary data",
+        "B": "secondary data",
+        "C": "experimental data",
+        "D": "a parameter"
+      },
+      "answer": "B",
+      "explanation": "Collected by others.",
+      "id": "mathematics-statistical-data-q9"
+    },
+    {
+      "text": "Selecting every 10th name from a list is:",
+      "options": {
+        "A": "systematic sampling",
+        "B": "simple random sampling",
+        "C": "cluster sampling",
+        "D": "stratified sampling"
+      },
+      "answer": "A",
+      "explanation": "Systematic.",
+      "id": "mathematics-statistical-data-q10"
+    },
+    {
+      "id": "mathematics-statistical-data-q11",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q21.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-statistical-data-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q23.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-statistical-data-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q10.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-statistical-data-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q31.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    }
+  ]
+}

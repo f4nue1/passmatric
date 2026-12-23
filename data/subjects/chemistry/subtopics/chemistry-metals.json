@@ -1,0 +1,257 @@
+{
+  "id": "chemistry-metals",
+  "summary": "General properties of metals, the reactivity series, and how important metals are extracted from their ores.",
+  "keyPoints": [
+    "Metals are shiny, malleable, ductile, good conductors, and usually form positive ions.",
+    "Reactivity series: K > Na > Ca > Mg > Al > (C) > Zn > Fe > Sn > Pb > (H) > Cu > Ag > Au.",
+    "Very reactive metals (K, Na, Ca, Mg, Al) are extracted by electrolysis; less reactive ones (Zn, Fe, Pb) by reduction with carbon or CO.",
+    "Iron is extracted in a blast furnace: Fe₂O₃ + 3CO → 2Fe + 3CO₂; limestone removes silica as slag.",
+    "Unreactive metals (Au, Ag) are found native (uncombined)."
+  ],
+  "notes": [
+    {
+      "heading": "Ores and extraction steps",
+      "body": "An ore is a rock containing enough metal compound to be worth extracting. Steps: mining, concentration (e.g. froth flotation), reduction to metal, refining.\nEthiopian examples: gold (Lega Dembi, Shakiso), tantalum (Kenticha), iron ore deposits, potash in the Danakil."
+    },
+    {
+      "heading": "Blast furnace",
+      "body": "Raw materials: haematite (Fe₂O₃), coke (C), limestone (CaCO₃), hot air.\nC + O₂ → CO₂; CO₂ + C → 2CO; Fe₂O₃ + 3CO → 2Fe + 3CO₂.\nCaCO₃ → CaO + CO₂; CaO + SiO₂ → CaSiO₃ (slag).\nPig iron is converted to steel by blowing oxygen through it to remove carbon."
+    },
+    {
+      "heading": "Alloys and uses",
+      "body": "Steel (Fe + C) for construction; stainless steel (Fe + Cr + Ni) for cutlery; brass (Cu + Zn); bronze (Cu + Sn); solder (Sn + Pb). Alloys are harder than pure metals because different-sized atoms stop layers sliding.\nAluminium: light, corrosion-resistant (oxide layer), used in aircraft and cooking pots. Copper: electrical wiring."
+    },
+    {
+      "heading": "The reactivity series and its uses",
+      "body": "**Reactivity series** (most → least reactive): **K, Na, Ca, Mg, Al, (C), Zn, Fe, Sn, Pb, (H), Cu, Ag, Au, Pt**.\n(Mnemonic: 'Please Send Cats, Monkeys And Zebras In Large Hired Cages Make Sure Good Pets'.)\n\n**Uses of the series**:\n- **Reaction with water**: K, Na, Ca react with cold water → hydroxide + H₂; Mg reacts with steam → MgO + H₂; Fe with steam (reversible); Cu does not react.\n- **Reaction with acids**: metals above H give H₂; Cu, Ag, Au do not.\n- **Displacement**: a more reactive metal displaces a less reactive one from its compounds: Fe + CuSO₄ → FeSO₄ + Cu (iron nail gets coated with copper); 2Al + Fe₂O₃ → Al₂O₃ + 2Fe (**thermite** reaction, used to weld rails).\n- **Method of extraction**:\n  - Above carbon (K → Al): **electrolysis** of molten compounds.\n  - Zn, Fe, Sn, Pb: **reduction with carbon/CO** in a furnace.\n  - Cu, Ag, Au: found **native** (uncombined) or by simple heating.\n- **Stability of compounds**: compounds of more reactive metals are harder to decompose (Na₂CO₃ doesn't decompose on heating; CuCO₃ does)."
+    },
+    {
+      "heading": "Extraction of iron and aluminium; metals in Ethiopia",
+      "body": "**Iron in the blast furnace** (raw materials: haematite Fe₂O₃, coke C, limestone CaCO₃, hot air):\n1. C + O₂ → CO₂ (exothermic, heats the furnace)\n2. CO₂ + C → 2CO\n3. **Fe₂O₃ + 3CO → 2Fe + 3CO₂** (reduction)\n4. CaCO₃ → CaO + CO₂; **CaO + SiO₂ → CaSiO₃ (slag)** — removes sandy impurities.\nPig iron (~4% C) is brittle; it is converted to **steel** by blowing oxygen through to remove carbon.\n\n**Aluminium** (from **bauxite**, Al₂O₃): electrolysis of Al₂O₃ dissolved in molten cryolite (~950°C); Al at the cathode; O₂ at the carbon anodes (which burn away to CO₂ and must be replaced). Very energy intensive — recycling aluminium saves ~95% of the energy.\n\n**Metals and minerals in Ethiopia**: **gold** (Lega Dembi, Adola in Oromia; Tigray; Benishangul-Gumuz — artisanal and large-scale mining), **tantalum** (Kenticha), platinum (Yubdo), iron ore (Bikilal), **potash** (Danakil — for fertiliser), gemstones (opals from Wollo), coal (Yayu), marble, limestone (cement).\n\n**Properties and uses**: Cu — wires (high conductivity); Al — aircraft, cans, cables (light, corrosion resistant); Fe/steel — construction; Zn — galvanising; Au — jewellery, electronics."
+    },
+    {
+      "heading": "Corrosion of metals and reactions with water, acids and oxygen",
+      "body": "**Reactivity series** (most → least): K, Na, Ca, Mg, Al, (C), Zn, Fe, Sn, Pb, (H), Cu, Ag, Au, Pt.\n\n**Reactions with water**:\n- K, Na, Ca react with **cold water** → hydroxide + hydrogen: 2Na + 2H₂O → 2NaOH + H₂ (Na fizzes and darts on the surface; K ignites with a lilac flame).\n- Mg reacts very slowly with cold water but burns in **steam** → MgO + H₂.\n- Zn and Fe react with steam when heated: 3Fe + 4H₂O(g) → Fe₃O₄ + 4H₂.\n- Cu, Ag, Au: no reaction with water or steam.\n\n**Reactions with dilute acids** (metals above hydrogen): metal + acid → salt + hydrogen.\n- Mg + 2HCl → MgCl₂ + H₂ (vigorous); Zn + H₂SO₄ → ZnSO₄ + H₂ (steady — the usual lab source of H₂); Fe + 2HCl → FeCl₂ + H₂ (slow).\n- Cu, Ag, Au: no reaction with dilute HCl or H₂SO₄. **Gold** doesn't react even with concentrated acids (except *aqua regia*), which is why it stays shiny for thousands of years — think of Aksumite gold coins.\n\n**Displacement**: a more reactive metal displaces a less reactive one from its salt solution: Fe + CuSO₄ → FeSO₄ + Cu (iron nail turns pink-brown).\n\n**Rusting of iron** needs **both water and oxygen** (and is faster with salt or acid): 4Fe + 3O₂ + 2xH₂O → 2Fe₂O₃·xH₂O.\n- **Test**: nails in tubes with (1) water + air, (2) boiled water under oil (no air), (3) dry air with anhydrous CaCl₂ — only (1) rusts.\n\n**Preventing corrosion**:\n- **Barrier methods**: painting (roofs, bridges), oiling/greasing (bicycle chains, tools), plastic coating, tin plating (food cans).\n- **Galvanising**: coating iron with **zinc** — corrugated iron roofing sheets (*korkoro*) are galvanised; zinc also protects **sacrificially** if scratched.\n- **Sacrificial protection**: blocks of Mg or Zn attached to ship hulls and pipelines corrode instead of the iron.\n- **Alloying**: stainless steel.\n\n**Aluminium's paradox**: it is reactive but resists corrosion because a thin, tough **Al₂O₃ layer** forms and protects it (strengthened by anodising) — used for window frames, pans and drink cans."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-metals-fc1",
+      "front": "Four properties of metals",
+      "back": "Lustrous, malleable, ductile, good conductors."
+    },
+    {
+      "id": "chemistry-metals-fc2",
+      "front": "How are very reactive metals extracted?",
+      "back": "By electrolysis of their molten compounds."
+    },
+    {
+      "id": "chemistry-metals-fc3",
+      "front": "Reducing agent in the blast furnace",
+      "back": "Carbon monoxide."
+    },
+    {
+      "id": "chemistry-metals-fc4",
+      "front": "Purpose of limestone in the blast furnace",
+      "back": "Removes silica impurities as slag (CaSiO₃)."
+    },
+    {
+      "id": "chemistry-metals-fc5",
+      "front": "Ore of iron",
+      "back": "Haematite (Fe₂O₃)."
+    },
+    {
+      "id": "chemistry-metals-fc6",
+      "front": "Alloy",
+      "back": "A mixture of a metal with other elements."
+    },
+    {
+      "id": "chemistry-metals-fc7",
+      "front": "Composition of brass",
+      "back": "Copper and zinc."
+    },
+    {
+      "id": "chemistry-metals-fc8",
+      "front": "Why are alloys harder than pure metals?",
+      "back": "Different-sized atoms disrupt the layers so they cannot slide easily."
+    },
+    {
+      "id": "chemistry-metals-fc9",
+      "front": "Metals extracted by electrolysis",
+      "back": "Those above carbon (K, Na, Ca, Mg, Al)."
+    },
+    {
+      "id": "chemistry-metals-fc10",
+      "front": "Purpose of limestone in blast furnace",
+      "back": "Removes silica impurities as slag (CaSiO₃)."
+    },
+    {
+      "id": "chemistry-metals-fc11",
+      "front": "Thermite reaction",
+      "back": "2Al + Fe₂O₃ → Al₂O₃ + 2Fe."
+    },
+    {
+      "id": "chemistry-metals-fc12",
+      "front": "Ore of aluminium",
+      "back": "Bauxite."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which metal is extracted by electrolysis?",
+      "options": {
+        "A": "Iron",
+        "B": "Aluminium",
+        "C": "Zinc",
+        "D": "Lead"
+      },
+      "answer": "B",
+      "explanation": "Aluminium is above carbon in the reactivity series.",
+      "id": "chemistry-metals-q1"
+    },
+    {
+      "text": "In the blast furnace, the main reducing agent is:",
+      "options": {
+        "A": "CO₂",
+        "B": "CaO",
+        "C": "O₂",
+        "D": "CO"
+      },
+      "answer": "D",
+      "explanation": "Fe₂O₃ + 3CO → 2Fe + 3CO₂.",
+      "id": "chemistry-metals-q2"
+    },
+    {
+      "text": "Slag formed in the blast furnace is:",
+      "options": {
+        "A": "CaCO₃",
+        "B": "FeO",
+        "C": "CaSiO₃",
+        "D": "CO₂"
+      },
+      "answer": "C",
+      "explanation": "CaO + SiO₂ → CaSiO₃.",
+      "id": "chemistry-metals-q3"
+    },
+    {
+      "text": "Which metal is found uncombined in nature?",
+      "options": {
+        "A": "Gold",
+        "B": "Sodium",
+        "C": "Calcium",
+        "D": "Magnesium"
+      },
+      "answer": "A",
+      "explanation": "Gold is very unreactive.",
+      "id": "chemistry-metals-q4"
+    },
+    {
+      "text": "Bronze is an alloy of copper and:",
+      "options": {
+        "A": "zinc",
+        "B": "tin",
+        "C": "iron",
+        "D": "lead"
+      },
+      "answer": "B",
+      "explanation": "Bronze = copper + tin.",
+      "id": "chemistry-metals-q5"
+    },
+    {
+      "text": "Which metal will displace copper from copper sulphate solution?",
+      "options": {
+        "A": "Zinc",
+        "B": "Silver",
+        "C": "Gold",
+        "D": "Platinum"
+      },
+      "answer": "A",
+      "explanation": "Zinc is more reactive than copper.",
+      "id": "chemistry-metals-q6"
+    },
+    {
+      "text": "Which metal reacts most vigorously with cold water?",
+      "options": {
+        "A": "Mg",
+        "B": "Fe",
+        "C": "Cu",
+        "D": "K"
+      },
+      "answer": "D",
+      "explanation": "Top of series.",
+      "id": "chemistry-metals-q7"
+    },
+    {
+      "text": "Iron is extracted from its ore by:",
+      "options": {
+        "A": "electrolysis",
+        "B": "heating alone",
+        "C": "reduction with carbon monoxide",
+        "D": "displacement with copper"
+      },
+      "answer": "C",
+      "explanation": "Blast furnace.",
+      "id": "chemistry-metals-q8"
+    },
+    {
+      "text": "Fe + CuSO₄ → ?",
+      "options": {
+        "A": "FeSO₄ + Cu",
+        "B": "No reaction",
+        "C": "Fe₂O₃ + CuS",
+        "D": "FeCu + SO₄"
+      },
+      "answer": "A",
+      "explanation": "Fe more reactive.",
+      "id": "chemistry-metals-q9"
+    },
+    {
+      "text": "Slag in the blast furnace is:",
+      "options": {
+        "A": "CaO",
+        "B": "CaSiO₃",
+        "C": "Fe₂O₃",
+        "D": "CO₂"
+      },
+      "answer": "B",
+      "explanation": "Calcium silicate.",
+      "id": "chemistry-metals-q10"
+    },
+    {
+      "text": "Aluminium is extracted by electrolysis because:",
+      "options": {
+        "A": "it is unreactive",
+        "B": "it is found native",
+        "C": "it is more reactive than carbon",
+        "D": "it is liquid"
+      },
+      "answer": "C",
+      "explanation": "Above C.",
+      "id": "chemistry-metals-q11"
+    },
+    {
+      "text": "Lega Dembi in Ethiopia is known for mining:",
+      "options": {
+        "A": "gold",
+        "B": "potash",
+        "C": "coal",
+        "D": "iron"
+      },
+      "answer": "A",
+      "explanation": "Gold.",
+      "id": "chemistry-metals-q12"
+    },
+    {
+      "id": "chemistry-metals-q13",
+      "text": "The process of electro refining of copper involves electrolysis. What is the primary purpose of this process in industry?",
+      "options": {
+        "A": "To add impurities to copper",
+        "B": "To decrease the temperature of copper",
+        "C": "To make copper a better conductor",
+        "D": "To remove impurities from copper"
+      },
+      "answer": "D",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

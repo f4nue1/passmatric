@@ -1,0 +1,263 @@
+{
+  "id": "chemistry-benzene",
+  "summary": "Aromatic hydrocarbons: the structure and stability of benzene and its typical substitution reactions.",
+  "keyPoints": [
+    "Benzene, C₆H₆, is a flat ring of six carbons with delocalised π electrons.",
+    "All C–C bonds in benzene are the same length, between single and double bonds.",
+    "Delocalisation makes benzene unusually stable, so it prefers substitution to addition.",
+    "Electrophilic substitution: nitration (HNO₃/H₂SO₄), halogenation (Cl₂ with FeCl₃), alkylation (Friedel–Crafts).",
+    "Benzene derivatives: toluene (methylbenzene), phenol, aniline; benzene is toxic and carcinogenic."
+  ],
+  "notes": [
+    {
+      "heading": "Structure",
+      "body": "Kekulé proposed alternating single and double bonds. X-ray data show all six bonds are 0.139 nm, so the real structure has six electrons delocalised above and below the ring (drawn as a circle in a hexagon). Benzene does not decolourise bromine water."
+    },
+    {
+      "heading": "Reactions",
+      "body": "• Nitration: C₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O (conc. H₂SO₄, 50 °C).\n• Bromination: C₆H₆ + Br₂ → C₆H₅Br + HBr (FeBr₃ catalyst).\n• Combustion: smoky, sooty flame (high carbon content).\n• Addition only under harsh conditions: C₆H₆ + 3H₂ → C₆H₁₂ (Ni, high temperature)."
+    },
+    {
+      "heading": "Uses",
+      "body": "Making dyes, drugs, plastics (polystyrene), detergents and explosives (TNT from toluene)."
+    },
+    {
+      "heading": "Structure and stability of benzene",
+      "body": "**Benzene, C₆H₆**: a flat, hexagonal ring of six carbon atoms, each bonded to one H.\n- **Kekulé (1865)** proposed alternating single and double bonds.\n- Evidence against Kekulé:\n  - All six C–C bonds have the **same length** (0.139 nm — between C–C 0.154 and C=C 0.134 nm).\n  - Benzene does **not decolourise bromine water** readily (doesn't behave like an alkene).\n  - Its enthalpy of hydrogenation is ~**150 kJ/mol less** than expected for three C=C bonds → extra stability (**resonance/delocalisation energy**).\n- **Modern model**: each C is **sp²** hybridised; the unhybridised p orbitals overlap to form a **ring of 6 delocalised π electrons** above and below the plane, drawn as a hexagon with a circle.\n\n**Aromatic compounds** contain a benzene ring (arenes): toluene (methylbenzene), phenol, aniline, naphthalene (moth balls).\n**Hückel's rule**: planar rings with (4n + 2) π electrons are aromatic (benzene: 6)."
+    },
+    {
+      "heading": "Electrophilic substitution reactions",
+      "body": "Benzene prefers **substitution** (keeps the stable delocalised ring) rather than addition.\n- **Nitration**: C₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O (conc. HNO₃ + conc. H₂SO₄, ~50°C; electrophile **NO₂⁺**) → nitrobenzene (used to make aniline → dyes).\n- **Halogenation**: C₆H₆ + Br₂ → C₆H₅Br + HBr (catalyst **FeBr₃** or AlCl₃ — a 'halogen carrier').\n- **Friedel–Crafts alkylation**: C₆H₆ + CH₃Cl → C₆H₅CH₃ + HCl (AlCl₃).\n- **Friedel–Crafts acylation**: with CH₃COCl → phenylethanone.\n- **Sulfonation**: with fuming H₂SO₄ → benzenesulfonic acid (detergents).\n\n**Addition** occurs only under harsh conditions: C₆H₆ + 3H₂ → C₆H₁₂ (cyclohexane; Ni, high T and P).\n\n**Combustion**: burns with a very **smoky (sooty) flame** — high carbon content.\n\n**Uses of aromatics**: plastics (polystyrene), nylon, dyes, drugs (aspirin, paracetamol), explosives (TNT), detergents, insecticides.\n**Hazard**: benzene is **carcinogenic** (linked to leukaemia); toluene is used as a safer solvent."
+    },
+    {
+      "heading": "Kekulé's model versus the delocalised model: the evidence",
+      "body": "**Kekulé (1865)** proposed benzene (C₆H₆) as a ring of six carbons with **alternating single and double bonds**, flipping rapidly between two forms.\n\n**Evidence against Kekulé's structure**:\n1. **Bond lengths**: X-ray diffraction shows all six C–C bonds are the **same length (139 pm)** — between C–C (154 pm) and C=C (134 pm). Kekulé's structure would have two different lengths.\n2. **Reactivity**: benzene does **not** decolourise bromine water and resists addition reactions; it prefers **substitution**, which keeps the ring intact. A molecule with three C=C bonds should react like an alkene.\n3. **Thermochemistry**: hydrogenating cyclohexene releases −120 kJ/mol. Three double bonds would be expected to release −360 kJ/mol, but benzene releases only about **−208 kJ/mol**. Benzene is about **150 kJ/mol more stable** than expected — its **delocalisation (resonance) energy**.\n4. Only **one** 1,2-dibromobenzene exists (Kekulé predicts two).\n\n**Delocalised model**: each carbon is sp² hybridised, forming σ bonds to two carbons and one hydrogen in a flat hexagonal ring (120° angles). Each carbon's remaining p orbital overlaps sideways with its neighbours, forming a ring of **six delocalised π electrons** above and below the plane. It is drawn as a hexagon with a **circle** inside.\n\n**Aromatic compounds** contain this stable benzene ring: toluene (methylbenzene), phenol, aniline (phenylamine), benzoic acid, naphthalene (moth balls), aspirin and paracetamol, and many dyes and drugs."
+    },
+    {
+      "heading": "Benzene derivatives and their uses",
+      "body": "**Electrophilic substitution reactions** (the ring keeps its stability):\n- **Nitration**: benzene + concentrated HNO₃ + concentrated H₂SO₄ (catalyst, ≤ 55°C) → **nitrobenzene** + H₂O. The electrophile is NO₂⁺. Nitrobenzene is reduced to **phenylamine (aniline)** for making dyes; further nitration of methylbenzene gives TNT (explosive).\n- **Halogenation**: benzene + Br₂ with a **halogen carrier** catalyst (FeBr₃ or AlCl₃) → bromobenzene + HBr.\n- **Friedel–Crafts alkylation**: benzene + CH₃Cl (AlCl₃) → methylbenzene + HCl. **Acylation** with CH₃COCl gives phenylethanone (a ketone).\n- **Sulfonation**: with fuming H₂SO₄ → benzenesulfonic acid — used to make **detergents**.\n\n**Addition (harsh conditions)**: benzene + 3H₂ (Ni, 150°C) → cyclohexane; with Cl₂ in UV → hexachlorocyclohexane (formerly the insecticide lindane, now banned in many countries).\n\n**Combustion**: benzene burns with a very **smoky, sooty** flame because of its high carbon-to-hydrogen ratio.\n\n**Important derivatives**:\n- **Phenol** (C₆H₅OH): antiseptic (Lister used it in surgery), making plastics (Bakelite), resins, and drugs; reacts readily with bromine water (white precipitate) because the –OH activates the ring.\n- **Methylbenzene (toluene)**: solvent in paints and glues; making TNT.\n- **Benzoic acid and sodium benzoate**: food preservatives (in soft drinks and sauces).\n- **Styrene (phenylethene)**: monomer for **polystyrene** packaging.\n- **Aspirin** (acetylsalicylic acid) and **paracetamol**: painkillers.\n- **Azo dyes**: brightly coloured dyes for textiles (leather and textile industries).\n\n**Hazards**: benzene is a **carcinogen** (linked to leukaemia) found in petrol vapour and cigarette smoke — safer solvents such as methylbenzene are used where possible."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-benzene-fc1",
+      "front": "Molecular formula of benzene",
+      "back": "C₆H₆."
+    },
+    {
+      "id": "chemistry-benzene-fc2",
+      "front": "Why is benzene especially stable?",
+      "back": "Its π electrons are delocalised around the ring."
+    },
+    {
+      "id": "chemistry-benzene-fc3",
+      "front": "Typical reaction type of benzene",
+      "back": "Electrophilic substitution."
+    },
+    {
+      "id": "chemistry-benzene-fc4",
+      "front": "Reagents for nitration of benzene",
+      "back": "Concentrated HNO₃ and H₂SO₄."
+    },
+    {
+      "id": "chemistry-benzene-fc5",
+      "front": "Does benzene decolourise bromine water?",
+      "back": "No."
+    },
+    {
+      "id": "chemistry-benzene-fc6",
+      "front": "Methylbenzene's common name",
+      "back": "Toluene."
+    },
+    {
+      "id": "chemistry-benzene-fc7",
+      "front": "Flame of burning benzene",
+      "back": "Smoky and sooty."
+    },
+    {
+      "id": "chemistry-benzene-fc8",
+      "front": "Formula of benzene",
+      "back": "C₆H₆."
+    },
+    {
+      "id": "chemistry-benzene-fc9",
+      "front": "Why benzene is very stable",
+      "back": "Delocalised ring of six π electrons."
+    },
+    {
+      "id": "chemistry-benzene-fc10",
+      "front": "Benzene's typical reaction type",
+      "back": "Electrophilic substitution."
+    },
+    {
+      "id": "chemistry-benzene-fc11",
+      "front": "Nitrating mixture",
+      "back": "Concentrated HNO₃ + concentrated H₂SO₄."
+    },
+    {
+      "id": "chemistry-benzene-fc12",
+      "front": "Catalyst for bromination of benzene",
+      "back": "FeBr₃ (or AlCl₃)."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Benzene mainly undergoes substitution rather than addition because:",
+      "options": {
+        "A": "it is saturated",
+        "B": "it has no π electrons",
+        "C": "it is ionic",
+        "D": "addition would destroy its stable delocalised ring"
+      },
+      "answer": "D",
+      "explanation": "Substitution keeps the aromatic system.",
+      "id": "chemistry-benzene-q1"
+    },
+    {
+      "text": "The C–C bond lengths in benzene are:",
+      "options": {
+        "A": "alternately long and short",
+        "B": "all single bonds",
+        "C": "all equal",
+        "D": "all triple bonds"
+      },
+      "answer": "C",
+      "explanation": "Delocalisation makes them identical.",
+      "id": "chemistry-benzene-q2"
+    },
+    {
+      "text": "Nitration of benzene produces:",
+      "options": {
+        "A": "C₆H₅OH",
+        "B": "C₆H₅Cl",
+        "C": "C₆H₅NO₂",
+        "D": "C₆H₁₂"
+      },
+      "answer": "C",
+      "explanation": "Nitrobenzene.",
+      "id": "chemistry-benzene-q3"
+    },
+    {
+      "text": "Which catalyst is used for chlorination of benzene?",
+      "options": {
+        "A": "Ni",
+        "B": "FeCl₃",
+        "C": "Pt",
+        "D": "H₂SO₄"
+      },
+      "answer": "B",
+      "explanation": "A halogen carrier (Lewis acid).",
+      "id": "chemistry-benzene-q4"
+    },
+    {
+      "text": "Benzene burns with a smoky flame because it:",
+      "options": {
+        "A": "has a high carbon content",
+        "B": "contains oxygen",
+        "C": "is a gas",
+        "D": "is saturated"
+      },
+      "answer": "A",
+      "explanation": "The C : H ratio is 1 : 1, so combustion is incomplete.",
+      "id": "chemistry-benzene-q5"
+    },
+    {
+      "text": "All C–C bonds in benzene are:",
+      "options": {
+        "A": "single bonds",
+        "B": "double bonds",
+        "C": "the same length, intermediate",
+        "D": "alternating lengths"
+      },
+      "answer": "C",
+      "explanation": "Delocalised.",
+      "id": "chemistry-benzene-q6"
+    },
+    {
+      "text": "Benzene reacts with bromine (FeBr₃) by:",
+      "options": {
+        "A": "addition",
+        "B": "elimination",
+        "C": "polymerisation",
+        "D": "substitution"
+      },
+      "answer": "D",
+      "explanation": "Keeps the ring.",
+      "id": "chemistry-benzene-q7"
+    },
+    {
+      "text": "The electrophile in nitration is:",
+      "options": {
+        "A": "NO₃⁻",
+        "B": "NO₂⁺",
+        "C": "HNO₃",
+        "D": "H⁺"
+      },
+      "answer": "B",
+      "explanation": "Nitronium ion.",
+      "id": "chemistry-benzene-q8"
+    },
+    {
+      "text": "Benzene burns with a smoky flame because:",
+      "options": {
+        "A": "of its high carbon-to-hydrogen ratio",
+        "B": "it contains oxygen",
+        "C": "it is a liquid",
+        "D": "it is aromatic only"
+      },
+      "answer": "A",
+      "explanation": "C₆H₆.",
+      "id": "chemistry-benzene-q9"
+    },
+    {
+      "text": "Methylbenzene is also called:",
+      "options": {
+        "A": "phenol",
+        "B": "aniline",
+        "C": "toluene",
+        "D": "styrene"
+      },
+      "answer": "C",
+      "explanation": "Toluene.",
+      "id": "chemistry-benzene-q10"
+    },
+    {
+      "text": "The hybridisation of each carbon in benzene is:",
+      "options": {
+        "A": "sp",
+        "B": "sp²",
+        "C": "sp³",
+        "D": "sp³d"
+      },
+      "answer": "B",
+      "explanation": "Trigonal planar.",
+      "id": "chemistry-benzene-q11"
+    },
+    {
+      "id": "chemistry-benzene-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q99.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-benzene-q13",
+      "text": "The chemical structure shown represents a molecule of what molecular formula?",
+      "image": "assets/images/questions/chemistry/chemistry-model-2017-oeb-q80.png",
+      "options": {
+        "A": "C₈H₁₀",
+        "B": "C₈H₁₂",
+        "C": "C₆H₆",
+        "D": "C₈H₁₆"
+      },
+      "answer": "A",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

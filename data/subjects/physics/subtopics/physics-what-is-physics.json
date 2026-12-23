@@ -1,0 +1,329 @@
+{
+  "id": "physics-what-is-physics",
+  "summary": "What physics studies, its main branches, the sciences that build on it, and the scientists who shaped it.",
+  "keyPoints": [
+    "Physics is the natural science that explains how matter and energy behave, from tiny particles to the whole universe.",
+    "The name comes from the Greek word 'phusis', meaning nature.",
+    "Main branches: mechanics, acoustics, optics, thermodynamics, electromagnetism, nuclear physics and astrophysics.",
+    "Chemistry, engineering, geology, biophysics, geophysics and medical physics all rely on physics.",
+    "Classical physics runs up to the end of the 1800s; modern physics (relativity, quantum ideas) began around 1900."
+  ],
+  "notes": [
+    {
+      "heading": "What physics is",
+      "body": "Physics tries to find the basic rules that make the universe behave the way it does: what things exist, what properties they have, and how they change.\n\nThe word comes from the Greek 'phusis' (nature). A person who studies physics is a physicist.\n\nPhysics explains everyday things (why a smooth floor is slippery, why a fan turns) and the working of technology such as cars, phones, refrigerators and aircraft. Even old Ethiopian buildings such as the Axum obelisks and the Lalibela churches have stood for centuries because their builders got the balance of forces right, which is physics."
+    },
+    {
+      "heading": "Branches of physics",
+      "body": "• Mechanics: motion and the forces that cause it. Classical mechanics covers everyday objects; quantum mechanics covers very small particles such as electrons and protons.\n• Acoustics: sound, including how it is produced, travels and is heard.\n• Optics: light and how it behaves.\n• Thermodynamics: heat, temperature and thermal energy.\n• Electromagnetism: electricity, magnetism and how they are linked.\n• Nuclear physics: the nucleus of the atom and nuclear reactions.\n• Astrophysics: using physics to study stars, planets and galaxies.\n\nExam tip: match a situation to its branch. A braking car is mechanics, a rainbow is optics, an echo is acoustics, a melting ice block is thermodynamics."
+    },
+    {
+      "heading": "Fields that depend on physics",
+      "body": "• Chemistry: atoms, bonding and reactions are explained by atomic physics.\n• Engineering: building stability, heating, lighting and machines all use physics.\n• Geology: dating rocks by radioactivity, studying earthquakes, heat flow inside the Earth.\n• Biophysics: physics applied to living things.\n• Geophysics: physics applied to the Earth.\n• Medical physics: X-rays, MRI scans, ultrasound and radiotherapy."
+    },
+    {
+      "heading": "Scientists who shaped physics",
+      "body": "• Galileo Galilei (1564–1642): used the telescope to study the sky and relied on experiments. Often called the father of modern science. He showed that objects fall at the same rate whatever their mass (if air resistance can be ignored).\n• Isaac Newton (1642–1727): laws of motion and the law of universal gravitation.\n• Michael Faraday (1791–1867): electromagnetic induction (making electricity with magnets) and electrolysis.\n• James Prescott Joule (1818–1889): showed that heat and mechanical work are both forms of energy, leading to the law of conservation of energy. The unit of energy, the joule, is named after him.\n• Marie Curie (1867–1934): pioneer of radioactivity, discovered polonium and radium; first woman to win a Nobel Prize.\n• Albert Einstein (1879–1955): theory of relativity and early quantum theory.\n\nPhysics up to about 1900 is called classical physics. Discoveries in the 20th century (relativity, quantum mechanics, nuclear physics) created modern physics."
+    },
+    {
+      "heading": "The scientific method in physics",
+      "body": "Physics advances through a cycle of **observation, hypothesis, experiment and theory**:\n1. **Observe** a phenomenon (e.g. objects fall).\n2. **Ask a question** and propose a **hypothesis** (heavier objects fall faster?).\n3. **Design a controlled experiment** — change one variable (independent), measure another (dependent), keep others constant.\n4. **Collect and analyse data** (tables, graphs, uncertainties).\n5. **Conclude** — Galileo showed that, without air resistance, all objects fall with the same acceleration.\n6. **Peer review and repeat** — other scientists test the result.\n\n- A **law** describes *what* happens, often as an equation (Newton's law of gravitation, Ohm's law).\n- A **theory** explains *why*, and makes testable predictions (kinetic theory, theory of relativity).\n- A **model** simplifies reality (point masses, ideal gases, ray diagrams).\n\nPhysics theories can be **falsified** by new evidence and are refined over time — Newton's mechanics is an excellent approximation, but Einstein's relativity is needed at speeds close to the speed of light."
+    },
+    {
+      "heading": "Physics and its relationship with mathematics and technology",
+      "body": "**Mathematics is the language of physics.** Physical laws are written as equations (F = ma, E = mc², v = fλ) so that they can make precise, testable **predictions**. Graphs show relationships between quantities: a straight line through the origin means **direct proportion**; a curve may show an inverse or squared relationship.\n\n**Physics and technology** drive each other forward:\n- Understanding **electromagnetism** (Faraday, Maxwell) led to generators, motors, radio, television and mobile phones.\n- **Quantum physics** led to transistors, lasers, LEDs, solar cells and computers.\n- **Nuclear physics** led to nuclear power, radiotherapy and medical imaging.\n- **Thermodynamics** led to engines, refrigerators and power stations.\n- In turn, technology gives physicists better tools — particle accelerators, space telescopes, supercomputers.\n\n**Scale of physics**: physics studies everything from subatomic particles (about 10⁻¹⁵ m) to the whole universe (about 10²⁶ m), and from tiny fractions of a second to the age of the universe (about 13.8 billion years).\n\n**Classical vs modern physics**:\n- **Classical physics** (before about 1900): Newtonian mechanics, thermodynamics, classical electromagnetism, optics — accurate for everyday sizes and speeds.\n- **Modern physics** (after 1900): **relativity** (very high speeds and strong gravity) and **quantum mechanics** (atoms and smaller).\n\n**Skills physics develops**: careful observation, measurement with uncertainty, logical reasoning, problem solving, modelling and teamwork — useful in any career."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-what-is-physics-fc1",
+      "front": "Where does the word 'physics' come from?",
+      "back": "The Greek word 'phusis', meaning nature."
+    },
+    {
+      "id": "physics-what-is-physics-fc2",
+      "front": "Which branch of physics studies sound?",
+      "back": "Acoustics."
+    },
+    {
+      "id": "physics-what-is-physics-fc3",
+      "front": "Which branch of physics studies light?",
+      "back": "Optics."
+    },
+    {
+      "id": "physics-what-is-physics-fc4",
+      "front": "Which branch studies heat and thermal energy?",
+      "back": "Thermodynamics."
+    },
+    {
+      "id": "physics-what-is-physics-fc5",
+      "front": "Quantum mechanics vs classical mechanics",
+      "back": "Quantum mechanics: very small particles (electrons, protons). Classical mechanics: motion of everyday objects."
+    },
+    {
+      "id": "physics-what-is-physics-fc6",
+      "front": "Who discovered electromagnetic induction?",
+      "back": "Michael Faraday."
+    },
+    {
+      "id": "physics-what-is-physics-fc7",
+      "front": "Whose work led to the law of conservation of energy by linking heat and work?",
+      "back": "James Prescott Joule."
+    },
+    {
+      "id": "physics-what-is-physics-fc8",
+      "front": "Who discovered polonium and radium?",
+      "back": "Marie Curie."
+    },
+    {
+      "id": "physics-what-is-physics-fc9",
+      "front": "What did Galileo show about falling objects?",
+      "back": "All objects fall at the same rate regardless of mass (ignoring air resistance)."
+    },
+    {
+      "id": "physics-what-is-physics-fc10",
+      "front": "Classical vs modern physics",
+      "back": "Classical: physics up to the end of the 1800s. Modern: physics from about 1900 (relativity, quantum, nuclear)."
+    },
+    {
+      "id": "physics-what-is-physics-fc11",
+      "front": "Law vs theory",
+      "back": "A law describes what happens; a theory explains why."
+    },
+    {
+      "id": "physics-what-is-physics-fc12",
+      "front": "Model in physics",
+      "back": "A simplified representation of reality."
+    },
+    {
+      "id": "physics-what-is-physics-fc13",
+      "front": "Who showed all objects fall with the same acceleration (no air)?",
+      "back": "Galileo."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which statement best describes physics?",
+      "options": {
+        "A": "The natural science that studies matter, energy and how they interact",
+        "B": "The study of living organisms",
+        "C": "The study of how societies behave",
+        "D": "The study of chemical reactions only"
+      },
+      "answer": "A",
+      "explanation": "Physics is a natural science about matter, energy, and the laws that govern them. Biology studies living things; social sciences study societies.",
+      "id": "physics-what-is-physics-q1"
+    },
+    {
+      "text": "A car stops suddenly when the brakes are applied. Which branch of physics best explains this?",
+      "options": {
+        "A": "Optics",
+        "B": "Mechanics",
+        "C": "Acoustics",
+        "D": "Nuclear physics"
+      },
+      "answer": "B",
+      "explanation": "Motion and the forces that change it belong to mechanics.",
+      "id": "physics-what-is-physics-q2"
+    },
+    {
+      "text": "Which of these is NOT a branch of physics?",
+      "options": {
+        "A": "Thermodynamics",
+        "B": "Electromagnetism",
+        "C": "Astrophysics",
+        "D": "Ecology"
+      },
+      "answer": "D",
+      "explanation": "Ecology is a branch of biology (how organisms relate to their environment).",
+      "id": "physics-what-is-physics-q3"
+    },
+    {
+      "text": "X-ray imaging and MRI scans are mainly applications of:",
+      "options": {
+        "A": "geophysics",
+        "B": "acoustics only",
+        "C": "medical physics",
+        "D": "astrophysics"
+      },
+      "answer": "C",
+      "explanation": "Diagnosis and therapy with radiation, magnetic fields and ultrasound is medical physics.",
+      "id": "physics-what-is-physics-q4"
+    },
+    {
+      "text": "Galileo's famous falling-body experiment showed that:",
+      "options": {
+        "A": "heavier objects fall faster than lighter ones",
+        "B": "all objects fall at the same rate, whatever their mass",
+        "C": "gravity does not act on moving objects",
+        "D": "light objects do not fall"
+      },
+      "answer": "B",
+      "explanation": "Without air resistance, objects of different mass accelerate equally and land together.",
+      "id": "physics-what-is-physics-q5"
+    },
+    {
+      "text": "Which scientist is best known for the theory of relativity?",
+      "options": {
+        "A": "Isaac Newton",
+        "B": "Michael Faraday",
+        "C": "Albert Einstein",
+        "D": "James Joule"
+      },
+      "answer": "C",
+      "explanation": "Einstein developed special and general relativity in the early 20th century.",
+      "id": "physics-what-is-physics-q6"
+    },
+    {
+      "text": "The transition from classical to modern physics happened around:",
+      "options": {
+        "A": "the 1500s",
+        "B": "the 1700s",
+        "C": "the 1980s",
+        "D": "the start of the 20th century"
+      },
+      "answer": "D",
+      "explanation": "Relativity and quantum theory, from about 1900 onwards, began modern physics.",
+      "id": "physics-what-is-physics-q7"
+    },
+    {
+      "text": "Radioactive dating of rocks and the study of earthquakes show the link between physics and:",
+      "options": {
+        "A": "geology",
+        "B": "economics",
+        "C": "botany",
+        "D": "linguistics"
+      },
+      "answer": "A",
+      "explanation": "Geology uses physics for radioactive dating, earthquake waves and heat flow in the Earth.",
+      "id": "physics-what-is-physics-q8"
+    },
+    {
+      "text": "A testable prediction is a:",
+      "options": {
+        "A": "law",
+        "B": "hypothesis",
+        "C": "conclusion",
+        "D": "unit"
+      },
+      "answer": "B",
+      "explanation": "Hypothesis.",
+      "id": "physics-what-is-physics-q9"
+    },
+    {
+      "text": "Which is a physical model?",
+      "options": {
+        "A": "A real car",
+        "B": "The Sun",
+        "C": "An ideal gas",
+        "D": "A teacher"
+      },
+      "answer": "C",
+      "explanation": "Simplification.",
+      "id": "physics-what-is-physics-q10"
+    },
+    {
+      "text": "Newton's mechanics fails at:",
+      "options": {
+        "A": "speeds close to the speed of light",
+        "B": "everyday speeds",
+        "C": "low temperatures only",
+        "D": "large masses at rest"
+      },
+      "answer": "A",
+      "explanation": "Relativity needed.",
+      "id": "physics-what-is-physics-q11"
+    },
+    {
+      "text": "In an experiment, the variable you change is the:",
+      "options": {
+        "A": "dependent variable",
+        "B": "controlled variable",
+        "C": "constant",
+        "D": "independent variable"
+      },
+      "answer": "D",
+      "explanation": "Independent.",
+      "id": "physics-what-is-physics-q12"
+    },
+    {
+      "text": "Which branch of physics studies heat and temperature?",
+      "options": {
+        "A": "Optics",
+        "B": "Acoustics",
+        "C": "Mechanics",
+        "D": "Thermodynamics"
+      },
+      "answer": "D",
+      "explanation": "Heat.",
+      "id": "physics-what-is-physics-q13"
+    },
+    {
+      "id": "physics-what-is-physics-q14",
+      "text": "Who is famous for the laws of motion and gravitation?",
+      "options": {
+        "A": "Michael Faraday",
+        "B": "Isaac Newton",
+        "C": "Albert Einstein",
+        "D": "Galileo Galilei"
+      },
+      "answer": "B",
+      "source": "Physics Grade 10 Practice Questions, First Semester 2016 E.C. (Chercher Secondary School)"
+    },
+    {
+      "id": "physics-what-is-physics-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q1.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-what-is-physics-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q2.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-what-is-physics-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q8.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-what-is-physics-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q10.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

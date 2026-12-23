@@ -1,0 +1,614 @@
+{
+  "id": "biology-photosynthesis",
+  "summary": "How plants make food: the photosynthesis equation, light-dependent and light-independent reactions, limiting factors and leaf adaptations.",
+  "keyPoints": [
+    "Photosynthesis: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂, using light energy absorbed by chlorophyll.",
+    "It happens in chloroplasts: the light-dependent stage in the thylakoids, the light-independent (Calvin cycle) in the stroma.",
+    "Light stage: water is split (photolysis), O₂ is released, ATP and NADPH are made.",
+    "Calvin cycle: CO₂ is fixed by RuBisCO and reduced to sugar using ATP and NADPH.",
+    "Limiting factors: light intensity, CO₂ concentration and temperature."
+  ],
+  "notes": [
+    {
+      "heading": "Leaf structure",
+      "body": "Thin and broad (large surface area, short diffusion path); palisade mesophyll packed with chloroplasts; spongy mesophyll with air spaces; stomata (opened by guard cells) for gas exchange; veins with xylem (water) and phloem (sugars)."
+    },
+    {
+      "heading": "Stages",
+      "body": "Light-dependent: light excites electrons in chlorophyll; water is split: 2H₂O → 4H⁺ + 4e⁻ + O₂. The oxygen we breathe comes from water.\nLight-independent: CO₂ + RuBP (5C) → 2 × 3C (GP) → reduced to G3P → glucose, while RuBP is regenerated."
+    },
+    {
+      "heading": "Limiting factors and experiments",
+      "body": "The rate is limited by whichever factor is in shortest supply. Greenhouses raise light, CO₂ and temperature to increase yield.\nExperiments: destarch a plant by keeping it in the dark; test a leaf for starch with iodine after boiling in water then ethanol; variegated leaves show chlorophyll is needed; counting bubbles from pondweed measures rate."
+    },
+    {
+      "heading": "Light-dependent and light-independent reactions",
+      "body": "Overall: **6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂** (in light, with chlorophyll).\n\n**1. Light-dependent stage** (thylakoid membranes / grana):\n- Chlorophyll absorbs light energy (mainly **red and blue**; green is reflected).\n- **Photolysis**: water is split → H⁺, electrons and **oxygen** (released as a by-product).\n- **ATP** and **NADPH** are produced.\n\n**2. Light-independent stage / Calvin cycle** (stroma):\n- CO₂ is fixed by the enzyme **Rubisco**.\n- ATP and NADPH from stage 1 are used to make **glucose**.\n\n**Uses of glucose**: respiration, stored as starch, converted to cellulose (cell walls), sucrose (transport), proteins (with nitrates), fats and oils.",
+      "image": "assets/images/notes/biology/photosynthesis-stages.svg"
+    },
+    {
+      "heading": "Leaf adaptations for photosynthesis",
+      "body": "**External features**:\n- **Broad, flat lamina**: large surface area to absorb light and CO₂.\n- **Thin**: short diffusion distance for gases.\n- **Network of veins**: xylem brings water and minerals; phloem carries sugars away; veins also support the leaf.\n- **Petiole** positions the leaf to face the light; leaves are arranged to avoid shading each other (leaf mosaic).\n\n**Internal structure (top to bottom)**:\n- **Waxy cuticle**: waterproof, reduces water loss, transparent.\n- **Upper epidermis**: one layer of transparent cells without chloroplasts — lets light through.\n- **Palisade mesophyll**: tall, tightly packed cells with **many chloroplasts**, near the upper surface — the main site of photosynthesis.\n- **Spongy mesophyll**: irregular cells with large **air spaces** that let CO₂ and O₂ diffuse; some chloroplasts.\n- **Lower epidermis** with **stomata**, each surrounded by two **guard cells** that open the pore in light (when they become turgid) and close it in darkness or drought.\n\n**Chloroplast structure**: double membrane; **grana** (stacks of **thylakoids** containing chlorophyll — site of the light-dependent stage); **stroma** (fluid containing enzymes — site of the Calvin cycle); starch grains; its own DNA and ribosomes."
+    },
+    {
+      "heading": "Experiments on photosynthesis",
+      "body": "**Testing a leaf for starch**:\n1. Boil the leaf in water for about 1 minute (kills cells, stops reactions, breaks membranes).\n2. Boil it in **ethanol** in a water bath (no flame — ethanol is flammable) to remove chlorophyll; the leaf turns white and brittle.\n3. Dip in hot water to soften it.\n4. Add **iodine solution**: **blue-black** = starch present; orange-brown = no starch.\n\n**Destarching**: keep the plant in the dark for 48 hours first, so any starch found afterwards was made during the experiment.\n\n**Showing what is needed**:\n- **Light**: cover part of a leaf with black paper or foil → only the uncovered part turns blue-black.\n- **Chlorophyll**: use a **variegated** leaf (green and white parts) → only the green areas contain starch.\n- **Carbon dioxide**: enclose a leaf in a flask with **soda lime** or potassium hydroxide (absorbs CO₂) → no starch; control leaf without soda lime has starch.\n\n**Measuring the rate**: count the **oxygen bubbles** released per minute by pondweed (*Elodea*) in water with sodium hydrogen carbonate, with a lamp at different distances; light intensity ∝ 1/d². Or collect the gas in a syringe.\n\n**Hydrogen carbonate indicator**: red at normal CO₂, **purple** when CO₂ falls (photosynthesis greater than respiration), **yellow** when CO₂ rises (respiration only, in the dark).\n\n**Historical experiments**: van Helmont (plant mass doesn't come from soil), Priestley (plants 'restore' air for a mouse and candle), Ingenhousz (light is needed)."
+    },
+    {
+      "heading": "The equation and limiting factors explained",
+      "body": "**Word equation**: carbon dioxide + water → (light, chlorophyll) → glucose + oxygen.\n**Balanced equation**: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂.\nThe oxygen released comes from the **water**, not from CO₂ (shown with the isotope ¹⁸O).\n\n**Uses of the glucose**: respiration; converted to **starch** for storage (insoluble, so it doesn't affect osmosis); **sucrose** for transport in phloem; **cellulose** for cell walls; combined with nitrates to make **amino acids** and proteins; lipids for seeds (e.g. niger seed oil).\n\n**Limiting factors**: the factor in shortest supply limits the rate.\n- **Light intensity**: rate rises with light until another factor limits it (plateau).\n- **CO₂ concentration** (about 0.04% in air): increasing it in greenhouses raises yields.\n- **Temperature**: affects the enzymes of the Calvin cycle; optimum about 25–35°C; too hot denatures enzymes and closes stomata.\n- Also water supply and chlorophyll content (lack of Mg or N causes yellowing).\n\n**Compensation point**: the light intensity at which photosynthesis equals respiration, so there is no net gas exchange. **Greenhouses** (e.g. flower farms near Holeta and Sebeta) control light, CO₂, temperature and water to maximise growth."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-photosynthesis-fc1",
+      "front": "Word equation for photosynthesis",
+      "back": "Carbon dioxide + water → glucose + oxygen (light, chlorophyll)."
+    },
+    {
+      "id": "biology-photosynthesis-fc2",
+      "front": "Site of photosynthesis",
+      "back": "Chloroplasts."
+    },
+    {
+      "id": "biology-photosynthesis-fc3",
+      "front": "Where does the light-dependent stage happen?",
+      "back": "Thylakoid membranes (grana)."
+    },
+    {
+      "id": "biology-photosynthesis-fc4",
+      "front": "Where does the Calvin cycle happen?",
+      "back": "Stroma."
+    },
+    {
+      "id": "biology-photosynthesis-fc5",
+      "front": "Source of the oxygen released",
+      "back": "Water (photolysis)."
+    },
+    {
+      "id": "biology-photosynthesis-fc6",
+      "front": "Enzyme that fixes CO₂",
+      "back": "RuBisCO."
+    },
+    {
+      "id": "biology-photosynthesis-fc7",
+      "front": "Three limiting factors",
+      "back": "Light intensity, CO₂ concentration, temperature."
+    },
+    {
+      "id": "biology-photosynthesis-fc8",
+      "front": "How to destarch a plant",
+      "back": "Keep it in the dark for 24–48 hours."
+    },
+    {
+      "id": "biology-photosynthesis-fc9",
+      "front": "Site of the light-dependent stage",
+      "back": "Thylakoids (grana)."
+    },
+    {
+      "id": "biology-photosynthesis-fc10",
+      "front": "Site of the Calvin cycle",
+      "back": "Stroma."
+    },
+    {
+      "id": "biology-photosynthesis-fc11",
+      "front": "Source of oxygen released in photosynthesis",
+      "back": "Water (photolysis)."
+    },
+    {
+      "id": "biology-photosynthesis-fc12",
+      "front": "Why boil a leaf in ethanol",
+      "back": "To remove chlorophyll."
+    },
+    {
+      "id": "biology-photosynthesis-fc13",
+      "front": "Why destarch a plant",
+      "back": "To ensure any starch found was made during the experiment."
+    }
+  ],
+  "questions": [
+    {
+      "text": "The oxygen released in photosynthesis comes from:",
+      "options": {
+        "A": "carbon dioxide",
+        "B": "glucose",
+        "C": "water",
+        "D": "chlorophyll"
+      },
+      "answer": "C",
+      "explanation": "Photolysis splits water.",
+      "id": "biology-photosynthesis-q1"
+    },
+    {
+      "text": "The Calvin cycle takes place in the:",
+      "options": {
+        "A": "thylakoids",
+        "B": "stroma",
+        "C": "mitochondria",
+        "D": "cytoplasm"
+      },
+      "answer": "B",
+      "explanation": "The light-independent reactions are in the stroma.",
+      "id": "biology-photosynthesis-q2"
+    },
+    {
+      "text": "Which products of the light stage are used in the Calvin cycle?",
+      "options": {
+        "A": "ATP and NADPH",
+        "B": "O₂ and glucose",
+        "C": "CO₂ and water",
+        "D": "Starch and ATP"
+      },
+      "answer": "A",
+      "explanation": "They supply energy and reducing power.",
+      "id": "biology-photosynthesis-q3"
+    },
+    {
+      "text": "Before testing a leaf for starch, it is boiled in ethanol to:",
+      "options": {
+        "A": "remove chlorophyll",
+        "B": "kill it",
+        "C": "add starch",
+        "D": "soften the iodine"
+      },
+      "answer": "A",
+      "explanation": "Removing green colour makes the iodine colour visible.",
+      "id": "biology-photosynthesis-q4"
+    },
+    {
+      "text": "A plant in bright light and warm conditions still photosynthesises slowly. The likely limiting factor is:",
+      "options": {
+        "A": "light",
+        "B": "temperature",
+        "C": "CO₂ concentration",
+        "D": "oxygen"
+      },
+      "answer": "C",
+      "explanation": "The other factors are already high.",
+      "id": "biology-photosynthesis-q5"
+    },
+    {
+      "text": "Which leaf tissue contains the most chloroplasts?",
+      "options": {
+        "A": "Upper epidermis",
+        "B": "Palisade mesophyll",
+        "C": "Spongy mesophyll",
+        "D": "Xylem"
+      },
+      "answer": "B",
+      "explanation": "It is near the upper surface where light is strongest.",
+      "id": "biology-photosynthesis-q6"
+    },
+    {
+      "text": "The Calvin cycle occurs in the:",
+      "options": {
+        "A": "thylakoid",
+        "B": "mitochondrion",
+        "C": "nucleus",
+        "D": "stroma"
+      },
+      "answer": "D",
+      "explanation": "Stroma.",
+      "id": "biology-photosynthesis-q7"
+    },
+    {
+      "text": "Chlorophyll mainly absorbs:",
+      "options": {
+        "A": "green light",
+        "B": "infrared only",
+        "C": "red and blue light",
+        "D": "ultraviolet only"
+      },
+      "answer": "C",
+      "explanation": "Reflects green.",
+      "id": "biology-photosynthesis-q8"
+    },
+    {
+      "text": "In the starch test, the leaf is boiled in ethanol to:",
+      "options": {
+        "A": "remove chlorophyll",
+        "B": "kill the cells",
+        "C": "add starch",
+        "D": "soften iodine"
+      },
+      "answer": "A",
+      "explanation": "Decolourise.",
+      "id": "biology-photosynthesis-q9"
+    },
+    {
+      "text": "A variegated leaf tested for starch shows that photosynthesis requires:",
+      "options": {
+        "A": "light",
+        "B": "CO₂",
+        "C": "oxygen",
+        "D": "chlorophyll"
+      },
+      "answer": "D",
+      "explanation": "Only green parts.",
+      "id": "biology-photosynthesis-q10"
+    },
+    {
+      "text": "Which is NOT a limiting factor of photosynthesis?",
+      "options": {
+        "A": "Light intensity",
+        "B": "CO₂ concentration",
+        "C": "Oxygen concentration in the air",
+        "D": "Temperature"
+      },
+      "answer": "C",
+      "explanation": "Product, not limiting.",
+      "id": "biology-photosynthesis-q11"
+    },
+    {
+      "id": "biology-photosynthesis-q12",
+      "text": "Which of the following are autotrophs?",
+      "options": {
+        "A": "Deer",
+        "B": "Plants",
+        "C": "Leopard",
+        "D": "Mushrooms"
+      },
+      "answer": "B",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-photosynthesis-q13",
+      "text": "The principal chemical compound that living things use to store energy is",
+      "options": {
+        "A": "DNA",
+        "B": "ATP",
+        "C": "H2O",
+        "D": "CO2"
+      },
+      "answer": "B",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-photosynthesis-q14",
+      "text": "The amount of energy stored in a molecule of ATP compared to the amount stored in a molecule of glucose is:",
+      "options": {
+        "A": "Greater",
+        "B": "Less",
+        "C": "The same",
+        "D": "Variable, depending on conditions"
+      },
+      "answer": "B",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-photosynthesis-q15",
+      "text": "When a candle burns, energy is released in the form of",
+      "options": {
+        "A": "Carbon dioxide and water",
+        "B": "The chemical substance ATP",
+        "C": "Light and heat",
+        "D": "Electricity and motion"
+      },
+      "answer": "C",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-photosynthesis-q16",
+      "text": "In addition to light and chlorophyll, photosynthesis requires",
+      "options": {
+        "A": "Water and oxygen",
+        "B": "Water and sugars",
+        "C": "Oxygen and carbon dioxide",
+        "D": "Water and carbon dioxide"
+      },
+      "answer": "D",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-photosynthesis-q17",
+      "text": "The leaves of a plant appear green because chlorophyll",
+      "options": {
+        "A": "Reflects blue light",
+        "B": "Reflects green light",
+        "C": "Absorbs blue light",
+        "D": "Absorbs green light"
+      },
+      "answer": "B",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-photosynthesis-q18",
+      "text": "The first process in light-dependent reactions of photosynthesis is",
+      "options": {
+        "A": "Light absorption",
+        "B": "Oxygen production",
+        "C": "Electron transport",
+        "D": "ATP formation"
+      },
+      "answer": "A",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-photosynthesis-q19",
+      "text": "Which substance from light-dependent reactions of photosynthesis is a source of energy for the Calvin cycle?",
+      "options": {
+        "A": "ADP",
+        "B": "NADPH",
+        "C": "H2O",
+        "D": "Pyruvic acid"
+      },
+      "answer": "B",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-photosynthesis-q20",
+      "text": "The light-independent reactions of photosynthesis are also known as the",
+      "options": {
+        "A": "Calvin cycle",
+        "B": "Sugar cycle",
+        "C": "Carbon cycle",
+        "D": "ATP cycle"
+      },
+      "answer": "A",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-photosynthesis-q21",
+      "text": "ATP synthase in the chloroplast membrane makes ATP, utilizing the energy of highly concentrated",
+      "options": {
+        "A": "Chlorophyll",
+        "B": "Electrons",
+        "C": "Hydrogen ions",
+        "D": "NADPH"
+      },
+      "answer": "C",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-photosynthesis-q22",
+      "text": "CAM plants are specialized to survive under what conditions that would harm most other kinds of plants?",
+      "options": {
+        "A": "Low temperature",
+        "B": "Hot, dry conditions",
+        "C": "Excess water",
+        "D": "Long day lengths"
+      },
+      "answer": "B",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-photosynthesis-q23",
+      "text": "Which one of the following is the benefit of photosynthesis for almost all living organism on earth?",
+      "options": {
+        "A": "Food and oxygen",
+        "B": "Energy and carbondioxide",
+        "C": "Oxygen and Water",
+        "D": "carbondioxide and water"
+      },
+      "answer": "A",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-photosynthesis-q24",
+      "text": "What is the primary purpose of the light reaction of photosynthesis?",
+      "options": {
+        "A": "To produce glucose and carbondioxide used in the later reaction.",
+        "B": "To generate ATP and NADPH that drives the stage II reaction",
+        "C": "To fix carbon dioxide and incorporate with pre-existing five carbon compound",
+        "D": "To release carbondioxide in the atmosphere to maintain its balance."
+      },
+      "answer": "B",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-photosynthesis-q25",
+      "text": "If a green leaf turn blue-black after iodine is applied, what conclusion can be drawn?",
+      "options": {
+        "A": "The leaf contain starch",
+        "B": "The leaf does not contain starch",
+        "C": "The experiment was conducted incorrectly",
+        "D": "There is no sufficient chlorophyll in the leaf"
+      },
+      "answer": "A",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-photosynthesis-q26",
+      "text": "Which of the following statements is true regarding non-cyclic photophosphorylation?",
+      "options": {
+        "A": "It produces ATP only",
+        "B": "It involves photosystem I only",
+        "C": "It generates oxygen as a byproduct",
+        "D": "It occurs in the stroma of the chloroplast"
+      },
+      "answer": "C",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-photosynthesis-q27",
+      "text": "If a researcher wanted to develop a new crop variety that combines traits from C4 and CAM plants, which characteristic would be most beneficial to incorporate for enhancing drought resistance?",
+      "options": {
+        "A": "The ability to perform photosynthesis solely during the day.",
+        "B": "The reliance on high levels of chlorophyll for maximum light absorption",
+        "C": "The capacity for enhanced photorespiration rates",
+        "D": "The mechanism of night time stomatal opening to reduce water loss while fixing carbon dioxide."
+      },
+      "answer": "D",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-photosynthesis-q28",
+      "text": "Which of the following best explains why C4 plants have a lower rate of photorespiration compared to C3 plants?",
+      "options": {
+        "A": "C4 plants perform light reaction and Calvin cycle in the same cell of bundle sheath",
+        "B": "C4 plants have more chlorophyll that C3 plants",
+        "C": "C4 plants utilize PEP carboxylase which has higher affinity for CO2 than RubisCO.",
+        "D": "C4 plants perform photosynthesis at night time."
+      },
+      "answer": "C",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-photosynthesis-q29",
+      "text": "How does photosynthesis contribute to mitigating global warming?",
+      "options": {
+        "A": "by producing oxygen as a byproduct",
+        "B": "by absorbing carbondioxide from the atmosphere",
+        "C": "by decreasing plant biomass",
+        "D": "by increasing atmospheric carbondioxide"
+      },
+      "answer": "B",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-photosynthesis-q30",
+      "text": "Which of the following is the main difference between cyclic and noncyclic photophosphorylation?",
+      "options": {
+        "A": "They use different electron acceptors",
+        "B": "Noncyclic photophosphorylation occurs in the stroma",
+        "C": "Only photosystem I is used during the cyclic process",
+        "D": "Noncyclic photophosphorylation does not produce ATP"
+      },
+      "answer": "C",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-photosynthesis-q31",
+      "text": "What happens during the reduction phase of the Calvin cycle?",
+      "options": {
+        "A": "CO2 is combined with RuBP.",
+        "B": "RuBP is regenerated using ATP.",
+        "C": "3-PGA is converted into G3P using ATP and NADPH.",
+        "D": "Oxygen is released as a byproduct of water splitting"
+      },
+      "answer": "C",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-photosynthesis-q32",
+      "text": "Why is the waxy cuticle important for a leaf's function?",
+      "options": {
+        "A": "It captures light energy for the mesophyll cell of plants.",
+        "B": "It prevents the leaf from drying out and protects against infection.",
+        "C": "It allows for the exchange of CO2 and O2",
+        "D": "It houses the chlorophyll pigments that absorbs light"
+      },
+      "answer": "B",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-photosynthesis-q33",
+      "text": "What is the primary role of accessory pigments like carotenoids in photosynthesis?",
+      "options": {
+        "A": "To fix carbon dioxide into glucose.",
+        "B": "To reflect all wavelengths of light to protect the leaf.",
+        "C": "To absorb light energy and pass it to chlorophyll.",
+        "D": "To absorb light energy and CO2 for starting reaction"
+      },
+      "answer": "C",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-photosynthesis-q34",
+      "text": "If a plant is kept in the dark for 24 hours, which process will stop first?",
+      "options": {
+        "A": "The Calvin Cycle",
+        "B": "The Light-Dependent Reactions",
+        "C": "Glycolysis",
+        "D": "Lactic Acid Fermentation"
+      },
+      "answer": "B",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-photosynthesis-q35",
+      "text": "Which plant would most likely thrive in a hot, dry desert by opening its stomata only at night?",
+      "options": {
+        "A": "Wheat",
+        "B": "Maize",
+        "C": "Rice",
+        "D": "Pineapple"
+      },
+      "answer": "D",
+      "explanation": "Pineapple is a CAM plant: it opens its stomata at night to take in CO₂ and keeps them closed in the hot day to save water.",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-photosynthesis-q36",
+      "text": "If you were to measure the pH inside the thylakoid lumen during active photosynthesis, you would expect it to be:",
+      "options": {
+        "A": "Highly acidic (low pH) due to the accumulation of protons.",
+        "B": "Highly alkaline (high pH) due to loss of protons.",
+        "C": "Neutral (pH 7.0) due to equal proton concentration",
+        "D": "Exactly the same as the stroma"
+      },
+      "answer": "A",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-photosynthesis-q37",
+      "text": "How does the C4 pathway reduce photorespiration compared to the C3 pathway?",
+      "options": {
+        "A": "It uses Rubisco to fix carbon at night",
+        "B": "It completely eliminates the need for the Calvin cycle.",
+        "C": "It produces oxygen inside the bundle sheath cells than mesophyll cells.",
+        "D": "It physically separates carbon fixation from the Calvin cycle using different cell types."
+      },
+      "answer": "D",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-photosynthesis-q38",
+      "text": "What is the evidence supports that Photorespiration is a wasteful process?",
+      "options": {
+        "A": "It prevents the plant from absorbing light.",
+        "B": "It only occurs in dead plants.",
+        "C": "It consumes ATP and releases CO2 without producing sugar",
+        "D": "It creates too much amino acid for the plant to store."
+      },
+      "answer": "C",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-photosynthesis-q39",
+      "text": "If you were to engineer a C3 crop (like wheat) to be more drought-resistant, which modification would be most effective?",
+      "options": {
+        "A": "Removing all stomata from the leaves to reduce transpiration",
+        "B": "Decreasing the rate of photorespiration to save water",
+        "C": "Making the leaves larger to catch more rain.",
+        "D": "Introducing the PEPCO enzyme and bundle sheath anatomy of C4 plants"
+      },
+      "answer": "D",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-photosynthesis-q40",
+      "text": "How would you modify the Z-scheme of photosynthesis if Photosystem II was disabled by a toxin?",
+      "options": {
+        "A": "The plant would only perform cyclic photophosphorylation using PS I.",
+        "B": "The plant would produce more CO2 without producing any ATP.",
+        "C": "The plant would start using CO2 to split water.",
+        "D": "The Calvin cycle would work twice as fast."
+      },
+      "answer": "A",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "id": "economics-financial-system",
+  "summary": "Financial intermediaries, financial markets (money and capital markets), and financial institutions including the central bank.",
+  "keyPoints": [
+    "Financial intermediaries channel funds from savers to borrowers: banks, insurance companies, microfinance institutions, pension funds.",
+    "Money markets trade short-term funds (under one year: treasury bills); capital markets trade long-term funds (shares, bonds).",
+    "Primary markets issue new securities; secondary markets trade existing securities (stock exchanges).",
+    "The central bank issues currency, acts as banker to the government and to banks, regulates banks and conducts monetary policy.",
+    "Commercial banks accept deposits, give loans, transfer funds and create credit."
+  ],
+  "notes": [
+    {
+      "heading": "Credit creation",
+      "body": "Banks keep a fraction of deposits as reserves and lend the rest. Money multiplier = 1 / reserve ratio. With a 10% reserve ratio, an initial deposit of 1000 birr can create up to 10 000 birr of deposits."
+    },
+    {
+      "heading": "Ethiopian Securities Exchange",
+      "body": "Ethiopia launched the Ethiopian Securities Exchange (ESX) in 2024–25 to develop capital markets."
+    },
+    {
+      "heading": "Why financial intermediaries matter",
+      "body": "Savers and borrowers have different needs. Intermediaries solve problems by:\n- **Pooling** small savings into large loans.\n- **Maturity transformation**: using short-term deposits for long-term loans.\n- **Reducing risk** through diversification.\n- **Reducing costs** of finding borrowers and checking creditworthiness (information).\n- Providing **payment services**.\n\nTypes: commercial banks, development banks, microfinance institutions, savings and credit cooperatives (**SACCOs**), insurance companies, pension funds, investment funds."
+    },
+    {
+      "heading": "Worked example: credit creation",
+      "body": "Reserve requirement = 10%. A customer deposits 1000 birr.\n\n- Bank A keeps 100, lends 900.\n- The 900 is deposited in Bank B: keeps 90, lends 810.\n- Bank C: keeps 81, lends 729 ...\n\nTotal deposits = 1000 + 900 + 810 + ... = 1000 × 1/0.10 = **10 000 birr**.\nNew money created by lending = 10 000 − 1000 = **9000 birr**.\n\nIn reality, the multiplier is smaller because people hold cash and banks keep extra reserves."
+    },
+    {
+      "heading": "Functions of the central bank (National Bank of Ethiopia)",
+      "body": "1. **Issues currency** (sole right).\n2. **Banker to the government**: keeps accounts, manages public debt, gives advances.\n3. **Banker's bank**: holds banks' reserves, clears cheques.\n4. **Lender of last resort** to banks in crisis.\n5. **Monetary policy**: controls money supply, credit and interest rates.\n6. **Manages foreign exchange reserves** and the exchange rate.\n7. **Regulates and supervises** banks, insurers and microfinance institutions.\n\nThe NBE was established in **1963** (from the State Bank of Ethiopia)."
+    },
+    {
+      "heading": "Components of the financial system",
+      "body": "A **financial system** is the network of **institutions, markets, instruments and regulations** that channels funds from **savers (surplus units)** to **borrowers (deficit units)** who want to invest or spend.\n\n**Functions of the financial system**:\n- **Mobilising savings** from households and firms.\n- **Allocating credit** to productive investments.\n- **Facilitating payments** (transfers, cheques, cards, mobile money).\n- **Managing and sharing risk** (insurance, diversification).\n- **Providing information** about investment opportunities and prices (interest rates, share prices).\n- **Supporting monetary policy** transmission.\n\n**Direct vs indirect finance**:\n- **Direct finance**: borrowers obtain funds directly from savers by selling **securities** (shares, bonds) in financial markets.\n- **Indirect finance**: savers deposit money in **financial intermediaries** (banks, microfinance institutions, insurance companies), which then lend to borrowers. In Ethiopia, most finance is **indirect**, through banks.\n\n**Financial institutions**:\n- **Central bank**: the **National Bank of Ethiopia (NBE)**.\n- **Commercial banks**: state-owned (Commercial Bank of Ethiopia — the largest) and many private banks.\n- **Specialised / development banks**: Development Bank of Ethiopia (long-term loans for priority projects).\n- **Microfinance institutions (MFIs)**: small loans to poor households and small businesses without collateral (e.g. Amhara Credit and Saving Institution, Dedebit, Oromia Credit and Saving).\n- **Insurance companies**: Ethiopian Insurance Corporation and private insurers.\n- **Savings and credit cooperatives (SACCOs)**.\n- **Pension funds** and **capital market intermediaries**.\n\n**Financial markets**:\n- **Money market**: short-term funds (less than one year) — **Treasury bills**, interbank lending.\n- **Capital market**: long-term funds — **shares (equity)** and **bonds**. Ethiopia established the **Ethiopian Capital Market Authority** (under the Capital Market Proclamation, **2021**) and launched the **Ethiopian Securities Exchange (ESX)**, which began trading in **2025**.\n- **Primary market** (new securities issued) vs **secondary market** (existing securities traded).\n- **Foreign exchange market**."
+    },
+    {
+      "heading": "How banks create money: the money multiplier",
+      "body": "**Commercial banks** accept deposits and make loans. Because depositors rarely withdraw all their money at once, banks keep only a fraction of deposits as **reserves** and lend out the rest — this is **fractional reserve banking**.\n\n**Credit creation process**: when a bank lends, the borrower spends the money, and the recipient deposits it in another bank, which in turn lends out a fraction — creating new deposits (money) at each step.\n\n**Example**: the required reserve ratio (r) is **10%**, and a customer deposits **10 000 birr** in Bank A.\n- Bank A keeps 1 000 in reserves and lends **9 000**.\n- The 9 000 is deposited in Bank B, which keeps 900 and lends **8 100**.\n- Bank C keeps 810 and lends **7 290**, and so on.\n- Total deposits = 10 000 + 9 000 + 8 100 + … = 10 000 × (1/0.10) = **100 000 birr**.\n- New money created (loans) = 100 000 – 10 000 = **90 000 birr**.\n\n**Money (deposit) multiplier = 1 / r**. With r = 10%, the multiplier = 10; with r = 20%, it = 5.\n- **Higher reserve ratio** → smaller multiplier → **less** credit creation.\n\n**Limits to credit creation** (the real multiplier is smaller than 1/r):\n- Banks may hold **excess reserves** for safety.\n- People hold some money as **cash** rather than depositing it (**currency drain**) — important in Ethiopia, where much of the population still uses cash.\n- Lack of creditworthy borrowers or **collateral**.\n- Central bank regulations and credit ceilings.\n- Low demand for loans during recessions.\n\n**Central bank control**: the NBE influences credit creation through the **reserve requirement**, its **policy interest rate** (introduced in **2024** as part of a new monetary policy framework), open market operations, credit limits and the liquidity requirement.\n\n**Balance sheet of a commercial bank**:\n- **Liabilities**: deposits (current, savings, time), borrowings, capital.\n- **Assets**: cash and reserves, loans and advances, investments (government bonds, Treasury bills), fixed assets.\n- Banks face a trade-off between **liquidity** (ability to pay depositors), **profitability** (loans earn the highest return) and **safety**."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Money multiplier",
+      "formula": "m = 1 / reserve ratio",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "The reserve ratio is 25%. An initial deposit of 4000 birr is made. Find (a) the money multiplier, (b) maximum total deposits, (c) maximum new loans created.",
+      "solution": "(a) m = 1/0.25 = 4.\n(b) Total deposits = 4000 × 4 = 16 000 birr.\n(c) New loans = 16 000 − 4000 = 12 000 birr."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "economics-financial-system-fc1",
+      "front": "Financial intermediary",
+      "back": "Institution that channels funds from savers to borrowers."
+    },
+    {
+      "id": "economics-financial-system-fc2",
+      "front": "Money market",
+      "back": "Market for short-term funds."
+    },
+    {
+      "id": "economics-financial-system-fc3",
+      "front": "Capital market",
+      "back": "Market for long-term funds (shares, bonds)."
+    },
+    {
+      "id": "economics-financial-system-fc4",
+      "front": "Secondary market",
+      "back": "Market for trading existing securities."
+    },
+    {
+      "id": "economics-financial-system-fc5",
+      "front": "Money multiplier",
+      "back": "1 ÷ reserve ratio."
+    },
+    {
+      "id": "economics-financial-system-fc6",
+      "front": "Lender of last resort",
+      "back": "The central bank."
+    },
+    {
+      "id": "economics-financial-system-fc7",
+      "front": "Maturity transformation",
+      "back": "Using short-term deposits to make long-term loans."
+    },
+    {
+      "id": "economics-financial-system-fc8",
+      "front": "SACCO",
+      "back": "Savings and credit cooperative."
+    },
+    {
+      "id": "economics-financial-system-fc9",
+      "front": "NBE established",
+      "back": "1963."
+    },
+    {
+      "id": "economics-financial-system-fc10",
+      "front": "Why the real multiplier is smaller",
+      "back": "People hold cash and banks keep excess reserves."
+    },
+    {
+      "id": "economics-financial-system-fc11",
+      "front": "Banker's bank",
+      "back": "The central bank, which holds commercial banks' reserves."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Treasury bills are traded in the:",
+      "options": {
+        "A": "money market",
+        "B": "capital market",
+        "C": "labour market",
+        "D": "goods market"
+      },
+      "answer": "A",
+      "explanation": "Short-term.",
+      "id": "economics-financial-system-q1"
+    },
+    {
+      "text": "If the reserve ratio is 20%, the money multiplier is:",
+      "options": {
+        "A": "2",
+        "B": "20",
+        "C": "0.2",
+        "D": "5"
+      },
+      "answer": "D",
+      "explanation": "1/0.2.",
+      "id": "economics-financial-system-q2"
+    },
+    {
+      "text": "Which is a function of the central bank?",
+      "options": {
+        "A": "Selling groceries",
+        "B": "Running farms",
+        "C": "Issuing currency",
+        "D": "Building schools"
+      },
+      "answer": "C",
+      "explanation": "Currency issue.",
+      "id": "economics-financial-system-q3"
+    },
+    {
+      "text": "Shares and bonds are traded in the:",
+      "options": {
+        "A": "money market",
+        "B": "capital market",
+        "C": "commodity market only",
+        "D": "foreign exchange market"
+      },
+      "answer": "B",
+      "explanation": "Long-term.",
+      "id": "economics-financial-system-q4"
+    },
+    {
+      "text": "Banks create credit by:",
+      "options": {
+        "A": "printing money",
+        "B": "lending part of deposits",
+        "C": "collecting taxes",
+        "D": "importing goods"
+      },
+      "answer": "B",
+      "explanation": "Fractional reserve lending.",
+      "id": "economics-financial-system-q5"
+    },
+    {
+      "text": "With a 5% reserve ratio, the money multiplier is:",
+      "options": {
+        "A": "5",
+        "B": "20",
+        "C": "0.05",
+        "D": "95"
+      },
+      "answer": "B",
+      "explanation": "1/0.05.",
+      "id": "economics-financial-system-q6"
+    },
+    {
+      "text": "Reserve ratio 20%, initial deposit 2000. Maximum total deposits are:",
+      "options": {
+        "A": "10 000",
+        "B": "2400",
+        "C": "4000",
+        "D": "8000"
+      },
+      "answer": "A",
+      "explanation": "2000 × 5.",
+      "id": "economics-financial-system-q7"
+    },
+    {
+      "text": "Which is NOT a function of a central bank?",
+      "options": {
+        "A": "Issuing currency",
+        "B": "Lender of last resort",
+        "C": "Accepting deposits from the public for profit",
+        "D": "Monetary policy"
+      },
+      "answer": "C",
+      "explanation": "Commercial banks do that.",
+      "id": "economics-financial-system-q8"
+    },
+    {
+      "text": "Pension funds and insurance companies are:",
+      "options": {
+        "A": "central banks",
+        "B": "money markets",
+        "C": "government ministries",
+        "D": "non-bank financial intermediaries"
+      },
+      "answer": "D",
+      "explanation": "Intermediaries.",
+      "id": "economics-financial-system-q9"
+    },
+    {
+      "text": "Raising the reserve requirement will ___ credit creation.",
+      "options": {
+        "A": "reduce",
+        "B": "increase",
+        "C": "not affect",
+        "D": "double"
+      },
+      "answer": "A",
+      "explanation": "Smaller multiplier.",
+      "id": "economics-financial-system-q10"
+    },
+    {
+      "id": "economics-financial-system-q11",
+      "text": "The central bank of Ethiopia is the",
+      "options": {
+        "A": "National Bank of Ethiopia",
+        "B": "Commercial Bank of Ethiopia",
+        "C": "Development Bank of Ethiopia",
+        "D": "Ethiopian Insurance Corporation"
+      },
+      "answer": "A",
+      "explanation": "The National Bank of Ethiopia issues the Birr, regulates banks and conducts monetary policy."
+    },
+    {
+      "id": "economics-financial-system-q12",
+      "text": "Which of the following is a function of a central bank?",
+      "options": {
+        "A": "Accepting deposits from the general public",
+        "B": "Selling goods to consumers",
+        "C": "Acting as lender of last resort to commercial banks",
+        "D": "Collecting income tax"
+      },
+      "answer": "C",
+      "explanation": "The central bank lends to banks in difficulty. Commercial banks take public deposits."
+    }
+  ]
+}

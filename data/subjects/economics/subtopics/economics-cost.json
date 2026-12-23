@@ -1,0 +1,296 @@
+{
+  "id": "economics-cost",
+  "summary": "Costs of production: explicit and implicit costs, fixed and variable costs, total, average and marginal cost, and short- and long-run cost curves.",
+  "keyPoints": [
+    "Explicit costs are actual payments; implicit costs are opportunity costs of owner-supplied resources.",
+    "Total cost TC = TFC + TVC; fixed costs do not change with output, variable costs do.",
+    "Average costs: AFC = TFC/Q, AVC = TVC/Q, ATC = TC/Q = AFC + AVC.",
+    "Marginal cost MC = ΔTC/ΔQ; MC cuts AVC and ATC at their minimum points.",
+    "Long-run average cost (LRAC) is U-shaped due to economies and diseconomies of scale."
+  ],
+  "notes": [
+    {
+      "heading": "Profit concepts",
+      "body": "Accounting profit = revenue − explicit costs. Economic profit = revenue − (explicit + implicit costs). Normal profit is zero economic profit."
+    },
+    {
+      "heading": "Economies of scale",
+      "body": "Lower average cost as output grows: bulk buying, specialisation, better technology, cheaper finance. Diseconomies: management problems at very large scale."
+    },
+    {
+      "heading": "Worked cost table",
+      "body": "TFC = 60.\n\n- Q = 0: TVC 0, TC 60\n- Q = 1: TVC 30, TC 90 → MC 30, AFC 60, AVC 30, ATC 90\n- Q = 2: TVC 50, TC 110 → MC 20, AFC 30, AVC 25, ATC 55\n- Q = 3: TVC 75, TC 135 → MC 25, AFC 20, AVC 25, ATC 45\n- Q = 4: TVC 112, TC 172 → MC 37, AFC 15, AVC 28, ATC 43\n- Q = 5: TVC 165, TC 225 → MC 53, AFC 12, AVC 33, ATC 45\n\nNotes:\n- AFC always falls.\n- MC falls then rises (diminishing returns).\n- MC cuts AVC at its minimum (around Q = 3) and ATC at its minimum (Q = 4)."
+    },
+    {
+      "heading": "Short-run cost curves",
+      "body": "- **AFC**: falls continuously (rectangular hyperbola).\n- **AVC, ATC, MC**: U-shaped because of first increasing, then diminishing returns.\n- The gap between ATC and AVC = AFC, which narrows as output increases.\n- **MC** passes through the minimum points of AVC and ATC: when MC < average, the average falls; when MC > average, the average rises."
+    },
+    {
+      "heading": "Long-run costs and economies of scale",
+      "body": "The **LRAC** curve is the 'envelope' of short-run ATC curves.\n\n**Internal economies of scale** (inside the firm):\n- technical (bigger machines), managerial (specialist managers), financial (cheaper loans), marketing (bulk buying), risk-bearing (diversification)\n\n**External economies** (from the industry's growth): skilled labour pool, specialised suppliers, better infrastructure — e.g. firms in an **industrial park**.\n\n**Diseconomies of scale**: poor communication, coordination problems, low worker motivation.\n\n**Minimum efficient scale**: lowest output at which LRAC is minimised."
+    },
+    {
+      "heading": "Types of costs: explicit, implicit, fixed and variable",
+      "body": "**Cost of production** is the total expenditure a firm incurs to produce a given output.\n\n**Explicit vs implicit costs**:\n- **Explicit (accounting) costs**: actual money payments to outsiders — wages, rent, raw materials, electricity, interest on loans.\n- **Implicit costs**: the **opportunity cost** of using resources the firm already owns — e.g. the salary the owner could earn elsewhere, rent on the owner's own building, interest on the owner's own capital.\n- **Economic cost = explicit + implicit costs**.\n- **Accounting profit** = total revenue – explicit costs.\n- **Economic profit** = total revenue – (explicit + implicit costs).\n- **Normal profit**: the minimum profit needed to keep the entrepreneur in the business = implicit cost of entrepreneurship. When economic profit = 0, the firm earns **normal profit**; above that is **supernormal (abnormal) profit**.\n\n**Short-run costs**:\n- **Total fixed cost (TFC)**: costs that **do not change with output** — rent, insurance, salaries of permanent staff, depreciation, loan interest. Paid even when output is zero.\n- **Total variable cost (TVC)**: costs that **change with output** — raw materials, hourly wages, fuel, electricity for machines.\n- **Total cost (TC) = TFC + TVC**.\n- **Average fixed cost (AFC) = TFC / Q** — falls continuously as output rises ('spreading the overhead').\n- **Average variable cost (AVC) = TVC / Q** — U-shaped.\n- **Average total cost (ATC) = TC / Q = AFC + AVC** — U-shaped.\n- **Marginal cost (MC) = ΔTC / ΔQ = ΔTVC / ΔQ** — the extra cost of producing one more unit; U-shaped.\n\n**Why the short-run curves are U-shaped**: the **law of diminishing marginal returns** — as more variable inputs are added to fixed inputs, marginal product first rises (MC falls) then falls (MC rises).\n\n**Key relationship**: the **MC curve cuts AVC and ATC at their minimum points**. When MC < AC, AC falls; when MC > AC, AC rises."
+    },
+    {
+      "heading": "Economies and diseconomies of scale",
+      "body": "**Long-run average cost (LRAC)**: in the long run, all costs are variable; the LRAC curve shows the lowest average cost of producing each output when the firm can choose any plant size. It is the '**envelope**' of short-run ATC curves and is usually U-shaped (or L-shaped).\n\n**Internal economies of scale** — cost advantages a firm gains as **it grows**, lowering average costs:\n- **Technical**: large, efficient machines; specialisation and division of labour; the **law of increased dimensions** (e.g. a tanker twice as large carries much more than twice the cargo for less than twice the cost).\n- **Purchasing (marketing)**: bulk buying of inputs at discounts; cheaper advertising per unit.\n- **Financial**: large firms borrow more easily and at lower interest rates; can issue shares.\n- **Managerial**: specialist managers for production, finance and marketing.\n- **Risk-bearing**: diversification of products and markets.\n- **Research and development**.\n\n**Internal diseconomies of scale** — when a firm becomes too large, average costs rise:\n- **Coordination and communication problems**; slow decision-making; bureaucracy.\n- **Poor worker motivation** and industrial relations in huge organisations.\n- **Control problems** — difficult to monitor all workers and departments.\n\n**External economies of scale** — cost reductions for all firms when the **industry grows**, especially when firms are concentrated in one area:\n- A pool of **skilled labour**; specialised suppliers and services; better infrastructure (roads, power, ports); training institutions; information sharing.\n- **Example**: the **industrial parks** in Ethiopia (Hawassa, Bole Lemi, Eastern Industry Zone) cluster firms to share infrastructure, utilities and services; flower farms around Sebeta and Holeta benefit from shared air cargo facilities and expertise.\n\n**External diseconomies**: congestion, rising land prices and wages, pollution, and pressure on water and power when an industry becomes too concentrated.\n\n**Minimum efficient scale (MES)**: the lowest output at which LRAC is at its minimum. Industries with a large MES relative to market size (electricity, cement, telecoms, airlines) tend to have **few large firms**; those with small MES (restaurants, hairdressers, tailors) have **many small firms**."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Total cost",
+      "formula": "TC = TFC + TVC",
+      "where": ""
+    },
+    {
+      "name": "Average total cost",
+      "formula": "ATC = TC/Q = AFC + AVC",
+      "where": ""
+    },
+    {
+      "name": "Marginal cost",
+      "formula": "MC = ΔTC/ΔQ",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "A firm's TC = 100 + 10Q + Q². Find TFC, TVC, ATC and MC at Q = 10 (MC as the change from Q = 9 to Q = 10).",
+      "solution": "TFC = 100. TVC = 10Q + Q² = 100 + 100 = 200 at Q = 10.\nTC(10) = 100 + 100 + 100 = 300 → ATC = 300/10 = 30.\nTC(9) = 100 + 90 + 81 = 271 → MC = 300 − 271 = 29."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "economics-cost-fc1",
+      "front": "Total cost",
+      "back": "TFC + TVC."
+    },
+    {
+      "id": "economics-cost-fc2",
+      "front": "Fixed cost example",
+      "back": "Rent."
+    },
+    {
+      "id": "economics-cost-fc3",
+      "front": "Variable cost example",
+      "back": "Raw materials, hourly wages."
+    },
+    {
+      "id": "economics-cost-fc4",
+      "front": "Marginal cost",
+      "back": "ΔTC / ΔQ."
+    },
+    {
+      "id": "economics-cost-fc5",
+      "front": "MC cuts ATC at",
+      "back": "The minimum of ATC."
+    },
+    {
+      "id": "economics-cost-fc6",
+      "front": "Economic profit",
+      "back": "Revenue minus explicit and implicit costs."
+    },
+    {
+      "id": "economics-cost-fc7",
+      "front": "Economies of scale",
+      "back": "Falling long-run average cost as output increases."
+    },
+    {
+      "id": "economics-cost-fc8",
+      "front": "Why AFC always falls",
+      "back": "Fixed cost is spread over more units."
+    },
+    {
+      "id": "economics-cost-fc9",
+      "front": "ATC − AVC equals",
+      "back": "AFC."
+    },
+    {
+      "id": "economics-cost-fc10",
+      "front": "LRAC curve",
+      "back": "Envelope of short-run average cost curves."
+    },
+    {
+      "id": "economics-cost-fc11",
+      "front": "External economies of scale",
+      "back": "Cost savings from the growth of the whole industry."
+    },
+    {
+      "id": "economics-cost-fc12",
+      "front": "Minimum efficient scale",
+      "back": "Lowest output where LRAC is at its minimum."
+    }
+  ],
+  "questions": [
+    {
+      "text": "If TFC = 100 and TVC = 200 at Q = 50, ATC is:",
+      "options": {
+        "A": "4",
+        "B": "6",
+        "C": "2",
+        "D": "300"
+      },
+      "answer": "B",
+      "explanation": "300/50.",
+      "id": "economics-cost-q1"
+    },
+    {
+      "text": "Which is a fixed cost?",
+      "options": {
+        "A": "Rent for the factory",
+        "B": "Raw materials",
+        "C": "Electricity used by machines",
+        "D": "Packaging"
+      },
+      "answer": "A",
+      "explanation": "Does not vary with output.",
+      "id": "economics-cost-q2"
+    },
+    {
+      "text": "TC rises from 500 to 540 when output rises from 10 to 11. MC is:",
+      "options": {
+        "A": "540",
+        "B": "49",
+        "C": "40",
+        "D": "50"
+      },
+      "answer": "C",
+      "explanation": "540 − 500.",
+      "id": "economics-cost-q3"
+    },
+    {
+      "text": "The MC curve intersects the ATC curve at:",
+      "options": {
+        "A": "minimum ATC",
+        "B": "maximum ATC",
+        "C": "zero output",
+        "D": "maximum MC"
+      },
+      "answer": "A",
+      "explanation": "Minimum point.",
+      "id": "economics-cost-q4"
+    },
+    {
+      "text": "Lower average costs as a firm grows are called:",
+      "options": {
+        "A": "diseconomies of scale",
+        "B": "diminishing returns",
+        "C": "fixed costs",
+        "D": "economies of scale"
+      },
+      "answer": "D",
+      "explanation": "Economies of scale.",
+      "id": "economics-cost-q5"
+    },
+    {
+      "text": "AFC as output increases:",
+      "options": {
+        "A": "rises",
+        "B": "falls continuously",
+        "C": "is constant",
+        "D": "first falls then rises"
+      },
+      "answer": "B",
+      "explanation": "TFC spread over more units.",
+      "id": "economics-cost-q6"
+    },
+    {
+      "text": "If ATC = 50 and AVC = 35, AFC is:",
+      "options": {
+        "A": "85",
+        "B": "15",
+        "C": "35",
+        "D": "50"
+      },
+      "answer": "B",
+      "explanation": "50 − 35.",
+      "id": "economics-cost-q7"
+    },
+    {
+      "text": "When MC is below ATC, ATC is:",
+      "options": {
+        "A": "rising",
+        "B": "constant",
+        "C": "zero",
+        "D": "falling"
+      },
+      "answer": "D",
+      "explanation": "Pulls average down.",
+      "id": "economics-cost-q8"
+    },
+    {
+      "text": "Bulk buying discounts are an example of:",
+      "options": {
+        "A": "diseconomies of scale",
+        "B": "fixed costs",
+        "C": "marketing economies of scale",
+        "D": "external diseconomies"
+      },
+      "answer": "C",
+      "explanation": "Internal economy.",
+      "id": "economics-cost-q9"
+    },
+    {
+      "text": "TC = 200 + 5Q. At Q = 20, ATC is:",
+      "options": {
+        "A": "5",
+        "B": "10",
+        "C": "205",
+        "D": "15"
+      },
+      "answer": "D",
+      "explanation": "300/20.",
+      "id": "economics-cost-q10"
+    },
+    {
+      "text": "Lower costs for firms located together in an industrial park are:",
+      "options": {
+        "A": "external economies",
+        "B": "internal economies",
+        "C": "diseconomies",
+        "D": "variable costs"
+      },
+      "answer": "A",
+      "explanation": "External.",
+      "id": "economics-cost-q11"
+    },
+    {
+      "id": "economics-cost-q12",
+      "text": "Total fixed cost is 200 Birr and total variable cost for 50 units is 300 Birr. Average total cost is",
+      "options": {
+        "A": "4 Birr",
+        "B": "6 Birr",
+        "C": "10 Birr",
+        "D": "500 Birr"
+      },
+      "answer": "C",
+      "explanation": "ATC = (200 + 300) ÷ 50 = 10 Birr."
+    },
+    {
+      "id": "economics-cost-q13",
+      "text": "Which cost does NOT change with the level of output in the short run?",
+      "options": {
+        "A": "Fixed cost",
+        "B": "Variable cost",
+        "C": "Marginal cost",
+        "D": "Total cost"
+      },
+      "answer": "A",
+      "explanation": "Fixed costs such as rent must be paid even when output is zero."
+    },
+    {
+      "id": "economics-cost-q14",
+      "text": "The marginal cost curve cuts the average total cost curve at",
+      "options": {
+        "A": "Its highest point",
+        "B": "The price level",
+        "C": "The origin",
+        "D": "Its lowest point"
+      },
+      "answer": "D",
+      "explanation": "While MC is below ATC, ATC falls. Once MC is above it, ATC rises, so they meet at ATC's minimum."
+    }
+  ]
+}

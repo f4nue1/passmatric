@@ -1,0 +1,348 @@
+{
+  "id": "biology-ecology-basics",
+  "summary": "Ecological terms (habitat, population, community, ecosystem, niche), biotic and abiotic factors, and biomes.",
+  "keyPoints": [
+    "Ecology is the study of interactions between organisms and their environment.",
+    "Levels: organism → population (one species) → community (all species) → ecosystem (community + physical environment) → biome → biosphere.",
+    "Habitat is where an organism lives; niche is its role and way of life.",
+    "Abiotic factors: temperature, light, water, soil, wind, altitude; biotic factors: other living organisms.",
+    "Biomes include tropical rainforest, savanna, desert, grassland and montane; Ethiopia has highlands, lowlands, forests, wetlands and deserts."
+  ],
+  "notes": [
+    {
+      "heading": "Terms",
+      "body": "Ecosystem example: Lake Tana, with its fish, birds, papyrus and water. Producers make food; consumers eat others; decomposers break down dead matter."
+    },
+    {
+      "heading": "Ethiopian ecosystems",
+      "body": "Afro-alpine (Bale and Simien mountains, giant lobelia), montane forests (Harenna), savanna and woodland (Gambella, Omo), deserts (Danakil), and wetlands and lakes (Rift Valley lakes). Altitude strongly affects temperature and rainfall."
+    },
+    {
+      "heading": "Key ecological terms",
+      "body": "- **Ecology**: the study of interactions between organisms and their environment.\n- **Habitat**: the place where an organism lives (e.g. Bale Mountains moorland for the Ethiopian wolf).\n- **Niche**: the role of an organism — what it eats, when it is active, how it interacts. Two species cannot occupy exactly the same niche for long (**competitive exclusion**).\n- **Population**, **community**, **ecosystem**, **biome**, **biosphere** (increasing levels).\n- **Biotic factors**: living — predators, prey, competitors, parasites, disease, food.\n- **Abiotic factors**: non-living — temperature, light, water, soil pH and minerals, wind, altitude, humidity.\n- **Producers** (autotrophs), **consumers** (herbivores, carnivores, omnivores), **decomposers** (bacteria, fungi), **detritivores** (earthworms, termites).\n\n**Sampling methods**: quadrats (plants), transects (changes across an area), pitfall traps, sweep nets, capture–mark–recapture (animals)."
+    },
+    {
+      "heading": "Ethiopia's ecosystems and biomes",
+      "body": "Ethiopia's altitude ranges from **−125 m** (Danakil Depression) to **4 550 m** (Ras Dashen), creating many ecosystems:\n- **Afroalpine** (above ~3 200 m): giant lobelia, *Erica* (heather), Ethiopian wolf, gelada — Simien and Bale Mountains.\n- **Montane forests**: *Juniperus*, *Podocarpus*, *Hagenia* (kosso); southwest moist forests with wild **Coffea arabica** (Kafa, the birthplace of coffee).\n- **Woodlands and savannahs**: *Acacia*, *Combretum*; elephants, giraffes, lions (Gambella, Omo, Awash).\n- **Deserts and semi-deserts**: Afar and Somali lowlands — Grevy's zebra, African wild ass, Beisa oryx.\n- **Wetlands and lakes**: Rift Valley lakes (Abijatta, Shalla — flamingos), Lake Tana (source of the Blue Nile), Baro and Awash rivers.\n\nEthiopia is part of two **biodiversity hotspots**: the Eastern Afromontane and the Horn of Africa."
+    },
+    {
+      "heading": "Biotic and abiotic factors; habitat and niche",
+      "body": "**Ecology** is the study of interactions between organisms and their environment.\n\n**Abiotic (non-living) factors**: light, **temperature**, **water/rainfall**, humidity, wind, **soil** (pH, minerals, texture, water content), altitude, slope and aspect, salinity, and oxygen in water. In Ethiopia, **altitude** strongly controls temperature and rainfall, producing distinct zones:\n- ***Kolla*** (below about 1 500 m): hot lowlands — sorghum, maize, livestock.\n- ***Woina Dega*** (1 500–2 300 m): warm temperate — teff, maize, coffee, *enset*.\n- ***Dega*** (2 300–3 200 m): cool highlands — barley, wheat, pulses.\n- ***Wurch*** (above 3 200 m): cold afro-alpine — barley, grazing, giant lobelias.\n- ***Bereha***: very hot deserts such as the Danakil Depression.\n\n**Biotic (living) factors**: food availability, **predators**, **competitors**, **parasites and disease**, pollinators, and human activities.\n\n**Habitat**: the place where an organism lives (the Ethiopian wolf's habitat is afro-alpine grassland above 3 000 m).\n**Ecological niche**: the organism's **role** — what it eats, what eats it, when and where it is active, and how it affects its environment (the Ethiopian wolf hunts giant mole-rats by day). **Competitive exclusion principle**: two species cannot occupy exactly the same niche in the same place for long — one will outcompete the other.\n\n**Range of tolerance**: each species survives within limits of each abiotic factor; the factor closest to its limit is the **limiting factor** (water in the Afar, temperature on mountain tops)."
+    },
+    {
+      "heading": "Measuring the environment: sampling techniques",
+      "body": "Ecologists rarely count every organism; they **sample** and estimate.\n\n**Plants and slow-moving animals**:\n- **Quadrats**: square frames (often 1 m × 1 m) placed **randomly** (using random-number coordinates) to estimate **density** (number per m²), **frequency** (% of quadrats containing the species) or **percentage cover**.\n  Example: 10 quadrats contain 3, 5, 0, 4, 2, 6, 1, 3, 4, 2 daisies → mean 3 per m². In a 500 m² field → about **1 500 daisies**.\n- **Transects**: a line across a habitat (e.g. from a lake shore uphill) with quadrats placed at regular intervals — shows how species change with changing conditions (**zonation**).\n\n**Animals**:\n- **Pitfall traps** (ground insects), **sweep nets** (insects in grass), **pooters** (small insects), **light traps** (moths), **beating trays** (shaking branches), **kick sampling** (stream invertebrates — used as indicators of water pollution).\n- **Mark–release–recapture** for mobile animals: population ≈ (number marked in first sample × number caught in second sample) ÷ number of marked animals recaptured (Lincoln index). Example: 40 marked; second catch 50 with 10 marked → 40 × 50/10 = **200**.\n\n**Measuring abiotic factors**: thermometer, light meter, rain gauge, anemometer (wind), soil pH kits, moisture meters, dissolved oxygen meters.\n\n**Good practice**: random placement to avoid bias, many samples, repeat at different times, minimal disturbance to habitats, and return animals unharmed."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-ecology-basics-fc1",
+      "front": "Ecology",
+      "back": "Study of interactions between organisms and their environment."
+    },
+    {
+      "id": "biology-ecology-basics-fc2",
+      "front": "Population",
+      "back": "All the organisms of one species in an area."
+    },
+    {
+      "id": "biology-ecology-basics-fc3",
+      "front": "Community",
+      "back": "All the populations of different species in an area."
+    },
+    {
+      "id": "biology-ecology-basics-fc4",
+      "front": "Ecosystem",
+      "back": "A community interacting with its physical environment."
+    },
+    {
+      "id": "biology-ecology-basics-fc5",
+      "front": "Habitat",
+      "back": "The place where an organism lives."
+    },
+    {
+      "id": "biology-ecology-basics-fc6",
+      "front": "Niche",
+      "back": "The role of an organism in its ecosystem."
+    },
+    {
+      "id": "biology-ecology-basics-fc7",
+      "front": "Abiotic factor examples",
+      "back": "Temperature, light, water, soil."
+    },
+    {
+      "id": "biology-ecology-basics-fc8",
+      "front": "Quadrat",
+      "back": "Square frame for sampling plants."
+    },
+    {
+      "id": "biology-ecology-basics-fc9",
+      "front": "Ethiopia's two biodiversity hotspots",
+      "back": "Eastern Afromontane and Horn of Africa."
+    }
+  ],
+  "questions": [
+    {
+      "text": "All the Ethiopian wolves in Bale Mountains form a:",
+      "options": {
+        "A": "community",
+        "B": "ecosystem",
+        "C": "biome",
+        "D": "population"
+      },
+      "answer": "D",
+      "explanation": "One species in one area.",
+      "id": "biology-ecology-basics-q1"
+    },
+    {
+      "text": "Which is an abiotic factor?",
+      "options": {
+        "A": "Predators",
+        "B": "Temperature",
+        "C": "Disease",
+        "D": "Competition"
+      },
+      "answer": "B",
+      "explanation": "A non-living physical factor.",
+      "id": "biology-ecology-basics-q2"
+    },
+    {
+      "text": "The role an organism plays in its ecosystem is its:",
+      "options": {
+        "A": "habitat",
+        "B": "population",
+        "C": "biome",
+        "D": "niche"
+      },
+      "answer": "D",
+      "explanation": "Niche includes what it eats and how it lives.",
+      "id": "biology-ecology-basics-q3"
+    },
+    {
+      "text": "A lake with its organisms and water, soil and light is a(n):",
+      "options": {
+        "A": "ecosystem",
+        "B": "population",
+        "C": "community",
+        "D": "species"
+      },
+      "answer": "A",
+      "explanation": "Living and non-living parts together.",
+      "id": "biology-ecology-basics-q4"
+    },
+    {
+      "text": "Which ecosystem is found in the Danakil depression?",
+      "options": {
+        "A": "Rainforest",
+        "B": "Afro-alpine",
+        "C": "Desert",
+        "D": "Wetland forest"
+      },
+      "answer": "C",
+      "explanation": "It is one of the hottest and driest places on Earth.",
+      "id": "biology-ecology-basics-q5"
+    },
+    {
+      "text": "The role of an organism in its community is its:",
+      "options": {
+        "A": "habitat",
+        "B": "population",
+        "C": "biome",
+        "D": "niche"
+      },
+      "answer": "D",
+      "explanation": "Niche.",
+      "id": "biology-ecology-basics-q6"
+    },
+    {
+      "text": "Plant populations are commonly sampled using:",
+      "options": {
+        "A": "quadrats",
+        "B": "pitfall traps",
+        "C": "sweep nets",
+        "D": "light traps"
+      },
+      "answer": "A",
+      "explanation": "Quadrats.",
+      "id": "biology-ecology-basics-q7"
+    },
+    {
+      "text": "Earthworms feeding on dead leaves are:",
+      "options": {
+        "A": "detritivores",
+        "B": "producers",
+        "C": "carnivores",
+        "D": "parasites"
+      },
+      "answer": "A",
+      "explanation": "Detritivores.",
+      "id": "biology-ecology-basics-q8"
+    },
+    {
+      "text": "Wild Coffea arabica originates from the forests of:",
+      "options": {
+        "A": "Afar",
+        "B": "Tigray",
+        "C": "Somali region",
+        "D": "Kafa (southwest Ethiopia)"
+      },
+      "answer": "D",
+      "explanation": "Kafa.",
+      "id": "biology-ecology-basics-q9"
+    },
+    {
+      "text": "Giant lobelia and the Ethiopian wolf are found in the:",
+      "options": {
+        "A": "desert",
+        "B": "Afroalpine zone",
+        "C": "Rift Valley lakes",
+        "D": "lowland savannah"
+      },
+      "answer": "B",
+      "explanation": "High mountains.",
+      "id": "biology-ecology-basics-q10"
+    },
+    {
+      "id": "biology-ecology-basics-q11",
+      "text": "All of life on Earth exists in:",
+      "options": {
+        "A": "an ecosystem",
+        "B": "a biome",
+        "C": "the biosphere",
+        "D": "ecology"
+      },
+      "answer": "C",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-ecology-basics-q12",
+      "text": "Which term describes a group of different species that live together in a defined area?",
+      "options": {
+        "A": "A population",
+        "B": "A community",
+        "C": "An ecosystem",
+        "D": "A biosphere"
+      },
+      "answer": "B",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-ecology-basics-q13",
+      "text": "A group of individuals that belong to a single species and that live together in a defined area is termed as a (an)",
+      "options": {
+        "A": "population",
+        "B": "ecosystem",
+        "C": "community",
+        "D": "biome"
+      },
+      "answer": "A",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-ecology-basics-q14",
+      "text": "What are the physical, or nonliving components of an ecosystem called?",
+      "options": {
+        "A": "Abiotic factors",
+        "B": "Temperature conditions",
+        "C": "Biotic factors",
+        "D": "Antibiotic factors"
+      },
+      "answer": "A",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-ecology-basics-q15",
+      "text": "In a tropical rain forest, the dense covering formed by the leafy tops of tall trees is called the",
+      "options": {
+        "A": "Canopy",
+        "B": "Taiga",
+        "C": "Niche",
+        "D": "Understory"
+      },
+      "answer": "A",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-ecology-basics-q16",
+      "text": "Permafrost characterizes the biome called",
+      "options": {
+        "A": "Taiga",
+        "B": "Boreal forest",
+        "C": "Savanna",
+        "D": "Tundra"
+      },
+      "answer": "D",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-ecology-basics-q17",
+      "text": "The way an organism makes its living, including its interactions with biotic and abiotic factors of its environment, is called the organism's",
+      "options": {
+        "A": "habitat",
+        "B": "niche",
+        "C": "life style",
+        "D": "biome"
+      },
+      "answer": "B",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-ecology-basics-q18",
+      "text": "Photosynthetic algae are MOST likely to be found in",
+      "options": {
+        "A": "The open-ocean benthic zone",
+        "B": "The aphotic zone",
+        "C": "The photic zone",
+        "D": "Ocean trenches"
+      },
+      "answer": "C",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-ecology-basics-q19",
+      "text": "The water in an estuary is",
+      "options": {
+        "A": "salt water only",
+        "B": "poor in nutrients",
+        "C": "fresh water only",
+        "D": "a mixture of fresh water and salt water"
+      },
+      "answer": "D",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-ecology-basics-q20",
+      "text": "In which biome do organisms have the greatest tolerance to dry conditions",
+      "options": {
+        "A": "Tundra",
+        "B": "Desert",
+        "C": "Tropical savanna",
+        "D": "Boreal forest"
+      },
+      "answer": "B",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-ecology-basics-q21",
+      "text": "Which one of the following is adaptation mechanism of animal in cold climate?",
+      "options": {
+        "A": "Blubber",
+        "B": "More sweat",
+        "C": "active in the early morning",
+        "D": "Large, thin ears"
+      },
+      "answer": "A",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

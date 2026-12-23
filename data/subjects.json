@@ -1,0 +1,13 @@
+{
+  "subjects": [
+    {"id": "english", "name": "English", "short": "En", "color": "#2f6fdf", "grades": [9, 10, 11, 12]},
+    {"id": "mathematics", "name": "Mathematics", "short": "Ma", "color": "#6d48c9", "grades": [9, 10, 11, 12]},
+    {"id": "physics", "name": "Physics", "short": "Ph", "color": "#0f7f8a", "grades": [9, 10, 11, 12]},
+    {"id": "chemistry", "name": "Chemistry", "short": "Ch", "color": "#d0661a", "grades": [9, 10, 11, 12]},
+    {"id": "biology", "name": "Biology", "short": "Bi", "color": "#2e8b47", "grades": [9, 10, 11, 12]},
+    {"id": "geography", "name": "Geography", "short": "Ge", "color": "#1b7fc4", "grades": [9, 10, 11, 12]},
+    {"id": "history", "name": "History", "short": "Hi", "color": "#9a5426", "grades": [9, 10, 11, 12]},
+    {"id": "economics", "name": "Economics", "short": "Ec", "color": "#b32d78", "grades": [9, 10, 11, 12]},
+    {"id": "scholastic-aptitude", "name": "Scholastic Aptitude", "short": "SA", "color": "#4a5a6a", "grades": [9, 10, 11, 12]}
+  ]
+}

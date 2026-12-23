@@ -1,0 +1,123 @@
+{
+  "subject": "scholastic-aptitude",
+  "topics": [
+    {
+      "id": "scholastic-aptitude-verbal",
+      "title": "Verbal Reasoning",
+      "summary": "Word meanings, analogies, sentence completion and reading-based reasoning.",
+      "subtopics": [
+        {
+          "id": "scholastic-aptitude-synonyms-antonyms",
+          "title": "Synonyms and antonyms",
+          "sources": []
+        },
+        {
+          "id": "scholastic-aptitude-verbal-analogies",
+          "title": "Verbal analogies",
+          "sources": []
+        },
+        {
+          "id": "scholastic-aptitude-sentence-completion",
+          "title": "Sentence completion",
+          "sources": []
+        },
+        {
+          "id": "scholastic-aptitude-odd-one-out",
+          "title": "Classification and odd one out",
+          "sources": []
+        },
+        {
+          "id": "scholastic-aptitude-reading-reasoning",
+          "title": "Reading comprehension and reasoning",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "id": "scholastic-aptitude-logical",
+      "title": "Logical Reasoning",
+      "summary": "Drawing valid conclusions, arguments, codes, ordering and relationships.",
+      "subtopics": [
+        {
+          "id": "scholastic-aptitude-deduction",
+          "title": "Statements, conclusions and syllogisms",
+          "sources": []
+        },
+        {
+          "id": "scholastic-aptitude-arguments",
+          "title": "Assumptions and arguments",
+          "sources": []
+        },
+        {
+          "id": "scholastic-aptitude-coding-decoding",
+          "title": "Coding and decoding",
+          "sources": []
+        },
+        {
+          "id": "scholastic-aptitude-ordering-ranking",
+          "title": "Ordering, ranking and seating arrangements",
+          "sources": []
+        },
+        {
+          "id": "scholastic-aptitude-blood-relations-directions",
+          "title": "Blood relations and directions",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "id": "scholastic-aptitude-quantitative",
+      "title": "Quantitative Reasoning",
+      "summary": "Arithmetic, number sense, ratios, percentages and word problems without heavy calculation.",
+      "subtopics": [
+        {
+          "id": "scholastic-aptitude-number-sense",
+          "title": "Number sense and arithmetic",
+          "sources": []
+        },
+        {
+          "id": "scholastic-aptitude-fractions-percentages",
+          "title": "Fractions, decimals and percentages",
+          "sources": []
+        },
+        {
+          "id": "scholastic-aptitude-ratio-proportion",
+          "title": "Ratio, proportion and rates",
+          "sources": []
+        },
+        {
+          "id": "scholastic-aptitude-word-problems",
+          "title": "Word problems: age, work, time, speed and money",
+          "sources": []
+        },
+        {
+          "id": "scholastic-aptitude-data-interpretation",
+          "title": "Reading tables, charts and graphs",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "id": "scholastic-aptitude-patterns",
+      "title": "Patterns and Spatial Reasoning",
+      "summary": "Number and letter series, figure patterns and spatial visualization.",
+      "subtopics": [
+        {
+          "id": "scholastic-aptitude-number-series",
+          "title": "Number and letter series",
+          "sources": []
+        },
+        {
+          "id": "scholastic-aptitude-figure-patterns",
+          "title": "Figure series and matrices",
+          "sources": []
+        },
+        {
+          "id": "scholastic-aptitude-spatial",
+          "title": "Spatial visualization: folding, rotation and mirror images",
+          "sources": []
+        }
+      ]
+    }
+  ]
+}

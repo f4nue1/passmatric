@@ -1,0 +1,311 @@
+{
+  "id": "geography-topographic-maps",
+  "summary": "Showing relief on topographic maps: contours, spot heights, contour interval, slope types, gradient and cross-sections.",
+  "keyPoints": [
+    "Contour lines join points of equal height above sea level.",
+    "The contour interval is the constant height difference between adjacent contours.",
+    "Close contours indicate steep slopes; widely spaced contours indicate gentle slopes.",
+    "Gradient = vertical interval (VI) ÷ horizontal equivalent (HE), often written as 1 : n.",
+    "Landforms from contours: hill (closed rings increasing inward), valley (V shapes pointing upstream), spur (V shapes pointing downhill), plateau, saddle, cliff."
+  ],
+  "notes": [
+    {
+      "heading": "Other relief methods",
+      "body": "Spot heights (dots with height values), trigonometrical stations (triangles), hachures, hill shading and layer colouring."
+    },
+    {
+      "heading": "Example",
+      "body": "Two points 200 m apart in height and 4 km apart horizontally: gradient = 200 : 4000 = 1 : 20.\nSlope types: uniform (even spacing), concave (closer at top), convex (closer at bottom)."
+    },
+    {
+      "heading": "Contour rules",
+      "body": "- A **contour line** joins points of **equal height** above sea level.\n- Contours **never cross** (except at overhanging cliffs) and never split.\n- **Close** contours = **steep** slope; **widely spaced** = **gentle** slope.\n- The **contour interval** (vertical difference between lines) is constant on a map.\n- Contours form **V-shapes pointing upstream** where they cross valleys; **V or U shapes pointing downhill** on spurs.\n- Closed rings with heights increasing inward = **hill**; decreasing inward = **depression** (often shown with hachures)."
+    },
+    {
+      "heading": "Recognising landforms from contours",
+      "body": "- **Conical hill**: concentric circles, evenly spaced.\n- **Plateau**: close contours at the edges, a flat top with few contours.\n- **Ridge**: elongated high ground.\n- **Saddle (col)**: low point between two hills.\n- **Spur**: tongue of high land projecting into lower land.\n- **Valley**: V-shaped contours pointing to higher ground.\n- **Escarpment**: steep slope on one side, gentle on the other.\n- **Cliff**: contours merge.\n- **Concave slope**: contours close at the top, widely spaced at the bottom; **convex**: the opposite."
+    },
+    {
+      "heading": "Gradient, profiles and intervisibility",
+      "body": "**Gradient** = vertical interval (VI) ÷ horizontal equivalent (HE), in the same units. Expressed as 1:n or as a percentage.\n\n**Cross-section (profile)**: place paper along a line, mark where contours cross, transfer the heights to a graph with a chosen vertical scale.\n\n**Vertical exaggeration** = horizontal scale denominator ÷ vertical scale denominator.\n\n**Intervisibility**: two points are intervisible if no higher ground lies between them on the profile."
+    },
+    {
+      "heading": "Contour patterns of common landforms",
+      "body": "**Contours** are lines on a map joining points of **equal height above sea level**. The **contour interval (vertical interval, VI)** is the height difference between adjacent contour lines (e.g. 20 m on many 1:50 000 maps); every fifth contour may be thicker (**index contour**) and labelled.\n\n**Recognising landforms from contour patterns**:\n- **Gentle slope**: contours **far apart**.\n- **Steep slope**: contours **close together**.\n- **Cliff / escarpment**: contours **very close** or merging into one line (e.g. the Rift Valley escarpments).\n- **Uniform (even) slope**: contours **evenly spaced**.\n- **Concave slope**: contours **close at the top**, far apart at the bottom (steep upper slope, gentle lower slope).\n- **Convex slope**: contours **far apart at the top**, close at the bottom (gentle upper slope, steep lower slope) — the lower part cannot be seen from the top.\n- **Hill / mountain / conical hill**: **closed, roughly circular** contours with the **highest value in the centre**; a **spot height** or **trigonometrical station** may mark the summit.\n- **Plateau**: contours close together around the edges (steep sides) with a **large flat area** at the top with few or no contours (e.g. the Ethiopian plateau).\n- **Depression / crater**: closed contours with **values decreasing towards the centre**; often marked with small **ticks (hachures)** pointing inward (e.g. crater lakes near Bishoftu).\n- **Ridge**: long, narrow, elongated high ground with contours forming an elongated loop.\n- **Spur**: a tongue of high land projecting into lower land — contours form a **'V' or 'U' pointing downhill** (towards lower values).\n- **Valley**: contours form a **'V' pointing uphill** (towards higher values); a river often flows along it. **V-shaped valley**: sharp V; **U-shaped** or broad valley: rounded U.\n- **Saddle (col)**: a low point between two hills — contours look like an hourglass.\n- **Gorge**: a deep, narrow valley with very close contours on both sides (e.g. the Abay and Tekeze gorges).\n- **Knoll**: a small, low isolated hill.\n- **Mesa / amba**: a flat-topped hill with steep sides.\n\n**Other ways of showing relief on maps**: **spot heights** (dots with height values), **trigonometrical stations** (triangles with heights — survey points), **bench marks**, **layer tinting (layer colouring)** — colours for height bands (green for lowlands, yellow/brown for highlands, white for the highest peaks), **hill shading**, **hachures** (short lines in the direction of slope)."
+    },
+    {
+      "heading": "Gradient and cross-section calculations",
+      "body": "**Gradient** is the **steepness of a slope** — the ratio of **vertical interval (VI)** to **horizontal equivalent (HE)** (the ground distance between two points):\n\n**Gradient = VI ÷ HE** (both in the **same units**)\n\nexpressed as a **ratio (1 in x)**, a **fraction**, a **percentage** or an **angle**.\n\n**Worked example 1**: Point A is at **1 850 m** and point B at **2 050 m**. On a 1:50 000 map, the distance between them is **4 cm**.\n- VI = 2 050 – 1 850 = **200 m**.\n- HE = 4 × 50 000 = 200 000 cm = **2 000 m**.\n- Gradient = 200 ÷ 2 000 = 1/10 → **1 in 10**, or **10%**.\n- **Angle of slope** = tan⁻¹(VI/HE) = tan⁻¹(0.1) ≈ **5.7°**.\n\n**Worked example 2**: a road rises 60 m over a horizontal distance of 1.2 km. Gradient = 60 / 1 200 = **1 in 20** (5%). A loaded truck can climb this; a railway usually needs gradients gentler than about 1 in 50–100.\n\n**Average gradient of a river**: if a river falls from 2 400 m to 1 800 m over 30 km, gradient = 600 / 30 000 = **1 in 50**.\n\n**Drawing a cross-section (profile)**:\n1. Place the straight edge of a strip of paper along the line between the two points (e.g. from A to B).\n2. Mark where each **contour** crosses the paper edge and write its height; also mark rivers, roads and other features.\n3. Draw a **horizontal axis** equal to the length of the line, and a **vertical axis** with a suitable vertical scale.\n4. Transfer each mark to the graph at the correct height and join the points with a **smooth curve**.\n5. Label features, the vertical and horizontal scales, and give a title.\n\n**Vertical exaggeration (VE)** = horizontal scale ÷ vertical scale (in the same form). E.g. horizontal scale 1:50 000 and vertical scale 1 cm = 100 m (1:10 000) → VE = 50 000 ÷ 10 000 = **5 times**. Exaggeration makes relief easier to see but makes slopes look steeper.\n\n**Intervisibility**: whether two points can **see each other**. Draw a cross-section between them and a straight line from one point to the other — if any land rises **above the line**, the points are **not intervisible**. Convex slopes and intervening ridges block the view; concave slopes allow it."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Gradient",
+      "formula": "G = VI / HE",
+      "where": "VI = vertical interval, HE = horizontal equivalent"
+    },
+    {
+      "name": "Gradient",
+      "formula": "Gradient = VI / HE",
+      "where": "VI vertical interval, HE horizontal equivalent (same units)"
+    },
+    {
+      "name": "Vertical exaggeration",
+      "formula": "VE = horizontal scale denominator / vertical scale denominator",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "Point A is at 2400 m and point B at 2100 m. They are 3 cm apart on a 1:50 000 map. Find the gradient.",
+      "solution": "VI = 2400 − 2100 = 300 m.\nHE = 3 × 50 000 = 150 000 cm = 1500 m.\nGradient = 300/1500 = 1/5 → 1:5 (20%) — a steep slope."
+    },
+    {
+      "question": "A profile is drawn with a horizontal scale of 1:50 000 and a vertical scale where 1 cm = 100 m. Find the vertical exaggeration.",
+      "solution": "Vertical scale 1 cm = 100 m = 10 000 cm → 1:10 000.\nVE = 50 000/10 000 = 5 times."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "geography-topographic-maps-fc1",
+      "front": "Contour line",
+      "back": "Line joining points of equal height."
+    },
+    {
+      "id": "geography-topographic-maps-fc2",
+      "front": "Contour interval",
+      "back": "Height difference between adjacent contours."
+    },
+    {
+      "id": "geography-topographic-maps-fc3",
+      "front": "Close contours mean",
+      "back": "Steep slope."
+    },
+    {
+      "id": "geography-topographic-maps-fc4",
+      "front": "Gradient formula",
+      "back": "Vertical interval ÷ horizontal equivalent."
+    },
+    {
+      "id": "geography-topographic-maps-fc5",
+      "front": "Valley contour shape",
+      "back": "V pointing upstream (uphill)."
+    },
+    {
+      "id": "geography-topographic-maps-fc6",
+      "front": "Concave slope",
+      "back": "Contours closer together at the top."
+    },
+    {
+      "id": "geography-topographic-maps-fc7",
+      "front": "Spot height",
+      "back": "A point marked with its exact height."
+    },
+    {
+      "id": "geography-topographic-maps-fc8",
+      "front": "Saddle (col)",
+      "back": "Low point between two hills."
+    },
+    {
+      "id": "geography-topographic-maps-fc9",
+      "front": "Direction of V-shapes in valleys",
+      "back": "Point upstream (to higher ground)."
+    },
+    {
+      "id": "geography-topographic-maps-fc10",
+      "front": "Intervisibility",
+      "back": "Whether two points can see each other (no higher ground between)."
+    },
+    {
+      "id": "geography-topographic-maps-fc11",
+      "front": "Vertical exaggeration formula",
+      "back": "Horizontal scale ÷ vertical scale (denominators)."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Closely spaced contour lines indicate:",
+      "options": {
+        "A": "a steep slope",
+        "B": "a gentle slope",
+        "C": "flat land",
+        "D": "a lake"
+      },
+      "answer": "A",
+      "explanation": "Rapid height change.",
+      "id": "geography-topographic-maps-q1"
+    },
+    {
+      "text": "Vertical interval 100 m, horizontal equivalent 2 km. Gradient:",
+      "options": {
+        "A": "1 : 200",
+        "B": "1 : 2",
+        "C": "1 : 20",
+        "D": "1 : 2000"
+      },
+      "answer": "C",
+      "explanation": "100 : 2000.",
+      "id": "geography-topographic-maps-q2"
+    },
+    {
+      "text": "In a valley, contour V shapes point:",
+      "options": {
+        "A": "downstream",
+        "B": "east",
+        "C": "nowhere",
+        "D": "upstream"
+      },
+      "answer": "D",
+      "explanation": "Towards higher ground.",
+      "id": "geography-topographic-maps-q3"
+    },
+    {
+      "text": "A slope with contours close together at the top and wide at the bottom is:",
+      "options": {
+        "A": "convex",
+        "B": "uniform",
+        "C": "terraced",
+        "D": "concave"
+      },
+      "answer": "D",
+      "explanation": "Steep top, gentle base.",
+      "id": "geography-topographic-maps-q4"
+    },
+    {
+      "text": "Concentric closed contours increasing towards the centre show a:",
+      "options": {
+        "A": "valley",
+        "B": "hill",
+        "C": "lake",
+        "D": "plain"
+      },
+      "answer": "B",
+      "explanation": "A hill or mountain.",
+      "id": "geography-topographic-maps-q5"
+    },
+    {
+      "text": "VI = 200 m, HE = 2 km. The gradient is:",
+      "options": {
+        "A": "1:10",
+        "B": "1:100",
+        "C": "1:20",
+        "D": "1:5"
+      },
+      "answer": "A",
+      "explanation": "200/2000.",
+      "id": "geography-topographic-maps-q6"
+    },
+    {
+      "text": "Contours that merge into one line indicate a:",
+      "options": {
+        "A": "plain",
+        "B": "valley",
+        "C": "cliff",
+        "D": "saddle"
+      },
+      "answer": "C",
+      "explanation": "Vertical.",
+      "id": "geography-topographic-maps-q7"
+    },
+    {
+      "text": "The low point between two hilltops is a:",
+      "options": {
+        "A": "spur",
+        "B": "plateau",
+        "C": "ridge",
+        "D": "col/saddle"
+      },
+      "answer": "D",
+      "explanation": "Saddle.",
+      "id": "geography-topographic-maps-q8"
+    },
+    {
+      "text": "Where contours cross a river valley, the V points:",
+      "options": {
+        "A": "downstream",
+        "B": "upstream",
+        "C": "north",
+        "D": "south"
+      },
+      "answer": "B",
+      "explanation": "Upstream.",
+      "id": "geography-topographic-maps-q9"
+    },
+    {
+      "text": "Horizontal scale 1:25 000, vertical 1:5000. VE is:",
+      "options": {
+        "A": "20",
+        "B": "0.2",
+        "C": "125",
+        "D": "5"
+      },
+      "answer": "D",
+      "explanation": "25 000/5000.",
+      "id": "geography-topographic-maps-q10"
+    },
+    {
+      "text": "A slope with contours closely spaced at the top and widely spaced at the bottom is:",
+      "options": {
+        "A": "convex",
+        "B": "concave",
+        "C": "uniform",
+        "D": "terraced"
+      },
+      "answer": "B",
+      "explanation": "Concave.",
+      "id": "geography-topographic-maps-q11"
+    },
+    {
+      "id": "geography-topographic-maps-q12",
+      "text": "Which traditional mapping technique employs short lines to visually represent the steepness of slopes on a topographic map?",
+      "options": {
+        "A": "Hill shading",
+        "B": "Hachures",
+        "C": "Layer tinting",
+        "D": "Form lines"
+      },
+      "answer": "B",
+      "source": "Geography Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "geography-topographic-maps-q13",
+      "context": "Questions 94–99 are based on the contour map (scale 1:200,000).",
+      "text": "What is the contour interval (Vertical Interval) of the map provided?",
+      "image": "assets/images/questions/geography/geography-model-2017-oeb-map.png",
+      "options": {
+        "A": "150 meter",
+        "B": "200 meter",
+        "C": "300 meter",
+        "D": "1000 meter"
+      },
+      "answer": "A",
+      "source": "Geography Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "geography-topographic-maps-q14",
+      "context": "Questions 94–99 are based on the contour map (scale 1:200,000).",
+      "text": "The point shown as \"E\" on the map is an example of a…………",
+      "image": "assets/images/questions/geography/geography-model-2017-oeb-map.png",
+      "options": {
+        "A": "Spur",
+        "B": "Waterfall",
+        "C": "Tributary",
+        "D": "Confluence"
+      },
+      "answer": "D",
+      "source": "Geography Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "geography-topographic-maps-q15",
+      "text": "Which term describes an area with low ground surrounded by higher ground in all directions?",
+      "options": {
+        "A": "Ridge",
+        "B": "Valley",
+        "C": "Saddle",
+        "D": "Depression"
+      },
+      "answer": "D",
+      "source": "Geography Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

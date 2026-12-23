@@ -1,0 +1,715 @@
+{
+  "id": "physics-equilibrium",
+  "summary": "When forces and turning effects balance: the conditions for equilibrium, moments, centre of gravity and stability.",
+  "keyPoints": [
+    "A body is in translational equilibrium when the net force on it is zero.",
+    "The moment (torque) of a force = force × perpendicular distance from the pivot (N·m).",
+    "Principle of moments: in equilibrium, total clockwise moments = total anticlockwise moments.",
+    "The centre of gravity is the point where the whole weight seems to act.",
+    "A body is more stable with a low centre of gravity and a wide base."
+  ],
+  "notes": [
+    {
+      "heading": "Two conditions for equilibrium",
+      "body": "1. The net force is zero (ΣF = 0): no linear acceleration.\n2. The net moment about any point is zero (Στ = 0): no angular acceleration.\n\nA book at rest on a table, a hanging lamp and a car moving at a steady speed on a straight road all satisfy the first condition."
+    },
+    {
+      "heading": "Moments",
+      "body": "Moment = F × d, where d is the perpendicular distance from the pivot to the line of the force.\n\nThis is why a door handle is far from the hinges, and why a long spanner makes it easier to loosen a nut.\n\nSee-saw example: a 300 N child sits 2 m from the pivot. To balance, a 400 N child must sit at 300 × 2 ÷ 400 = 1.5 m on the other side."
+    },
+    {
+      "heading": "Centre of gravity and stability",
+      "body": "For a uniform rod the centre of gravity is at the middle; for a uniform sheet it is at the geometric centre. It can even be outside the object (a ring).\n\nStable equilibrium: tipped slightly, the body returns (a cone on its base).\nUnstable: tipped slightly, it falls further (a cone on its point).\nNeutral: it stays in the new position (a cone on its side).\n\nBuses and racing cars are built with a low centre of gravity and wide wheel base so they do not tip over."
+    },
+    {
+      "heading": "Solving moment and equilibrium problems",
+      "body": "**Conditions for equilibrium**:\n1. **ΣF = 0** (translational): forces up = forces down; forces left = forces right.\n2. **Στ = 0** (rotational): sum of clockwise moments = sum of anticlockwise moments about **any** point (**principle of moments**).\n\n**Moment (torque)** = F × perpendicular distance from the pivot (N·m).\n\n**Method**: take moments about a point where an unknown force acts — that force then has zero moment and drops out.\n\n**Example (see-saw)**: a 30 kg child sits 2 m from the pivot. Where must a 40 kg child sit to balance? 30g × 2 = 40g × d → **d = 1.5 m**.\n\n**Example (uniform beam on two supports)**: a 4 m uniform beam weighing 200 N rests on supports at each end, with a 400 N load 1 m from end A.\n- Moments about A: R_B × 4 = 200 × 2 + 400 × 1 = 800 → **R_B = 200 N**.\n- ΣF: R_A + R_B = 600 → **R_A = 400 N**.\n\nA **uniform** beam's weight acts at its **midpoint**.\n\n**Couple**: two equal, opposite, parallel forces not in line → torque = F × separation (turning a steering wheel or tap)."
+    },
+    {
+      "heading": "Couples, levers and stability examples",
+      "body": "**A couple** is a pair of equal, opposite, parallel forces not acting along the same line. It produces **rotation only** (no linear acceleration).\n- **Torque of a couple** = one force × perpendicular distance between them: two 20 N forces on a steering wheel of diameter 0.4 m give 20 × 0.4 = **8 N·m**.\n- Examples: turning a tap, a key, a screwdriver, a steering wheel, the coil in an electric motor.\n\n**Principle of moments in levers**:\n- A see-saw: a 30 kg child sits 2 m from the pivot; where must a 40 kg child sit to balance? 300 × 2 = 400 × d → **d = 1.5 m**.\n- A wheelbarrow (load 600 N at 0.4 m from the wheel axle, handles 1.2 m from the axle): effort = 600 × 0.4/1.2 = **200 N**.\n- A uniform 2 m plank of weight 100 N rests on supports at its ends; a 300 N child stands 0.5 m from the left end. Moments about the left support: R_right × 2 = 100 × 1 + 300 × 0.5 → R_right = **125 N**; R_left = 400 − 125 = **275 N**.\n\n**Stability**: an object topples when the vertical line through its **centre of gravity** falls **outside its base**.\n- More stable with a **low centre of gravity** and a **wide base**: racing cars, buses with heavy engines low down, wide-based lamps and bottles.\n- Overloading the roof of a minibus raises the centre of gravity, making it more likely to overturn on bends.\n- Types of equilibrium: **stable** (returns after a small push — a cone on its base), **unstable** (falls further — a cone on its tip), **neutral** (stays in the new position — a cone on its side).\n\n**Finding the centre of gravity** of an irregular flat card: hang it from two different points with a plumb line; the lines cross at the centre of gravity."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Moment (torque)",
+      "formula": "τ = F × d",
+      "where": "d = perpendicular distance from pivot"
+    },
+    {
+      "name": "Principle of moments",
+      "formula": "Σ clockwise moments = Σ anticlockwise moments",
+      "where": "for a body in equilibrium"
+    }
+  ],
+  "examples": [
+    {
+      "question": "A uniform metre rule balances at the 50 cm mark. A 0.6 N weight is hung at the 20 cm mark. Where must a 0.9 N weight be hung to balance it?",
+      "solution": "Moments about 50 cm: 0.6 × 30 = 0.9 × d → d = 20 cm from the pivot, i.e. at the 70 cm mark."
+    },
+    {
+      "question": "A uniform metre rule of weight 1.0 N is pivoted at the 40 cm mark. What weight at the 10 cm mark balances it?",
+      "solution": "Rule's weight acts at 50 cm, 10 cm from the pivot: 1.0 × 10 = W × 30 → W ≈ 0.33 N."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-equilibrium-fc1",
+      "front": "First condition for equilibrium",
+      "back": "Net force = 0."
+    },
+    {
+      "id": "physics-equilibrium-fc2",
+      "front": "Second condition for equilibrium",
+      "back": "Net moment (torque) = 0."
+    },
+    {
+      "id": "physics-equilibrium-fc3",
+      "front": "Moment of a force",
+      "back": "Force × perpendicular distance from the pivot; unit N·m."
+    },
+    {
+      "id": "physics-equilibrium-fc4",
+      "front": "Principle of moments",
+      "back": "In equilibrium, sum of clockwise moments = sum of anticlockwise moments."
+    },
+    {
+      "id": "physics-equilibrium-fc5",
+      "front": "Centre of gravity",
+      "back": "The point where the whole weight of a body appears to act."
+    },
+    {
+      "id": "physics-equilibrium-fc6",
+      "front": "Two ways to make a body more stable",
+      "back": "Lower its centre of gravity and widen its base."
+    },
+    {
+      "id": "physics-equilibrium-fc7",
+      "front": "Cone balanced on its tip",
+      "back": "Unstable equilibrium."
+    },
+    {
+      "id": "physics-equilibrium-fc8",
+      "front": "Where a uniform beam's weight acts",
+      "back": "At its midpoint."
+    },
+    {
+      "id": "physics-equilibrium-fc9",
+      "front": "Couple",
+      "back": "Two equal, opposite, parallel forces producing pure rotation."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A 20 N force acts 0.5 m from a pivot, at right angles. What is its moment?",
+      "options": {
+        "A": "40 N·m",
+        "B": "10 N·m",
+        "C": "20.5 N·m",
+        "D": "0.025 N·m"
+      },
+      "answer": "B",
+      "explanation": "Moment = F × d = 20 × 0.5 = 10 N·m.",
+      "id": "physics-equilibrium-q1"
+    },
+    {
+      "text": "A 400 N child sits 1.5 m from a see-saw pivot. How far on the other side must a 300 N child sit to balance?",
+      "options": {
+        "A": "2 m",
+        "B": "1.5 m",
+        "C": "1.125 m",
+        "D": "3 m"
+      },
+      "answer": "A",
+      "explanation": "400 × 1.5 = 300 × d → d = 2 m.",
+      "id": "physics-equilibrium-q2"
+    },
+    {
+      "text": "Why is a door handle placed far from the hinges?",
+      "options": {
+        "A": "To reduce the door's weight",
+        "B": "To give a larger moment for the same force",
+        "C": "To lower the centre of gravity",
+        "D": "To reduce friction"
+      },
+      "answer": "B",
+      "explanation": "A larger distance gives a larger turning moment, so less force is needed.",
+      "id": "physics-equilibrium-q3"
+    },
+    {
+      "text": "Which object is in neutral equilibrium?",
+      "options": {
+        "A": "A cone standing on its base",
+        "B": "A cone balanced on its tip",
+        "C": "A pencil standing on its point",
+        "D": "A ball on a flat floor"
+      },
+      "answer": "D",
+      "explanation": "A ball on a level floor stays wherever it is moved to.",
+      "id": "physics-equilibrium-q4"
+    },
+    {
+      "text": "Racing cars are built low and wide mainly to:",
+      "options": {
+        "A": "reduce mass",
+        "B": "increase friction with air",
+        "C": "increase stability",
+        "D": "raise the centre of gravity"
+      },
+      "answer": "C",
+      "explanation": "A low centre of gravity and a wide base make tipping over harder.",
+      "id": "physics-equilibrium-q5"
+    },
+    {
+      "text": "A 20 N force acts 0.5 m from a pivot. Its moment:",
+      "options": {
+        "A": "40 N·m",
+        "B": "10 N·m",
+        "C": "20.5 N·m",
+        "D": "0.025 N·m"
+      },
+      "answer": "B",
+      "explanation": "20 × 0.5.",
+      "id": "physics-equilibrium-q6"
+    },
+    {
+      "text": "A 500 N man stands 2 m from a see-saw pivot. A 400 N boy balances him at:",
+      "options": {
+        "A": "1.6 m",
+        "B": "2 m",
+        "C": "4 m",
+        "D": "2.5 m"
+      },
+      "answer": "D",
+      "explanation": "1000/400.",
+      "id": "physics-equilibrium-q7"
+    },
+    {
+      "text": "For a body in equilibrium:",
+      "options": {
+        "A": "ΣF = 0 and Στ = 0",
+        "B": "only ΣF = 0",
+        "C": "only Στ = 0",
+        "D": "it must be at rest"
+      },
+      "answer": "A",
+      "explanation": "Both conditions.",
+      "id": "physics-equilibrium-q8"
+    },
+    {
+      "text": "A spanner is easier to turn with a longer handle because:",
+      "options": {
+        "A": "the moment increases for the same force",
+        "B": "force increases",
+        "C": "friction decreases",
+        "D": "mass increases"
+      },
+      "answer": "A",
+      "explanation": "Larger distance.",
+      "id": "physics-equilibrium-q9"
+    },
+    {
+      "text": "A uniform 6 m plank (weight 300 N) rests on supports at its ends. Each support pushes up with:",
+      "options": {
+        "A": "300 N",
+        "B": "600 N",
+        "C": "150 N",
+        "D": "50 N"
+      },
+      "answer": "C",
+      "explanation": "Symmetric.",
+      "id": "physics-equilibrium-q10"
+    },
+    {
+      "text": "Stability increases with:",
+      "options": {
+        "A": "a higher centre of gravity",
+        "B": "a wider base and lower centre of gravity",
+        "C": "a narrow base",
+        "D": "less mass at the bottom"
+      },
+      "answer": "B",
+      "explanation": "Stable.",
+      "id": "physics-equilibrium-q11"
+    },
+    {
+      "id": "physics-equilibrium-q12",
+      "text": "The necessary condition for an object to be in rotational equilibrium is",
+      "options": {
+        "A": "the net moment of all forces should be non-zero.",
+        "B": "the net torque acting on the object is different from zero.",
+        "C": "the net force exerting on the object must be zero.",
+        "D": "the sum of clockwise torques equals to the sum of counter clockwise torques."
+      },
+      "answer": "D",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equilibrium-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q43.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "Horizontal balance: P cos 30° = 4 cos 45°, so P = (4 × 0.707)/0.866 ≈ 3.27 N = 4√6/3 N.",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equilibrium-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q44.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equilibrium-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q44.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "F = ma + mg sin 30° = 5 + 25 = 30 N.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equilibrium-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q50.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "m₁ × 3 = m₂ × 1, so m₁/m₂ = 1/3.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equilibrium-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q83.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equilibrium-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q85.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "Horizontal: T₁ cos 53° = T₂ cos 37°. Vertical: T₁ sin 53° + T₂ sin 37° = 30 N. So T₁ = 24 N and T₂ = 18 N.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equilibrium-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q86.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equilibrium-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q88.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "Torques about the fulcrum: 300 × 2.5 + 200 × 0.5 = W × 1.5, so W ≈ 567 N.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equilibrium-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q89.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equilibrium-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q90.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equilibrium-q23",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q91.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equilibrium-q24",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q93.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equilibrium-q25",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q94.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equilibrium-q26",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q95.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "x_cm = (3 × 0 + 3 × 3 + 3 × 6 + 2 × 7)/11 = 41/11 ≈ 3.73 m.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equilibrium-q27",
+      "text": "Three identical metal balls of radius r touch each other on a horizontal surface, so that their centres form an equilateral triangle. Where is the centre of mass of the system?",
+      "options": {
+        "A": "On the horizontal surface",
+        "B": "At the centre of one of the balls",
+        "C": "On the line joining the centres of any two balls",
+        "D": "At the point where the medians of the triangle meet"
+      },
+      "answer": "D",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equilibrium-q28",
+      "text": "The necessary and sufficient condition for a rigid body to be in equilibrium is that the sum of:",
+      "options": {
+        "A": "All torques acting on it is zero",
+        "B": "All forces acting on it is zero",
+        "C": "All forces is equal and opposite to the sum of all torques",
+        "D": "All forces and the sum of all torques are both zero"
+      },
+      "answer": "D",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equilibrium-q29",
+      "text": "A uniform bar 2.0 m long with mass 30.0 kg hangs from two ropes at its ends. A 700 N weight hangs 0.50 m from the left end. What are the rope tensions? (g = 10 m/s²)",
+      "image": "assets/images/questions/physics/physics-g9-12-self-practice-2017-q66.png",
+      "options": {
+        "A": "T₁ = 675 N and T₂ = 325 N",
+        "B": "T₁ = 325 N and T₂ = 675 N",
+        "C": "T₁ = 500 N and T₂ = 500 N",
+        "D": "T₁ = 525 N and T₂ = 175 N"
+      },
+      "answer": "A",
+      "explanation": "Torques about the left end: 2T₂ = 300 × 1 + 700 × 0.5 = 650, so T₂ = 325 N and T₁ = 1000 − 325 = 675 N.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equilibrium-q30",
+      "text": "Which statement about the first condition of equilibrium is correct?",
+      "options": {
+        "A": "The net force on the object must be zero.",
+        "B": "The sum of all torques must be zero.",
+        "C": "Clockwise moments must balance counter-clockwise moments.",
+        "D": "The torque of a force must be perpendicular to the force."
+      },
+      "answer": "A",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equilibrium-q31",
+      "text": "Two forces F₁ = 3î N and F₂ = 4ĵ N act on a particle. What single force balances them?",
+      "options": {
+        "A": "7 N at 127° counter-clockwise from F₂",
+        "B": "7 N at 127° counter-clockwise from F₁",
+        "C": "5 N at 143° counter-clockwise from F₂",
+        "D": "5 N at 143° counter-clockwise from F₁"
+      },
+      "answer": "C",
+      "explanation": "The balancing force is −3î − 4ĵ: 5 N at 233° from +x, which is 143° counter-clockwise from F₂ (along +y).",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equilibrium-q32",
+      "text": "A uniform rod 3.0 m long weighs 2.8 N. Rope A is 1 m from one end and rope B is at the other end; the rod hangs horizontally. What is the tension in rope A?",
+      "image": "assets/images/questions/physics/physics-g9-12-self-practice-2017-q69.png",
+      "options": {
+        "A": "14 N",
+        "B": "0.7 N",
+        "C": "2.8 N",
+        "D": "2.1 N"
+      },
+      "answer": "D",
+      "explanation": "Torques about B: T_A × 2 = 2.8 × 1.5, so T_A = 2.1 N.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equilibrium-q33",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q9.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "Taking moments about the balance point x from m₁: m₁gx = m₂g(L − x), so x = m₂L/(m₁ + m₂).",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equilibrium-q34",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q36.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equilibrium-q35",
+      "text": "The point of a body through which the force of gravity seems to act is called its:",
+      "options": {
+        "A": "Centre of mass (centre of gravity)",
+        "B": "Turning effect",
+        "C": "Momentum",
+        "D": "Impulse"
+      },
+      "answer": "A",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equilibrium-q36",
+      "text": "Which statement is NOT correct about a particle in equilibrium?",
+      "options": {
+        "A": "It can have a non-zero velocity.",
+        "B": "Its velocity can be zero.",
+        "C": "It can be acted on by more than one force.",
+        "D": "It can have a non-zero acceleration."
+      },
+      "answer": "D",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equilibrium-q37",
+      "text": "A ladder stands on the ground leaning against a wall. It is safer to climb if:",
+      "options": {
+        "A": "The ground is frictionless and the wall is rough",
+        "B": "The ground is rough and the wall is frictionless",
+        "C": "Both the ground and the wall are frictionless",
+        "D": "The ladder leans at 45° and the ground is frictionless"
+      },
+      "answer": "B",
+      "explanation": "Friction at the foot stops the ladder sliding out; without it the ladder cannot stay in equilibrium.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equilibrium-q38",
+      "text": "A 3 m, 20 kg ladder leans against a smooth vertical wall at 30° to the wall. What are the normal forces at the wall (N_w) and at the ground (N_g)? (g = 10 m/s²)",
+      "options": {
+        "A": "N_w = 57.7 N, N_g = 200 N",
+        "B": "N_w = 200 N, N_g = 57.7 N",
+        "C": "N_w = 0 N, N_g = 200 N",
+        "D": "N_w = 200 N, N_g = 0 N"
+      },
+      "answer": "A",
+      "explanation": "N_g = mg = 200 N. Torques about the foot: N_w × 3 cos 30° = 200 × 1.5 sin 30°, so N_w ≈ 57.7 N.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equilibrium-q39",
+      "text": "A 250 N traffic light hangs from two cables, each making 30° with the horizontal. What is the tension in each cable?",
+      "options": {
+        "A": "120 N",
+        "B": "1650 N",
+        "C": "196 N",
+        "D": "250 N"
+      },
+      "answer": "D",
+      "explanation": "2T sin 30° = 250, so T = 250 N.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equilibrium-q40",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q21.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equilibrium-q41",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q22.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equilibrium-q42",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q23.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equilibrium-q43",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q24.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "Horizontal: T₁ cos 53° = T₂ cos 37° → 0.6T₁ = 0.8T₂. Vertical: 0.8T₁ + 0.6T₂ = 30 N. So T₁ = 24 N and T₂ = 18 N.",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equilibrium-q44",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q21.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "At the knot, the horizontal part of the angled string's tension balances the friction (450 N) and the vertical part balances W. At 45° the two parts are equal, so W = 450 N.",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "physics-equilibrium-q45",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q32.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

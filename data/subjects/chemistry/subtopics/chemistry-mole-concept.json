@@ -1,0 +1,349 @@
+{
+  "id": "chemistry-mole-concept",
+  "summary": "Formula mass, the mole and Avogadro's number, molar mass, percentage composition, and empirical and molecular formulas.",
+  "keyPoints": [
+    "The mole is the amount of substance containing 6.02 × 10²³ particles (Avogadro's number).",
+    "Molar mass (g/mol) equals the formula mass in grams: n = m ÷ M.",
+    "Number of particles = n × 6.02 × 10²³.",
+    "One mole of any gas occupies 22.4 L at STP (0 °C, 1 atm).",
+    "Empirical formula = simplest whole-number ratio of atoms; molecular formula = actual number (a multiple of the empirical formula)."
+  ],
+  "notes": [
+    {
+      "heading": "Formula mass and molar mass",
+      "body": "H₂O: 2(1) + 16 = 18, so 18 g/mol. CaCO₃: 40 + 12 + 3(16) = 100 g/mol.\nMoles: 36 g of water = 36 ÷ 18 = 2 mol = 1.204 × 10²⁴ molecules."
+    },
+    {
+      "heading": "Percentage composition",
+      "body": "% element = (mass of element in formula ÷ formula mass) × 100.\nWater: %H = 2/18 × 100 = 11.1%; %O = 88.9%."
+    },
+    {
+      "heading": "Empirical and molecular formulas",
+      "body": "Example: a compound is 40% C, 6.7% H, 53.3% O.\nMoles: C 40/12 = 3.33; H 6.7/1 = 6.7; O 53.3/16 = 3.33.\nDivide by the smallest: 1 : 2 : 1 → CH₂O.\nIf the molar mass is 180 g/mol: 180 ÷ 30 = 6 → C₆H₁₂O₆ (glucose)."
+    },
+    {
+      "heading": "The mole, Avogadro's number and conversions",
+      "body": "The **mole** is the amount of substance containing **6.02 × 10²³** particles (**Avogadro's constant, N_A**) — the same number as atoms in exactly 12 g of carbon-12.\n\n**Key formulas**:\n- **n = m ÷ M** (moles = mass ÷ molar mass)\n- **N = n × N_A** (number of particles)\n- **n = V ÷ 22.4** for a gas at **STP** (0°C, 1 atm; molar volume 22.4 L/mol) — or 24 L/mol at room temperature (25°C).\n\n**Molar mass (M)**: mass of one mole in g/mol = relative formula mass.\n- H₂O: 2(1) + 16 = **18 g/mol**\n- CaCO₃: 40 + 12 + 3(16) = **100 g/mol**\n- H₂SO₄: 2 + 32 + 64 = **98 g/mol**\n\nExamples:\n- 9 g water = 9 ÷ 18 = **0.5 mol** = 0.5 × 6.02 × 10²³ = **3.01 × 10²³ molecules**.\n- 11.2 L of O₂ at STP = 11.2 ÷ 22.4 = **0.5 mol** = 16 g."
+    },
+    {
+      "heading": "Percentage composition and formula determination",
+      "body": "**Percentage by mass** of element = (total mass of element in formula ÷ molar mass) × 100.\n- In H₂O: %H = 2/18 × 100 = **11.1%**; %O = 88.9%.\n- In NH₄NO₃ (M = 80): %N = 28/80 × 100 = **35%** (useful for comparing fertilisers).\n\n**Empirical formula** (simplest whole-number ratio):\n1. Convert % (or mass) to grams (assume 100 g).\n2. Divide by Aᵣ → moles.\n3. Divide by the smallest number of moles.\n4. Multiply to get whole numbers if needed (e.g. ×2 for 1.5, ×3 for 1.33).\n\n**Molecular formula** = (empirical formula)ₙ, where n = molar mass ÷ empirical formula mass.\n\n**Hydrates**: CuSO₄·5H₂O — find water of crystallisation by heating and measuring mass loss."
+    },
+    {
+      "heading": "Mole conversions: a step-by-step toolkit",
+      "body": "**The mole** is the amount of substance containing **6.02 × 10²³** particles (Avogadro's constant, Nₐ) — atoms, molecules, ions or formula units.\n\n**Key relationships**:\n- n = **m/M** (moles = mass ÷ molar mass in g/mol)\n- n = **N/Nₐ** (number of particles)\n- n = **V/22.4** for gases at STP (V in L), or V/24 at room temperature and pressure\n- n = **c × V** for solutions (c in mol/L, V in L)\n\n**Example 1**: how many moles in 9.0 g of water? M(H₂O) = 18 g/mol → n = **0.50 mol**.\n**Example 2**: how many molecules? 0.50 × 6.02 × 10²³ = **3.01 × 10²³ molecules**, containing 3 × 3.01 × 10²³ = **9.03 × 10²³ atoms**.\n**Example 3**: mass of 0.25 mol of CaCO₃ (M = 100 g/mol) = **25 g**.\n**Example 4**: volume of 8.8 g of CO₂ at STP: n = 8.8/44 = 0.20 mol → V = 0.20 × 22.4 = **4.48 L**.\n**Example 5**: mass of one atom of carbon-12 = 12 g/6.02 × 10²³ ≈ **1.99 × 10⁻²³ g**.\n**Example 6**: moles of Cl⁻ ions in 0.30 mol of CaCl₂ = **0.60 mol**.\n\n**Molar mass calculations**: Na₂CO₃·10H₂O = 2(23) + 12 + 3(16) + 10(18) = **286 g/mol**; Ca(NO₃)₂ = 40 + 2(14 + 48) = **164 g/mol**; (NH₄)₂SO₄ = 2(18) + 32 + 64 = **132 g/mol**.\n\n**Remember**: 1 mol of any substance has a mass equal to its relative formula mass in grams — 1 mol of O₂ is 32 g, but 1 mol of O atoms is 16 g. Always state which particle you mean."
+    },
+    {
+      "heading": "Water of crystallisation and composition by experiment",
+      "body": "**Finding the formula of a hydrate**: heat a known mass of a hydrated salt to constant mass (all water driven off), then compare moles of anhydrous salt and water.\n\n**Example 1**: 2.50 g of hydrated copper(II) sulfate (blue), CuSO₄·xH₂O, is heated to give 1.60 g of white anhydrous CuSO₄.\n- Mass of water = 0.90 g → n(H₂O) = 0.90/18 = **0.050 mol**.\n- n(CuSO₄) = 1.60/159.5 = **0.010 mol**.\n- Ratio 0.010 : 0.050 = 1 : 5 → **CuSO₄·5H₂O**.\n- Adding water back to white anhydrous CuSO₄ turns it blue — a **test for water**.\n\n**Example 2**: hydrated sodium carbonate Na₂CO₃·xH₂O contains 62.9% water by mass. Per 100 g: 37.1 g Na₂CO₃ (0.350 mol) and 62.9 g H₂O (3.49 mol) → ratio ≈ 1 : 10 → **Na₂CO₃·10H₂O** (washing soda).\n\n**Empirical formula from combustion analysis**: 0.30 g of a hydrocarbon burns to give 0.88 g CO₂ and 0.54 g H₂O.\n- C: 0.88 × 12/44 = 0.24 g → 0.020 mol.\n- H: 0.54 × 2/18 = 0.060 g → 0.060 mol.\n- Ratio C : H = 1 : 3 → empirical formula **CH₃**. If M = 30 g/mol → molecular formula **C₂H₆** (ethane).\n\n**Empirical formula from a metal oxide experiment**: 1.20 g of magnesium burned in a crucible gives 2.00 g of oxide → oxygen = 0.80 g. n(Mg) = 0.050; n(O) = 0.050 → **MgO**.\n\n**Sources of error**: incomplete heating (water remains → x too small), loss of solid by spitting, or decomposition of the anhydrous salt if overheated; lifting the crucible lid occasionally lets oxygen in but may let MgO smoke escape."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Moles",
+      "formula": "n = m ÷ M",
+      "where": ""
+    },
+    {
+      "name": "Particles",
+      "formula": "N = n × 6.02 × 10²³",
+      "where": ""
+    },
+    {
+      "name": "Gas at STP",
+      "formula": "V = n × 22.4 L",
+      "where": ""
+    },
+    {
+      "name": "Percentage",
+      "formula": "% = (mass of element ÷ M) × 100",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "A compound contains 40.0% C, 6.7% H and 53.3% O. Its molar mass is 180 g/mol. Find the empirical and molecular formulas.",
+      "solution": "Moles: C = 40.0/12 = 3.33; H = 6.7/1 = 6.7; O = 53.3/16 = 3.33.\nDivide by 3.33: C 1, H 2, O 1 → empirical formula CH₂O (mass 30).\nn = 180/30 = 6 → molecular formula C₆H₁₂O₆ (glucose)."
+    },
+    {
+      "question": "How many atoms are in 4.6 g of sodium (Na = 23)?",
+      "solution": "n = 4.6/23 = 0.20 mol. Atoms = 0.20 × 6.02 × 10²³ = 1.20 × 10²³."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-mole-concept-fc1",
+      "front": "Avogadro's number",
+      "back": "6.02 × 10²³ particles per mole."
+    },
+    {
+      "id": "chemistry-mole-concept-fc2",
+      "front": "Moles from mass",
+      "back": "n = m ÷ M."
+    },
+    {
+      "id": "chemistry-mole-concept-fc3",
+      "front": "Molar volume of a gas at STP",
+      "back": "22.4 L/mol."
+    },
+    {
+      "id": "chemistry-mole-concept-fc4",
+      "front": "Molar mass of CO₂",
+      "back": "44 g/mol."
+    },
+    {
+      "id": "chemistry-mole-concept-fc5",
+      "front": "Empirical formula",
+      "back": "Simplest whole-number ratio of atoms in a compound."
+    },
+    {
+      "id": "chemistry-mole-concept-fc6",
+      "front": "Molecular formula",
+      "back": "Actual numbers of atoms; a whole-number multiple of the empirical formula."
+    },
+    {
+      "id": "chemistry-mole-concept-fc7",
+      "front": "% composition formula",
+      "back": "(mass of element ÷ molar mass) × 100."
+    },
+    {
+      "id": "chemistry-mole-concept-fc8",
+      "front": "Avogadro's constant",
+      "back": "6.02 × 10²³ per mol."
+    },
+    {
+      "id": "chemistry-mole-concept-fc9",
+      "front": "Molar volume at STP",
+      "back": "22.4 L/mol."
+    },
+    {
+      "id": "chemistry-mole-concept-fc10",
+      "front": "Molar mass of CaCO₃",
+      "back": "100 g/mol."
+    }
+  ],
+  "questions": [
+    {
+      "text": "How many moles are in 88 g of CO₂? (C = 12, O = 16)",
+      "options": {
+        "A": "2",
+        "B": "0.5",
+        "C": "1",
+        "D": "4"
+      },
+      "answer": "A",
+      "explanation": "M = 44 g/mol; 88 ÷ 44 = 2 mol.",
+      "id": "chemistry-mole-concept-q1"
+    },
+    {
+      "text": "How many molecules are in 0.5 mol of water?",
+      "options": {
+        "A": "6.02 × 10²³",
+        "B": "1.2 × 10²⁴",
+        "C": "3.01 × 10²³",
+        "D": "9"
+      },
+      "answer": "C",
+      "explanation": "0.5 × 6.02 × 10²³ = 3.01 × 10²³.",
+      "id": "chemistry-mole-concept-q2"
+    },
+    {
+      "text": "What volume does 2 mol of oxygen gas occupy at STP?",
+      "options": {
+        "A": "11.2 L",
+        "B": "22.4 L",
+        "C": "32 L",
+        "D": "44.8 L"
+      },
+      "answer": "D",
+      "explanation": "2 × 22.4 = 44.8 L.",
+      "id": "chemistry-mole-concept-q3"
+    },
+    {
+      "text": "What is the percentage of nitrogen in NH₃? (N = 14, H = 1)",
+      "options": {
+        "A": "17.6%",
+        "B": "82.4%",
+        "C": "14%",
+        "D": "50%"
+      },
+      "answer": "B",
+      "explanation": "14/17 × 100 = 82.4%.",
+      "id": "chemistry-mole-concept-q4"
+    },
+    {
+      "text": "The empirical formula of a compound is CH₂ and its molar mass is 56 g/mol. Its molecular formula is:",
+      "options": {
+        "A": "C₄H₈",
+        "B": "C₂H₄",
+        "C": "C₃H₆",
+        "D": "C₅H₁₀"
+      },
+      "answer": "A",
+      "explanation": "56 ÷ 14 = 4 → C₄H₈.",
+      "id": "chemistry-mole-concept-q5"
+    },
+    {
+      "text": "What is the molar mass of H₂SO₄? (H = 1, S = 32, O = 16)",
+      "options": {
+        "A": "49 g/mol",
+        "B": "96 g/mol",
+        "C": "100 g/mol",
+        "D": "98 g/mol"
+      },
+      "answer": "D",
+      "explanation": "2 + 32 + 64 = 98.",
+      "id": "chemistry-mole-concept-q6"
+    },
+    {
+      "text": "The number of moles in 44 g of CO₂ is:",
+      "options": {
+        "A": "0.5",
+        "B": "1",
+        "C": "2",
+        "D": "44"
+      },
+      "answer": "B",
+      "explanation": "M = 44.",
+      "id": "chemistry-mole-concept-q7"
+    },
+    {
+      "text": "The molar mass of NaOH is:",
+      "options": {
+        "A": "39 g/mol",
+        "B": "23 g/mol",
+        "C": "56 g/mol",
+        "D": "40 g/mol"
+      },
+      "answer": "D",
+      "explanation": "23 + 16 + 1.",
+      "id": "chemistry-mole-concept-q8"
+    },
+    {
+      "text": "The volume of 2 mol of a gas at STP is:",
+      "options": {
+        "A": "22.4 L",
+        "B": "11.2 L",
+        "C": "44.8 L",
+        "D": "24 L"
+      },
+      "answer": "C",
+      "explanation": "2 × 22.4.",
+      "id": "chemistry-mole-concept-q9"
+    },
+    {
+      "text": "The percentage of oxygen in MgO (Mg = 24) is:",
+      "options": {
+        "A": "40%",
+        "B": "60%",
+        "C": "16%",
+        "D": "24%"
+      },
+      "answer": "A",
+      "explanation": "16/40.",
+      "id": "chemistry-mole-concept-q10"
+    },
+    {
+      "text": "A compound has empirical formula CH₂ and molar mass 56 g/mol. Its molecular formula is:",
+      "options": {
+        "A": "C₄H₈",
+        "B": "C₂H₄",
+        "C": "C₃H₆",
+        "D": "C₅H₁₀"
+      },
+      "answer": "A",
+      "explanation": "56/14 = 4.",
+      "id": "chemistry-mole-concept-q11"
+    },
+    {
+      "text": "How many molecules are in 0.25 mol of water?",
+      "options": {
+        "A": "6.02 × 10²³",
+        "B": "1.5 × 10²³",
+        "C": "2.4 × 10²⁴",
+        "D": "4.5 × 10²²"
+      },
+      "answer": "B",
+      "explanation": "0.25 × 6.02 × 10²³.",
+      "id": "chemistry-mole-concept-q12"
+    },
+    {
+      "id": "chemistry-mole-concept-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q96.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-mole-concept-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q29.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-mole-concept-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q30.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-mole-concept-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q38.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-mole-concept-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q59.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-mole-concept-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q98.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    }
+  ]
+}

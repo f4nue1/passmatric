@@ -1,0 +1,310 @@
+{
+  "id": "physics-logic-gates",
+  "summary": "Digital electronics: binary signals, the basic logic gates and their truth tables, and simple combinations.",
+  "keyPoints": [
+    "Digital signals have two levels: 1 (high/on) and 0 (low/off).",
+    "NOT: output is the opposite of the input. AND: 1 only if all inputs are 1. OR: 1 if any input is 1.",
+    "NAND and NOR are AND and OR followed by NOT; either can be used to build every other gate.",
+    "XOR: 1 if the inputs are different.",
+    "Logic gates are built from transistors and used in computers, alarms and control systems."
+  ],
+  "notes": [
+    {
+      "heading": "Analogue and digital",
+      "body": "Analogue signals vary continuously (a microphone signal); digital signals take only 0 or 1. Digital signals are less affected by noise and easy to store and process."
+    },
+    {
+      "heading": "Truth tables (inputs A, B)",
+      "body": "AND: 00→0, 01→0, 10→0, 11→1 (Boolean A·B)\nOR: 00→0, 01→1, 10→1, 11→1 (A + B)\nNAND: 00→1, 01→1, 10→1, 11→0\nNOR: 00→1, 01→0, 10→0, 11→0\nXOR: 00→0, 01→1, 10→1, 11→0\nNOT: 0→1, 1→0"
+    },
+    {
+      "heading": "Using gates",
+      "body": "A car alarm that sounds if a door is open OR the window is broken uses OR. A machine that runs only when the guard is closed AND the start button is pressed uses AND. Combine gates by working out the truth table step by step."
+    },
+    {
+      "heading": "Truth tables for all gates",
+      "body": "Logic gates process **binary** signals: **1** (high/on, e.g. 5 V) and **0** (low/off, 0 V).\n\n- **NOT** (inverter): output is the **opposite** of the input. 0 → 1; 1 → 0. Boolean: Q = Ā.\n- **AND**: output 1 only if **both** inputs are 1. (00→0, 01→0, 10→0, 11→1). Q = A·B.\n- **OR**: output 1 if **at least one** input is 1. (00→0, 01→1, 10→1, 11→1). Q = A + B.\n- **NAND** (NOT-AND): opposite of AND. (00→1, 01→1, 10→1, 11→0).\n- **NOR** (NOT-OR): opposite of OR. (00→1, 01→0, 10→0, 11→0).\n- **XOR** (exclusive OR): output 1 if inputs are **different**. (00→0, 01→1, 10→1, 11→0).\n- **XNOR**: output 1 if inputs are the **same**.\n\nWith n inputs there are **2ⁿ** rows in the truth table (2 inputs → 4 rows; 3 inputs → 8 rows).\n\n**NAND and NOR are 'universal' gates** — any other gate can be built from them alone (e.g. a NAND with both inputs joined acts as NOT)."
+    },
+    {
+      "heading": "Combining gates and practical systems",
+      "body": "**Combinational logic**: work through the circuit gate by gate, adding intermediate columns to the truth table.\nExample: Q = NOT(A AND B) OR C … for A = 1, B = 1, C = 0: A AND B = 1 → NOT → 0 → 0 OR 0 = **0**.\n\n**Designing a system from a description**:\n- 'A greenhouse heater turns on when it is cold **AND** it is daytime' → AND gate with a temperature sensor (via NOT if the sensor gives 1 when hot) and a light sensor.\n- 'A car alarm sounds if the door is opened **OR** the window is broken' → OR gate.\n- 'A safety machine runs only when the guard is closed **AND** the start button is pressed'.\n- 'A warning light comes on when the seat is occupied **AND** the seat belt is **NOT** fastened' → AND with a NOT on the belt input.\n\n**Sensors** provide inputs (switches, LDRs, thermistors, pressure pads); **outputs** drive LEDs, buzzers, relays and motors.\n\n**Binary addition**: a **half adder** uses an XOR (sum) and an AND (carry); computers build adders, memory (flip-flops) and processors from millions of gates."
+    },
+    {
+      "heading": "Building truth tables for combined circuits and practical alarms",
+      "body": "**Gates summary** (1 = high/on, 0 = low/off):\n- **NOT**: output is the opposite of the input.\n- **AND**: output 1 only if **all** inputs are 1.\n- **OR**: output 1 if **at least one** input is 1.\n- **NAND**: NOT-AND — output 0 only if all inputs are 1.\n- **NOR**: NOT-OR — output 1 only if all inputs are 0.\n- **XOR** (exclusive OR): output 1 if the inputs are **different**.\n\n**Method for combined circuits**: label each intermediate point (C, D…), make a column for each, and work through every input combination (2ⁿ rows for n inputs: 4 rows for 2 inputs, 8 for 3).\n\n**Example**: A and B go into an AND gate (output C); C goes into a NOT gate (output Q). This equals a **NAND** gate:\n- A = 0, B = 0 → C = 0 → Q = 1\n- A = 0, B = 1 → C = 0 → Q = 1\n- A = 1, B = 0 → C = 0 → Q = 1\n- A = 1, B = 1 → C = 1 → Q = 0\n\n**Example 2**: Q = (A OR B) AND (NOT C). Q = 1 when at least one of A, B is 1 and C is 0.\n\n**Universal gates**: any logic circuit can be built from **NAND gates only** (or NOR gates only). A NAND gate with its inputs joined acts as a NOT gate.\n\n**Practical designs**:\n- **Car warning buzzer**: sounds if the engine is on (A = 1) AND a seatbelt is NOT fastened (B = 0) → Q = A AND (NOT B).\n- **Greenhouse heater**: switches on when it is cold (temperature sensor = 0) AND it is night (light sensor = 0) → NOR gate.\n- **Burglar alarm**: sounds when the system is armed AND (door opens OR window opens).\n- **Two-switch staircase light** behaves like an XOR (or XNOR) gate.\n\n**Sensors** (LDR, thermistor, switches) feed potential dividers that give logic 0 or 1; **outputs** drive LEDs, buzzers, or relays (via transistors) for motors and mains devices.\n\n**Binary and computing**: logic gates combine into **adders**, memory (flip-flops) and processors — all digital electronics, from calculators to phones, is built from them."
+    }
+  ],
+  "examples": [
+    {
+      "question": "Complete the output of a NOR gate followed by a NOT gate for inputs A = 0, B = 1. What single gate is this combination equivalent to?",
+      "solution": "NOR(0, 1) = 0 → NOT → 1. NOT(NOR) = OR, so the combination is an OR gate."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-logic-gates-fc1",
+      "front": "NOT gate",
+      "back": "Output is the inverse of the input."
+    },
+    {
+      "id": "physics-logic-gates-fc2",
+      "front": "AND gate",
+      "back": "Output 1 only when all inputs are 1."
+    },
+    {
+      "id": "physics-logic-gates-fc3",
+      "front": "OR gate",
+      "back": "Output 1 when at least one input is 1."
+    },
+    {
+      "id": "physics-logic-gates-fc4",
+      "front": "NAND gate",
+      "back": "Output 0 only when all inputs are 1."
+    },
+    {
+      "id": "physics-logic-gates-fc5",
+      "front": "NOR gate",
+      "back": "Output 1 only when all inputs are 0."
+    },
+    {
+      "id": "physics-logic-gates-fc6",
+      "front": "XOR gate",
+      "back": "Output 1 when the inputs are different."
+    },
+    {
+      "id": "physics-logic-gates-fc7",
+      "front": "Universal gates",
+      "back": "NAND and NOR: any gate can be built from them."
+    },
+    {
+      "id": "physics-logic-gates-fc8",
+      "front": "Advantage of digital signals",
+      "back": "Less affected by noise; easy to store and process."
+    },
+    {
+      "id": "physics-logic-gates-fc9",
+      "front": "AND gate output is 1 when",
+      "back": "Both inputs are 1."
+    },
+    {
+      "id": "physics-logic-gates-fc10",
+      "front": "NOR gate output is 1 when",
+      "back": "Both inputs are 0."
+    },
+    {
+      "id": "physics-logic-gates-fc11",
+      "front": "XOR gate output is 1 when",
+      "back": "Inputs are different."
+    },
+    {
+      "id": "physics-logic-gates-fc12",
+      "front": "Rows in a truth table with 3 inputs",
+      "back": "8."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which gate gives 1 only when both inputs are 1?",
+      "options": {
+        "A": "OR",
+        "B": "NOR",
+        "C": "AND",
+        "D": "XOR"
+      },
+      "answer": "C",
+      "explanation": "That is the AND function.",
+      "id": "physics-logic-gates-q1"
+    },
+    {
+      "text": "A NOR gate has inputs A = 0, B = 0. Output?",
+      "options": {
+        "A": "1",
+        "B": "0",
+        "C": "Undefined",
+        "D": "Both"
+      },
+      "answer": "A",
+      "explanation": "OR gives 0, then NOT makes it 1.",
+      "id": "physics-logic-gates-q2"
+    },
+    {
+      "text": "A NAND gate has inputs 1 and 1. Output?",
+      "options": {
+        "A": "1",
+        "B": "0",
+        "C": "2",
+        "D": "Undefined"
+      },
+      "answer": "B",
+      "explanation": "AND gives 1; NOT makes it 0.",
+      "id": "physics-logic-gates-q3"
+    },
+    {
+      "text": "Which gate gives 1 when the inputs are different?",
+      "options": {
+        "A": "XOR",
+        "B": "AND",
+        "C": "NAND",
+        "D": "NOT"
+      },
+      "answer": "A",
+      "explanation": "Exclusive OR.",
+      "id": "physics-logic-gates-q4"
+    },
+    {
+      "text": "An alarm should ring if a door OR a window is open. Which gate is needed?",
+      "options": {
+        "A": "AND",
+        "B": "NOT",
+        "C": "OR",
+        "D": "NAND"
+      },
+      "answer": "C",
+      "explanation": "Either condition alone triggers it.",
+      "id": "physics-logic-gates-q5"
+    },
+    {
+      "text": "The output of an AND gate with inputs 1 and 0 is:",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "0",
+        "D": "undefined"
+      },
+      "answer": "C",
+      "explanation": "Both needed.",
+      "id": "physics-logic-gates-q6"
+    },
+    {
+      "text": "A NAND gate with inputs 1 and 1 gives:",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "either",
+        "D": "0"
+      },
+      "answer": "D",
+      "explanation": "NOT 1.",
+      "id": "physics-logic-gates-q7"
+    },
+    {
+      "text": "Which gate gives output 1 only when inputs differ?",
+      "options": {
+        "A": "XOR",
+        "B": "OR",
+        "C": "AND",
+        "D": "NOR"
+      },
+      "answer": "A",
+      "explanation": "Exclusive.",
+      "id": "physics-logic-gates-q8"
+    },
+    {
+      "text": "A NOT gate with input 0 gives:",
+      "options": {
+        "A": "0",
+        "B": "−1",
+        "C": "no output",
+        "D": "1"
+      },
+      "answer": "D",
+      "explanation": "Inverts.",
+      "id": "physics-logic-gates-q9"
+    },
+    {
+      "text": "An OR gate with inputs 0 and 0 gives:",
+      "options": {
+        "A": "1",
+        "B": "0",
+        "C": "2",
+        "D": "either"
+      },
+      "answer": "B",
+      "explanation": "Neither.",
+      "id": "physics-logic-gates-q10"
+    },
+    {
+      "text": "A system where a buzzer sounds if a door OR a window opens uses a(n):",
+      "options": {
+        "A": "AND gate",
+        "B": "NOT gate",
+        "C": "OR gate",
+        "D": "NAND gate"
+      },
+      "answer": "C",
+      "explanation": "Either.",
+      "id": "physics-logic-gates-q11"
+    },
+    {
+      "id": "physics-logic-gates-q12",
+      "text": "A logic gate has this truth table: A = 0, 0, 1, 1; B = 0, 1, 0, 1; X = 0, 1, 1, 1. Which gate is it?",
+      "options": {
+        "A": "NAND",
+        "B": "OR",
+        "C": "AND",
+        "D": "XOR"
+      },
+      "answer": "B",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-logic-gates-q13",
+      "text": "Which statement about a NOR gate is correct? It gives:",
+      "options": {
+        "A": "A high output when both inputs are low",
+        "B": "A low output when both inputs are low",
+        "C": "A high output when both inputs are high",
+        "D": "None of these"
+      },
+      "answer": "A",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-logic-gates-q14",
+      "text": "To get an output of 1 from the circuit shown, the inputs can be:",
+      "image": "assets/images/questions/physics/physics-g12-practice-2014-oda-q35.png",
+      "options": {
+        "A": "A = 0, B = 1, C = 0",
+        "B": "A = 1, B = 0, C = 1",
+        "C": "A = 1, B = 0, C = 0",
+        "D": "A = 1, B = 1, C = 0"
+      },
+      "answer": "B",
+      "explanation": "Output = (A OR B) AND C, so C must be 1 and at least one of A, B must be 1.",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-logic-gates-q15",
+      "text": "Four logic-gate symbols are shown. Which are the XOR gate and the NOR gate respectively?",
+      "image": "assets/images/questions/physics/physics-g12-practice-2014-oda-q36.png",
+      "options": {
+        "A": "1 and 2",
+        "B": "2 and 3",
+        "C": "3 and 4",
+        "D": "1 and 4"
+      },
+      "answer": "B",
+      "explanation": "(2) is XOR (OR shape with an extra curve); (3) is NOR (OR shape with a bubble).",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-logic-gates-q16",
+      "text": "A system of logic gates is shown. To get a high output (1) at Z, we must have:",
+      "image": "assets/images/questions/physics/physics-g12-practice-2014-oda-q40.png",
+      "options": {
+        "A": "X = 0, Y = 1",
+        "B": "X = 1, Y = 1",
+        "C": "X = 1, Y = 0",
+        "D": "X = 0, Y = 0"
+      },
+      "answer": "D",
+      "explanation": "The last gate is a NOR gate, which gives 1 only when both inputs are 0.",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "id": "physics-elasticity",
+  "summary": "How solids stretch and return to shape: Hooke's law, stress, strain and Young's modulus.",
+  "keyPoints": [
+    "An elastic material returns to its original shape when the force is removed; a plastic material does not.",
+    "Hooke's law: extension is proportional to force, F = kx, up to the limit of proportionality.",
+    "Beyond the elastic limit the material is permanently deformed.",
+    "Stress = F ÷ A (Pa); strain = extension ÷ original length (no unit).",
+    "Young's modulus Y = stress ÷ strain measures the stiffness of a material."
+  ],
+  "notes": [
+    {
+      "heading": "Hooke's law",
+      "body": "F = kx, where k is the spring constant (N/m) and x the extension. A stiff spring has a large k.\n\nOn a force–extension graph, Hooke's law gives a straight line through the origin. The point where the line starts to curve is the limit of proportionality. Past the elastic limit the spring will not go back to its original length."
+    },
+    {
+      "heading": "Stress, strain and Young's modulus",
+      "body": "Stress σ = F ÷ A (unit Pa = N/m²).\nStrain ε = ΔL ÷ L (no unit).\nYoung's modulus Y = σ ÷ ε = FL ÷ (AΔL).\n\nSteel has a much higher Young's modulus than rubber, so it stretches far less under the same stress."
+    },
+    {
+      "heading": "Energy stored",
+      "body": "The work done stretching a spring is stored as elastic potential energy: E = ½kx² = ½Fx (the area under the force–extension graph)."
+    },
+    {
+      "heading": "Force–extension graphs and spring combinations",
+      "body": "**Hooke's law**: F = kx (within the **limit of proportionality**). k = spring constant (N/m) — a stiffer spring has a larger k.\n\n**Force–extension graph**:\n- Straight line through the origin up to the **limit of proportionality**; gradient = k.\n- **Elastic limit**: beyond this, the material does not return to its original length (**plastic/permanent deformation**).\n- **Yield point**: large extension for little extra force.\n- **Breaking point** (ultimate tensile strength).\n\n**Elastic potential energy** stored = area under the F–x graph = **½kx² = ½Fx**.\nExample: a spring (k = 200 N/m) stretched 0.1 m stores ½ × 200 × 0.01 = **1 J**.\n\n**Springs in series** (end to end): 1/k = 1/k₁ + 1/k₂ — combination is **less stiff** (two identical springs: k/2, extension doubles).\n**Springs in parallel** (side by side): k = k₁ + k₂ — **stiffer** (two identical: 2k, extension halves).\n\n**Materials**: **ductile** (copper — can be drawn into wires; large plastic region), **brittle** (glass, cast iron — break without plastic deformation), **elastic** (rubber — large extension, not Hookean), **plastic** (clay, plasticine)."
+    },
+    {
+      "heading": "Hooke's law experiments and the elastic limit",
+      "body": "**Hooke's law**: the extension of a spring (or wire) is **directly proportional** to the load, provided the **limit of proportionality** is not exceeded: **F = kx**, where k is the **spring constant** (N/m) — a measure of stiffness.\n\n**Experiment**:\n1. Hang a spring from a clamp next to a vertical metre rule; record the original length (use a pointer to avoid parallax).\n2. Add masses one at a time (e.g. 100 g = 1 N), recording the new length each time; extension = new length − original length.\n3. Remove the loads to check the spring returns to its original length.\n4. Plot force (y-axis) against extension (x-axis): a **straight line through the origin** confirms Hooke's law; the **gradient = k**.\n\n**Example**: a 4 N load stretches a spring by 2 cm (0.02 m) → k = 4/0.02 = **200 N/m**. A 6 N load would stretch it 3 cm (if within the limit).\n\n**Key points on the graph**:\n- **Limit of proportionality**: beyond it the graph curves — Hooke's law no longer applies.\n- **Elastic limit**: beyond it the material does **not** return to its original length — **permanent (plastic) deformation**.\n- **Yield point** (for metals): large extension for little extra force.\n- **Breaking point (ultimate tensile stress)**: the material snaps.\n\n**Elastic** materials return to their original shape (rubber band, spring, steel within limits); **plastic** materials stay deformed (clay, plasticine, chewing gum); **brittle** materials break with little deformation (glass, cast iron, chalk); **ductile** materials can be drawn into wires (copper, gold)."
+    },
+    {
+      "heading": "Springs in series and parallel; stress–strain worked example",
+      "body": "**Springs in series** (one below the other): each spring carries the full load, so extensions add → the combination is **less stiff**: 1/k = 1/k₁ + 1/k₂. Two identical springs (k each) → k/2: double the extension.\n\n**Springs in parallel** (side by side, sharing the load): the extensions are equal and forces add → **stiffer**: k = k₁ + k₂. Two identical springs → 2k: half the extension.\n\n**Example**: two springs, each k = 100 N/m, carry a 10 N load. Series: k = 50 N/m → extension = **0.2 m**. Parallel: k = 200 N/m → extension = **0.05 m**.\n\n**Stress, strain and Young's modulus** (for wires):\n- Stress σ = F/A (N/m² = Pa); strain ε = ΔL/L (no units); Young's modulus **E = σ/ε = FL/(AΔL)**.\n- Example: a steel wire 2.0 m long with cross-sectional area 1.0 × 10⁻⁶ m² stretches 1.0 mm under 100 N. Stress = 1.0 × 10⁸ Pa; strain = 5.0 × 10⁻⁴ → **E = 2.0 × 10¹¹ Pa** (typical for steel).\n- Rubber has E ≈ 10⁶–10⁷ Pa (very stretchy); diamond about 10¹² Pa.\n\n**Elastic potential energy**: E = ½Fx = **½kx²** (area under the force–extension graph). A spring with k = 200 N/m stretched 0.1 m stores ½ × 200 × 0.01 = **1 J**.\n\n**Applications**: car and bicycle suspension springs, mattresses, weighing scales (spring balances, newton meters), bungee cords, trampolines, catapults (slings), earthquake-resistant building supports, and bridges designed to stay within their elastic limit."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Hooke's law",
+      "formula": "F = kx",
+      "where": ""
+    },
+    {
+      "name": "Stress",
+      "formula": "σ = F ÷ A",
+      "where": "Pa"
+    },
+    {
+      "name": "Strain",
+      "formula": "ε = ΔL ÷ L",
+      "where": ""
+    },
+    {
+      "name": "Young's modulus",
+      "formula": "Y = σ ÷ ε",
+      "where": "Pa"
+    },
+    {
+      "name": "Elastic energy",
+      "formula": "E = ½kx²",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "A spring extends by 4 cm under a 2 N load. Find its spring constant and the extension under 5 N (within the limit).",
+      "solution": "k = 2/0.04 = 50 N/m. x = 5/50 = 0.1 m = 10 cm."
+    },
+    {
+      "question": "A steel wire 2 m long with cross-sectional area 1 × 10⁻⁶ m² stretches 1 mm under a 100 N load. Find the stress, strain and Young's modulus.",
+      "solution": "Stress = 100/1 × 10⁻⁶ = 1 × 10⁸ Pa. Strain = 0.001/2 = 5 × 10⁻⁴. Y = 1 × 10⁸/5 × 10⁻⁴ = 2 × 10¹¹ Pa."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-elasticity-fc1",
+      "front": "Hooke's law",
+      "back": "F = kx, within the limit of proportionality."
+    },
+    {
+      "id": "physics-elasticity-fc2",
+      "front": "Spring constant",
+      "back": "k = F ÷ x, unit N/m."
+    },
+    {
+      "id": "physics-elasticity-fc3",
+      "front": "Elastic limit",
+      "back": "The point beyond which a material does not return to its original shape."
+    },
+    {
+      "id": "physics-elasticity-fc4",
+      "front": "Stress",
+      "back": "Force ÷ cross-sectional area (Pa)."
+    },
+    {
+      "id": "physics-elasticity-fc5",
+      "front": "Strain",
+      "back": "Extension ÷ original length (no unit)."
+    },
+    {
+      "id": "physics-elasticity-fc6",
+      "front": "Young's modulus",
+      "back": "Stress ÷ strain."
+    },
+    {
+      "id": "physics-elasticity-fc7",
+      "front": "Elastic energy stored in a spring",
+      "back": "½kx²."
+    },
+    {
+      "id": "physics-elasticity-fc8",
+      "front": "Elastic potential energy",
+      "back": "½kx²."
+    },
+    {
+      "id": "physics-elasticity-fc9",
+      "front": "Two identical springs in parallel",
+      "back": "Spring constant doubles."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A spring stretches 4 cm under a 2 N load. What is its spring constant?",
+      "options": {
+        "A": "0.5 N/m",
+        "B": "50 N/m",
+        "C": "8 N/m",
+        "D": "200 N/m"
+      },
+      "answer": "B",
+      "explanation": "k = F ÷ x = 2 ÷ 0.04 = 50 N/m.",
+      "id": "physics-elasticity-q1"
+    },
+    {
+      "text": "Using the same spring (k = 50 N/m), what force gives an extension of 10 cm?",
+      "options": {
+        "A": "0.5 N",
+        "B": "50 N",
+        "C": "5 N",
+        "D": "500 N"
+      },
+      "answer": "C",
+      "explanation": "F = kx = 50 × 0.1 = 5 N.",
+      "id": "physics-elasticity-q2"
+    },
+    {
+      "text": "Strain has which unit?",
+      "options": {
+        "A": "N/m²",
+        "B": "N/m",
+        "C": "m",
+        "D": "None"
+      },
+      "answer": "D",
+      "explanation": "Strain is a ratio of two lengths.",
+      "id": "physics-elasticity-q3"
+    },
+    {
+      "text": "A wire is loaded past its elastic limit. When the load is removed, the wire:",
+      "options": {
+        "A": "returns to its original length",
+        "B": "becomes shorter than before",
+        "C": "breaks immediately",
+        "D": "stays permanently longer"
+      },
+      "answer": "D",
+      "explanation": "Beyond the elastic limit the deformation is permanent (plastic).",
+      "id": "physics-elasticity-q4"
+    },
+    {
+      "text": "A force of 100 N acts on a wire of cross-section 2 × 10⁻⁶ m². What is the stress?",
+      "options": {
+        "A": "2 × 10⁻⁴ Pa",
+        "B": "5 × 10⁷ Pa",
+        "C": "200 Pa",
+        "D": "5 × 10⁻⁸ Pa"
+      },
+      "answer": "B",
+      "explanation": "σ = F ÷ A = 100 ÷ (2 × 10⁻⁶) = 5 × 10⁷ Pa.",
+      "id": "physics-elasticity-q5"
+    },
+    {
+      "text": "A spring with k = 100 N/m is stretched 0.05 m. Force needed:",
+      "options": {
+        "A": "5 N",
+        "B": "2 000 N",
+        "C": "0.5 N",
+        "D": "50 N"
+      },
+      "answer": "A",
+      "explanation": "kx.",
+      "id": "physics-elasticity-q6"
+    },
+    {
+      "text": "Energy stored in that spring:",
+      "options": {
+        "A": "0.25 J",
+        "B": "0.125 J",
+        "C": "2.5 J",
+        "D": "5 J"
+      },
+      "answer": "B",
+      "explanation": "½ × 100 × 0.0025.",
+      "id": "physics-elasticity-q7"
+    },
+    {
+      "text": "Two identical springs (k each) in series have combined constant:",
+      "options": {
+        "A": "2k",
+        "B": "k",
+        "C": "k²",
+        "D": "k/2"
+      },
+      "answer": "D",
+      "explanation": "Less stiff.",
+      "id": "physics-elasticity-q8"
+    },
+    {
+      "text": "A material that breaks without plastic deformation is:",
+      "options": {
+        "A": "ductile",
+        "B": "elastic",
+        "C": "brittle",
+        "D": "malleable"
+      },
+      "answer": "C",
+      "explanation": "Brittle.",
+      "id": "physics-elasticity-q9"
+    },
+    {
+      "text": "The gradient of a force–extension graph gives:",
+      "options": {
+        "A": "spring constant",
+        "B": "energy",
+        "C": "strain",
+        "D": "stress"
+      },
+      "answer": "A",
+      "explanation": "k.",
+      "id": "physics-elasticity-q10"
+    },
+    {
+      "text": "Young's modulus is:",
+      "options": {
+        "A": "stress × strain",
+        "B": "force ÷ extension",
+        "C": "strain ÷ stress",
+        "D": "stress ÷ strain"
+      },
+      "answer": "D",
+      "explanation": "Y = σ/ε.",
+      "id": "physics-elasticity-q11"
+    },
+    {
+      "id": "physics-elasticity-q12",
+      "text": "An aluminum wire of initial length 2.0 m where increased by 2.0 cm in its length being on application of a force of 9.0 N. What is the strain energy of the material?",
+      "options": {
+        "A": "0.18 J",
+        "B": "0.9 J",
+        "C": "9.0 ×10-2 J",
+        "D": "4.5 × 10-2J"
+      },
+      "answer": "C",
+      "explanation": "Strain energy = ½FΔL = ½ × 9.0 × 0.020 = 9.0 × 10⁻² J.",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-elasticity-q13",
+      "text": "A force of 100 N stretches a spring that obeys Hooke's law by 50 cm. How much work is done in stretching it?",
+      "options": {
+        "A": "500 J",
+        "B": "50 J",
+        "C": "25 J",
+        "D": "0 J"
+      },
+      "answer": "C",
+      "explanation": "W = ½Fx = ½ × 100 × 0.5 = 25 J.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-elasticity-q14",
+      "text": "A spring of constant 75 N/m is stretched by 20 cm. How much energy is stored?",
+      "options": {
+        "A": "15 J",
+        "B": "750 J",
+        "C": "1.5 J",
+        "D": "150 J"
+      },
+      "answer": "C",
+      "explanation": "½ × 75 × 0.2² = 1.5 J.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-elasticity-q15",
+      "text": "Strain is defined as the ratio of:",
+      "options": {
+        "A": "Extension to original length",
+        "B": "Force to area",
+        "C": "Stress to Young's modulus",
+        "D": "Tension to applied force"
+      },
+      "answer": "A",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-elasticity-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q25.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "Y = FL/(AΔL) = 5000 × 4/(0.5 × 10⁻⁴ × 0.002) = 2 × 10¹¹ N/m².",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-elasticity-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q27.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    }
+  ]
+}

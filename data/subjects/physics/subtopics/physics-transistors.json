@@ -1,0 +1,283 @@
+{
+  "id": "physics-transistors",
+  "summary": "Bipolar junction transistors: structure, how they work, and their use as switches and amplifiers.",
+  "keyPoints": [
+    "A transistor has three terminals: emitter, base and collector; types are npn and pnp.",
+    "A small base current controls a much larger collector current: I_E = I_B + I_C.",
+    "Current gain β = I_C ÷ I_B (often 50–300).",
+    "As a switch: zero base current = OFF; enough base current = fully ON (saturation).",
+    "As an amplifier: small input signals at the base become large output signals at the collector."
+  ],
+  "notes": [
+    {
+      "heading": "Structure",
+      "body": "An npn transistor is a thin p-type base sandwiched between an n-type emitter and an n-type collector. The base–emitter junction is forward biased and the collector–base junction reverse biased in normal operation."
+    },
+    {
+      "heading": "Currents",
+      "body": "I_E = I_B + I_C. With β = 100 and I_B = 20 μA: I_C = 2 mA, I_E = 2.02 mA."
+    },
+    {
+      "heading": "Transistor as a switch",
+      "body": "Used in automatic circuits: a light-dependent resistor (LDR) in a potential divider at the base can switch on a street lamp when it gets dark; a thermistor can switch on a fan or alarm when it gets hot. Computer chips contain billions of transistor switches."
+    },
+    {
+      "heading": "Transistor as an amplifier",
+      "body": "In a common-emitter amplifier a small change in base current gives a large change in collector current and output voltage. Used in radios, microphones and hearing aids."
+    },
+    {
+      "heading": "Transistor operation and gain",
+      "body": "A **bipolar junction transistor (BJT)** has three layers — **NPN** or **PNP** — and three terminals: **emitter (E)**, **base (B)**, **collector (C)**. The base is very **thin and lightly doped**.\n\n**Operation (NPN)**: a small **base current (I_B)** controls a much larger **collector current (I_C)**.\n- **I_E = I_B + I_C**.\n- **Current gain** β (h_FE) = I_C/I_B, typically **50–300**.\n- Example: I_B = 20 µA, β = 150 → I_C = **3 mA**; I_E = 3.02 mA.\n- The base–emitter junction must be **forward biased** (V_BE ≈ 0.7 V for silicon) for the transistor to turn on.\n\n**Field-effect transistors (MOSFETs)** are controlled by voltage rather than current and are used by the billions in microchips — a modern phone processor contains over 10 billion transistors.\n\n**History**: invented at Bell Labs in **1947** (Bardeen, Brattain, Shockley), replacing bulky vacuum tubes and making portable electronics possible."
+    },
+    {
+      "heading": "Transistor as a switch and amplifier",
+      "body": "**As a switch**:\n- **OFF**: V_BE < 0.7 V → no base current → no collector current (like an open switch).\n- **ON (saturated)**: enough base current → maximum collector current flows (closed switch).\n- With a **potential divider** of a resistor and a sensor at the base:\n  - **LDR** → automatic **street light** (turns on in the dark when LDR resistance rises).\n  - **Thermistor** → **fire alarm** or overheating warning (turns on when hot).\n  - Moisture sensor → automatic irrigation or rain alarm.\n- A **relay** in the collector circuit lets the transistor switch high-power devices (motors, mains lamps); a protective diode across the relay coil prevents damage.\n\n**As an amplifier**:\n- Biased in its active region (between off and saturation), a small changing input signal at the base produces a larger changing output at the collector — **voltage gain** = ΔV_out/ΔV_in.\n- In a common-emitter amplifier the output is **inverted** (180° out of phase).\n- Used in radios, microphones, hearing aids, loudspeakers, phones.\n\nTransistors are the building blocks of **logic gates**, memory and microprocessors."
+    },
+    {
+      "heading": "Transistor sensor circuits worked through",
+      "body": "A bipolar **NPN transistor** has three terminals: **base (B)**, **collector (C)** and **emitter (E)**. A small base current Iʙ controls a much larger collector current Iᴄ: **Iᴄ = βIʙ** (β or h_FE = current gain, typically 50–300) and **Iᴇ = Iʙ + Iᴄ**.\n- The transistor switches **on** when the base–emitter voltage exceeds about **0.7 V** (silicon).\n\n**Example — gain**: β = 100 and Iʙ = 50 µA → Iᴄ = **5 mA**; Iᴇ = 5.05 mA.\n\n**Example — base resistor**: a transistor must switch a relay needing Iᴄ = 60 mA, with β = 120, from a 5 V signal. Iʙ needed = 60/120 = 0.5 mA; to make sure it is fully on, use about twice this (1 mA). Rʙ = (5 − 0.7)/0.001 = **4.3 kΩ**.\n\n**Light-operated switch (automatic street light)**:\n- A **potential divider** made from an **LDR** and a fixed resistor feeds the base.\n- With the LDR in the **lower** arm (between base and emitter/0 V): in bright light the LDR's resistance is low, so the base voltage is low → transistor **off** → lamp off. In darkness the LDR's resistance rises, the base voltage rises above 0.7 V → transistor **on** → lamp (or relay for a mains lamp) switches **on**.\n- Swapping the LDR and resistor makes a circuit that switches on in **bright** light.\n\n**Temperature-operated switch (fire alarm)**: a **thermistor** in the **upper** arm: when it gets hot its resistance falls, the base voltage rises, and the transistor switches on a buzzer.\n\n**Moisture sensor**: two probes in soil; wet soil conducts, changing the base voltage — can control irrigation pumps.\n\n**Protective diode**: when a transistor switches a relay coil, a diode connected in reverse across the coil protects the transistor from the high back-emf when the current stops.\n\n**Amplifier**: biased so it works in the active region, a transistor makes a small varying input signal (from a microphone) into a larger copy at the output (to a loudspeaker). Voltage gain = output voltage change ÷ input voltage change.\n\n**Integrated circuits (chips)** contain billions of microscopic transistors — the basis of phones and computers."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Transistor currents",
+      "formula": "I_E = I_B + I_C",
+      "where": ""
+    },
+    {
+      "name": "Current gain",
+      "formula": "β = I_C ÷ I_B",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "A transistor has a current gain of 200. If the collector current is 10 mA, find the base and emitter currents.",
+      "solution": "I_B = I_C/β = 10/200 = 0.05 mA = 50 µA. I_E = 10 + 0.05 = 10.05 mA."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-transistors-fc1",
+      "front": "Three terminals of a transistor",
+      "back": "Emitter, base, collector."
+    },
+    {
+      "id": "physics-transistors-fc2",
+      "front": "Current relation",
+      "back": "I_E = I_B + I_C."
+    },
+    {
+      "id": "physics-transistors-fc3",
+      "front": "Current gain",
+      "back": "β = I_C ÷ I_B."
+    },
+    {
+      "id": "physics-transistors-fc4",
+      "front": "Two main uses of transistors",
+      "back": "As switches and as amplifiers."
+    },
+    {
+      "id": "physics-transistors-fc5",
+      "front": "Transistor switch OFF condition",
+      "back": "No (or very small) base current."
+    },
+    {
+      "id": "physics-transistors-fc6",
+      "front": "Sensor used with a transistor to switch on a lamp at night",
+      "back": "A light-dependent resistor (LDR)."
+    },
+    {
+      "id": "physics-transistors-fc7",
+      "front": "Two types of bipolar transistor",
+      "back": "npn and pnp."
+    },
+    {
+      "id": "physics-transistors-fc8",
+      "front": "Three terminals of a BJT",
+      "back": "Emitter, base, collector."
+    },
+    {
+      "id": "physics-transistors-fc9",
+      "front": "Current relationship in a transistor",
+      "back": "I_E = I_B + I_C."
+    },
+    {
+      "id": "physics-transistors-fc10",
+      "front": "Current gain β",
+      "back": "I_C/I_B."
+    },
+    {
+      "id": "physics-transistors-fc11",
+      "front": "Base–emitter voltage to switch on (Si)",
+      "back": "About 0.7 V."
+    },
+    {
+      "id": "physics-transistors-fc12",
+      "front": "Sensor for an automatic street light",
+      "back": "LDR (light-dependent resistor)."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A transistor has I_B = 50 μA and I_C = 5 mA. Its current gain is:",
+      "options": {
+        "A": "100",
+        "B": "10",
+        "C": "250",
+        "D": "0.01"
+      },
+      "answer": "A",
+      "explanation": "β = 5 mA ÷ 0.05 mA = 100.",
+      "id": "physics-transistors-q1"
+    },
+    {
+      "text": "If I_B = 0.1 mA and I_C = 9.9 mA, the emitter current is:",
+      "options": {
+        "A": "9.8 mA",
+        "B": "10 mA",
+        "C": "99 mA",
+        "D": "0.1 mA"
+      },
+      "answer": "B",
+      "explanation": "I_E = I_B + I_C = 10 mA.",
+      "id": "physics-transistors-q2"
+    },
+    {
+      "text": "The middle layer of an npn transistor is the:",
+      "options": {
+        "A": "emitter",
+        "B": "collector",
+        "C": "gate",
+        "D": "base"
+      },
+      "answer": "D",
+      "explanation": "The thin p-type base sits between the two n-type regions.",
+      "id": "physics-transistors-q3"
+    },
+    {
+      "text": "A transistor used to switch on a street lamp at dusk would be controlled by:",
+      "options": {
+        "A": "a thermistor",
+        "B": "a fuse",
+        "C": "a capacitor only",
+        "D": "an LDR"
+      },
+      "answer": "D",
+      "explanation": "An LDR's resistance changes with light level.",
+      "id": "physics-transistors-q4"
+    },
+    {
+      "text": "A transistor amplifier:",
+      "options": {
+        "A": "creates energy",
+        "B": "uses a small input signal to control a larger output",
+        "C": "converts AC to DC",
+        "D": "stores charge"
+      },
+      "answer": "B",
+      "explanation": "The energy comes from the power supply; the input controls it.",
+      "id": "physics-transistors-q5"
+    },
+    {
+      "text": "In a transistor, I_B = 0.1 mA and I_C = 10 mA. Gain:",
+      "options": {
+        "A": "10",
+        "B": "100",
+        "C": "1 000",
+        "D": "0.01"
+      },
+      "answer": "B",
+      "explanation": "10/0.1.",
+      "id": "physics-transistors-q6"
+    },
+    {
+      "text": "The emitter current equals:",
+      "options": {
+        "A": "I_B + I_C",
+        "B": "I_B − I_C",
+        "C": "I_B × I_C",
+        "D": "I_C only"
+      },
+      "answer": "A",
+      "explanation": "KCL.",
+      "id": "physics-transistors-q7"
+    },
+    {
+      "text": "A transistor acts as a switch by being driven between:",
+      "options": {
+        "A": "forward and reverse",
+        "B": "AC and DC",
+        "C": "high and low frequency",
+        "D": "cut-off and saturation"
+      },
+      "answer": "D",
+      "explanation": "Off and on.",
+      "id": "physics-transistors-q8"
+    },
+    {
+      "text": "For an automatic night light, the sensor in the potential divider is a(n):",
+      "options": {
+        "A": "thermistor",
+        "B": "diode",
+        "C": "LDR",
+        "D": "capacitor"
+      },
+      "answer": "C",
+      "explanation": "Light.",
+      "id": "physics-transistors-q9"
+    },
+    {
+      "text": "The transistor was invented in:",
+      "options": {
+        "A": "1847",
+        "B": "1947",
+        "C": "1987",
+        "D": "1907"
+      },
+      "answer": "B",
+      "explanation": "Bell Labs.",
+      "id": "physics-transistors-q10"
+    },
+    {
+      "text": "The base region of a BJT is:",
+      "options": {
+        "A": "thin and lightly doped",
+        "B": "thick and heavily doped",
+        "C": "made of metal",
+        "D": "insulating"
+      },
+      "answer": "A",
+      "explanation": "Thin.",
+      "id": "physics-transistors-q11"
+    },
+    {
+      "id": "physics-transistors-q12",
+      "text": "An n–p–n transistor conducts when:",
+      "options": {
+        "A": "Both collector and emitter are positive with respect to the base",
+        "B": "The collector is positive and the emitter is negative with respect to the base",
+        "C": "The collector is positive and the emitter is at the same potential as the base",
+        "D": "Both collector and emitter are negative with respect to the base"
+      },
+      "answer": "B",
+      "explanation": "The base–emitter junction is forward biased and the collector–base junction is reverse biased.",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-transistors-q13",
+      "text": "For an n–p–n transistor in common-emitter configuration, which statements are true? (a) The emitter is more heavily doped than the collector. (b) The emitter and collector can be interchanged. (c) The base is very thin but heavily doped. (d) Conventional current flows from base to emitter.",
+      "options": {
+        "A": "a and d",
+        "B": "a and b",
+        "C": "b and c",
+        "D": "c and d"
+      },
+      "answer": "A",
+      "explanation": "The base is thin and lightly doped, and the emitter and collector are not interchangeable.",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    }
+  ]
+}

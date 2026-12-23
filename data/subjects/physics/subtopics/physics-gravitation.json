@@ -1,0 +1,685 @@
+{
+  "id": "physics-gravitation",
+  "summary": "Newton's law of universal gravitation, the gravitational field g, Kepler's laws and satellite orbits.",
+  "keyPoints": [
+    "Every two masses attract: F = Gm₁m₂ ÷ r², with G = 6.67 × 10⁻¹¹ N·m²/kg².",
+    "Gravitational force follows an inverse-square law: double the distance, a quarter of the force.",
+    "Field strength at a planet's surface g = GM ÷ R²; it decreases with height.",
+    "Kepler: orbits are ellipses with the Sun at a focus; a planet sweeps equal areas in equal times; T² ∝ r³.",
+    "Orbital speed of a satellite v = √(GM ÷ r); escape speed v = √(2GM ÷ R)."
+  ],
+  "notes": [
+    {
+      "heading": "Newton's law of gravitation",
+      "body": "F = Gm₁m₂ ÷ r², where r is the distance between the centres. The force is always attractive and acts along the line joining the masses.\n\nG is tiny, so the force between everyday objects is too small to notice; it is only large when one mass is huge, like a planet."
+    },
+    {
+      "heading": "Gravitational field strength",
+      "body": "g = F ÷ m = GM ÷ r². At the Earth's surface g ≈ 9.8 N/kg. At a height equal to the Earth's radius (r = 2R), g falls to a quarter, about 2.45 N/kg.\n\ng is slightly larger at the poles than at the equator because the Earth is slightly flattened and spins."
+    },
+    {
+      "heading": "Kepler's laws",
+      "body": "1. Planets move in ellipses with the Sun at one focus.\n2. The line from Sun to planet sweeps equal areas in equal times, so a planet moves fastest when nearest the Sun.\n3. T² ∝ r³: planets further out take much longer to orbit."
+    },
+    {
+      "heading": "Satellites",
+      "body": "For a circular orbit, gravity provides the centripetal force: GMm/r² = mv²/r → v = √(GM/r). A geostationary satellite orbits above the equator with a 24-hour period, so it stays over the same place (useful for TV and communications).\n\nEscape speed from Earth's surface is about 11.2 km/s."
+    },
+    {
+      "heading": "Gravitational calculations",
+      "body": "**Newton's law**: F = Gm₁m₂/r², G = 6.67 × 10⁻¹¹ N·m²/kg².\n- **Inverse square law**: doubling the distance between centres makes the force **¼**; tripling → **1/9**.\n\n**g at the surface**: g = GM/R² (Earth: M = 6.0 × 10²⁴ kg, R = 6.4 × 10⁶ m → g ≈ 9.8 m/s²).\n**g at height h**: g' = GM/(R + h)² = g × R²/(R + h)². At h = R (12 800 km from the centre), g' = g/4 ≈ 2.45 m/s².\n\n**Weight on other bodies**: Moon g ≈ 1.6 m/s² (about 1/6 of Earth's) → a 60 kg person weighs 600 N on Earth (g = 10) but ~96 N on the Moon. **Mass stays 60 kg**.\n\n**Orbital speed** of a satellite at radius r: **v = √(GM/r)**; period **T = 2πr/v**. **Kepler's third law**: T² ∝ r³ (T² = 4π²r³/GM).\n\n**Geostationary satellites**: T = 24 h, orbit above the equator at ~36 000 km altitude, appear fixed in the sky — used for TV and communications. Ethiopia launched its first satellite, **ETRSS-1** (an Earth-observation satellite in low orbit), in **2019**.\n\n**Escape velocity**: v = √(2GM/R) ≈ **11.2 km/s** for Earth."
+    },
+    {
+      "heading": "Orbits, escape velocity and weightlessness",
+      "body": "**Orbital speed**: for a satellite in a circular orbit of radius r, gravity provides the centripetal force: GMm/r² = mv²/r → **v = √(GM/r)**. The satellite's mass does not matter.\n\n**Orbital period**: T = 2πr/v → **T² = (4π²/GM) r³** (Kepler's third law: T² ∝ r³).\n\n**Example**: a satellite orbits 600 km above Earth (R_E = 6 400 km → r = 7.0 × 10⁶ m; GM = 4.0 × 10¹⁴ N·m²/kg).\n- v = √(4.0 × 10¹⁴/7.0 × 10⁶) ≈ **7.6 km/s**.\n- T = 2π × 7.0 × 10⁶/7 560 ≈ 5 800 s ≈ **97 minutes**.\n\n**Geostationary satellites**: orbit above the equator with T = **24 h**, at about **36 000 km** altitude (r ≈ 42 000 km) — they stay above the same point, ideal for TV broadcasting and communications. **Ethiopia's** first satellite, **ETRSS-1** (2019), and **ET-SMART-RSS** (2020) are low-Earth-orbit observation satellites for agriculture, weather and environmental monitoring.\n\n**Escape velocity**: the minimum launch speed to escape a planet's gravity completely: **v_esc = √(2GM/R)** ≈ **11.2 km/s** for Earth (√2 times the orbital speed at the surface). The Moon's escape velocity is only 2.4 km/s, which is why it has almost no atmosphere.\n\n**Gravitational potential energy** for large distances: U = −GMm/r (zero at infinity, negative everywhere else).\n\n**Weightlessness in orbit**: astronauts are not beyond gravity (g at 400 km is still about 8.7 m/s²); they and their spacecraft are in **continuous free fall** around Earth, so there is no normal force and they feel weightless.\n\n**Variation of g**: g decreases with height (g ∝ 1/r²) and is slightly less at the equator than the poles (Earth's rotation and bulge). On high ground such as the Ethiopian highlands, g is very slightly smaller than at sea level."
+    },
+    {
+      "heading": "Exam focus: gravitation formulas",
+      "body": "- F = Gm₁m₂/r², G = 6.67 × 10⁻¹¹ N·m²/kg².\n- g = GM/R² at the surface; g at height h = GM/(R + h)².\n- Orbital speed v = √(GM/r); period T² ∝ r³.\n- Escape velocity √(2GM/R).\n- Doubling distance → force falls to one quarter."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Universal gravitation",
+      "formula": "F = G m₁ m₂ ÷ r²",
+      "where": "G = 6.67 × 10⁻¹¹ N·m²/kg²"
+    },
+    {
+      "name": "Field strength",
+      "formula": "g = GM ÷ r²",
+      "where": ""
+    },
+    {
+      "name": "Orbital speed",
+      "formula": "v = √(GM ÷ r)",
+      "where": ""
+    },
+    {
+      "name": "Kepler's third law",
+      "formula": "T² ∝ r³",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "Two 1 000 kg masses are 2 m apart. Find the gravitational force between them.",
+      "solution": "F = 6.67 × 10⁻¹¹ × 1 000 × 1 000 / 2² = 6.67 × 10⁻⁵/4 ≈ 1.67 × 10⁻⁵ N (tiny)."
+    },
+    {
+      "question": "A planet has twice Earth's mass and twice its radius. Find g on its surface (g_E = 10 m/s²).",
+      "solution": "g = GM/R² → g_P = G(2M)/(2R)² = (2/4) × g_E = 5 m/s²."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-gravitation-fc1",
+      "front": "Law of universal gravitation",
+      "back": "F = Gm₁m₂ ÷ r²."
+    },
+    {
+      "id": "physics-gravitation-fc2",
+      "front": "Value of G",
+      "back": "6.67 × 10⁻¹¹ N·m²/kg²."
+    },
+    {
+      "id": "physics-gravitation-fc3",
+      "front": "Effect of doubling separation on gravitational force",
+      "back": "Force becomes one quarter."
+    },
+    {
+      "id": "physics-gravitation-fc4",
+      "front": "g at a planet's surface",
+      "back": "g = GM ÷ R²."
+    },
+    {
+      "id": "physics-gravitation-fc5",
+      "front": "Kepler's first law",
+      "back": "Planets orbit in ellipses with the Sun at one focus."
+    },
+    {
+      "id": "physics-gravitation-fc6",
+      "front": "Kepler's second law",
+      "back": "Equal areas are swept in equal times."
+    },
+    {
+      "id": "physics-gravitation-fc7",
+      "front": "Kepler's third law",
+      "back": "T² ∝ r³."
+    },
+    {
+      "id": "physics-gravitation-fc8",
+      "front": "Geostationary satellite",
+      "back": "Period 24 h, above the equator, appears fixed over one place."
+    },
+    {
+      "id": "physics-gravitation-fc9",
+      "front": "Universal gravitational constant",
+      "back": "6.67 × 10⁻¹¹ N·m²/kg²."
+    },
+    {
+      "id": "physics-gravitation-fc10",
+      "front": "Period of a geostationary satellite",
+      "back": "24 hours."
+    },
+    {
+      "id": "physics-gravitation-fc11",
+      "front": "Ethiopia's first satellite",
+      "back": "ETRSS-1 (2019)."
+    }
+  ],
+  "questions": [
+    {
+      "text": "The distance between two masses is tripled. The gravitational force becomes:",
+      "options": {
+        "A": "3 times larger",
+        "B": "1/9 as large",
+        "C": "1/3 as large",
+        "D": "9 times larger"
+      },
+      "answer": "B",
+      "explanation": "F ∝ 1/r², so 1/3² = 1/9.",
+      "id": "physics-gravitation-q1"
+    },
+    {
+      "text": "Which statement about gravitational force is true?",
+      "options": {
+        "A": "It is always attractive",
+        "B": "It can be attractive or repulsive",
+        "C": "It acts only on charged bodies",
+        "D": "It does not depend on mass"
+      },
+      "answer": "A",
+      "explanation": "Gravity always pulls masses together.",
+      "id": "physics-gravitation-q2"
+    },
+    {
+      "text": "According to Kepler's second law, a planet moves fastest:",
+      "options": {
+        "A": "when furthest from the Sun",
+        "B": "when nearest to the Sun",
+        "C": "at constant speed",
+        "D": "only at the equinoxes"
+      },
+      "answer": "B",
+      "explanation": "To sweep equal areas in equal times it must move faster when closer.",
+      "id": "physics-gravitation-q3"
+    },
+    {
+      "text": "A geostationary satellite has a period of:",
+      "options": {
+        "A": "1 hour",
+        "B": "12 hours",
+        "C": "24 hours",
+        "D": "365 days"
+      },
+      "answer": "C",
+      "explanation": "It turns with the Earth, once per day.",
+      "id": "physics-gravitation-q4"
+    },
+    {
+      "text": "If a planet had the same radius as Earth but twice the mass, g at its surface would be:",
+      "options": {
+        "A": "half",
+        "B": "the same",
+        "C": "four times",
+        "D": "double"
+      },
+      "answer": "D",
+      "explanation": "g = GM/R², so g ∝ M.",
+      "id": "physics-gravitation-q5"
+    },
+    {
+      "text": "Planet B orbits at 4 times the distance of planet A. How does B's period compare? (T² ∝ r³)",
+      "options": {
+        "A": "4 times",
+        "B": "16 times",
+        "C": "8 times",
+        "D": "64 times"
+      },
+      "answer": "C",
+      "explanation": "T² ∝ r³ → T ∝ r^1.5 = 4^1.5 = 8.",
+      "id": "physics-gravitation-q6"
+    },
+    {
+      "text": "If the distance between two masses is tripled, the force becomes:",
+      "options": {
+        "A": "1/9",
+        "B": "1/3",
+        "C": "3 times",
+        "D": "9 times"
+      },
+      "answer": "A",
+      "explanation": "Inverse square.",
+      "id": "physics-gravitation-q7"
+    },
+    {
+      "text": "A 10 kg mass on the Moon (g = 1.6 m/s²) has a mass of:",
+      "options": {
+        "A": "1.6 kg",
+        "B": "16 kg",
+        "C": "60 kg",
+        "D": "10 kg"
+      },
+      "answer": "D",
+      "explanation": "Mass unchanged.",
+      "id": "physics-gravitation-q8"
+    },
+    {
+      "text": "At a height equal to Earth's radius, g is about:",
+      "options": {
+        "A": "g/2",
+        "B": "2g",
+        "C": "g/4",
+        "D": "g"
+      },
+      "answer": "C",
+      "explanation": "(R/2R)².",
+      "id": "physics-gravitation-q9"
+    },
+    {
+      "text": "A geostationary satellite orbits once every:",
+      "options": {
+        "A": "24 hours",
+        "B": "1 hour",
+        "C": "12 hours",
+        "D": "27 days"
+      },
+      "answer": "A",
+      "explanation": "Matches Earth's rotation.",
+      "id": "physics-gravitation-q10"
+    },
+    {
+      "text": "Earth's escape velocity is about:",
+      "options": {
+        "A": "7.9 km/s",
+        "B": "11.2 km/s",
+        "C": "3 km/s",
+        "D": "300 000 km/s"
+      },
+      "answer": "B",
+      "explanation": "√(2GM/R).",
+      "id": "physics-gravitation-q11"
+    },
+    {
+      "text": "If both masses are doubled (same separation), the gravitational force:",
+      "options": {
+        "A": "doubles",
+        "B": "halves",
+        "C": "quadruples",
+        "D": "is unchanged"
+      },
+      "answer": "C",
+      "explanation": "m₁m₂.",
+      "id": "physics-gravitation-q12"
+    },
+    {
+      "id": "physics-gravitation-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q12.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "r = R + R/2 = 1.5R, v = √(GM/r) = √(gR²/1.5R) = √(2gR/3).",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-gravitation-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q17.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-gravitation-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q20.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "g ∝ M/R²: 2.4 = 318/R², so R² ≈ 132.5 and R ≈ 11.5 Earth radii.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-gravitation-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q25.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "Angular momentum is conserved: v_B = v_A r_A/r_B = 60,000/8 = 7,500 m/s.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-gravitation-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q47.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-gravitation-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q49.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-gravitation-q19",
+      "text": "A satellite orbits where the gravitational acceleration is one-fourth of its value g at the surface. If the orbital speed near the Earth's surface is v₀, what is the orbital speed at this height?",
+      "options": {
+        "A": "v₀/2",
+        "B": "v₀/√2",
+        "C": "v₀",
+        "D": "2v₀"
+      },
+      "answer": "B",
+      "explanation": "g' = g/4 means r = 2R, and v = √(GM/r) = v₀/√2.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-gravitation-q20",
+      "text": "A space probe is launched with exactly half the Earth's escape speed. What happens to it?",
+      "options": {
+        "A": "It escapes the Earth and goes into an elliptical orbit around the Sun.",
+        "B": "It reaches a certain height and then falls back to Earth.",
+        "C": "It orbits the Earth in a circular orbit at a higher altitude.",
+        "D": "It reaches a geostationary orbit around the Earth."
+      },
+      "answer": "B",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-gravitation-q21",
+      "text": "The escape speed from a planet is vₑ = √(2GM/R). For a satellite orbiting just above the surface, how is its orbital speed v₀ related to vₑ?",
+      "options": {
+        "A": "v₀ = vₑ/2",
+        "B": "v₀ = vₑ/√2",
+        "C": "v₀ = vₑ",
+        "D": "v₀ = 2vₑ"
+      },
+      "answer": "B",
+      "explanation": "v₀ = √(GM/R) = vₑ/√2.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-gravitation-q22",
+      "text": "A satellite moves at constant speed in a circular orbit at an altitude of half the Earth's radius. If g is the surface gravitational acceleration and R the Earth's radius, what is its speed?",
+      "options": {
+        "A": "√(2gR)",
+        "B": "√(3gR/2)",
+        "C": "√(gR)",
+        "D": "√(2gR/3)"
+      },
+      "answer": "D",
+      "explanation": "r = 1.5R, v = √(gR²/1.5R) = √(2gR/3).",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-gravitation-q23",
+      "text": "Two masses 1 m apart attract each other with force F. How far apart must they be for the force to become 4F?",
+      "options": {
+        "A": "25 cm",
+        "B": "50 cm",
+        "C": "75 cm",
+        "D": "100 cm"
+      },
+      "answer": "B",
+      "explanation": "F ∝ 1/r², so 4F needs r = 1/2 m = 50 cm.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-gravitation-q24",
+      "text": "The gravitational force between two masses is 486 N. What is it if their separation is tripled?",
+      "options": {
+        "A": "1458 N",
+        "B": "486 N",
+        "C": "162 N",
+        "D": "54 N"
+      },
+      "answer": "D",
+      "explanation": "486/9 = 54 N.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-gravitation-q25",
+      "text": "A satellite moves in a circular orbit at a height of R/2 above the Earth's surface. If g is the gravitational acceleration at the surface and R the Earth's radius, what is its speed?",
+      "options": {
+        "A": "√(2gR)",
+        "B": "√(3gR/2)",
+        "C": "√(gR)",
+        "D": "√(2gR/3)"
+      },
+      "answer": "D",
+      "explanation": "v = √(GM/r) with GM = gR² and r = 1.5R: v = √(gR/1.5) = √(2gR/3). (The printed option D reads √(3gR/3), a misprint.)",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-gravitation-q26",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q47.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "physics-gravitation-q27",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q48.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "physics-gravitation-q28",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q49.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "physics-gravitation-q29",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q50.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "physics-gravitation-q30",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q13.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "Kepler's third law: T² ∝ r³. T × 8 → r × 8^(2/3) = 4.",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-gravitation-q31",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q20.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-gravitation-q32",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q22.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-gravitation-q33",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q24.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "F = Gm₁m₂/r² = 6.67 × 10⁻¹¹ × 1000 × 1000 / 2² ≈ 1.67 × 10⁻⁵ N.",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-gravitation-q34",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q27.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-gravitation-q35",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q29.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-gravitation-q36",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q32.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-gravitation-q37",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q39.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "T² = a³ → T = 4^(3/2) = 8 years.",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-gravitation-q38",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q40.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "g′ = g(R/(R + h))² = g/2 → R + h = R√2 → h = R(√2 − 1).",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-gravitation-q39",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q42.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-gravitation-q40",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q43.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-gravitation-q41",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q44.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "Each pair force is F = Gm²/L² and the two forces are 60° apart: net = 2F cos 30° = √3 Gm²/L².",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

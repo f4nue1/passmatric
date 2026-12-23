@@ -1,0 +1,307 @@
+{
+  "id": "geography-population-structure",
+  "summary": "Age and sex structure, population pyramids, dependency ratio, population distribution and density, and cultural and ethnic diversity.",
+  "keyPoints": [
+    "Population structure is the composition by age and sex, shown by a population pyramid.",
+    "A broad-based pyramid (like Ethiopia's) shows high birth rates and a young population; a narrow base shows low fertility.",
+    "Dependency ratio = (population aged 0–14 + 65+) ÷ (population aged 15–64) × 100.",
+    "Population density = population ÷ area; Ethiopia's population is concentrated in the cool, fertile highlands and sparse in the hot lowlands.",
+    "Ethiopia has over 80 ethnic groups and languages, making it culturally diverse."
+  ],
+  "notes": [
+    {
+      "heading": "Sex ratio",
+      "body": "Sex ratio = males per 100 females. Migration and war can change it in some areas."
+    },
+    {
+      "heading": "Factors of distribution",
+      "body": "Physical: climate, altitude, soils, water, disease (malaria and tsetse in lowlands). Human: history, transport, jobs, urban centres, government policies.\nDensely populated: central and southern highlands (e.g. Sidama, Gurage areas). Sparse: Afar, Somali, Gambella lowlands."
+    },
+    {
+      "heading": "Population pyramids",
+      "body": "A **population pyramid** shows the age and sex structure: males on the left, females on the right, age groups (usually 5-year) up the middle.\n\nShapes:\n- **Expansive (wide base, narrow top)**: high birth rate, high death rate, young population — typical of LDCs like **Ethiopia** (about 40% under 15).\n- **Constrictive (narrow base)**: falling birth rate, ageing (Japan, Italy).\n- **Stationary (column-shaped)**: low birth and death rates, stable (Sweden).\n\nBulges show baby booms; indentations show wars, famines or emigration."
+    },
+    {
+      "heading": "Dependency ratio",
+      "body": "**Dependency ratio** = (population aged 0–14 + population 65+) ÷ population aged 15–64 × 100.\n\n- **Youth dependency**: (0–14) ÷ (15–64) × 100.\n- **Old-age dependency**: (65+) ÷ (15–64) × 100.\n\nEthiopia has a **high youth dependency** ratio. A falling dependency ratio, when many young people reach working age, can create a **demographic dividend** — a chance for faster growth if there are jobs, education and health services."
+    },
+    {
+      "heading": "Population distribution and density",
+      "body": "**Population density** = population ÷ area (people per km²). Ethiopia averages about **110–115 per km²**.\n\n**Densely populated**: central and southern highlands — Sidama, Gedeo, Wolaita, Gurage zones (over 400–600 per km²), Addis Ababa.\n**Sparsely populated**: Afar, Somali, Gambella, Benishangul lowlands (under 20 per km²).\n\nFactors: climate (cool Weyna Dega), fertile soils, water, disease (malaria in lowlands), relief, historical settlement, economic opportunities, transport, government policy (resettlement)."
+    },
+    {
+      "heading": "Reading and interpreting population pyramids",
+      "body": "**Population structure (composition)** describes how a population is divided by **age** and **sex** (and also by other characteristics such as residence, education, occupation, religion and ethnicity).\n\n**Population pyramid (age–sex pyramid)**: a bar graph showing the percentage (or number) of **males** (usually on the left) and **females** (on the right) in each **age group** (usually 5-year groups: 0–4, 5–9 …), with the youngest at the bottom.\n\n**Main shapes**:\n1. **Expansive (wide base, narrow top — triangular)**: high birth rates, high (or recently falling) death rates, short life expectancy, a **young population** with rapid growth. Typical of **developing countries** — e.g. **Ethiopia**, Niger, Uganda. In Ethiopia, about **40%** of the population is under 15 years old and only about **3%** is 65 or older.\n2. **Stationary (fairly straight sides — beehive/rectangular)**: low birth and death rates, slow or zero growth, long life expectancy. Typical of many **developed countries** (e.g. the USA, France).\n3. **Constrictive (narrow base, wider middle — urn-shaped)**: birth rates have fallen **below replacement level**; an **ageing** and possibly **declining** population — e.g. **Japan**, Italy, Germany, South Korea.\n\n**Interpreting pyramids — what to look for**:\n- **Width of the base** → birth rate.\n- **How quickly the bars narrow** → death rates and life expectancy.\n- **Height and width of the top** → number of elderly (life expectancy).\n- **Indentations ('notches')** → past events such as wars, famines, epidemics or emigration of a group (e.g. men emigrating for work), or a sudden fall in births (e.g. China's one-child policy).\n- **Bulges** → baby booms or immigration (e.g. Gulf states have a bulge of working-age males due to labour migrants).\n- **Asymmetry between males and females** → sex-selective migration, war deaths among men, or longer female life expectancy (more women in older age groups).\n\n**Uses of population structure data**: planning **schools** (number of children), **health services** (maternal and child health vs elderly care), **jobs** (labour force growth), **housing**, **pensions** and **social security**."
+    },
+    {
+      "heading": "Dependency ratio and sex ratio: calculations",
+      "body": "**Dependency ratio**: the ratio of **dependants** (people usually not working) to the **working-age population**:\n\n**Dependency ratio = [(Population aged 0–14) + (Population aged 65+)] ÷ (Population aged 15–64) × 100**\n\n- **Young (child) dependency ratio** = (0–14 ÷ 15–64) × 100.\n- **Old-age dependency ratio** = (65+ ÷ 15–64) × 100.\n\n**Worked example**: a country has 48 million people aged 0–14, 68 million aged 15–64, and 4 million aged 65+.\n- Total dependency ratio = (48 + 4) ÷ 68 × 100 ≈ **76.5** — about **77 dependants for every 100 working-age people**.\n- Young dependency = 48 ÷ 68 × 100 ≈ **70.6**; old-age dependency = 4 ÷ 68 × 100 ≈ **5.9**.\n- This pattern (very high young dependency, low old-age dependency) is typical of **Ethiopia** and other sub-Saharan countries.\n\n**Implications of a high young dependency ratio**: heavy demand for **schools, child health services and food**; lower household saving; future pressure on jobs. A **high old-age dependency ratio** (as in Japan and Europe) increases demand for **pensions and elderly care** and reduces the labour force.\n\n**Limitation**: the dependency ratio assumes all 15–64-year-olds work and no one outside that range works — in Ethiopia, many children help on farms and many elderly people keep working, while many working-age people are students or unemployed.\n\n**Sex ratio**: the number of **males per 100 females**:\n\n**Sex ratio = (Number of males ÷ Number of females) × 100**\n\n- **Example**: 60.5 million males and 60 million females → sex ratio ≈ **100.8** (slightly more males).\n- At birth, the natural sex ratio is about **105 boys per 100 girls**.\n- **Factors affecting the sex ratio**: **migration** (male-dominated labour migration raises the ratio in destination areas such as cities and the Gulf states and lowers it in origin areas), **war** (more male deaths), **differences in life expectancy** (women usually live longer, so older age groups have more women), and **sex-selective practices** (son preference has produced high ratios in parts of China and India).\n- In Ethiopia, the overall sex ratio is close to **100**; **towns** sometimes have more females because many young women migrate to towns for domestic work and services.\n\n**Other composition measures**: **median age** (Ethiopia's is about **19 years**, compared with over **48** in Japan), **urban–rural composition**, **literacy rate**, and **labour force participation**."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Dependency ratio",
+      "formula": "(P₀₋₁₄ + P₆₅₊)/P₁₅₋₆₄ × 100",
+      "where": ""
+    },
+    {
+      "name": "Density",
+      "formula": "Population ÷ area",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "A country has 45 million people aged 0–14, 50 million aged 15–64 and 5 million aged 65+. Find the total, youth and old-age dependency ratios.",
+      "solution": "Total = (45 + 5)/50 × 100 = 100.\nYouth = 45/50 × 100 = 90.\nOld-age = 5/50 × 100 = 10.\nEvery 100 working-age people support 100 dependants — very high."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "geography-population-structure-fc1",
+      "front": "Population pyramid",
+      "back": "A graph of age and sex structure."
+    },
+    {
+      "id": "geography-population-structure-fc2",
+      "front": "Broad-based pyramid indicates",
+      "back": "High birth rate, young population."
+    },
+    {
+      "id": "geography-population-structure-fc3",
+      "front": "Dependency ratio formula",
+      "back": "(0–14 + 65+)/(15–64) × 100."
+    },
+    {
+      "id": "geography-population-structure-fc4",
+      "front": "Population density formula",
+      "back": "Population ÷ area."
+    },
+    {
+      "id": "geography-population-structure-fc5",
+      "front": "Where most Ethiopians live",
+      "back": "The highlands."
+    },
+    {
+      "id": "geography-population-structure-fc6",
+      "front": "Sex ratio",
+      "back": "Number of males per 100 females."
+    },
+    {
+      "id": "geography-population-structure-fc7",
+      "front": "Expansive pyramid",
+      "back": "Wide base — high birth rate, young population."
+    },
+    {
+      "id": "geography-population-structure-fc8",
+      "front": "Constrictive pyramid",
+      "back": "Narrow base — falling birth rate, ageing."
+    },
+    {
+      "id": "geography-population-structure-fc9",
+      "front": "Demographic dividend",
+      "back": "Growth opportunity when the working-age share rises."
+    },
+    {
+      "id": "geography-population-structure-fc10",
+      "front": "Ethiopia's share under 15",
+      "back": "About 40%."
+    },
+    {
+      "id": "geography-population-structure-fc11",
+      "front": "Densely populated zones in Ethiopia",
+      "back": "Sidama, Gedeo, Wolaita, Gurage."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A population pyramid with a wide base shows:",
+      "options": {
+        "A": "high birth rates",
+        "B": "an ageing population",
+        "C": "low birth rates",
+        "D": "high immigration of elderly"
+      },
+      "answer": "A",
+      "explanation": "Many children.",
+      "id": "geography-population-structure-q1"
+    },
+    {
+      "text": "A country has 40 million aged 0–14, 5 million aged 65+, and 55 million aged 15–64. The dependency ratio is about:",
+      "options": {
+        "A": "45",
+        "B": "55",
+        "C": "82",
+        "D": "100"
+      },
+      "answer": "C",
+      "explanation": "45/55 × 100.",
+      "id": "geography-population-structure-q2"
+    },
+    {
+      "text": "Why are Ethiopian lowlands sparsely populated?",
+      "options": {
+        "A": "Cold climate",
+        "B": "Heat, low rainfall and diseases",
+        "C": "Too many cities",
+        "D": "Fertile soils"
+      },
+      "answer": "B",
+      "explanation": "Harsh conditions.",
+      "id": "geography-population-structure-q3"
+    },
+    {
+      "text": "A region of 50 000 km² with 5 million people has a density of:",
+      "options": {
+        "A": "10 per km²",
+        "B": "1000 per km²",
+        "C": "100 per km²",
+        "D": "250 per km²"
+      },
+      "answer": "C",
+      "explanation": "5 000 000 ÷ 50 000.",
+      "id": "geography-population-structure-q4"
+    },
+    {
+      "text": "Ethiopia's population is best described as:",
+      "options": {
+        "A": "mostly elderly",
+        "B": "young",
+        "C": "declining rapidly",
+        "D": "evenly distributed"
+      },
+      "answer": "B",
+      "explanation": "High share under 15.",
+      "id": "geography-population-structure-q5"
+    },
+    {
+      "text": "0–14: 30 million; 15–64: 60 million; 65+: 6 million. Dependency ratio is:",
+      "options": {
+        "A": "50",
+        "B": "36",
+        "C": "100",
+        "D": "60"
+      },
+      "answer": "D",
+      "explanation": "36/60 × 100.",
+      "id": "geography-population-structure-q6"
+    },
+    {
+      "text": "Ethiopia's population pyramid is:",
+      "options": {
+        "A": "constrictive",
+        "B": "stationary",
+        "C": "expansive",
+        "D": "inverted"
+      },
+      "answer": "C",
+      "explanation": "Young.",
+      "id": "geography-population-structure-q7"
+    },
+    {
+      "text": "Population density is calculated as:",
+      "options": {
+        "A": "births ÷ deaths",
+        "B": "area ÷ population",
+        "C": "males ÷ females",
+        "D": "population ÷ area"
+      },
+      "answer": "D",
+      "explanation": "Per km².",
+      "id": "geography-population-structure-q8"
+    },
+    {
+      "text": "Which area of Ethiopia is sparsely populated?",
+      "options": {
+        "A": "Gedeo",
+        "B": "Afar",
+        "C": "Addis Ababa",
+        "D": "Wolaita"
+      },
+      "answer": "B",
+      "explanation": "Arid lowland.",
+      "id": "geography-population-structure-q9"
+    },
+    {
+      "text": "A narrowing in a pyramid at certain ages may result from:",
+      "options": {
+        "A": "war or famine",
+        "B": "baby boom",
+        "C": "high fertility",
+        "D": "immigration"
+      },
+      "answer": "A",
+      "explanation": "Losses.",
+      "id": "geography-population-structure-q10"
+    },
+    {
+      "id": "geography-population-structure-q11",
+      "text": "What essential characteristic of a census ensures that every individual in a country is counted exactly once without omission or duplication?",
+      "options": {
+        "A": "Universality",
+        "B": "Expensiveness",
+        "C": "Periodicity",
+        "D": "Defined territory"
+      },
+      "answer": "A",
+      "source": "Geography Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "geography-population-structure-q12",
+      "text": "What term describes workers whose skills are underutilized in their jobs?",
+      "options": {
+        "A": "Unemployment",
+        "B": "Underemployment",
+        "C": "Overemployment",
+        "D": "Informal employment"
+      },
+      "answer": "B",
+      "source": "Geography Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "geography-population-structure-q13",
+      "context": "Questions 88–93 are based on the demographic data of a hypothetical region in the table.",
+      "text": "What is age dependency ratio (ADR) of the region?",
+      "image": "assets/images/questions/geography/geography-model-2017-oeb-population-table.png",
+      "options": {
+        "A": "10%",
+        "B": "20%",
+        "C": "15%",
+        "D": "25%"
+      },
+      "answer": "D",
+      "explanation": "ADR = (young + old) ÷ working-age population × 100 = (1,000,000 + 1,000,000) ÷ 8,000,000 × 100 = 25%.",
+      "source": "Geography Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "geography-population-structure-q14",
+      "context": "Questions 88–93 are based on the demographic data of a hypothetical region in the table.",
+      "text": "What is the crude population density of the region?",
+      "image": "assets/images/questions/geography/geography-model-2017-oeb-population-table.png",
+      "options": {
+        "A": "20 persons/km2",
+        "B": "30 persons/km2",
+        "C": "200 persons/km2",
+        "D": "300 persons/km2"
+      },
+      "answer": "A",
+      "explanation": "Crude density = population ÷ area = 10,000,000 ÷ 500,000 km² = 20 persons per km².",
+      "source": "Geography Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "geography-population-structure-q15",
+      "context": "Questions 88–93 are based on the demographic data of a hypothetical region in the table.",
+      "text": "What is the percentage of economically active population of the region?",
+      "image": "assets/images/questions/geography/geography-model-2017-oeb-population-table.png",
+      "options": {
+        "A": "41.64%",
+        "B": "80%",
+        "C": "50%",
+        "D": "65%"
+      },
+      "answer": "B",
+      "explanation": "Working-age population = 10,000,000 − 1,000,000 young − 1,000,000 old = 8,000,000, which is 80%.",
+      "source": "Geography Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

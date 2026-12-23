@@ -1,0 +1,327 @@
+{
+  "id": "economics-elasticity",
+  "summary": "Price, income and cross elasticity of demand, price elasticity of supply, their determinants and uses.",
+  "keyPoints": [
+    "Price elasticity of demand (PED) = % change in quantity demanded ÷ % change in price.",
+    "|PED| > 1: elastic; < 1: inelastic; = 1: unit elastic; 0: perfectly inelastic; ∞: perfectly elastic.",
+    "Income elasticity: positive for normal goods (> 1 luxuries, 0–1 necessities), negative for inferior goods.",
+    "Cross elasticity: positive for substitutes, negative for complements.",
+    "If demand is elastic, a price cut raises total revenue; if inelastic, a price rise raises total revenue."
+  ],
+  "notes": [
+    {
+      "heading": "Determinants of PED",
+      "body": "Availability of substitutes, necessity vs luxury, share of income spent, time period, and definition of the good. Salt and medicine are inelastic; brands of soft drinks are elastic."
+    },
+    {
+      "heading": "Example",
+      "body": "Price rises 10%, quantity falls 20% → PED = −2 (elastic). Midpoint formula: PED = [(Q₂ − Q₁)/((Q₁+Q₂)/2)] ÷ [(P₂ − P₁)/((P₁+P₂)/2)]."
+    },
+    {
+      "heading": "Price elasticity and total revenue",
+      "body": "Total revenue (TR) = P × Q.\n\n- **Elastic** demand (|PED| > 1): price ↓ → TR ↑; price ↑ → TR ↓.\n- **Inelastic** demand (|PED| < 1): price ↑ → TR ↑; price ↓ → TR ↓.\n- **Unit elastic** (|PED| = 1): TR does not change.\n\nThis is the **total revenue test**. It explains why farmers may earn less in a bumper harvest: demand for food is inelastic, so the big supply pushes prices down a lot and TR falls."
+    },
+    {
+      "heading": "Price elasticity of supply (PES)",
+      "body": "PES = %ΔQs ÷ %ΔP (positive).\n- PES > 1: elastic; PES < 1: inelastic; PES = 0: perfectly inelastic (fixed supply, e.g. land, a concert's seats); PES = ∞: perfectly elastic.\n\nDeterminants:\n- **time** (supply is more elastic in the long run)\n- **spare capacity** and stocks\n- **mobility of factors**\n- **perishability** (perishable goods → inelastic supply)\n- **production time** (crops take months → inelastic in the short run)"
+    },
+    {
+      "heading": "Uses of elasticity",
+      "body": "- **Businesses**: set prices to maximise revenue.\n- **Government taxes**: taxing goods with inelastic demand (fuel, cigarettes) raises more revenue, and consumers bear more of the tax.\n- **Devaluation**: works better when export and import demand are elastic.\n- **Agriculture**: explains unstable farm incomes.\n- **Income elasticity**: helps plan which industries will grow as incomes rise (luxuries grow fastest)."
+    },
+    {
+      "heading": "Calculating price elasticity of demand",
+      "body": "**Price elasticity of demand (PED)** measures how **responsive** quantity demanded is to a change in the good's own price.\n\n**Formula (point / simple percentage method)**:\n\n**PED = % change in quantity demanded ÷ % change in price**\n\nBecause price and quantity move in opposite directions, PED is **negative**; economists usually discuss its **absolute value**.\n\n**Example 1**: the price of sugar rises from 80 to 100 birr/kg (+25%) and quantity demanded falls from 1 000 to 900 kg (–10%). PED = –10% ÷ 25% = **–0.4** → **inelastic** (|PED| < 1).\n\n**Midpoint (arc) formula** — gives the same answer whether price rises or falls:\n\n**PED = [(Q₂ – Q₁) / ((Q₁ + Q₂)/2)] ÷ [(P₂ – P₁) / ((P₁ + P₂)/2)]**\n\n**Example 2**: price falls from 10 to 8 birr; quantity rises from 40 to 60.\n- %ΔQ = 20 / 50 = 40%; %ΔP = –2 / 9 ≈ –22.2%.\n- PED ≈ 40 ÷ (–22.2) ≈ **–1.8** → **elastic**.\n\n**Point elasticity on a linear demand curve**: PED = (dQ/dP) × (P/Q). For Qd = 100 – 5P at P = 8 (Q = 60): PED = –5 × 8/60 ≈ **–0.67** (inelastic). At P = 12 (Q = 40): PED = –5 × 12/40 = **–1.5** (elastic). Elasticity **changes along a straight-line demand curve**: elastic at high prices, unit elastic at the midpoint, inelastic at low prices.\n\n**Five categories**:\n- **Perfectly inelastic** (PED = 0): vertical demand curve — quantity does not change at all (e.g. life-saving medicine, in theory).\n- **Inelastic** (0 < |PED| < 1): necessities — salt, basic food, fuel.\n- **Unit elastic** (|PED| = 1): the percentage change in quantity equals the percentage change in price.\n- **Elastic** (|PED| > 1): luxuries, goods with many substitutes.\n- **Perfectly elastic** (|PED| = ∞): horizontal demand curve — the firm's demand in perfect competition."
+    },
+    {
+      "heading": "Income and cross elasticity, and practical uses",
+      "body": "**Income elasticity of demand (YED)** = % change in quantity demanded ÷ % change in **income**.\n- **YED > 1**: **luxury (income-elastic) normal goods** — demand grows faster than income (cars, air travel, restaurant meals).\n- **0 < YED < 1**: **necessities** — demand grows more slowly than income (basic food, salt, soap).\n- **YED < 0**: **inferior goods** — demand falls as income rises (low-quality grains, second-hand clothes, public bus vs taxi in some contexts).\n- **Example**: income rises by 10% and demand for meat rises by 15% → YED = 1.5 (luxury). Demand for maize falls by 2% → YED = –0.2 (inferior).\n- **Use**: as Ethiopia's income grows, demand for income-elastic goods (dairy, meat, processed food, services) will expand fastest — useful for business planning and for forecasting food demand.\n\n**Cross elasticity of demand (XED)** = % change in quantity demanded of good X ÷ % change in the **price of good Y**.\n- **XED > 0**: **substitutes** (e.g. price of tea rises 10%, demand for coffee rises 4% → XED = +0.4). The larger the value, the closer the substitutes.\n- **XED < 0**: **complements** (price of fuel rises 20%, demand for cars falls 6% → XED = –0.3).\n- **XED = 0**: **unrelated goods**.\n\n**Price elasticity of supply (PES)** = % change in quantity supplied ÷ % change in price. Supply is more elastic when there is **spare capacity**, **stocks** are available, factors are **mobile**, production time is **short**, and in the **long run**. Agricultural supply is usually inelastic in the short run (crops take months to grow).\n\n**Practical uses of elasticity**:\n- **Business pricing**: if demand is **inelastic**, raising the price **increases total revenue**; if demand is **elastic**, lowering the price increases total revenue.\n- **Taxation**: governments tax goods with **inelastic demand** (fuel, alcohol, tobacco) to raise revenue — and the burden falls mostly on **consumers**.\n- **Farm incomes**: because food demand is inelastic, a **bumper harvest** can **reduce** farmers' total revenue as prices fall sharply (the 'paradox of plenty').\n- **Exchange rate policy**: devaluation improves the trade balance only if export and import demand are sufficiently **elastic** (the Marshall–Lerner condition).\n- **Wage bargaining** and **minimum wages** depend on the elasticity of labour demand."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Price elasticity of demand",
+      "formula": "PED = %ΔQd / %ΔP",
+      "where": ""
+    },
+    {
+      "name": "Income elasticity",
+      "formula": "YED = %ΔQd / %ΔY",
+      "where": ""
+    },
+    {
+      "name": "Cross elasticity",
+      "formula": "XED = %ΔQx / %ΔPy",
+      "where": ""
+    },
+    {
+      "name": "Price elasticity of supply",
+      "formula": "PES = %ΔQs / %ΔP",
+      "where": ""
+    },
+    {
+      "name": "Midpoint PED",
+      "formula": "[(Q₂−Q₁)/((Q₁+Q₂)/2)] ÷ [(P₂−P₁)/((P₁+P₂)/2)]",
+      "where": ""
+    },
+    {
+      "name": "Total revenue",
+      "formula": "TR = P × Q",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "Price of a good rises from 20 to 25 birr and quantity demanded falls from 100 to 90. Find PED (simple % method) and say whether TR rises or falls.",
+      "solution": "%ΔP = (25 − 20)/20 × 100 = 25%.\n%ΔQ = (90 − 100)/100 × 100 = −10%.\nPED = −10/25 = −0.4 → inelastic.\nTR before = 20 × 100 = 2000; after = 25 × 90 = 2250. TR rises, as expected for inelastic demand."
+    },
+    {
+      "question": "Using the midpoint formula, find PED when price falls from 10 to 8 and quantity rises from 40 to 60.",
+      "solution": "%ΔQ = (60 − 40)/((40 + 60)/2) = 20/50 = 0.4.\n%ΔP = (8 − 10)/((10 + 8)/2) = −2/9 ≈ −0.222.\nPED = 0.4/−0.222 ≈ −1.8 → elastic."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "economics-elasticity-fc1",
+      "front": "PED formula",
+      "back": "%ΔQd ÷ %ΔP."
+    },
+    {
+      "id": "economics-elasticity-fc2",
+      "front": "Elastic demand",
+      "back": "|PED| > 1."
+    },
+    {
+      "id": "economics-elasticity-fc3",
+      "front": "Inelastic demand",
+      "back": "|PED| < 1."
+    },
+    {
+      "id": "economics-elasticity-fc4",
+      "front": "Income elasticity of an inferior good",
+      "back": "Negative."
+    },
+    {
+      "id": "economics-elasticity-fc5",
+      "front": "Cross elasticity of substitutes",
+      "back": "Positive."
+    },
+    {
+      "id": "economics-elasticity-fc6",
+      "front": "Cross elasticity of complements",
+      "back": "Negative."
+    },
+    {
+      "id": "economics-elasticity-fc7",
+      "front": "Revenue effect of price cut with elastic demand",
+      "back": "Total revenue rises."
+    },
+    {
+      "id": "economics-elasticity-fc8",
+      "front": "Total revenue test (elastic demand)",
+      "back": "Price and TR move in opposite directions."
+    },
+    {
+      "id": "economics-elasticity-fc9",
+      "front": "PES of land",
+      "back": "Zero (perfectly inelastic)."
+    },
+    {
+      "id": "economics-elasticity-fc10",
+      "front": "Why supply is more elastic in the long run",
+      "back": "Firms have time to adjust capacity."
+    },
+    {
+      "id": "economics-elasticity-fc11",
+      "front": "Why governments tax inelastic goods",
+      "back": "Revenue stays high and quantity falls little."
+    },
+    {
+      "id": "economics-elasticity-fc12",
+      "front": "Bumper harvest paradox",
+      "back": "Inelastic demand means a big crop can reduce farm income."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Price rises by 5% and quantity demanded falls by 10%. PED is:",
+      "options": {
+        "A": "−0.5",
+        "B": "−2",
+        "C": "−5",
+        "D": "−10"
+      },
+      "answer": "B",
+      "explanation": "−10/5.",
+      "id": "economics-elasticity-q1"
+    },
+    {
+      "text": "Demand for salt is likely to be:",
+      "options": {
+        "A": "highly elastic",
+        "B": "perfectly elastic",
+        "C": "unit elastic",
+        "D": "inelastic"
+      },
+      "answer": "D",
+      "explanation": "Necessity, few substitutes.",
+      "id": "economics-elasticity-q2"
+    },
+    {
+      "text": "If income elasticity is negative, the good is:",
+      "options": {
+        "A": "normal",
+        "B": "inferior",
+        "C": "luxury",
+        "D": "substitute"
+      },
+      "answer": "B",
+      "explanation": "Inferior.",
+      "id": "economics-elasticity-q3"
+    },
+    {
+      "text": "Cross elasticity between tea and coffee is likely to be:",
+      "options": {
+        "A": "positive",
+        "B": "negative",
+        "C": "zero",
+        "D": "infinite"
+      },
+      "answer": "A",
+      "explanation": "Substitutes.",
+      "id": "economics-elasticity-q4"
+    },
+    {
+      "text": "If demand is inelastic, a price increase will:",
+      "options": {
+        "A": "reduce total revenue",
+        "B": "not affect revenue",
+        "C": "increase total revenue",
+        "D": "make demand elastic"
+      },
+      "answer": "C",
+      "explanation": "Quantity falls proportionally less.",
+      "id": "economics-elasticity-q5"
+    },
+    {
+      "text": "Income rises 10% and demand rises 25%. The good is a:",
+      "options": {
+        "A": "necessity",
+        "B": "inferior good",
+        "C": "Giffen good",
+        "D": "luxury"
+      },
+      "answer": "D",
+      "explanation": "YED = 2.5 > 1.",
+      "id": "economics-elasticity-q6"
+    },
+    {
+      "text": "Price rises 10% and TR stays the same. Demand is:",
+      "options": {
+        "A": "elastic",
+        "B": "inelastic",
+        "C": "unit elastic",
+        "D": "perfectly inelastic"
+      },
+      "answer": "C",
+      "explanation": "|PED| = 1.",
+      "id": "economics-elasticity-q7"
+    },
+    {
+      "text": "Supply of fresh tomatoes in the short run is likely to be:",
+      "options": {
+        "A": "perfectly elastic",
+        "B": "highly elastic",
+        "C": "inelastic",
+        "D": "negative"
+      },
+      "answer": "C",
+      "explanation": "Perishable, time to grow.",
+      "id": "economics-elasticity-q8"
+    },
+    {
+      "text": "Price falls from 50 to 40 and quantity rises from 100 to 150. Using simple % change, PED is:",
+      "options": {
+        "A": "−1.5",
+        "B": "−0.4",
+        "C": "−5",
+        "D": "−2.5"
+      },
+      "answer": "D",
+      "explanation": "50% ÷ 20%.",
+      "id": "economics-elasticity-q9"
+    },
+    {
+      "text": "Governments prefer to tax goods with:",
+      "options": {
+        "A": "elastic demand",
+        "B": "inelastic demand",
+        "C": "zero demand",
+        "D": "unit elastic supply"
+      },
+      "answer": "B",
+      "explanation": "Revenue.",
+      "id": "economics-elasticity-q10"
+    },
+    {
+      "text": "If PES = 2.5, supply is:",
+      "options": {
+        "A": "elastic",
+        "B": "inelastic",
+        "C": "unit elastic",
+        "D": "perfectly inelastic"
+      },
+      "answer": "A",
+      "explanation": ">1.",
+      "id": "economics-elasticity-q11"
+    },
+    {
+      "text": "A good with income elasticity of 0.3 is a:",
+      "options": {
+        "A": "necessity",
+        "B": "luxury",
+        "C": "inferior good",
+        "D": "Giffen good"
+      },
+      "answer": "A",
+      "explanation": "Between 0 and 1.",
+      "id": "economics-elasticity-q12"
+    },
+    {
+      "id": "economics-elasticity-q13",
+      "text": "The price of a good rises by 10% and quantity demanded falls by 20%. The price elasticity of demand (absolute value) is",
+      "options": {
+        "A": "0.5",
+        "B": "1",
+        "C": "2",
+        "D": "20"
+      },
+      "answer": "C",
+      "explanation": "Elasticity = 20% ÷ 10% = 2, so demand is elastic."
+    },
+    {
+      "id": "economics-elasticity-q14",
+      "text": "When demand is price inelastic, a rise in price will",
+      "options": {
+        "A": "Reduce total revenue",
+        "B": "Make demand perfectly elastic",
+        "C": "Leave total revenue unchanged",
+        "D": "Increase total revenue"
+      },
+      "answer": "D",
+      "explanation": "Quantity falls by a smaller percentage than the price rises, so revenue goes up."
+    },
+    {
+      "id": "economics-elasticity-q15",
+      "text": "The cross elasticity of demand between two substitute goods is",
+      "options": {
+        "A": "Positive",
+        "B": "Negative",
+        "C": "Zero",
+        "D": "Infinite"
+      },
+      "answer": "A",
+      "explanation": "A rise in the price of one substitute raises demand for the other."
+    }
+  ]
+}

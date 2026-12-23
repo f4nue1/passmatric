@@ -1,0 +1,264 @@
+{
+  "id": "chemistry-experimental-science",
+  "summary": "Chemistry as an experimental science: the scientific method, lab apparatus and safety, and writing lab reports.",
+  "keyPoints": [
+    "The scientific method: observe, ask a question, form a hypothesis, experiment, analyse, conclude, and communicate.",
+    "Variables: independent (changed), dependent (measured), controlled (kept the same).",
+    "A hypothesis must be testable; a theory is a well-tested explanation; a law describes a pattern.",
+    "Lab safety: wear goggles and coats, never taste chemicals, add acid to water, work in a ventilated area, know the hazard symbols.",
+    "A lab report includes title, aim, materials, procedure, results, discussion and conclusion."
+  ],
+  "notes": [
+    {
+      "heading": "The scientific method",
+      "body": "Example: Does temperature affect how fast sugar dissolves? Hypothesis: sugar dissolves faster in hot water. Independent variable: water temperature; dependent: time to dissolve; controlled: amount of sugar, volume of water, stirring."
+    },
+    {
+      "heading": "Laboratory safety",
+      "body": "• Always add acid to water, never water to acid (it can spatter).\n• Point test tubes away from people when heating.\n• Smell gases by wafting, never directly.\n• Learn hazard symbols: flammable, corrosive, toxic, oxidising, harmful/irritant, explosive.\n• Report spills and breakages; wash hands after work."
+    },
+    {
+      "heading": "Common apparatus",
+      "body": "Beaker, conical (Erlenmeyer) flask, test tube, Bunsen burner, tripod and gauze, funnel and filter paper, evaporating dish, crucible, condenser, retort stand, pipette, burette."
+    },
+    {
+      "heading": "Hazard symbols and safe handling",
+      "body": "**Common hazard symbols (GHS pictograms)**:\n- **Flammable** (flame): ethanol, petrol, hydrogen — keep away from naked flames.\n- **Corrosive** (liquid eating a hand and surface): concentrated acids and alkalis — wear goggles and gloves.\n- **Toxic** (skull and crossbones): mercury compounds, cyanide, lead salts.\n- **Oxidising** (flame over circle): potassium permanganate, nitrates, hydrogen peroxide.\n- **Harmful/irritant** (exclamation mark).\n- **Explosive** (exploding bomb).\n- **Environmental hazard** (dead tree and fish).\n\n**Safe practices**:\n- Always **add acid to water**, never water to concentrated acid (heat can cause splashing).\n- Heat test tubes at an angle, pointing away from people.\n- Smell gases by **wafting**, never directly.\n- Use a **fume cupboard** for toxic gases.\n- Wash spills on skin with plenty of water.\n- Dispose of chemicals properly, not down the sink unless allowed."
+    },
+    {
+      "heading": "Writing a laboratory report",
+      "body": "A good lab report includes:\n1. **Title** and date.\n2. **Aim/objective**: what you want to find out.\n3. **Hypothesis**.\n4. **Materials/apparatus and chemicals**.\n5. **Procedure/method**: numbered steps (passive voice, past tense), detailed enough to repeat.\n6. **Results/observations**: tables with units, graphs (independent variable on the x-axis).\n7. **Analysis/calculations**.\n8. **Discussion**: explain results, sources of **error** (random and systematic), improvements.\n9. **Conclusion**: answer the aim; accept/reject hypothesis.\n\n**Types of error**:\n- **Random errors**: unpredictable variation (reading a scale slightly differently) — reduced by repeating and averaging.\n- **Systematic errors**: consistent bias (an incorrectly calibrated balance, parallax always from the same angle) — not removed by repeating; fix the instrument or method.\n\n**Percentage error** = |experimental − accepted| ÷ accepted × 100%."
+    },
+    {
+      "heading": "Planning experiments: variables, controls and data",
+      "body": "**Variables**:\n- **Independent variable**: what you deliberately change (e.g. temperature of acid).\n- **Dependent variable**: what you measure (e.g. time for magnesium ribbon to dissolve).\n- **Controlled variables**: everything else kept the same so the test is fair (volume and concentration of acid, mass and length of magnesium, size of container).\n\n**Control experiment**: a version without the factor being tested, for comparison (e.g. a test tube of hydrogen peroxide with no catalyst).\n\n**Hypothesis**: a testable prediction with a reason — 'If the temperature increases, the reaction rate increases, because particles collide more often and with more energy.'\n\n**Recording data**: tables with clear headings and **units in the column headings**; consistent decimal places; repeat readings and calculate a mean (leaving out anomalous results).\n\n**Graphs**: independent variable on the x-axis; label axes with units; choose a scale that uses most of the grid; plot points accurately; draw a **best-fit line or smooth curve** (not dot-to-dot).\n\n**Errors**:\n- **Random errors**: vary unpredictably (reading a stopwatch); reduce by repeating.\n- **Systematic errors**: always in the same direction (a balance not zeroed, heat loss in calorimetry); reduce by better technique or calibration.\n- **Reliability**: repeated results agree. **Validity**: the experiment actually tests what it claims (fair test).\n\n**Evaluating**: identify weaknesses (e.g. heat lost to surroundings, gas escaping before the bung is replaced) and suggest improvements (insulation, a gas syringe, a data logger).\n\n**Safety in planning**: carry out a **risk assessment** — identify hazards (corrosive acid, flammable ethanol, toxic gases), the risks, and control measures (goggles, fume cupboard, small quantities, no naked flames)."
+    },
+    {
+      "heading": "Laboratory first aid and emergencies",
+      "body": "- **Acid or alkali on skin**: wash with plenty of running water for at least 10–15 minutes; remove contaminated clothing.\n- **Chemical in the eye**: rinse with an eyewash or gently running water for 15 minutes, holding the eyelid open; get medical help.\n- **Burns from heat**: cool under cold running water for 10+ minutes; do not apply butter or oil.\n- **Swallowed chemicals**: rinse mouth, do not induce vomiting, seek medical help with the label.\n- **Fire**: switch off gas; smother small fires with a fire blanket or damp cloth; use the correct extinguisher (CO₂ for electrical fires; never water on burning oil); evacuate if it spreads.\n- **Broken glass and spills**: tell the teacher; sweep glass into a special bin; neutralise acid spills with sodium hydrogencarbonate.\n- Always report every accident, however small."
+    }
+  ],
+  "examples": [
+    {
+      "question": "A student measures the density of aluminium as 2.80 g/cm³. The accepted value is 2.70 g/cm³. Find the percentage error.",
+      "solution": "% error = |2.80 − 2.70| ÷ 2.70 × 100 = 0.10 ÷ 2.70 × 100 ≈ 3.7%."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-experimental-science-fc1",
+      "front": "Hypothesis",
+      "back": "A testable prediction or explanation."
+    },
+    {
+      "id": "chemistry-experimental-science-fc2",
+      "front": "Independent variable",
+      "back": "The variable you change."
+    },
+    {
+      "id": "chemistry-experimental-science-fc3",
+      "front": "Dependent variable",
+      "back": "The variable you measure."
+    },
+    {
+      "id": "chemistry-experimental-science-fc4",
+      "front": "Controlled variables",
+      "back": "Variables kept the same to make it a fair test."
+    },
+    {
+      "id": "chemistry-experimental-science-fc5",
+      "front": "Safe way to dilute a concentrated acid",
+      "back": "Add the acid slowly to water."
+    },
+    {
+      "id": "chemistry-experimental-science-fc6",
+      "front": "How to smell a gas safely",
+      "back": "Waft it towards your nose with your hand."
+    },
+    {
+      "id": "chemistry-experimental-science-fc7",
+      "front": "Theory vs law",
+      "back": "A theory explains why; a law describes what happens."
+    },
+    {
+      "id": "chemistry-experimental-science-fc8",
+      "front": "Rule for diluting concentrated acid",
+      "back": "Add acid to water, slowly."
+    },
+    {
+      "id": "chemistry-experimental-science-fc9",
+      "front": "Random error",
+      "back": "Unpredictable variation; reduced by repeats."
+    },
+    {
+      "id": "chemistry-experimental-science-fc10",
+      "front": "Systematic error",
+      "back": "Consistent bias, e.g. a faulty instrument."
+    },
+    {
+      "id": "chemistry-experimental-science-fc11",
+      "front": "Percentage error",
+      "back": "|experimental − accepted| ÷ accepted × 100%."
+    }
+  ],
+  "questions": [
+    {
+      "text": "In an experiment testing how temperature affects reaction rate, temperature is the:",
+      "options": {
+        "A": "dependent variable",
+        "B": "controlled variable",
+        "C": "conclusion",
+        "D": "independent variable"
+      },
+      "answer": "D",
+      "explanation": "It is the variable deliberately changed.",
+      "id": "chemistry-experimental-science-q1"
+    },
+    {
+      "text": "Which is the correct way to dilute concentrated sulphuric acid?",
+      "options": {
+        "A": "Add water to the acid quickly",
+        "B": "Heat the acid first",
+        "C": "Add the acid slowly to water",
+        "D": "Mix them in a closed bottle"
+      },
+      "answer": "C",
+      "explanation": "Adding acid to water avoids violent spattering.",
+      "id": "chemistry-experimental-science-q2"
+    },
+    {
+      "text": "Which apparatus is used to heat a solid strongly?",
+      "options": {
+        "A": "Crucible",
+        "B": "Beaker",
+        "C": "Burette",
+        "D": "Measuring cylinder"
+      },
+      "answer": "A",
+      "explanation": "Crucibles withstand very high temperatures.",
+      "id": "chemistry-experimental-science-q3"
+    },
+    {
+      "text": "After forming a hypothesis, the next step in the scientific method is to:",
+      "options": {
+        "A": "publish results",
+        "B": "write a law",
+        "C": "ignore it",
+        "D": "test it by experiment"
+      },
+      "answer": "D",
+      "explanation": "A hypothesis must be tested.",
+      "id": "chemistry-experimental-science-q4"
+    },
+    {
+      "text": "A substance labelled with the corrosive symbol:",
+      "options": {
+        "A": "burns easily",
+        "B": "destroys skin and materials",
+        "C": "is harmless",
+        "D": "explodes when dropped"
+      },
+      "answer": "B",
+      "explanation": "Corrosive substances (strong acids, bases) damage living tissue.",
+      "id": "chemistry-experimental-science-q5"
+    },
+    {
+      "text": "When diluting concentrated sulfuric acid, you should:",
+      "options": {
+        "A": "add water to acid quickly",
+        "B": "heat the acid first",
+        "C": "add acid slowly to water",
+        "D": "mix in a closed bottle"
+      },
+      "answer": "C",
+      "explanation": "Heat control.",
+      "id": "chemistry-experimental-science-q6"
+    },
+    {
+      "text": "A balance that always reads 0.2 g too high causes:",
+      "options": {
+        "A": "random error",
+        "B": "no error",
+        "C": "parallax error only",
+        "D": "systematic error"
+      },
+      "answer": "D",
+      "explanation": "Consistent bias.",
+      "id": "chemistry-experimental-science-q7"
+    },
+    {
+      "text": "Toxic gases should be handled in a:",
+      "options": {
+        "A": "closed cupboard",
+        "B": "fume cupboard",
+        "C": "refrigerator",
+        "D": "open bench"
+      },
+      "answer": "B",
+      "explanation": "Ventilation.",
+      "id": "chemistry-experimental-science-q8"
+    },
+    {
+      "text": "Measured 9.5, accepted 10.0. Percentage error:",
+      "options": {
+        "A": "5%",
+        "B": "0.5%",
+        "C": "95%",
+        "D": "10%"
+      },
+      "answer": "A",
+      "explanation": "0.5/10.",
+      "id": "chemistry-experimental-science-q9"
+    },
+    {
+      "text": "The skull and crossbones symbol means:",
+      "options": {
+        "A": "flammable",
+        "B": "corrosive",
+        "C": "toxic",
+        "D": "oxidising"
+      },
+      "answer": "C",
+      "explanation": "Poison.",
+      "id": "chemistry-experimental-science-q10"
+    },
+    {
+      "text": "Repeating measurements and averaging reduces:",
+      "options": {
+        "A": "systematic errors",
+        "B": "all errors completely",
+        "C": "calibration errors",
+        "D": "random errors"
+      },
+      "answer": "D",
+      "explanation": "Random.",
+      "id": "chemistry-experimental-science-q11"
+    },
+    {
+      "id": "chemistry-experimental-science-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q26.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-experimental-science-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q85.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    }
+  ]
+}

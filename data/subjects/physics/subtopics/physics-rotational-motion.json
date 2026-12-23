@@ -1,0 +1,939 @@
+{
+  "id": "physics-rotational-motion",
+  "summary": "Rotation of rigid bodies: angular quantities, torque, moment of inertia, rotational kinetic energy and angular momentum.",
+  "keyPoints": [
+    "Angular displacement θ (rad), angular velocity ω (rad/s) and angular acceleration α (rad/s²) mirror s, v and a.",
+    "Rotational equations: ω = ω₀ + αt; θ = ω₀t + ½αt²; ω² = ω₀² + 2αθ.",
+    "Torque τ = Fr sin θ causes angular acceleration: τ = Iα.",
+    "Moment of inertia I = Σmr² depends on mass and how far it is from the axis.",
+    "Rotational KE = ½Iω²; angular momentum L = Iω is conserved when no external torque acts."
+  ],
+  "notes": [
+    {
+      "heading": "Linear and rotational quantities",
+      "body": "displacement s ↔ angle θ\nvelocity v ↔ angular velocity ω (v = ωr)\nacceleration a ↔ angular acceleration α (a = αr)\nmass m ↔ moment of inertia I\nforce F ↔ torque τ\nF = ma ↔ τ = Iα\nKE = ½mv² ↔ KE = ½Iω²\np = mv ↔ L = Iω"
+    },
+    {
+      "heading": "Moment of inertia",
+      "body": "I measures how hard it is to change a body's rotation. Mass far from the axis increases I a lot (it depends on r²).\nExamples: thin ring about its centre I = MR²; solid disc I = ½MR²; solid sphere I = (2/5)MR².\n\nA solid disc rolls down a ramp faster than a ring of the same mass and radius, because less of its energy goes into rotation."
+    },
+    {
+      "heading": "Conservation of angular momentum",
+      "body": "With no external torque, Iω stays constant. A spinning skater pulls in her arms: I falls, so ω rises and she spins faster. Divers tuck to spin and straighten to slow down."
+    },
+    {
+      "heading": "Rotational kinematics and dynamics",
+      "body": "Rotational motion has equations analogous to linear motion (constant angular acceleration α):\n- ω = ω₀ + αt\n- θ = ω₀t + ½αt²\n- ω² = ω₀² + 2αθ\n- Links to linear: s = rθ, v = rω, a_t = rα.\n\n**Torque and angular acceleration**: **τ = Iα** (rotational form of F = ma).\n**Moment of inertia** I = Σmr² — depends on the mass **and how far it is from the axis**.\n- Point mass: I = mr².\n- Solid disc/cylinder: I = ½MR².\n- Hoop/ring: I = MR².\n- Solid sphere: I = (2/5)MR².\n- Rod about its centre: I = (1/12)ML².\n\n**Rotational kinetic energy**: KE = ½Iω². A rolling object has both: KE_total = ½mv² + ½Iω².\n→ Rolling down a slope, a solid sphere beats a solid cylinder, which beats a hoop (less of the energy goes into rotation).\n\n**Angular momentum** L = Iω; conserved when no external torque acts:\n- A spinning ice skater or Ethiopian *eskista*-style spinning dancer pulls arms in → I decreases → **ω increases**.\n- A diver tucks to spin faster.\n- Planets move faster when closer to the Sun (Kepler's 2nd law)."
+    },
+    {
+      "heading": "Rotational equations and worked examples",
+      "body": "**Angular quantities**: angular displacement θ (radians; 1 revolution = 2π rad), angular velocity ω = Δθ/Δt (rad/s), angular acceleration α = Δω/Δt (rad/s²).\n\n**Link to linear quantities** for a point at radius r: s = rθ, v = rω, a_t = rα (tangential acceleration).\n\n**Equations for constant angular acceleration** (exactly like linear ones):\n- ω = ω₀ + αt\n- θ = ω₀t + ½αt²\n- ω² = ω₀² + 2αθ\n- θ = ½(ω₀ + ω)t\n\n**Example 1**: a wheel accelerates from rest to 120 rpm in 4 s. 120 rpm = 2 rev/s = 4π rad/s → α = 4π/4 = **π rad/s² ≈ 3.14 rad/s²**. Angle turned = ½ × π × 16 = 8π rad = **4 revolutions**.\n\n**Example 2**: a grinding stone spinning at 30 rad/s slows uniformly to rest in 10 s. α = −3 rad/s²; θ = ½(30 + 0) × 10 = 150 rad ≈ **24 revolutions**.\n\n**Example 3**: a bicycle wheel of radius 0.35 m turns at 10 rad/s → the bicycle moves at v = rω = **3.5 m/s** (if not slipping).\n\n**rpm conversion**: ω (rad/s) = rpm × 2π/60. A 3 000 rpm motor → about 314 rad/s."
+    },
+    {
+      "heading": "Torque, moment of inertia and rotational energy",
+      "body": "**Newton's second law for rotation**: **τ = Iα** (torque = moment of inertia × angular acceleration).\n\n**Moment of inertia I** measures resistance to changes in rotation; it depends on the mass **and how far it is from the axis**: I = Σmr².\n- Point mass: mr². Thin ring or hoop: MR². Solid disc or cylinder: ½MR². Solid sphere: ⅖MR². Thin rod about its centre: (1/12)ML².\n- Mass far from the axis → larger I → harder to spin up or stop.\n\n**Rotational kinetic energy**: KE_rot = ½Iω². A rolling object has both: KE = ½mv² + ½Iω².\n- **Race down a slope**: a solid sphere beats a solid cylinder, which beats a hoop — the hoop puts more energy into rotation, leaving less for forward motion.\n\n**Angular momentum** L = Iω; conserved when no external torque acts: I₁ω₁ = I₂ω₂.\n- An ice skater or a spinning dancer pulls the arms in → I decreases → ω increases.\n- Example: a skater spinning at 2 rev/s with I = 4 kg·m² pulls in to I = 1.6 kg·m² → ω = 2 × 4/1.6 = **5 rev/s**.\n- Divers tuck to spin faster and straighten to slow down before entering the water.\n- Earth's rotation and planetary orbits conserve angular momentum.\n\n**Example — torque**: a solid disc (M = 4 kg, R = 0.5 m, I = 0.5 kg·m²) has a constant 2 N·m torque applied. α = 2/0.5 = **4 rad/s²**. After 3 s: ω = 12 rad/s; KE = ½ × 0.5 × 144 = **36 J**.\n\n**Flywheels** store rotational energy (used in engines and some energy-storage systems)."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Torque",
+      "formula": "τ = F r sin θ",
+      "where": ""
+    },
+    {
+      "name": "Rotational second law",
+      "formula": "τ = Iα",
+      "where": ""
+    },
+    {
+      "name": "Rotational kinetic energy",
+      "formula": "KE = ½Iω²",
+      "where": ""
+    },
+    {
+      "name": "Angular momentum",
+      "formula": "L = Iω",
+      "where": "conserved if no external torque"
+    }
+  ],
+  "examples": [
+    {
+      "question": "A wheel starts from rest and reaches 20 rad/s in 5 s. Find its angular acceleration and the number of revolutions made.",
+      "solution": "α = 20/5 = 4 rad/s². θ = ½ × 4 × 25 = 50 rad = 50/(2π) ≈ 8 revolutions."
+    },
+    {
+      "question": "A skater spins at 2 rev/s with I = 4 kg·m². She pulls in her arms, reducing I to 1.6 kg·m². Find her new spin rate.",
+      "solution": "I₁ω₁ = I₂ω₂ → ω₂ = 4 × 2/1.6 = 5 rev/s."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-rotational-motion-fc1",
+      "front": "Rotational analogue of mass",
+      "back": "Moment of inertia I."
+    },
+    {
+      "id": "physics-rotational-motion-fc2",
+      "front": "Rotational analogue of force",
+      "back": "Torque τ."
+    },
+    {
+      "id": "physics-rotational-motion-fc3",
+      "front": "Newton's second law for rotation",
+      "back": "τ = Iα."
+    },
+    {
+      "id": "physics-rotational-motion-fc4",
+      "front": "Rotational kinetic energy",
+      "back": "KE = ½Iω²."
+    },
+    {
+      "id": "physics-rotational-motion-fc5",
+      "front": "Angular momentum",
+      "back": "L = Iω."
+    },
+    {
+      "id": "physics-rotational-motion-fc6",
+      "front": "Moment of inertia of a thin ring",
+      "back": "I = MR²."
+    },
+    {
+      "id": "physics-rotational-motion-fc7",
+      "front": "Why does a skater spin faster with arms pulled in?",
+      "back": "I decreases and angular momentum Iω is conserved, so ω increases."
+    },
+    {
+      "id": "physics-rotational-motion-fc8",
+      "front": "Link between linear and angular speed",
+      "back": "v = ωr."
+    },
+    {
+      "id": "physics-rotational-motion-fc9",
+      "front": "Rotational form of Newton's second law",
+      "back": "τ = Iα."
+    },
+    {
+      "id": "physics-rotational-motion-fc10",
+      "front": "Moment of inertia of a point mass",
+      "back": "mr²."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A wheel speeds up from rest to 20 rad/s in 4 s. What is its angular acceleration?",
+      "options": {
+        "A": "80 rad/s²",
+        "B": "0.2 rad/s²",
+        "C": "5 rad/s²",
+        "D": "24 rad/s²"
+      },
+      "answer": "C",
+      "explanation": "α = Δω ÷ t = 20 ÷ 4 = 5 rad/s².",
+      "id": "physics-rotational-motion-q1"
+    },
+    {
+      "text": "A torque of 12 N·m acts on a wheel with I = 3 kg·m². Angular acceleration?",
+      "options": {
+        "A": "36 rad/s²",
+        "B": "4 rad/s²",
+        "C": "0.25 rad/s²",
+        "D": "15 rad/s²"
+      },
+      "answer": "B",
+      "explanation": "α = τ ÷ I = 12 ÷ 3 = 4 rad/s².",
+      "id": "physics-rotational-motion-q2"
+    },
+    {
+      "text": "A skater spinning with arms out pulls them in. What happens?",
+      "options": {
+        "A": "She slows down",
+        "B": "Her angular momentum increases",
+        "C": "Her mass decreases",
+        "D": "She spins faster"
+      },
+      "answer": "D",
+      "explanation": "L = Iω is conserved; smaller I means larger ω.",
+      "id": "physics-rotational-motion-q3"
+    },
+    {
+      "text": "A flywheel with I = 2 kg·m² spins at 10 rad/s. Its rotational KE is:",
+      "options": {
+        "A": "100 J",
+        "B": "20 J",
+        "C": "200 J",
+        "D": "10 J"
+      },
+      "answer": "A",
+      "explanation": "KE = ½Iω² = ½ × 2 × 100 = 100 J.",
+      "id": "physics-rotational-motion-q4"
+    },
+    {
+      "text": "Which has the larger moment of inertia about its centre (same mass and radius)?",
+      "options": {
+        "A": "A solid disc",
+        "B": "They are equal",
+        "C": "A thin ring",
+        "D": "It depends on speed"
+      },
+      "answer": "C",
+      "explanation": "In the ring all the mass is at the rim (I = MR² vs ½MR²).",
+      "id": "physics-rotational-motion-q5"
+    },
+    {
+      "text": "A skater pulling in her arms spins faster because:",
+      "options": {
+        "A": "torque increases",
+        "B": "energy is created",
+        "C": "friction decreases",
+        "D": "angular momentum is conserved and I decreases"
+      },
+      "answer": "D",
+      "explanation": "L constant.",
+      "id": "physics-rotational-motion-q6"
+    },
+    {
+      "text": "Moment of inertia depends on:",
+      "options": {
+        "A": "mass only",
+        "B": "speed",
+        "C": "colour",
+        "D": "mass and its distribution about the axis"
+      },
+      "answer": "D",
+      "explanation": "Σmr².",
+      "id": "physics-rotational-motion-q7"
+    },
+    {
+      "text": "A 2 kg point mass at 3 m from an axis has I =",
+      "options": {
+        "A": "18 kg·m²",
+        "B": "6 kg·m²",
+        "C": "12 kg·m²",
+        "D": "9 kg·m²"
+      },
+      "answer": "A",
+      "explanation": "2 × 9.",
+      "id": "physics-rotational-motion-q8"
+    },
+    {
+      "text": "The rotational equivalent of mass is:",
+      "options": {
+        "A": "torque",
+        "B": "angular velocity",
+        "C": "moment of inertia",
+        "D": "angular momentum"
+      },
+      "answer": "C",
+      "explanation": "I.",
+      "id": "physics-rotational-motion-q9"
+    },
+    {
+      "text": "A wheel's angular speed rises from 10 to 30 rad/s in 4 s. α =",
+      "options": {
+        "A": "10 rad/s²",
+        "B": "5 rad/s²",
+        "C": "20 rad/s²",
+        "D": "2.5 rad/s²"
+      },
+      "answer": "B",
+      "explanation": "20/4.",
+      "id": "physics-rotational-motion-q10"
+    },
+    {
+      "text": "Which rolls down a slope fastest?",
+      "options": {
+        "A": "Hoop",
+        "B": "Solid cylinder",
+        "C": "All equal",
+        "D": "Solid sphere"
+      },
+      "answer": "D",
+      "explanation": "Smallest I/mR².",
+      "id": "physics-rotational-motion-q11"
+    },
+    {
+      "id": "physics-rotational-motion-q12",
+      "text": "A wheel starts rotating at 1.2 Hz and reaches 1.8 Hz in 5 seconds. Calculate the angular displacement it covers within 5 seconds?",
+      "options": {
+        "A": "10π rad",
+        "B": "3π rad",
+        "C": "30π rad",
+        "D": "15π rad"
+      },
+      "answer": "D",
+      "explanation": "θ = average ω × t = 2π × (1.2 + 1.8)/2 × 5 = 15π rad.",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q13",
+      "text": "If you are given the following physical quantities in angular motion: torque (𝜏), Linear momentum (𝜌), moment of inertia (I), angular speed (𝜔), and angular acceleration (𝛼). The angular momentum (L) is the",
+      "options": {
+        "A": "product of moment of inertia and angular speed.",
+        "B": "ratio of moment of inertia to angular acceleration.",
+        "C": "product of moment of inertia and torque.",
+        "D": "ratio of linear momentum to moment of inertia."
+      },
+      "answer": "A",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q14",
+      "text": "A wheel starts from rest and rotates with a constant angular acceleration of 2.0 rad/s². About how many revolutions does it make in the first 10 seconds?",
+      "options": {
+        "A": "16 rev",
+        "B": "160 rev",
+        "C": "50 rev",
+        "D": "100 rev"
+      },
+      "answer": "A",
+      "explanation": "θ = ½αt² = ½ × 2 × 100 = 100 rad = 100/(2π) ≈ 16 revolutions.",
+      "source": "Physics Grade 11 Unit 3 Worksheet: Motion (Kush Academy)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q15",
+      "text": "A flywheel rotating with an angular velocity of 2.0 rad/s has an angular acceleration of (1/π) rad/s². How long does it take to complete three revolutions?",
+      "options": {
+        "A": "0.5π s",
+        "B": "π s",
+        "C": "2π s",
+        "D": "4π s"
+      },
+      "answer": "C",
+      "explanation": "θ = 6π rad = 2t + t²/(2π). Trying t = 2π s: 4π + 2π = 6π. ✓",
+      "source": "Physics Grade 11 Unit 3 Worksheet: Motion (Kush Academy)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q16",
+      "text": "A grindstone starts from rest with a constant angular acceleration of 4.0 rad/s². What are its angular displacement and angular velocity after 4 s?",
+      "options": {
+        "A": "32 rad, 16 rad/s",
+        "B": "16 rad, 32 rad/s",
+        "C": "64 rad, 32 rad/s",
+        "D": "32 rad, 64 rad/s"
+      },
+      "answer": "A",
+      "explanation": "θ = ½αt² = 32 rad; ω = αt = 16 rad/s.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q17",
+      "text": "A constant torque of 31.4 N·m on a pivoted wheel gives it an angular acceleration of 4π rad/s². What is the wheel's moment of inertia?",
+      "options": {
+        "A": "2.5 kg·m²",
+        "B": "3.5 kg·m²",
+        "C": "4.5 kg·m²",
+        "D": "5.5 kg·m²"
+      },
+      "answer": "A",
+      "explanation": "I = τ/α = 31.4/(4π) = 2.5 kg·m².",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q18",
+      "text": "A wheel starts rotating at 1.2 Hz and reaches 1.8 Hz in 5 seconds with uniform angular acceleration. What angle does it turn through in those 5 seconds?",
+      "options": {
+        "A": "10π rad",
+        "B": "3π rad",
+        "C": "30π rad",
+        "D": "15π rad"
+      },
+      "answer": "D",
+      "explanation": "ω goes from 2.4π to 3.6π rad/s; θ = average ω × t = 3π × 5 = 15π rad.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q19",
+      "text": "Which of the following is the angular momentum of a rotating body?",
+      "options": {
+        "A": "The product of moment of inertia and angular speed",
+        "B": "The ratio of moment of inertia to angular acceleration",
+        "C": "The product of moment of inertia and torque",
+        "D": "The ratio of linear momentum to moment of inertia"
+      },
+      "answer": "A",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q20",
+      "text": "A particle completes 1.5 revolutions on a circular path of radius 2 cm. What is its angular displacement in radians?",
+      "options": {
+        "A": "2π",
+        "B": "3π",
+        "C": "6π",
+        "D": "π"
+      },
+      "answer": "B",
+      "explanation": "1.5 × 2π = 3π rad.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q21",
+      "text": "A torque of 12 N·m is applied to a wheel with moment of inertia 4 kg·m². What is its angular acceleration?",
+      "options": {
+        "A": "3 rad/s²",
+        "B": "6 rad/s²",
+        "C": "4 rad/s²",
+        "D": "2 rad/s²"
+      },
+      "answer": "A",
+      "explanation": "α = 12/4 = 3 rad/s².",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q22",
+      "text": "A solid sphere, a solid cylinder and a hollow cylinder of the same mass and radius roll without slipping down the same incline. Which is true about their accelerations?",
+      "options": {
+        "A": "The solid sphere has the greatest acceleration.",
+        "B": "The hollow cylinder has the greatest acceleration.",
+        "C": "The solid cylinder has the greatest acceleration.",
+        "D": "All have the same acceleration."
+      },
+      "answer": "A",
+      "explanation": "The smaller I/(mr²), the larger the acceleration: sphere (2/5) < solid cylinder (1/2) < hollow cylinder (1).",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q23",
+      "text": "A disk is acted on by torques of 10 N·m clockwise and 15 N·m counter-clockwise. Its moment of inertia is 5 kg·m². What is its angular acceleration?",
+      "options": {
+        "A": "1 rad/s² clockwise",
+        "B": "1 rad/s² counter-clockwise",
+        "C": "5 rad/s² clockwise",
+        "D": "5 rad/s² counter-clockwise"
+      },
+      "answer": "B",
+      "explanation": "Net torque = 5 N·m counter-clockwise; α = 5/5 = 1 rad/s².",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q24",
+      "text": "A platform with moment of inertia 8 kg·m² starts at rest. Two forces act at its edge, 2 m from the axis: 10 N clockwise and 15 N counter-clockwise. What is its angular acceleration?",
+      "options": {
+        "A": "0.625 rad/s² clockwise",
+        "B": "0.625 rad/s² counter-clockwise",
+        "C": "1.25 rad/s² counter-clockwise",
+        "D": "1.25 rad/s² clockwise"
+      },
+      "answer": "C",
+      "explanation": "Net torque = (15 − 10) × 2 = 10 N·m counter-clockwise; α = 10/8 = 1.25 rad/s².",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q25",
+      "text": "The angular position of a swinging door is θ(t) = 5 + 10t + 2t² rad. What are its angular speed and angular acceleration at t = 3 s?",
+      "options": {
+        "A": "22 rad/s, 4 rad/s²",
+        "B": "−17 rad/s, 4 rad/s²",
+        "C": "22 rad/s, 12 rad/s²",
+        "D": "12 rad/s, 3 rad/s²"
+      },
+      "answer": "A",
+      "explanation": "ω = 10 + 4t = 22 rad/s; α = 4 rad/s².",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q26",
+      "text": "Which object has the largest moment of inertia, if all have the same mass and radius?",
+      "options": {
+        "A": "A solid disk",
+        "B": "A solid sphere",
+        "C": "A circular loop (ring)",
+        "D": "A solid cylinder"
+      },
+      "answer": "C",
+      "explanation": "All the mass of a ring is at the maximum distance R: I = MR².",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q27",
+      "text": "Which of the following is true?",
+      "options": {
+        "A": "The magnitude of the average angular velocity is inversely proportional to the angular displacement in a given time.",
+        "B": "Average and instantaneous angular velocity are not the same for uniform angular motion.",
+        "C": "The direction of the angular velocity is given by the right-hand rule.",
+        "D": "The direction of the average angular velocity is along the tangent to the path."
+      },
+      "answer": "C",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q28",
+      "text": "A disk rolls without slipping on a horizontal surface; its centre moves at speed v. What is the speed of the topmost point of the disk?",
+      "options": {
+        "A": "Zero",
+        "B": "v",
+        "C": "2v",
+        "D": "2π"
+      },
+      "answer": "C",
+      "explanation": "The top point moves at v (translation) + ωr = v (rotation) = 2v.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q29",
+      "text": "A uniform solid ball of radius r and mass m starts from rest and rolls without slipping down an incline of height h. How fast is it moving at the bottom?",
+      "options": {
+        "A": "√(10gh/7)",
+        "B": "√(9gh/10)",
+        "C": "√(4gh/3)",
+        "D": "√(3gh/4)"
+      },
+      "answer": "A",
+      "explanation": "mgh = ½mv² + ½(2/5)mv² = (7/10)mv², so v = √(10gh/7). (The original wording called the incline frictionless and mentioned a ring; PassMatric has corrected this to a solid ball rolling without slipping.)",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q30",
+      "text": "A 1.5 kg particle moves in the xy-plane with velocity v = (4.2î − 3.6ĵ) m/s. What is its angular momentum when its position is r = (1.5î + 2.2ĵ) m?",
+      "options": {
+        "A": "−22k̂ kg·m²/s",
+        "B": "−14.6k̂ kg·m²/s",
+        "C": "14.6k̂ kg·m²/s",
+        "D": "22k̂ kg·m²/s"
+      },
+      "answer": "A",
+      "explanation": "L = m(r × v) = 1.5 × (1.5 × (−3.6) − 2.2 × 4.2)k̂ = 1.5 × (−14.64)k̂ ≈ −22k̂.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q31",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q31.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "The object with the smallest I/(mr²) reaches the bottom first: solid sphere (2/5), disc (1/2), then hollow sphere (2/3).",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q32",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q32.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "Angular momentum is conserved: I₁ω₁ = I₂ω₂, so I₁/I₂ = 7/5.",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q33",
+      "text": "A 200 N·m torque acts on a wheel with moment of inertia 10 kg·m². Starting from rest, how long does the wheel take to reach 60 rad/s?",
+      "options": {
+        "A": "4 s",
+        "B": "0.5 s",
+        "C": "0.25 s",
+        "D": "3 s"
+      },
+      "answer": "D",
+      "explanation": "α = τ/I = 20 rad/s², so t = 60/20 = 3 s.",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-rotational-motion-q34",
+      "text": "A body has angular velocity ω = (2î + 3ĵ + 4k̂) rad/s and a torque τ = (−î + 2ĵ + 3k̂) N m acts on it. What is the rotational power?",
+      "options": {
+        "A": "20 W",
+        "B": "14 W",
+        "C": "16 W",
+        "D": "12 W"
+      },
+      "answer": "C",
+      "explanation": "P = τ · ω = −2 + 6 + 12 = 16 W.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q35",
+      "text": "A flywheel has rotational kinetic energy 360 J at 30 rad/s. What is its moment of inertia?",
+      "options": {
+        "A": "0.8 kg m²",
+        "B": "0.6 kg m²",
+        "C": "0.15 kg m²",
+        "D": "0.75 kg m²"
+      },
+      "answer": "A",
+      "explanation": "I = 2K/ω² = 720/900 = 0.8 kg m².",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q36",
+      "text": "A flywheel's angular position is θ(t) = 10 + 15t + 8t² rad. What are its angular velocity and angular acceleration at t = 3 s?",
+      "options": {
+        "A": "16 rad/s, 63 rad/s²",
+        "B": "63 rad/s, 16 rad/s²",
+        "C": "73 rad/s, 48 rad/s²",
+        "D": "48 rad/s, 73 rad/s²"
+      },
+      "answer": "B",
+      "explanation": "ω = 15 + 16t = 63 rad/s; α = 16 rad/s².",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q37",
+      "text": "A turntable of radius 2 m and moment of inertia 250 kg m² turns freely about a vertical axle. With a 50 kg boy standing at the rim it turns at 3 rad/s. The boy walks in to 1 m from the axle. What is the new angular speed?",
+      "options": {
+        "A": "4.5 rad/s",
+        "B": "2.5 rad/s",
+        "C": "5.4 rad/s",
+        "D": "3 rad/s"
+      },
+      "answer": "A",
+      "explanation": "(250 + 50 × 4) × 3 = (250 + 50 × 1)ω, so ω = 1350/300 = 4.5 rad/s.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q38",
+      "text": "A 5 kg particle has position (3î − 2ĵ + 2k̂) m and velocity (4î − 4ĵ + 2k̂) m/s. What is its angular momentum about the origin?",
+      "options": {
+        "A": "4î + 2ĵ − 4k̂",
+        "B": "−4î − 2ĵ − 4k̂",
+        "C": "20î + 10ĵ − 20k̂",
+        "D": "−20î − 10ĵ + 20k̂"
+      },
+      "answer": "C",
+      "explanation": "L = r × mv = (3, −2, 2) × (20, −20, 10) = (20, 10, −20).",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q39",
+      "text": "A force (2î − 5ĵ) N acts at displacement (3î + ĵ) m from a point. What torque does it exert about that point?",
+      "options": {
+        "A": "−17k̂ N m",
+        "B": "8î N m",
+        "C": "8k̂ N m",
+        "D": "8ĵ N m"
+      },
+      "answer": "A",
+      "explanation": "τ = r × F = (3 × −5 − 1 × 2)k̂ = −17k̂ N m. (None of the printed options was correct; PassMatric changed option A from −8k̂ to −17k̂.)",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q40",
+      "text": "A wheel starts from rest and reaches 12 rad/s in 3 s with constant angular acceleration. What are the angular acceleration and the angle turned in that time?",
+      "options": {
+        "A": "4 rad/s², 18 rad",
+        "B": "3 rad/s², 18 rad",
+        "C": "18 rad/s², 5 rad",
+        "D": "18 rad/s², 4 rad"
+      },
+      "answer": "A",
+      "explanation": "α = 12/3 = 4 rad/s²; θ = ½ × 4 × 9 = 18 rad.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q41",
+      "text": "A point on a wheel turning at 5 rev/s is 0.2 m from the axis. What is its tangential speed?",
+      "options": {
+        "A": "3.8 m/s",
+        "B": "1.2 m/s",
+        "C": "6.3 m/s",
+        "D": "0.104 m/s"
+      },
+      "answer": "C",
+      "explanation": "v = 2πfr = 2π × 5 × 0.2 ≈ 6.3 m/s.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q42",
+      "text": "A particle turns through 3000 revolutions in 2 minutes. What is its average angular velocity?",
+      "options": {
+        "A": "20 rad/s",
+        "B": "50π rad/s",
+        "C": "30π rad/s",
+        "D": "60 rad/s"
+      },
+      "answer": "B",
+      "explanation": "25 rev/s × 2π = 50π rad/s.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q43",
+      "text": "The moment of inertia of an object does NOT depend on:",
+      "options": {
+        "A": "The axis of rotation",
+        "B": "Where its centre of mass is (on its own)",
+        "C": "The mass of the body",
+        "D": "How far its mass is from the axis"
+      },
+      "answer": "B",
+      "explanation": "I depends on the mass and how it is distributed about the chosen axis.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q44",
+      "text": "The moment of inertia of a uniform ring about its centre is MR². What is it about a point on the ring?",
+      "options": {
+        "A": "(3/2)MR²",
+        "B": "(6/5)MR²",
+        "C": "(7/5)MR²",
+        "D": "2MR²"
+      },
+      "answer": "D",
+      "explanation": "Parallel axes: MR² + MR² = 2MR².",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q45",
+      "text": "A record-player turntable turning at 8 rad/s is switched off and stops in 2.5 s. Through what angle does it turn after being switched off?",
+      "options": {
+        "A": "12 rad",
+        "B": "10 rad",
+        "C": "8 rad",
+        "D": "6.8 rad"
+      },
+      "answer": "B",
+      "explanation": "θ = ½(8 + 0) × 2.5 = 10 rad.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q46",
+      "text": "A torque of 10 N m turns a wheel through one complete revolution. What work does it do?",
+      "options": {
+        "A": "31.4 J",
+        "B": "10 J",
+        "C": "62.8 J",
+        "D": "36 J"
+      },
+      "answer": "C",
+      "explanation": "W = τθ = 10 × 2π ≈ 62.8 J.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q47",
+      "text": "A thin ring of mass M and radius r (moment of inertia Mr²) spins freely at angular velocity ω. Two objects of mass m each are gently attached at opposite ends of a diameter. What is the new angular velocity?",
+      "options": {
+        "A": "ωM/(M + m)",
+        "B": "ωM/(M + 2m)",
+        "C": "ω(M + 2m)/(M + 2m)",
+        "D": "ω(M + 2m)/M"
+      },
+      "answer": "B",
+      "explanation": "Mr²ω = (M + 2m)r²ω′.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q48",
+      "text": "A wheel of radius 20 cm has angular acceleration 5π rad/s². What is the tangential acceleration of its rim?",
+      "options": {
+        "A": "π m/s²",
+        "B": "1.5π m/s²",
+        "C": "2π m/s²",
+        "D": "0.5π m/s²"
+      },
+      "answer": "A",
+      "explanation": "a = rα = 0.2 × 5π = π m/s².",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q49",
+      "text": "Four particles are joined by light rigid rods into a 4 m × 6 m rectangle centred on the origin: 3 kg at the top left, 2 kg at the top right, 2 kg at the bottom left and 3 kg at the bottom right. The system spins in the xy-plane about the z-axis at 6.00 rad/s. What is its rotational kinetic energy?",
+      "options": {
+        "A": "2574 J",
+        "B": "2340 J",
+        "C": "1287 J",
+        "D": "1170 J"
+      },
+      "answer": "B",
+      "explanation": "Each particle is √(2² + 3²) = √13 m from the axis: I = 10 × 13 = 130 kg m². KE = ½ × 130 × 36 = 2340 J.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q50",
+      "text": "A 2 kg block on a smooth horizontal table is joined by a light string over a pulley (radius 0.2 m) to a hanging 3 kg block. The 2 kg block accelerates at 2.0 m/s² and the string does not slip. What is the pulley's moment of inertia? (g = 10 m/s²)",
+      "options": {
+        "A": "0.40 kg m²",
+        "B": "0.80 kg m²",
+        "C": "4.00 kg m²",
+        "D": "8.00 kg m²"
+      },
+      "answer": "A",
+      "explanation": "T₁ = 2 × 2 = 4 N; T₂ = 3(10 − 2) = 24 N. (T₂ − T₁)r = Ia/r: 20 × 0.2 = I × 10, so I = 0.4 kg m².",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q51",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q17.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q52",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q19.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "θ = ω₀t + ½αt² = 2(2) + ½(3.5)(4) = 11 rad.",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q53",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q43.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "physics-rotational-motion-q54",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q44.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "physics-rotational-motion-q55",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q45.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "physics-rotational-motion-q56",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q46.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "physics-rotational-motion-q57",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q21.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q58",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q25.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "Take torques about A. The slanted force at A passes through A, so it gives no torque. The 30° force at the left end, 4 cm away: 4 sin 30° × 0.04 = 0.08 N·m clockwise. The downward force 2 cm left of A: 4 × 0.02 = 0.08 N·m anticlockwise. The upward force 1 cm right of A: 4 × 0.01 = 0.04 N·m anticlockwise. Net: 0.04 N·m anticlockwise.",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q59",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q36.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "ω = 60 rpm = 2π rad/s, stopped in 60 s: α = 2π/60 = π/30 rad/s². τ = Iα = 2 × π/30 = π/15 N·m.",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-rotational-motion-q60",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q37.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "Same material and thickness → mass ∝ r², so I = ½mr² ∝ r⁴. (0.2/0.6)⁴ = 1/81.",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

@@ -1,0 +1,1125 @@
+{
+  "subject": "physics",
+  "topics": [
+    {
+      "id": "physics-society",
+      "title": "Physics, Society and Technology",
+      "summary": "What physics is, how it grew, and how it is used in other fields, industry and daily life. A short starting point.",
+      "subtopics": [
+        {
+          "id": "physics-what-is-physics",
+          "title": "What physics is: branches and history",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 1,
+              "sections": [
+                "1.1",
+                "1.2",
+                "1.3",
+                "1.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-physics-in-society",
+          "title": "Physics in society and careers",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 1,
+              "sections": [
+                "1.1",
+                "1.2",
+                "1.3",
+                "1.4",
+                "1.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-physics-applications",
+          "title": "Applications of physics in other fields",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 1,
+              "sections": [
+                "1.1",
+                "1.2",
+                "1.3",
+                "1.4",
+                "1.5"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics-measurement",
+      "title": "Measurement and Physical Quantities",
+      "summary": "SI units, prefixes, measuring safely and converting units. Every other topic depends on this.",
+      "subtopics": [
+        {
+          "id": "physics-units-and-measurement",
+          "title": "SI units, prefixes and measurement",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 2,
+              "sections": [
+                "2.1",
+                "2.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-quantities-and-conversion",
+          "title": "Kinds of quantities and unit conversion",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 2,
+              "sections": [
+                "2.3",
+                "2.4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics-vectors",
+      "title": "Vectors",
+      "summary": "Quantities with size and direction: drawing, adding, resolving and multiplying vectors. Needed for motion and forces.",
+      "subtopics": [
+        {
+          "id": "physics-scalars-and-vectors",
+          "title": "Scalars, vectors and how to represent them",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 1,
+              "sections": [
+                "1.1",
+                "1.2"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 2,
+              "sections": [
+                "2.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-vector-addition",
+          "title": "Adding and subtracting vectors graphically",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 1,
+              "sections": [
+                "1.3",
+                "1.4"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 2,
+              "sections": [
+                "2.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-vector-components",
+          "title": "Resolving vectors and adding them algebraically",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 1,
+              "sections": [
+                "1.5"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 2,
+              "sections": [
+                "2.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-vector-products",
+          "title": "Products of vectors",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 2,
+              "sections": [
+                "2.4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics-straight-line-motion",
+      "title": "Motion in a Straight Line",
+      "summary": "Describing motion with displacement, velocity and acceleration, the equations of motion, graphs, free fall and relative velocity.",
+      "subtopics": [
+        {
+          "id": "physics-describing-motion",
+          "title": "Distance, displacement, speed and velocity",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 3,
+              "sections": [
+                "3.1",
+                "3.2",
+                "3.3"
+              ]
+            },
+            {
+              "grade": 10,
+              "unit": 2,
+              "sections": [
+                "2.1",
+                "2.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-acceleration",
+          "title": "Acceleration and uniform motion",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 3,
+              "sections": [
+                "3.4",
+                "3.5"
+              ]
+            },
+            {
+              "grade": 10,
+              "unit": 2,
+              "sections": [
+                "2.3"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 3,
+              "sections": [
+                "3.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-equations-of-motion",
+          "title": "Equations of uniformly accelerated motion",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 2,
+              "sections": [
+                "2.4"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 3,
+              "sections": [
+                "3.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-motion-graphs",
+          "title": "Motion graphs",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 3,
+              "sections": [
+                "3.6"
+              ]
+            },
+            {
+              "grade": 10,
+              "unit": 2,
+              "sections": [
+                "2.5"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 3,
+              "sections": [
+                "3.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-vertical-motion",
+          "title": "Vertical motion and free fall",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 3,
+              "sections": [
+                "3.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-relative-velocity",
+          "title": "Relative velocity in one dimension",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 2,
+              "sections": [
+                "2.6"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics-forces",
+      "title": "Force and Newton's Laws",
+      "summary": "What forces are, Newton's three laws, friction and the conditions for equilibrium.",
+      "subtopics": [
+        {
+          "id": "physics-newtons-laws",
+          "title": "Force and Newton's laws of motion",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 4,
+              "sections": [
+                "4.1",
+                "4.2"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 4,
+              "sections": [
+                "4.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-friction",
+          "title": "Friction",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 4,
+              "sections": [
+                "4.3"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 4,
+              "sections": [
+                "4.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-equilibrium",
+          "title": "Equilibrium of particles and rigid bodies",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 4,
+              "sections": [
+                "4.3"
+              ]
+            },
+            {
+              "grade": 10,
+              "unit": 3,
+              "sections": [
+                "3.5"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics-energy",
+      "title": "Work, Energy, Power and Momentum",
+      "summary": "Work, kinetic and potential energy, power, conservation of energy, impulse and momentum.",
+      "subtopics": [
+        {
+          "id": "physics-work-energy-power",
+          "title": "Work, energy and power",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 4,
+              "sections": [
+                "4.4",
+                "4.5",
+                "4.6"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 4,
+              "sections": [
+                "4.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-conservation-of-energy",
+          "title": "Conservation of mechanical energy",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 4,
+              "sections": [
+                "4.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-momentum",
+          "title": "Impulse and linear momentum",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 4,
+              "sections": [
+                "4.6"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics-machines",
+      "title": "Simple Machines",
+      "summary": "Levers, pulleys and other machines; mechanical advantage, velocity ratio and efficiency.",
+      "subtopics": [
+        {
+          "id": "physics-types-of-machines",
+          "title": "Types and uses of simple machines",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 5,
+              "sections": [
+                "5.1",
+                "5.2",
+                "5.3",
+                "5.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-machine-efficiency",
+          "title": "Mechanical advantage, velocity ratio and efficiency",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 5,
+              "sections": [
+                "5.5",
+                "5.6"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics-two-d-motion",
+      "title": "Motion in Two Dimensions and Gravitation",
+      "summary": "Projectiles, circular and rotational motion, Kepler's laws and universal gravitation.",
+      "subtopics": [
+        {
+          "id": "physics-projectile-motion",
+          "title": "Projectile motion",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 2,
+              "sections": [
+                "2.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-circular-motion",
+          "title": "Uniform circular motion",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 3,
+              "sections": [
+                "3.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-rotational-motion",
+          "title": "Rotational motion and rotational dynamics",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 2,
+              "sections": [
+                "2.2",
+                "2.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-gravitation",
+          "title": "Kepler's laws and universal gravitation",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 2,
+              "sections": [
+                "2.4",
+                "2.5"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics-matter-fluids",
+      "title": "Properties of Matter and Fluids",
+      "summary": "Density, elasticity, pressure in fluids, Archimedes' principle and fluid flow.",
+      "subtopics": [
+        {
+          "id": "physics-density",
+          "title": "Density and specific gravity",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 3,
+              "sections": [
+                "3.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-elasticity",
+          "title": "Elasticity, stress, strain and Young's modulus",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 3,
+              "sections": [
+                "3.1",
+                "3.3",
+                "3.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-fluid-pressure",
+          "title": "Fluids at rest and pressure",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 3,
+              "sections": [
+                "3.1",
+                "3.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-buoyancy",
+          "title": "Archimedes' principle and floating",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 3,
+              "sections": [
+                "3.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-fluid-flow",
+          "title": "Fluid flow and high-pressure safety",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 3,
+              "sections": [
+                "3.4",
+                "3.5"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics-heat",
+      "title": "Temperature and Heat",
+      "summary": "Temperature and thermometers, heat transfer, thermal expansion, specific heat, change of phase and calorimetry.",
+      "subtopics": [
+        {
+          "id": "physics-temperature",
+          "title": "Temperature and its effects",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 7,
+              "sections": [
+                "7.1",
+                "7.2",
+                "7.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-thermometers",
+          "title": "Thermometers and temperature scales",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 7,
+              "sections": [
+                "7.4",
+                "7.5",
+                "7.6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-heat-transfer",
+          "title": "Heat and how it is transferred",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 5,
+              "sections": [
+                "5.1",
+                "5.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-thermal-expansion",
+          "title": "Thermal expansion",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 7,
+              "sections": [
+                "7.7"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 5,
+              "sections": [
+                "5.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-calorimetry",
+          "title": "Specific heat, change of phase and calorimetry",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 5,
+              "sections": [
+                "5.3",
+                "5.5",
+                "5.6"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics-waves",
+      "title": "Oscillations, Waves and Sound",
+      "summary": "Pendulums and springs, wave properties, superposition and sound.",
+      "subtopics": [
+        {
+          "id": "physics-oscillations",
+          "title": "Oscillations: strings, pendulums and springs",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 6,
+              "sections": [
+                "6.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-wave-properties",
+          "title": "Wave properties, energy transfer and superposition",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 6,
+              "sections": [
+                "6.1",
+                "6.3",
+                "6.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-sound",
+          "title": "Sound waves and their characteristics",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 6,
+              "sections": [
+                "6.4",
+                "6.6"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics-electricity",
+      "title": "Electrostatics and Electric Circuits",
+      "summary": "Charge, Coulomb's law, electric field and potential, capacitors, current, Ohm's law, circuits and safety.",
+      "subtopics": [
+        {
+          "id": "physics-electric-charge",
+          "title": "Electric charge, charging and discharge",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 4,
+              "sections": [
+                "4.1",
+                "4.2",
+                "4.3",
+                "4.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-coulombs-law",
+          "title": "Coulomb's law and the electric field",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 4,
+              "sections": [
+                "4.5",
+                "4.6"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 6,
+              "sections": [
+                "6.1",
+                "6.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-potential-capacitors",
+          "title": "Electric potential and capacitors",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 6,
+              "sections": [
+                "6.3",
+                "6.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-current-ohms-law",
+          "title": "Current, voltage, resistance and Ohm's law",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 4,
+              "sections": [
+                "4.7",
+                "4.8"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 6,
+              "sections": [
+                "6.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-resistor-circuits",
+          "title": "Combining resistors and using meters",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 4,
+              "sections": [
+                "4.9",
+                "4.10"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-electrical-safety",
+          "title": "Electricity in daily life: safety and projects",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 4,
+              "sections": [
+                "4.11",
+                "4.12"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 6,
+              "sections": [
+                "6.6"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism",
+      "title": "Magnetism and Electromagnetism",
+      "summary": "Magnets and fields, magnetic effects of current, magnetic forces, induction and transformers.",
+      "subtopics": [
+        {
+          "id": "physics-magnetic-fields",
+          "title": "Magnets, magnetic fields and the Earth's magnetism",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 5,
+              "sections": [
+                "5.1",
+                "5.2",
+                "5.3"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 4,
+              "sections": [
+                "4.1",
+                "4.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-current-and-magnetism",
+          "title": "Magnetic field of an electric current",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 5,
+              "sections": [
+                "5.4"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 4,
+              "sections": [
+                "4.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-magnetic-force",
+          "title": "Magnetic force on charges and wires",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 5,
+              "sections": [
+                "5.5",
+                "5.6",
+                "5.7",
+                "5.8"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-induction",
+          "title": "Electromagnetic induction and Faraday's law",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 4,
+              "sections": [
+                "4.4",
+                "4.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-transformers",
+          "title": "Transformers, applications and safety",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 4,
+              "sections": [
+                "4.6",
+                "4.7"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics-light",
+      "title": "Electromagnetic Waves and Optics",
+      "summary": "The EM spectrum, reflection, refraction, mirrors, lenses, the eye, optical instruments and colour.",
+      "subtopics": [
+        {
+          "id": "physics-em-waves",
+          "title": "EM waves, the spectrum and light as a wave",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 6,
+              "sections": [
+                "6.1",
+                "6.2",
+                "6.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-reflection-refraction",
+          "title": "Reflection and refraction",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 6,
+              "sections": [
+                "6.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-mirrors-lenses",
+          "title": "Mirrors and lenses",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 6,
+              "sections": [
+                "6.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-eye-instruments",
+          "title": "The human eye and optical instruments",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 6,
+              "sections": [
+                "6.6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-colour",
+          "title": "Colour of light",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 6,
+              "sections": [
+                "6.7",
+                "6.8",
+                "6.9"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics-electronics",
+      "title": "Basic Electronics",
+      "summary": "Semiconductors, diodes, rectification, transistors, integrated circuits and logic gates.",
+      "subtopics": [
+        {
+          "id": "physics-semiconductors-diodes",
+          "title": "Semiconductors, diodes and rectification",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 5,
+              "sections": [
+                "5.1",
+                "5.2",
+                "5.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-transistors",
+          "title": "Transistors and integrated circuits",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 5,
+              "sections": [
+                "5.4",
+                "5.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-logic-gates",
+          "title": "Logic gates and applications of electronics",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 5,
+              "sections": [
+                "5.6",
+                "5.7"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics-nuclear",
+      "title": "Nuclear Physics",
+      "summary": "The nucleus, radioactivity and its uses, nuclear reactions, energy and radiation safety.",
+      "subtopics": [
+        {
+          "id": "physics-nucleus",
+          "title": "The nucleus",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 7,
+              "sections": [
+                "7.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-radioactivity",
+          "title": "Radioactivity and uses of radiation",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 7,
+              "sections": [
+                "7.2",
+                "7.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physics-nuclear-energy",
+          "title": "Nuclear reactions, energy and safety",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 7,
+              "sections": [
+                "7.4",
+                "7.5"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

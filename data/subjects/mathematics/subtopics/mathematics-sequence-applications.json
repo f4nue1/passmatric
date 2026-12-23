@@ -1,0 +1,295 @@
+{
+  "id": "mathematics-sequence-applications",
+  "summary": "Applications of sequences and series: savings, salaries, population growth, depreciation, simple and compound interest, and mathematical induction.",
+  "keyPoints": [
+    "Simple interest grows arithmetically: A = P(1 + rt).",
+    "Compound interest and population growth grow geometrically: A = P(1 + r)ⁿ.",
+    "Depreciation at rate r per year: V = P(1 − r)ⁿ.",
+    "Regular savings with fixed increases form an arithmetic series.",
+    "Mathematical induction proves statements for all n: prove the base case, then show 'true for k' implies 'true for k + 1'."
+  ],
+  "notes": [
+    {
+      "heading": "Examples",
+      "body": "A worker earns 5000 birr in year 1 with a raise of 400 birr each year. Total in 10 years = 10/2 [10 000 + 9 × 400] = 68 000 birr.\nA car worth 800 000 birr depreciates 10% a year: after 3 years 800 000 × 0.9³ = 583 200 birr."
+    },
+    {
+      "heading": "Induction example",
+      "body": "Prove 1 + 3 + … + (2n − 1) = n². Base n = 1: 1 = 1². Assume true for k; then adding 2k + 1 gives k² + 2k + 1 = (k + 1)²."
+    },
+    {
+      "heading": "Real-life applications of sequences",
+      "body": "- **Simple interest** grows **arithmetically**: amount after n years = P(1 + nr).\n- **Compound interest** grows **geometrically**: A = P(1 + r)ⁿ.\n- **Depreciation** (reducing balance): V = P(1 − r)ⁿ.\n- **Population growth**: P = P₀(1 + r)ⁿ.\n- **Salary increases**: fixed amount per year (AP) or fixed percentage (GP).\n\nExample: a salary starts at 6 000 birr and rises by 500 birr per year → in year 10 it is 6000 + 9 × 500 = **10 500 birr**; total earned over 10 years = 5(6000 + 10 500) = **82 500 birr**."
+    },
+    {
+      "heading": "Mathematical induction",
+      "body": "To prove a statement P(n) is true for all natural numbers n ≥ 1:\n1. **Base case**: show P(1) is true.\n2. **Inductive step**: assume P(k) is true (inductive hypothesis) and prove P(k + 1) is true.\n\nExample: prove 1 + 3 + 5 + ... + (2n − 1) = n².\n- Base: n = 1: 1 = 1² ✓.\n- Assume 1 + 3 + ... + (2k − 1) = k².\n- Then 1 + 3 + ... + (2k − 1) + (2k + 1) = k² + 2k + 1 = **(k + 1)²** ✓.\n- Therefore true for all n ≥ 1."
+    },
+    {
+      "heading": "Applications in finance, population and science",
+      "body": "**Simple interest** forms an **arithmetic** sequence: the amount after n years is P(1 + nr). 5 000 birr at 6% simple interest: 5 300, 5 600, 5 900, … (d = 300).\n\n**Compound interest** forms a **geometric** sequence: A = P(1 + r)ⁿ. 5 000 birr at 6% compound: 5 300, 5 618, 5 955.08, … (r = 1.06). After 10 years: 5 000 × 1.06¹⁰ ≈ **8 954 birr**.\n\n**Regular savings (annuity)**: depositing D at the end of each year at rate r gives a geometric series: total = D[(1 + r)ⁿ − 1]/r. Saving 1 000 birr a year at 8% for 5 years: 1 000 × (1.08⁵ − 1)/0.08 ≈ **5 867 birr**.\n\n**Depreciation**: a 600 000 birr car loses 15% of its value each year → value after n years = 600 000 × 0.85ⁿ. After 4 years ≈ 313 204 birr.\n\n**Salary increments**: a teacher's salary starts at 8 000 birr/month and rises 500 birr each year (AP). In year 10: 8 000 + 9 × 500 = 12 500. Total earned over 10 years (monthly × 12): 12 × (10/2)(8 000 + 12 500) = **1 230 000 birr**.\n\n**Population growth**: a town of 50 000 growing 3% a year: Pₙ = 50 000 × 1.03ⁿ. It doubles when 1.03ⁿ = 2 → n ≈ 23.4 years.\n\n**Radioactive decay and medicine**: a 200 mg dose, with 30% leaving the body each day, gives the sequence 200, 140, 98, … If 200 mg is taken every day, the long-run level just after a dose approaches 200/(1 − 0.7) ≈ 667 mg (an infinite geometric series).\n\n**Stacking problems**: logs stacked with 20 in the bottom row, 19 in the next, …, 1 on top: total 20 × 21/2 = **210**."
+    },
+    {
+      "heading": "Mathematical induction step by step",
+      "body": "**Principle of mathematical induction** proves a statement P(n) for all natural numbers n ≥ 1:\n1. **Base case**: show P(1) is true.\n2. **Inductive hypothesis**: assume P(k) is true for some k ≥ 1.\n3. **Inductive step**: using the assumption, prove P(k + 1) is true.\n4. **Conclusion**: by induction, P(n) is true for all n ≥ 1.\nAnalogy: if the first domino falls and each domino knocks over the next, all of them fall.\n\n**Example 1**: prove 1 + 3 + 5 + … + (2n − 1) = n².\n- n = 1: LHS 1, RHS 1 ✓.\n- Assume 1 + 3 + … + (2k − 1) = k².\n- Then 1 + 3 + … + (2k − 1) + (2k + 1) = k² + 2k + 1 = (k + 1)² ✓.\n- Hence true for all n.\n\n**Example 2**: prove Σ (i = 1 to n) i² = n(n + 1)(2n + 1)/6.\n- Inductive step: k(k + 1)(2k + 1)/6 + (k + 1)² = (k + 1)[k(2k + 1) + 6(k + 1)]/6 = (k + 1)(2k² + 7k + 6)/6 = (k + 1)(k + 2)(2k + 3)/6, which is the formula with n = k + 1 ✓.\n\n**Example 3 (divisibility)**: prove 4ⁿ − 1 is divisible by 3.\n- n = 1: 3 ✓.\n- Assume 4ᵏ − 1 = 3m. Then 4ᵏ⁺¹ − 1 = 4·4ᵏ − 1 = 4(3m + 1) − 1 = 12m + 3 = 3(4m + 1) ✓.\n\n**Example 4 (inequality)**: 2ⁿ > n for all n ≥ 1. If 2ᵏ > k, then 2ᵏ⁺¹ = 2·2ᵏ > 2k ≥ k + 1 ✓.\n\n**Common mistakes**: skipping the base case; assuming what you need to prove (P(k + 1)) instead of P(k); not clearly showing where the hypothesis is used."
+    }
+  ],
+  "examples": [
+    {
+      "question": "A car bought for 400 000 birr depreciates by 15% per year. Find its value after 3 years.",
+      "solution": "V = 400 000 × 0.85³ = 400 000 × 0.614125 = 245 650 birr."
+    },
+    {
+      "question": "A town has 50 000 people and grows by 4% per year. Estimate its population after 5 years.",
+      "solution": "P = 50 000 × 1.04⁵ ≈ 50 000 × 1.2167 ≈ 60 833 people."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-sequence-applications-fc1",
+      "front": "Simple interest growth type",
+      "back": "Arithmetic."
+    },
+    {
+      "id": "mathematics-sequence-applications-fc2",
+      "front": "Compound interest growth type",
+      "back": "Geometric."
+    },
+    {
+      "id": "mathematics-sequence-applications-fc3",
+      "front": "Depreciation formula",
+      "back": "V = P(1 − r)ⁿ."
+    },
+    {
+      "id": "mathematics-sequence-applications-fc4",
+      "front": "Two steps of induction",
+      "back": "Base case and inductive step."
+    },
+    {
+      "id": "mathematics-sequence-applications-fc5",
+      "front": "Distance fallen by a ball bouncing to ⅔ height each time",
+      "back": "A geometric series."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A salary starts at 6000 birr and increases by 500 birr each year. Salary in year 8:",
+      "options": {
+        "A": "10 000",
+        "B": "9000",
+        "C": "9500",
+        "D": "10 500"
+      },
+      "answer": "C",
+      "explanation": "6000 + 7 × 500.",
+      "id": "mathematics-sequence-applications-q1"
+    },
+    {
+      "text": "A town of 20 000 grows 5% per year. Population after 2 years:",
+      "options": {
+        "A": "22 050",
+        "B": "22 000",
+        "C": "21 000",
+        "D": "24 000"
+      },
+      "answer": "A",
+      "explanation": "20 000 × 1.05².",
+      "id": "mathematics-sequence-applications-q2"
+    },
+    {
+      "text": "A machine worth 100 000 depreciates 20% per year. Value after 2 years:",
+      "options": {
+        "A": "60 000",
+        "B": "64 000",
+        "C": "80 000",
+        "D": "36 000"
+      },
+      "answer": "B",
+      "explanation": "100 000 × 0.8².",
+      "id": "mathematics-sequence-applications-q3"
+    },
+    {
+      "text": "Saving 10 birr in week 1, 20 in week 2, 30 in week 3, … the total after 10 weeks is:",
+      "options": {
+        "A": "500",
+        "B": "550",
+        "C": "1000",
+        "D": "100"
+      },
+      "answer": "B",
+      "explanation": "10 × 55.",
+      "id": "mathematics-sequence-applications-q4"
+    },
+    {
+      "text": "In mathematical induction, after proving the base case you must show:",
+      "options": {
+        "A": "it is true for n = 2",
+        "B": "it is true for all k",
+        "C": "if true for k then true for k + 1",
+        "D": "it is false for k + 1"
+      },
+      "answer": "C",
+      "explanation": "The inductive step.",
+      "id": "mathematics-sequence-applications-q5"
+    },
+    {
+      "text": "1 000 birr at 10% compound interest for 2 years becomes:",
+      "options": {
+        "A": "1 200",
+        "B": "1 100",
+        "C": "1 210",
+        "D": "1 221"
+      },
+      "answer": "C",
+      "explanation": "1000 × 1.21.",
+      "id": "mathematics-sequence-applications-q6"
+    },
+    {
+      "text": "1 000 birr at 10% simple interest for 2 years becomes:",
+      "options": {
+        "A": "1 200",
+        "B": "1 210",
+        "C": "1 020",
+        "D": "1 100"
+      },
+      "answer": "A",
+      "explanation": "1000 + 200.",
+      "id": "mathematics-sequence-applications-q7"
+    },
+    {
+      "text": "A machine worth 10 000 depreciates 20% per year. After 2 years it is worth:",
+      "options": {
+        "A": "6 000",
+        "B": "6 400",
+        "C": "8 000",
+        "D": "7 200"
+      },
+      "answer": "B",
+      "explanation": "10 000 × 0.64.",
+      "id": "mathematics-sequence-applications-q8"
+    },
+    {
+      "text": "In mathematical induction, the first step is to prove:",
+      "options": {
+        "A": "P(k + 1)",
+        "B": "P(k)",
+        "C": "P(0) always",
+        "D": "P(1)"
+      },
+      "answer": "D",
+      "explanation": "Base case.",
+      "id": "mathematics-sequence-applications-q9"
+    },
+    {
+      "text": "A salary of 5 000 rises by 300 each year. In year 6 it is:",
+      "options": {
+        "A": "6 500",
+        "B": "6 800",
+        "C": "6 200",
+        "D": "5 300"
+      },
+      "answer": "A",
+      "explanation": "5000 + 5 × 300.",
+      "id": "mathematics-sequence-applications-q10"
+    },
+    {
+      "id": "mathematics-sequence-applications-q11",
+      "text": "Each year the number of atoms of a radioactive substance is half the previous year's. If there were 6.4 × 10⁸ atoms at first, how many are there after 20 years?",
+      "options": {
+        "A": "3.2 × 10⁻²⁰",
+        "B": "2⁻²⁰ × 10⁸",
+        "C": "2⁻¹⁴ × 10⁹",
+        "D": "2⁻¹⁴ × 10⁷"
+      },
+      "answer": "D",
+      "explanation": "6.4 × 10⁸ = 2⁶ × 10⁷, and 2⁶ × 10⁷ × 2⁻²⁰ = 2⁻¹⁴ × 10⁷.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequence-applications-q12",
+      "text": "A business association makes a net profit of Birr 3,000 at the end of each month. Just after the fifth year it had Birr 230,000. What was its starting amount?",
+      "options": {
+        "A": "Birr 47,000",
+        "B": "Birr 50,000",
+        "C": "Birr 53,000",
+        "D": "Birr 56,000"
+      },
+      "answer": "B",
+      "explanation": "60 months × 3,000 = 180,000; 230,000 − 180,000 = 50,000.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequence-applications-q13",
+      "text": "What is the sum of all multiples of 3 between 20 and 200?",
+      "options": {
+        "A": "7,227",
+        "B": "6,570",
+        "C": "6,150",
+        "D": "5,166"
+      },
+      "answer": "B",
+      "explanation": "21 + 24 + … + 198: 60 terms, sum 30 × 219 = 6,570.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequence-applications-q14",
+      "text": "What is the sum of all multiples of 4 between 30 and 301?",
+      "options": {
+        "A": "12,882",
+        "B": "11,288",
+        "C": "6,288",
+        "D": "6,882"
+      },
+      "answer": "B",
+      "explanation": "32 + 36 + … + 300: 68 terms, sum 34 × 332 = 11,288.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequence-applications-q15",
+      "text": "A radioactive material loses one third of its mass each year. If its mass is now 81 g, what will it be after 7 years?",
+      "options": {
+        "A": "27 g",
+        "B": "1/27 g",
+        "C": "128/27 g",
+        "D": "128/81 g"
+      },
+      "answer": "C",
+      "explanation": "81 × (2/3)⁷ = 81 × 128/2187 = 128/27 g.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequence-applications-q16",
+      "text": "A cable factory's sales were Birr 1,000,000 on the first day and rose by Birr 10,000 each day. What were its total sales in the first 10 days?",
+      "options": {
+        "A": "Birr 10,450,000",
+        "B": "Birr 20,900,000",
+        "C": "Birr 1,090,000",
+        "D": "Birr 10,000,000"
+      },
+      "answer": "A",
+      "explanation": "S₁₀ = 5(2,000,000 + 9 × 10,000) = 10,450,000.",
+      "source": "Mathematics Grade 12 Unit 1 Worksheet: Sequences and Series (Dodola Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-sequence-applications-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q51.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "5 years = 60 months × 3,000 = 180,000 Birr profit, so the starting amount was 230,000 − 180,000 = 50,000 Birr.",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

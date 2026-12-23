@@ -1,0 +1,309 @@
+{
+  "id": "economics-economy-environment",
+  "summary": "The relationship between the economy and the environment: natural resources, rural and urban development, and environmental problems.",
+  "keyPoints": [
+    "The economy depends on the environment for resources (land, water, forests, minerals) and as a sink for wastes.",
+    "Renewable resources (forests, fish, water) can regenerate; non-renewable ones (oil, minerals) cannot.",
+    "Rural environmental problems: deforestation, soil erosion, land degradation, overgrazing and water scarcity.",
+    "Urban problems: pollution, waste, congestion, slums and pressure on water and sanitation.",
+    "Tragedy of the commons: shared resources are overused when no one owns them."
+  ],
+  "notes": [
+    {
+      "heading": "Ethiopian responses",
+      "body": "Watershed management and soil conservation campaigns, area closures, the Green Legacy tree-planting initiative (since 2019), and environmental impact assessment requirements."
+    },
+    {
+      "heading": "Environmental valuation",
+      "body": "Environmental damage is a negative externality; economists use taxes, permits, property rights and regulation to make polluters pay."
+    },
+    {
+      "heading": "How the economy uses the environment",
+      "body": "The environment provides:\n1. **Resources** (inputs): land, water, minerals, forests, fish, energy.\n2. **Sink** for waste: air, rivers and soil absorb pollution — but only up to their **carrying capacity**.\n3. **Amenities and life support**: clean air, climate regulation, biodiversity, recreation.\n\nThe economy's **materials balance**: everything taken from nature eventually returns as waste."
+    },
+    {
+      "heading": "Rural development and environment",
+      "body": "Rural problems in Ethiopia:\n- **Deforestation** for farmland, fuelwood and charcoal (forest cover fell from about 35–40% historically to around 15%; restoration efforts since 2019).\n- **Soil erosion**: highlands lose large amounts of topsoil each year.\n- **Overgrazing** and land degradation.\n- **Water scarcity** and drying wetlands.\n\nSolutions: terracing and bunds, area closures, agroforestry, improved stoves, biogas, watershed management, land certification (encourages long-term care), PSNP public works."
+    },
+    {
+      "heading": "Urban development and environment",
+      "body": "Rapid urbanisation (Addis Ababa, Hawassa, Adama, Bahir Dar) brings:\n- **solid waste** problems (e.g. the Koshe/Repi landfill disaster in 2017; now a waste-to-energy plant)\n- **air pollution** from old vehicles and industries\n- **water pollution** of rivers (Akaki river)\n- informal settlements, traffic congestion\n\nResponses: urban planning, river-side projects (Sheger Riverside), waste recycling, public transport (light rail, buses), green spaces, environmental impact assessment (EIA) laws."
+    },
+    {
+      "heading": "The environment as an economic resource and environmental problems",
+      "body": "**The environment provides four key functions to the economy**:\n1. **Source of natural resources (inputs)**: land, water, forests, minerals, fish, energy.\n2. **Sink for waste**: absorbs pollution and waste from production and consumption (air, rivers, soil) — but only up to its **assimilative capacity**.\n3. **Life-support services (ecosystem services)**: climate regulation, clean air, water purification, pollination, soil formation, flood control.\n4. **Amenity value**: recreation, beauty, tourism, cultural and spiritual value.\n\n**Renewable vs non-renewable resources**:\n- **Renewable**: can regenerate naturally — forests, fish, water, soil, solar and wind energy — but can be **depleted** if used faster than they regenerate (overfishing, deforestation).\n- **Non-renewable**: fixed stocks that cannot be replaced on human timescales — fossil fuels, minerals (gold, potash). Using them reduces what is available for future generations.\n\n**Major environmental problems in Ethiopia**:\n- **Deforestation**: forest cover fell sharply over the 20th century due to clearing for farmland, fuelwood and charcoal (most households cook with biomass), and settlement. Government figures now report forest cover recovering to around 15–17% or more following reforestation campaigns.\n- **Soil erosion and land degradation**: steep highland slopes, overgrazing and continuous cultivation cause the loss of large amounts of fertile topsoil each year, reducing productivity.\n- **Water problems**: pollution of rivers (e.g. the Akaki rivers in Addis Ababa from industrial and household waste), siltation of reservoirs, shrinking lakes (e.g. **Lake Haramaya** dried up in the 2000s; Lake Abijata shrank), and water scarcity.\n- **Desertification** in arid lowlands.\n- **Biodiversity loss**: threats to endemic species (Ethiopian wolf, walia ibex, gelada) from habitat loss.\n- **Urban environmental problems**: air pollution from old vehicles and biomass burning, solid waste (the **Koshe (Reppi) landfill** collapse in 2017 killed over 100 people), poor sanitation.\n- **Climate change**: more frequent droughts, floods and temperature rises.\n\n**Economic causes**: poverty (people depend directly on natural resources), population pressure, insecure property rights and **open access** (tragedy of the commons), market failure (externalities not priced), and policies that encourage expansion of farmland into forests."
+    },
+    {
+      "heading": "Valuing the environment and policy instruments",
+      "body": "**Why value the environment?** Many environmental goods (clean air, biodiversity) have **no market price**, so they tend to be **overused** and ignored in decisions. Economists try to measure their value to include them in **cost–benefit analysis** of projects (dams, roads, factories).\n\n**Total economic value (TEV)** of an environmental resource:\n- **Use values**: **direct use** (timber, fish, firewood, tourism), **indirect use** (ecosystem services — watershed protection, carbon storage), **option value** (keeping the option to use it in future).\n- **Non-use values**: **existence value** (satisfaction from knowing a species or place exists, e.g. the Ethiopian wolf) and **bequest value** (preserving it for future generations).\n\n**Valuation methods**:\n- **Market price method** (value of timber or fish sold).\n- **Travel cost method**: estimating the value of a park from what visitors spend to travel there (e.g. visitors to the Simien Mountains).\n- **Hedonic pricing**: comparing property prices near and far from pollution or green spaces.\n- **Contingent valuation**: surveys asking people their **willingness to pay** for an improvement (or to accept compensation for a loss).\n- **Replacement / damage cost**: the cost of replacing a service (e.g. water treatment instead of a protected watershed).\n\n**Policy instruments**:\n- **Command-and-control regulation**: standards, bans, environmental impact assessments (EIA). Ethiopia's **Environmental Impact Assessment Proclamation (No. 299/2002)** requires EIAs for major projects; the **Environmental Pollution Control Proclamation (No. 300/2002)** sets pollution rules.\n- **Market-based instruments**: pollution taxes ('polluter pays'), user fees (e.g. park fees), tradable permits, subsidies for clean technologies (improved cookstoves, solar lamps), deposit-refund schemes.\n- **Payment for ecosystem services (PES)**: paying upstream communities to protect forests and watersheds.\n- **Clear property rights and community management**: community forest management (participatory forest management in Bale and elsewhere), area closures, land certification.\n- **Public investment**: watershed development, terracing, reforestation (**Green Legacy**, launched **2019**, planting billions of seedlings), urban parks and waste management.\n- **Institutions**: the **Environmental Protection Authority** (now the Ethiopian Environmental Protection Authority) and regional bureaus.\n\n**Sustainable development** requires that economic growth does not run down **natural capital** — the goal of 'green growth'."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "economics-economy-environment-fc1",
+      "front": "Renewable resource",
+      "back": "One that can regenerate (forests, water)."
+    },
+    {
+      "id": "economics-economy-environment-fc2",
+      "front": "Non-renewable resource",
+      "back": "One that cannot regenerate (oil, minerals)."
+    },
+    {
+      "id": "economics-economy-environment-fc3",
+      "front": "Tragedy of the commons",
+      "back": "Overuse of shared resources."
+    },
+    {
+      "id": "economics-economy-environment-fc4",
+      "front": "Rural environmental problem in Ethiopia",
+      "back": "Soil erosion and deforestation."
+    },
+    {
+      "id": "economics-economy-environment-fc5",
+      "front": "Green Legacy",
+      "back": "Ethiopia's tree-planting initiative (since 2019)."
+    },
+    {
+      "id": "economics-economy-environment-fc6",
+      "front": "Urban environmental problem",
+      "back": "Pollution and waste."
+    },
+    {
+      "id": "economics-economy-environment-fc7",
+      "front": "Three economic roles of the environment",
+      "back": "Resource supply, waste sink, amenities/life support."
+    },
+    {
+      "id": "economics-economy-environment-fc8",
+      "front": "Carrying capacity",
+      "back": "Maximum waste or use the environment can absorb without damage."
+    },
+    {
+      "id": "economics-economy-environment-fc9",
+      "front": "Improved stoves reduce",
+      "back": "Fuelwood use and deforestation."
+    },
+    {
+      "id": "economics-economy-environment-fc10",
+      "front": "Addis Ababa landfill disaster",
+      "back": "Koshe/Repi (2017)."
+    },
+    {
+      "id": "economics-economy-environment-fc11",
+      "front": "Polluted river in Addis Ababa",
+      "back": "Akaki river."
+    },
+    {
+      "id": "economics-economy-environment-fc12",
+      "front": "EIA",
+      "back": "Environmental impact assessment."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which is a non-renewable resource?",
+      "options": {
+        "A": "Petroleum",
+        "B": "Forests",
+        "C": "Fish",
+        "D": "Solar energy"
+      },
+      "answer": "A",
+      "explanation": "Fossil fuel.",
+      "id": "economics-economy-environment-q1"
+    },
+    {
+      "text": "Overuse of common grazing land illustrates:",
+      "options": {
+        "A": "comparative advantage",
+        "B": "the multiplier",
+        "C": "the tragedy of the commons",
+        "D": "inflation"
+      },
+      "answer": "C",
+      "explanation": "Commons.",
+      "id": "economics-economy-environment-q2"
+    },
+    {
+      "text": "Ethiopia's Green Legacy initiative involves:",
+      "options": {
+        "A": "tree planting",
+        "B": "mining",
+        "C": "oil drilling",
+        "D": "building dams only"
+      },
+      "answer": "A",
+      "explanation": "Tree planting.",
+      "id": "economics-economy-environment-q3"
+    },
+    {
+      "text": "A major rural environmental problem in Ethiopia is:",
+      "options": {
+        "A": "air traffic",
+        "B": "overfishing in oceans",
+        "C": "nuclear waste",
+        "D": "soil erosion"
+      },
+      "answer": "D",
+      "explanation": "Erosion.",
+      "id": "economics-economy-environment-q4"
+    },
+    {
+      "text": "Environmental damage is an example of a:",
+      "options": {
+        "A": "positive externality",
+        "B": "negative externality",
+        "C": "public good",
+        "D": "transfer payment"
+      },
+      "answer": "B",
+      "explanation": "External cost.",
+      "id": "economics-economy-environment-q5"
+    },
+    {
+      "text": "Using rivers to absorb factory waste is the environment's role as a:",
+      "options": {
+        "A": "sink",
+        "B": "resource",
+        "C": "amenity",
+        "D": "market"
+      },
+      "answer": "A",
+      "explanation": "Waste sink.",
+      "id": "economics-economy-environment-q6"
+    },
+    {
+      "text": "Which reduces soil erosion in the highlands?",
+      "options": {
+        "A": "Terracing",
+        "B": "Overgrazing",
+        "C": "Deforestation",
+        "D": "Burning fields"
+      },
+      "answer": "A",
+      "explanation": "Conservation.",
+      "id": "economics-economy-environment-q7"
+    },
+    {
+      "text": "Improved cooking stoves help mainly by:",
+      "options": {
+        "A": "increasing pollution",
+        "B": "reducing fuelwood use",
+        "C": "raising food prices",
+        "D": "reducing rainfall"
+      },
+      "answer": "B",
+      "explanation": "Efficiency.",
+      "id": "economics-economy-environment-q8"
+    },
+    {
+      "text": "An environmental impact assessment is done:",
+      "options": {
+        "A": "after a project ends",
+        "B": "only for farms",
+        "C": "before a project to assess environmental effects",
+        "D": "by tourists"
+      },
+      "answer": "C",
+      "explanation": "Before.",
+      "id": "economics-economy-environment-q9"
+    },
+    {
+      "text": "Land certification encourages conservation because it:",
+      "options": {
+        "A": "removes ownership",
+        "B": "raises taxes",
+        "C": "bans farming",
+        "D": "gives farmers secure long-term use rights"
+      },
+      "answer": "D",
+      "explanation": "Tenure security.",
+      "id": "economics-economy-environment-q10"
+    },
+    {
+      "id": "economics-economy-environment-q11",
+      "text": "Resources that can be replaced by natural processes, such as forests, are",
+      "options": {
+        "A": "Capital goods",
+        "B": "Non-renewable resources",
+        "C": "Renewable resources",
+        "D": "Intermediate goods"
+      },
+      "answer": "C",
+      "explanation": "Renewable resources regrow if they are used sustainably. Non-renewable resources such as oil do not."
+    },
+    {
+      "id": "economics-economy-environment-q12",
+      "text": "Taxing polluters so that they pay for the damage they cause applies the",
+      "options": {
+        "A": "Benefit principle",
+        "B": "Polluter pays principle",
+        "C": "Ability-to-pay principle",
+        "D": "Laissez-faire principle"
+      },
+      "answer": "B",
+      "explanation": "Charging polluters makes them include the external cost in their decisions."
+    },
+    {
+      "id": "economics-economy-environment-q13",
+      "text": "The another name for an open access property is;",
+      "options": {
+        "A": "Tragedy of the Commons.",
+        "B": "Greenhouse effect.",
+        "C": "Social marginal cost",
+        "D": "public good."
+      },
+      "answer": "A",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-economy-environment-q14",
+      "text": "How does economic activity affect environmental resources?",
+      "options": {
+        "A": "It increases the supply of renewable resources",
+        "B": "It can lead to environmental degradation and depletion of natural resources",
+        "C": "It enhances the efficiency of natural ecosystems",
+        "D": "It has no impact on environmental resources"
+      },
+      "answer": "B",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-economy-environment-q15",
+      "text": "Which of the following is a key implication of the \"poverty-environment nexus\"?",
+      "options": {
+        "A": "The poor are less affected by environmental degradation",
+        "B": "Economic development always leads to environmental improvement",
+        "C": "The poor contribute to and are also victims of environmental degradation",
+        "D": "Economic development always improves the quality of natural resources"
+      },
+      "answer": "C",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-economy-environment-q16",
+      "text": "How does the \"environmental Kuznets curve\" relate to economic growth and environmental degradation?",
+      "options": {
+        "A": "It suggests that environmental degradation will continue to rise as income levels increase",
+        "B": "It suggests that as income levels rise, pollution first increases and then decreases",
+        "C": "It assumes that economic growth will not impact the environment",
+        "D": "It predicts that poverty leads to a decrease in environmental pollution"
+      },
+      "answer": "B",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-economy-environment-q17",
+      "text": "What is the relationship between population growth and environmental degradation in rural areas?",
+      "options": {
+        "A": "Population growth leads to better environmental management",
+        "B": "Population growth reduces pressure on natural resources",
+        "C": "Population growth increases the demand for natural resources, contributing to environmental degradation",
+        "D": "Population growth has no impact on environmental conditions"
+      },
+      "answer": "C",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

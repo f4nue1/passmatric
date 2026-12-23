@@ -1,0 +1,205 @@
+{
+  "subject": "history",
+  "grade": 10,
+  "book": "History Student Textbook, Grade 10 (new curriculum)",
+  "units": [
+    {
+      "number": 1,
+      "title": "Development of Capitalism and Nationalism, 1815–1914",
+      "sections": [
+        {
+          "number": "1.1",
+          "title": "Features of Capitalism"
+        },
+        {
+          "number": "1.2",
+          "title": "Features of Nationalism and Formation of Nation States"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Africa and the Colonial Experience, 1880s–1960s",
+      "sections": [
+        {
+          "number": "2.1",
+          "title": "General Background to Colonialism"
+        },
+        {
+          "number": "2.2",
+          "title": "The Motives of European Colonialism"
+        },
+        {
+          "number": "2.3",
+          "title": "The Scramble for Africa and the Berlin Conference"
+        },
+        {
+          "number": "2.4",
+          "title": "Colonial Policies and Administration"
+        },
+        {
+          "number": "2.5",
+          "title": "Early African Resistance Movements against Colonialism"
+        },
+        {
+          "number": "2.6",
+          "title": "Impacts of Colonial Rule on Africa"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Social, Economic and Political Developments in Ethiopia, Mid-19th Century to 1941",
+      "sections": [
+        {
+          "number": "3.1",
+          "title": "Long-distance Trade in the 19th Century and Cottage Industry"
+        },
+        {
+          "number": "3.2",
+          "title": "The Making of the Modern Ethiopian State, 1855–1913"
+        },
+        {
+          "number": "3.3",
+          "title": "External Aggressions and Unity in Defence of Sovereignty, 1871–1896"
+        },
+        {
+          "number": "3.4",
+          "title": "Power Struggle among the Ruling Elites, 1906–1935"
+        },
+        {
+          "number": "3.5",
+          "title": "Fascist Italian Aggression and Patriotic Resistance"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Society and Politics in the Age of World Wars, 1914–1945",
+      "sections": [
+        {
+          "number": "4.1",
+          "title": "The First World War: Causes and Consequences"
+        },
+        {
+          "number": "4.2",
+          "title": "The Russian Revolution of October 1917"
+        },
+        {
+          "number": "4.3",
+          "title": "The League of Nations"
+        },
+        {
+          "number": "4.4",
+          "title": "The Worldwide Economic Crisis"
+        },
+        {
+          "number": "4.5",
+          "title": "Fascism in Italy, Nazism in Germany and Militarism in Japan"
+        },
+        {
+          "number": "4.6",
+          "title": "The Second World War, 1939–45"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Global and Regional Developments since 1945",
+      "sections": [
+        {
+          "number": "5.1",
+          "title": "The United Nations Organization"
+        },
+        {
+          "number": "5.2",
+          "title": "The Superpowers and the Beginning of the Cold War"
+        },
+        {
+          "number": "5.3",
+          "title": "Asia during the Cold War: Japan, Korea, China and Vietnam"
+        },
+        {
+          "number": "5.4",
+          "title": "The Non-Aligned Movement"
+        },
+        {
+          "number": "5.5",
+          "title": "The Arab–Israeli Conflict"
+        },
+        {
+          "number": "5.6",
+          "title": "The Collapse of the Soviet Union"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Ethiopia: Internal Developments and External Influences, 1941–1991",
+      "sections": [
+        {
+          "number": "6.1",
+          "title": "Administrative Reforms and Socio-economic Conditions after Liberation"
+        },
+        {
+          "number": "6.2",
+          "title": "Early Opposition Movements against Imperial Rule"
+        },
+        {
+          "number": "6.3",
+          "title": "The Ethiopian Revolution and the Fall of the Monarchy"
+        },
+        {
+          "number": "6.4",
+          "title": "The Ethio-Somali War, the Eritrean Question and the Fall of the Derg"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Africa since 1960",
+      "sections": [
+        {
+          "number": "7.1",
+          "title": "Rise of Independent States in Africa"
+        },
+        {
+          "number": "7.2",
+          "title": "Struggle for Economic Independence"
+        },
+        {
+          "number": "7.3",
+          "title": "Major Issues in Contemporary Africa"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Post-1991 Developments in Ethiopia",
+      "sections": [
+        {
+          "number": "8.1",
+          "title": "The Transitional Government of Ethiopia"
+        },
+        {
+          "number": "8.2",
+          "title": "Hydro-political History of the Nile (Abay) Basin and Development Issues"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Indigenous Knowledge and Heritages of Ethiopia",
+      "sections": [
+        {
+          "number": "9.1",
+          "title": "Indigenous Knowledge"
+        },
+        {
+          "number": "9.2",
+          "title": "Heritages of Ethiopia"
+        }
+      ]
+    }
+  ]
+}

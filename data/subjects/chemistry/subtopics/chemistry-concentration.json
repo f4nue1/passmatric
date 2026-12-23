@@ -1,0 +1,258 @@
+{
+  "id": "chemistry-concentration",
+  "summary": "Ways of expressing concentration (percentage, molarity, molality, ppm, mole fraction) and preparing and diluting solutions.",
+  "keyPoints": [
+    "Molarity M = moles of solute ÷ litres of solution (mol/L).",
+    "Molality m = moles of solute ÷ kg of solvent.",
+    "Mass percent = mass of solute ÷ mass of solution × 100.",
+    "Parts per million (ppm) = mass of solute ÷ mass of solution × 10⁶, used for very dilute solutions.",
+    "Dilution: M₁V₁ = M₂V₂."
+  ],
+  "notes": [
+    {
+      "heading": "Molarity",
+      "body": "Dissolve 5.85 g NaCl (0.1 mol) in water to make 500 mL: M = 0.1 ÷ 0.5 = 0.2 M.\nTo prepare a solution: weigh the solute, dissolve in some water, transfer to a volumetric flask, add water up to the mark, and mix."
+    },
+    {
+      "heading": "Other units",
+      "body": "• Mass percent: 10 g sugar in 90 g water = 10% by mass.\n• Volume percent: for liquids (e.g. 40% alcohol).\n• Mole fraction χ = moles of component ÷ total moles.\n• Molality does not change with temperature (it uses mass of solvent)."
+    },
+    {
+      "heading": "Dilution",
+      "body": "Adding water does not change the moles of solute. To make 250 mL of 0.1 M from 1 M stock: V₁ = 0.1 × 250 ÷ 1 = 25 mL of stock, made up to 250 mL."
+    },
+    {
+      "heading": "Molarity and mass concentration calculations",
+      "body": "**Molarity (M or mol/L)** = moles of solute ÷ volume of solution in **litres**.\nc = n ÷ V, so n = c × V.\n\nExample: 4.0 g of NaOH (M = 40) dissolved to make 250 mL:\nn = 4.0/40 = 0.10 mol; V = 0.250 L; c = 0.10/0.250 = **0.40 M**.\n\n**Preparing a standard solution**: weigh the solute accurately, dissolve in a small amount of water in a beaker, transfer to a **volumetric flask**, rinse the beaker into the flask, add water up to the mark, stopper and invert to mix.\n\n**Mass concentration** (g/L) = mass of solute ÷ volume (L) = molarity × molar mass.\n\n**Other units**:\n- **Molality (m)** = moles of solute ÷ **kg of solvent** (independent of temperature).\n- **Mass percent** = mass of solute ÷ mass of solution × 100.\n- **Mole fraction** χ = moles of component ÷ total moles.\n- **ppm** (parts per million) = mass of solute ÷ mass of solution × 10⁶ — for trace amounts (e.g. fluoride in water; WHO limit **1.5 ppm**).\n- **Normality** (equivalents per litre)."
+    },
+    {
+      "heading": "Dilution and mixing",
+      "body": "When a solution is diluted, the **moles of solute stay the same**:\n**C₁V₁ = C₂V₂**\n\nExample: how much 12 M HCl is needed to make 500 mL of 0.60 M HCl?\nV₁ = (0.60 × 500)/12 = **25 mL** (add 25 mL of acid to water and make up to 500 mL).\n\n**Mixing two solutions of the same solute**:\nC_final = (C₁V₁ + C₂V₂) ÷ (V₁ + V₂).\nExample: 100 mL of 1.0 M + 300 mL of 0.20 M → (0.10 + 0.06) ÷ 0.40 = **0.40 M**.\n\n**Concentration of ions**: 0.10 M CaCl₂ gives [Ca²⁺] = 0.10 M and [Cl⁻] = **0.20 M**.\n\n**Converting % to molarity**: concentrated H₂SO₄ is 98% by mass, density 1.84 g/mL → 1 L has mass 1 840 g, of which 0.98 × 1 840 = 1 803 g H₂SO₄ → 1 803/98 = **18.4 M**."
+    },
+    {
+      "heading": "Preparing standard solutions and converting units",
+      "body": "**Preparing a standard solution** (known concentration):\n1. Calculate the mass needed: m = c × V × M. For 250 mL of 0.100 M Na₂CO₃ (M = 106): m = 0.100 × 0.250 × 106 = **2.65 g**.\n2. Weigh accurately into a beaker (by difference); dissolve in some distilled water.\n3. Transfer to a **250 mL volumetric flask**, rinsing the beaker and funnel into it.\n4. Add distilled water to the line (bottom of the meniscus at eye level, last drops with a dropper).\n5. Stopper and invert several times to mix.\n\n**Unit conversions**:\n- **Molarity (M = mol/L)** ↔ **mass concentration (g/L)**: g/L = M × molar mass. 0.5 M NaCl = 0.5 × 58.5 = **29.25 g/L**.\n- **Percentage by mass (% w/w)**: mass of solute/mass of solution × 100. A 10% sugar solution has 10 g sugar per 100 g of solution.\n- **% w/v**: g of solute per 100 mL. Normal saline (drip) = **0.9% w/v NaCl** (9 g/L ≈ 0.154 M).\n- **% v/v**: e.g. beer about 5% v/v ethanol; hand sanitiser at least 60–70% v/v alcohol.\n- **ppm (parts per million)**: mg of solute per kg (≈ per litre for dilute water). The WHO limit for **fluoride** in drinking water is **1.5 mg/L (1.5 ppm)** — some Rift Valley wells exceed 10 ppm, causing fluorosis.\n\n**From density and percentage to molarity**: concentrated HCl is 36% by mass with density 1.18 g/mL. 1 L has mass 1 180 g → HCl = 0.36 × 1 180 = 425 g → 425/36.5 ≈ **11.6 M**.\n\n**Molality (m)**: moles of solute per **kilogram of solvent** — doesn't change with temperature (used for colligative properties). 0.5 mol of glucose in 250 g of water = **2.0 m**.\n\n**Mole fraction** X = moles of a component ÷ total moles.\n\n**Concentrated vs strong**: concentration is how much solute is dissolved; strength (for acids and bases) is the degree of ionisation."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Molarity",
+      "formula": "M = n ÷ V(L)",
+      "where": ""
+    },
+    {
+      "name": "Molality",
+      "formula": "m = n ÷ kg solvent",
+      "where": ""
+    },
+    {
+      "name": "Dilution",
+      "formula": "M₁V₁ = M₂V₂",
+      "where": ""
+    },
+    {
+      "name": "Mass percent",
+      "formula": "% = m_solute ÷ m_solution × 100",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "What mass of glucose (C₆H₁₂O₆, M = 180) is needed to make 500 mL of 0.20 M solution?",
+      "solution": "n = 0.20 × 0.500 = 0.10 mol. Mass = 0.10 × 180 = 18 g."
+    },
+    {
+      "question": "25.0 mL of 2.0 M NaCl is diluted to 200 mL. Find the new concentration.",
+      "solution": "C₂ = (2.0 × 25.0)/200 = 0.25 M."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-concentration-fc1",
+      "front": "Molarity",
+      "back": "Moles of solute per litre of solution."
+    },
+    {
+      "id": "chemistry-concentration-fc2",
+      "front": "Molality",
+      "back": "Moles of solute per kilogram of solvent."
+    },
+    {
+      "id": "chemistry-concentration-fc3",
+      "front": "Mass percent",
+      "back": "(Mass solute ÷ mass solution) × 100."
+    },
+    {
+      "id": "chemistry-concentration-fc4",
+      "front": "ppm",
+      "back": "(Mass solute ÷ mass solution) × 10⁶."
+    },
+    {
+      "id": "chemistry-concentration-fc5",
+      "front": "Dilution formula",
+      "back": "M₁V₁ = M₂V₂."
+    },
+    {
+      "id": "chemistry-concentration-fc6",
+      "front": "Which concentration unit is independent of temperature?",
+      "back": "Molality (or mass percent)."
+    },
+    {
+      "id": "chemistry-concentration-fc7",
+      "front": "Mole fraction",
+      "back": "Moles of a component ÷ total moles."
+    },
+    {
+      "id": "chemistry-concentration-fc8",
+      "front": "[Cl⁻] in 0.3 M MgCl₂",
+      "back": "0.6 M."
+    }
+  ],
+  "questions": [
+    {
+      "text": "What is the molarity of 2 mol of NaOH in 4 L of solution?",
+      "options": {
+        "A": "0.5 M",
+        "B": "8 M",
+        "C": "2 M",
+        "D": "4 M"
+      },
+      "answer": "A",
+      "explanation": "M = 2 ÷ 4 = 0.5 M.",
+      "id": "chemistry-concentration-q1"
+    },
+    {
+      "text": "How many grams of NaOH (M = 40) are needed for 250 mL of 0.2 M solution?",
+      "options": {
+        "A": "8 g",
+        "B": "20 g",
+        "C": "2 g",
+        "D": "0.05 g"
+      },
+      "answer": "C",
+      "explanation": "n = 0.2 × 0.25 = 0.05 mol; 0.05 × 40 = 2 g.",
+      "id": "chemistry-concentration-q2"
+    },
+    {
+      "text": "100 mL of 2 M HCl is diluted to 400 mL. New concentration?",
+      "options": {
+        "A": "0.5 M",
+        "B": "1 M",
+        "C": "8 M",
+        "D": "0.25 M"
+      },
+      "answer": "A",
+      "explanation": "M₂ = 2 × 100 ÷ 400 = 0.5 M.",
+      "id": "chemistry-concentration-q3"
+    },
+    {
+      "text": "20 g of salt is dissolved in 80 g of water. Mass percent of salt?",
+      "options": {
+        "A": "25%",
+        "B": "80%",
+        "C": "16%",
+        "D": "20%"
+      },
+      "answer": "D",
+      "explanation": "20 ÷ 100 × 100 = 20%.",
+      "id": "chemistry-concentration-q4"
+    },
+    {
+      "text": "A water sample has 0.002 g of lead in 1000 g of water. Concentration in ppm?",
+      "options": {
+        "A": "0.2 ppm",
+        "B": "2 ppm",
+        "C": "20 ppm",
+        "D": "200 ppm"
+      },
+      "answer": "B",
+      "explanation": "0.002/1000 × 10⁶ = 2 ppm.",
+      "id": "chemistry-concentration-q5"
+    },
+    {
+      "text": "0.5 mol of solute in 2 L of solution gives:",
+      "options": {
+        "A": "1 M",
+        "B": "2.5 M",
+        "C": "0.25 M",
+        "D": "4 M"
+      },
+      "answer": "C",
+      "explanation": "0.5/2.",
+      "id": "chemistry-concentration-q6"
+    },
+    {
+      "text": "Mass of NaCl (58.5) in 1 L of 0.1 M solution:",
+      "options": {
+        "A": "58.5 g",
+        "B": "0.585 g",
+        "C": "11.7 g",
+        "D": "5.85 g"
+      },
+      "answer": "D",
+      "explanation": "0.1 × 58.5.",
+      "id": "chemistry-concentration-q7"
+    },
+    {
+      "text": "10 mL of 5 M acid is diluted to 100 mL. New concentration:",
+      "options": {
+        "A": "0.5 M",
+        "B": "50 M",
+        "C": "1 M",
+        "D": "0.05 M"
+      },
+      "answer": "A",
+      "explanation": "50/100.",
+      "id": "chemistry-concentration-q8"
+    },
+    {
+      "text": "[Na⁺] in 0.2 M Na₂SO₄ is:",
+      "options": {
+        "A": "0.2 M",
+        "B": "0.4 M",
+        "C": "0.1 M",
+        "D": "0.6 M"
+      },
+      "answer": "B",
+      "explanation": "2 Na⁺.",
+      "id": "chemistry-concentration-q9"
+    },
+    {
+      "text": "Which unit does not change with temperature?",
+      "options": {
+        "A": "Molality",
+        "B": "Molarity",
+        "C": "g/L",
+        "D": "mol/dm³"
+      },
+      "answer": "A",
+      "explanation": "Mass of solvent.",
+      "id": "chemistry-concentration-q10"
+    },
+    {
+      "text": "Moles of HCl in 250 mL of 2.0 M solution:",
+      "options": {
+        "A": "8",
+        "B": "0.5",
+        "C": "0.125",
+        "D": "500"
+      },
+      "answer": "B",
+      "explanation": "2.0 × 0.25.",
+      "id": "chemistry-concentration-q11"
+    },
+    {
+      "id": "chemistry-concentration-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q11.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    }
+  ]
+}

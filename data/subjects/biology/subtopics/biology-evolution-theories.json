@@ -1,0 +1,356 @@
+{
+  "id": "biology-evolution-theories",
+  "summary": "Ideas about the origin of life and evolution: Lamarck, Darwin and Wallace, and the evidence for evolution.",
+  "keyPoints": [
+    "Evolution is the gradual change in the inherited characteristics of populations over many generations.",
+    "Lamarck proposed inheritance of acquired characteristics (rejected: e.g. a giraffe stretching its neck).",
+    "Darwin and Wallace proposed natural selection: variation, overproduction, struggle for existence, survival of the fittest, inheritance.",
+    "Evidence: fossils, comparative anatomy (homologous structures), embryology, molecular biology (DNA, proteins), biogeography, and direct observation (antibiotic resistance).",
+    "Theories of the origin of life include special creation, spontaneous generation (disproved), and chemical evolution (Oparin–Haldane, Miller–Urey experiment)."
+  ],
+  "notes": [
+    {
+      "heading": "Darwin's theory",
+      "body": "1. Individuals in a population vary.\n2. More offspring are produced than can survive.\n3. There is competition for food, mates and space.\n4. Those best adapted survive and reproduce.\n5. They pass on their favourable traits.\nOver time this changes the population and can form new species."
+    },
+    {
+      "heading": "Evidence",
+      "body": "Homologous structures (same basic bone pattern in human arm, bat wing, whale flipper) show common ancestry. Analogous structures (bird and insect wings) have the same function but different origins. Vestigial organs (human appendix, tail bone) are reduced remnants. Similar DNA sequences show close relationships (humans and chimpanzees ~98% similar)."
+    },
+    {
+      "heading": "Lamarck vs Darwin",
+      "body": "**Lamarck (1809)** — inheritance of acquired characteristics:\n- **Use and disuse**: organs used often become stronger; unused ones weaken.\n- Changes acquired during life are **passed to offspring**.\n- Example: giraffes stretched their necks to reach leaves, and longer necks were inherited.\n- **Rejected**: acquired traits (e.g. muscles from exercise) are not encoded in DNA and are not inherited.\n\n**Darwin and Wallace (1858–59)** — **natural selection**:\n1. **Overproduction**: organisms produce more offspring than can survive.\n2. **Variation**: individuals differ, and much variation is inherited.\n3. **Struggle for existence**: competition for food, mates, space.\n4. **Survival of the fittest**: individuals with advantageous traits survive and reproduce more.\n5. **Inheritance**: favourable traits are passed on and become more common over generations.\n\nGiraffe explanation by Darwin: giraffes with naturally longer necks reached more food, survived and passed on long-neck genes."
+    },
+    {
+      "heading": "Evidence for evolution",
+      "body": "- **Fossil record**: shows changes over time and transitional forms (*Archaeopteryx* between reptiles and birds; hominin fossils from Ethiopia). Older rocks contain simpler organisms.\n- **Comparative anatomy**:\n  - **Homologous structures**: same basic structure, different functions — the **pentadactyl limb** in humans, bats, whales, horses → common ancestor (**divergent evolution**).\n  - **Analogous structures**: different structure, same function — wings of insects and birds (**convergent evolution**).\n  - **Vestigial organs**: reduced, functionless remnants — human appendix, coccyx, wisdom teeth.\n- **Comparative embryology**: early embryos of vertebrates look similar (gill slits, tails).\n- **Molecular biology**: similarity of DNA and proteins (humans and chimpanzees share ~98–99% of DNA); universal genetic code.\n- **Biogeography**: distribution of species (unique species on islands like the Galápagos).\n- **Observed evolution**: antibiotic resistance in bacteria, insecticide resistance in mosquitoes, peppered moths."
+    },
+    {
+      "heading": "Natural selection worked through an example",
+      "body": "**Darwin's theory of evolution by natural selection** (1859, also proposed independently by **Alfred Russel Wallace**) rests on observations and deductions:\n1. **Overproduction**: organisms produce more offspring than can survive.\n2. **Struggle for existence**: there is **competition** for food, space, mates and shelter, and threats from predators and disease.\n3. **Variation**: individuals of a species differ, and much of this variation is **inherited**.\n4. **Survival of the fittest**: individuals with variations better suited to the environment are more likely to survive.\n5. **Reproduction and inheritance**: survivors reproduce and pass on their favourable alleles.\n6. Over many generations the frequency of favourable alleles increases and the population changes — it **evolves**; given enough time and isolation, new species form.\n\n**Example — the peppered moth** (England): light-coloured moths were camouflaged on lichen-covered trees. Industrial soot blackened the trees; dark moths were now better hidden from birds, survived and reproduced more, so the dark form became common. When air pollution was reduced, the light form increased again.\n\n**Example — antibiotic resistance**: a random mutation makes a few bacteria resistant; the antibiotic kills the others; resistant bacteria multiply → a resistant population within a short time.\n\n**Other examples**: insecticide resistance in malaria mosquitoes (why bed-net insecticides are rotated), warfarin-resistant rats, herbicide-resistant weeds.\n\n**Key point**: individuals do not evolve — **populations** do. Organisms do not change 'because they need to'; variation arises randomly by mutation and sexual reproduction, and the environment **selects** among it."
+    },
+    {
+      "heading": "Lamarck versus Darwin and other ideas",
+      "body": "**Lamarck's theory (1809)**: 'inheritance of acquired characteristics' and 'use and disuse'.\n- Organisms change during their lifetime by using or not using organs, and pass these changes to offspring.\n- Example (Lamarck): giraffes stretched their necks to reach high leaves, their necks became longer, and their offspring inherited longer necks.\n- **Why it is rejected**: acquired characteristics (big muscles from exercise, a scar, a learned skill) **are not passed on** because they do not change the DNA in gametes. Weismann cut the tails off mice for generations, and their offspring still had normal tails.\n\n**Darwin's explanation of the giraffe**: giraffes varied in neck length; in times of food shortage those with longer necks reached more leaves, survived and reproduced more, passing on alleles for long necks.\n\n**Modern synthesis (neo-Darwinism)**: combines Darwin's natural selection with **Mendelian genetics** and **population genetics** — evolution is a change in **allele frequencies** in a population over time. Sources of variation are **mutation**, meiosis (crossing over and independent assortment) and random fertilisation.\n\n**Other mechanisms besides natural selection**: **genetic drift** (random changes in small populations), **gene flow** (migration), **sexual selection** (peacock tails, bright plumage — chosen by mates), and **artificial selection** by humans (domesticated crops and animals — Darwin used pigeon breeding as evidence).\n\n**Special creation** is a religious belief rather than a scientific theory, because it cannot be tested by experiment. Evolution is supported by evidence from **fossils**, **comparative anatomy** (homologous structures such as the pentadactyl limb), **embryology**, **molecular biology** (DNA and protein similarities), **biogeography** and direct observation."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-evolution-theories-fc1",
+      "front": "Evolution",
+      "back": "Change in inherited characteristics of populations over generations."
+    },
+    {
+      "id": "biology-evolution-theories-fc2",
+      "front": "Lamarck's idea",
+      "back": "Inheritance of acquired characteristics."
+    },
+    {
+      "id": "biology-evolution-theories-fc3",
+      "front": "Natural selection",
+      "back": "Better-adapted individuals survive and reproduce more, passing on their traits."
+    },
+    {
+      "id": "biology-evolution-theories-fc4",
+      "front": "Homologous structures",
+      "back": "Same basic structure, different functions; show common ancestry."
+    },
+    {
+      "id": "biology-evolution-theories-fc5",
+      "front": "Analogous structures",
+      "back": "Same function, different structure and origin."
+    },
+    {
+      "id": "biology-evolution-theories-fc6",
+      "front": "Vestigial organ example",
+      "back": "Human appendix or tail bone (coccyx)."
+    },
+    {
+      "id": "biology-evolution-theories-fc7",
+      "front": "Miller–Urey experiment",
+      "back": "Made amino acids from simple gases and electric sparks, supporting chemical evolution."
+    },
+    {
+      "id": "biology-evolution-theories-fc8",
+      "front": "Darwin's mechanism",
+      "back": "Natural selection."
+    },
+    {
+      "id": "biology-evolution-theories-fc9",
+      "front": "Transitional fossil between reptiles and birds",
+      "back": "Archaeopteryx."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Who proposed evolution by natural selection?",
+      "options": {
+        "A": "Lamarck",
+        "B": "Mendel",
+        "C": "Darwin and Wallace",
+        "D": "Pasteur"
+      },
+      "answer": "C",
+      "explanation": "They published together in 1858.",
+      "id": "biology-evolution-theories-q1"
+    },
+    {
+      "text": "A human arm and a bat wing have similar bones. These are:",
+      "options": {
+        "A": "analogous structures",
+        "B": "vestigial structures",
+        "C": "fossils",
+        "D": "homologous structures"
+      },
+      "answer": "D",
+      "explanation": "They share a common ancestor.",
+      "id": "biology-evolution-theories-q2"
+    },
+    {
+      "text": "Lamarck's theory is rejected because:",
+      "options": {
+        "A": "it uses fossils",
+        "B": "acquired characteristics are not inherited",
+        "C": "it involves DNA",
+        "D": "it is too new"
+      },
+      "answer": "B",
+      "explanation": "Changes to body cells are not passed to offspring.",
+      "id": "biology-evolution-theories-q3"
+    },
+    {
+      "text": "Bacteria becoming resistant to antibiotics is an example of:",
+      "options": {
+        "A": "natural selection",
+        "B": "special creation",
+        "C": "spontaneous generation",
+        "D": "Lamarckism"
+      },
+      "answer": "A",
+      "explanation": "Resistant bacteria survive and multiply.",
+      "id": "biology-evolution-theories-q4"
+    },
+    {
+      "text": "Which provides direct evidence of past life forms?",
+      "options": {
+        "A": "Vestigial organs only",
+        "B": "Fossils",
+        "C": "Embryos",
+        "D": "Proteins"
+      },
+      "answer": "B",
+      "explanation": "Fossils are preserved remains.",
+      "id": "biology-evolution-theories-q5"
+    },
+    {
+      "text": "The pentadactyl limb in humans and bats is an example of:",
+      "options": {
+        "A": "analogous structures",
+        "B": "vestigial organs",
+        "C": "convergent evolution",
+        "D": "homologous structures"
+      },
+      "answer": "D",
+      "explanation": "Common ancestor.",
+      "id": "biology-evolution-theories-q6"
+    },
+    {
+      "text": "Which idea did Darwin propose?",
+      "options": {
+        "A": "Use and disuse",
+        "B": "Spontaneous generation",
+        "C": "Special creation",
+        "D": "Natural selection"
+      },
+      "answer": "D",
+      "explanation": "Darwin.",
+      "id": "biology-evolution-theories-q7"
+    },
+    {
+      "text": "Why was Lamarck's theory rejected?",
+      "options": {
+        "A": "Fossils didn't exist",
+        "B": "Acquired traits are not inherited",
+        "C": "Darwin disliked it",
+        "D": "It used DNA"
+      },
+      "answer": "B",
+      "explanation": "Not in genes.",
+      "id": "biology-evolution-theories-q8"
+    },
+    {
+      "text": "Wings of insects and birds are:",
+      "options": {
+        "A": "analogous",
+        "B": "homologous",
+        "C": "vestigial",
+        "D": "identical"
+      },
+      "answer": "A",
+      "explanation": "Same function.",
+      "id": "biology-evolution-theories-q9"
+    },
+    {
+      "text": "Antibiotic resistance in bacteria is evidence of:",
+      "options": {
+        "A": "Lamarckism",
+        "B": "spontaneous generation",
+        "C": "natural selection in action",
+        "D": "no evolution"
+      },
+      "answer": "C",
+      "explanation": "Observed.",
+      "id": "biology-evolution-theories-q10"
+    },
+    {
+      "text": "Who independently developed natural selection alongside Darwin?",
+      "options": {
+        "A": "Mendel",
+        "B": "Wallace",
+        "C": "Lamarck",
+        "D": "Linnaeus"
+      },
+      "answer": "B",
+      "explanation": "Wallace.",
+      "id": "biology-evolution-theories-q11"
+    },
+    {
+      "id": "biology-evolution-theories-q12",
+      "text": "What is the most widely accepted definition of evolution?",
+      "options": {
+        "A": "The process by which organisms develop new traits in response to environmental challenges",
+        "B": "The change in genetic composition of a population over successive generations",
+        "C": "The creation of new species through genetic engineering",
+        "D": "The belief that all species were created spontaneously"
+      },
+      "answer": "B",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-evolution-theories-q13",
+      "text": "Who conducted the famous experiment in 1953 that simulated early Earth conditions to test the origins of life?",
+      "options": {
+        "A": "Louis Pasteur",
+        "B": "Alexander Oparin",
+        "C": "Charles Darwin",
+        "D": "Stanley Miller"
+      },
+      "answer": "D",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-evolution-theories-q14",
+      "text": "Which of the following best describes the concept of \"survival of the fittest\" in the context of natural selection?",
+      "options": {
+        "A": "Only the strongest individuals survive.",
+        "B": "The individuals best adapted to their environment are more likely to reproduce.",
+        "C": "All individuals have an equal chance of survival.",
+        "D": "Fitness is determined solely by physical strength."
+      },
+      "answer": "B",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-evolution-theories-q15",
+      "text": "How did Lamarck's theory of evolution differ from Darwin's theory?",
+      "options": {
+        "A": "Lamarck believed in natural selection; Darwin did not.",
+        "B": "Lamarck proposed that traits acquired during an organism's lifetime could be passed to offspring, while Darwin focused on natural selection.",
+        "C": "Both theories suggest that species do not change over time.",
+        "D": "Lamarck's theory was based on genetic evidence; Darwin's was not."
+      },
+      "answer": "B",
+      "explanation": "The official answer key gives A, which looks like a mistake; PassMatric worked out this answer. Lamarck proposed inheritance of acquired characteristics; Darwin explained evolution by natural selection. Option A reverses this.",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-evolution-theories-q16",
+      "text": "Who is known for proposing the theory of inheritance of acquired characters?",
+      "options": {
+        "A": "Charles Darwin",
+        "B": "Gregor Mendel",
+        "C": "Jean-Baptiste Lamarck",
+        "D": "Alfred Russel Wallace"
+      },
+      "answer": "C",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-evolution-theories-q17",
+      "text": "What do homologous structures indicate about two species?",
+      "options": {
+        "A": "They share a common ancestor.",
+        "B": "They evolved independently due to similar environmental pressures.",
+        "C": "They have no evolutionary relationship",
+        "D": "They are adapted to different environments."
+      },
+      "answer": "A",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-evolution-theories-q18",
+      "text": "How could you use embryological evidence to support the theory of evolution?",
+      "options": {
+        "A": "By showing that all species have identical embryonic stages.",
+        "B": "By proving that similar embryonic features suggest common ancestry among different species.",
+        "C": "By providing that embryos develop faster in some species than others.",
+        "D": "By comparing adult forms rather than embryonic stages."
+      },
+      "answer": "B",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-evolution-theories-q19",
+      "text": "Which of the following is an example of a homologous structure?",
+      "options": {
+        "A": "Human arm and whale flipper",
+        "B": "Wing of a bird and wing of a mosquito",
+        "C": "Eye of an octopus and eye of a human",
+        "D": "Tail of a fish and tail of a scorpion"
+      },
+      "answer": "A",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-evolution-theories-q20",
+      "text": "Which theory of the origin of life suggests that life arrived on Earth from outer space in the form of spores?",
+      "options": {
+        "A": "Special Creation",
+        "B": "Spontaneous Generation",
+        "C": "Cosmozoan Theory (Panspermia)",
+        "D": "How does Biochemical Theory"
+      },
+      "answer": "C",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-evolution-theories-q21",
+      "text": "Natural Selection leads to evolution:",
+      "options": {
+        "A": "By creating new mutations on demand.",
+        "B": "By ensuring that all individuals in a population survive and reproduce more successfully",
+        "C": "By allowing individuals with favorable traits to survive and reproduce more successfully.",
+        "D": "By changing the environment to fit the organisms to reproduce more successfully"
+      },
+      "answer": "C",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-evolution-theories-q22",
+      "text": "In Redi's experiment, why did maggots not appear in the jar covered with cloth?",
+      "options": {
+        "A": "The meat was poisoned",
+        "B": "Flies could not lay eggs on the meat",
+        "C": "The meat did not rot",
+        "D": "Air was completely exclude"
+      },
+      "answer": "B",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

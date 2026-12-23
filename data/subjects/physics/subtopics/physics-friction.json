@@ -1,0 +1,460 @@
+{
+  "id": "physics-friction",
+  "summary": "The force that opposes sliding: static and kinetic friction, the coefficient of friction, and its uses and drawbacks.",
+  "keyPoints": [
+    "Friction opposes relative motion between two surfaces in contact.",
+    "Static friction acts before sliding starts and can grow up to a maximum: f_s(max) = μ_s N.",
+    "Kinetic (sliding) friction acts while surfaces slide: f_k = μ_k N, and μ_k is usually smaller than μ_s.",
+    "Friction depends on the nature of the surfaces and the normal force, not on the area of contact.",
+    "Friction can be reduced by lubricants, ball bearings, polishing and streamlining."
+  ],
+  "notes": [
+    {
+      "heading": "Why friction happens",
+      "body": "Even smooth-looking surfaces are rough at a microscopic level. The bumps interlock and stick, which resists sliding. Friction always acts along the surface, opposite to the direction the object moves (or would move)."
+    },
+    {
+      "heading": "Static and kinetic friction",
+      "body": "Push gently on a heavy box and it does not move: static friction matches your push. Push harder and at some point it starts to slide; this is the maximum static friction μ_s N. Once moving, it is easier to keep it moving because kinetic friction μ_k N is smaller.\n\nThe coefficient of friction μ has no unit. On a level surface N = mg, so f = μmg."
+    },
+    {
+      "heading": "Useful and harmful friction",
+      "body": "Useful: walking, car tyres gripping the road, brakes, writing with a pen, lighting a match.\nHarmful: wear of machine parts, wasted energy as heat, lower efficiency.\n\nReducing friction: oil and grease, ball bearings, smooth surfaces, streamlined shapes. Increasing friction: tyre treads, sand on icy roads, rough soles on shoes."
+    },
+    {
+      "heading": "Friction calculations and the coefficient",
+      "body": "**Friction force** = μ × N, where N is the normal force.\n- **Static friction**: f_s ≤ μ_s N — adjusts to match the applied force until the object starts to move (maximum = μ_s N).\n- **Kinetic friction**: f_k = μ_k N — acts while sliding; usually **μ_k < μ_s** (it's easier to keep something moving than to start it).\n- μ has **no units**; typical values: rubber on dry road ~0.7–1.0, rubber on wet road ~0.4, wood on wood ~0.3, ice ~0.05.\n- Friction is (approximately) independent of the **area of contact** and sliding speed.\n\n**On a horizontal surface**: N = mg → f = μmg.\nExample: a 20 kg box, μ_k = 0.3, pulled with 100 N (g = 10): f = 0.3 × 200 = 60 N → a = (100 − 60)/20 = **2 m/s²**.\n\n**On an incline** (angle θ): N = mg cos θ; friction = μ mg cos θ.\n- A block is just about to slide when **tan θ = μ_s** (angle of repose).\n- Sliding down with friction: a = g(sin θ − μ cos θ).\n\n**Braking distance with friction**: deceleration a = μg → s = v²/(2μg). Wet roads (smaller μ) mean longer stopping distances."
+    },
+    {
+      "heading": "Friction on slopes and in motion",
+      "body": "**Maximum static friction** fₛ(max) = **μₛN**; **kinetic friction** f_k = **μ_kN**, with μ_k usually **less than** μₛ — once an object starts moving, it is easier to keep it moving.\n\n**Typical coefficients**: rubber on dry asphalt about 0.7–1.0 (much lower when wet, about 0.4–0.5); wood on wood about 0.3–0.5; steel on steel about 0.5–0.8 (lubricated about 0.1); steel on ice about 0.03.\n\n**Example 1 — horizontal pull**: a 50 kg crate (N = 500 N) with μₛ = 0.4 and μ_k = 0.3.\n- Force needed to start it moving: just over 0.4 × 500 = **200 N**.\n- Force to keep it moving at constant speed: **150 N**.\n- With a 200 N push once moving: net force = 200 − 150 = 50 N → a = **1 m/s²**.\n\n**Example 2 — sliding to a stop**: a puck slides at 6 m/s on a surface with μ_k = 0.2. Deceleration = μg = 2 m/s² → stopping distance = v²/(2a) = 36/4 = **9 m**. (Mass doesn't matter!)\n\n**Example 3 — on a slope**: a block rests on a slope; it starts to slip when the angle reaches 31°. μₛ = tan 31° ≈ **0.6**.\n\n**Friction does not depend** (approximately) on the contact area or the speed; it **does** depend on the materials and the **normal force**.\n\n**Rolling friction** is much smaller than sliding friction — why wheels and ball bearings make moving loads easy."
+    },
+    {
+      "heading": "Air resistance, fluid friction and controlling friction",
+      "body": "**Drag (air resistance, water resistance)** is fluid friction. Unlike solid friction, it **increases with speed** (roughly ∝ v² at high speed) and depends on the **shape** and **area** facing the flow.\n\n**Terminal velocity**:\n1. When an object starts to fall, weight > drag → it accelerates.\n2. As speed increases, drag increases, so the resultant force and acceleration decrease.\n3. When drag = weight, the resultant force is zero → constant **terminal velocity**.\n- Opening a parachute greatly increases the area and drag → the skydiver slows to a new, much lower terminal velocity (about 5 m/s) for a safe landing.\n\n**Streamlining** reduces drag: aircraft, fast cars, fish, birds, and cyclists crouching low. Ethiopian distance runners benefit from running in a group (drafting) to reduce air resistance.\n\n**Increasing friction (when useful)**: treads on tyres and shoes, sand or gravel on slippery roads, rubber grips, chalk on hands for gymnasts, brakes (pads pressing on discs convert kinetic energy to heat).\n\n**Decreasing friction (when harmful)**: lubrication with oil and grease, ball and roller bearings, polishing surfaces, air cushions (hovercraft), streamlining.\n\n**Harmful effects**: wear of machine parts and tyres, wasted energy as heat (reduces efficiency), overheating of engines.\n**Useful effects**: walking, writing, gripping, braking, car tyres gripping roads on bends, belts and pulleys, lighting a match."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Friction",
+      "formula": "f = μN",
+      "where": "μ = coefficient of friction, N = normal force"
+    }
+  ],
+  "examples": [
+    {
+      "question": "A 5 kg block on a horizontal surface needs 20 N to start moving and 15 N to keep it moving at constant speed. Find μ_s and μ_k (g = 10).",
+      "solution": "N = 50 N. μ_s = 20/50 = 0.4. μ_k = 15/50 = 0.3."
+    },
+    {
+      "question": "A car travelling at 20 m/s skids to a stop on a road with μ = 0.5. Find the stopping distance (g = 10).",
+      "solution": "a = μg = 5 m/s². s = v²/(2a) = 400/10 = 40 m."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-friction-fc1",
+      "front": "Friction",
+      "back": "A force that opposes relative motion between surfaces in contact."
+    },
+    {
+      "id": "physics-friction-fc2",
+      "front": "Maximum static friction",
+      "back": "f_s(max) = μ_s N."
+    },
+    {
+      "id": "physics-friction-fc3",
+      "front": "Kinetic friction",
+      "back": "f_k = μ_k N."
+    },
+    {
+      "id": "physics-friction-fc4",
+      "front": "Which is usually larger, μ_s or μ_k?",
+      "back": "μ_s (static)."
+    },
+    {
+      "id": "physics-friction-fc5",
+      "front": "Unit of coefficient of friction",
+      "back": "None: it is a ratio of two forces."
+    },
+    {
+      "id": "physics-friction-fc6",
+      "front": "Does friction depend on contact area?",
+      "back": "No, only on the surfaces and the normal force."
+    },
+    {
+      "id": "physics-friction-fc7",
+      "front": "Two ways to reduce friction",
+      "back": "Lubrication (oil, grease) and ball bearings (also polishing, streamlining)."
+    },
+    {
+      "id": "physics-friction-fc8",
+      "front": "Friction formula",
+      "back": "f = μN."
+    },
+    {
+      "id": "physics-friction-fc9",
+      "front": "Static vs kinetic coefficient",
+      "back": "Usually μ_s > μ_k."
+    },
+    {
+      "id": "physics-friction-fc10",
+      "front": "Angle of repose condition",
+      "back": "tan θ = μ_s."
+    },
+    {
+      "id": "physics-friction-fc11",
+      "front": "Effect of contact area on friction",
+      "back": "Approximately none."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A 10 kg box rests on a floor with μ_k = 0.3. What is the kinetic friction when it slides? (g = 10 N/kg)",
+      "options": {
+        "A": "3 N",
+        "B": "30 N",
+        "C": "100 N",
+        "D": "0.3 N"
+      },
+      "answer": "B",
+      "explanation": "f = μN = 0.3 × (10 × 10) = 30 N.",
+      "id": "physics-friction-q1"
+    },
+    {
+      "text": "Why is it harder to start pushing a heavy box than to keep it moving?",
+      "options": {
+        "A": "Kinetic friction is larger",
+        "B": "Weight increases when moving",
+        "C": "Static friction can be larger than kinetic friction",
+        "D": "Air resistance is high at rest"
+      },
+      "answer": "C",
+      "explanation": "Maximum static friction (μ_s N) is usually greater than kinetic friction (μ_k N).",
+      "id": "physics-friction-q2"
+    },
+    {
+      "text": "Which is an example of useful friction?",
+      "options": {
+        "A": "Wear of engine parts",
+        "B": "Heat produced in a gearbox",
+        "C": "Tyres gripping a road",
+        "D": "A worn shoe sole"
+      },
+      "answer": "C",
+      "explanation": "Grip between tyre and road lets a car accelerate, turn and brake.",
+      "id": "physics-friction-q3"
+    },
+    {
+      "text": "Ball bearings are used in machines to:",
+      "options": {
+        "A": "reduce friction",
+        "B": "increase friction",
+        "C": "increase weight",
+        "D": "make the machine heavier"
+      },
+      "answer": "A",
+      "explanation": "Rolling friction is much less than sliding friction.",
+      "id": "physics-friction-q4"
+    },
+    {
+      "text": "A box needs 40 N to start sliding on a surface. Its weight is 100 N. What is μ_s?",
+      "options": {
+        "A": "2.5",
+        "B": "40",
+        "C": "0.04",
+        "D": "0.4"
+      },
+      "answer": "D",
+      "explanation": "μ_s = f ÷ N = 40 ÷ 100 = 0.4.",
+      "id": "physics-friction-q5"
+    },
+    {
+      "text": "A 10 kg box on a floor with μ = 0.2 (g = 10). Friction force while sliding:",
+      "options": {
+        "A": "20 N",
+        "B": "2 N",
+        "C": "50 N",
+        "D": "200 N"
+      },
+      "answer": "A",
+      "explanation": "0.2 × 100.",
+      "id": "physics-friction-q6"
+    },
+    {
+      "text": "The coefficient of friction has units of:",
+      "options": {
+        "A": "N",
+        "B": "N/kg",
+        "C": "m/s²",
+        "D": "no units"
+      },
+      "answer": "D",
+      "explanation": "Ratio of forces.",
+      "id": "physics-friction-q7"
+    },
+    {
+      "text": "A block just begins to slide on a ramp at 37° (tan 37° = 0.75). μ_s =",
+      "options": {
+        "A": "0.6",
+        "B": "0.75",
+        "C": "0.8",
+        "D": "1.33"
+      },
+      "answer": "B",
+      "explanation": "tan θ.",
+      "id": "physics-friction-q8"
+    },
+    {
+      "text": "Kinetic friction is usually:",
+      "options": {
+        "A": "greater than static",
+        "B": "zero",
+        "C": "equal to weight",
+        "D": "less than maximum static"
+      },
+      "answer": "D",
+      "explanation": "Easier to keep moving.",
+      "id": "physics-friction-q9"
+    },
+    {
+      "text": "Which reduces friction?",
+      "options": {
+        "A": "Tyre treads",
+        "B": "Sand on icy roads",
+        "C": "Lubricating oil",
+        "D": "Rough surfaces"
+      },
+      "answer": "C",
+      "explanation": "Lubrication.",
+      "id": "physics-friction-q10"
+    },
+    {
+      "text": "A 4 kg block pulled with 30 N; friction 10 N. Acceleration:",
+      "options": {
+        "A": "7.5 m/s²",
+        "B": "5 m/s²",
+        "C": "10 m/s²",
+        "D": "2.5 m/s²"
+      },
+      "answer": "B",
+      "explanation": "20/4.",
+      "id": "physics-friction-q11"
+    },
+    {
+      "id": "physics-friction-q12",
+      "text": "Which one of the following statements is NOT correct about the concept and units of coefficient of friction?",
+      "options": {
+        "A": "Coefficient of friction is the ratio of frictional force to normal force.",
+        "B": "Coefficient of static friction is less than its value of kinetic friction.",
+        "C": "Coefficient of static friction has no unit.",
+        "D": "The coefficient of friction is always less or equal to unity (1)."
+      },
+      "answer": "B",
+      "explanation": "Static friction is larger than kinetic friction, so B is false. (Strictly, D is also not always true — some surfaces have μ > 1 — but B is the intended answer.)",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-friction-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q50.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "Lubrication only reduces friction; it cannot remove it completely.",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-friction-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q3.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "Down the slope: a = g(sin 45° − μ cos 45°) = (g/√2)(1 − μ). Projected up: a = (g/√2)(1 + μ). Ratio = (1 − μ)/(1 + μ).",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-friction-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q4.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "The question is taken to ask for the smallest force that will move the block. F pushes down at θ below horizontal: F cos θ = μ(mg + F sin θ), so F = μmg/(cos θ − μ sin θ).",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-friction-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q9.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "Net driving force = m₂g sin 53° − μm₁g − μm₂g cos 53° = 40 − 9 − 9 = 22 N, so a = 22/8 = 2.75 m/s². T = m₁a + μm₁g = 8.25 + 9 = 17.25 N.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-friction-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q51.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "Static friction is never less than kinetic friction, so C is wrong. (Strictly, A is also not always true: μ can be greater than 1 for some surfaces.)",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-friction-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q58.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-friction-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q97.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": "",
+        "E": ""
+      },
+      "answer": "C",
+      "explanation": "Friction must hold the weight: μF = mg, so F = mg/μ.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-friction-q20",
+      "text": "The coefficient of kinetic friction between asphalt and rubber is 0.8. A 2 kg rubber block slides over the asphalt. Find the frictional force.",
+      "options": {
+        "A": "16 N",
+        "B": "20 N",
+        "C": "5 N",
+        "D": "6 N"
+      },
+      "answer": "A",
+      "explanation": "f = μmg = 0.8 × 2 × 10 = 16 N.",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-friction-q21",
+      "text": "A 2 kg block sits on a rough plane inclined at 37°, the slope going down to the right. A horizontal force F = 10 N pulls the block to the right (towards the downhill side). The coefficient of friction is 0.4. What is the block's acceleration? (g = 10 m/s², sin 37° = 0.6)",
+      "options": {
+        "A": "2.8 m/s²",
+        "B": "6.8 m/s²",
+        "C": "6 m/s²",
+        "D": "8 m/s²"
+      },
+      "answer": "D",
+      "explanation": "Down the slope: mg sin 37° + F cos 37° = 12 + 8 = 20 N. Normal force: mg cos 37° − F sin 37° = 16 − 6 = 10 N, so friction = 4 N. a = (20 − 4)/2 = 8 m/s².",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-friction-q22",
+      "text": "Blocks M₁ and M₂ sit side by side on a table. A horizontal force F pushes M₁, which pushes M₂. The coefficient of kinetic friction with the table is μₖ. What is the acceleration of the system?",
+      "options": {
+        "A": "F/(M₁ + M₂) + μₖg",
+        "B": "F/(M₁ + M₂) + ½μₖg",
+        "C": "F/(M₁ + M₂) − μₖg",
+        "D": "F/(M₁ + M₂) − ½μₖg"
+      },
+      "answer": "C",
+      "explanation": "a = [F − μₖ(M₁ + M₂)g]/(M₁ + M₂).",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-friction-q23",
+      "text": "A 4 kg block is given a speed of 8 m/s up a 30° incline. Friction of 15 N opposes its motion. How far up the slope does it go before stopping? (g = 10 m/s²)",
+      "options": {
+        "A": "3.35 m",
+        "B": "3.66 m",
+        "C": "4.40 m",
+        "D": "4.67 m"
+      },
+      "answer": "B",
+      "explanation": "Retarding force = mg sin 30° + 15 = 35 N, so a = 8.75 m/s². d = 64/(2 × 8.75) ≈ 3.66 m.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-friction-q24",
+      "text": "A block is on a rough 45° incline with coefficient of kinetic friction μₖ. What is the ratio of its acceleration sliding down to its (deceleration) magnitude when projected up the incline?",
+      "options": {
+        "A": "(μₖ − 1)/(μₖ + 1)",
+        "B": "(μₖ/√2 − 1)/(μₖ + 1)",
+        "C": "(1 − μₖ)/(1 + μₖ)",
+        "D": "(1 + μₖ)/(1 − μₖ)"
+      },
+      "answer": "C",
+      "explanation": "Down: g(sin 45° − μₖ cos 45°); up: g(sin 45° + μₖ cos 45°). The ratio is (1 − μₖ)/(1 + μₖ).",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-friction-q25",
+      "text": "An object slides down a 37° incline at constant speed. What is the coefficient of friction?",
+      "options": {
+        "A": "0.1",
+        "B": "0.25",
+        "C": "0.75",
+        "D": "0.5"
+      },
+      "answer": "C",
+      "explanation": "At constant speed μ = tan 37° = 0.75.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-friction-q26",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q19.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

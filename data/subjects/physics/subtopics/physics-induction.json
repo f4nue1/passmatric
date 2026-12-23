@@ -1,0 +1,683 @@
+{
+  "id": "physics-induction",
+  "summary": "Electromagnetic induction: Faraday's and Lenz's laws, generators, and alternating current.",
+  "keyPoints": [
+    "Changing the magnetic flux through a coil induces an emf (Faraday).",
+    "Induced emf = N × rate of change of flux: ε = −N ΔΦ ÷ Δt; flux Φ = BA cos θ (weber).",
+    "Lenz's law: the induced current opposes the change that caused it (the minus sign).",
+    "Fleming's right-hand rule gives the direction of induced current in a moving wire; emf = BLv.",
+    "An AC generator turns a coil in a field to produce alternating current; slip rings connect it to the circuit."
+  ],
+  "notes": [
+    {
+      "heading": "Producing an induced emf",
+      "body": "Move a magnet into a coil: the galvanometer deflects. Hold it still: no reading. Pull it out: deflects the other way. The emf is bigger with faster movement, a stronger magnet, or more turns."
+    },
+    {
+      "heading": "Faraday's and Lenz's laws",
+      "body": "ε = −N ΔΦ/Δt. Example: a 200-turn coil whose flux changes by 0.01 Wb in 0.1 s: ε = 200 × 0.1 = 20 V.\nLenz's law follows from conservation of energy: pushing a N pole into a coil makes the coil's near end a N pole, which repels the magnet, so you must do work."
+    },
+    {
+      "heading": "Generators and AC",
+      "body": "In an AC generator (alternator) the coil's emf varies like a sine wave: ε = ε₀ sin(ωt), with peak ε₀ = NBAω. Slip rings keep the AC; a commutator would give DC (a dynamo).\nThe rms value of AC is V_rms = V₀/√2. Ethiopian mains: 220 V rms, 50 Hz.\nHydroelectric, wind and geothermal power stations all use generators."
+    },
+    {
+      "heading": "Other uses",
+      "body": "Transformers, induction cooktops, metal detectors, card readers and microphones all rely on induction."
+    },
+    {
+      "heading": "Calculating induced emf",
+      "body": "**Magnetic flux**: Φ = BA cos θ (weber, Wb). **Flux linkage** = NΦ.\n\n**Faraday's law**: induced emf = rate of change of flux linkage: **ε = −N ΔΦ/Δt**.\n- Example: a 200-turn coil of area 0.01 m² in a field that falls from 0.5 T to 0 in 0.1 s: ε = 200 × (0.5 × 0.01)/0.1 = **10 V**.\n\n**Moving straight conductor**: **ε = BLv** (L = length, v = speed perpendicular to B).\n- Example: a 0.5 m rod moving at 4 m/s through 0.2 T → ε = **0.4 V**.\n\n**Lenz's law**: the induced current flows in a direction that **opposes the change** producing it (the minus sign) — a consequence of **energy conservation**. Pushing a magnet into a coil makes the coil repel it, so you must do work.\n\n**Fleming's right-hand rule** (generators): thu**M**b = motion, **F**irst finger = field, se**C**ond finger = induced current.\n\n**Ways to increase induced emf**: move faster, stronger magnet, more turns, larger coil area, soft iron core.\n\n**Eddy currents**: induced currents in solid metal → heating and magnetic braking (used in induction cookers, train brakes, metal detectors; reduced in transformers by **laminating** the core)."
+    },
+    {
+      "heading": "AC generators and AC quantities",
+      "body": "**AC generator (alternator)**: a coil rotates in a magnetic field; flux linkage changes continuously → sinusoidal emf: **ε = ε₀ sin ωt**, ε₀ = NBAω.\n- **Slip rings** and brushes connect the rotating coil to the circuit (a **DC dynamo** uses a split-ring commutator instead).\n- emf is maximum when the coil plane is **parallel** to the field (cutting flux fastest) and zero when perpendicular.\n- Doubling rotation speed doubles both the **peak emf** and the **frequency**.\n\n**AC values**:\n- Peak value V₀; **r.m.s. value** V_rms = V₀/√2 ≈ 0.707V₀ — the equivalent DC value for heating. Ethiopia's 230 V mains is r.m.s.; peak ≈ **325 V**.\n- Frequency 50 Hz → period 0.02 s.\n- P_avg = V_rms × I_rms.\n\n**Power stations** (hydro, wind, geothermal, thermal) all use large AC generators: turbines turned by water (GERD), wind or steam rotate electromagnets inside fixed coils.\n\n**Other uses of induction**: transformers, induction cookers, wireless phone chargers, electric guitar pickups, dynamic microphones, metal detectors, card readers, regenerative braking in electric vehicles."
+    },
+    {
+      "heading": "Eddy currents, self-induction and everyday uses of induction",
+      "body": "**Eddy currents**: when a solid conductor moves through a magnetic field (or the field through it changes), circulating currents are induced inside it. By **Lenz's law** they **oppose** the motion or change.\n- **Useful**: **induction cookers** (the changing field induces eddy currents in the pan, heating it directly); **induction furnaces** for melting metals; **electromagnetic braking** in trains and roller coasters (smooth braking without friction); metal detectors at airports and in archaeology; damping of meter needles.\n- **Harmful**: they waste energy as heat in transformer and motor cores — reduced by using **laminated** (thin, insulated) iron sheets.\n\n**Demonstration**: a magnet dropped through a copper tube falls **much more slowly** than through a plastic tube, because eddy currents in the copper create a field opposing its motion.\n\n**Self-induction**: a changing current in a coil produces a changing magnetic field that induces an emf in the **same** coil, opposing the change (back emf). Measured by **inductance L** (henry, H): emf = −L(ΔI/Δt).\n- Switching off a current in a large coil can produce a high voltage spark — used in **car ignition coils** to fire spark plugs; diodes protect circuits from these spikes.\n\n**Mutual induction**: a changing current in one coil induces an emf in a nearby coil — the principle of the **transformer** and of **wireless (induction) phone chargers** and electric toothbrush chargers.\n\n**Other uses of induction**:\n- **Generators/dynamos** in power stations, bicycle dynamos and wind turbines.\n- **Microphones** (moving-coil): sound vibrates a coil in a magnetic field, inducing a small varying current.\n- **Bank cards and contactless payment (RFID)**, **guitar pickups**, **traffic light sensors** buried in roads.\n- **Seismometers** measuring earthquakes in the Rift Valley.\n\n**Exam reminder**: an emf is induced only while the flux is **changing** — a stationary magnet inside a coil induces nothing."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Faraday's law",
+      "formula": "ε = −N ΔΦ ÷ Δt",
+      "where": ""
+    },
+    {
+      "name": "Flux",
+      "formula": "Φ = BA cos θ",
+      "where": "weber"
+    },
+    {
+      "name": "Moving rod",
+      "formula": "ε = BLv",
+      "where": ""
+    },
+    {
+      "name": "rms value",
+      "formula": "V_rms = V₀ ÷ √2",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "A generator coil of 100 turns and area 0.02 m² rotates at 50 revolutions per second in a 0.1 T field. Find the peak emf.",
+      "solution": "ω = 2π × 50 = 314 rad/s. ε₀ = NBAω = 100 × 0.1 × 0.02 × 314 ≈ 62.8 V."
+    },
+    {
+      "question": "An AC supply has a peak voltage of 170 V. Find its r.m.s. voltage.",
+      "solution": "V_rms = 170/√2 ≈ 120 V."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-induction-fc1",
+      "front": "Electromagnetic induction",
+      "back": "Producing an emf by changing the magnetic flux through a circuit."
+    },
+    {
+      "id": "physics-induction-fc2",
+      "front": "Faraday's law",
+      "back": "ε = −N ΔΦ/Δt."
+    },
+    {
+      "id": "physics-induction-fc3",
+      "front": "Magnetic flux",
+      "back": "Φ = BA cos θ, unit weber (Wb)."
+    },
+    {
+      "id": "physics-induction-fc4",
+      "front": "Lenz's law",
+      "back": "The induced current opposes the change producing it."
+    },
+    {
+      "id": "physics-induction-fc5",
+      "front": "emf of a moving rod",
+      "back": "ε = BLv."
+    },
+    {
+      "id": "physics-induction-fc6",
+      "front": "Slip rings vs commutator",
+      "back": "Slip rings give AC (alternator); commutator gives DC (dynamo)."
+    },
+    {
+      "id": "physics-induction-fc7",
+      "front": "rms voltage",
+      "back": "V_rms = V₀ ÷ √2."
+    },
+    {
+      "id": "physics-induction-fc8",
+      "front": "Fleming's right-hand rule",
+      "back": "Used for generators: Field, motion (thumb), induced current (second finger)."
+    },
+    {
+      "id": "physics-induction-fc9",
+      "front": "r.m.s. voltage",
+      "back": "V₀/√2."
+    },
+    {
+      "id": "physics-induction-fc10",
+      "front": "Generator part connecting AC to the circuit",
+      "back": "Slip rings."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A 100-turn coil has its flux changed by 0.02 Wb in 0.5 s. Induced emf?",
+      "options": {
+        "A": "4 V",
+        "B": "1 V",
+        "C": "10 V",
+        "D": "0.04 V"
+      },
+      "answer": "A",
+      "explanation": "ε = NΔΦ/Δt = 100 × 0.02 ÷ 0.5 = 4 V.",
+      "id": "physics-induction-q1"
+    },
+    {
+      "text": "A magnet is held still inside a coil. The induced current is:",
+      "options": {
+        "A": "maximum",
+        "B": "alternating",
+        "C": "steady",
+        "D": "zero"
+      },
+      "answer": "D",
+      "explanation": "No change of flux, no induced emf.",
+      "id": "physics-induction-q2"
+    },
+    {
+      "text": "Lenz's law is a result of the conservation of:",
+      "options": {
+        "A": "charge",
+        "B": "energy",
+        "C": "momentum",
+        "D": "mass"
+      },
+      "answer": "B",
+      "explanation": "The opposition means work must be done to produce electrical energy.",
+      "id": "physics-induction-q3"
+    },
+    {
+      "text": "A 0.5 m rod moves at 4 m/s at right angles to a 0.2 T field. emf?",
+      "options": {
+        "A": "0.1 V",
+        "B": "10 V",
+        "C": "0.4 V",
+        "D": "1.6 V"
+      },
+      "answer": "C",
+      "explanation": "ε = BLv = 0.2 × 0.5 × 4 = 0.4 V.",
+      "id": "physics-induction-q4"
+    },
+    {
+      "text": "The peak voltage of an AC supply is 311 V. Its rms value is about:",
+      "options": {
+        "A": "220 V",
+        "B": "155 V",
+        "C": "311 V",
+        "D": "440 V"
+      },
+      "answer": "A",
+      "explanation": "V_rms = 311 ÷ 1.414 ≈ 220 V.",
+      "id": "physics-induction-q5"
+    },
+    {
+      "text": "A 0.4 m rod moves at 5 m/s through a 0.5 T field. Induced emf:",
+      "options": {
+        "A": "1 V",
+        "B": "4 V",
+        "C": "10 V",
+        "D": "0.04 V"
+      },
+      "answer": "A",
+      "explanation": "BLv.",
+      "id": "physics-induction-q6"
+    },
+    {
+      "text": "Lenz's law is a consequence of conservation of:",
+      "options": {
+        "A": "charge",
+        "B": "energy",
+        "C": "momentum",
+        "D": "mass"
+      },
+      "answer": "B",
+      "explanation": "Energy.",
+      "id": "physics-induction-q7"
+    },
+    {
+      "text": "Doubling the speed of rotation of a generator:",
+      "options": {
+        "A": "halves the emf",
+        "B": "has no effect",
+        "C": "quadruples the emf",
+        "D": "doubles the peak emf and frequency"
+      },
+      "answer": "D",
+      "explanation": "ε₀ ∝ ω.",
+      "id": "physics-induction-q8"
+    },
+    {
+      "text": "The r.m.s. value of an AC voltage with peak 311 V is about:",
+      "options": {
+        "A": "220 V",
+        "B": "311 V",
+        "C": "440 V",
+        "D": "155 V"
+      },
+      "answer": "A",
+      "explanation": "311/√2.",
+      "id": "physics-induction-q9"
+    },
+    {
+      "text": "Which will NOT induce an emf in a coil?",
+      "options": {
+        "A": "Moving a magnet into it",
+        "B": "Rotating the coil in a field",
+        "C": "A stationary magnet inside it",
+        "D": "Changing current in a nearby coil"
+      },
+      "answer": "C",
+      "explanation": "No change in flux.",
+      "id": "physics-induction-q10"
+    },
+    {
+      "text": "Transformer cores are laminated to reduce:",
+      "options": {
+        "A": "resistance of the coils",
+        "B": "eddy currents",
+        "C": "flux linkage",
+        "D": "voltage"
+      },
+      "answer": "B",
+      "explanation": "Heating losses.",
+      "id": "physics-induction-q11"
+    },
+    {
+      "id": "physics-induction-q12",
+      "text": "A rectangular loop of area 0.4 m² is in a field changing at 100 T/s; its normal makes 60° with the field. What is the induced emf?",
+      "options": {
+        "A": "34.64 V",
+        "B": "20 V",
+        "C": "80 V",
+        "D": "40 V"
+      },
+      "answer": "B",
+      "explanation": "ε = A(dB/dt) cos 60° = 20 V.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-induction-q13",
+      "text": "An inductor of 12 mH carries a current falling at 2 A/s. What is the induced emf?",
+      "options": {
+        "A": "2.4 × 10⁻² V",
+        "B": "1.2π V",
+        "C": "2.4π V",
+        "D": "1.2 × 10⁻² V"
+      },
+      "answer": "A",
+      "explanation": "ε = L dI/dt = 0.024 V.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-induction-q14",
+      "text": "Which is correct about current and voltage in a.c. circuits?",
+      "options": {
+        "A": "Current in phase with voltage means the circuit is inductive.",
+        "B": "Current leading voltage means the circuit is inductive.",
+        "C": "Current lagging voltage means the circuit is capacitive.",
+        "D": "Current leading voltage means the capacitive reactance is larger than the inductive reactance."
+      },
+      "answer": "D",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-induction-q15",
+      "text": "An RLC circuit has R = 400 Ω, X_C = 350 Ω and X_L = 50 Ω on a 50 V (rms), 50 Hz supply. What is the average power?",
+      "options": {
+        "A": "400 W",
+        "B": "4 W",
+        "C": "40 W",
+        "D": "62.5 W"
+      },
+      "answer": "B",
+      "explanation": "Z = √(400² + 300²) = 500 Ω, I = 0.1 A, P = I²R = 4 W.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-induction-q16",
+      "text": "A 5 × 10⁻⁵ T field passes through an area of 20 cm² whose plane is at 60° to the field. What is the flux?",
+      "options": {
+        "A": "0 Wb",
+        "B": "2.5 × 10⁻⁸ Wb",
+        "C": "8.7 × 10⁻⁸ Wb",
+        "D": "5 × 10⁻⁸ Wb"
+      },
+      "answer": "C",
+      "explanation": "Φ = BA sin 60° = 5 × 10⁻⁵ × 2 × 10⁻³ × 0.866 ≈ 8.7 × 10⁻⁸ Wb.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-induction-q17",
+      "text": "A generator coil of 400 turns and area 5 m² turns at 0.524 rad/s in a 0.2 T field. What is its peak emf?",
+      "options": {
+        "A": "209.6 V",
+        "B": "104.8 V",
+        "C": "200 V",
+        "D": "182.4 V"
+      },
+      "answer": "A",
+      "explanation": "ε₀ = NBAω = 400 × 0.2 × 5 × 0.524 ≈ 209.6 V.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-induction-q18",
+      "text": "Which statement is correct?",
+      "options": {
+        "A": "The induced emf acts to reinforce the change that causes it.",
+        "B": "Self-inductance is the emf divided by the rate of change of current.",
+        "C": "The induced emf in a coil is inversely proportional to its number of turns.",
+        "D": "Self-inductance is inversely proportional to the coil's area."
+      },
+      "answer": "B",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-induction-q19",
+      "text": "The emf induced in a coil in a magnetic field does NOT depend on:",
+      "options": {
+        "A": "The coil's speed, when the motion does not change the flux",
+        "B": "The length of coil moving at right angles to the field",
+        "C": "The area of the coil outside the field",
+        "D": "The change in magnetic flux density"
+      },
+      "answer": "C",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-induction-q20",
+      "text": "In a purely inductive circuit:",
+      "options": {
+        "A": "The current leads the voltage by π/2.",
+        "B": "The current is in phase with the voltage.",
+        "C": "The current lags the voltage by π/2.",
+        "D": "The current lags at low frequency and leads at high frequency."
+      },
+      "answer": "C",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-induction-q21",
+      "text": "Two coils have mutual inductance 100 μH. What peak emf is induced in one when I = (10.0 A) sin(1000t) flows in the other?",
+      "options": {
+        "A": "1.0 μV",
+        "B": "100.0 V",
+        "C": "10.0 V",
+        "D": "1.0 V"
+      },
+      "answer": "D",
+      "explanation": "ε₀ = MωI₀ = 10⁻⁴ × 1000 × 10 = 1 V.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-induction-q22",
+      "text": "Two rectangular loops lie in the plane of the page, one inside the other. The counter-clockwise current in the outer loop is increasing. What happens in the inner loop?",
+      "options": {
+        "A": "A clockwise current is induced.",
+        "B": "A counter-clockwise current is induced.",
+        "C": "No current is induced.",
+        "D": "The induced field adds to the outer loop's field."
+      },
+      "answer": "A",
+      "explanation": "Lenz's law: the induced current opposes the growing flux.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-induction-q23",
+      "text": "A 4 Ω resistor, a 27 mH inductor and a 380 μF capacitor are in series with a 110 V, 50 Hz supply. What is the total impedance?",
+      "options": {
+        "A": "0 Ω",
+        "B": "4 Ω",
+        "C": "27 Ω",
+        "D": "31 Ω"
+      },
+      "answer": "B",
+      "explanation": "X_L ≈ 8.48 Ω and X_C ≈ 8.38 Ω almost cancel, so Z ≈ R = 4 Ω.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-induction-q24",
+      "text": "In a series LRC circuit, R = 300 Ω, L = 60 mH, C = 0.5 μF, the voltage amplitude is 50 V and ω = 10 000 rad/s. What average power is delivered?",
+      "options": {
+        "A": "1.5 W",
+        "B": "2.3 W",
+        "C": "3.5 W",
+        "D": "1.0 W"
+      },
+      "answer": "A",
+      "explanation": "X_L = 600 Ω, X_C = 200 Ω, Z = 500 Ω. I₀ = 0.1 A, so P = ½I₀²R = 1.5 W.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-induction-q25",
+      "text": "An alternating emf has a peak of 141 V. Its rms value is:",
+      "options": {
+        "A": "70.5 V",
+        "B": "100 V",
+        "C": "141 V",
+        "D": "200 V"
+      },
+      "answer": "B",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-induction-q26",
+      "text": "A generator gives V = (300 V) sin ωt across a 100 Ω resistor. What is the rms current?",
+      "options": {
+        "A": "1.50 A",
+        "B": "2.12 A",
+        "C": "1.12 A",
+        "D": "1.41 A"
+      },
+      "answer": "B",
+      "explanation": "I_rms = 300/(√2 × 100).",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-induction-q27",
+      "text": "An emf appears between the ends of a horizontal axle of a train moving due east because:",
+      "options": {
+        "A": "The axle points east.",
+        "B": "The Earth's field has a horizontal component.",
+        "C": "The axle moves parallel to the Earth's field.",
+        "D": "The Earth's field has a vertical component."
+      },
+      "answer": "D",
+      "explanation": "Only the vertical component is cut by a horizontal axle moving horizontally.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-induction-q28",
+      "text": "A 2 μF capacitor, a 10 H inductor and a coil resistance of 5 Ω are in series. With 2 A rms flowing, what is the power?",
+      "options": {
+        "A": "100 W",
+        "B": "50 W",
+        "C": "20 W",
+        "D": "2 W"
+      },
+      "answer": "C",
+      "explanation": "Only the resistance dissipates power: I²R = 20 W.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-induction-q29",
+      "text": "A coil of resistance 100 Ω is fed a 1000 Hz signal; the voltage leads the current by 45°. What is the inductance?",
+      "options": {
+        "A": "10 mH",
+        "B": "12 mH",
+        "C": "16 mH",
+        "D": "20 mH"
+      },
+      "answer": "C",
+      "explanation": "X_L = R, so L = 100/(2π × 1000) ≈ 16 mH.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-induction-q30",
+      "text": "Lenz's law follows from conservation of:",
+      "options": {
+        "A": "Charge",
+        "B": "Momentum",
+        "C": "Energy",
+        "D": "Mass"
+      },
+      "answer": "C",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-induction-q31",
+      "text": "A 50 Ω resistor and a capacitor of reactance 50 Ω are in series on 100 V rms. What are the average power and power factor?",
+      "options": {
+        "A": "141.4 W, 0.8",
+        "B": "200 W, 0.8",
+        "C": "100 W, 0.707",
+        "D": "70.7 W, 0.707"
+      },
+      "answer": "C",
+      "explanation": "Z = 70.7 Ω, I = 1.41 A, P = I²R = 100 W, cos φ = 0.707.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-induction-q32",
+      "text": "Self-inductance describes:",
+      "options": {
+        "A": "The number of turns in a circuit",
+        "B": "The induction of an electric field by an a.c. current in a lone coil",
+        "C": "The induction of a magnetic field by a.c. in a lone coil",
+        "D": "The steady current in a coil"
+      },
+      "answer": "B",
+      "explanation": "Self-inductance measures the emf (the induced electric field) a coil produces in itself when its own current changes.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-induction-q33",
+      "text": "An electric generator works by converting:",
+      "options": {
+        "A": "a.c. to d.c.",
+        "B": "Mechanical energy to electrical energy",
+        "C": "Electrical energy to mechanical energy",
+        "D": "Low voltage to high voltage"
+      },
+      "answer": "B",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-induction-q34",
+      "text": "A coil of area 5 m² is in a uniform 3.0 T field. The angle between its normal and the field changes from 45° to 90°. What is the change in flux?",
+      "options": {
+        "A": "0 Wb",
+        "B": "7.5 Wb",
+        "C": "−11 Wb",
+        "D": "11 Wb"
+      },
+      "answer": "C",
+      "explanation": "ΔΦ = 3 × 5 × (cos 90° − cos 45°) ≈ −10.6 Wb.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-induction-q35",
+      "text": "The current in a coil changes from 25 A to 35 A in 0.001 s, inducing 100 V. What is its self-inductance?",
+      "options": {
+        "A": "4 × 10⁻³ H",
+        "B": "1 × 10⁻⁴ H",
+        "C": "1 × 10⁻² H",
+        "D": "2 × 10⁻² H"
+      },
+      "answer": "C",
+      "explanation": "L = 100/(10/0.001) = 0.01 H.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-induction-q36",
+      "text": "Which is NOT true?",
+      "options": {
+        "A": "A changing magnetic field near a wire induces an emf.",
+        "B": "The induced emf is proportional to the rate of change of flux.",
+        "C": "The induced emf opposes the change causing it.",
+        "D": "Eddy currents are induced in solid metal even when the flux does not change."
+      },
+      "answer": "D",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-induction-q37",
+      "text": "The phase angle between current and voltage is zero when the a.c. circuit contains:",
+      "options": {
+        "A": "Capacitance only",
+        "B": "Resistance only",
+        "C": "Inductance only",
+        "D": "Capacitance and inductance in series"
+      },
+      "answer": "B",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-induction-q38",
+      "text": "Which is NOT true about power in a.c. circuits?",
+      "options": {
+        "A": "Average power is zero in a purely inductive circuit.",
+        "B": "Average power is zero in a purely capacitive circuit.",
+        "C": "Average power is zero in an RLC circuit.",
+        "D": "Real power is transferred to a purely resistive load."
+      },
+      "answer": "C",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-induction-q39",
+      "text": "A coiled copper has 50 turns and coil cross-sectional area of 9 x10-4m2? This coil is initially placed in a uniform magnetic field 0.02 T and pulled out of a field completely (where the field is zero) in 0.5 seconds. What is the magnitude of the induced electromotive force?",
+      "options": {
+        "A": "3.2 mV",
+        "B": "9.0 mV",
+        "C": "18 mV",
+        "D": "1.8 mV"
+      },
+      "answer": "D",
+      "explanation": "ε = NBA/t = 50 × 0.02 × 9 × 10⁻⁴/0.5 = 1.8 × 10⁻³ V = 1.8 mV.",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-induction-q40",
+      "text": "A 15.0 mH inductor is used to induce an electromotive force of 5.0 mV. What is the rate change of the induced current?",
+      "options": {
+        "A": "3.0 A/s",
+        "B": "0.30 A/s",
+        "C": "0.33 A/s",
+        "D": "3.3 A/s"
+      },
+      "answer": "C",
+      "explanation": "ε = L dI/dt → dI/dt = 5.0 × 10⁻³/15.0 × 10⁻³ ≈ 0.33 A/s.",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-induction-q41",
+      "text": "A coil and a permanent magnet are set in relative motion. Which one of the following statement is NOT correct about induced electromotive force?",
+      "options": {
+        "A": "Coil with larger number of turns produce greater induced electromotive forces.",
+        "B": "Moving a magnet relative to the coil and the coil relative to the magnet with equal speed will produce the same electromotive force.",
+        "C": "The magnitude of the induced electromotive force is directly proportional to the relative velocity between the two.",
+        "D": "The direction in which the coil moves relative to the magnetic field does not have any effect on the induced electromotive force."
+      },
+      "answer": "D",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-induction-q42",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q42.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "ε = A cos 60° × dB/dt = 0.4 × 0.5 × 200 = 40 V.",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    }
+  ]
+}

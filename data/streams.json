@@ -1,0 +1,30 @@
+{
+  "streams": [
+    {
+      "id": "natural",
+      "name": "Natural Science",
+      "description": "Mathematics, Physics, Chemistry and Biology",
+      "subjects": [
+        "english",
+        "mathematics",
+        "physics",
+        "chemistry",
+        "biology",
+        "scholastic-aptitude"
+      ]
+    },
+    {
+      "id": "social",
+      "name": "Social Science",
+      "description": "Mathematics, Geography, History and Economics",
+      "subjects": [
+        "english",
+        "mathematics",
+        "geography",
+        "history",
+        "economics",
+        "scholastic-aptitude"
+      ]
+    }
+  ]
+}

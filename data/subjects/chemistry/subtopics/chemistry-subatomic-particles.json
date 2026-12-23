@@ -1,0 +1,586 @@
+{
+  "id": "chemistry-subatomic-particles",
+  "summary": "Discovery of the electron, proton, nucleus and neutron, and the models of the atom from Thomson to Rutherford.",
+  "keyPoints": [
+    "J. J. Thomson discovered the electron using cathode rays (1897) and proposed the 'plum pudding' model.",
+    "Millikan's oil-drop experiment measured the charge of the electron: 1.6 × 10⁻¹⁹ C.",
+    "Rutherford's gold-foil experiment showed a tiny, dense, positive nucleus.",
+    "Goldstein observed positive (canal) rays; Rutherford identified the proton. Chadwick discovered the neutron (1932).",
+    "Proton: +1 charge, mass ≈ 1 u; neutron: 0 charge, ≈ 1 u; electron: −1 charge, ≈ 1/1840 u."
+  ],
+  "notes": [
+    {
+      "heading": "The electron",
+      "body": "Cathode rays travel from the negative electrode in a low-pressure tube. They are deflected towards a positive plate and by magnets, so they are negatively charged particles, the same whatever gas or metal is used. Thomson measured their charge-to-mass ratio.\n\nThomson's model: a sphere of positive charge with electrons embedded in it like raisins in a pudding."
+    },
+    {
+      "heading": "The nucleus",
+      "body": "Rutherford, Geiger and Marsden fired alpha particles at gold foil:\n• most went straight through → the atom is mostly empty space;\n• a few were deflected → there is a concentrated positive charge;\n• very few bounced back → the nucleus is tiny and dense.\nRutherford model: electrons orbit a small positive nucleus."
+    },
+    {
+      "heading": "Protons and neutrons",
+      "body": "The proton carries the positive charge of the nucleus. Atomic masses were roughly double the number of protons, which suggested neutral particles; Chadwick found them by bombarding beryllium with alpha particles."
+    },
+    {
+      "heading": "Properties of protons, neutrons and electrons",
+      "body": "- **Proton**: charge **+1**, relative mass **1** (1.673 × 10⁻²⁷ kg), in the nucleus.\n- **Neutron**: charge **0**, relative mass **1** (1.675 × 10⁻²⁷ kg), in the nucleus.\n- **Electron**: charge **−1**, relative mass **1/1836** (9.11 × 10⁻³¹ kg), in shells/orbitals around the nucleus.\n\n- **Atomic number (Z)** = number of protons = number of electrons in a neutral atom. Z defines the element.\n- **Mass number (A)** = protons + neutrons (nucleons).\n- **Neutrons** = A − Z.\n\n**Ions**:\n- **Cations** (positive): lose electrons — Na → Na⁺ (11 p, 10 e⁻).\n- **Anions** (negative): gain electrons — Cl → Cl⁻ (17 p, 18 e⁻).\n\nExample: ²⁷₁₃Al³⁺ has 13 protons, 14 neutrons, **10 electrons**."
+    },
+    {
+      "heading": "Key experiments: cathode rays, oil drop and canal rays",
+      "body": "**Cathode ray tube (Thomson, 1897)**:\n- Rays travelled from cathode (−) to anode (+), were deflected toward the **positive plate** in an electric field → negatively charged particles.\n- The same particles came from any metal → electrons are in all atoms.\n- Thomson measured the **charge-to-mass ratio (e/m)** = 1.76 × 10¹¹ C/kg.\n\n**Millikan's oil drop experiment (1909)**:\n- Measured the **charge of the electron**: e = **1.602 × 10⁻¹⁹ C** (all charges were multiples of this).\n- Combined with e/m → mass of electron = 9.11 × 10⁻³¹ kg.\n\n**Canal (anode) rays (Goldstein, 1886)**: positive rays moving opposite to cathode rays; lightest from hydrogen → the **proton** (named by Rutherford, 1919).\n\n**Chadwick (1932)**: bombarded beryllium with alpha particles, producing neutral, penetrating radiation → the **neutron**."
+    },
+    {
+      "heading": "Counting particles in atoms and ions",
+      "body": "For an atom ᴬ_Z X: **protons = Z**; **neutrons = A − Z**; **electrons = Z** in a neutral atom.\n**Ions**: positive ions (cations) have **lost** electrons; negative ions (anions) have **gained** electrons. The number of protons never changes in chemical reactions.\n\n**Worked examples**:\n- ²³₁₁Na: 11 p, 12 n, 11 e. **Na⁺**: 11 p, 12 n, **10 e**.\n- ³⁵₁₇Cl: 17 p, 18 n, 17 e. **Cl⁻**: 17 p, 18 n, **18 e**.\n- ²⁷₁₃Al³⁺: 13 p, 14 n, **10 e**.\n- ³²₁₆S²⁻: 16 p, 16 n, **18 e**.\n- ⁵⁶₂₆Fe³⁺: 26 p, 30 n, **23 e**.\n\n**Isoelectronic species** have the same number of electrons (and usually the same electron configuration): N³⁻, O²⁻, F⁻, Ne, Na⁺, Mg²⁺, Al³⁺ all have **10 electrons** (1s² 2s² 2p⁶). Among them, the ion with **more protons is smaller** because the nucleus pulls the same electrons more strongly: Al³⁺ < Mg²⁺ < Na⁺ < Ne < F⁻ < O²⁻ < N³⁻.\n\n**Finding the particle from data**: an ion has 20 protons, 20 neutrons and 18 electrons → calcium-40 ion, **Ca²⁺**.\n\n**Charge and mass summary**: proton +1, mass ≈ 1 u (1.673 × 10⁻²⁷ kg); neutron 0, ≈ 1 u; electron −1, ≈ 1/1 836 u (9.11 × 10⁻³¹ kg). Almost all the mass is in the nucleus; almost all the volume is the electron cloud."
+    },
+    {
+      "heading": "Behaviour of particles in fields and the strong force",
+      "body": "**In an electric field** (between charged plates):\n- **Electrons** (negative) are deflected towards the **positive** plate — strongly, because they are so light.\n- **Protons** (positive) are deflected towards the **negative** plate — much less, being about 1 836 times heavier.\n- **Neutrons** (no charge) pass **straight through**.\n- The same pattern appears in magnetic fields (deflection direction depends on charge sign; amount depends on charge-to-mass ratio).\n\n**Thomson's e/m measurement (1897)**: cathode rays were deflected by electric and magnetic fields; their charge-to-mass ratio was the same whatever metal or gas was used → electrons are found in **all atoms**.\n\n**Millikan's oil-drop experiment (1909)**: tiny charged oil drops were balanced between charged plates; every charge was a multiple of **1.6 × 10⁻¹⁹ C** — the charge of one electron.\n\n**Goldstein's canal rays** (1886): positive rays moving the opposite way in a discharge tube; with hydrogen gas, the lightest positive particle — the **proton** — was identified (named by Rutherford, 1920).\n\n**Chadwick (1932)**: bombarding beryllium with alpha particles produced a penetrating neutral radiation that knocked protons out of paraffin wax — the **neutron**, with a mass close to the proton's.\n\n**What holds the nucleus together?** Protons repel each other electrically. The **strong nuclear force** — very strong but acting only over about 10⁻¹⁵ m — attracts all nucleons (protons and neutrons). Neutrons add strong-force attraction without extra repulsion, so heavier nuclei need more neutrons than protons to be stable (e.g. ²⁰⁸Pb has 82 p and 126 n)."
+    }
+  ],
+  "examples": [
+    {
+      "question": "Determine the number of protons, neutrons and electrons in ³²₁₆S²⁻ and ⁵⁶₂₆Fe³⁺.",
+      "solution": "S²⁻: 16 p, 32 − 16 = 16 n, 16 + 2 = 18 e⁻.\nFe³⁺: 26 p, 56 − 26 = 30 n, 26 − 3 = 23 e⁻."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-subatomic-particles-fc1",
+      "front": "Who discovered the electron?",
+      "back": "J. J. Thomson."
+    },
+    {
+      "id": "chemistry-subatomic-particles-fc2",
+      "front": "Thomson's model of the atom",
+      "back": "The plum-pudding model: electrons embedded in a positive sphere."
+    },
+    {
+      "id": "chemistry-subatomic-particles-fc3",
+      "front": "Who measured the electron's charge?",
+      "back": "Robert Millikan (oil-drop experiment)."
+    },
+    {
+      "id": "chemistry-subatomic-particles-fc4",
+      "front": "Main conclusion of the gold-foil experiment",
+      "back": "The atom has a tiny, dense, positive nucleus."
+    },
+    {
+      "id": "chemistry-subatomic-particles-fc5",
+      "front": "Who discovered the neutron?",
+      "back": "James Chadwick (1932)."
+    },
+    {
+      "id": "chemistry-subatomic-particles-fc6",
+      "front": "Charge and relative mass of a neutron",
+      "back": "0 charge, mass ≈ 1 u."
+    },
+    {
+      "id": "chemistry-subatomic-particles-fc7",
+      "front": "Relative mass of an electron",
+      "back": "About 1/1840 of a proton."
+    },
+    {
+      "id": "chemistry-subatomic-particles-fc8",
+      "front": "Charge of electron",
+      "back": "−1.602 × 10⁻¹⁹ C."
+    },
+    {
+      "id": "chemistry-subatomic-particles-fc9",
+      "front": "Mass number",
+      "back": "Protons + neutrons."
+    },
+    {
+      "id": "chemistry-subatomic-particles-fc10",
+      "front": "Neutrons in an atom",
+      "back": "A − Z."
+    },
+    {
+      "id": "chemistry-subatomic-particles-fc11",
+      "front": "Who measured the electron's charge",
+      "back": "Millikan (oil drop experiment)."
+    },
+    {
+      "id": "chemistry-subatomic-particles-fc12",
+      "front": "Cation",
+      "back": "Positive ion formed by losing electrons."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Cathode rays are bent towards a positive plate. This shows that they are:",
+      "options": {
+        "A": "neutral",
+        "B": "positively charged",
+        "C": "electromagnetic waves",
+        "D": "negatively charged"
+      },
+      "answer": "D",
+      "explanation": "Opposite charges attract.",
+      "id": "chemistry-subatomic-particles-q1"
+    },
+    {
+      "text": "In the gold-foil experiment, most alpha particles passed straight through. This shows:",
+      "options": {
+        "A": "the nucleus is large",
+        "B": "electrons are heavy",
+        "C": "the atom is mostly empty space",
+        "D": "gold is a metal"
+      },
+      "answer": "C",
+      "explanation": "Only a few came close to the tiny nucleus.",
+      "id": "chemistry-subatomic-particles-q2"
+    },
+    {
+      "text": "Which particle has no charge?",
+      "options": {
+        "A": "Proton",
+        "B": "Neutron",
+        "C": "Electron",
+        "D": "Alpha particle"
+      },
+      "answer": "B",
+      "explanation": "Neutrons are neutral.",
+      "id": "chemistry-subatomic-particles-q3"
+    },
+    {
+      "text": "Which scientist proposed the plum-pudding model?",
+      "options": {
+        "A": "Rutherford",
+        "B": "Dalton",
+        "C": "Bohr",
+        "D": "Thomson"
+      },
+      "answer": "D",
+      "explanation": "Thomson pictured electrons in a positive sphere.",
+      "id": "chemistry-subatomic-particles-q4"
+    },
+    {
+      "text": "The particles with the smallest mass in an atom are:",
+      "options": {
+        "A": "protons",
+        "B": "electrons",
+        "C": "neutrons",
+        "D": "nuclei"
+      },
+      "answer": "B",
+      "explanation": "An electron is about 1/1840 the mass of a proton.",
+      "id": "chemistry-subatomic-particles-q5"
+    },
+    {
+      "text": "An atom with 17 protons and 18 neutrons has mass number:",
+      "options": {
+        "A": "17",
+        "B": "18",
+        "C": "1",
+        "D": "35"
+      },
+      "answer": "D",
+      "explanation": "17 + 18.",
+      "id": "chemistry-subatomic-particles-q6"
+    },
+    {
+      "text": "The number of electrons in Mg²⁺ (Z = 12) is:",
+      "options": {
+        "A": "12",
+        "B": "10",
+        "C": "14",
+        "D": "2"
+      },
+      "answer": "B",
+      "explanation": "12 − 2.",
+      "id": "chemistry-subatomic-particles-q7"
+    },
+    {
+      "text": "Cathode rays bend toward the positive plate, showing they are:",
+      "options": {
+        "A": "positive",
+        "B": "neutral",
+        "C": "negative",
+        "D": "photons"
+      },
+      "answer": "C",
+      "explanation": "Electrons.",
+      "id": "chemistry-subatomic-particles-q8"
+    },
+    {
+      "text": "Which particle has the smallest mass?",
+      "options": {
+        "A": "Electron",
+        "B": "Proton",
+        "C": "Neutron",
+        "D": "Nucleus"
+      },
+      "answer": "A",
+      "explanation": "1/1836.",
+      "id": "chemistry-subatomic-particles-q9"
+    },
+    {
+      "text": "How many neutrons are in ⁴⁰₂₀Ca?",
+      "options": {
+        "A": "40",
+        "B": "60",
+        "C": "18",
+        "D": "20"
+      },
+      "answer": "D",
+      "explanation": "40 − 20.",
+      "id": "chemistry-subatomic-particles-q10"
+    },
+    {
+      "text": "The oil drop experiment determined the electron's:",
+      "options": {
+        "A": "mass directly",
+        "B": "speed",
+        "C": "charge",
+        "D": "position"
+      },
+      "answer": "C",
+      "explanation": "Charge.",
+      "id": "chemistry-subatomic-particles-q11"
+    },
+    {
+      "id": "chemistry-subatomic-particles-q12",
+      "text": "Which scientist discovered the electron?",
+      "options": {
+        "A": "Rutherford",
+        "B": "Chadwick",
+        "C": "J.J. Thomson",
+        "D": "Dalton"
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-subatomic-particles-q13",
+      "text": "Which subatomic particle has a positive charge?",
+      "options": {
+        "A": "Electron",
+        "B": "Neutron",
+        "C": "Proton",
+        "D": "Photon"
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-subatomic-particles-q14",
+      "text": "The neutron was discovered by:",
+      "options": {
+        "A": "James Chadwick",
+        "B": "J.J. Thomson",
+        "C": "Niels Bohr",
+        "D": "Ernest Rutherford"
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-subatomic-particles-q15",
+      "text": "Which subatomic particle has the smallest mass?",
+      "options": {
+        "A": "Proton",
+        "B": "Neutron",
+        "C": "Electron",
+        "D": "Nucleus"
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-subatomic-particles-q16",
+      "text": "Which scientist proposed the nuclear model of the atom?",
+      "options": {
+        "A": "Rutherford",
+        "B": "Dalton",
+        "C": "Thomson",
+        "D": "Bohr"
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-subatomic-particles-q17",
+      "text": "Most of the mass of an atom is concentrated in the:",
+      "options": {
+        "A": "Electron cloud",
+        "B": "Nucleus",
+        "C": "Outer shell",
+        "D": "Orbitals"
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-subatomic-particles-q18",
+      "text": "An atom is electrically neutral when the number of protons equals the number of electrons.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-subatomic-particles-q19",
+      "text": "Neutrons have a positive electrical charge.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": "B",
+      "explanation": "Neutrons carry no charge.",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-subatomic-particles-q20",
+      "text": "The nucleus occupies most of the volume of an atom.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": "B",
+      "explanation": "The nucleus holds almost all the mass but only a tiny fraction of the volume; the atom is mostly empty space.",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-subatomic-particles-q21",
+      "text": "Electrons have a negative electrical charge.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-subatomic-particles-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q1.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-subatomic-particles-q23",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q2.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-subatomic-particles-q24",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q3.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-subatomic-particles-q25",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q4.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-subatomic-particles-q26",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q5.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-subatomic-particles-q27",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q6.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-subatomic-particles-q28",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q7.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-subatomic-particles-q29",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q8.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-subatomic-particles-q30",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q9.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-subatomic-particles-q31",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q10.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-subatomic-particles-q32",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q11.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-subatomic-particles-q33",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q12.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-subatomic-particles-q34",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q47.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-subatomic-particles-q35",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q75.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-subatomic-particles-q36",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q29.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-subatomic-particles-q37",
+      "text": "Which of the following is correct about the postulates of Thomson's experiment?",
+      "options": {
+        "A": "Cathode rays are made of positively charged particles, later called electrons.",
+        "B": "Electrons are NOT present in all atoms of all elements.",
+        "C": "Electrons have a very large mass compared to the atom.",
+        "D": "Cathode rays travel in straight lines and can be deflected by electric and magnetic fields"
+      },
+      "answer": "D",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-subatomic-particles-q38",
+      "text": "Which of the following is correct about the discovery of subatomic particles?",
+      "options": {
+        "A": "The experiment of nucleus discovery is cathode ray experiment",
+        "B": "Neutron is discovered by JJ.Thomson",
+        "C": "Nucleus is discovered by alpha particle scattering experiment",
+        "D": "Proton is discovered by discharge tube experiment"
+      },
+      "answer": "C",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

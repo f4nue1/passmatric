@@ -1,0 +1,273 @@
+{
+  "id": "geography-map-interpretation",
+  "summary": "Sketching maps, interpreting maps, and drawing and interpreting graphs, charts and statistical diagrams.",
+  "keyPoints": [
+    "A sketch map is a simple drawing showing the main features of an area, not to exact scale.",
+    "Map interpretation identifies relief, drainage, settlement, transport, land use and their relationships.",
+    "Line graphs show change over time; bar graphs compare quantities; pie charts show proportions; climographs combine temperature (line) and rainfall (bars).",
+    "Choropleth maps use shading to show density; dot maps show distribution; isoline maps join equal values (isotherms, isohyets).",
+    "Always include a title, labels, units, key and source on graphs and maps."
+  ],
+  "notes": [
+    {
+      "heading": "Interpreting relationships",
+      "body": "Settlements often cluster near water and roads; roads follow valleys or gentle slopes; forests often cover steep slopes; rivers flow from high to low land."
+    },
+    {
+      "heading": "Isolines",
+      "body": "Contours (height), isotherms (temperature), isohyets (rainfall), isobars (pressure)."
+    },
+    {
+      "heading": "Reading grid references",
+      "body": "**Four-figure grid reference** identifies a square: read **eastings first** (along the bottom, left to right), then **northings** (up the side). 'Along the corridor, then up the stairs.'\n\n**Six-figure reference** locates a point: divide each square into tenths. Example: 345 672 → easting 34.5, northing 67.2.\n\n**Bearings**: measured **clockwise from north** in degrees (000°–360°). East = 090°, south = 180°, west = 270°. Back bearing = bearing ± 180°."
+    },
+    {
+      "heading": "Interpreting physical and human features",
+      "body": "**Relief**: identify highlands, lowlands, slopes and landforms from contours and spot heights.\n**Drainage**: river patterns — dendritic (tree-like, uniform rocks), trellis (parallel folds), radial (from a hill/volcano), rectangular (jointed rocks), centripetal (into a basin).\n**Vegetation**: forest, woodland, grassland symbols.\n**Settlement patterns**: nucleated (clustered), dispersed (scattered), linear (along roads/rivers).\n**Communication**: roads, railways, tracks — often follow valleys and gentle slopes."
+    },
+    {
+      "heading": "Relationships to look for",
+      "body": "- Settlements on **gentle slopes, near water**, avoiding flood plains and steep land.\n- Roads following **valleys** or contours; railways need gentler gradients.\n- Farms on fertile **flat land**; forests on **steep slopes**.\n- **Market towns** at road junctions or river crossings.\n- Industry near **transport** and **water**.\n\nWhen describing, always give **evidence** from the map (grid references, symbols, contour heights)."
+    },
+    {
+      "heading": "Grid references, bearings and direction",
+      "body": "**Grid references** locate places on a topographic map using a grid of numbered lines.\n- **Eastings**: vertical (north–south) lines, numbered **increasing to the east** — read **first** (along the bottom/top of the map).\n- **Northings**: horizontal (east–west) lines, numbered **increasing to the north** — read **second**.\n- Memory aids: '**along the corridor, then up the stairs**' or '**E before N**'.\n\n**Four-figure grid reference**: identifies a **grid square** — the easting and northing of its **south-west (bottom-left) corner**. E.g. a school in the square whose bottom-left corner is at easting **34** and northing **72** has the reference **3472**.\n\n**Six-figure grid reference**: identifies a **point** to within about **100 m** on a 1:50 000 map — divide each grid square into tenths. E.g. a church 6/10 of the way east from line 34 and 3/10 of the way north from line 72 → **346723**.\n\n**Direction**:\n- **Compass directions**: the 4 cardinal points (N, E, S, W), 8 points (adding NE, SE, SW, NW) or 16 points (e.g. NNE, ENE).\n- **Bearings**: direction measured in **degrees clockwise from north** (000° to 360°), always given as **three figures** — e.g. east = **090°**, south = **180°**, west = **270°**, south-west = **225°**.\n- **Measuring a bearing**: draw a line between the two points, place a protractor with 0° on north at the starting point, and measure clockwise.\n- **Back bearing** (the reverse direction): add **180°** if the bearing is less than 180°, subtract 180° if more. E.g. a bearing of 060° → back bearing **240°**; 300° → **120°**.\n\n**True, grid and magnetic north**:\n- **True north**: direction to the geographic North Pole.\n- **Grid north**: direction of the north–south grid lines on the map.\n- **Magnetic north**: where a compass needle points — it **changes slowly** over time. The difference between true and magnetic north is the **magnetic declination** (variation), shown in the map margin.\n\n**Example**: Town A is at 340720 and town B is at 380760. B is 4 km east and 4 km north of A (each grid square = 1 km on a 1:50 000 map) → B is **north-east** of A, bearing **045°**; straight-line distance ≈ √(4² + 4²) ≈ **5.7 km**."
+    },
+    {
+      "heading": "Interpreting human and physical relationships on maps",
+      "body": "**Map interpretation** means reading the map's symbols and features and **explaining relationships** between them — not just describing what is there, but suggesting **why**.\n\n**Physical features to identify**:\n- **Relief**: highlands, plateaus, valleys, escarpments, ridges, spurs, gorges (from contours and spot heights).\n- **Drainage**: rivers and their **patterns** — **dendritic** (tree-like, on uniform rock), **radial** (from a central high point such as a volcano), **trellis** (parallel streams on folded rocks), **rectangular** (following joints and faults), **centripetal** (draining into a central basin or lake). Also lakes, swamps, springs, waterfalls, seasonal rivers (dashed blue lines).\n- **Vegetation**: forest, woodland, scrub, grassland, swamps.\n\n**Human features to identify**:\n- **Settlements**: size, shape (**nucleated**, **dispersed**, **linear**), and functions (shown by churches, mosques, schools, clinics, markets, police stations, administrative offices).\n- **Communication**: roads (all-weather, dry-weather, tracks), railways, airports, bridges, telephone lines.\n- **Economic activities**: farming (cultivated areas, plantations), mining (quarries, mines), industry (factories), tourism (hotels, parks), forestry, fishing.\n\n**Relationships to look for and explain**:\n- **Settlement and relief**: settlements concentrated on **gentle slopes** and plateaus, avoiding steep slopes and flood-prone valley bottoms.\n- **Settlement and water**: villages near rivers, springs or lakes (water supply), but above flood level.\n- **Settlement and transport**: towns at road and railway **junctions**, river crossings; linear settlements along roads.\n- **Transport and relief**: roads follow **valleys**, gentle slopes and **contours**; **zigzag (hairpin) bends** on steep escarpments; railways need gentle gradients; bridges cross rivers.\n- **Land use and relief/climate**: cultivation on gentle slopes and fertile valleys; forests on steep slopes and mountain tops; grazing on drier or steeper land.\n- **Drainage and relief**: rivers flow from high to low land (direction of flow from contour patterns — contours form 'V' shapes pointing **upstream**).\n- **Economic activities and resources**: mines where minerals occur; factories near towns, railways and water; tourist facilities near lakes, parks and historic sites.\n\n**Answering map questions**: use **evidence from the map** (grid references, symbols, distances, heights) to support every statement — e.g. 'The settlement at 4572 is nucleated around a road junction and market, suggesting it serves as a local trade centre.'"
+    }
+  ],
+  "examples": [
+    {
+      "question": "From point P, point Q lies exactly southeast. What is the bearing of Q from P, and of P from Q?",
+      "solution": "Southeast = 135°. Back bearing = 135° + 180° = 315° (northwest)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "geography-map-interpretation-fc1",
+      "front": "Sketch map",
+      "back": "A simple, not-to-scale map showing main features."
+    },
+    {
+      "id": "geography-map-interpretation-fc2",
+      "front": "Climograph",
+      "back": "Combined graph of temperature and rainfall."
+    },
+    {
+      "id": "geography-map-interpretation-fc3",
+      "front": "Choropleth map",
+      "back": "Uses shading to show values in areas."
+    },
+    {
+      "id": "geography-map-interpretation-fc4",
+      "front": "Isohyet",
+      "back": "Line joining places of equal rainfall."
+    },
+    {
+      "id": "geography-map-interpretation-fc5",
+      "front": "Isotherm",
+      "back": "Line joining places of equal temperature."
+    },
+    {
+      "id": "geography-map-interpretation-fc6",
+      "front": "Best graph for proportions",
+      "back": "Pie chart."
+    },
+    {
+      "id": "geography-map-interpretation-fc7",
+      "front": "Which is read first in a grid reference?",
+      "back": "Eastings."
+    },
+    {
+      "id": "geography-map-interpretation-fc8",
+      "front": "Bearing of west",
+      "back": "270°."
+    },
+    {
+      "id": "geography-map-interpretation-fc9",
+      "front": "Back bearing",
+      "back": "Bearing ± 180°."
+    },
+    {
+      "id": "geography-map-interpretation-fc10",
+      "front": "Dendritic drainage",
+      "back": "Tree-like pattern on uniform rocks."
+    },
+    {
+      "id": "geography-map-interpretation-fc11",
+      "front": "Radial drainage",
+      "back": "Rivers flowing outward from a central high point."
+    },
+    {
+      "id": "geography-map-interpretation-fc12",
+      "front": "Linear settlement",
+      "back": "Buildings along a road, river or ridge."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Lines joining places with equal rainfall are:",
+      "options": {
+        "A": "isotherms",
+        "B": "isobars",
+        "C": "isohyets",
+        "D": "contours"
+      },
+      "answer": "C",
+      "explanation": "Isohyets.",
+      "id": "geography-map-interpretation-q1"
+    },
+    {
+      "text": "A map using different shades for population density in regions is a:",
+      "options": {
+        "A": "choropleth map",
+        "B": "dot map",
+        "C": "flow map",
+        "D": "topographic map"
+      },
+      "answer": "A",
+      "explanation": "Choropleth.",
+      "id": "geography-map-interpretation-q2"
+    },
+    {
+      "text": "A climograph usually shows rainfall as:",
+      "options": {
+        "A": "a line",
+        "B": "bars",
+        "C": "dots",
+        "D": "pie slices"
+      },
+      "answer": "B",
+      "explanation": "Bars for rainfall, line for temperature.",
+      "id": "geography-map-interpretation-q3"
+    },
+    {
+      "text": "Lines joining places of equal pressure are:",
+      "options": {
+        "A": "isohyets",
+        "B": "isotherms",
+        "C": "isohels",
+        "D": "isobars"
+      },
+      "answer": "D",
+      "explanation": "Isobars.",
+      "id": "geography-map-interpretation-q4"
+    },
+    {
+      "text": "Which graph best shows a change in population over 50 years?",
+      "options": {
+        "A": "Pie chart",
+        "B": "Line graph",
+        "C": "Dot map",
+        "D": "Scatter of cities"
+      },
+      "answer": "B",
+      "explanation": "Trend over time.",
+      "id": "geography-map-interpretation-q5"
+    },
+    {
+      "text": "The bearing of northeast is:",
+      "options": {
+        "A": "045°",
+        "B": "135°",
+        "C": "225°",
+        "D": "315°"
+      },
+      "answer": "A",
+      "explanation": "NE.",
+      "id": "geography-map-interpretation-q6"
+    },
+    {
+      "text": "If the bearing of B from A is 070°, the bearing of A from B is:",
+      "options": {
+        "A": "110°",
+        "B": "290°",
+        "C": "250°",
+        "D": "160°"
+      },
+      "answer": "C",
+      "explanation": "+180.",
+      "id": "geography-map-interpretation-q7"
+    },
+    {
+      "text": "Rivers flowing outward from a volcano form a ___ pattern.",
+      "options": {
+        "A": "dendritic",
+        "B": "trellis",
+        "C": "centripetal",
+        "D": "radial"
+      },
+      "answer": "D",
+      "explanation": "Radial.",
+      "id": "geography-map-interpretation-q8"
+    },
+    {
+      "text": "In a six-figure reference 452 318, the easting is:",
+      "options": {
+        "A": "318",
+        "B": "31.8",
+        "C": "45.2",
+        "D": "4.52"
+      },
+      "answer": "C",
+      "explanation": "First three digits.",
+      "id": "geography-map-interpretation-q9"
+    },
+    {
+      "text": "Settlements are usually avoided on:",
+      "options": {
+        "A": "flood plains and steep slopes",
+        "B": "gentle slopes",
+        "C": "near water",
+        "D": "road junctions"
+      },
+      "answer": "A",
+      "explanation": "Hazards.",
+      "id": "geography-map-interpretation-q10"
+    },
+    {
+      "id": "geography-map-interpretation-q11",
+      "text": "What type of drainage pattern develops due to alternating hard and soft rock layers influenced by tectonic forces?",
+      "options": {
+        "A": "Dendritic",
+        "B": "Trellis",
+        "C": "Radial",
+        "D": "Centripetal"
+      },
+      "answer": "B",
+      "source": "Geography Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "geography-map-interpretation-q12",
+      "context": "Questions 94–99 are based on the contour map (scale 1:200,000).",
+      "text": "What is the crow flight distance between points \"H\" and \"R\" assuming the distance measured on a map between the two points is 5cm?",
+      "image": "assets/images/questions/geography/geography-model-2017-oeb-map.png",
+      "options": {
+        "A": "5 km",
+        "B": "20 km",
+        "C": "10 km",
+        "D": "2km"
+      },
+      "answer": "C",
+      "explanation": "At 1:200,000, 1 cm on the map = 200,000 cm = 2 km. So 5 cm = 10 km.",
+      "source": "Geography Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "geography-map-interpretation-q13",
+      "context": "Questions 94–99 are based on the contour map (scale 1:200,000).",
+      "text": "In what direction do the main river show on the map flow?",
+      "image": "assets/images/questions/geography/geography-model-2017-oeb-map.png",
+      "options": {
+        "A": "From South to North",
+        "B": "From West to East",
+        "C": "From North to South",
+        "D": "From East to West"
+      },
+      "answer": "A",
+      "explanation": "The contour values fall towards the top of the map (3600 m in the south down to 2400 m in the north), and rivers flow downhill, so the river flows from south to north.",
+      "source": "Geography Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

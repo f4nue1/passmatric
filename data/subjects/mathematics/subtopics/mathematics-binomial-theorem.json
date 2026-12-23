@@ -1,0 +1,238 @@
+{
+  "id": "mathematics-binomial-theorem",
+  "summary": "The binomial theorem, Pascal's triangle, binomial coefficients, and finding a specific term in an expansion.",
+  "keyPoints": [
+    "(a + b)ⁿ = Σₖ₌₀ⁿ C(n, k) aⁿ⁻ᵏ bᵏ.",
+    "The expansion has n + 1 terms; powers of a decrease while powers of b increase.",
+    "General term: Tₖ₊₁ = C(n, k) aⁿ⁻ᵏ bᵏ.",
+    "Pascal's triangle gives the coefficients: each entry is the sum of the two above it.",
+    "The sum of the coefficients of (a + b)ⁿ is 2ⁿ (set a = b = 1)."
+  ],
+  "notes": [
+    {
+      "heading": "Examples",
+      "body": "(x + 2)⁴ = x⁴ + 8x³ + 24x² + 32x + 16.\nCoefficient of x³ in (2x − 1)⁵: k = 2 → C(5, 2)(2x)³(−1)² = 10 × 8 = 80."
+    },
+    {
+      "heading": "Pascal's triangle",
+      "body": "Row 0: 1\nRow 1: 1 1\nRow 2: 1 2 1\nRow 3: 1 3 3 1\nRow 4: 1 4 6 4 1\nRow 5: 1 5 10 10 5 1"
+    },
+    {
+      "heading": "The binomial expansion",
+      "body": "(a + b)ⁿ = Σ (r = 0 to n) ⁿCᵣ aⁿ⁻ʳ bʳ\n= aⁿ + ⁿC₁aⁿ⁻¹b + ⁿC₂aⁿ⁻²b² + ... + bⁿ.\n\n- There are **n + 1 terms**.\n- **General term**: T(r+1) = ⁿCᵣ aⁿ⁻ʳ bʳ.\n- Powers of a decrease, powers of b increase; each term's powers add to n.\n- Sum of coefficients = (1 + 1)ⁿ = **2ⁿ**.\n\nExample: (x + 2)⁴ = x⁴ + 4x³(2) + 6x²(4) + 4x(8) + 16 = **x⁴ + 8x³ + 24x² + 32x + 16**."
+    },
+    {
+      "heading": "Finding specific terms",
+      "body": "Example 1: the coefficient of x³ in (2x − 1)⁵:\nT(r+1) = ⁵Cᵣ(2x)⁵⁻ʳ(−1)ʳ. Need 5 − r = 3 → r = 2: ⁵C₂ × 2³ × (−1)² = 10 × 8 = **80**.\n\nExample 2: the term independent of x in (x + 1/x)⁶:\nT(r+1) = ⁶Cᵣ x⁶⁻ʳ x⁻ʳ = ⁶Cᵣ x⁶⁻²ʳ → 6 − 2r = 0 → r = 3 → ⁶C₃ = **20**.\n\n**Middle term**: for even n, the middle term is T(n/2 + 1).\n\n**Approximation**: (1.02)⁵ ≈ 1 + 5(0.02) + 10(0.02)² = 1 + 0.1 + 0.004 = **1.104**."
+    },
+    {
+      "heading": "Expanding binomials with Pascal's triangle and ⁿCᵣ",
+      "body": "**Binomial theorem**: (a + b)ⁿ = Σ (r = 0 to n) ⁿCᵣ aⁿ⁻ʳ bʳ\n= aⁿ + ⁿC₁aⁿ⁻¹b + ⁿC₂aⁿ⁻²b² + … + bⁿ.\n\n**Features of the expansion**:\n- There are **n + 1 terms**.\n- Powers of a **decrease** from n to 0; powers of b **increase** from 0 to n; in every term the powers add to n.\n- The coefficients are the numbers in row n of **Pascal's triangle** (each number is the sum of the two above it):\n  row 0: 1; row 1: 1 1; row 2: 1 2 1; row 3: 1 3 3 1; row 4: 1 4 6 4 1; row 5: 1 5 10 10 5 1; row 6: 1 6 15 20 15 6 1.\n- The coefficients are symmetric, and their sum is **2ⁿ** (put a = b = 1).\n\n**Examples**:\n- (x + 2)⁴ = x⁴ + 4x³(2) + 6x²(4) + 4x(8) + 16 = **x⁴ + 8x³ + 24x² + 32x + 16**.\n- (2x − 3)³ = (2x)³ + 3(2x)²(−3) + 3(2x)(9) + (−27) = **8x³ − 36x² + 54x − 27**. Signs alternate when b is negative.\n- (1 + x)⁵ = 1 + 5x + 10x² + 10x³ + 5x⁴ + x⁵.\n\n**Working with brackets of a term**: always put the whole term in brackets — in (3x − 2/x)⁴ the second term is (−2/x), so its square is 4/x².\n\n**Approximations**: (1.02)⁶ = (1 + 0.02)⁶ ≈ 1 + 6(0.02) + 15(0.0004) + 20(0.000008) = 1 + 0.12 + 0.006 + 0.00016 ≈ **1.1262**."
+    },
+    {
+      "heading": "General term problems",
+      "body": "The **(r + 1)-th term** is **Tᵣ₊₁ = ⁿCᵣ aⁿ⁻ʳ bʳ**. Use it to find a particular term without writing out the whole expansion.\n\n**Example 1**: the 4th term of (x + 3)⁷: r = 3 → ⁷C₃ x⁴ 3³ = 35 × 27 x⁴ = **945x⁴**.\n\n**Example 2**: the coefficient of x⁵ in (2x − 1)⁸: we need (2x)⁵, so 8 − r = 5 → r = 3 → ⁸C₃ (2)⁵ (−1)³ = 56 × 32 × (−1) = **−1 792**.\n\n**Example 3 — term independent of x** (constant term) in (x² + 1/x)⁶:\nTᵣ₊₁ = ⁶Cᵣ (x²)⁶⁻ʳ (x⁻¹)ʳ = ⁶Cᵣ x^(12 − 3r). Set 12 − 3r = 0 → r = 4 → ⁶C₄ = **15**.\n\n**Example 4** — constant term of (2x − 1/x²)⁶: power of x is (6 − r) − 2r = 6 − 3r = 0 → r = 2 → ⁶C₂ 2⁴ (−1)² = 15 × 16 = **240**.\n\n**Middle term(s)**: if n is even there is one middle term, T(n/2 + 1); if n is odd there are two. The middle term of (x + y)⁸ is T₅ = ⁸C₄ x⁴y⁴ = 70x⁴y⁴.\n\n**Finding n or a**: if the coefficient of x² in (1 + ax)⁵ is 40: ⁵C₂ a² = 10a² = 40 → a = ±2.\nIf the coefficients of x and x² in (1 + x)ⁿ are in ratio 1 : 3: n : n(n − 1)/2 = 1 : 3 → (n − 1)/2 = 3 → **n = 7**.\n\n**Products of expansions**: coefficient of x² in (1 + 2x)(1 − x)⁵: (1 − x)⁵ = 1 − 5x + 10x² − … → x² terms: 1(10x²) + 2x(−5x) = 10x² − 10x² → coefficient **0**.\n\n**Link to probability**: the binomial distribution P(X = r) = ⁿCᵣ pʳ (1 − p)ⁿ⁻ʳ uses the same coefficients."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Binomial theorem",
+      "formula": "(a + b)ⁿ = Σₖ C(n, k) aⁿ⁻ᵏ bᵏ",
+      "where": ""
+    },
+    {
+      "name": "General term",
+      "formula": "Tₖ₊₁ = C(n, k) aⁿ⁻ᵏ bᵏ",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "Expand (1 − 2x)³.",
+      "solution": "1 − 3(2x) + 3(2x)² − (2x)³ = 1 − 6x + 12x² − 8x³."
+    },
+    {
+      "question": "Find the 4th term of (a + 3)⁶.",
+      "solution": "T4 = ⁶C₃ a³ (3)³ = 20 × 27 a³ = 540a³."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-binomial-theorem-fc1",
+      "front": "Binomial theorem",
+      "back": "(a + b)ⁿ = Σ C(n, k) aⁿ⁻ᵏ bᵏ."
+    },
+    {
+      "id": "mathematics-binomial-theorem-fc2",
+      "front": "Number of terms in (a + b)ⁿ",
+      "back": "n + 1."
+    },
+    {
+      "id": "mathematics-binomial-theorem-fc3",
+      "front": "General term",
+      "back": "Tₖ₊₁ = C(n, k) aⁿ⁻ᵏ bᵏ."
+    },
+    {
+      "id": "mathematics-binomial-theorem-fc4",
+      "front": "Row 4 of Pascal's triangle",
+      "back": "1 4 6 4 1."
+    },
+    {
+      "id": "mathematics-binomial-theorem-fc5",
+      "front": "Sum of coefficients of (a + b)ⁿ",
+      "back": "2ⁿ."
+    },
+    {
+      "id": "mathematics-binomial-theorem-fc6",
+      "front": "Sum of binomial coefficients",
+      "back": "2ⁿ."
+    }
+  ],
+  "questions": [
+    {
+      "text": "The number of terms in (x + y)⁸ is:",
+      "options": {
+        "A": "9",
+        "B": "8",
+        "C": "7",
+        "D": "16"
+      },
+      "answer": "A",
+      "explanation": "n + 1.",
+      "id": "mathematics-binomial-theorem-q1"
+    },
+    {
+      "text": "The coefficient of x² in (x + 3)⁴ is:",
+      "options": {
+        "A": "36",
+        "B": "18",
+        "C": "54",
+        "D": "6"
+      },
+      "answer": "C",
+      "explanation": "C(4, 2) × 3² = 6 × 9.",
+      "id": "mathematics-binomial-theorem-q2"
+    },
+    {
+      "text": "The 3rd term of (a + b)⁵ is:",
+      "options": {
+        "A": "5a⁴b",
+        "B": "10a³b²",
+        "C": "10a²b³",
+        "D": "a³b²"
+      },
+      "answer": "B",
+      "explanation": "C(5, 2)a³b².",
+      "id": "mathematics-binomial-theorem-q3"
+    },
+    {
+      "text": "The sum of the coefficients of (x + y)⁶ is:",
+      "options": {
+        "A": "36",
+        "B": "12",
+        "C": "64",
+        "D": "32"
+      },
+      "answer": "C",
+      "explanation": "2⁶.",
+      "id": "mathematics-binomial-theorem-q4"
+    },
+    {
+      "text": "The constant term in (x + 1/x)⁴ is:",
+      "options": {
+        "A": "4",
+        "B": "1",
+        "C": "12",
+        "D": "6"
+      },
+      "answer": "D",
+      "explanation": "k = 2: C(4, 2).",
+      "id": "mathematics-binomial-theorem-q5"
+    },
+    {
+      "text": "(1 + x)³ =",
+      "options": {
+        "A": "1 + x³",
+        "B": "1 + 3x + 3x² + x³",
+        "C": "1 + 3x + x³",
+        "D": "1 + 2x + x²"
+      },
+      "answer": "B",
+      "explanation": "Row 3: 1 3 3 1.",
+      "id": "mathematics-binomial-theorem-q6"
+    },
+    {
+      "text": "The number of terms in (x + y)⁷ is:",
+      "options": {
+        "A": "7",
+        "B": "6",
+        "C": "8",
+        "D": "14"
+      },
+      "answer": "C",
+      "explanation": "n + 1.",
+      "id": "mathematics-binomial-theorem-q7"
+    },
+    {
+      "text": "The sum of the coefficients of (1 + x)⁵ is:",
+      "options": {
+        "A": "32",
+        "B": "25",
+        "C": "10",
+        "D": "5"
+      },
+      "answer": "A",
+      "explanation": "2⁵.",
+      "id": "mathematics-binomial-theorem-q8"
+    },
+    {
+      "text": "The term independent of x in (x + 1/x)⁴ is:",
+      "options": {
+        "A": "6",
+        "B": "4",
+        "C": "1",
+        "D": "12"
+      },
+      "answer": "A",
+      "explanation": "⁴C₂.",
+      "id": "mathematics-binomial-theorem-q9"
+    },
+    {
+      "text": "(a + b)³ =",
+      "options": {
+        "A": "a³ + b³",
+        "B": "a³ + 2a²b + 2ab² + b³",
+        "C": "a³ + 3a²b + 3ab² + b³",
+        "D": "a³ + 3ab + b³"
+      },
+      "answer": "C",
+      "explanation": "1 3 3 1.",
+      "id": "mathematics-binomial-theorem-q10"
+    },
+    {
+      "text": "The 3rd term of (x + 2)⁵ is:",
+      "options": {
+        "A": "10x³",
+        "B": "40x³",
+        "C": "80x²",
+        "D": "20x³"
+      },
+      "answer": "B",
+      "explanation": "⁵C₂ x³ × 4.",
+      "id": "mathematics-binomial-theorem-q11"
+    },
+    {
+      "id": "mathematics-binomial-theorem-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q12.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

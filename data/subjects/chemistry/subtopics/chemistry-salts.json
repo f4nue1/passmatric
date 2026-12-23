@@ -1,0 +1,250 @@
+{
+  "id": "chemistry-salts",
+  "summary": "Salts: their types, solubility rules, preparation methods, and uses.",
+  "keyPoints": [
+    "A salt is formed when the H⁺ of an acid is replaced by a metal or ammonium ion.",
+    "Normal salts (NaCl), acid salts (NaHCO₃, NaHSO₄), basic salts (Mg(OH)Cl) and double salts (alum).",
+    "Solubility rules: all Na⁺, K⁺, NH₄⁺ and nitrate salts are soluble; most chlorides soluble except AgCl and PbCl₂; most sulphates soluble except BaSO₄, PbSO₄ and CaSO₄ (slightly); most carbonates insoluble except Na, K, NH₄.",
+    "Soluble salts are made from acid + metal, base or carbonate, or by titration for alkalis.",
+    "Insoluble salts are made by precipitation (mixing two soluble salt solutions)."
+  ],
+  "notes": [
+    {
+      "heading": "Preparing soluble salts",
+      "body": "1. Add excess insoluble base, metal or carbonate to warm acid (e.g. CuO + H₂SO₄).\n2. Filter off the excess.\n3. Evaporate to crystallisation point, then cool to form crystals.\nFor alkalis (NaOH + HCl), use titration to find the exact volumes, then repeat without indicator."
+    },
+    {
+      "heading": "Preparing insoluble salts",
+      "body": "Precipitation: BaCl₂(aq) + Na₂SO₄(aq) → BaSO₄(s) + 2NaCl(aq). Filter, wash with distilled water, dry."
+    },
+    {
+      "heading": "Uses of salts",
+      "body": "NaCl: food, preserving. NaHCO₃: baking soda, antacid. CaSO₄: plaster. Ammonium nitrate and potassium salts: fertilisers. CuSO₄: fungicide. Water of crystallisation: CuSO₄·5H₂O is blue, anhydrous CuSO₄ is white and turns blue with water (test for water)."
+    },
+    {
+      "heading": "Naming salts and choosing a preparation method",
+      "body": "A **salt** is formed when the H⁺ of an acid is replaced by a metal ion or ammonium ion.\n- Hydrochloric acid → **chlorides**; sulfuric → **sulfates**; nitric → **nitrates**; carbonic → carbonates; phosphoric → phosphates; ethanoic → ethanoates.\n- **Normal salts** (all H replaced): Na₂SO₄. **Acid salts** (some H remains): NaHSO₄, NaHCO₃. **Basic salts**: Mg(OH)Cl. **Double salts**: alum KAl(SO₄)₂·12H₂O.\n\n**Choosing the method**:\n1. Is the salt **soluble**?\n   - **No** → **precipitation** (mix two soluble salts; filter, wash, dry).\n   - **Yes** → is the base/metal **soluble** (alkali)?\n     - **Yes** (Na, K, NH₄⁺ salts) → **titration** (find exact volumes with an indicator, repeat without indicator, evaporate and crystallise).\n     - **No** → **excess insoluble base, metal or carbonate** + acid, then filter off the excess and crystallise. E.g. CuO + H₂SO₄ → CuSO₄ + H₂O (blue crystals of CuSO₄·5H₂O)."
+    },
+    {
+      "heading": "Water of crystallisation and testing for ions",
+      "body": "**Hydrated salts** contain water in their crystal structure: CuSO₄·5H₂O (blue) → heated → anhydrous CuSO₄ (white) + 5H₂O. Adding water turns white CuSO₄ blue again — a **test for water**. Cobalt chloride paper turns from blue to pink.\n- **Efflorescent**: loses water to air (washing soda Na₂CO₃·10H₂O).\n- **Hygroscopic/deliquescent**: absorbs water from air (NaOH, CaCl₂ — used as drying agents).\n\n**Tests for anions**:\n- **Carbonate (CO₃²⁻)**: add dilute acid → CO₂ (limewater milky).\n- **Chloride (Cl⁻)**: acidify with HNO₃, add **AgNO₃** → **white** precipitate (AgCl); bromide → cream; iodide → yellow.\n- **Sulfate (SO₄²⁻)**: acidify with HCl, add **BaCl₂** → **white** precipitate (BaSO₄).\n- **Nitrate (NO₃⁻)**: warm with NaOH and aluminium foil → NH₃ (damp red litmus turns blue).\n\n**Tests for cations** (add NaOH):\n- Cu²⁺ → **blue** precipitate; Fe²⁺ → **green**; Fe³⁺ → **red-brown**; Zn²⁺ and Al³⁺ → white, dissolves in excess; Ca²⁺ → white, insoluble in excess; NH₄⁺ → ammonia gas on warming."
+    },
+    {
+      "heading": "Titration method for sodium salts and identifying ions",
+      "body": "**Choosing a preparation method**:\n- **Soluble salt from an insoluble base, metal or carbonate**: add the solid in **excess** to warm acid, filter off the excess, evaporate the filtrate to the crystallisation point, cool and crystallise (e.g. CuSO₄ from CuO + H₂SO₄; MgSO₄ from MgCO₃).\n- **Soluble salt of Na, K or NH₄** (base is soluble, so excess can't be filtered): use **titration** — find the exact volume of acid needed to neutralise a measured volume of alkali using an indicator, then repeat **without** the indicator, evaporate and crystallise. Example: NaOH + HCl → NaCl + H₂O.\n- **Insoluble salt**: **precipitation** — mix two soluble salt solutions, filter, wash the residue with distilled water, and dry (e.g. BaSO₄ from BaCl₂ + Na₂SO₄; PbI₂ from Pb(NO₃)₂ + KI).\n\n**Tests for cations** (add NaOH(aq) dropwise, then in excess):\n- **Cu²⁺**: light blue precipitate, insoluble in excess.\n- **Fe²⁺**: green precipitate (turns brown on standing in air).\n- **Fe³⁺**: red-brown precipitate.\n- **Zn²⁺**: white precipitate, **dissolves in excess** (amphoteric).\n- **Al³⁺**: white precipitate, dissolves in excess.\n- **Ca²⁺**: white precipitate, insoluble in excess.\n- **NH₄⁺**: warm with NaOH → ammonia gas turns **damp red litmus blue**.\n\n**Tests for anions**:\n- **Carbonate**: add dilute acid → effervescence; gas turns limewater milky.\n- **Chloride / bromide / iodide**: acidify with dilute HNO₃, add AgNO₃ → **white / cream / yellow** precipitate.\n- **Sulfate**: acidify with dilute HCl, add BaCl₂ → **white** precipitate.\n- **Nitrate**: warm with NaOH and aluminium foil → ammonia given off."
+    },
+    {
+      "heading": "Salts in everyday life and agriculture",
+      "body": "**Important salts and uses**:\n- **Sodium chloride (common salt)**: food seasoning and preservation (salted meat, fish), making chlorine, sodium hydroxide and soda; iodised salt (with potassium iodate) prevents **goitre** — Ethiopia made salt iodisation mandatory in 2011. Rock salt (*amole* bars once used as currency) comes from the **Danakil Depression**, where it is still cut by hand and carried by camel caravans.\n- **Ammonium nitrate, ammonium sulfate, urea (not a salt but a fertiliser), diammonium phosphate (DAP), NPS blends**: fertilisers supplying N, P and S.\n- **Potassium chloride / sulfate (potash)**: fertiliser — the Danakil has large potash deposits.\n- **Calcium carbonate**: limestone, marble, chalk; cement, lime, toothpaste, antacids, liming soils.\n- **Calcium sulfate (gypsum)**: plaster of Paris (casts for broken bones), wallboard, added to cement to slow setting.\n- **Sodium hydrogencarbonate (baking soda)**: raising agent in baking (releases CO₂ when heated or with acid), antacids, fire extinguishers.\n- **Sodium carbonate (washing soda)**: softening hard water, making glass and soap.\n- **Copper(II) sulfate**: fungicide (Bordeaux mixture for coffee and potato blights), electroplating, killing algae.\n- **Silver bromide**: photographic film.\n- **Magnesium sulfate (Epsom salt)**: laxative, bath salts, fertiliser for magnesium deficiency.\n- **Potassium permanganate**: disinfectant, water treatment.\n\n**Hard water** contains dissolved Ca²⁺ and Mg²⁺ (from limestone and gypsum rocks). It forms **scum** with soap and **scale** (limescale) in kettles and boilers. **Temporary hardness** (from hydrogencarbonates) is removed by boiling; **permanent hardness** (sulfates) needs washing soda or ion-exchange resins.\n\n**Deliquescent and hygroscopic salts**: CaCl₂ and anhydrous CuSO₄ absorb water from the air — used as **drying agents** (desiccants)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-salts-fc1",
+      "front": "Salt",
+      "back": "Compound formed when an acid's H⁺ is replaced by a metal or NH₄⁺ ion."
+    },
+    {
+      "id": "chemistry-salts-fc2",
+      "front": "Acid salt",
+      "back": "A salt that still contains replaceable hydrogen, e.g. NaHCO₃."
+    },
+    {
+      "id": "chemistry-salts-fc3",
+      "front": "Two insoluble chlorides",
+      "back": "AgCl and PbCl₂."
+    },
+    {
+      "id": "chemistry-salts-fc4",
+      "front": "Insoluble sulphate used as a test",
+      "back": "BaSO₄ (white precipitate with Ba²⁺)."
+    },
+    {
+      "id": "chemistry-salts-fc5",
+      "front": "How are insoluble salts prepared?",
+      "back": "By precipitation."
+    },
+    {
+      "id": "chemistry-salts-fc6",
+      "front": "Use of NaHCO₃",
+      "back": "Baking soda / antacid."
+    },
+    {
+      "id": "chemistry-salts-fc7",
+      "front": "Test for water using copper sulphate",
+      "back": "Anhydrous CuSO₄ turns from white to blue."
+    },
+    {
+      "id": "chemistry-salts-fc8",
+      "front": "Method for preparing insoluble salts",
+      "back": "Precipitation."
+    },
+    {
+      "id": "chemistry-salts-fc9",
+      "front": "Method for preparing sodium salts",
+      "back": "Titration."
+    },
+    {
+      "id": "chemistry-salts-fc10",
+      "front": "Test for sulfate ions",
+      "back": "Acidified BaCl₂ → white precipitate."
+    },
+    {
+      "id": "chemistry-salts-fc11",
+      "front": "Test for chloride ions",
+      "back": "Acidified AgNO₃ → white precipitate."
+    },
+    {
+      "id": "chemistry-salts-fc12",
+      "front": "Colour of Fe³⁺ hydroxide precipitate",
+      "back": "Red-brown."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which salt is insoluble in water?",
+      "options": {
+        "A": "NaNO₃",
+        "B": "KCl",
+        "C": "(NH₄)₂SO₄",
+        "D": "BaSO₄"
+      },
+      "answer": "D",
+      "explanation": "Barium sulphate is insoluble.",
+      "id": "chemistry-salts-q1"
+    },
+    {
+      "text": "NaHCO₃ is an example of:",
+      "options": {
+        "A": "an acid salt",
+        "B": "a normal salt",
+        "C": "a basic salt",
+        "D": "a double salt"
+      },
+      "answer": "A",
+      "explanation": "It contains a replaceable hydrogen.",
+      "id": "chemistry-salts-q2"
+    },
+    {
+      "text": "The best method to prepare lead(II) iodide (insoluble) is:",
+      "options": {
+        "A": "titration",
+        "B": "acid + metal",
+        "C": "crystallisation only",
+        "D": "precipitation"
+      },
+      "answer": "D",
+      "explanation": "Mix solutions of a soluble lead salt and a soluble iodide.",
+      "id": "chemistry-salts-q3"
+    },
+    {
+      "text": "Which is soluble?",
+      "options": {
+        "A": "AgCl",
+        "B": "Na₂CO₃",
+        "C": "CaCO₃",
+        "D": "PbSO₄"
+      },
+      "answer": "B",
+      "explanation": "All sodium salts are soluble.",
+      "id": "chemistry-salts-q4"
+    },
+    {
+      "text": "To make copper(II) sulphate from copper(II) oxide, after reacting with acid you should:",
+      "options": {
+        "A": "add more acid then boil dry",
+        "B": "add water and freeze",
+        "C": "filter off excess oxide then crystallise",
+        "D": "titrate with NaOH"
+      },
+      "answer": "C",
+      "explanation": "Excess base is removed and the solution crystallised.",
+      "id": "chemistry-salts-q5"
+    },
+    {
+      "text": "Barium sulfate is best prepared by:",
+      "options": {
+        "A": "titration",
+        "B": "precipitation",
+        "C": "metal + acid",
+        "D": "crystallisation from excess base"
+      },
+      "answer": "B",
+      "explanation": "Insoluble.",
+      "id": "chemistry-salts-q6"
+    },
+    {
+      "text": "Potassium nitrate is best prepared by:",
+      "options": {
+        "A": "titration of KOH with HNO₃",
+        "B": "precipitation",
+        "C": "K metal + acid",
+        "D": "heating KNO₃"
+      },
+      "answer": "A",
+      "explanation": "Soluble alkali.",
+      "id": "chemistry-salts-q7"
+    },
+    {
+      "text": "Adding NaOH to a solution gives a blue precipitate. The cation is:",
+      "options": {
+        "A": "Fe²⁺",
+        "B": "Fe³⁺",
+        "C": "Zn²⁺",
+        "D": "Cu²⁺"
+      },
+      "answer": "D",
+      "explanation": "Cu(OH)₂.",
+      "id": "chemistry-salts-q8"
+    },
+    {
+      "text": "Anhydrous copper(II) sulfate is used to test for:",
+      "options": {
+        "A": "carbon dioxide",
+        "B": "water",
+        "C": "oxygen",
+        "D": "chloride"
+      },
+      "answer": "B",
+      "explanation": "White → blue.",
+      "id": "chemistry-salts-q9"
+    },
+    {
+      "text": "NaHCO₃ is an example of a(n):",
+      "options": {
+        "A": "acid salt",
+        "B": "normal salt",
+        "C": "basic salt",
+        "D": "double salt"
+      },
+      "answer": "A",
+      "explanation": "Contains H.",
+      "id": "chemistry-salts-q10"
+    },
+    {
+      "text": "Acidified silver nitrate gives a yellow precipitate with:",
+      "options": {
+        "A": "chloride",
+        "B": "bromide",
+        "C": "iodide",
+        "D": "sulfate"
+      },
+      "answer": "C",
+      "explanation": "AgI.",
+      "id": "chemistry-salts-q11"
+    },
+    {
+      "id": "chemistry-salts-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q93.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "id": "physics-eye-instruments",
+  "summary": "The human eye, its defects and corrections, and optical instruments: camera, magnifier, microscope and telescope.",
+  "keyPoints": [
+    "The eye's lens focuses light on the retina; ciliary muscles change its shape (accommodation).",
+    "Near point ≈ 25 cm; far point = infinity for a normal eye.",
+    "Short sight (myopia) is corrected with a concave lens; long sight (hypermetropia) with a convex lens.",
+    "A compound microscope uses two converging lenses to magnify small near objects.",
+    "A telescope magnifies distant objects; its magnification ≈ f_objective ÷ f_eyepiece."
+  ],
+  "notes": [
+    {
+      "heading": "The eye",
+      "body": "Cornea and lens refract light to form a real, inverted image on the retina. The iris controls the size of the pupil. The optic nerve carries signals to the brain. For distant objects the ciliary muscles relax and the lens is thin; for near objects they contract and the lens becomes fatter."
+    },
+    {
+      "heading": "Defects",
+      "body": "• Myopia: can see near but not far; the image forms in front of the retina. Correct with a diverging (concave) lens.\n• Hypermetropia: can see far but not near; the image forms behind the retina. Correct with a converging (convex) lens.\n• Presbyopia: the lens stiffens with age; reading glasses help.\n• Astigmatism: uneven cornea; cylindrical lenses.\n• Cataract: cloudy lens; surgery."
+    },
+    {
+      "heading": "Instruments",
+      "body": "Camera: a convex lens forms a real, inverted, smaller image on a sensor; like the eye, but it focuses by moving the lens.\nMagnifying glass: M = 1 + D/f (D = 25 cm).\nCompound microscope: objective (short f) makes a real magnified image; the eyepiece magnifies it further. Total M = M_obj × M_eye.\nAstronomical telescope: objective with long f, eyepiece with short f. M = f_o/f_e."
+    },
+    {
+      "heading": "Correcting eye defects with lens power",
+      "body": "**Normal eye**: near point ~**25 cm**, far point at infinity. The eye lens changes shape (**accommodation**) using ciliary muscles.\n\n**Myopia (short sight)**: can see near objects but not far; image forms **in front of** the retina (eyeball too long or lens too strong).\n- Corrected with a **concave (diverging)** lens of focal length f = −(far point).\n- Example: far point 2 m → f = −2 m → P = **−0.5 D**.\n\n**Hypermetropia (long sight)**: can see far but not near; image forms **behind** the retina.\n- Corrected with a **convex (converging)** lens.\n- Example: near point 50 cm; need an object at 25 cm to form a virtual image at 50 cm: 1/f = 1/25 − 1/50 = 1/50 → f = 50 cm → P = **+2 D**.\n\n**Presbyopia**: loss of accommodation with age → reading glasses (convex) or bifocals.\n**Astigmatism**: uneven cornea curvature → cylindrical lenses.\n**Cataract**: cloudy lens → surgery (common in Ethiopia; outreach programmes restore sight).\n\n**Persistence of vision** (~1/16 s) makes films (24 frames/s) look continuous."
+    },
+    {
+      "heading": "Optical instruments",
+      "body": "**Simple microscope (magnifying glass)**: a single convex lens with the object inside F; angular magnification M ≈ 1 + D/f (D = 25 cm).\n\n**Compound microscope**: two converging lenses — an **objective** (short f) forms a real, magnified image, which the **eyepiece** magnifies further as a virtual image. Total magnification = m_objective × m_eyepiece (e.g. 10× × 40× = 400×).\n\n**Astronomical (refracting) telescope**: objective with **long f**, eyepiece with short f; final image inverted; magnification **M = f_o/f_e**; tube length in normal adjustment = f_o + f_e.\n- Example: f_o = 100 cm, f_e = 5 cm → M = **20**, length 105 cm.\n\n**Reflecting telescope**: uses a large concave mirror (no chromatic aberration; can be made very large) — the Entoto Observatory has two 1 m reflecting telescopes.\n\n**Camera**: convex lens forms a real, inverted, diminished image on a sensor; focusing by moving the lens; aperture controls light.\n\n**Projector**: object between F and 2F → large real image on a screen (slide placed upside down).\n\n**Periscope**: two plane mirrors (or prisms using TIR) at 45°.\n\n**Binoculars**: two telescopes with prisms to erect the image and shorten the length."
+    },
+    {
+      "heading": "Accommodation, cameras and telescopes compared",
+      "body": "**Accommodation**: the eye focuses objects at different distances by changing the **shape of the lens** (unlike a camera, which moves its lens).\n- **Distant objects**: ciliary muscles **relax**, suspensory ligaments pull tight, the lens becomes **thinner** (less powerful, longer focal length).\n- **Near objects**: ciliary muscles **contract**, ligaments slacken, the lens becomes **fatter** (more powerful).\n- **Near point**: the closest point seen clearly — about **25 cm** for a normal young adult (it moves further away with age: **presbyopia**, corrected with reading glasses). **Far point**: infinity for a normal eye.\n\n**Eye vs camera**:\n- Both use a converging lens to form a **real, inverted, diminished** image.\n- Light-sensitive surface: **retina** (rods and cones) vs **image sensor** (or film).\n- Light control: **iris/pupil** vs **aperture (diaphragm)**.\n- Focusing: lens shape changes vs lens moves in or out.\n- Shutter: eyelid vs shutter mechanism.\n- The brain flips the inverted image so we perceive the world upright.\n\n**Astronomical (refracting) telescope**: two converging lenses — a **long focal length objective** forms a real image of a distant object; a **short focal length eyepiece** acts as a magnifying glass.\n- In normal adjustment, the lenses are separated by **f_o + f_e**, and the **angular magnification M = f_o/f_e**. With f_o = 100 cm and f_e = 5 cm: M = **20**, separation 105 cm.\n- The final image is **inverted** (fine for stars). A large objective collects more light, letting you see fainter objects.\n- **Reflecting telescopes** use a large concave mirror instead of an objective lens (no colour fringes, easier to make large). The **Entoto Observatory** near Addis Ababa has two 1 m reflecting telescopes.\n\n**Compound microscope**: a short focal length objective forms a magnified real image, which the eyepiece magnifies further: total magnification = m_objective × m_eyepiece (e.g. 40× × 10× = 400×).\n\n**Binoculars** use prisms (total internal reflection) to make the image upright and shorten the instrument."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Magnifying glass",
+      "formula": "M = 1 + D ÷ f",
+      "where": "D = 25 cm"
+    },
+    {
+      "name": "Telescope",
+      "formula": "M = f_o ÷ f_e",
+      "where": ""
+    },
+    {
+      "name": "Microscope",
+      "formula": "M = M_o × M_e",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "A short-sighted person has a far point of 80 cm. What lens power is needed?",
+      "solution": "f = −0.80 m → P = 1/(−0.80) = −1.25 D (diverging lens)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-eye-instruments-fc1",
+      "front": "Where is the image formed in a normal eye?",
+      "back": "On the retina."
+    },
+    {
+      "id": "physics-eye-instruments-fc2",
+      "front": "Accommodation",
+      "back": "The eye changing the shape of its lens to focus at different distances."
+    },
+    {
+      "id": "physics-eye-instruments-fc3",
+      "front": "Near point of a normal eye",
+      "back": "About 25 cm."
+    },
+    {
+      "id": "physics-eye-instruments-fc4",
+      "front": "Myopia correction",
+      "back": "Concave (diverging) lens."
+    },
+    {
+      "id": "physics-eye-instruments-fc5",
+      "front": "Hypermetropia correction",
+      "back": "Convex (converging) lens."
+    },
+    {
+      "id": "physics-eye-instruments-fc6",
+      "front": "Telescope magnification",
+      "back": "M = f_objective ÷ f_eyepiece."
+    },
+    {
+      "id": "physics-eye-instruments-fc7",
+      "front": "Microscope magnification",
+      "back": "M = M_objective × M_eyepiece."
+    },
+    {
+      "id": "physics-eye-instruments-fc8",
+      "front": "Part of the eye that controls how much light enters",
+      "back": "The iris (by changing the pupil size)."
+    },
+    {
+      "id": "physics-eye-instruments-fc9",
+      "front": "Lens to correct short sight",
+      "back": "Concave (diverging)."
+    },
+    {
+      "id": "physics-eye-instruments-fc10",
+      "front": "Lens to correct long sight",
+      "back": "Convex (converging)."
+    },
+    {
+      "id": "physics-eye-instruments-fc11",
+      "front": "Normal near point",
+      "back": "25 cm."
+    },
+    {
+      "id": "physics-eye-instruments-fc12",
+      "front": "Compound microscope total magnification",
+      "back": "Objective × eyepiece magnification."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A short-sighted person needs glasses with:",
+      "options": {
+        "A": "convex lenses",
+        "B": "plane glass",
+        "C": "concave lenses",
+        "D": "bifocal mirrors"
+      },
+      "answer": "C",
+      "explanation": "A diverging lens moves the image back onto the retina.",
+      "id": "physics-eye-instruments-q1"
+    },
+    {
+      "text": "In a long-sighted eye, the image of a near object forms:",
+      "options": {
+        "A": "behind the retina",
+        "B": "on the retina",
+        "C": "in front of the retina",
+        "D": "on the lens"
+      },
+      "answer": "A",
+      "explanation": "The eye cannot converge the light enough.",
+      "id": "physics-eye-instruments-q2"
+    },
+    {
+      "text": "A telescope has objective f = 100 cm and eyepiece f = 5 cm. Magnification?",
+      "options": {
+        "A": "20",
+        "B": "105",
+        "C": "500",
+        "D": "0.05"
+      },
+      "answer": "A",
+      "explanation": "M = 100 ÷ 5 = 20.",
+      "id": "physics-eye-instruments-q3"
+    },
+    {
+      "text": "The part of the eye that changes shape to focus is the:",
+      "options": {
+        "A": "cornea",
+        "B": "lens",
+        "C": "retina",
+        "D": "iris"
+      },
+      "answer": "B",
+      "explanation": "Ciliary muscles change the lens's thickness.",
+      "id": "physics-eye-instruments-q4"
+    },
+    {
+      "text": "Which instrument is used to view very small nearby objects?",
+      "options": {
+        "A": "Telescope",
+        "B": "Periscope",
+        "C": "Convex mirror",
+        "D": "Compound microscope"
+      },
+      "answer": "D",
+      "explanation": "A compound microscope gives large magnification of near small objects.",
+      "id": "physics-eye-instruments-q5"
+    },
+    {
+      "text": "In myopia, the image forms:",
+      "options": {
+        "A": "in front of the retina",
+        "B": "on the retina",
+        "C": "behind the retina",
+        "D": "on the lens"
+      },
+      "answer": "A",
+      "explanation": "Eye too long.",
+      "id": "physics-eye-instruments-q6"
+    },
+    {
+      "text": "A telescope with f_o = 120 cm and f_e = 4 cm has magnification:",
+      "options": {
+        "A": "480",
+        "B": "124",
+        "C": "30",
+        "D": "116"
+      },
+      "answer": "C",
+      "explanation": "120/4.",
+      "id": "physics-eye-instruments-q7"
+    },
+    {
+      "text": "Long sight is corrected using a:",
+      "options": {
+        "A": "concave lens",
+        "B": "plane mirror",
+        "C": "prism",
+        "D": "convex lens"
+      },
+      "answer": "D",
+      "explanation": "Converging.",
+      "id": "physics-eye-instruments-q8"
+    },
+    {
+      "text": "A camera forms an image that is:",
+      "options": {
+        "A": "virtual and upright",
+        "B": "real, inverted and diminished",
+        "C": "magnified and virtual",
+        "D": "at infinity"
+      },
+      "answer": "B",
+      "explanation": "Object beyond 2F.",
+      "id": "physics-eye-instruments-q9"
+    },
+    {
+      "text": "A microscope with a 10× eyepiece and 40× objective magnifies:",
+      "options": {
+        "A": "50×",
+        "B": "4×",
+        "C": "400×",
+        "D": "30×"
+      },
+      "answer": "C",
+      "explanation": "Multiply.",
+      "id": "physics-eye-instruments-q10"
+    },
+    {
+      "text": "A cloudy eye lens is called a:",
+      "options": {
+        "A": "myopia",
+        "B": "astigmatism",
+        "C": "glaucoma",
+        "D": "cataract"
+      },
+      "answer": "D",
+      "explanation": "Cataract.",
+      "id": "physics-eye-instruments-q11"
+    },
+    {
+      "id": "physics-eye-instruments-q12",
+      "text": "A telescope has an objective of focal length 100 cm and an eyepiece of focal length 5 cm. What is its magnifying power when the final image is at the least distance of distinct vision (25 cm)?",
+      "options": {
+        "A": "20",
+        "B": "24",
+        "C": "28",
+        "D": "32"
+      },
+      "answer": "B",
+      "explanation": "M = (f₀/fₑ)(1 + fₑ/D) = 20 × 1.2 = 24.",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-eye-instruments-q13",
+      "text": "In a compound microscope, the intermediate image is:",
+      "options": {
+        "A": "Virtual, erect and magnified",
+        "B": "Real, inverted and magnified",
+        "C": "Real, erect and magnified",
+        "D": "Virtual, erect and reduced"
+      },
+      "answer": "B",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-eye-instruments-q14",
+      "text": "The focal lengths of the objective and eyepiece of an astronomical telescope are 200 cm and 5 cm. What is the magnifying power when the final image is (1) at the least distance of distinct vision and (2) at infinity?",
+      "options": {
+        "A": "−48 and −40",
+        "B": "−40 and 48",
+        "C": "−40 and +48",
+        "D": "−48 and +40"
+      },
+      "answer": "A",
+      "explanation": "(1) −(f₀/fₑ)(1 + fₑ/D) = −40 × 1.2 = −48. (2) −f₀/fₑ = −40. (The sheet prints the objective focal length as 2 cm, which cannot give these options; PassMatric has corrected it to 200 cm.)",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    }
+  ]
+}

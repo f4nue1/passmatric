@@ -1,0 +1,263 @@
+{
+  "id": "chemistry-chem-measurement",
+  "summary": "SI units used in chemistry, measuring mass, volume and temperature, significant figures, and accuracy versus precision.",
+  "keyPoints": [
+    "SI base units used in chemistry: kilogram (mass), metre (length), kelvin (temperature), mole (amount of substance), second (time).",
+    "Volume is often measured in cm³ or mL (1 mL = 1 cm³; 1 L = 1000 cm³ = 1 dm³).",
+    "Accuracy is closeness to the true value; precision is closeness of repeated measurements to each other.",
+    "Significant figures show how precise a measurement is.",
+    "Scientific notation writes very large or small numbers as a × 10ⁿ."
+  ],
+  "notes": [
+    {
+      "heading": "Units and prefixes",
+      "body": "kilo (k) = 10³, centi (c) = 10⁻², milli (m) = 10⁻³, micro (μ) = 10⁻⁶, nano (n) = 10⁻⁹.\nDerived units: density (g/cm³), concentration (mol/L), volume (m³)."
+    },
+    {
+      "heading": "Measuring instruments",
+      "body": "Mass: balance. Volume of liquids: measuring cylinder (rough), burette and pipette (accurate), volumetric flask (fixed volume). Temperature: thermometer. Read liquid volumes at the bottom of the meniscus, at eye level."
+    },
+    {
+      "heading": "Uncertainty and significant figures",
+      "body": "Rules: non-zero digits count; zeros between them count (205 has 3 s.f.); leading zeros do not (0.0041 has 2); trailing zeros after a decimal point count (2.50 has 3).\nIn multiplication and division, round to the fewest significant figures; in addition and subtraction, to the fewest decimal places.\n\nAccuracy vs precision: a dart player who hits the same wrong spot every time is precise but not accurate."
+    },
+    {
+      "heading": "SI units and conversions",
+      "body": "**Seven SI base units**: metre (m, length), kilogram (kg, mass), second (s, time), kelvin (K, temperature), **mole (mol, amount of substance)**, ampere (A, current), candela (cd, luminous intensity).\n\n**Derived units**: volume (m³; 1 dm³ = 1 L = 1 000 cm³ = 1 000 mL), density (g/cm³ or kg/m³), pressure (Pa = N/m²), energy (J).\n\n**Prefixes**: giga (G, 10⁹), mega (M, 10⁶), kilo (k, 10³), centi (c, 10⁻²), milli (m, 10⁻³), micro (µ, 10⁻⁶), nano (n, 10⁻⁹), pico (p, 10⁻¹²).\n\n**Temperature**: K = °C + 273 (e.g. 25°C = 298 K); °F = (9/5)°C + 32.\n\n**Density** = mass ÷ volume. Water ≈ 1.0 g/cm³; mercury 13.6 g/cm³.\n\n**Dimensional analysis** (factor-label method): multiply by conversion factors so units cancel. 2.5 km → 2.5 km × 1 000 m/km = **2 500 m**."
+    },
+    {
+      "heading": "Significant figures, accuracy and precision",
+      "body": "**Significant figure rules**:\n- All non-zero digits are significant (456 → 3 s.f.).\n- Zeros between non-zeros are significant (4 006 → 4 s.f.).\n- Leading zeros are **not** significant (0.0052 → 2 s.f.).\n- Trailing zeros after a decimal point **are** significant (2.500 → 4 s.f.).\n- Trailing zeros in a whole number without a decimal point are ambiguous (1 500) — use scientific notation (1.5 × 10³ = 2 s.f.).\n\n**Calculations**:\n- × and ÷: answer has the same number of s.f. as the **least** precise value. 3.2 × 4.567 = 14.6144 → **15** (2 s.f.).\n- + and −: answer has the same number of **decimal places** as the least precise. 12.11 + 0.3 = 12.41 → **12.4**.\n\n**Accuracy**: closeness to the true value. **Precision**: closeness of repeated measurements to each other. Reading a meniscus: read the **bottom** of the curve at eye level (avoid **parallax**)."
+    },
+    {
+      "heading": "Reading instruments and lab calculations",
+      "body": "**Common instruments and their precision**:\n- **Measuring cylinder**: ±0.5 mL (100 mL cylinder) — rough volumes.\n- **Burette**: read to ±0.05 mL (between 0.1 mL marks) — titrations; reads **downwards** from 0 at the top.\n- **Pipette (volumetric)**: delivers one exact volume, e.g. 25.00 mL ± 0.06 mL.\n- **Volumetric flask**: makes up exact volumes (250.0 mL) for standard solutions.\n- **Electronic balance**: ±0.01 g or ±0.001 g. Use a weighing boat; tare (zero) first; avoid draughts.\n- **Thermometer**: ±0.5°C (or ±0.1°C for digital).\n- **pH meter** (calibrate with buffer solutions) is more precise than indicator paper.\n\n**Reading a meniscus**: for water and most solutions, read the **bottom of the curved meniscus** at **eye level** to avoid parallax error; for mercury, read the top.\n\n**Titre**: final burette reading − initial reading. Example: initial 1.20 mL, final 24.65 mL → titre = **23.45 mL**. Repeat until **concordant** results (within 0.10 mL) and average them.\n\n**Percentage error**: (uncertainty ÷ measured value) × 100. A titre of 23.45 mL measured with a burette (two readings each ±0.05 mL → ±0.10 mL) has an error of 0.10/23.45 × 100 ≈ **0.4%**. Measuring a larger quantity reduces percentage error.\n\n**Temperature units**: K = °C + 273; gas calculations always use kelvin.\n\n**Density calculations**: concentrated sulfuric acid has a density of 1.84 g/cm³ — 10 cm³ has a mass of **18.4 g**.\n\n**Standard conditions**: STP — 0°C (273 K) and 1 atm (101.3 kPa); molar volume of a gas ≈ **22.4 L/mol** at STP (24 L/mol at room temperature, 25°C)."
+    },
+    {
+      "heading": "Exam focus: significant figures rules",
+      "body": "- Non-zero digits are always significant.\n- Zeros between non-zero digits are significant (1.05 has 3 s.f.).\n- Leading zeros are not significant (0.0042 has 2 s.f.).\n- Trailing zeros after a decimal point are significant (2.50 has 3 s.f.).\n- Multiplying/dividing: answer to the fewest significant figures; adding/subtracting: fewest decimal places.\n- Use scientific notation to show significance clearly: 1.20 × 10³."
+    }
+  ],
+  "examples": [
+    {
+      "question": "A metal block of mass 54.0 g has a volume of 20.0 cm³. Find its density and identify it if aluminium is 2.70 g/cm³.",
+      "solution": "Density = 54.0 ÷ 20.0 = 2.70 g/cm³ → aluminium."
+    },
+    {
+      "question": "Convert 0.250 L to mL and to dm³, and 350 K to °C.",
+      "solution": "0.250 L = 250 mL = 0.250 dm³. 350 − 273 = 77°C."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-chem-measurement-fc1",
+      "front": "SI unit of amount of substance",
+      "back": "The mole (mol)."
+    },
+    {
+      "id": "chemistry-chem-measurement-fc2",
+      "front": "1 mL in cm³",
+      "back": "1 cm³."
+    },
+    {
+      "id": "chemistry-chem-measurement-fc3",
+      "front": "1 L in cm³",
+      "back": "1000 cm³."
+    },
+    {
+      "id": "chemistry-chem-measurement-fc4",
+      "front": "Accuracy",
+      "back": "How close a measurement is to the true value."
+    },
+    {
+      "id": "chemistry-chem-measurement-fc5",
+      "front": "Precision",
+      "back": "How close repeated measurements are to each other."
+    },
+    {
+      "id": "chemistry-chem-measurement-fc6",
+      "front": "Significant figures in 0.00520",
+      "back": "Three (5, 2 and the trailing 0)."
+    },
+    {
+      "id": "chemistry-chem-measurement-fc7",
+      "front": "How to read a measuring cylinder",
+      "back": "At eye level, at the bottom of the meniscus."
+    },
+    {
+      "id": "chemistry-chem-measurement-fc8",
+      "front": "Convert °C to K",
+      "back": "Add 273."
+    },
+    {
+      "id": "chemistry-chem-measurement-fc9",
+      "front": "Significant figures in 0.00340",
+      "back": "3."
+    },
+    {
+      "id": "chemistry-chem-measurement-fc10",
+      "front": "Rule for × and ÷ with s.f.",
+      "back": "Use the least number of significant figures."
+    }
+  ],
+  "questions": [
+    {
+      "text": "How many significant figures are in 0.0306?",
+      "options": {
+        "A": "3",
+        "B": "2",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": "A",
+      "explanation": "Leading zeros do not count; 3, 0, 6 do.",
+      "id": "chemistry-chem-measurement-q1"
+    },
+    {
+      "text": "Which instrument measures a liquid volume most accurately?",
+      "options": {
+        "A": "Beaker",
+        "B": "Burette",
+        "C": "Measuring cylinder",
+        "D": "Test tube"
+      },
+      "answer": "B",
+      "explanation": "A burette is graduated to 0.1 mL.",
+      "id": "chemistry-chem-measurement-q2"
+    },
+    {
+      "text": "Express 0.000045 in scientific notation.",
+      "options": {
+        "A": "4.5 × 10⁻⁵",
+        "B": "4.5 × 10⁵",
+        "C": "45 × 10⁻⁴",
+        "D": "0.45 × 10⁻⁶"
+      },
+      "answer": "A",
+      "explanation": "Move the decimal point 5 places right.",
+      "id": "chemistry-chem-measurement-q3"
+    },
+    {
+      "text": "Repeated results 5.1, 5.1, 5.2 g when the true value is 6.0 g are:",
+      "options": {
+        "A": "accurate and precise",
+        "B": "precise but not accurate",
+        "C": "accurate but not precise",
+        "D": "neither"
+      },
+      "answer": "B",
+      "explanation": "They agree with each other but are far from the true value.",
+      "id": "chemistry-chem-measurement-q4"
+    },
+    {
+      "text": "250 cm³ is equal to:",
+      "options": {
+        "A": "2.5 L",
+        "B": "25 L",
+        "C": "0.25 L",
+        "D": "0.025 L"
+      },
+      "answer": "C",
+      "explanation": "1 L = 1000 cm³.",
+      "id": "chemistry-chem-measurement-q5"
+    },
+    {
+      "text": "How many significant figures are in 0.04050?",
+      "options": {
+        "A": "3",
+        "B": "5",
+        "C": "4",
+        "D": "2"
+      },
+      "answer": "C",
+      "explanation": "4, 0, 5, 0.",
+      "id": "chemistry-chem-measurement-q6"
+    },
+    {
+      "text": "27°C in kelvin is:",
+      "options": {
+        "A": "246 K",
+        "B": "300 K",
+        "C": "273 K",
+        "D": "327 K"
+      },
+      "answer": "B",
+      "explanation": "27 + 273.",
+      "id": "chemistry-chem-measurement-q7"
+    },
+    {
+      "text": "5.0 g/cm³ is the density of an object with mass 25 g and volume:",
+      "options": {
+        "A": "125 cm³",
+        "B": "0.2 cm³",
+        "C": "20 cm³",
+        "D": "5 cm³"
+      },
+      "answer": "D",
+      "explanation": "25/5.",
+      "id": "chemistry-chem-measurement-q8"
+    },
+    {
+      "text": "2.5 × 3.42 written with correct significant figures is:",
+      "options": {
+        "A": "8.6",
+        "B": "8.55",
+        "C": "9",
+        "D": "8.550"
+      },
+      "answer": "A",
+      "explanation": "2 s.f.",
+      "id": "chemistry-chem-measurement-q9"
+    },
+    {
+      "text": "The prefix 'milli' means:",
+      "options": {
+        "A": "10³",
+        "B": "10⁻³",
+        "C": "10⁻⁶",
+        "D": "10⁻²"
+      },
+      "answer": "B",
+      "explanation": "Thousandth.",
+      "id": "chemistry-chem-measurement-q10"
+    },
+    {
+      "text": "12.52 + 1.3 with correct precision is:",
+      "options": {
+        "A": "13.82",
+        "B": "14",
+        "C": "13.820",
+        "D": "13.8"
+      },
+      "answer": "D",
+      "explanation": "1 d.p.",
+      "id": "chemistry-chem-measurement-q11"
+    },
+    {
+      "id": "chemistry-chem-measurement-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q75.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-chem-measurement-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q8.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    }
+  ]
+}

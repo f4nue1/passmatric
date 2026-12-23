@@ -1,0 +1,550 @@
+{
+  "id": "physics-fluid-pressure",
+  "summary": "Pressure in solids, liquids and gases; pressure at depth; atmospheric pressure; Pascal's principle and hydraulic machines.",
+  "keyPoints": [
+    "Pressure = force ÷ area; unit pascal (Pa = N/m²).",
+    "Pressure in a liquid at depth h: P = ρgh. It acts equally in all directions and does not depend on the shape of the container.",
+    "Atmospheric pressure at sea level is about 1.01 × 10⁵ Pa (760 mmHg); it decreases with altitude.",
+    "Pascal's principle: pressure applied to an enclosed fluid is passed on equally throughout it.",
+    "Hydraulic press: F₁ ÷ A₁ = F₂ ÷ A₂, so a small force on a small piston gives a large force on a large piston."
+  ],
+  "notes": [
+    {
+      "heading": "Pressure",
+      "body": "P = F ÷ A. The same force on a smaller area gives more pressure: a knife edge cuts, a camel's wide feet do not sink into sand, and wide tractor tyres spread the weight."
+    },
+    {
+      "heading": "Pressure in liquids",
+      "body": "P = ρgh (plus atmospheric pressure on top if you want the total). Dams are built thicker at the bottom because the water pressure is greatest there. Divers feel the pressure rise by about 1 atmosphere every 10 m."
+    },
+    {
+      "heading": "Atmospheric pressure",
+      "body": "The weight of the air above us pushes down: about 101 kPa at sea level. It is measured with a mercury barometer (760 mm of mercury at sea level) or an aneroid barometer. Addis Ababa, at about 2400 m, has lower air pressure than a city at sea level, so water boils there at about 92 °C."
+    },
+    {
+      "heading": "Pascal's principle and hydraulics",
+      "body": "A pressure applied to a confined liquid spreads equally to every part. In a hydraulic jack or brake: F₂ = F₁ × A₂ ÷ A₁. A 100 N push on a 0.01 m² piston gives 2000 N on a 0.2 m² piston. The small piston must move further: energy is not created."
+    },
+    {
+      "heading": "Pressure calculations and measuring instruments",
+      "body": "**Pressure** P = F/A (Pa = N/m²). Same force over a smaller area → larger pressure (knife edges, nails, high heels sink into soil; wide tyres on tractors and camels' wide feet spread the force).\n\n**Liquid pressure**: **P = ρgh** — depends only on depth and density, **not** on the container's shape (hydrostatic paradox). Pressure acts equally in all directions at a given depth.\n- At 10 m below the water surface: ρgh = 1 000 × 10 × 10 = 100 000 Pa ≈ **1 atm** extra.\n- **Total (absolute) pressure** = atmospheric + ρgh.\n- Dams are thicker at the bottom.\n\n**Atmospheric pressure** at sea level ≈ **101 325 Pa** = 760 mmHg = 1 atm. It **decreases with altitude** — in Addis Ababa (~2 400 m) it is about **75 kPa** (~560 mmHg), so water boils at ~92°C.\n\n**Instruments**:\n- **Mercury barometer**: P_atm = ρgh of the mercury column (h ≈ 0.76 m at sea level). A water barometer would need ~10.3 m.\n- **Aneroid barometer** (no liquid) — also used as an **altimeter**.\n- **Manometer** (U-tube): measures gas pressure difference = ρgΔh.\n- **Bourdon gauge**: tyre pressure.\n\n**Pascal's principle**: pressure applied to an enclosed fluid is transmitted **undiminished** throughout → hydraulic machines: F₁/A₁ = F₂/A₂."
+    },
+    {
+      "heading": "Liquid pressure, manometers and barometers worked out",
+      "body": "**Pressure in a liquid**: **P = ρgh** (depends only on depth, density and g — not on the shape or width of the container). Total pressure at depth h = **P_atm + ρgh**.\n\n**Example 1**: pressure due to water at the bottom of a 3 m deep tank: 1 000 × 10 × 3 = **30 000 Pa (30 kPa)**; total = 101 000 + 30 000 ≈ **131 kPa**.\n\n**Example 2 — dams**: water at 100 m depth exerts 10⁶ Pa (about 10 atmospheres). Dam walls (like the GERD and Gibe III) are therefore much **thicker at the base**.\n\n**Example 3 — divers**: every 10 m of water adds about 1 atmosphere (100 kPa) of pressure.\n\n**Water supply**: water tanks are placed on high ground or towers so the pressure (ρgh) pushes water through pipes to houses; upper floors get less pressure.\n\n**U-tube manometer** measures gas pressure: the difference in liquid levels h gives the pressure difference: ΔP = ρgh. A gas supply pushing water 20 cm higher on the open side has a pressure 1 000 × 10 × 0.2 = **2 000 Pa** above atmospheric.\n\n**Mercury barometer**: atmospheric pressure supports a column of mercury about **760 mm** high at sea level: P = 13 600 × 9.8 × 0.76 ≈ **1.01 × 10⁵ Pa**. A water barometer would need a 10.3 m tube. In Addis Ababa (≈2 400 m) the column is only about 570 mm high (about 76 kPa).\n\n**Effects of lower air pressure at altitude**: water boils at about **92°C** in Addis Ababa (food takes longer to cook; pressure cookers help), less oxygen per breath (athletes training at altitude develop more red blood cells — one reason for Ethiopian runners' endurance), and ears 'pop' in aircraft.\n\n**Aneroid barometer**: a sealed, partly evacuated metal box that squashes or expands with changes in pressure; used as an **altimeter** in aircraft and for weather forecasting (falling pressure often means rain)."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Pressure",
+      "formula": "P = F ÷ A",
+      "where": "Pa"
+    },
+    {
+      "name": "Liquid pressure",
+      "formula": "P = ρgh",
+      "where": "h = depth"
+    },
+    {
+      "name": "Hydraulic press",
+      "formula": "F₁ ÷ A₁ = F₂ ÷ A₂",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "A hydraulic jack has a small piston of area 5 cm² and a large piston of area 250 cm². What force on the small piston lifts a 1 000 kg car (g = 10)?",
+      "solution": "F₂ = 10 000 N. F₁ = F₂ × A₁/A₂ = 10 000 × 5/250 = 200 N."
+    },
+    {
+      "question": "Find the total pressure on a diver 20 m below the surface of a lake (ρ = 1 000 kg/m³, P_atm = 1.0 × 10⁵ Pa, g = 10).",
+      "solution": "ρgh = 1 000 × 10 × 20 = 2.0 × 10⁵ Pa. Total = 3.0 × 10⁵ Pa (3 atm)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-fluid-pressure-fc1",
+      "front": "Pressure",
+      "back": "P = F ÷ A, unit pascal (Pa)."
+    },
+    {
+      "id": "physics-fluid-pressure-fc2",
+      "front": "Pressure at depth in a liquid",
+      "back": "P = ρgh."
+    },
+    {
+      "id": "physics-fluid-pressure-fc3",
+      "front": "Atmospheric pressure at sea level",
+      "back": "About 1.01 × 10⁵ Pa = 760 mmHg."
+    },
+    {
+      "id": "physics-fluid-pressure-fc4",
+      "front": "Instrument for atmospheric pressure",
+      "back": "A barometer."
+    },
+    {
+      "id": "physics-fluid-pressure-fc5",
+      "front": "Pascal's principle",
+      "back": "Pressure applied to an enclosed fluid is transmitted equally in all directions."
+    },
+    {
+      "id": "physics-fluid-pressure-fc6",
+      "front": "Hydraulic press equation",
+      "back": "F₁/A₁ = F₂/A₂."
+    },
+    {
+      "id": "physics-fluid-pressure-fc7",
+      "front": "Why are dams thicker at the base?",
+      "back": "Water pressure increases with depth."
+    },
+    {
+      "id": "physics-fluid-pressure-fc8",
+      "front": "Pressure in a liquid",
+      "back": "P = ρgh."
+    },
+    {
+      "id": "physics-fluid-pressure-fc9",
+      "front": "Standard atmospheric pressure",
+      "back": "101 325 Pa = 760 mmHg."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A 600 N box rests on an area of 0.2 m². What pressure does it exert?",
+      "options": {
+        "A": "120 Pa",
+        "B": "600 Pa",
+        "C": "3000 Pa",
+        "D": "0.0003 Pa"
+      },
+      "answer": "C",
+      "explanation": "P = F ÷ A = 600 ÷ 0.2 = 3000 Pa.",
+      "id": "physics-fluid-pressure-q1"
+    },
+    {
+      "text": "What is the water pressure at a depth of 5 m? (ρ = 1000 kg/m³, g = 10 N/kg)",
+      "options": {
+        "A": "50 000 Pa",
+        "B": "500 Pa",
+        "C": "5000 Pa",
+        "D": "2000 Pa"
+      },
+      "answer": "A",
+      "explanation": "P = ρgh = 1000 × 10 × 5 = 50 000 Pa.",
+      "id": "physics-fluid-pressure-q2"
+    },
+    {
+      "text": "A hydraulic jack has pistons of area 0.01 m² and 0.5 m². A 200 N effort gives what output force?",
+      "options": {
+        "A": "10 000 N",
+        "B": "4 N",
+        "C": "1000 N",
+        "D": "100 N"
+      },
+      "answer": "A",
+      "explanation": "F₂ = F₁ × A₂/A₁ = 200 × 50 = 10 000 N.",
+      "id": "physics-fluid-pressure-q3"
+    },
+    {
+      "text": "Why does water boil below 100 °C in Addis Ababa?",
+      "options": {
+        "A": "The water is purer",
+        "B": "Atmospheric pressure is lower at high altitude",
+        "C": "Gravity is weaker",
+        "D": "The air is colder"
+      },
+      "answer": "B",
+      "explanation": "Lower air pressure lowers the boiling point.",
+      "id": "physics-fluid-pressure-q4"
+    },
+    {
+      "text": "Pressure in a liquid at a given depth depends on:",
+      "options": {
+        "A": "the shape of the container",
+        "B": "the volume of liquid",
+        "C": "the depth and density of the liquid",
+        "D": "the area of the base"
+      },
+      "answer": "C",
+      "explanation": "P = ρgh: only depth, density and g matter.",
+      "id": "physics-fluid-pressure-q5"
+    },
+    {
+      "text": "A 600 N person stands on 0.04 m². Pressure:",
+      "options": {
+        "A": "24 Pa",
+        "B": "15 000 Pa",
+        "C": "1 500 Pa",
+        "D": "150 Pa"
+      },
+      "answer": "B",
+      "explanation": "600/0.04.",
+      "id": "physics-fluid-pressure-q6"
+    },
+    {
+      "text": "Water pressure at 5 m depth (ρ = 1 000, g = 10), excluding air pressure:",
+      "options": {
+        "A": "5 000 Pa",
+        "B": "500 Pa",
+        "C": "500 000 Pa",
+        "D": "50 000 Pa"
+      },
+      "answer": "D",
+      "explanation": "ρgh.",
+      "id": "physics-fluid-pressure-q7"
+    },
+    {
+      "text": "Atmospheric pressure in Addis Ababa compared with sea level is:",
+      "options": {
+        "A": "lower",
+        "B": "higher",
+        "C": "the same",
+        "D": "zero"
+      },
+      "answer": "A",
+      "explanation": "Altitude.",
+      "id": "physics-fluid-pressure-q8"
+    },
+    {
+      "text": "Dams are built thicker at the bottom because:",
+      "options": {
+        "A": "water is colder there",
+        "B": "the bottom is weaker",
+        "C": "pressure increases with depth",
+        "D": "fish live there"
+      },
+      "answer": "C",
+      "explanation": "ρgh.",
+      "id": "physics-fluid-pressure-q9"
+    },
+    {
+      "text": "A hydraulic press with area ratio 1 : 50 turns a 100 N effort into:",
+      "options": {
+        "A": "5 000 N",
+        "B": "2 N",
+        "C": "150 N",
+        "D": "50 N"
+      },
+      "answer": "A",
+      "explanation": "× 50.",
+      "id": "physics-fluid-pressure-q10"
+    },
+    {
+      "text": "A mercury barometer at sea level has a column height of about:",
+      "options": {
+        "A": "76 mm",
+        "B": "760 mm",
+        "C": "10 m",
+        "D": "7.6 m"
+      },
+      "answer": "B",
+      "explanation": "760 mmHg.",
+      "id": "physics-fluid-pressure-q11"
+    },
+    {
+      "id": "physics-fluid-pressure-q12",
+      "text": "Your lungs hold 4.2 L of air at 101.3 kPa. You hold your breath and dive 5.0 m below the water surface. What is the volume of air in your lungs, at the same temperature? (g = 10 m/s²)",
+      "options": {
+        "A": "2.9 L",
+        "B": "2.8 L",
+        "C": "3.3 L"
+      },
+      "answer": "B",
+      "explanation": "P₂ = 101.3 + 50 = 151.3 kPa; V₂ = 4.2 × 101.3/151.3 ≈ 2.8 L.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-fluid-pressure-q13",
+      "text": "Ethanol has a surface tension of 22x 10-3 N/m and its density is of 0.789 g/cm3. The radius of the capillary tube is 15 mm, and the contact angle is 30o. Determine the height rise in the column of the capillary tube.",
+      "options": {
+        "A": "0.32 mm",
+        "B": "0.16 mm",
+        "C": "3.2 mm",
+        "D": "1.6 mm"
+      },
+      "answer": "A",
+      "explanation": "h = 2γ cos θ/(ρgr) = 2 × 0.022 × 0.866/(789 × 9.8 × 0.015) ≈ 3.3 × 10⁻⁴ m ≈ 0.32 mm.",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-fluid-pressure-q14",
+      "text": "A sample mixture of gas contains 72% of hydrogen and 28% of Helium. What is the partial pressure of helium at an atmospheric pressure of 76 cm of mercury (Hg)?",
+      "options": {
+        "A": "33.44 cm of Hg",
+        "B": "76.0 cm of Hg",
+        "C": "54.72 cm of Hg",
+        "D": "21.28 cm of Hg"
+      },
+      "answer": "D",
+      "explanation": "Partial pressure = mole fraction × total = 0.28 × 76 = 21.28 cm Hg.",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-fluid-pressure-q15",
+      "text": "In a hydraulic lift the small and large pistons have areas 4.0 cm² and 0.02 m². What force on the small piston lifts a 15 000 N weight on the large one?",
+      "options": {
+        "A": "3.0 × 10² N",
+        "B": "1.5 × 10⁴ N",
+        "C": "7.5 × 10⁵ N",
+        "D": "3 × 10⁶ N"
+      },
+      "answer": "A",
+      "explanation": "F₁ = 15 000 × (4 × 10⁻⁴/0.02) = 300 N.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-fluid-pressure-q16",
+      "text": "The cohesive effect at a liquid surface caused by forces between the liquid's own molecules is:",
+      "options": {
+        "A": "Capillary action",
+        "B": "Pressure difference",
+        "C": "Meniscus",
+        "D": "Surface tension"
+      },
+      "answer": "D",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-fluid-pressure-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q28.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "F₁ = W × A₁/A₂ = 15,000 × 4 × 10⁻⁴/0.02 = 300 N.",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-fluid-pressure-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q7.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "physics-fluid-pressure-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q51.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "physics-fluid-pressure-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q52.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "physics-fluid-pressure-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q53.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "F₁/A₁ = F₂/A₂, so F₁ = 7200 × (2/6)² = 7200 ÷ 9 = 800 N.",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "physics-fluid-pressure-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q54.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "physics-fluid-pressure-q23",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q55.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "physics-fluid-pressure-q24",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q35.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-fluid-pressure-q25",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q46.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "The water surface is 35 m above the ground (tank floor at 30 m plus 5 m of water), so the depth to a point at 20 m is 15 m. P = ρgh = 1000 × 10 × 15 = 150 kPa (gauge).",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-fluid-pressure-q26",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q47.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-fluid-pressure-q27",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q48.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-fluid-pressure-q28",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q50.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "P = ρgh = 13600 × 10 × 0.15 = 20,400 Pa = 20.4 kPa.",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-fluid-pressure-q29",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q51.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "8 × 10⁶ = 1 × 10⁵ + 1025 × 10 × h → h ≈ 770 m.",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-fluid-pressure-q30",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q56.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-fluid-pressure-q31",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q57.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-fluid-pressure-q32",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q58.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-fluid-pressure-q33",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q60.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

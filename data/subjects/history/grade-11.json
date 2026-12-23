@@ -1,0 +1,249 @@
+{
+  "subject": "history",
+  "grade": 11,
+  "book": "History Student Textbook, Grade 11 (new curriculum)",
+  "units": [
+    {
+      "number": 1,
+      "title": "History, Historiography and Human Evolution",
+      "sections": [
+        {
+          "number": "1.1",
+          "title": "History and Historiography"
+        },
+        {
+          "number": "1.2",
+          "title": "Origin of Human Beings"
+        },
+        {
+          "number": "1.3",
+          "title": "Emergence of the State"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Major Spots of Ancient World Civilizations up to c. 500 AD",
+      "sections": [
+        {
+          "number": "2.1",
+          "title": "Ancient Civilizations of Africa"
+        },
+        {
+          "number": "2.2",
+          "title": "Civilizations in Asia"
+        },
+        {
+          "number": "2.3",
+          "title": "Civilizations in Europe"
+        },
+        {
+          "number": "2.4",
+          "title": "Civilizations in Latin America"
+        },
+        {
+          "number": "2.5",
+          "title": "The Rise and Spread of Christianity"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Peoples, States and Historical Processes in Ethiopia and the Horn to the End of the 13th Century",
+      "sections": [
+        {
+          "number": "3.1",
+          "title": "Languages, Religions and Peoples of Ethiopia and the Horn"
+        },
+        {
+          "number": "3.2",
+          "title": "Pre-Aksumite States and Their Geographical Setting"
+        },
+        {
+          "number": "3.3",
+          "title": "The Aksumite Kingdom"
+        },
+        {
+          "number": "3.4",
+          "title": "The Sultanate of Shewa"
+        },
+        {
+          "number": "3.5",
+          "title": "The Zagwe Dynasty"
+        },
+        {
+          "number": "3.6",
+          "title": "The Kingdom of Damot"
+        },
+        {
+          "number": "3.7",
+          "title": "The Bete-Israel (Ethiopian Jews)"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "The Middle Ages and Early Modern World, c. 500 AD–1789",
+      "sections": [
+        {
+          "number": "4.1",
+          "title": "The European Middle Ages"
+        },
+        {
+          "number": "4.2",
+          "title": "Main Features of the Middle Ages"
+        },
+        {
+          "number": "4.3",
+          "title": "The Middle Ages in Asia"
+        },
+        {
+          "number": "4.4",
+          "title": "Development of Early Capitalism, 1500–1789"
+        },
+        {
+          "number": "4.5",
+          "title": "The Age of Exploration and the Beginning of Globalization"
+        },
+        {
+          "number": "4.6",
+          "title": "The Renaissance"
+        },
+        {
+          "number": "4.7",
+          "title": "The Reformation"
+        },
+        {
+          "number": "4.8",
+          "title": "The Scientific Revolution and the Enlightenment"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Peoples and States of Africa to 1500",
+      "sections": [
+        {
+          "number": "5.1",
+          "title": "Ancient and Medieval African States"
+        },
+        {
+          "number": "5.2",
+          "title": "North Africa"
+        },
+        {
+          "number": "5.3",
+          "title": "Spread of Islam to North Africa"
+        },
+        {
+          "number": "5.4",
+          "title": "States in West Africa"
+        },
+        {
+          "number": "5.5",
+          "title": "Central and Eastern Africa"
+        },
+        {
+          "number": "5.6",
+          "title": "Southern Africa"
+        },
+        {
+          "number": "5.7",
+          "title": "Relationships and Exchanges among Regions of Africa"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Africa and the Outside World, 1500–1880s",
+      "sections": [
+        {
+          "number": "6.1",
+          "title": "Medieval African States"
+        },
+        {
+          "number": "6.2",
+          "title": "Contacts with the Outside World"
+        },
+        {
+          "number": "6.3",
+          "title": "Slavery and the Slave Trade in Africa"
+        },
+        {
+          "number": "6.4",
+          "title": "The Legitimate Trade"
+        },
+        {
+          "number": "6.5",
+          "title": "White Settlement in South Africa"
+        },
+        {
+          "number": "6.6",
+          "title": "European Explorers and Missionaries, 1770–1870"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "States, Principalities, Population Movements and Interactions in Ethiopia",
+      "sections": [
+        {
+          "number": "7.1",
+          "title": "The Christian Highland Kingdom under the Restored \"Solomonic\" Dynasty"
+        },
+        {
+          "number": "7.2",
+          "title": "The Expansion of Islam and the Muslim Sultanates"
+        },
+        {
+          "number": "7.3",
+          "title": "Southern and Central States in Ethiopia"
+        },
+        {
+          "number": "7.4",
+          "title": "The Christian Kingdom and the Sultanate of Adal"
+        },
+        {
+          "number": "7.5",
+          "title": "Population Movements in the Ethiopian Region"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Political, Social and Economic Processes in Ethiopia, Mid-16th to Mid-19th Century",
+      "sections": [
+        {
+          "number": "8.1",
+          "title": "Peoples and States of Southern, Western and Eastern Ethiopia"
+        },
+        {
+          "number": "8.2",
+          "title": "Instability versus Consolidation in the Christian Kingdom, 1559–1855"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "The Age of Revolutions, 1789–1815",
+      "sections": [
+        {
+          "number": "9.1",
+          "title": "The Industrial Revolution and Its Effects on Europe"
+        },
+        {
+          "number": "9.2",
+          "title": "The American War of Independence"
+        },
+        {
+          "number": "9.3",
+          "title": "The French Revolution"
+        },
+        {
+          "number": "9.4",
+          "title": "The Period of Napoleon Bonaparte"
+        }
+      ]
+    }
+  ]
+}

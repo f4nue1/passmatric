@@ -1,0 +1,305 @@
+{
+  "id": "physics-electric-charge",
+  "summary": "Positive and negative charge, charging by friction, conduction and induction, conductors and insulators, and electric fields.",
+  "keyPoints": [
+    "There are two kinds of charge: positive and negative. Like charges repel, unlike charges attract.",
+    "Charge is measured in coulombs (C); the electron's charge is −1.6 × 10⁻¹⁹ C.",
+    "Objects are charged by gaining or losing electrons: by friction, conduction or induction.",
+    "Charge is conserved and quantized (comes in whole multiples of e).",
+    "An electric field is the region where a charge feels a force; E = F ÷ q (N/C)."
+  ],
+  "notes": [
+    {
+      "heading": "Charging",
+      "body": "• Friction: rubbing transfers electrons. A plastic rod rubbed with wool gains electrons and becomes negative; a glass rod rubbed with silk loses electrons and becomes positive.\n• Conduction: touching a charged object to a neutral one shares the charge; both end up with the same sign.\n• Induction: bringing a charged object near (without touching) separates charges; earthing then removing the earth leaves an opposite charge."
+    },
+    {
+      "heading": "Conductors and insulators",
+      "body": "Conductors (metals, graphite, salty water, the human body) let charges move. Insulators (plastic, glass, rubber, dry wood) do not. Semiconductors are in between."
+    },
+    {
+      "heading": "Electric fields",
+      "body": "Field lines go from positive to negative charges; closer lines mean a stronger field. E = F/q. For a point charge E = kQ/r².\n\nGold-leaf electroscope: the leaves diverge when charged because like charges repel."
+    },
+    {
+      "heading": "Effects and uses",
+      "body": "Lightning is a large discharge between clouds and earth; lightning conductors protect tall buildings. Static is used in photocopiers, inkjet printers, spray painting and dust precipitators. Fuel tankers are earthed to stop sparks."
+    },
+    {
+      "heading": "Charging methods and the electroscope",
+      "body": "**Charge**: a property of matter; unit **coulomb (C)**. Electron charge e = −1.6 × 10⁻¹⁹ C; charge is **quantised** (Q = ne) and **conserved**.\n- Like charges **repel**; unlike charges **attract**; charged objects attract neutral ones (by inducing charge).\n\n**Charging methods**:\n1. **Friction (rubbing)**: electrons are transferred — a polythene rod rubbed with wool gains electrons (−); a glass/acetate rod rubbed with silk loses electrons (+). Only **electrons** move.\n2. **Conduction (contact)**: touching a charged object shares the charge; the object gets the **same sign**.\n3. **Induction**: bring a charged rod near (not touching) a conductor → charges separate → **earth** the far side → remove earth, then rod → the conductor gets the **opposite sign**.\n\n**Gold-leaf electroscope**: detects charge — the leaf rises when charged. Bringing a charge of the **same sign** near a charged electroscope makes the leaf rise **more**; opposite sign makes it fall.\n\nExample: how many electrons make −3.2 µC? n = 3.2 × 10⁻⁶ / 1.6 × 10⁻¹⁹ = **2 × 10¹³ electrons**."
+    },
+    {
+      "heading": "Electric fields and applications/hazards of static",
+      "body": "**Electric field**: region where a charge experiences a force. **E = F/q** (N/C). Field lines go from **+ to −**; closer lines = stronger field.\n- Point charge: E = kQ/r².\n- Between parallel plates: uniform field E = V/d.\n\n**Lightning**: charge builds up in thunderclouds; a huge discharge to the ground. **Lightning conductors** (pointed metal rods connected to earth) safely discharge it. Safety in storms: avoid open fields, tall isolated trees and water; a car is a safe place (metal body acts as a Faraday cage).\n\n**Applications of electrostatics**: photocopiers and laser printers (toner attracted to charged drum), electrostatic spray painting (even coat, less waste), electrostatic precipitators (remove smoke particles in factory chimneys — e.g. cement plants), crop spraying, defibrillators (capacitors).\n\n**Hazards**: sparks igniting fuel vapour (earth fuel tankers and aircraft during refuelling; anti-static straps), shocks from synthetic clothes, damage to electronic components, dust attraction to screens."
+    },
+    {
+      "heading": "Charge quantisation, conservation and lightning",
+      "body": "**Charge is quantised**: every charge is a whole-number multiple of the **elementary charge e = 1.6 × 10⁻¹⁹ C** — Q = ne.\n- An electron has charge −e; a proton +e.\n- Example: an object with a charge of −3.2 × 10⁻⁹ C has gained n = 3.2 × 10⁻⁹/1.6 × 10⁻¹⁹ = **2 × 10¹⁰ electrons**.\n- 1 coulomb ≈ 6.25 × 10¹⁸ electrons.\n- Millikan's oil-drop experiment (1909) measured e.\n\n**Conservation of charge**: charge cannot be created or destroyed, only transferred. When a glass rod is rubbed with silk, the rod becomes positive and the silk becomes equally negative — **electrons move**; protons stay in the nuclei.\n\n**Triboelectric series** (order of tendency to lose electrons): fur/hair, glass, wool, silk, paper, cotton, wood, amber, rubber, polythene (polyethylene). Rubbing two materials from this list leaves the one higher up positive and the one lower down negative. A polythene rod rubbed with wool becomes negative; acetate rubbed with a cloth becomes positive.\n\n**Lightning**:\n- Collisions between ice crystals and water droplets in tall storm clouds separate charge: the bottom of the cloud usually becomes **negative**, inducing a positive charge on the ground below.\n- When the electric field becomes strong enough (about 3 × 10⁶ V/m in dry air), the air **ionises** and a huge spark — lightning — discharges up to about 30 000 A, heating the air to about 30 000°C; the rapid expansion produces **thunder**.\n- **Lightning conductors**: a pointed metal rod on top of a building, connected by a thick copper strip to a metal plate buried in the ground; charge flows safely to earth.\n- **Safety**: avoid open fields, tall isolated trees, hilltops and water during storms; a car or building with metal framework is safe (charge stays on the outside — a **Faraday cage**). Ethiopia's highlands have frequent thunderstorms in the *kiremt* season, and lightning causes deaths each year.\n\n**Charge on conductors** collects on the **outside surface** and concentrates at **sharp points** — why lightning conductors are pointed."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Electric field",
+      "formula": "E = F ÷ q",
+      "where": "N/C"
+    },
+    {
+      "name": "Quantized charge",
+      "formula": "Q = ne",
+      "where": "e = 1.6 × 10⁻¹⁹ C"
+    }
+  ],
+  "examples": [
+    {
+      "question": "A charge of 2 µC experiences a force of 0.01 N in an electric field. Find the field strength.",
+      "solution": "E = F/q = 0.01/(2 × 10⁻⁶) = 5 000 N/C."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-electric-charge-fc1",
+      "front": "Rule for charges",
+      "back": "Like charges repel; unlike charges attract."
+    },
+    {
+      "id": "physics-electric-charge-fc2",
+      "front": "Charge of an electron",
+      "back": "−1.6 × 10⁻¹⁹ C."
+    },
+    {
+      "id": "physics-electric-charge-fc3",
+      "front": "A plastic rod rubbed with wool becomes…",
+      "back": "Negative (it gains electrons)."
+    },
+    {
+      "id": "physics-electric-charge-fc4",
+      "front": "Charging by conduction",
+      "back": "Touching shares charge; both objects get the same sign."
+    },
+    {
+      "id": "physics-electric-charge-fc5",
+      "front": "Charging by induction",
+      "back": "Charging without contact; gives the opposite sign."
+    },
+    {
+      "id": "physics-electric-charge-fc6",
+      "front": "Electric field strength",
+      "back": "E = F ÷ q, unit N/C."
+    },
+    {
+      "id": "physics-electric-charge-fc7",
+      "front": "Direction of field lines",
+      "back": "From positive to negative."
+    },
+    {
+      "id": "physics-electric-charge-fc8",
+      "front": "Purpose of a lightning conductor",
+      "back": "Gives the charge a safe path to earth."
+    },
+    {
+      "id": "physics-electric-charge-fc9",
+      "front": "Charging by induction gives",
+      "back": "Opposite charge to the inducing rod."
+    },
+    {
+      "id": "physics-electric-charge-fc10",
+      "front": "Direction of electric field lines",
+      "back": "From positive to negative."
+    },
+    {
+      "id": "physics-electric-charge-fc11",
+      "front": "Why fuel tankers are earthed",
+      "back": "To prevent sparks from static build-up."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A glass rod rubbed with silk becomes positive because it:",
+      "options": {
+        "A": "gains protons",
+        "B": "gains electrons",
+        "C": "loses electrons",
+        "D": "loses protons"
+      },
+      "answer": "C",
+      "explanation": "Only electrons move in charging by friction.",
+      "id": "physics-electric-charge-q1"
+    },
+    {
+      "text": "How many electrons make up a charge of −1 C?",
+      "options": {
+        "A": "6.25 × 10¹⁸",
+        "B": "1.6 × 10⁻¹⁹",
+        "C": "1",
+        "D": "9 × 10⁹"
+      },
+      "answer": "A",
+      "explanation": "n = 1 ÷ 1.6 × 10⁻¹⁹ = 6.25 × 10¹⁸.",
+      "id": "physics-electric-charge-q2"
+    },
+    {
+      "text": "A charge of 2 × 10⁻⁶ C feels a force of 0.01 N. The field strength is:",
+      "options": {
+        "A": "2 × 10⁻⁸ N/C",
+        "B": "200 N/C",
+        "C": "0.005 N/C",
+        "D": "5000 N/C"
+      },
+      "answer": "D",
+      "explanation": "E = F ÷ q = 0.01 ÷ 2 × 10⁻⁶ = 5000 N/C.",
+      "id": "physics-electric-charge-q3"
+    },
+    {
+      "text": "Which material is a conductor?",
+      "options": {
+        "A": "Rubber",
+        "B": "Copper",
+        "C": "Glass",
+        "D": "Dry wood"
+      },
+      "answer": "B",
+      "explanation": "Metals have free electrons.",
+      "id": "physics-electric-charge-q4"
+    },
+    {
+      "text": "When a negatively charged rod is brought near a neutral sphere (no contact), the near side of the sphere becomes:",
+      "options": {
+        "A": "negative",
+        "B": "neutral",
+        "C": "positive",
+        "D": "magnetised"
+      },
+      "answer": "C",
+      "explanation": "Electrons are repelled to the far side, leaving the near side positive.",
+      "id": "physics-electric-charge-q5"
+    },
+    {
+      "text": "When a polythene rod is rubbed with wool, the rod becomes negative because it:",
+      "options": {
+        "A": "gains electrons",
+        "B": "gains protons",
+        "C": "loses electrons",
+        "D": "loses protons"
+      },
+      "answer": "A",
+      "explanation": "Electron transfer.",
+      "id": "physics-electric-charge-q6"
+    },
+    {
+      "text": "How many electrons make a charge of −1 C?",
+      "options": {
+        "A": "1.6 × 10⁻¹⁹",
+        "B": "6.02 × 10²³",
+        "C": "6.25 × 10¹⁸",
+        "D": "1 000"
+      },
+      "answer": "C",
+      "explanation": "1/1.6e-19.",
+      "id": "physics-electric-charge-q7"
+    },
+    {
+      "text": "Charging by conduction gives the object:",
+      "options": {
+        "A": "the opposite charge",
+        "B": "no charge",
+        "C": "a magnetic charge",
+        "D": "the same charge as the charging body"
+      },
+      "answer": "D",
+      "explanation": "Shares.",
+      "id": "physics-electric-charge-q8"
+    },
+    {
+      "text": "A lightning conductor works by:",
+      "options": {
+        "A": "attracting rain",
+        "B": "safely conducting charge to earth",
+        "C": "repelling clouds",
+        "D": "storing charge"
+      },
+      "answer": "B",
+      "explanation": "Earthing.",
+      "id": "physics-electric-charge-q9"
+    },
+    {
+      "text": "Electric field lines point:",
+      "options": {
+        "A": "from + to −",
+        "B": "from − to +",
+        "C": "in circles",
+        "D": "randomly"
+      },
+      "answer": "A",
+      "explanation": "Convention.",
+      "id": "physics-electric-charge-q10"
+    },
+    {
+      "text": "Which uses electrostatics?",
+      "options": {
+        "A": "Electric kettle",
+        "B": "Transformer",
+        "C": "Loudspeaker",
+        "D": "Photocopier"
+      },
+      "answer": "D",
+      "explanation": "Toner.",
+      "id": "physics-electric-charge-q11"
+    },
+    {
+      "id": "physics-electric-charge-q12",
+      "text": "Which is NOT a property of a conductor in electrostatic equilibrium?",
+      "options": {
+        "A": "The field inside is zero.",
+        "B": "Any net charge sits on the surface.",
+        "C": "Charge density is greatest where the surface is most curved.",
+        "D": "The field just outside is tangent to the surface."
+      },
+      "answer": "D",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-electric-charge-q13",
+      "text": "Five charged metal spheres carry +5 C, −2 C, +3 C, −4 C and +2 C. If they all touch together, what is their total charge?",
+      "options": {
+        "A": "+16 C",
+        "B": "+4 C",
+        "C": "−4 C",
+        "D": "−16 C"
+      },
+      "answer": "B",
+      "explanation": "Charge is conserved: +4 C.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-electric-charge-q14",
+      "text": "Which is NOT a property of electric field lines?",
+      "options": {
+        "A": "A field is a region round a charge where another charge feels a force.",
+        "B": "Field lines go away from a negative charge and towards a positive charge.",
+        "C": "The field direction is the direction of the force on a small positive charge.",
+        "D": "Field lines never cross."
+      },
+      "answer": "B",
+      "explanation": "Field lines go from positive to negative.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-electric-charge-q15",
+      "text": "Which is NOT true of a conductor in electrostatic equilibrium?",
+      "options": {
+        "A": "The electric field is zero everywhere inside it.",
+        "B": "Any net charge sits on its surface.",
+        "C": "On an irregular conductor the surface charge density is greatest where the radius of curvature is smallest.",
+        "D": "The electric field just outside it is tangent to its surface."
+      },
+      "answer": "D",
+      "explanation": "The field just outside is perpendicular to the surface.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    }
+  ]
+}

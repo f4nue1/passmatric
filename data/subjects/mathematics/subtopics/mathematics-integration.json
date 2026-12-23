@@ -1,0 +1,424 @@
+{
+  "id": "mathematics-integration",
+  "summary": "Antiderivatives, indefinite integrals, basic integration rules, definite integrals, the fundamental theorem of calculus, and area under a curve.",
+  "keyPoints": [
+    "Integration is the reverse of differentiation: ∫f(x)dx = F(x) + C where F′ = f.",
+    "Power rule: ∫xⁿ dx = xⁿ⁺¹/(n + 1) + C (n ≠ −1); ∫(1/x) dx = ln|x| + C.",
+    "∫eˣ dx = eˣ + C; ∫sin x dx = −cos x + C; ∫cos x dx = sin x + C.",
+    "Fundamental theorem: ∫ₐᵇ f(x)dx = F(b) − F(a).",
+    "The definite integral of a positive function gives the area under its curve between a and b."
+  ],
+  "notes": [
+    {
+      "heading": "Examples",
+      "body": "∫(6x² − 4x + 3)dx = 2x³ − 2x² + 3x + C.\n∫₀² x² dx = [x³/3]₀² = 8/3.\nArea between y = x and y = x² from 0 to 1 = ∫₀¹ (x − x²)dx = ½ − ⅓ = 1/6."
+    },
+    {
+      "heading": "Properties",
+      "body": "∫ₐᵃ f = 0; ∫ₐᵇ f = −∫ᵦₐ f; ∫ₐᵇ kf = k∫ₐᵇ f. Area below the x-axis gives a negative integral, so take absolute values for total area."
+    },
+    {
+      "heading": "Indefinite integrals",
+      "body": "Integration is the **reverse of differentiation** (antiderivative). Always add **+ C**.\n- ∫xⁿ dx = xⁿ⁺¹/(n + 1) + C (n ≠ −1)\n- ∫1/x dx = ln|x| + C\n- ∫eˣ dx = eˣ + C\n- ∫sin x dx = −cos x + C; ∫cos x dx = sin x + C\n- ∫k f(x) dx = k∫f(x) dx; ∫(f ± g) dx = ∫f ± ∫g\n- ∫(ax + b)ⁿ dx = (ax + b)ⁿ⁺¹/[a(n + 1)] + C\n\nExample: ∫(6x² − 4x + 3) dx = 2x³ − 2x² + 3x + C.\n\nFinding C: if f′(x) = 2x and f(1) = 5 → f(x) = x² + C → 1 + C = 5 → **f(x) = x² + 4**."
+    },
+    {
+      "heading": "Definite integrals and area",
+      "body": "**Fundamental theorem of calculus**: ∫ₐᵇ f(x) dx = F(b) − F(a), where F′ = f.\n\nExample: ∫₁³ 2x dx = [x²]₁³ = 9 − 1 = **8**.\n\n**Area under a curve** (above the x-axis) from a to b = ∫ₐᵇ f(x) dx. If the curve is below the axis, the integral is negative — take the absolute value and split at the roots.\n\n**Area between two curves** = ∫ₐᵇ [upper − lower] dx.\n\nExample: area between y = x² and y = x from 0 to 1 = ∫₀¹ (x − x²) dx = 1/2 − 1/3 = **1/6**.\n\nProperties: ∫ₐᵃ f = 0; ∫ₐᵇ f = −∫ᵦᵃ f; ∫ₐᵇ f + ∫ᵦᶜ f = ∫ₐᶜ f."
+    },
+    {
+      "heading": "Antiderivative rules and finding constants",
+      "body": "**Integration** reverses differentiation. If F′(x) = f(x), then **∫ f(x) dx = F(x) + C**, where C is the constant of integration.\n\n**Basic rules**:\n- ∫ xⁿ dx = xⁿ⁺¹/(n + 1) + C, for n ≠ −1.\n- ∫ k dx = kx + C.\n- ∫ [f(x) ± g(x)] dx = ∫ f dx ± ∫ g dx; ∫ k f(x) dx = k ∫ f(x) dx.\n- ∫ (1/x) dx = ln|x| + C; ∫ eˣ dx = eˣ + C.\n- ∫ sin x dx = −cos x + C; ∫ cos x dx = sin x + C.\n- ∫ (ax + b)ⁿ dx = (ax + b)ⁿ⁺¹/[a(n + 1)] + C.\n\n**Examples**:\n- ∫ (6x² − 4x + 5) dx = 2x³ − 2x² + 5x + C.\n- ∫ (3/x² + √x) dx = ∫ (3x⁻² + x^½) dx = −3/x + ⅔x^(3/2) + C.\n- ∫ (x + 2)(x − 3) dx = ∫ (x² − x − 6) dx = x³/3 − x²/2 − 6x + C. (Expand first — there is no product rule for integrals.)\n- ∫ (x³ + 2x)/x dx = ∫ (x² + 2) dx = x³/3 + 2x + C.\n- ∫ (2x + 1)⁴ dx = (2x + 1)⁵/10 + C.\n\n**Finding C (initial value problems)**: f′(x) = 4x − 3 and f(1) = 5 → f(x) = 2x² − 3x + C → 2 − 3 + C = 5 → C = 6 → **f(x) = 2x² − 3x + 6**.\n\n**Curve through a point**: the gradient of a curve is 3x² and it passes through (2, 10) → y = x³ + C → 10 = 8 + C → y = x³ + 2.\n\n**Motion**: velocity is the integral of acceleration; displacement is the integral of velocity. a = 6t, v(0) = 2 → v = 3t² + 2; s(0) = 0 → s = t³ + 2t."
+    },
+    {
+      "heading": "Definite integrals, areas and applications",
+      "body": "**Fundamental Theorem of Calculus**: ∫ₐᵇ f(x) dx = F(b) − F(a), where F is any antiderivative.\n\n**Examples**:\n- ∫₁³ (2x + 1) dx = [x² + x]₁³ = (9 + 3) − (1 + 1) = **10**.\n- ∫₀² (3x² − 2x) dx = [x³ − x²]₀² = 8 − 4 = **4**.\n- ∫₁⁴ √x dx = [⅔x^(3/2)]₁⁴ = ⅔(8 − 1) = **14/3**.\n\n**Properties**: ∫ₐᵃ f = 0; ∫ₐᵇ f = −∫ᵦₐ f; ∫ₐᵇ f + ∫ᵦᶜ f = ∫ₐᶜ f.\n\n**Area under a curve**: the area between y = f(x) ≥ 0, the x-axis, x = a and x = b is ∫ₐᵇ f(x) dx.\n- Area under y = x² from 0 to 3: [x³/3]₀³ = **9**.\n\n**Regions below the axis**: the integral is **negative** there, so take absolute values piece by piece.\n- Area between y = x² − 4 and the x-axis: roots ±2; ∫₋₂² (x² − 4) dx = [x³/3 − 4x]₋₂² = (8/3 − 8) − (−8/3 + 8) = −32/3 → area **32/3**.\n- For y = x³ from −1 to 1, the integral is 0, but the area is 2 × ¼ = ½.\n\n**Area between two curves**: ∫ₐᵇ [top − bottom] dx.\n- Between y = x and y = x²: they meet at x = 0 and 1; top is x → ∫₀¹ (x − x²) dx = ½ − ⅓ = **1/6**.\n\n**Applications**:\n- Distance travelled = ∫ |v(t)| dt. With v = 3t² from t = 0 to 2: 8 m.\n- Total cost from marginal cost: if C′(x) = 10 + 0.2x, the cost of increasing production from 10 to 20 units = ∫₁₀²⁰ (10 + 0.2x) dx = [10x + 0.1x²]₁₀²⁰ = 240 − 110 = **130 birr**.\n- Volume of revolution (extension): V = π∫ₐᵇ y² dx.\n\n**Trap**: in a definite integral the constant C cancels, so you can leave it out."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Power rule",
+      "formula": "∫xⁿ dx = xⁿ⁺¹/(n+1) + C",
+      "where": "n ≠ −1"
+    },
+    {
+      "name": "Fundamental theorem",
+      "formula": "∫ₐᵇ f(x)dx = F(b) − F(a)",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "Evaluate ∫₀² (3x² + 1) dx.",
+      "solution": "[x³ + x]₀² = (8 + 2) − 0 = 10."
+    },
+    {
+      "question": "Find the area enclosed by y = 4 − x² and the x-axis.",
+      "solution": "Roots x = ±2. Area = ∫₋₂² (4 − x²) dx = [4x − x³/3]₋₂² = (8 − 8/3) − (−8 + 8/3) = 32/3 ≈ 10.67."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-integration-fc1",
+      "front": "Indefinite integral",
+      "back": "∫f(x)dx = F(x) + C, F′ = f."
+    },
+    {
+      "id": "mathematics-integration-fc2",
+      "front": "∫xⁿ dx",
+      "back": "xⁿ⁺¹/(n + 1) + C, n ≠ −1."
+    },
+    {
+      "id": "mathematics-integration-fc3",
+      "front": "∫(1/x) dx",
+      "back": "ln|x| + C."
+    },
+    {
+      "id": "mathematics-integration-fc4",
+      "front": "∫cos x dx",
+      "back": "sin x + C."
+    },
+    {
+      "id": "mathematics-integration-fc5",
+      "front": "Fundamental theorem of calculus",
+      "back": "∫ₐᵇ f(x)dx = F(b) − F(a)."
+    },
+    {
+      "id": "mathematics-integration-fc6",
+      "front": "Why add C?",
+      "back": "Constants vanish on differentiation, so many antiderivatives exist."
+    },
+    {
+      "id": "mathematics-integration-fc7",
+      "front": "Area between curves",
+      "back": "∫(top − bottom) dx."
+    },
+    {
+      "id": "mathematics-integration-fc8",
+      "front": "∫1/x dx",
+      "back": "ln|x| + C."
+    },
+    {
+      "id": "mathematics-integration-fc9",
+      "front": "Fundamental theorem",
+      "back": "∫ₐᵇ f dx = F(b) − F(a)."
+    }
+  ],
+  "questions": [
+    {
+      "text": "∫(3x² + 2)dx =",
+      "options": {
+        "A": "6x + C",
+        "B": "x³ + C",
+        "C": "x³ + 2x + C",
+        "D": "3x³ + 2x + C"
+      },
+      "answer": "C",
+      "explanation": "Power rule.",
+      "id": "mathematics-integration-q1"
+    },
+    {
+      "text": "∫₁³ 2x dx =",
+      "options": {
+        "A": "9",
+        "B": "4",
+        "C": "6",
+        "D": "8"
+      },
+      "answer": "D",
+      "explanation": "[x²]₁³ = 9 − 1.",
+      "id": "mathematics-integration-q2"
+    },
+    {
+      "text": "∫₀^π sin x dx =",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "−2"
+      },
+      "answer": "C",
+      "explanation": "[−cos x]₀^π = 1 + 1.",
+      "id": "mathematics-integration-q3"
+    },
+    {
+      "text": "The area under y = 3 from x = 1 to x = 5 is:",
+      "options": {
+        "A": "15",
+        "B": "3",
+        "C": "4",
+        "D": "12"
+      },
+      "answer": "D",
+      "explanation": "3 × 4.",
+      "id": "mathematics-integration-q4"
+    },
+    {
+      "text": "If F′(x) = 4x and F(0) = 3, then F(x) =",
+      "options": {
+        "A": "4x² + 3",
+        "B": "2x² + 3",
+        "C": "2x² − 3",
+        "D": "x² + 3"
+      },
+      "answer": "B",
+      "explanation": "∫4x dx = 2x² + C, C = 3.",
+      "id": "mathematics-integration-q5"
+    },
+    {
+      "text": "∫₀¹ (x − x²) dx =",
+      "options": {
+        "A": "1/6",
+        "B": "1/2",
+        "C": "1/3",
+        "D": "0"
+      },
+      "answer": "A",
+      "explanation": "½ − ⅓.",
+      "id": "mathematics-integration-q6"
+    },
+    {
+      "text": "∫4x³ dx =",
+      "options": {
+        "A": "x⁴ + C",
+        "B": "12x² + C",
+        "C": "4x⁴ + C",
+        "D": "x³ + C"
+      },
+      "answer": "A",
+      "explanation": "4x⁴/4.",
+      "id": "mathematics-integration-q7"
+    },
+    {
+      "text": "∫₀¹ x² dx =",
+      "options": {
+        "A": "1/2",
+        "B": "1/3",
+        "C": "1",
+        "D": "2/3"
+      },
+      "answer": "B",
+      "explanation": "[x³/3].",
+      "id": "mathematics-integration-q8"
+    },
+    {
+      "text": "∫cos x dx =",
+      "options": {
+        "A": "−sin x + C",
+        "B": "cos x + C",
+        "C": "sin x + C",
+        "D": "−cos x + C"
+      },
+      "answer": "C",
+      "explanation": "Standard.",
+      "id": "mathematics-integration-q9"
+    },
+    {
+      "text": "∫₁⁴ 1 dx =",
+      "options": {
+        "A": "4",
+        "B": "3",
+        "C": "5",
+        "D": "1"
+      },
+      "answer": "B",
+      "explanation": "4 − 1.",
+      "id": "mathematics-integration-q10"
+    },
+    {
+      "text": "If f′(x) = 6x and f(0) = 2, then f(x) =",
+      "options": {
+        "A": "3x² + 2",
+        "B": "6x² + 2",
+        "C": "3x²",
+        "D": "6x + 2"
+      },
+      "answer": "A",
+      "explanation": "C = 2.",
+      "id": "mathematics-integration-q11"
+    },
+    {
+      "text": "∫₁^e (1/x) dx =",
+      "options": {
+        "A": "e",
+        "B": "0",
+        "C": "e − 1",
+        "D": "1"
+      },
+      "answer": "D",
+      "explanation": "ln e − ln 1.",
+      "id": "mathematics-integration-q12"
+    },
+    {
+      "id": "mathematics-integration-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q30.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "mathematics-integration-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q45.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "mathematics-integration-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q2.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "∫₋₂² (4 − x²) dx = [4x − x³/3] from −2 to 2 = (8 − 8/3) − (−8 + 8/3) = 32/3.",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-integration-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q3.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "The correct rule is ∫ₐᵇ f = ∫ₐᶜ f + ∫꜀ᵇ f (plus, not minus), so A is the false statement.",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-integration-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q13.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "v(t) = 4t³ + 3t² + C and v(1) = 5 gives C = −2. Then s(t) = t⁴ + t³ − 2t + 2, so s(2) = 16 + 8 − 4 + 2 = 22 m.",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-integration-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q38.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-integration-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q39.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "Strictly speaking, f could be 0 everywhere. The intended answer is C: a function that is not identically zero can only have integral 0 if it takes both positive and negative values.",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-integration-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q40.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-integration-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q41.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "∫₀¹ x³ dx + ∫₁² (x³ − x²) dx = 1/4 + (4 − 8/3 − 1/4 + 1/3) = 5/3.",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-integration-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q57.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-integration-q23",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q58.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "∫₁⁸ f = ∫₁⁶ f + ∫₆⁸ f = −12 + (−21) = −33.",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-integration-q24",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q59.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

@@ -1,0 +1,496 @@
+{
+  "id": "mathematics-exponents-logs",
+  "summary": "Laws of exponents and logarithms, converting between exponential and logarithmic forms, and the change-of-base formula.",
+  "keyPoints": [
+    "y = log_b x means bʸ = x (b > 0, b ≠ 1, x > 0).",
+    "log_b 1 = 0, log_b b = 1, log_b bˣ = x, b^(log_b x) = x.",
+    "log(xy) = log x + log y; log(x/y) = log x − log y; log xⁿ = n log x.",
+    "Change of base: log_b x = log x / log b = ln x / ln b.",
+    "Common logarithm log x = log₁₀ x; natural logarithm ln x = logₑ x (e ≈ 2.718)."
+  ],
+  "notes": [
+    {
+      "heading": "Examples",
+      "body": "log₂ 32 = 5 because 2⁵ = 32. log₃ (1/9) = −2. log 1000 = 3.\nlog 2 + log 5 = log 10 = 1. 2 log 3 − log 9 = log 9 − log 9 = 0."
+    },
+    {
+      "heading": "Common mistakes",
+      "body": "log(x + y) ≠ log x + log y. (log x)² ≠ 2 log x. You cannot take the log of 0 or a negative number."
+    },
+    {
+      "heading": "Laws of exponents",
+      "body": "- aᵐ × aⁿ = aᵐ⁺ⁿ\n- aᵐ ÷ aⁿ = aᵐ⁻ⁿ\n- (aᵐ)ⁿ = aᵐⁿ\n- (ab)ⁿ = aⁿbⁿ; (a/b)ⁿ = aⁿ/bⁿ\n- a⁰ = 1 (a ≠ 0)\n- a⁻ⁿ = 1/aⁿ\n- a^(m/n) = ⁿ√(aᵐ) = (ⁿ√a)ᵐ\n\nExamples: 8^(2/3) = (∛8)² = 4; 16^(−3/4) = 1/(⁴√16)³ = 1/8; (27x⁶)^(1/3) = 3x²."
+    },
+    {
+      "heading": "Laws of logarithms",
+      "body": "**Definition**: log_b(x) = y ⟺ bʸ = x (b > 0, b ≠ 1, x > 0).\n\n- log_b(xy) = log_b x + log_b y\n- log_b(x/y) = log_b x − log_b y\n- log_b(xⁿ) = n log_b x\n- log_b b = 1; log_b 1 = 0\n- b^(log_b x) = x\n- **Change of base**: log_b x = log x / log b = ln x / ln b\n\nCommon log: log x = log₁₀ x. Natural log: ln x = log_e x (e ≈ 2.718).\n\nExample: log 2 ≈ 0.301, log 3 ≈ 0.477 → log 6 = 0.778; log 1.5 = log 3 − log 2 = 0.176."
+    },
+    {
+      "heading": "Converting between exponential and logarithmic form",
+      "body": "**Definition**: for a > 0, a ≠ 1, and x > 0: **y = log_a x ⟺ aʸ = x**. A logarithm is an **exponent** — it answers 'what power of a gives x?'\n\n- log₂ 32 = 5 because 2⁵ = 32.\n- log₃ (1/9) = −2 because 3⁻² = 1/9.\n- log₅ 1 = 0 because 5⁰ = 1.\n- log₄ 2 = ½ because 4^(1/2) = 2.\n- log₁₀ 0.001 = −3.\n\n**Special logs**: log x means log₁₀ x (**common log**); ln x means logₑ x (**natural log**, e ≈ 2.718).\n\n**Basic facts**: log_a 1 = 0; log_a a = 1; log_a aˣ = x; a^(log_a x) = x. log of 0 or a negative number is **undefined**.\n\n**Evaluating without a calculator**:\n- log₈ 4: 8ʸ = 4 → 2³ʸ = 2² → y = 2/3.\n- log_√3 27: (3^½)ʸ = 3³ → y/2 = 3 → y = 6.\n- 10^(2 log 3) = 10^(log 9) = 9.\n\n**Laws of exponents (review)**: aᵐ·aⁿ = aᵐ⁺ⁿ; aᵐ/aⁿ = aᵐ⁻ⁿ; (aᵐ)ⁿ = aᵐⁿ; (ab)ⁿ = aⁿbⁿ; a⁰ = 1; a⁻ⁿ = 1/aⁿ; a^(m/n) = ⁿ√(aᵐ).\nEach log law comes from one of these: multiplying powers adds exponents, so the log of a product is the sum of the logs."
+    },
+    {
+      "heading": "Applying log laws and change of base",
+      "body": "**Laws** (a, M, N > 0, a ≠ 1):\n- log_a (MN) = log_a M + log_a N\n- log_a (M/N) = log_a M − log_a N\n- log_a (Mᵏ) = k log_a M\n- **Change of base**: log_a M = log_b M / log_b a = log M / log a.\n- Consequences: log_a b = 1/log_b a; log_a b × log_b c = log_a c.\n\n**Simplify** log 8 + log 125 = log 1 000 = **3**.\n**Simplify** 2 log₃ 6 − log₃ 4 = log₃ (36/4) = log₃ 9 = **2**.\n**Expand** log (x³√y / z²) = 3 log x + ½ log y − 2 log z.\n**Condense** ln a − 2 ln b + 3 ln c = ln (ac³/b²).\n\n**Using given values**: if log 2 ≈ 0.301 and log 3 ≈ 0.477:\n- log 6 = 0.778; log 18 = log 2 + 2 log 3 = 1.255; log 5 = log 10 − log 2 = 0.699; log 1.5 = log 3 − log 2 = 0.176.\n\n**Change of base**: log₂ 10 = log 10/log 2 = 1/0.301 ≈ 3.32. log₄ 8 × log₈ 16 = log₄ 16 = 2.\n\n**Common mistakes** (all false):\n- log (M + N) = log M + log N ✗\n- log M / log N = log (M/N) ✗\n- (log M)² = 2 log M ✗\n- log (−5) exists ✗\n\n**Number of digits**: a positive integer N has ⌊log N⌋ + 1 digits. 2¹⁰⁰: log = 100 × 0.301 = 30.1 → **31 digits**."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Definition",
+      "formula": "log_b x = y ⇔ bʸ = x",
+      "where": ""
+    },
+    {
+      "name": "Product",
+      "formula": "log(xy) = log x + log y",
+      "where": ""
+    },
+    {
+      "name": "Quotient",
+      "formula": "log(x/y) = log x − log y",
+      "where": ""
+    },
+    {
+      "name": "Power",
+      "formula": "log xⁿ = n log x",
+      "where": ""
+    },
+    {
+      "name": "Change of base",
+      "formula": "log_b x = log x / log b",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "Simplify (2³ × 2⁵)/2⁴.",
+      "solution": "2⁸/2⁴ = 2⁴ = 16."
+    },
+    {
+      "question": "Evaluate log₂ 32 + log₃ (1/9) − log 1000.",
+      "solution": "log₂ 32 = 5, log₃ (1/9) = −2, log 1000 = 3. Total = 5 − 2 − 3 = 0."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-exponents-logs-fc1",
+      "front": "log_b x = y means",
+      "back": "bʸ = x."
+    },
+    {
+      "id": "mathematics-exponents-logs-fc2",
+      "front": "log_b 1",
+      "back": "0."
+    },
+    {
+      "id": "mathematics-exponents-logs-fc3",
+      "front": "Product law",
+      "back": "log(xy) = log x + log y."
+    },
+    {
+      "id": "mathematics-exponents-logs-fc4",
+      "front": "Power law",
+      "back": "log xⁿ = n log x."
+    },
+    {
+      "id": "mathematics-exponents-logs-fc5",
+      "front": "Change of base",
+      "back": "log_b x = log x / log b."
+    },
+    {
+      "id": "mathematics-exponents-logs-fc6",
+      "front": "ln x",
+      "back": "Logarithm to base e."
+    },
+    {
+      "id": "mathematics-exponents-logs-fc7",
+      "front": "log₅ 125",
+      "back": "3."
+    },
+    {
+      "id": "mathematics-exponents-logs-fc8",
+      "front": "a^(m/n)",
+      "back": "ⁿ√(aᵐ)."
+    },
+    {
+      "id": "mathematics-exponents-logs-fc9",
+      "front": "log_b(xy)",
+      "back": "log_b x + log_b y."
+    }
+  ],
+  "questions": [
+    {
+      "text": "log₂ 64 =",
+      "options": {
+        "A": "5",
+        "B": "6",
+        "C": "8",
+        "D": "32"
+      },
+      "answer": "B",
+      "explanation": "2⁶ = 64.",
+      "id": "mathematics-exponents-logs-q1"
+    },
+    {
+      "text": "log 4 + log 25 =",
+      "options": {
+        "A": "29",
+        "B": "100",
+        "C": "log 29",
+        "D": "2"
+      },
+      "answer": "D",
+      "explanation": "log 100 = 2.",
+      "id": "mathematics-exponents-logs-q2"
+    },
+    {
+      "text": "If log 2 ≈ 0.301, then log 8 ≈",
+      "options": {
+        "A": "0.903",
+        "B": "2.408",
+        "C": "0.602",
+        "D": "1.204"
+      },
+      "answer": "A",
+      "explanation": "3 log 2.",
+      "id": "mathematics-exponents-logs-q3"
+    },
+    {
+      "text": "log₄ 8 =",
+      "options": {
+        "A": "2",
+        "B": "3/2",
+        "C": "2/3",
+        "D": "1/2"
+      },
+      "answer": "B",
+      "explanation": "4^(3/2) = 8.",
+      "id": "mathematics-exponents-logs-q4"
+    },
+    {
+      "text": "Which is equal to log₃ 7?",
+      "options": {
+        "A": "log 3 / log 7",
+        "B": "log 7 − log 3",
+        "C": "7/3",
+        "D": "log 7 / log 3"
+      },
+      "answer": "D",
+      "explanation": "Change of base.",
+      "id": "mathematics-exponents-logs-q5"
+    },
+    {
+      "text": "The value of 5^(log₅ 9) is:",
+      "options": {
+        "A": "5",
+        "B": "45",
+        "C": "9",
+        "D": "log 9"
+      },
+      "answer": "C",
+      "explanation": "b^(log_b x) = x.",
+      "id": "mathematics-exponents-logs-q6"
+    },
+    {
+      "text": "27^(2/3) =",
+      "options": {
+        "A": "18",
+        "B": "3",
+        "C": "9",
+        "D": "6"
+      },
+      "answer": "C",
+      "explanation": "(∛27)².",
+      "id": "mathematics-exponents-logs-q7"
+    },
+    {
+      "text": "log₅ 125 =",
+      "options": {
+        "A": "25",
+        "B": "5",
+        "C": "2",
+        "D": "3"
+      },
+      "answer": "D",
+      "explanation": "5³ = 125.",
+      "id": "mathematics-exponents-logs-q8"
+    },
+    {
+      "text": "log 20 + log 5 =",
+      "options": {
+        "A": "25",
+        "B": "2",
+        "C": "log 25",
+        "D": "100"
+      },
+      "answer": "B",
+      "explanation": "log 100.",
+      "id": "mathematics-exponents-logs-q9"
+    },
+    {
+      "text": "Simplify 3 log 2 + log 5 − log 4.",
+      "options": {
+        "A": "log 10",
+        "B": "log 8",
+        "C": "1 + log 2",
+        "D": "log 14"
+      },
+      "answer": "A",
+      "explanation": "log(8×5/4) = log 10.",
+      "id": "mathematics-exponents-logs-q10"
+    },
+    {
+      "text": "If log 2 = 0.301, log 8 =",
+      "options": {
+        "A": "2.408",
+        "B": "0.903",
+        "C": "0.602",
+        "D": "0.0903"
+      },
+      "answer": "B",
+      "explanation": "3 × 0.301.",
+      "id": "mathematics-exponents-logs-q11"
+    },
+    {
+      "text": "4⁻³ᐟ² =",
+      "options": {
+        "A": "8",
+        "B": "−8",
+        "C": "1/6",
+        "D": "1/8"
+      },
+      "answer": "D",
+      "explanation": "1/(√4)³.",
+      "id": "mathematics-exponents-logs-q12"
+    },
+    {
+      "id": "mathematics-exponents-logs-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q20.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-exponents-logs-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q22.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-exponents-logs-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q50.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-exponents-logs-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q51.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "log((2x + 1)/(x + 2)) = log x gives 2x + 1 = x² + 2x, so x² = 1. x = −1 is rejected because log x needs x > 0, leaving {1}. (The worksheet key gives C, {−1}.)",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-exponents-logs-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q7.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-exponents-logs-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q40.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-exponents-logs-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q41.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-exponents-logs-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q48.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-exponents-logs-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q8.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-exponents-logs-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q39.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-exponents-logs-q23",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q53.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "0.0229 = 2.29 × 10⁻², so the characteristic is −2.",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-exponents-logs-q24",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q5.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-exponents-logs-q25",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q17.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-exponents-logs-q26",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q51.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "0.01√0.01 = 10⁻² × 10⁻¹ = 10⁻³ = 100^(−3/2), so the logarithm is −3/2.",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-exponents-logs-q27",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q53.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "log 72300 = 4 + log 7.23 = 4.8591. Dividing by 4 gives 1.2148, and antilog 1.2148 ≈ 16.4 (log 1.64 = 0.2148).",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-exponents-logs-q28",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q39.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-exponents-logs-q29",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q40.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    }
+  ]
+}

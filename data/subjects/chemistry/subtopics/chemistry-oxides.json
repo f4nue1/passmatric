@@ -1,0 +1,233 @@
+{
+  "id": "chemistry-oxides",
+  "summary": "Classification of inorganic compounds and the types of oxides: basic, acidic, amphoteric and neutral.",
+  "keyPoints": [
+    "Inorganic compounds are classified mainly as oxides, acids, bases and salts.",
+    "Basic oxides are metal oxides (Na₂O, CaO, MgO); they react with acids, and soluble ones give alkalis with water.",
+    "Acidic oxides are non-metal oxides (CO₂, SO₂, SO₃, P₄O₁₀); they react with bases and give acids with water.",
+    "Amphoteric oxides (Al₂O₃, ZnO) react with both acids and bases.",
+    "Neutral oxides (CO, NO, N₂O, H₂O) show neither acidic nor basic behaviour."
+  ],
+  "notes": [
+    {
+      "heading": "Preparation",
+      "body": "Oxides form when elements burn in oxygen (2Mg + O₂ → 2MgO; S + O₂ → SO₂) or when carbonates, nitrates or hydroxides are heated (CaCO₃ → CaO + CO₂)."
+    },
+    {
+      "heading": "Reactions",
+      "body": "• Basic oxide + water: CaO + H₂O → Ca(OH)₂ (slaked lime).\n• Basic oxide + acid: CuO + H₂SO₄ → CuSO₄ + H₂O.\n• Acidic oxide + water: SO₃ + H₂O → H₂SO₄; CO₂ + H₂O → H₂CO₃.\n• Acidic oxide + base: CO₂ + 2NaOH → Na₂CO₃ + H₂O.\n• Amphoteric: ZnO + 2HCl → ZnCl₂ + H₂O and ZnO + 2NaOH → Na₂ZnO₂ + H₂O."
+    },
+    {
+      "heading": "Uses and effects",
+      "body": "CaO (quicklime) is used in cement and to reduce soil acidity. SO₂ and NOₓ from burning fuels cause acid rain. CO is poisonous because it binds to haemoglobin."
+    },
+    {
+      "heading": "Classifying oxides with examples",
+      "body": "- **Basic oxides** (metal oxides): react with acids → salt + water; some dissolve in water to form alkalis.\n  - Na₂O + H₂O → 2NaOH; CaO + H₂O → Ca(OH)₂; CuO + 2HCl → CuCl₂ + H₂O.\n- **Acidic oxides** (most non-metal oxides): react with bases; many dissolve in water to form acids.\n  - CO₂ + H₂O → H₂CO₃; SO₂ + H₂O → H₂SO₃; SO₃ + H₂O → H₂SO₄; P₄O₁₀ + 6H₂O → 4H₃PO₄; CO₂ + 2NaOH → Na₂CO₃ + H₂O.\n  - SiO₂ is acidic but insoluble in water.\n- **Amphoteric oxides**: react with **both** acids and bases — **Al₂O₃, ZnO, PbO, SnO**.\n  - ZnO + 2HCl → ZnCl₂ + H₂O; ZnO + 2NaOH → Na₂ZnO₂ + H₂O.\n- **Neutral oxides**: react with neither — **CO, NO, N₂O, H₂O**.\n- **Peroxides** (Na₂O₂, H₂O₂ — O is −1) and **mixed oxides** (Fe₃O₄, Pb₃O₄).\n\n**Trend across period 3**: Na₂O, MgO basic → Al₂O₃ amphoteric → SiO₂, P₄O₁₀, SO₃, Cl₂O₇ acidic."
+    },
+    {
+      "heading": "Important oxides and their effects",
+      "body": "- **Calcium oxide (quicklime)**: made by heating limestone (CaCO₃ → CaO + CO₂); used in cement, steel, liming soil, water treatment; slaked with water to make Ca(OH)₂ (exothermic).\n- **Carbon dioxide**: photosynthesis, fire extinguishers, fizzy drinks, dry ice; greenhouse gas.\n- **Carbon monoxide**: colourless, odourless and **toxic** — binds to haemoglobin more strongly than O₂ (from incomplete combustion; danger of charcoal stoves in closed rooms).\n- **Sulfur dioxide**: bleach, food preservative, making H₂SO₄; causes **acid rain**.\n- **Nitrogen oxides (NOₓ)**: from car engines and lightning; acid rain and smog.\n- **Silicon dioxide (sand)**: glass and cement making.\n- **Aluminium oxide**: protective layer on aluminium; extracted from bauxite for Al production.\n- **Iron oxides**: Fe₂O₃ (haematite ore, rust); Fe₃O₄ (magnetite).\n- **Titanium dioxide**: white pigment in paints, sunscreen.\n- **Zinc oxide**: ointments, sunscreen."
+    },
+    {
+      "heading": "Acidic, basic and amphoteric oxides: reactions to know",
+      "body": "**Basic oxides** (metal oxides): react with acids to form salt + water; soluble ones form alkalis with water.\n- Na₂O + H₂O → 2NaOH; CaO + H₂O → Ca(OH)₂ (**slaked lime** — heat is released).\n- CuO + H₂SO₄ → CuSO₄ + H₂O (black powder dissolves to a blue solution).\n- MgO + 2HCl → MgCl₂ + H₂O.\n\n**Acidic oxides** (non-metal oxides): react with bases to form salt + water; soluble ones form acids with water.\n- CO₂ + H₂O ⇌ H₂CO₃ (carbonic acid, weak) — rainwater is naturally slightly acidic (pH ≈ 5.6).\n- SO₂ + H₂O → H₂SO₃; SO₃ + H₂O → H₂SO₄.\n- 4NO₂ + O₂ + 2H₂O → 4HNO₃.\n- P₄O₁₀ + 6H₂O → 4H₃PO₄.\n- CO₂ + 2NaOH → Na₂CO₃ + H₂O; CO₂ + Ca(OH)₂ → CaCO₃↓ + H₂O (**limewater turns milky** — the test for CO₂).\n- SiO₂ (sand) is acidic but insoluble; it reacts with bases at high temperature: SiO₂ + CaO → CaSiO₃ (slag in the blast furnace).\n\n**Amphoteric oxides**: react with **both** acids and bases — Al₂O₃, ZnO, PbO, SnO.\n- ZnO + 2HCl → ZnCl₂ + H₂O.\n- ZnO + 2NaOH + H₂O → Na₂[Zn(OH)₄] (sodium zincate).\n- Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O; Al₂O₃ + 2NaOH + 3H₂O → 2Na[Al(OH)₄].\n\n**Neutral oxides**: react with neither acids nor bases — CO, NO, N₂O, H₂O.\n\n**Pattern across period 3**: Na₂O, MgO (basic) → Al₂O₃ (amphoteric) → SiO₂, P₄O₁₀, SO₂/SO₃, Cl₂O₇ (acidic) — following the change from metals to non-metals."
+    },
+    {
+      "heading": "Peroxides, mixed oxides and preparing oxides in the lab",
+      "body": "**Normal oxides** contain O²⁻ (oxidation number −2): Na₂O, MgO.\n**Peroxides** contain O₂²⁻ (O = −1): hydrogen peroxide H₂O₂, sodium peroxide Na₂O₂, barium peroxide BaO₂.\n- H₂O₂ decomposes to water and oxygen: 2H₂O₂ → 2H₂O + O₂ (catalysed by MnO₂ or the enzyme catalase in liver and potato) — a common lab preparation of oxygen.\n- Used as a bleach, antiseptic (3% solution for cleaning wounds) and rocket propellant.\n**Superoxides** contain O₂⁻ (KO₂ — used in breathing apparatus because it absorbs CO₂ and releases O₂).\n**Mixed oxides** contain a metal in two oxidation states: **Fe₃O₄** (magnetite = FeO·Fe₂O₃), **Pb₃O₄** (red lead).\n\n**Preparing oxides**:\n- **Direct combination** with oxygen: 2Mg + O₂ → 2MgO (bright white flame); S + O₂ → SO₂; C + O₂ → CO₂.\n- **Thermal decomposition** of carbonates, nitrates and hydroxides: CaCO₃ → CaO + CO₂; Cu(OH)₂ → CuO + H₂O; 2Cu(NO₃)₂ → 2CuO + 4NO₂ + O₂ (brown gas).\n- **Oxidation of a metal by nitric acid**, then heating.\n\n**Important oxides**:\n- **Calcium oxide (quicklime)**: made by heating limestone in lime kilns; used to make cement, neutralise acidic soils (many highland soils in Ethiopia are acidic and need **liming**), in water treatment and in sugar refining.\n- **Silicon dioxide**: sand for glass and concrete; quartz in electronics.\n- **Aluminium oxide**: bauxite ore; abrasive (emery) and refractory; gemstones (ruby, sapphire).\n- **Titanium dioxide**: white pigment in paint, toothpaste and sunscreen.\n- **Iron oxides**: ores (haematite Fe₂O₃, magnetite); red and yellow pigments (red ochre soils).\n- **Carbon monoxide**: poisonous fuel gas — binds to haemoglobin about 200 times more strongly than oxygen.\n- **Nitrogen dioxide and sulfur dioxide**: air pollutants and causes of acid rain."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-oxides-fc1",
+      "front": "Basic oxide",
+      "back": "A metal oxide that reacts with acids to form salt and water."
+    },
+    {
+      "id": "chemistry-oxides-fc2",
+      "front": "Acidic oxide",
+      "back": "A non-metal oxide that reacts with bases; forms an acid with water."
+    },
+    {
+      "id": "chemistry-oxides-fc3",
+      "front": "Amphoteric oxide",
+      "back": "Reacts with both acids and bases (Al₂O₃, ZnO)."
+    },
+    {
+      "id": "chemistry-oxides-fc4",
+      "front": "Neutral oxide",
+      "back": "Neither acidic nor basic (CO, NO, N₂O)."
+    },
+    {
+      "id": "chemistry-oxides-fc5",
+      "front": "CaO + H₂O →",
+      "back": "Ca(OH)₂."
+    },
+    {
+      "id": "chemistry-oxides-fc6",
+      "front": "SO₃ + H₂O →",
+      "back": "H₂SO₄."
+    },
+    {
+      "id": "chemistry-oxides-fc7",
+      "front": "Oxides responsible for acid rain",
+      "back": "SO₂ and nitrogen oxides (NOₓ)."
+    },
+    {
+      "id": "chemistry-oxides-fc8",
+      "front": "Amphoteric oxides",
+      "back": "Al₂O₃, ZnO, PbO."
+    },
+    {
+      "id": "chemistry-oxides-fc9",
+      "front": "Neutral oxides",
+      "back": "CO, NO, N₂O."
+    },
+    {
+      "id": "chemistry-oxides-fc10",
+      "front": "Why CO is toxic",
+      "back": "Binds to haemoglobin, blocking oxygen transport."
+    },
+    {
+      "id": "chemistry-oxides-fc11",
+      "front": "Oxide trend across period 3",
+      "back": "Basic → amphoteric → acidic."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which is an acidic oxide?",
+      "options": {
+        "A": "Na₂O",
+        "B": "CaO",
+        "C": "MgO",
+        "D": "SO₂"
+      },
+      "answer": "D",
+      "explanation": "Non-metal oxides are usually acidic.",
+      "id": "chemistry-oxides-q1"
+    },
+    {
+      "text": "Which oxide is amphoteric?",
+      "options": {
+        "A": "CO₂",
+        "B": "K₂O",
+        "C": "ZnO",
+        "D": "N₂O"
+      },
+      "answer": "C",
+      "explanation": "ZnO reacts with both acids and bases.",
+      "id": "chemistry-oxides-q2"
+    },
+    {
+      "text": "CaO reacts with water to form:",
+      "options": {
+        "A": "Ca(OH)₂",
+        "B": "CaCO₃",
+        "C": "CaCl₂",
+        "D": "Ca"
+      },
+      "answer": "A",
+      "explanation": "Quicklime + water → slaked lime.",
+      "id": "chemistry-oxides-q3"
+    },
+    {
+      "text": "Which oxide is neutral?",
+      "options": {
+        "A": "CO₂",
+        "B": "CO",
+        "C": "SO₃",
+        "D": "P₄O₁₀"
+      },
+      "answer": "B",
+      "explanation": "Carbon monoxide shows neither acidic nor basic properties.",
+      "id": "chemistry-oxides-q4"
+    },
+    {
+      "text": "Quicklime is added to farm soil to:",
+      "options": {
+        "A": "reduce acidity",
+        "B": "increase acidity",
+        "C": "add nitrogen",
+        "D": "kill weeds"
+      },
+      "answer": "A",
+      "explanation": "As a basic oxide it neutralises acidic soils.",
+      "id": "chemistry-oxides-q5"
+    },
+    {
+      "text": "SO₃ dissolves in water to form:",
+      "options": {
+        "A": "H₂SO₃",
+        "B": "H₂S",
+        "C": "SO₂",
+        "D": "H₂SO₄"
+      },
+      "answer": "D",
+      "explanation": "Sulfuric acid.",
+      "id": "chemistry-oxides-q6"
+    },
+    {
+      "text": "Carbon monoxide is a(n):",
+      "options": {
+        "A": "neutral oxide",
+        "B": "acidic oxide",
+        "C": "basic oxide",
+        "D": "amphoteric oxide"
+      },
+      "answer": "A",
+      "explanation": "Neutral.",
+      "id": "chemistry-oxides-q7"
+    },
+    {
+      "text": "Which oxide forms an alkali in water?",
+      "options": {
+        "A": "CuO",
+        "B": "Na₂O",
+        "C": "SiO₂",
+        "D": "Al₂O₃"
+      },
+      "answer": "B",
+      "explanation": "NaOH.",
+      "id": "chemistry-oxides-q8"
+    },
+    {
+      "text": "Quicklime is:",
+      "options": {
+        "A": "CaCO₃",
+        "B": "Ca(OH)₂",
+        "C": "CaSO₄",
+        "D": "CaO"
+      },
+      "answer": "D",
+      "explanation": "Calcium oxide.",
+      "id": "chemistry-oxides-q9"
+    },
+    {
+      "text": "The main cause of acid rain from burning coal is:",
+      "options": {
+        "A": "CO",
+        "B": "N₂",
+        "C": "SO₂",
+        "D": "H₂O"
+      },
+      "answer": "C",
+      "explanation": "Sulfur dioxide.",
+      "id": "chemistry-oxides-q10"
+    },
+    {
+      "id": "chemistry-oxides-q11",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q94.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    }
+  ]
+}

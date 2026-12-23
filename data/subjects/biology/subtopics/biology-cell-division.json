@@ -1,0 +1,261 @@
+{
+  "id": "biology-cell-division",
+  "summary": "The cell cycle, mitosis and meiosis, and their importance.",
+  "keyPoints": [
+    "The cell cycle: interphase (G1, S – DNA replication, G2), mitosis and cytokinesis.",
+    "Mitosis produces two genetically identical diploid (2n) cells: used for growth, repair and asexual reproduction.",
+    "Meiosis produces four genetically different haploid (n) gametes, halving the chromosome number.",
+    "Stages of mitosis: prophase, metaphase, anaphase, telophase (PMAT).",
+    "Variation in meiosis comes from crossing over (prophase I) and independent assortment (metaphase I)."
+  ],
+  "notes": [
+    {
+      "heading": "Mitosis",
+      "body": "Prophase: chromosomes condense, nuclear envelope breaks down, spindle forms.\nMetaphase: chromosomes line up at the equator.\nAnaphase: sister chromatids separate to opposite poles.\nTelophase: new nuclear envelopes form.\nCytokinesis: the cytoplasm divides (furrow in animals, cell plate in plants).\nHumans: 46 chromosomes → each daughter cell 46."
+    },
+    {
+      "heading": "Meiosis",
+      "body": "Two divisions. Meiosis I separates homologous chromosomes; meiosis II separates chromatids. Human gametes have 23 chromosomes; fertilisation restores 46.\nMistakes (non-disjunction) cause conditions such as Down syndrome (trisomy 21)."
+    },
+    {
+      "heading": "Comparing",
+      "body": "Mitosis: 1 division, 2 cells, identical, 2n, body cells. Meiosis: 2 divisions, 4 cells, varied, n, in testes and ovaries (anthers and ovules in plants). Uncontrolled mitosis leads to cancer."
+    },
+    {
+      "heading": "The cell cycle and mitosis stages",
+      "body": "**Cell cycle**: Interphase (G₁ growth, **S** — DNA replication, G₂ preparation) → Mitosis → Cytokinesis.\n\n**Mitosis (PMAT)**:\n1. **Prophase**: chromosomes condense and become visible (two sister chromatids joined at a centromere); nuclear envelope breaks down; spindle forms.\n2. **Metaphase**: chromosomes line up at the **equator** (middle) of the cell.\n3. **Anaphase**: sister chromatids are pulled **apart** to opposite poles.\n4. **Telophase**: nuclear envelopes re-form; chromosomes uncoil.\n5. **Cytokinesis**: cytoplasm divides — **cleavage furrow** in animals, **cell plate** in plants.\n\nResult: **two genetically identical diploid (2n)** daughter cells. Used for **growth, repair and asexual reproduction**.\n\nUncontrolled mitosis → **cancer** (tumours).",
+      "image": "assets/images/notes/biology/mitosis-stages.svg"
+    },
+    {
+      "heading": "Meiosis and its importance",
+      "body": "**Meiosis** produces **gametes** (sperm, eggs; pollen, ovules).\n- Two divisions (**meiosis I and II**) → **four haploid (n)** cells, genetically **different**.\n- **Meiosis I**: homologous chromosomes pair up; **crossing over** (exchange of segments) occurs; homologous pairs separate → chromosome number halves.\n- **Meiosis II**: sister chromatids separate (like mitosis).\n\n**Sources of variation**: crossing over, **independent assortment** of chromosomes, and random fertilisation.\n\nHumans: body cells have **46** chromosomes (2n); gametes have **23** (n). Fertilisation restores 46.\n\nErrors (non-disjunction) can cause conditions like **Down syndrome** (trisomy 21, 47 chromosomes)."
+    },
+    {
+      "heading": "Chromosomes and the cell cycle in detail",
+      "body": "**Chromosomes** are made of **DNA** wound around proteins (histones). Before division each chromosome is copied, forming two identical **sister chromatids** joined at a **centromere**.\n- **Diploid (2n)**: two sets of chromosomes, one from each parent — body (somatic) cells. Humans 2n = **46** (23 pairs).\n- **Haploid (n)**: one set — gametes (sperm and egg). Humans n = **23**.\n- **Homologous chromosomes**: a matching pair (same genes, same positions), one maternal and one paternal.\n- Chromosome numbers: chimpanzee 48, dog 78, potato 48, onion 16, fruit fly 8.\n\n**The cell cycle**:\n1. **Interphase** (the longest phase, about 90% of the cycle): **G₁** — cell grows and makes organelles; **S** — DNA **replication**; **G₂** — more growth, preparation for division.\n2. **Mitosis** (nuclear division) — prophase, metaphase, anaphase, telophase (PMAT).\n3. **Cytokinesis** — the cytoplasm divides. Animal cells form a **cleavage furrow**; plant cells build a **cell plate** that becomes the new wall.\n\n**Control of the cycle**: checkpoints make sure DNA is copied correctly before division. If control genes mutate, cells divide uncontrollably, forming a **tumour** — **cancer**. Risk factors include tobacco smoke, UV light, some viruses (HPV), radiation and certain chemicals. Chemotherapy and radiotherapy target rapidly dividing cells."
+    },
+    {
+      "heading": "Meiosis step by step and sources of variation",
+      "body": "**Meiosis** involves **two divisions** and produces **four haploid**, genetically **different** cells.\n\n**Meiosis I** (reduction division — homologous pairs separate):\n- Prophase I: homologous chromosomes pair up (**bivalents**) and exchange segments at **chiasmata** — **crossing over**.\n- Metaphase I: pairs line up at the equator; the orientation of each pair is random — **independent assortment**.\n- Anaphase I: homologous chromosomes move to opposite poles.\n- Telophase I: two haploid cells form.\n\n**Meiosis II** (like mitosis — sister chromatids separate) produces four haploid cells.\n\n**Variation from meiosis and fertilisation**:\n1. **Crossing over** creates new combinations of alleles on chromosomes.\n2. **Independent assortment**: in humans 2²³ (over 8 million) chromosome combinations per gamete.\n3. **Random fertilisation**: any sperm can fuse with any egg.\nVariation helps species survive changing environments and is the raw material for natural selection.\n\n**Mitosis vs meiosis**:\n- Mitosis: one division; 2 cells; diploid; genetically identical; for growth, repair and asexual reproduction.\n- Meiosis: two divisions; 4 cells; haploid; genetically different; for making gametes (in testes, ovaries, anthers and ovules).\n\n**Errors**: **non-disjunction** (chromosomes fail to separate) gives gametes with an extra or missing chromosome — **Down syndrome** (trisomy 21, 47 chromosomes), Turner syndrome (XO), Klinefelter syndrome (XXY)."
+    },
+    {
+      "heading": "Exam focus",
+      "body": "Remember the numbers: a human cell with 46 chromosomes gives two 46-chromosome cells by mitosis and four 23-chromosome cells by meiosis. Mitosis = growth, repair, asexual reproduction; meiosis = gametes and variation. Learn PMAT in order and what happens to chromosomes at each stage."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-cell-division-fc1",
+      "front": "Phase when DNA replicates",
+      "back": "S phase of interphase."
+    },
+    {
+      "id": "biology-cell-division-fc2",
+      "front": "Stages of mitosis in order",
+      "back": "Prophase, metaphase, anaphase, telophase."
+    },
+    {
+      "id": "biology-cell-division-fc3",
+      "front": "Products of mitosis",
+      "back": "Two genetically identical diploid cells."
+    },
+    {
+      "id": "biology-cell-division-fc4",
+      "front": "Products of meiosis",
+      "back": "Four genetically different haploid cells."
+    },
+    {
+      "id": "biology-cell-division-fc5",
+      "front": "Where does meiosis occur in humans?",
+      "back": "Testes and ovaries."
+    },
+    {
+      "id": "biology-cell-division-fc6",
+      "front": "Crossing over",
+      "back": "Exchange of segments between homologous chromosomes in prophase I."
+    },
+    {
+      "id": "biology-cell-division-fc7",
+      "front": "Chromosome number in a human gamete",
+      "back": "23."
+    },
+    {
+      "id": "biology-cell-division-fc8",
+      "front": "Uncontrolled mitosis causes",
+      "back": "Cancer (tumours)."
+    },
+    {
+      "id": "biology-cell-division-fc9",
+      "front": "Phase where DNA replicates",
+      "back": "S phase of interphase."
+    },
+    {
+      "id": "biology-cell-division-fc10",
+      "front": "Metaphase",
+      "back": "Chromosomes line up at the cell's equator."
+    },
+    {
+      "id": "biology-cell-division-fc11",
+      "front": "Anaphase",
+      "back": "Sister chromatids pulled to opposite poles."
+    }
+  ],
+  "questions": [
+    {
+      "text": "In which stage of mitosis do chromosomes line up at the equator?",
+      "options": {
+        "A": "Prophase",
+        "B": "Anaphase",
+        "C": "Metaphase",
+        "D": "Telophase"
+      },
+      "answer": "C",
+      "explanation": "Metaphase = middle.",
+      "id": "biology-cell-division-q1"
+    },
+    {
+      "text": "A cell with 20 chromosomes divides by meiosis. Each gamete has:",
+      "options": {
+        "A": "40",
+        "B": "20",
+        "C": "5",
+        "D": "10"
+      },
+      "answer": "D",
+      "explanation": "Meiosis halves the number.",
+      "id": "biology-cell-division-q2"
+    },
+    {
+      "text": "Which process produces gametes?",
+      "options": {
+        "A": "Meiosis",
+        "B": "Mitosis",
+        "C": "Binary fission",
+        "D": "Budding"
+      },
+      "answer": "A",
+      "explanation": "Gametes must be haploid.",
+      "id": "biology-cell-division-q3"
+    },
+    {
+      "text": "Genetic variation during meiosis is produced by:",
+      "options": {
+        "A": "DNA replication only",
+        "B": "cytokinesis",
+        "C": "crossing over and independent assortment",
+        "D": "spindle formation"
+      },
+      "answer": "C",
+      "explanation": "These shuffle alleles.",
+      "id": "biology-cell-division-q4"
+    },
+    {
+      "text": "Mitosis is important for:",
+      "options": {
+        "A": "growth and repair",
+        "B": "making sperm",
+        "C": "halving chromosomes",
+        "D": "producing variation"
+      },
+      "answer": "A",
+      "explanation": "It makes identical body cells.",
+      "id": "biology-cell-division-q5"
+    },
+    {
+      "text": "Sister chromatids separate during:",
+      "options": {
+        "A": "prophase",
+        "B": "anaphase",
+        "C": "metaphase",
+        "D": "interphase"
+      },
+      "answer": "B",
+      "explanation": "Spindle fibres pull them to opposite poles.",
+      "id": "biology-cell-division-q6"
+    },
+    {
+      "text": "Chromosomes line up in the middle of the cell during:",
+      "options": {
+        "A": "prophase",
+        "B": "metaphase",
+        "C": "anaphase",
+        "D": "telophase"
+      },
+      "answer": "B",
+      "explanation": "Equator.",
+      "id": "biology-cell-division-q7"
+    },
+    {
+      "text": "Mitosis produces:",
+      "options": {
+        "A": "four haploid cells",
+        "B": "two haploid cells",
+        "C": "two identical diploid cells",
+        "D": "four diploid cells"
+      },
+      "answer": "C",
+      "explanation": "Identical.",
+      "id": "biology-cell-division-q8"
+    },
+    {
+      "text": "Human gametes contain:",
+      "options": {
+        "A": "46 chromosomes",
+        "B": "92 chromosomes",
+        "C": "23 chromosomes",
+        "D": "44 chromosomes"
+      },
+      "answer": "C",
+      "explanation": "Haploid.",
+      "id": "biology-cell-division-q9"
+    },
+    {
+      "text": "Crossing over occurs during:",
+      "options": {
+        "A": "mitosis",
+        "B": "meiosis II",
+        "C": "interphase",
+        "D": "meiosis I"
+      },
+      "answer": "D",
+      "explanation": "Prophase I.",
+      "id": "biology-cell-division-q10"
+    },
+    {
+      "text": "In plant cells, cytokinesis occurs by forming a:",
+      "options": {
+        "A": "cell plate",
+        "B": "cleavage furrow",
+        "C": "spindle",
+        "D": "centriole"
+      },
+      "answer": "A",
+      "explanation": "Cell plate.",
+      "id": "biology-cell-division-q11"
+    },
+    {
+      "text": "Down syndrome results from:",
+      "options": {
+        "A": "a missing X",
+        "B": "an extra chromosome 21",
+        "C": "crossing over",
+        "D": "mitosis"
+      },
+      "answer": "B",
+      "explanation": "Trisomy 21.",
+      "id": "biology-cell-division-q12"
+    },
+    {
+      "id": "biology-cell-division-q13",
+      "text": "If a scientist were to design a drug that inhibits the mitotic spindle formation during mitosis cell division, what would be the expected out comes on cell division?",
+      "options": {
+        "A": "Cells would divide normally",
+        "B": "Cells would undergo meiosis instead",
+        "C": "Cells would immediately die",
+        "D": "Cells would be unable to separate sister chromatids"
+      },
+      "answer": "D",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "id": "mathematics-saving-tax",
+  "summary": "Saving and investing (annuities), borrowing and loan repayment, depreciation, and taxation (income tax, VAT, turnover tax) in Ethiopia.",
+  "keyPoints": [
+    "An annuity is a series of equal payments at regular intervals.",
+    "Future value of an ordinary annuity: FV = R[(1 + i)ⁿ − 1]/i.",
+    "Present value of an annuity (loan amount): PV = R[1 − (1 + i)⁻ⁿ]/i.",
+    "Value added tax (VAT) in Ethiopia is 15% of the taxable price.",
+    "Employment income tax in Ethiopia is progressive: higher income bands are taxed at higher rates."
+  ],
+  "notes": [
+    {
+      "heading": "Examples",
+      "body": "Saving 1000 birr at the end of each year for 3 years at 10%: FV = 1000(1.331 − 1)/0.1 = 3310 birr.\nAn item priced 2000 birr before VAT costs 2000 × 1.15 = 2300 birr including VAT."
+    },
+    {
+      "heading": "Income tax",
+      "body": "Under a progressive schedule, each portion of salary is taxed at the rate for its band, then a fixed deduction may be subtracted. The tax is withheld by the employer (PAYE). Other taxes include turnover tax for small businesses, excise tax and customs duty. Taxes fund public services such as schools, roads and health care."
+    },
+    {
+      "heading": "Simple and compound interest",
+      "body": "- **Simple interest**: I = PRT/100; amount A = P + I.\n- **Compound interest** (compounded annually): A = P(1 + r/100)ⁿ.\n- Compounded **k times a year**: A = P(1 + r/(100k))^(nk).\n- Compound interest = A − P.\n\nExample: 10 000 birr at 8% for 3 years:\n- Simple: I = 10 000 × 8 × 3/100 = **2 400** → A = 12 400.\n- Compound: A = 10 000 × 1.08³ = **12 597.12** → interest 2 597.12.\n\nCompound interest earns 'interest on interest', so it grows faster over time."
+    },
+    {
+      "heading": "Ethiopian employment income tax (schedule A)",
+      "body": "Tax on monthly salary is **progressive** — each slice of income is taxed at its own rate. The schedule used for many years (Proclamation 979/2016) was:\n- 0–600 birr: 0%\n- 601–1 650: 10% (deduction 60)\n- 1 651–3 200: 15% (deduction 142.50)\n- 3 201–5 250: 20% (deduction 302.50)\n- 5 251–7 800: 25% (deduction 565)\n- 7 801–10 900: 30% (deduction 955)\n- above 10 900: 35% (deduction 1 500)\n\n**Shortcut**: tax = salary × rate − deduction.\nExample: salary 6 000 birr → 6000 × 25% − 565 = **935 birr**. (Rates and bands are revised by new laws — check the current schedule.)\n\nOther deductions: **pension** — employee 7%, employer 11% of basic salary (private organisations)."
+    },
+    {
+      "heading": "Comparing interest and saving plans",
+      "body": "**Simple interest**: I = Prt, A = P(1 + rt). Interest is earned only on the original principal.\n**Compound interest**: A = P(1 + r/n)^(nt), where n = number of compounding periods per year. Interest earns interest.\n\n**Comparison** — 20 000 birr at 8% for 5 years:\n- Simple: I = 20 000 × 0.08 × 5 = 8 000 → A = **28 000 birr**.\n- Compound annually: 20 000 × 1.08⁵ ≈ **29 387 birr**.\n- Compound monthly: 20 000 × (1 + 0.08/12)⁶⁰ ≈ **29 797 birr**.\n- Compounding more often gives slightly more; continuous compounding gives A = Pe^(rt) ≈ 29 836 birr.\n\n**Effective annual rate (EAR)** = (1 + r/n)ⁿ − 1. 12% compounded monthly → 1.01¹² − 1 ≈ **12.68%** per year. Use the EAR to compare offers from different banks.\n\n**Finding time or rate**:\n- How long for 5 000 birr to grow to 8 000 at 6% compound? 1.06ᵗ = 1.6 → t = log 1.6/log 1.06 ≈ **8.07 years**.\n- What simple interest rate turns 4 000 into 5 200 in 3 years? 1 200 = 4 000 × r × 3 → r = **10%**.\n\n**Regular saving (annuity)**: saving 500 birr at the end of every month for 2 years at 6% per year compounded monthly: FV = 500 × [(1.005)²⁴ − 1]/0.005 ≈ **12 716 birr** (12 000 deposited + 716 interest).\n\n**Investing options** in Ethiopia include bank savings and fixed-time deposits, Iqub (rotating savings groups — no interest, but disciplined saving), shares (the Ethiopian Securities Exchange began trading in 2025), government treasury bills, and buying land or livestock. Higher expected returns usually mean higher **risk**."
+    },
+    {
+      "heading": "Borrowing and taxation calculations",
+      "body": "**Loans**: borrowing costs interest. **Equal monthly repayments** (amortised loan): M = P × i/[1 − (1 + i)⁻ⁿ], where i is the monthly rate and n the number of payments.\n- Borrow 100 000 birr at 12% per year (i = 0.01) for 2 years (n = 24): M = 100 000 × 0.01/(1 − 1.01⁻²⁴) ≈ **4 707 birr** per month. Total repaid ≈ 112 970 birr, so interest ≈ 12 970 birr.\n- A flat-rate loan charging 12% simple interest on the full amount for 2 years costs 24 000 birr interest — much more expensive, even though the headline rate looks the same.\n\n**Hire purchase / instalments**: a TV costs 30 000 birr cash, or a 6 000 deposit plus 12 payments of 2 300 → total 33 600 → the extra 3 600 is the interest (credit charge).\n\n**Taxation**:\n- **Income tax** in Ethiopia is **progressive**: income is split into bands and each band is taxed at its own rate, so a higher earner pays a larger percentage. Employers deduct it from monthly salaries (PAYE) using the official rate table, often with a **deduction** amount: tax = income × rate − deduction.\n- **Pension contributions**: for private-sector employees, the employee contributes 7% and the employer 11% of basic salary.\n- **Marginal vs average tax rate**: marginal = rate on the last birr earned; average = total tax ÷ total income.\n- **VAT** (15%) and **turnover tax** (on smaller businesses) are taxes on sales.\n\n**Net (take-home) pay** = gross salary − income tax − employee pension (− any other deductions).\nExample with a made-up table: gross 15 000 birr, tax 2 200 birr, pension 7% = 1 050 → net = **11 750 birr**.\n\n**Exam tip**: always apply the tax table **from the textbook or question**, since rates are revised by law."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Future value of annuity",
+      "formula": "FV = R[(1 + i)ⁿ − 1]/i",
+      "where": ""
+    },
+    {
+      "name": "Present value of annuity",
+      "formula": "PV = R[1 − (1 + i)⁻ⁿ]/i",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "Using the schedule in the notes, find the income tax and net pay (after tax and 7% pension) on a monthly salary of 9 000 birr.",
+      "solution": "Tax = 9000 × 30% − 955 = 2700 − 955 = 1745 birr.\nPension = 7% × 9000 = 630 birr.\nNet pay = 9000 − 1745 − 630 = 6625 birr."
+    },
+    {
+      "question": "Find the compound interest on 5 000 birr at 10% per year compounded semi-annually for 1 year.",
+      "solution": "A = 5000 × (1 + 0.05)² = 5000 × 1.1025 = 5512.50. Interest = 512.50 birr."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-saving-tax-fc1",
+      "front": "Annuity",
+      "back": "Equal payments at regular intervals."
+    },
+    {
+      "id": "mathematics-saving-tax-fc2",
+      "front": "Future value of an annuity",
+      "back": "R[(1 + i)ⁿ − 1]/i."
+    },
+    {
+      "id": "mathematics-saving-tax-fc3",
+      "front": "Present value of an annuity",
+      "back": "R[1 − (1 + i)⁻ⁿ]/i."
+    },
+    {
+      "id": "mathematics-saving-tax-fc4",
+      "front": "VAT rate in Ethiopia",
+      "back": "15%."
+    },
+    {
+      "id": "mathematics-saving-tax-fc5",
+      "front": "Progressive tax",
+      "back": "Higher income is taxed at higher rates."
+    },
+    {
+      "id": "mathematics-saving-tax-fc6",
+      "front": "Price including 15% VAT",
+      "back": "Price × 1.15."
+    },
+    {
+      "id": "mathematics-saving-tax-fc7",
+      "front": "Simple interest",
+      "back": "I = PRT/100."
+    },
+    {
+      "id": "mathematics-saving-tax-fc8",
+      "front": "Compound amount",
+      "back": "A = P(1 + r/100)ⁿ."
+    },
+    {
+      "id": "mathematics-saving-tax-fc9",
+      "front": "Employee pension contribution (private sector)",
+      "back": "7% of basic salary."
+    },
+    {
+      "id": "mathematics-saving-tax-fc10",
+      "front": "Tax shortcut",
+      "back": "Salary × rate − deduction."
+    }
+  ],
+  "questions": [
+    {
+      "text": "An item costs 400 birr before VAT. With 15% VAT it costs:",
+      "options": {
+        "A": "415",
+        "B": "460",
+        "C": "440",
+        "D": "345"
+      },
+      "answer": "B",
+      "explanation": "400 × 1.15.",
+      "id": "mathematics-saving-tax-q1"
+    },
+    {
+      "text": "A price including 15% VAT is 1150 birr. The VAT amount is:",
+      "options": {
+        "A": "172.50",
+        "B": "115",
+        "C": "1000",
+        "D": "150"
+      },
+      "answer": "D",
+      "explanation": "1150/1.15 = 1000, VAT = 150.",
+      "id": "mathematics-saving-tax-q2"
+    },
+    {
+      "text": "Depositing 500 birr at the end of each year for 2 years at 10% gives:",
+      "options": {
+        "A": "1050",
+        "B": "1100",
+        "C": "1000",
+        "D": "1155"
+      },
+      "answer": "A",
+      "explanation": "500 × 1.1 + 500.",
+      "id": "mathematics-saving-tax-q3"
+    },
+    {
+      "text": "A progressive income tax means:",
+      "options": {
+        "A": "everyone pays the same amount",
+        "B": "only businesses pay",
+        "C": "higher incomes pay a higher rate",
+        "D": "the rate decreases with income"
+      },
+      "answer": "C",
+      "explanation": "Rates rise by band.",
+      "id": "mathematics-saving-tax-q4"
+    },
+    {
+      "text": "Which formula gives the amount of a loan repaid by equal payments R?",
+      "options": {
+        "A": "R[(1 + i)ⁿ − 1]/i",
+        "B": "P(1 + rt)",
+        "C": "R[1 − (1 + i)⁻ⁿ]/i",
+        "D": "Prt"
+      },
+      "answer": "C",
+      "explanation": "Present value of an annuity.",
+      "id": "mathematics-saving-tax-q5"
+    },
+    {
+      "text": "Simple interest on 4 000 at 5% for 3 years:",
+      "options": {
+        "A": "200",
+        "B": "600",
+        "C": "60",
+        "D": "1 200"
+      },
+      "answer": "B",
+      "explanation": "4000×5×3/100.",
+      "id": "mathematics-saving-tax-q6"
+    },
+    {
+      "text": "2 000 at 10% compounded annually for 2 years amounts to:",
+      "options": {
+        "A": "2 420",
+        "B": "2 400",
+        "C": "2 200",
+        "D": "2 442"
+      },
+      "answer": "A",
+      "explanation": "2000 × 1.21.",
+      "id": "mathematics-saving-tax-q7"
+    },
+    {
+      "text": "Using the schedule in the notes, tax on a salary of 3 000 birr is:",
+      "options": {
+        "A": "307.50",
+        "B": "450",
+        "C": "300",
+        "D": "142.50"
+      },
+      "answer": "A",
+      "explanation": "3000 × 15% − 142.50.",
+      "id": "mathematics-saving-tax-q8"
+    },
+    {
+      "text": "A 7% pension on a 5 000 birr salary is:",
+      "options": {
+        "A": "550",
+        "B": "700",
+        "C": "350",
+        "D": "35"
+      },
+      "answer": "C",
+      "explanation": "0.07 × 5000.",
+      "id": "mathematics-saving-tax-q9"
+    },
+    {
+      "text": "Which grows faster over many years at the same rate?",
+      "options": {
+        "A": "Simple interest",
+        "B": "Compound interest",
+        "C": "Both equal",
+        "D": "Neither"
+      },
+      "answer": "B",
+      "explanation": "Interest on interest.",
+      "id": "mathematics-saving-tax-q10"
+    },
+    {
+      "text": "In a progressive tax system, higher incomes pay:",
+      "options": {
+        "A": "a lower rate",
+        "B": "no tax",
+        "C": "the same amount",
+        "D": "a higher rate on higher income slices"
+      },
+      "answer": "D",
+      "explanation": "Progressive.",
+      "id": "mathematics-saving-tax-q11"
+    },
+    {
+      "id": "mathematics-saving-tax-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q38.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "id": "biology-dna-protein-synthesis",
+  "summary": "DNA and RNA structure, DNA replication, the genetic code, and protein synthesis (transcription and translation); chromosomes and genes.",
+  "keyPoints": [
+    "DNA is a double helix of nucleotides (phosphate, deoxyribose sugar, base); bases pair A–T and C–G.",
+    "A gene is a section of DNA that codes for a protein; chromosomes are long DNA molecules with proteins.",
+    "DNA replication is semi-conservative: each new molecule has one old and one new strand.",
+    "RNA is single-stranded, has ribose and uracil (U) instead of thymine.",
+    "Protein synthesis: transcription (DNA → mRNA in the nucleus) and translation (mRNA → protein at ribosomes, using tRNA); each codon of 3 bases codes for one amino acid."
+  ],
+  "notes": [
+    {
+      "heading": "DNA structure",
+      "body": "Chargaff's rule: amount of A = T and C = G. If a DNA sample is 30% A, it is 30% T, 20% C and 20% G. Watson and Crick built the model using Franklin's X-ray images.",
+      "image": "assets/images/notes/biology/dna-structure.svg"
+    },
+    {
+      "heading": "Replication",
+      "body": "Helicase unzips the strands; DNA polymerase adds complementary nucleotides; each daughter molecule has one original strand (semi-conservative, shown by Meselson and Stahl)."
+    },
+    {
+      "heading": "Protein synthesis",
+      "body": "Transcription: RNA polymerase copies a gene into mRNA (DNA TAC → mRNA AUG).\nTranslation: ribosome reads mRNA codons; tRNA with matching anticodons brings amino acids; peptide bonds join them. AUG is the start codon; UAA, UAG, UGA are stop codons. The code is universal and degenerate (several codons for one amino acid).\nMutations change the DNA sequence: substitution, insertion, deletion (frameshift)."
+    },
+    {
+      "heading": "Genes, chromosomes and the genetic code",
+      "body": "- **DNA** (deoxyribonucleic acid): double helix of two strands of **nucleotides** (deoxyribose sugar + phosphate + base). Bases pair: **A–T** and **C–G** (complementary base pairing, held by hydrogen bonds).\n- **Gene**: a section of DNA that codes for a specific **protein** (or polypeptide).\n- **Chromosome**: a long DNA molecule coiled around proteins (histones). Humans have **23 pairs**.\n- **Genome**: all the DNA of an organism (~20 000 genes in humans).\n- **Genetic code**: each **triplet of bases (codon)** codes for one **amino acid**. The code is **universal** (same in almost all organisms) and **degenerate** (most amino acids have more than one codon). There are **start** (AUG) and **stop** codons.\n\n**Chargaff's rule**: in DNA, %A = %T and %C = %G. If A = 30%, then T = 30%, C = G = 20%."
+    },
+    {
+      "heading": "Transcription and translation in detail",
+      "body": "**1. Transcription** (in the **nucleus**):\n- The DNA double helix unwinds at a gene.\n- **RNA polymerase** builds **mRNA** complementary to the template strand (U replaces T: A pairs with **U**).\n- mRNA leaves the nucleus through nuclear pores.\n\n**2. Translation** (at **ribosomes** in the cytoplasm):\n- mRNA attaches to a ribosome.\n- **tRNA** molecules carry specific amino acids; each tRNA has an **anticodon** complementary to an mRNA codon.\n- Amino acids are joined by **peptide bonds** to form a polypeptide chain, until a stop codon.\n\n**Example**: DNA template TAC GGA → mRNA **AUG CCU** → tRNA anticodons UAC GGA.\n\n**Comparing DNA and RNA**: DNA — double-stranded, deoxyribose, thymine, in the nucleus; RNA — single-stranded, ribose, **uracil**, three types (mRNA, tRNA, rRNA).\n\n**Mutations**: changes in the base sequence (substitution, insertion, deletion) can change the protein — e.g. **sickle cell anaemia** results from a single base substitution in the haemoglobin gene."
+    },
+    {
+      "heading": "Base pairing calculations and replication facts",
+      "body": "**DNA nucleotides** contain a **deoxyribose** sugar, a **phosphate** and one of four bases: **adenine (A), thymine (T), guanine (G), cytosine (C)**. The two strands are held by hydrogen bonds between **complementary base pairs**: **A–T** (2 hydrogen bonds) and **G–C** (3 hydrogen bonds). The strands run in opposite directions (**antiparallel**) and twist into a **double helix**.\n\n**Chargaff's rule**: in double-stranded DNA, %A = %T and %G = %C.\n- If a DNA sample has 30% adenine: T = 30%, so G + C = 40% → G = C = **20%**.\n- Complementary strand of 5′-ATGCCTA-3′ is 3′-TACGGAT-5′.\n\n**Semi-conservative replication** (Meselson and Stahl, 1958): each new DNA molecule keeps **one original strand** and one new strand.\n1. **Helicase** unzips the helix by breaking hydrogen bonds.\n2. Free nucleotides pair with the exposed bases.\n3. **DNA polymerase** joins the nucleotides into a new strand.\n4. **Ligase** seals gaps.\nReplication happens during the **S phase** of interphase, before mitosis and meiosis.\n\n**Mutations**: changes in the base sequence — **substitution** (one base swapped; may change one amino acid, e.g. sickle-cell anaemia), **insertion** or **deletion** (cause a **frameshift**, changing all following codons). Causes: radiation (UV, X-rays), chemicals (in tobacco smoke), copying errors."
+    },
+    {
+      "heading": "From gene to protein: worked example",
+      "body": "A **gene** is a section of DNA that codes for one polypeptide. The **genetic code** is read in **triplets** of bases called **codons**; each codes for one amino acid. The code is:\n- **Universal** (the same in almost all organisms — so bacteria can make human insulin).\n- **Degenerate** (most amino acids have more than one codon; 64 codons for 20 amino acids).\n- **Non-overlapping**, with a **start codon** (AUG, methionine) and three **stop codons** (UAA, UAG, UGA).\n\n**RNA vs DNA**: RNA is single-stranded, has **ribose** sugar, and has **uracil (U)** instead of thymine. Types: **mRNA** (messenger — carries the code), **tRNA** (transfer — brings amino acids, has an **anticodon**), **rRNA** (part of ribosomes).\n\n**Worked example**:\n- DNA template strand: TAC GGA TTT ACT\n- **Transcription** (in the nucleus, by RNA polymerase) → mRNA: AUG CCU AAA UGA\n- tRNA anticodons: UAC, GGA, UUU (none for the stop codon).\n- **Translation** (at ribosomes in the cytoplasm): AUG = Met, CCU = Pro, AAA = Lys, UGA = stop → polypeptide **Met–Pro–Lys**.\n- Amino acids are joined by **peptide bonds**; the chain then folds into a functional protein.\n\n**Numbers**: a protein of 300 amino acids needs at least 900 bases of mRNA (plus a stop codon)."
+    }
+  ],
+  "examples": [
+    {
+      "question": "A DNA sample has 18% adenine. Find the percentages of T, C and G.",
+      "solution": "T = A = 18%. C + G = 100 − 36 = 64%, so C = G = 32%."
+    },
+    {
+      "question": "Write the mRNA transcribed from the DNA template strand 3′-TAC CGA TTT-5′.",
+      "solution": "mRNA: 5′-AUG GCU AAA-3′ (A→U, T→A, C→G, G→C)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-dna-protein-synthesis-fc1",
+      "front": "Base pairing in DNA",
+      "back": "A with T, C with G."
+    },
+    {
+      "id": "biology-dna-protein-synthesis-fc2",
+      "front": "Base in RNA replacing thymine",
+      "back": "Uracil."
+    },
+    {
+      "id": "biology-dna-protein-synthesis-fc3",
+      "front": "Gene",
+      "back": "A section of DNA that codes for a protein."
+    },
+    {
+      "id": "biology-dna-protein-synthesis-fc4",
+      "front": "Semi-conservative replication",
+      "back": "Each new DNA molecule has one original and one new strand."
+    },
+    {
+      "id": "biology-dna-protein-synthesis-fc5",
+      "front": "Transcription",
+      "back": "Copying DNA into mRNA in the nucleus."
+    },
+    {
+      "id": "biology-dna-protein-synthesis-fc6",
+      "front": "Translation",
+      "back": "Making a protein from mRNA at the ribosome."
+    },
+    {
+      "id": "biology-dna-protein-synthesis-fc7",
+      "front": "Codon",
+      "back": "Three mRNA bases coding for one amino acid."
+    },
+    {
+      "id": "biology-dna-protein-synthesis-fc8",
+      "front": "Start codon",
+      "back": "AUG."
+    },
+    {
+      "id": "biology-dna-protein-synthesis-fc9",
+      "front": "DNA base pairs",
+      "back": "A–T and C–G."
+    },
+    {
+      "id": "biology-dna-protein-synthesis-fc10",
+      "front": "Where transcription occurs",
+      "back": "Nucleus."
+    },
+    {
+      "id": "biology-dna-protein-synthesis-fc11",
+      "front": "Base in RNA instead of thymine",
+      "back": "Uracil."
+    },
+    {
+      "id": "biology-dna-protein-synthesis-fc12",
+      "front": "Molecule that carries amino acids to ribosomes",
+      "back": "tRNA."
+    }
+  ],
+  "questions": [
+    {
+      "text": "If a DNA strand reads ATGCCA, the complementary DNA strand is:",
+      "options": {
+        "A": "UACGGU",
+        "B": "ATGCCA",
+        "C": "GCATTG",
+        "D": "TACGGT"
+      },
+      "answer": "D",
+      "explanation": "A–T and C–G pairing.",
+      "id": "biology-dna-protein-synthesis-q1"
+    },
+    {
+      "text": "A DNA molecule has 20% guanine. What percentage is adenine?",
+      "options": {
+        "A": "20%",
+        "B": "40%",
+        "C": "60%",
+        "D": "30%"
+      },
+      "answer": "D",
+      "explanation": "G = C = 20% → A + T = 60% → A = 30%.",
+      "id": "biology-dna-protein-synthesis-q2"
+    },
+    {
+      "text": "Transcription takes place in the:",
+      "options": {
+        "A": "ribosome",
+        "B": "cytoplasm only",
+        "C": "nucleus",
+        "D": "mitochondrion"
+      },
+      "answer": "C",
+      "explanation": "mRNA is made from DNA in the nucleus.",
+      "id": "biology-dna-protein-synthesis-q3"
+    },
+    {
+      "text": "Which molecule carries amino acids to the ribosome?",
+      "options": {
+        "A": "mRNA",
+        "B": "tRNA",
+        "C": "DNA",
+        "D": "rRNA only"
+      },
+      "answer": "B",
+      "explanation": "tRNA has an anticodon and carries an amino acid.",
+      "id": "biology-dna-protein-synthesis-q4"
+    },
+    {
+      "text": "How many bases code for one amino acid?",
+      "options": {
+        "A": "3",
+        "B": "1",
+        "C": "2",
+        "D": "4"
+      },
+      "answer": "A",
+      "explanation": "A codon is a triplet.",
+      "id": "biology-dna-protein-synthesis-q5"
+    },
+    {
+      "text": "The mRNA transcribed from DNA template TAC GGA is:",
+      "options": {
+        "A": "AUG CCU",
+        "B": "ATG CCT",
+        "C": "UAC GGA",
+        "D": "AUG GGA"
+      },
+      "answer": "A",
+      "explanation": "Uracil replaces thymine in RNA.",
+      "id": "biology-dna-protein-synthesis-q6"
+    },
+    {
+      "text": "If a DNA molecule has 20% cytosine, the percentage of adenine is:",
+      "options": {
+        "A": "30%",
+        "B": "20%",
+        "C": "40%",
+        "D": "60%"
+      },
+      "answer": "A",
+      "explanation": "G = 20%, A + T = 60%.",
+      "id": "biology-dna-protein-synthesis-q7"
+    },
+    {
+      "text": "Translation takes place at the:",
+      "options": {
+        "A": "nucleus",
+        "B": "ribosome",
+        "C": "mitochondrion",
+        "D": "Golgi"
+      },
+      "answer": "B",
+      "explanation": "Ribosome.",
+      "id": "biology-dna-protein-synthesis-q8"
+    },
+    {
+      "text": "The mRNA codon complementary to DNA template base sequence TAC is:",
+      "options": {
+        "A": "AUG",
+        "B": "ATG",
+        "C": "UAC",
+        "D": "TUG"
+      },
+      "answer": "A",
+      "explanation": "T→A, A→U, C→G.",
+      "id": "biology-dna-protein-synthesis-q9"
+    },
+    {
+      "text": "Which base is found in RNA but not DNA?",
+      "options": {
+        "A": "Thymine",
+        "B": "Adenine",
+        "C": "Uracil",
+        "D": "Guanine"
+      },
+      "answer": "C",
+      "explanation": "Uracil.",
+      "id": "biology-dna-protein-synthesis-q10"
+    },
+    {
+      "text": "Sickle cell anaemia is caused by:",
+      "options": {
+        "A": "a virus",
+        "B": "extra chromosome",
+        "C": "vitamin deficiency",
+        "D": "a base substitution mutation"
+      },
+      "answer": "D",
+      "explanation": "Point mutation.",
+      "id": "biology-dna-protein-synthesis-q11"
+    },
+    {
+      "id": "biology-dna-protein-synthesis-q12",
+      "text": "If a template DNA strands that has the nucleotide sequence of 3' -GCT AAC GAT-5' given to you, what would be the nucleotide sequence of the strand that builds on this?",
+      "options": {
+        "A": "5' -GCU AAC GAU-3'",
+        "B": "5' -CGA TTG CTA-3'",
+        "C": "3' -CGA TTG CTA-5'",
+        "D": "3' -GCT AAC GAT-5'"
+      },
+      "answer": "B",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-dna-protein-synthesis-q13",
+      "text": "What is the process of converting mRNA into a protein called?",
+      "options": {
+        "A": "Translation",
+        "B": "Transcription",
+        "C": "Replication",
+        "D": "Mutation"
+      },
+      "answer": "A",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

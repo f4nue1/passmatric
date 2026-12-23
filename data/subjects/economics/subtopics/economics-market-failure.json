@@ -1,0 +1,302 @@
+{
+  "id": "economics-market-failure",
+  "summary": "Market failure: meaning, public goods, externalities (positive and negative), and government responses.",
+  "keyPoints": [
+    "Market failure occurs when free markets fail to allocate resources efficiently.",
+    "Public goods are non-rival and non-excludable (national defence, street lights); markets under-provide them because of the free-rider problem.",
+    "Negative externalities (pollution) impose costs on third parties, so the good is over-produced.",
+    "Positive externalities (education, vaccination) benefit third parties, so the good is under-produced.",
+    "Government responses: taxes (Pigouvian) on negative externalities, subsidies for positive ones, regulation, direct provision of public goods, and property rights."
+  ],
+  "notes": [
+    {
+      "heading": "Other causes of market failure",
+      "body": "Monopoly power, asymmetric information, merit and demerit goods, and inequality."
+    },
+    {
+      "heading": "Social cost",
+      "body": "Social cost = private cost + external cost. With a negative externality, social cost exceeds private cost, so the market output is too high."
+    },
+    {
+      "heading": "Types of goods",
+      "body": "Classified by **rivalry** (one person's use reduces others') and **excludability** (non-payers can be prevented from using):\n- **Private goods**: rival and excludable (food, clothes).\n- **Public goods**: non-rival and non-excludable (national defence, lighthouses, street lights).\n- **Common resources**: rival but non-excludable (fish in a lake, grazing land) → overuse (tragedy of the commons).\n- **Club goods**: non-rival but excludable (cable TV, toll roads, private parks).\n\n**Merit goods** (education, health) are under-consumed if left to the market; **demerit goods** (alcohol, tobacco) are over-consumed."
+    },
+    {
+      "heading": "Externalities in detail",
+      "body": "- **Negative production externality**: factory pollution, deforestation by charcoal makers.\n- **Negative consumption externality**: noise, smoking, traffic congestion.\n- **Positive production externality**: a beekeeper's bees pollinate nearby crops; firm training workers who later move.\n- **Positive consumption externality**: education, vaccination.\n\nWith a negative externality, **marginal social cost (MSC) > marginal private cost (MPC)**, so the market produces **too much** at **too low** a price. The efficient output is where MSC = MSB."
+    },
+    {
+      "heading": "Government solutions and government failure",
+      "body": "Solutions:\n- **taxes** on negative externalities (Pigouvian tax), **subsidies** for positive ones\n- **regulation** (emission limits, bans)\n- **tradable pollution permits**\n- **direct provision** of public goods\n- **property rights** (Coase theorem: if rights are clear and bargaining is cheap, parties can solve externalities themselves)\n- information campaigns\n\n**Government failure**: intervention can make things worse — poor information, bureaucracy, corruption, unintended consequences."
+    },
+    {
+      "heading": "Public goods, merit goods and the free-rider problem",
+      "body": "**Market failure** occurs when the free market, left alone, **fails to allocate resources efficiently** — producing too much or too little of some goods, or not producing them at all — so that social welfare is not maximised.\n\n**Public goods** have two characteristics:\n- **Non-excludable**: once provided, it is impossible (or very costly) to prevent anyone from benefiting, even those who do not pay.\n- **Non-rival**: one person's use does not reduce the amount available to others.\n- Examples: **national defence**, **street lighting**, flood control, lighthouses, public broadcasting, clean air, basic scientific knowledge.\n- **Free-rider problem**: because people can benefit without paying, they have no incentive to pay voluntarily; private firms cannot earn profits from public goods, so the market **under-provides** or does not provide them at all. Therefore governments provide them, financed by **taxation**.\n\n**Other classifications**:\n- **Private goods**: excludable and rival (food, clothes, phones) — markets work well.\n- **Common-pool resources**: non-excludable but rival — e.g. **fish in a lake**, communal grazing land, forests, groundwater. They are often **overused** — the '**tragedy of the commons**' (Garrett Hardin, 1968). Examples in Ethiopia: overgrazing of communal pastures, overfishing in Lake Tana or the Rift Valley lakes, deforestation.\n- **Club (toll) goods**: excludable but non-rival (up to congestion) — e.g. satellite TV, toll roads, private parks.\n- **Quasi-public goods**: have some public-good features — roads, bridges, parks.\n\n**Merit goods**: goods that are **more beneficial** than individuals realise, and would be **under-consumed** if left to the market — e.g. **education, healthcare, vaccinations**, seat belts, museums. Reasons: imperfect information, short-term thinking, positive externalities, and inability to pay. Governments provide them free or subsidise them (free primary education, the Health Extension Programme, community-based health insurance).\n\n**Demerit goods**: **more harmful** than consumers realise, and **over-consumed** in a free market — e.g. tobacco, alcohol, khat, illegal drugs, gambling. Governments discourage them through **excise taxes**, regulations (age limits, advertising bans, smoking bans in public places), and education campaigns."
+    },
+    {
+      "heading": "Externalities and policy solutions with an example",
+      "body": "**Externalities** are costs or benefits of production or consumption that affect **third parties** who are not part of the transaction, and are **not reflected in market prices**.\n\n**Negative externalities (external costs)**:\n- **Production**: a tannery or factory polluting a river (e.g. pollution of rivers around Addis Ababa such as the Akaki); air pollution from cement plants; noise; carbon emissions causing climate change.\n- **Consumption**: second-hand smoke, traffic congestion, noise from loud music, littering of plastic bags.\n- The market **over-produces** because private costs are lower than **social costs**: **Social cost = Private cost + External cost**.\n\n**Positive externalities (external benefits)**:\n- **Production**: a beekeeper whose bees pollinate neighbouring farms; training by a firm whose workers later move to other firms; research spillovers.\n- **Consumption**: **education** (better citizens, lower crime, innovation), **vaccination** (protects others — herd immunity), planting trees (soil conservation, carbon capture).\n- The market **under-produces** because **social benefit > private benefit**.\n\n**Worked illustration**: a cement factory produces where private marginal cost (PMC) = price. Suppose at the market output of 1 000 tonnes, each tonne causes 20 birr of pollution damage to nearby farmers. The **social marginal cost** = PMC + 20. A **Pigouvian tax** of 20 birr per tonne raises the firm's costs to the social level, reducing output to the **socially efficient** quantity where social marginal cost = social marginal benefit — the polluter pays.\n\n**Government solutions**:\n- **Taxes** on negative externalities (Pigouvian taxes, carbon taxes, excise taxes).\n- **Subsidies** for positive externalities (education, vaccines, renewable energy, tree planting).\n- **Regulation**: emission standards, bans (e.g. plastic bag restrictions), zoning, licences.\n- **Tradable pollution permits** (cap and trade).\n- **Direct provision** of public and merit goods.\n- **Property rights** and the **Coase theorem**: if property rights are clear and bargaining costs are low, affected parties can negotiate an efficient outcome.\n- **Information and education campaigns**.\n\n**Government failure**: intervention can also make things worse — due to poor information, bureaucracy, corruption, political pressure, unintended consequences (e.g. price controls causing shortages) and high administrative costs."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "economics-market-failure-fc1",
+      "front": "Market failure",
+      "back": "Inefficient allocation of resources by the market."
+    },
+    {
+      "id": "economics-market-failure-fc2",
+      "front": "Public good features",
+      "back": "Non-rival and non-excludable."
+    },
+    {
+      "id": "economics-market-failure-fc3",
+      "front": "Free-rider problem",
+      "back": "People benefit without paying."
+    },
+    {
+      "id": "economics-market-failure-fc4",
+      "front": "Negative externality example",
+      "back": "Pollution from a factory."
+    },
+    {
+      "id": "economics-market-failure-fc5",
+      "front": "Positive externality example",
+      "back": "Education or vaccination."
+    },
+    {
+      "id": "economics-market-failure-fc6",
+      "front": "Pigouvian tax",
+      "back": "Tax to correct a negative externality."
+    },
+    {
+      "id": "economics-market-failure-fc7",
+      "front": "Social cost",
+      "back": "Private cost + external cost."
+    },
+    {
+      "id": "economics-market-failure-fc8",
+      "front": "Rival good",
+      "back": "One person's use reduces availability for others."
+    },
+    {
+      "id": "economics-market-failure-fc9",
+      "front": "Common resource",
+      "back": "Rival but non-excludable (e.g. fish in a lake)."
+    },
+    {
+      "id": "economics-market-failure-fc10",
+      "front": "Club good",
+      "back": "Non-rival but excludable (e.g. cable TV)."
+    },
+    {
+      "id": "economics-market-failure-fc11",
+      "front": "Merit good",
+      "back": "Good under-consumed by the market (education, health)."
+    },
+    {
+      "id": "economics-market-failure-fc12",
+      "front": "Coase theorem",
+      "back": "With clear property rights and low bargaining costs, parties can solve externalities privately."
+    },
+    {
+      "id": "economics-market-failure-fc13",
+      "front": "Government failure",
+      "back": "Intervention that leads to worse outcomes."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Street lighting is an example of a:",
+      "options": {
+        "A": "private good",
+        "B": "luxury good",
+        "C": "inferior good",
+        "D": "public good"
+      },
+      "answer": "D",
+      "explanation": "Non-rival, non-excludable.",
+      "id": "economics-market-failure-q1"
+    },
+    {
+      "text": "Pollution from a factory is a:",
+      "options": {
+        "A": "negative externality",
+        "B": "positive externality",
+        "C": "public good",
+        "D": "merit good"
+      },
+      "answer": "A",
+      "explanation": "Cost to others.",
+      "id": "economics-market-failure-q2"
+    },
+    {
+      "text": "The free-rider problem is associated with:",
+      "options": {
+        "A": "private goods",
+        "B": "public goods",
+        "C": "inferior goods",
+        "D": "Giffen goods"
+      },
+      "answer": "B",
+      "explanation": "Public goods.",
+      "id": "economics-market-failure-q3"
+    },
+    {
+      "text": "To correct a negative externality, the government can:",
+      "options": {
+        "A": "subsidise it",
+        "B": "ignore it",
+        "C": "nationalise all firms",
+        "D": "tax it"
+      },
+      "answer": "D",
+      "explanation": "Pigouvian tax.",
+      "id": "economics-market-failure-q4"
+    },
+    {
+      "text": "With a positive externality, the free market produces:",
+      "options": {
+        "A": "too much",
+        "B": "too little",
+        "C": "the efficient amount",
+        "D": "nothing at all always"
+      },
+      "answer": "B",
+      "explanation": "Under-production.",
+      "id": "economics-market-failure-q5"
+    },
+    {
+      "text": "Fish in an open lake is an example of a:",
+      "options": {
+        "A": "common resource",
+        "B": "public good",
+        "C": "club good",
+        "D": "private good"
+      },
+      "answer": "A",
+      "explanation": "Rival, non-excludable.",
+      "id": "economics-market-failure-q6"
+    },
+    {
+      "text": "Cable television is a:",
+      "options": {
+        "A": "public good",
+        "B": "club good",
+        "C": "common resource",
+        "D": "merit good"
+      },
+      "answer": "B",
+      "explanation": "Excludable, non-rival.",
+      "id": "economics-market-failure-q7"
+    },
+    {
+      "text": "With a negative externality, MSC is ___ MPC.",
+      "options": {
+        "A": "less than",
+        "B": "equal to",
+        "C": "unrelated to",
+        "D": "greater than"
+      },
+      "answer": "D",
+      "explanation": "External cost.",
+      "id": "economics-market-failure-q8"
+    },
+    {
+      "text": "Bees from a beekeeper pollinating a neighbour's crops is a:",
+      "options": {
+        "A": "negative externality",
+        "B": "public good",
+        "C": "demerit good",
+        "D": "positive production externality"
+      },
+      "answer": "D",
+      "explanation": "Positive.",
+      "id": "economics-market-failure-q9"
+    },
+    {
+      "text": "Tobacco is an example of a:",
+      "options": {
+        "A": "merit good",
+        "B": "public good",
+        "C": "demerit good",
+        "D": "club good"
+      },
+      "answer": "C",
+      "explanation": "Over-consumed.",
+      "id": "economics-market-failure-q10"
+    },
+    {
+      "id": "economics-market-failure-q11",
+      "text": "A factory that pollutes a river and harms fishermen without paying them creates",
+      "options": {
+        "A": "A positive externality",
+        "B": "Perfect competition",
+        "C": "A public good",
+        "D": "A negative externality"
+      },
+      "answer": "D",
+      "explanation": "A cost falls on third parties who are not part of the transaction."
+    },
+    {
+      "id": "economics-market-failure-q12",
+      "text": "Public goods are",
+      "options": {
+        "A": "Rival and excludable",
+        "B": "Non-rival and non-excludable",
+        "C": "Rival but non-excludable",
+        "D": "Produced only by private firms"
+      },
+      "answer": "B",
+      "explanation": "One person's use does not reduce another's, and people cannot easily be stopped from using them."
+    },
+    {
+      "id": "economics-market-failure-q13",
+      "text": "The \"free rider\" problem is mainly associated with",
+      "options": {
+        "A": "Private goods",
+        "B": "Public goods",
+        "C": "Luxury goods",
+        "D": "Inferior goods"
+      },
+      "answer": "B",
+      "explanation": "People can enjoy public goods without paying, so markets supply too little of them."
+    },
+    {
+      "id": "economics-market-failure-q14",
+      "text": "One of the following is NOT a source of market failure?",
+      "options": {
+        "A": "Public goods",
+        "B": "Presence of externalities",
+        "C": "Product is both rival and excludable",
+        "D": "Asymmetric information"
+      },
+      "answer": "C",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-market-failure-q15",
+      "text": "What allows a nation's courts to intervene in a market to address externalities?",
+      "options": {
+        "A": "Protocols.",
+        "B": "Lawsuits.",
+        "C": "Command-and-control regulations.",
+        "D": "Open access property"
+      },
+      "answer": "B",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-market-failure-q16",
+      "text": "The meaning of \"reciprocal externalities\" is:",
+      "options": {
+        "A": "Externalities that affect only the producer",
+        "B": "A situation where both parties involved in a transaction impose externalities on each other",
+        "C": "Externalities that occur in a one-way relationship",
+        "D": "Externalities that are ignored by the market"
+      },
+      "answer": "B",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

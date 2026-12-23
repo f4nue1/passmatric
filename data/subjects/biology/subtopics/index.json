@@ -1,0 +1,261 @@
+{
+  "note": "Made by tools/check-content.py. Don't edit by hand: run the script after changing content.",
+  "subtopics": {
+    "biology-what-is-biology": {
+      "flashcards": 10,
+      "questions": 10
+    },
+    "biology-scientific-method": {
+      "flashcards": 6,
+      "questions": 16
+    },
+    "biology-lab-tools": {
+      "flashcards": 10,
+      "questions": 12
+    },
+    "biology-discoveries": {
+      "flashcards": 12,
+      "questions": 11
+    },
+    "biology-biology-technology": {
+      "flashcards": 10,
+      "questions": 11
+    },
+    "biology-applications": {
+      "flashcards": 10,
+      "questions": 13
+    },
+    "biology-characteristics-of-life": {
+      "flashcards": 9,
+      "questions": 14
+    },
+    "biology-taxonomy": {
+      "flashcards": 10,
+      "questions": 12
+    },
+    "biology-five-kingdoms": {
+      "flashcards": 12,
+      "questions": 10
+    },
+    "biology-cell-theory": {
+      "flashcards": 11,
+      "questions": 11
+    },
+    "biology-cell-structure": {
+      "flashcards": 11,
+      "questions": 24
+    },
+    "biology-cell-environment": {
+      "flashcards": 10,
+      "questions": 16
+    },
+    "biology-water-ions": {
+      "flashcards": 12,
+      "questions": 18
+    },
+    "biology-organic-molecules": {
+      "flashcards": 12,
+      "questions": 16
+    },
+    "biology-enzymes": {
+      "flashcards": 11,
+      "questions": 15
+    },
+    "biology-enzyme-factors": {
+      "flashcards": 10,
+      "questions": 15
+    },
+    "biology-photosynthesis": {
+      "flashcards": 13,
+      "questions": 40
+    },
+    "biology-cellular-respiration": {
+      "flashcards": 10,
+      "questions": 43
+    },
+    "biology-cell-division": {
+      "flashcards": 11,
+      "questions": 13
+    },
+    "biology-dna-protein-synthesis": {
+      "flashcards": 12,
+      "questions": 13
+    },
+    "biology-mendelian-inheritance": {
+      "flashcards": 10,
+      "questions": 12
+    },
+    "biology-non-mendelian": {
+      "flashcards": 11,
+      "questions": 11
+    },
+    "biology-applied-genetics": {
+      "flashcards": 13,
+      "questions": 13
+    },
+    "biology-bacteria-archaea": {
+      "flashcards": 11,
+      "questions": 19
+    },
+    "biology-fungi-protozoa": {
+      "flashcards": 13,
+      "questions": 15
+    },
+    "biology-viruses": {
+      "flashcards": 11,
+      "questions": 13
+    },
+    "biology-microbes-disease": {
+      "flashcards": 12,
+      "questions": 19
+    },
+    "biology-uses-of-microbes": {
+      "flashcards": 11,
+      "questions": 18
+    },
+    "biology-plant-groups": {
+      "flashcards": 11,
+      "questions": 12
+    },
+    "biology-plant-structure": {
+      "flashcards": 10,
+      "questions": 11
+    },
+    "biology-plant-reproduction": {
+      "flashcards": 13,
+      "questions": 11
+    },
+    "biology-plant-transport": {
+      "flashcards": 12,
+      "questions": 13
+    },
+    "biology-animal-groups": {
+      "flashcards": 12,
+      "questions": 14
+    },
+    "biology-animal-reproduction-behaviour": {
+      "flashcards": 10,
+      "questions": 13
+    },
+    "biology-homeostasis": {
+      "flashcards": 13,
+      "questions": 12
+    },
+    "biology-nutrition": {
+      "flashcards": 12,
+      "questions": 11
+    },
+    "biology-malnutrition": {
+      "flashcards": 11,
+      "questions": 11
+    },
+    "biology-substance-abuse": {
+      "flashcards": 10,
+      "questions": 13
+    },
+    "biology-diseases": {
+      "flashcards": 11,
+      "questions": 10
+    },
+    "biology-digestive-system": {
+      "flashcards": 12,
+      "questions": 13
+    },
+    "biology-circulatory-system": {
+      "flashcards": 12,
+      "questions": 14
+    },
+    "biology-breathing-system": {
+      "flashcards": 11,
+      "questions": 12
+    },
+    "biology-excretory-system": {
+      "flashcards": 13,
+      "questions": 10
+    },
+    "biology-immune-system": {
+      "flashcards": 11,
+      "questions": 13
+    },
+    "biology-musculoskeletal": {
+      "flashcards": 13,
+      "questions": 13
+    },
+    "biology-nervous-system": {
+      "flashcards": 13,
+      "questions": 11
+    },
+    "biology-sense-organs": {
+      "flashcards": 13,
+      "questions": 11
+    },
+    "biology-endocrine-system": {
+      "flashcards": 12,
+      "questions": 11
+    },
+    "biology-asexual-reproduction": {
+      "flashcards": 10,
+      "questions": 12
+    },
+    "biology-human-reproductive-system": {
+      "flashcards": 12,
+      "questions": 13
+    },
+    "biology-menstrual-cycle-pregnancy": {
+      "flashcards": 12,
+      "questions": 12
+    },
+    "biology-family-planning-stis": {
+      "flashcards": 12,
+      "questions": 12
+    },
+    "biology-evolution-theories": {
+      "flashcards": 9,
+      "questions": 22
+    },
+    "biology-evolution-mechanisms": {
+      "flashcards": 11,
+      "questions": 12
+    },
+    "biology-human-evolution": {
+      "flashcards": 11,
+      "questions": 12
+    },
+    "biology-ecology-basics": {
+      "flashcards": 9,
+      "questions": 21
+    },
+    "biology-ecological-relationships": {
+      "flashcards": 9,
+      "questions": 16
+    },
+    "biology-energy-flow": {
+      "flashcards": 13,
+      "questions": 19
+    },
+    "biology-nutrient-cycles": {
+      "flashcards": 12,
+      "questions": 14
+    },
+    "biology-population-ecology": {
+      "flashcards": 10,
+      "questions": 28
+    },
+    "biology-conservation": {
+      "flashcards": 12,
+      "questions": 17
+    },
+    "biology-human-impact": {
+      "flashcards": 11,
+      "questions": 25
+    },
+    "biology-climate-causes-effects": {
+      "flashcards": 11,
+      "questions": 14
+    },
+    "biology-climate-conventions": {
+      "flashcards": 9,
+      "questions": 10
+    }
+  }
+}

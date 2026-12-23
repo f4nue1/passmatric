@@ -1,0 +1,243 @@
+{
+  "id": "biology-nervous-system",
+  "summary": "The nervous system: neurones, nerve impulses, synapses, reflex arcs, the brain and spinal cord, and disorders.",
+  "keyPoints": [
+    "The central nervous system (CNS) is the brain and spinal cord; the peripheral nervous system connects it to the body.",
+    "Neurones: sensory (receptor → CNS), relay (inside CNS), motor (CNS → effector).",
+    "A nerve impulse is an electrical signal; a synapse passes it chemically using neurotransmitters.",
+    "A reflex arc gives a rapid automatic response: receptor → sensory neurone → relay → motor neurone → effector.",
+    "Brain: cerebrum (thinking, voluntary actions, senses), cerebellum (balance, coordination), medulla (breathing, heart rate)."
+  ],
+  "notes": [
+    {
+      "heading": "Neurones and impulses",
+      "body": "A neurone has a cell body, dendrites and an axon. The myelin sheath insulates the axon and speeds up impulses. At rest the inside of the axon is negative; an impulse is a wave of depolarisation (action potential) caused by Na⁺ moving in, followed by K⁺ moving out.",
+      "image": "assets/images/notes/biology/motor-neurone.svg"
+    },
+    {
+      "heading": "Synapses",
+      "body": "The impulse reaches the axon end → neurotransmitter (e.g. acetylcholine) is released → diffuses across the gap → binds receptors on the next neurone → new impulse. Synapses make transmission one-way. Many drugs act at synapses."
+    },
+    {
+      "heading": "Brain and disorders",
+      "body": "The hypothalamus controls temperature and hormones. The autonomic system (sympathetic: 'fight or flight'; parasympathetic: 'rest and digest') controls involuntary actions.\nDisorders: epilepsy, meningitis, stroke, Parkinson's disease, Alzheimer's disease, spinal injury."
+    },
+    {
+      "heading": "Organisation of the nervous system",
+      "body": "- **Central nervous system (CNS)**: brain and spinal cord.\n- **Peripheral nervous system (PNS)**: nerves connecting the CNS to the body.\n  - **Somatic**: voluntary control of skeletal muscles.\n  - **Autonomic**: involuntary — **sympathetic** ('fight or flight': faster heart, dilated pupils) and **parasympathetic** ('rest and digest').\n\n**Types of neurones**:\n- **Sensory**: carry impulses from **receptors** to the CNS.\n- **Relay (intermediate)**: in the CNS, connect sensory and motor neurones.\n- **Motor**: carry impulses from the CNS to **effectors** (muscles, glands).\n\n**Neurone structure**: cell body, **dendrites** (receive), **axon** (carries impulse away), **myelin sheath** (insulates, speeds impulse — jumps between nodes of Ranvier)."
+    },
+    {
+      "heading": "Reflex arcs and parts of the brain",
+      "body": "**Reflex action**: rapid, automatic, involuntary response that protects the body (e.g. pulling the hand from a hot stove, blinking, knee-jerk, pupil reflex).\n\n**Reflex arc**: **stimulus** → **receptor** → **sensory neurone** → **relay neurone** (spinal cord) → **motor neurone** → **effector** (muscle) → **response**. The brain is not involved in the initial response, making it fast.\n\n**Brain regions**:\n- **Cerebrum**: largest part; thinking, memory, intelligence, voluntary movement, senses, speech.\n- **Cerebellum**: balance, posture and muscle coordination.\n- **Medulla oblongata**: involuntary actions — heartbeat, breathing, blood pressure.\n- **Hypothalamus**: body temperature, thirst, hunger; controls the pituitary gland.\n\n**Disorders**: epilepsy, stroke, Parkinson's disease, meningitis, Alzheimer's disease."
+    },
+    {
+      "heading": "How a nerve impulse travels",
+      "body": "**Neurones** (nerve cells) carry electrical **impulses**.\n- **Sensory neurones** carry impulses from **receptors** to the central nervous system (CNS).\n- **Relay (intermediate) neurones** are inside the CNS and connect sensory and motor neurones.\n- **Motor neurones** carry impulses from the CNS to **effectors** (muscles and glands).\n\n**Structure**: a **cell body** (nucleus), **dendrites** (receive impulses), a long **axon** (carries impulses away), and often a **myelin sheath** (fatty insulation made by Schwann cells) with gaps called **nodes of Ranvier**.\n\n**The impulse**:\n- At rest, the inside of the axon is negative compared with the outside (**resting potential**, about −70 mV), maintained by the **sodium–potassium pump** (uses ATP).\n- A stimulus opens sodium channels; Na⁺ rushes in and the inside becomes positive — an **action potential**. This spreads along the axon like a wave; then K⁺ moves out to restore the resting state.\n- Impulses follow the **all-or-nothing** rule: a stronger stimulus produces more frequent impulses, not bigger ones.\n- In **myelinated** neurones the impulse jumps from node to node (**saltatory conduction**), reaching up to about **120 m/s** — much faster than unmyelinated fibres (about 1 m/s).\n\n**Synapses**: the gap between two neurones.\n1. The impulse reaches the end of the axon.\n2. Vesicles release a **neurotransmitter** (e.g. acetylcholine) into the gap.\n3. It **diffuses** across and binds to **receptors** on the next neurone, starting a new impulse.\n4. Enzymes break down the neurotransmitter.\nSynapses ensure impulses travel in **one direction** only and allow integration. Many drugs act at synapses — caffeine and khat (stimulants), alcohol and sedatives (depressants), some pesticides and nerve gases (block the enzyme that removes acetylcholine)."
+    },
+    {
+      "heading": "Brain regions, the spinal cord and nervous disorders",
+      "body": "**Central nervous system (CNS)**: brain and spinal cord, protected by the skull, vertebrae, **meninges** (membranes) and **cerebrospinal fluid**.\n**Peripheral nervous system (PNS)**: nerves connecting the CNS to the body — the **somatic** system (voluntary actions) and the **autonomic** system (involuntary — heart rate, digestion), divided into **sympathetic** ('fight or flight') and **parasympathetic** ('rest and digest').\n\n**Brain regions**:\n- **Cerebrum** (largest, two hemispheres): thinking, memory, learning, speech, voluntary movement, interpreting senses. The left hemisphere controls the right side of the body and vice versa.\n- **Cerebellum**: balance, posture and coordination of smooth movement (affected by alcohol).\n- **Medulla oblongata**: controls automatic actions — **breathing**, **heart rate**, blood pressure, swallowing, coughing, vomiting.\n- **Hypothalamus**: body temperature, water balance (ADH), hunger, thirst; links to the **pituitary gland**.\n\n**Reflex arc**: stimulus → receptor → sensory neurone → relay neurone (in the spinal cord) → motor neurone → effector → response. Reflexes are **fast, automatic and protective** (withdrawing a hand from a hot *mitad*, blinking, knee-jerk, pupil reflex). The brain is informed but is not needed to start the response.\n\n**Voluntary vs reflex actions**: voluntary actions are conscious, slower, learned and involve the cerebrum.\n\n**Disorders**:\n- **Epilepsy**: sudden bursts of abnormal brain activity causing seizures; treatable with medicine — in a seizure, protect the person's head and do not put anything in their mouth.\n- **Stroke**: blood supply to part of the brain is blocked or bleeds.\n- **Meningitis**: infection of the meninges (bacterial forms are an emergency; vaccines available).\n- **Paralysis** from spinal cord injury; **Parkinson's disease**; **Alzheimer's** (dementia); **polio** (damages motor neurones).\n- **Mental illnesses** such as depression and schizophrenia are disorders of brain function and can be treated."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-nervous-system-fc1",
+      "front": "Central nervous system",
+      "back": "Brain and spinal cord."
+    },
+    {
+      "id": "biology-nervous-system-fc2",
+      "front": "Sensory neurone",
+      "back": "Carries impulses from receptors to the CNS."
+    },
+    {
+      "id": "biology-nervous-system-fc3",
+      "front": "Motor neurone",
+      "back": "Carries impulses from the CNS to effectors."
+    },
+    {
+      "id": "biology-nervous-system-fc4",
+      "front": "Reflex action",
+      "back": "A rapid, automatic response to a stimulus."
+    },
+    {
+      "id": "biology-nervous-system-fc5",
+      "front": "Synapse",
+      "back": "The junction between two neurones."
+    },
+    {
+      "id": "biology-nervous-system-fc6",
+      "front": "Function of the myelin sheath",
+      "back": "Insulates the axon and speeds up impulses."
+    },
+    {
+      "id": "biology-nervous-system-fc7",
+      "front": "Part of the brain for balance",
+      "back": "Cerebellum."
+    },
+    {
+      "id": "biology-nervous-system-fc8",
+      "front": "Part of the brain controlling breathing and heart rate",
+      "back": "Medulla oblongata."
+    },
+    {
+      "id": "biology-nervous-system-fc9",
+      "front": "CNS consists of",
+      "back": "Brain and spinal cord."
+    },
+    {
+      "id": "biology-nervous-system-fc10",
+      "front": "Neurone carrying impulses to muscles",
+      "back": "Motor neurone."
+    },
+    {
+      "id": "biology-nervous-system-fc11",
+      "front": "Function of myelin sheath",
+      "back": "Insulates and speeds up impulses."
+    },
+    {
+      "id": "biology-nervous-system-fc12",
+      "front": "Brain part for balance",
+      "back": "Cerebellum."
+    },
+    {
+      "id": "biology-nervous-system-fc13",
+      "front": "Reflex arc order",
+      "back": "Receptor → sensory → relay → motor → effector."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Pulling your hand away from a hot object is a:",
+      "options": {
+        "A": "reflex action",
+        "B": "voluntary action",
+        "C": "learned action",
+        "D": "hormonal response"
+      },
+      "answer": "A",
+      "explanation": "It is fast and automatic.",
+      "id": "biology-nervous-system-q1"
+    },
+    {
+      "text": "The correct order of a reflex arc is:",
+      "options": {
+        "A": "receptor → motor → relay → sensory → effector",
+        "B": "receptor → sensory → relay → motor → effector",
+        "C": "effector → motor → relay → sensory → receptor",
+        "D": "sensory → receptor → motor → effector"
+      },
+      "answer": "B",
+      "explanation": "Signals go in through sensory and out through motor neurones.",
+      "id": "biology-nervous-system-q2"
+    },
+    {
+      "text": "Which part of the brain coordinates balance?",
+      "options": {
+        "A": "Cerebrum",
+        "B": "Medulla",
+        "C": "Hypothalamus",
+        "D": "Cerebellum"
+      },
+      "answer": "D",
+      "explanation": "The cerebellum controls coordination.",
+      "id": "biology-nervous-system-q3"
+    },
+    {
+      "text": "Impulses cross a synapse by:",
+      "options": {
+        "A": "electrical current",
+        "B": "blood flow",
+        "C": "neurotransmitter chemicals",
+        "D": "hormones"
+      },
+      "answer": "C",
+      "explanation": "Neurotransmitters diffuse across the gap.",
+      "id": "biology-nervous-system-q4"
+    },
+    {
+      "text": "Which neurone carries impulses to a muscle?",
+      "options": {
+        "A": "Motor",
+        "B": "Sensory",
+        "C": "Relay",
+        "D": "Receptor"
+      },
+      "answer": "A",
+      "explanation": "Motor neurones go to effectors.",
+      "id": "biology-nervous-system-q5"
+    },
+    {
+      "text": "Which part of the brain controls balance?",
+      "options": {
+        "A": "Cerebrum",
+        "B": "Cerebellum",
+        "C": "Medulla",
+        "D": "Hypothalamus"
+      },
+      "answer": "B",
+      "explanation": "Coordination.",
+      "id": "biology-nervous-system-q6"
+    },
+    {
+      "text": "Heartbeat and breathing are controlled by the:",
+      "options": {
+        "A": "cerebrum",
+        "B": "cerebellum",
+        "C": "spinal cord only",
+        "D": "medulla oblongata"
+      },
+      "answer": "D",
+      "explanation": "Involuntary centre.",
+      "id": "biology-nervous-system-q7"
+    },
+    {
+      "text": "In a reflex arc, the relay neurone is located in the:",
+      "options": {
+        "A": "muscle",
+        "B": "skin",
+        "C": "spinal cord",
+        "D": "eye"
+      },
+      "answer": "C",
+      "explanation": "CNS.",
+      "id": "biology-nervous-system-q8"
+    },
+    {
+      "text": "Which is a reflex action?",
+      "options": {
+        "A": "Blinking when dust enters the eye",
+        "B": "Writing",
+        "C": "Reading",
+        "D": "Walking to school"
+      },
+      "answer": "A",
+      "explanation": "Automatic.",
+      "id": "biology-nervous-system-q9"
+    },
+    {
+      "text": "Sensory neurones carry impulses:",
+      "options": {
+        "A": "from CNS to muscles",
+        "B": "between muscles",
+        "C": "from receptors to the CNS",
+        "D": "to glands only"
+      },
+      "answer": "C",
+      "explanation": "Sensory.",
+      "id": "biology-nervous-system-q10"
+    },
+    {
+      "text": "The 'fight or flight' response is controlled by the:",
+      "options": {
+        "A": "parasympathetic system",
+        "B": "sympathetic system",
+        "C": "somatic system",
+        "D": "cerebellum"
+      },
+      "answer": "B",
+      "explanation": "Sympathetic.",
+      "id": "biology-nervous-system-q11"
+    }
+  ]
+}

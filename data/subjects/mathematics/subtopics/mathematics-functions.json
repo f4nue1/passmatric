@@ -1,0 +1,403 @@
+{
+  "id": "mathematics-functions",
+  "summary": "Functions, the vertical line test, domain and range, notation f(x), and types of functions (one-to-one, onto, linear, quadratic, absolute value, signum, greatest integer).",
+  "keyPoints": [
+    "A function assigns each element of the domain exactly one element of the range.",
+    "Vertical line test: a graph is a function if no vertical line cuts it more than once.",
+    "One-to-one (injective): different inputs give different outputs (horizontal line test).",
+    "Onto (surjective): every element of the codomain is an output; bijective = one-to-one and onto.",
+    "Special functions: linear f(x) = mx + b, quadratic, absolute value |x|, signum sgn(x), greatest integer ⌊x⌋."
+  ],
+  "notes": [
+    {
+      "heading": "Domain of formulas",
+      "body": "Exclude values that make a denominator zero or put a negative number under an even root. f(x) = √(x − 2): domain x ≥ 2. g(x) = 1/(x − 3): x ≠ 3."
+    },
+    {
+      "heading": "Quadratic functions",
+      "body": "f(x) = ax² + bx + c has vertex at x = −b/2a. If a > 0 it opens up (minimum); if a < 0 it opens down (maximum).\nf(x) = a(x − h)² + k has vertex (h, k)."
+    },
+    {
+      "heading": "Even and odd functions",
+      "body": "Even: f(−x) = f(x) (symmetric about the y-axis, e.g. x²). Odd: f(−x) = −f(x) (symmetric about the origin, e.g. x³)."
+    },
+    {
+      "heading": "Function notation and the vertical line test",
+      "body": "A **function** assigns to each element of the domain **exactly one** element of the range.\n- **Vertical line test**: a graph is a function if no vertical line cuts it more than once.\n- Types of mapping: one-to-one (injective) ✓, many-to-one ✓, one-to-many ✗ (not a function).\n\nNotation: f(x) = 2x + 3 → f(4) = 11; f(a + 1) = 2a + 5.\n\n**Onto (surjective)**: every element of the codomain is used. **Bijective** = one-to-one and onto (has an inverse)."
+    },
+    {
+      "heading": "Types of functions and their graphs",
+      "body": "- **Linear**: f(x) = mx + c — straight line.\n- **Quadratic**: f(x) = ax² + bx + c — parabola; vertex at x = −b/2a; opens up if a > 0.\n- **Cubic**: f(x) = ax³ + ... — S-shaped.\n- **Absolute value**: f(x) = |x| — V-shaped, vertex (0, 0).\n- **Square root**: f(x) = √x — starts at (0, 0), domain x ≥ 0.\n- **Reciprocal**: f(x) = 1/x — hyperbola, asymptotes x = 0 and y = 0.\n- **Piecewise**: different rules on different intervals.\n- **Step (greatest integer)**: f(x) = ⌊x⌋ — e.g. ⌊2.7⌋ = 2, ⌊−1.3⌋ = −2.\n\nVertex form: f(x) = a(x − h)² + k with vertex (h, k)."
+    },
+    {
+      "heading": "Domain and range of common functions",
+      "body": "A **function** f: A → B assigns to each element of the domain A **exactly one** element of B. The set of actual outputs is the **range** (a subset of the codomain B).\n\n**Finding the natural domain** — exclude values that cause problems:\n1. **Division by zero**: f(x) = 3/(x² − 4) → x ≠ ±2.\n2. **Even roots of negatives**: f(x) = √(5 − x) → 5 − x ≥ 0 → x ≤ 5.\n3. **Logarithms of non-positive numbers**: f(x) = log(x + 1) → x > −1.\n4. Combined: f(x) = √(x + 2)/(x − 3) → x ≥ −2 and x ≠ 3 → [−2, 3) ∪ (3, ∞).\n\n**Finding the range**:\n- Linear f(x) = 2x + 1 (domain ℝ) → range ℝ.\n- Quadratic f(x) = x² − 4x + 7 = (x − 2)² + 3 → minimum 3 → range [3, ∞).\n- f(x) = −2(x + 1)² + 5 → maximum 5 → range (−∞, 5].\n- f(x) = √x + 2 → range [2, ∞).\n- f(x) = 1/x → range ℝ \\ {0}.\n- Restricted domain: f(x) = 3x − 1 on [0, 4] → range [−1, 11].\n\n**Evaluating**: if f(x) = x² − 3x, then f(−2) = 4 + 6 = 10, and f(a + 1) = (a + 1)² − 3(a + 1) = a² − a − 2.\n\n**Difference quotient** (used later in calculus): [f(x + h) − f(x)]/h. For f(x) = x²: (2xh + h²)/h = 2x + h.\n\n**Piecewise functions**: f(x) = { x + 1 if x < 0; x² if x ≥ 0 }. Then f(−3) = −2 and f(2) = 4. Always check which piece applies before substituting."
+    },
+    {
+      "heading": "One-to-one, onto and transformations of graphs",
+      "body": "**One-to-one (injective)**: different inputs give different outputs; passes the **horizontal line test**. f(x) = 2x + 3 is one-to-one; f(x) = x² on ℝ is not (f(2) = f(−2)).\n**Onto (surjective)**: every element of the codomain is an output. f: ℝ → ℝ, f(x) = x² is not onto (no x gives −1).\n**Bijective**: both one-to-one and onto — only these have inverse functions.\n\n**Transformations of y = f(x)**:\n- y = f(x) + k: shift **up** k (down if k < 0).\n- y = f(x − h): shift **right** h. (y = f(x + 3) moves the graph 3 units **left** — a common trap.)\n- y = −f(x): reflect in the **x-axis**.\n- y = f(−x): reflect in the **y-axis**.\n- y = a·f(x): vertical stretch by factor a.\n- y = f(bx): horizontal compression by factor b.\n\n**Example**: y = −(x − 2)² + 3 is y = x² shifted 2 right, reflected in the x-axis, then shifted 3 up: vertex (2, 3), opening down.\n\n**Even and odd functions**:\n- Even: f(−x) = f(x); symmetric about the y-axis (x², cos x, |x|).\n- Odd: f(−x) = −f(x); symmetric about the origin (x³, sin x, 1/x).\n- f(x) = x³ + x² is neither.\n\n**Increasing/decreasing**: f is increasing on an interval if x₁ < x₂ ⇒ f(x₁) < f(x₂). The parabola y = (x − 2)² decreases on (−∞, 2] and increases on [2, ∞).\n\n**Zeros of a function** are the x-intercepts: solve f(x) = 0. The y-intercept is f(0)."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Vertex",
+      "formula": "x = −b/(2a)",
+      "where": "for f(x) = ax² + bx + c"
+    },
+    {
+      "name": "Vertex form",
+      "formula": "f(x) = a(x − h)² + k",
+      "where": "vertex (h, k)"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Find the vertex and range of f(x) = x² − 6x + 5.",
+      "solution": "x = −b/2a = 6/2 = 3; f(3) = 9 − 18 + 5 = −4. Vertex (3, −4). Opens upward, so range y ≥ −4."
+    },
+    {
+      "question": "If f(x) = 3x² − 2x, find f(−2) and f(x + 1).",
+      "solution": "f(−2) = 12 + 4 = 16.\nf(x + 1) = 3(x + 1)² − 2(x + 1) = 3x² + 6x + 3 − 2x − 2 = 3x² + 4x + 1."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-functions-fc1",
+      "front": "Function",
+      "back": "Each input has exactly one output."
+    },
+    {
+      "id": "mathematics-functions-fc2",
+      "front": "Vertical line test",
+      "back": "A graph is a function if no vertical line meets it more than once."
+    },
+    {
+      "id": "mathematics-functions-fc3",
+      "front": "One-to-one function",
+      "back": "Different inputs give different outputs."
+    },
+    {
+      "id": "mathematics-functions-fc4",
+      "front": "Domain of √(x − 5)",
+      "back": "x ≥ 5."
+    },
+    {
+      "id": "mathematics-functions-fc5",
+      "front": "Vertex x-coordinate of ax² + bx + c",
+      "back": "x = −b/2a."
+    },
+    {
+      "id": "mathematics-functions-fc6",
+      "front": "⌊2.7⌋",
+      "back": "2."
+    },
+    {
+      "id": "mathematics-functions-fc7",
+      "front": "Even function",
+      "back": "f(−x) = f(x)."
+    },
+    {
+      "id": "mathematics-functions-fc8",
+      "front": "Odd function",
+      "back": "f(−x) = −f(x); symmetric about the origin."
+    },
+    {
+      "id": "mathematics-functions-fc9",
+      "front": "⌊−1.3⌋",
+      "back": "−2."
+    }
+  ],
+  "questions": [
+    {
+      "text": "If f(x) = 2x² − 3x + 1, then f(−1) =",
+      "options": {
+        "A": "0",
+        "B": "−4",
+        "C": "2",
+        "D": "6"
+      },
+      "answer": "D",
+      "explanation": "2 + 3 + 1 = 6.",
+      "id": "mathematics-functions-q1"
+    },
+    {
+      "text": "The domain of f(x) = 1/(x² − 4) is:",
+      "options": {
+        "A": "x ≠ ±2",
+        "B": "all real x",
+        "C": "x ≠ 2",
+        "D": "x > 2"
+      },
+      "answer": "A",
+      "explanation": "x² − 4 = 0 at x = ±2.",
+      "id": "mathematics-functions-q2"
+    },
+    {
+      "text": "The vertex of f(x) = x² − 6x + 5 is:",
+      "options": {
+        "A": "(−3, 32)",
+        "B": "(3, −4)",
+        "C": "(3, 4)",
+        "D": "(6, 5)"
+      },
+      "answer": "B",
+      "explanation": "x = 3, f(3) = 9 − 18 + 5 = −4.",
+      "id": "mathematics-functions-q3"
+    },
+    {
+      "text": "Which function is odd?",
+      "options": {
+        "A": "x³",
+        "B": "x²",
+        "C": "|x|",
+        "D": "x² + 1"
+      },
+      "answer": "A",
+      "explanation": "(−x)³ = −x³.",
+      "id": "mathematics-functions-q4"
+    },
+    {
+      "text": "⌊−1.5⌋ equals:",
+      "options": {
+        "A": "−1",
+        "B": "1",
+        "C": "−1.5",
+        "D": "−2"
+      },
+      "answer": "D",
+      "explanation": "The greatest integer ≤ −1.5 is −2.",
+      "id": "mathematics-functions-q5"
+    },
+    {
+      "text": "The range of f(x) = −x² + 4 is:",
+      "options": {
+        "A": "y ≥ 4",
+        "B": "all real y",
+        "C": "y ≤ 4",
+        "D": "y ≥ 0"
+      },
+      "answer": "C",
+      "explanation": "Maximum value 4.",
+      "id": "mathematics-functions-q6"
+    },
+    {
+      "text": "If f(x) = 4x − 1, f(3) =",
+      "options": {
+        "A": "12",
+        "B": "13",
+        "C": "11",
+        "D": "7"
+      },
+      "answer": "C",
+      "explanation": "12 − 1.",
+      "id": "mathematics-functions-q7"
+    },
+    {
+      "text": "The vertex of f(x) = (x − 2)² + 5 is:",
+      "options": {
+        "A": "(2, 5)",
+        "B": "(−2, 5)",
+        "C": "(2, −5)",
+        "D": "(5, 2)"
+      },
+      "answer": "A",
+      "explanation": "Vertex form.",
+      "id": "mathematics-functions-q8"
+    },
+    {
+      "text": "Which is an odd function?",
+      "options": {
+        "A": "x²",
+        "B": "x³",
+        "C": "x² + 1",
+        "D": "|x|"
+      },
+      "answer": "B",
+      "explanation": "f(−x) = −f(x).",
+      "id": "mathematics-functions-q9"
+    },
+    {
+      "text": "The maximum value of f(x) = −x² + 4x + 1 is:",
+      "options": {
+        "A": "4",
+        "B": "1",
+        "C": "5",
+        "D": "3"
+      },
+      "answer": "C",
+      "explanation": "x = 2: −4 + 8 + 1.",
+      "id": "mathematics-functions-q10"
+    },
+    {
+      "text": "Which relation is NOT a function?",
+      "options": {
+        "A": "{(1, 2), (2, 3)}",
+        "B": "{(1, 5), (2, 5)}",
+        "C": "{(0, 0)}",
+        "D": "{(1, 2), (1, 3)}"
+      },
+      "answer": "D",
+      "explanation": "1 maps to two values.",
+      "id": "mathematics-functions-q11"
+    },
+    {
+      "text": "⌊3.9⌋ equals:",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "3.9",
+        "D": "−4"
+      },
+      "answer": "A",
+      "explanation": "Greatest integer ≤ 3.9.",
+      "id": "mathematics-functions-q12"
+    },
+    {
+      "id": "mathematics-functions-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q17.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-functions-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q25.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-functions-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q26.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-functions-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q53.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-functions-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q18.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-functions-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q41.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-functions-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q58.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "(f · g)(x) is the product f(x)g(x). Reading g(x) = 3/(x − 1) (which is why x ≠ 1): (2x − 2) × 3/(x − 1) = 2(x − 1) × 3/(x − 1) = 6.",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-functions-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q9.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-functions-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q58.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "√(x − 1) takes the values 1, √2, 2 and √5 at x = 2, 3, 5 and 6.",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-functions-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q52.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "mathematics-functions-q23",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q56.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

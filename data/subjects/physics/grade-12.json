@@ -1,0 +1,153 @@
+{
+  "subject": "physics",
+  "grade": 12,
+  "book": "Physics Student Textbook, Grade 12 (new curriculum)",
+  "units": [
+    {
+      "number": 1,
+      "title": "Application of Physics in Other Fields",
+      "sections": [
+        {
+          "number": "1.1",
+          "title": "Physics and Other Sciences"
+        },
+        {
+          "number": "1.2",
+          "title": "Physics and Engineering"
+        },
+        {
+          "number": "1.3",
+          "title": "Medical Physics"
+        },
+        {
+          "number": "1.4",
+          "title": "Physics and Defense Technology"
+        },
+        {
+          "number": "1.5",
+          "title": "Physics in Communication"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Two-Dimensional Motion",
+      "sections": [
+        {
+          "number": "2.1",
+          "title": "Projectile Motion"
+        },
+        {
+          "number": "2.2",
+          "title": "Rotational Motion"
+        },
+        {
+          "number": "2.3",
+          "title": "Rotational Dynamics"
+        },
+        {
+          "number": "2.4",
+          "title": "Planetary Motion and Kepler's Laws"
+        },
+        {
+          "number": "2.5",
+          "title": "Newton's Law of Universal Gravitation"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Fluid Mechanics",
+      "sections": [
+        {
+          "number": "3.1",
+          "title": "Fluid Statics"
+        },
+        {
+          "number": "3.2",
+          "title": "Pressure in Fluids at Rest"
+        },
+        {
+          "number": "3.3",
+          "title": "Archimedes' Principle"
+        },
+        {
+          "number": "3.4",
+          "title": "Fluid Flow"
+        },
+        {
+          "number": "3.5",
+          "title": "Safety and High Pressure"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Electromagnetism",
+      "sections": [
+        {
+          "number": "4.1",
+          "title": "Magnets and Magnetic Field"
+        },
+        {
+          "number": "4.2",
+          "title": "Magnetic Field Lines"
+        },
+        {
+          "number": "4.3",
+          "title": "Current and Magnetism"
+        },
+        {
+          "number": "4.4",
+          "title": "Electromagnetic Induction"
+        },
+        {
+          "number": "4.5",
+          "title": "Faraday's Law of Electromagnetic Induction"
+        },
+        {
+          "number": "4.6",
+          "title": "Transformers"
+        },
+        {
+          "number": "4.7",
+          "title": "Application and Safety"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Basics of Electronics",
+      "sections": [
+        {
+          "number": "5.1",
+          "title": "Semiconductors"
+        },
+        {
+          "number": "5.2",
+          "title": "Diodes and their Functions"
+        },
+        {
+          "number": "5.3",
+          "title": "Rectification"
+        },
+        {
+          "number": "5.4",
+          "title": "Transistors and their Application"
+        },
+        {
+          "number": "5.5",
+          "title": "Integrated Circuits"
+        },
+        {
+          "number": "5.6",
+          "title": "Logic Gates and Logic Circuits"
+        },
+        {
+          "number": "5.7",
+          "title": "Application of Electronics"
+        }
+      ]
+    }
+  ]
+}

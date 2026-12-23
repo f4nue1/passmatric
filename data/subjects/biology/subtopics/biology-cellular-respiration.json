@@ -1,0 +1,641 @@
+{
+  "id": "biology-cellular-respiration",
+  "summary": "Cellular metabolism and respiration: ATP, aerobic respiration (glycolysis, Krebs cycle, electron transport), anaerobic respiration and fermentation.",
+  "keyPoints": [
+    "Respiration releases energy from food as ATP in every living cell.",
+    "Aerobic: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + about 36–38 ATP.",
+    "Stages: glycolysis (cytoplasm, 2 ATP), Krebs cycle (mitochondrial matrix), electron transport chain (inner membrane, most ATP).",
+    "Anaerobic in animals: glucose → lactic acid (2 ATP), causing muscle fatigue and oxygen debt.",
+    "Anaerobic in yeast and plants: glucose → ethanol + CO₂ (alcoholic fermentation), used in brewing and baking."
+  ],
+  "notes": [
+    {
+      "heading": "ATP and metabolism",
+      "body": "Metabolism = anabolism (building, e.g. protein synthesis) + catabolism (breaking down, e.g. respiration). ATP (adenosine triphosphate) is the energy currency: ATP → ADP + Pᵢ releases energy for muscle contraction, active transport and synthesis."
+    },
+    {
+      "heading": "Aerobic stages",
+      "body": "1. Glycolysis: glucose (6C) → 2 pyruvate (3C), net 2 ATP and 2 NADH, no oxygen needed.\n2. Link reaction: pyruvate → acetyl-CoA + CO₂.\n3. Krebs cycle: acetyl-CoA is oxidised, releasing CO₂, NADH, FADH₂ and some ATP.\n4. Electron transport chain: NADH and FADH₂ give electrons; oxygen is the final electron acceptor, forming water; most ATP is made by oxidative phosphorylation."
+    },
+    {
+      "heading": "Anaerobic respiration",
+      "body": "Gives much less energy. During hard exercise muscles make lactic acid; afterwards extra oxygen (oxygen debt) is needed to break it down. Yeast fermentation is used in making injera, tella, tej, bread and ethanol fuel.\nRespiratory quotient RQ = CO₂ produced ÷ O₂ used (carbohydrate 1.0, fat about 0.7)."
+    },
+    {
+      "heading": "Overall equations and energy yield",
+      "body": "**Aerobic respiration** (with oxygen):\nC₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy (about **36–38 ATP** per glucose).\n\nStages:\n1. **Glycolysis** (cytoplasm): glucose → 2 pyruvate; net **2 ATP**; no oxygen needed.\n2. **Link reaction and Krebs cycle** (mitochondrial matrix): pyruvate broken down; CO₂ released; produces NADH and FADH₂ (and 2 ATP).\n3. **Electron transport chain** (inner mitochondrial membrane/cristae): uses oxygen as the final electron acceptor → water; makes most ATP (~32–34).\n\n**ATP** (adenosine triphosphate) is the energy currency of cells: ATP → ADP + Pᵢ releases energy for muscle contraction, active transport, protein synthesis, cell division and keeping warm."
+    },
+    {
+      "heading": "Anaerobic respiration and comparisons",
+      "body": "**Anaerobic respiration** (without oxygen) — only glycolysis; **2 ATP** per glucose.\n\n- **In muscles** (during vigorous exercise): glucose → **lactic acid** + energy. Lactic acid causes fatigue and cramps; creates an **oxygen debt** repaid by deep breathing after exercise.\n- **In yeast and plants** (alcoholic fermentation): glucose → **ethanol + CO₂** + energy. Used in brewing (*tella*, *tej*, beer) and baking (CO₂ makes dough rise — *injera* batter fermentation also involves microbes).\n\n**Comparison**:\n- Aerobic: needs O₂; complete breakdown; 36–38 ATP; products CO₂ + H₂O; mitochondria.\n- Anaerobic: no O₂; incomplete breakdown; 2 ATP; products lactic acid or ethanol + CO₂; cytoplasm.\n\n**Respiration ≠ breathing**: breathing is gas exchange (ventilation); respiration is a chemical process in cells."
+    },
+    {
+      "heading": "Where each stage happens and what it produces",
+      "body": "**Aerobic respiration**: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy (about 2 870 kJ per mole of glucose, partly captured as **ATP**, the rest released as heat).\n\n**Stages**:\n1. **Glycolysis** — in the **cytoplasm**; does not need oxygen. Glucose (6C) is split into two **pyruvate** (3C) molecules. Net gain: **2 ATP** and 2 NADH.\n2. **Link reaction** — in the mitochondrial **matrix**. Each pyruvate loses CO₂ and becomes acetyl coenzyme A (2C); NADH is formed.\n3. **Krebs (citric acid) cycle** — in the **matrix**. Acetyl groups are completely broken down, releasing **CO₂**; produces NADH, FADH₂ and **2 ATP** (per glucose).\n4. **Oxidative phosphorylation (electron transport chain)** — on the **inner mitochondrial membrane (cristae)**. NADH and FADH₂ pass electrons along carriers, the energy pumps H⁺ ions, and ATP synthase makes about **34 ATP**. **Oxygen** is the final electron acceptor, combining with H⁺ to form **water**.\n\n**Total**: up to about **36–38 ATP** per glucose (often given as ~32 in newer books).\n\n**Mitochondrial adaptations**: the folded **cristae** give a large surface area for the electron transport chain; very active cells (muscle, sperm, liver, root hair) contain many mitochondria.",
+      "image": "assets/images/notes/biology/respiration-stages.svg"
+    },
+    {
+      "heading": "ATP and experiments on respiration",
+      "body": "**ATP (adenosine triphosphate)** is the cell's **energy currency**: ATP → ADP + phosphate releases energy for muscle contraction, active transport, protein synthesis, cell division, nerve impulses and maintaining body temperature. ATP is made continuously — a person recycles roughly their own body mass of ATP each day.\n\n**Experiments**:\n- **Germinating seeds** in a vacuum flask become warmer than boiled (dead) seeds → respiration releases **heat**. Seeds are disinfected so microbes don't respire.\n- **Limewater** turns milky when air exhaled from the lungs (or from respiring organisms) bubbles through it → **CO₂** is produced. Hydrogen carbonate indicator turns from red to yellow.\n- **Respirometer**: small organisms (maggots, germinating peas) in a sealed tube with soda lime (absorbs CO₂); as they use **oxygen**, a coloured liquid drop moves towards them. The distance moved per minute measures the rate of O₂ uptake.\n\n**Respiratory quotient (RQ)** = CO₂ produced ÷ O₂ used. Carbohydrate ≈ 1.0, protein ≈ 0.9, fat ≈ 0.7.\n\n**Respiration vs breathing**: respiration is a chemical process in every living cell; breathing (ventilation) is the movement of air in and out of the lungs.\n\n**Respiration vs photosynthesis**: respiration releases energy, uses O₂ and glucose, produces CO₂ and water, happens in all living cells all the time; photosynthesis stores energy, happens only in green cells in light."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Aerobic respiration",
+      "formula": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + ATP",
+      "where": ""
+    },
+    {
+      "name": "Respiratory quotient",
+      "formula": "RQ = CO₂ produced ÷ O₂ used",
+      "where": ""
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-cellular-respiration-fc1",
+      "front": "Equation for aerobic respiration",
+      "back": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy."
+    },
+    {
+      "id": "biology-cellular-respiration-fc2",
+      "front": "Site of glycolysis",
+      "back": "Cytoplasm."
+    },
+    {
+      "id": "biology-cellular-respiration-fc3",
+      "front": "Site of the Krebs cycle",
+      "back": "Mitochondrial matrix."
+    },
+    {
+      "id": "biology-cellular-respiration-fc4",
+      "front": "Final electron acceptor in the electron transport chain",
+      "back": "Oxygen."
+    },
+    {
+      "id": "biology-cellular-respiration-fc5",
+      "front": "Product of anaerobic respiration in muscles",
+      "back": "Lactic acid."
+    },
+    {
+      "id": "biology-cellular-respiration-fc6",
+      "front": "Products of fermentation in yeast",
+      "back": "Ethanol and carbon dioxide."
+    },
+    {
+      "id": "biology-cellular-respiration-fc7",
+      "front": "ATP yield of aerobic vs anaerobic respiration",
+      "back": "About 36–38 vs 2 per glucose."
+    },
+    {
+      "id": "biology-cellular-respiration-fc8",
+      "front": "Oxygen debt",
+      "back": "Extra oxygen needed after exercise to break down lactic acid."
+    },
+    {
+      "id": "biology-cellular-respiration-fc9",
+      "front": "ATP from aerobic respiration",
+      "back": "About 36–38 per glucose."
+    },
+    {
+      "id": "biology-cellular-respiration-fc10",
+      "front": "Products of anaerobic respiration in muscles",
+      "back": "Lactic acid."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Where does glycolysis take place?",
+      "options": {
+        "A": "Mitochondrial matrix",
+        "B": "Inner mitochondrial membrane",
+        "C": "Nucleus",
+        "D": "Cytoplasm"
+      },
+      "answer": "D",
+      "explanation": "It does not need mitochondria.",
+      "id": "biology-cellular-respiration-q1"
+    },
+    {
+      "text": "Which stage of aerobic respiration produces the most ATP?",
+      "options": {
+        "A": "Glycolysis",
+        "B": "Electron transport chain",
+        "C": "Link reaction",
+        "D": "Krebs cycle"
+      },
+      "answer": "B",
+      "explanation": "Oxidative phosphorylation produces most ATP.",
+      "id": "biology-cellular-respiration-q2"
+    },
+    {
+      "text": "Muscle cramps during hard exercise are due to build-up of:",
+      "options": {
+        "A": "ethanol",
+        "B": "glucose",
+        "C": "lactic acid",
+        "D": "carbon dioxide only"
+      },
+      "answer": "C",
+      "explanation": "Anaerobic respiration in muscles.",
+      "id": "biology-cellular-respiration-q3"
+    },
+    {
+      "text": "Bread dough rises because yeast produces:",
+      "options": {
+        "A": "oxygen",
+        "B": "lactic acid",
+        "C": "water",
+        "D": "carbon dioxide"
+      },
+      "answer": "D",
+      "explanation": "CO₂ gas bubbles expand the dough.",
+      "id": "biology-cellular-respiration-q4"
+    },
+    {
+      "text": "Net ATP gain from glycolysis per glucose is:",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "36",
+        "D": "38"
+      },
+      "answer": "A",
+      "explanation": "4 made, 2 used.",
+      "id": "biology-cellular-respiration-q5"
+    },
+    {
+      "text": "The respiratory quotient for carbohydrates is:",
+      "options": {
+        "A": "0.7",
+        "B": "1.0",
+        "C": "0.9",
+        "D": "1.5"
+      },
+      "answer": "B",
+      "explanation": "6 CO₂ ÷ 6 O₂ = 1.",
+      "id": "biology-cellular-respiration-q6"
+    },
+    {
+      "text": "Glycolysis takes place in the:",
+      "options": {
+        "A": "mitochondrion",
+        "B": "nucleus",
+        "C": "chloroplast",
+        "D": "cytoplasm"
+      },
+      "answer": "D",
+      "explanation": "Cytoplasm.",
+      "id": "biology-cellular-respiration-q7"
+    },
+    {
+      "text": "Anaerobic respiration in yeast produces:",
+      "options": {
+        "A": "ethanol and CO₂",
+        "B": "lactic acid",
+        "C": "oxygen",
+        "D": "glucose"
+      },
+      "answer": "A",
+      "explanation": "Fermentation.",
+      "id": "biology-cellular-respiration-q8"
+    },
+    {
+      "text": "Most ATP in aerobic respiration is made in the:",
+      "options": {
+        "A": "glycolysis stage",
+        "B": "electron transport chain",
+        "C": "cytoplasm",
+        "D": "Krebs cycle only"
+      },
+      "answer": "B",
+      "explanation": "Inner membrane.",
+      "id": "biology-cellular-respiration-q9"
+    },
+    {
+      "text": "The net ATP from anaerobic respiration of one glucose is:",
+      "options": {
+        "A": "36",
+        "B": "38",
+        "C": "2",
+        "D": "0"
+      },
+      "answer": "C",
+      "explanation": "Glycolysis.",
+      "id": "biology-cellular-respiration-q10"
+    },
+    {
+      "text": "Muscle fatigue during intense exercise is linked to:",
+      "options": {
+        "A": "ethanol",
+        "B": "glucose",
+        "C": "oxygen surplus",
+        "D": "lactic acid"
+      },
+      "answer": "D",
+      "explanation": "Lactic acid.",
+      "id": "biology-cellular-respiration-q11"
+    },
+    {
+      "text": "The final electron acceptor in aerobic respiration is:",
+      "options": {
+        "A": "oxygen",
+        "B": "carbon dioxide",
+        "C": "glucose",
+        "D": "ATP"
+      },
+      "answer": "A",
+      "explanation": "Forms water.",
+      "id": "biology-cellular-respiration-q12"
+    },
+    {
+      "id": "biology-cellular-respiration-q13",
+      "text": "Consider the following chemical reactions:\nReaction A: HR₂ + A —(enzyme E)→ H + AR₂\nReaction B: Ethanol + NAD⁺ —(enzyme F)→ Acetaldehyde + NADH + H⁺\nIn which classes of enzymes can enzymes \"E\" and \"F\" be grouped, respectively?",
+      "options": {
+        "A": "Oxidoreductases and transferases",
+        "B": "Lyases and hydrolases",
+        "C": "Hydrolases and lyases",
+        "D": "Transferases and oxidoreductases"
+      },
+      "answer": "D",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-cellular-respiration-q14",
+      "text": "Which of the following statements accurately describes a key difference between anabolism and catabolism?",
+      "options": {
+        "A": "Anabolism involves energy release, while catabolism requires energy input",
+        "B": "Anabolism is the breakdown of molecules, whereas catabolism is the synthesis of molecules.",
+        "C": "Anabolism builds complex molecules using energy, while catabolism breaks down complex molecules to release energy.",
+        "D": "Anabolism occurs only in plants, while catabolism occurs only in animals."
+      },
+      "answer": "C",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-cellular-respiration-q15",
+      "text": "Which one of the following is an example of catabolic process?",
+      "options": {
+        "A": "Protein synthesis",
+        "B": "Cellular respiration",
+        "C": "Photosynthesis",
+        "D": "fatty acid synthesis"
+      },
+      "answer": "B",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-cellular-respiration-q16",
+      "text": "In which parts of the cell, the reactions of cellular respiration occur?",
+      "options": {
+        "A": "Cytosol and mitochondria",
+        "B": "Cytoplasm and ribosome",
+        "C": "Cytosol and ribosome",
+        "D": "Mitochondria and chloroplast"
+      },
+      "answer": "A",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-cellular-respiration-q17",
+      "text": "Which of the following stages of aerobic cellular respiration produces the highest ATP?",
+      "options": {
+        "A": "Glycolysis",
+        "B": "Krebs cycle",
+        "C": "Electron transport",
+        "D": "Link reaction"
+      },
+      "answer": "C",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-cellular-respiration-q18",
+      "text": "Which of the following is not end product of pyruvate oxidation?",
+      "options": {
+        "A": "Acetyl CoA",
+        "B": "CO2",
+        "C": "NADH",
+        "D": "FADH2"
+      },
+      "answer": "D",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-cellular-respiration-q19",
+      "text": "Which of the following is the first stage of cellular respiration?",
+      "options": {
+        "A": "Krebs cycle",
+        "B": "Glycolysis",
+        "C": "Electron transport chain",
+        "D": "Fermentation"
+      },
+      "answer": "B",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-cellular-respiration-q20",
+      "text": "What is the primary purpose of glycolysis in cellular respiration?",
+      "options": {
+        "A": "To produce ATP and NADH from glucose",
+        "B": "To generate carbon dioxide and water",
+        "C": "To synthesize glucose from pyruvate",
+        "D": "To transport electrons to the ETC"
+      },
+      "answer": "A",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-cellular-respiration-q21",
+      "text": "Which of the following statements accurately describes the relationship between the Krebs cycle and the electron transport chain?",
+      "options": {
+        "A": "The electron transport chain occurs before the Krebs cycle in cellular respiration.",
+        "B": "The Krebs cycle produces ATP and water, while the electron transport chain does not.",
+        "C": "The Krebs cycle generates NADH and FADH2, which are used by the ETC to produce ATP.",
+        "D": "The Krebs cycle and electron transport chain are independent processes that do not interact."
+      },
+      "answer": "C",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-cellular-respiration-q22",
+      "text": "If a cell is undergoing anaerobic respiration due to a lack of oxygen, which of the following processes is most likely occurring?",
+      "options": {
+        "A": "Glucose is being synthesized from pyruvate",
+        "B": "The Krebs cycle is fully operational",
+        "C": "Glycolysis is followed by fermentation.",
+        "D": "The ETC is producing large amounts of ATP."
+      },
+      "answer": "C",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-cellular-respiration-q23",
+      "text": "Imagine you are designing an experiment to determine the efficiency of different substrates (like glucose, fatty acids, and proteins) in cellular respiration. Which combination of stages would you monitor to assess overall ATP production?",
+      "options": {
+        "A": "Glycolysis, Krebs cycle, and ETC",
+        "B": "Only the electron transport chain",
+        "C": "Only glycolysis",
+        "D": "Glycolysis and Krebs cycle"
+      },
+      "answer": "A",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-cellular-respiration-q24",
+      "text": "You are presented with two cells: one that primarily relies on aerobic respiration and another that relies on anaerobic respiration. Which statement best evaluates their efficiency in energy production?",
+      "options": {
+        "A": "The anaerobic cell produces more ATP than the aerobic cell.",
+        "B": "The aerobic cell produces more ATP due to complete oxidation of glucose.",
+        "C": "Both cells produce equal amounts of ATP.",
+        "D": "The anaerobic cell has a higher rate of ATP production due to faster processes."
+      },
+      "answer": "B",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-cellular-respiration-q25",
+      "text": "What is the function of hydrogen ion come from oxidation of NADH and FADH2 during oxidative level of ATP synthesis?",
+      "options": {
+        "A": "it is used to spine the rotor of ATP synthase",
+        "B": "it is used to reduce molecular oxygen",
+        "C": "it is used to regenerate FAD and NAD+",
+        "D": "it is used to create electrochemical gradient"
+      },
+      "answer": "A",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-cellular-respiration-q26",
+      "text": "In electron transport chain the NADH and FADH2 formed during glycolysis, link reaction and citric acid cycle, give up their electrons to reduce molecular O2 to",
+      "options": {
+        "A": "Glucose",
+        "B": "CO2",
+        "C": "H2O",
+        "D": "ATP"
+      },
+      "answer": "C",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-cellular-respiration-q27",
+      "text": "Which of the following is NOT a product of the Krebs cycle per turn?",
+      "options": {
+        "A": "ATP (or GTP).",
+        "B": "CO₂.",
+        "C": "Acetyl CoA.",
+        "D": "FADH₂."
+      },
+      "answer": "C",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-cellular-respiration-q28",
+      "text": "In the equation for aerobic respiration, C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O, the glucose molecule is:",
+      "options": {
+        "A": "Reduced.",
+        "B": "Oxidized.",
+        "C": "Phosphorylated.",
+        "D": "Hydrolyzed."
+      },
+      "answer": "B",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-cellular-respiration-q29",
+      "text": "A coupled reaction in metabolism involves:",
+      "options": {
+        "A": "Two anabolic reactions occurring simultaneously.",
+        "B": "Two catabolic reactions occurring simultaneously.",
+        "C": "An exergonic reaction driving an endergonic reaction.",
+        "D": "An endergonic reaction driving an exergonic reaction"
+      },
+      "answer": "C",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-cellular-respiration-q30",
+      "text": "Select the incorrect statement about glycolysis.",
+      "options": {
+        "A": "Glycolysis occurs in the mitochondria",
+        "B": "Glycolysis is the first step in both aerobic and anaerobic respiration",
+        "C": "It ends up with production of 2 ATP(net), 2 NADH, and 2 pyruvate",
+        "D": "It can occur independently of the presence of oxygen."
+      },
+      "answer": "A",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-cellular-respiration-q31",
+      "text": "Which of the following metabolic processes is an example of a catabolic pathway?",
+      "options": {
+        "A": "The conversion of glucose to pyruvate during glycolysis.",
+        "B": "The formation of starch from glucose molecules.",
+        "C": "The synthesis of proteins from amino acids",
+        "D": "The fixation of CO₂ into organic molecules"
+      },
+      "answer": "A",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-cellular-respiration-q32",
+      "text": "In the context of the Krebs cycle, why is it also called the \"Citric Acid Cycle\"?",
+      "options": {
+        "A": "Citric acid is the enzyme that starts the reaction.",
+        "B": "Citric acid is the first stable 6-carbon compound formed.",
+        "C": "The cycle only occurs in citrus fruits.",
+        "D": "Citric acid is the waste product released at the end"
+      },
+      "answer": "B",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-cellular-respiration-q33",
+      "text": "What is the purpose of the Link Reaction?",
+      "options": {
+        "A": "To produce 4 ATP molecules.",
+        "B": "To split glucose into two 3-carbon sugars by generating ATP.",
+        "C": "To regenerate NAD+ for continuity of glycolysis.",
+        "D": "To convert pyruvate into Acetyl-CoA for entry into the Krebs cycle."
+      },
+      "answer": "D",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-cellular-respiration-q34",
+      "text": "What distinguishes photorespiration from cellular respiration?",
+      "options": {
+        "A": "Photorespiration produces ATP, whereas cellular respiration consumes it.",
+        "B": "Photorespiration occurs in the light and does not produce ATP, unlike cellular respiration.",
+        "C": "Photorespiration consumes CO₂ and releases O₂, the opposite of cellular respiration.",
+        "D": "Photorespiration occurs in the mitochondria, while cellular respiration occurs in the chloroplasts."
+      },
+      "answer": "B",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-cellular-respiration-q35",
+      "text": "What is the main function of the Electron Transport Chain (ETC) in cellular respiration?",
+      "options": {
+        "A": "To break down glucose into pyruvate and synthesis ATP",
+        "B": "To facilitate the controlled release of energy from reduced cofactors.",
+        "C": "To produce CO2 through decarboxylation.",
+        "D": "To synthesize glucose from CO2 and H2O ."
+      },
+      "answer": "B",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-cellular-respiration-q36",
+      "text": "If a metabolic toxin specifically binds to and inhibits the ATP Synthase in a cell, which of the following results would be observed?",
+      "options": {
+        "A": "The Electron transport chain would stop pumping protons immediately",
+        "B": "The cell would be unable to produce ATP via oxidative phosphorylation",
+        "C": "The cell would be unable to produce ATP via substrate level phosphorylation",
+        "D": "The PH of the mitochondrial matrix would decrease significantly"
+      },
+      "answer": "B",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-cellular-respiration-q37",
+      "text": "When fats are used for energy, into which stage of cellular respiration do two-carbon fragments (from beta-oxidation) enter?",
+      "options": {
+        "A": "Glycolysis",
+        "B": "Link reaction",
+        "C": "Citric Acid Cycle",
+        "D": "Electron Transport Chain"
+      },
+      "answer": "C",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-cellular-respiration-q38",
+      "text": "What is metabolic consequence for the citric acid cycle if the supply of oxaloacetate is depleted within mitochondrial matrix?",
+      "options": {
+        "A": "The cycles will continue by using pyruvate as the primary 4- carbon acceptor",
+        "B": "The cycle will cease because oxaloacetate is required to combine with Acetyl-CoA to form citric acid",
+        "C": "The cycle will speed up to produce more lactic acid from pyruvate",
+        "D": "The cycle will bypass the first step and directly produce FADH2 from Acetyl-CoA."
+      },
+      "answer": "B",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-cellular-respiration-q39",
+      "text": "Which of the following is the correct movement of electrons during the light reaction of photosynthesis?",
+      "options": {
+        "A": "NADP+ →PS-II →PS-I →H2O",
+        "B": "H2O →PS-I→ PS-II→ NADP+",
+        "C": "H2O→ PS-II→ PS-I →NADP+",
+        "D": "H2O →NADP+ →PS-I →PS-II"
+      },
+      "answer": "C",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-cellular-respiration-q40",
+      "text": "In the ETC, which complex is responsible for the final reduction of Oxygen to Water?",
+      "options": {
+        "A": "Complex I",
+        "B": "Complex II",
+        "C": "Complex III",
+        "D": "Complex IV"
+      },
+      "answer": "D",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-cellular-respiration-q41",
+      "text": "Compare Alcoholic Fermentation and Lactic Acid Fermentation. What do they have in common?",
+      "options": {
+        "A": "Both produce CO2.",
+        "B": "Both regenerate oxidized NADH(NAD+ )",
+        "C": "Both produce 36 ATP per glucose.",
+        "D": "Both occur in the mitochondria."
+      },
+      "answer": "B",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-cellular-respiration-q42",
+      "text": "In an experiment, if O2 levels are depleted in a eukaryotic cell, what is the most likely outcome for the Krebs Cycle?",
+      "options": {
+        "A": "It will speed up to compensate for lost energy.",
+        "B": "It will stop because NAD+ and FAD cannot be regenerated by the ETC.",
+        "C": "It will continue normally using CO2 instead of O2.",
+        "D": "It will switch to producing glucose instead of breaking it down"
+      },
+      "answer": "B",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-cellular-respiration-q43",
+      "text": "Why the inner mitochondrial membrane is highly folded into \"cristae\"?",
+      "options": {
+        "A": "To decrease the volume of the matrix.",
+        "B": "To protect the DNA from oxygen.",
+        "C": "To make the mitochondria look more complex.",
+        "D": "To increase surface area of ETC for ATP production."
+      },
+      "answer": "D",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

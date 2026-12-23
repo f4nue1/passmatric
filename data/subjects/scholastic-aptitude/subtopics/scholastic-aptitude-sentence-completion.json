@@ -1,0 +1,408 @@
+{
+  "id": "scholastic-aptitude-sentence-completion",
+  "summary": "Completing sentences with the right word(s) using context, signal words and logic.",
+  "keyPoints": [
+    "Read the whole sentence and predict the missing word before looking at the options.",
+    "Signal words: contrast (but, although, however, despite), similarity (and, also, likewise), cause/effect (because, so, therefore).",
+    "For two blanks, test the easier blank first and eliminate options.",
+    "The answer must fit both grammar and meaning.",
+    "Watch for negative words (not, never, hardly) that reverse the meaning."
+  ],
+  "notes": [
+    {
+      "heading": "Example",
+      "body": "'Although the task seemed ___, it was actually quite simple.' Contrast with 'simple' → 'difficult/complex'.\n'Because she was ___, she checked every answer twice.' Cause → 'careful'."
+    },
+    {
+      "heading": "Elimination",
+      "body": "Cross out options that are grammatically wrong, then those with the wrong tone (positive vs negative)."
+    },
+    {
+      "heading": "Clue words",
+      "body": "**Same direction** (support/continue the idea): *and, also, because, since, so, therefore, thus, in fact, moreover, ; (semicolon), : (colon)*.\n*She was very **diligent**, **so** she always finished her work early.*\n\n**Opposite direction** (contrast): *but, although, though, however, yet, despite, while, whereas, unlike, rather than, instead of, surprisingly*.\n*Although he was **wealthy**, he lived a very **modest** life.*\n\n**Cause–effect**: *because, as a result, consequently, due to*.\n\n**Definition/restatement**: *that is, in other words, namely, or*."
+    },
+    {
+      "heading": "Step-by-step method",
+      "body": "1. Read the whole sentence; ignore the options at first.\n2. Find **clue words** and decide whether the blank continues or contrasts with the idea.\n3. **Predict** a word in your own words (positive/negative?).\n4. Compare your prediction with the options.\n5. For **two-blank** questions, fill the easier blank first and eliminate options that don't fit it.\n6. Re-read the sentence with your choice to check **meaning and grammar**.\n\nExample: *The scientist's theory was initially ___, but later research ___ it.* → contrast: first negative, then positive → *doubted ... confirmed*."
+    },
+    {
+      "heading": "Grammar checks",
+      "body": "The correct answer must also fit **grammatically**:\n- **Articles**: *an* + vowel sound → the answer starts with a vowel sound.\n- **Singular/plural** agreement.\n- **Word class**: after *very* → adjective; after *the* → noun.\n- **Tense** consistency.\n- **Collocations**: *make* a decision, *pay* attention, *take* part.\n- **Prepositions**: *interested in*, *capable of*, *responsible for*."
+    },
+    {
+      "heading": "Practice: sentence completion with explanations",
+      "body": "**Choose the word(s) that best complete each sentence** (answers below):\n\n1. Although the task seemed ___ at first, it turned out to be quite simple.\n   (a) easy (b) daunting (c) boring (d) pleasant\n2. The scientist's theory was ___ by new evidence, so she had to abandon it.\n   (a) supported (b) proven (c) refuted (d) published\n3. Because he was so ___, he always arrived at meetings early.\n   (a) punctual (b) lazy (c) careless (d) forgetful\n4. The drought was so ___ that many rivers dried up completely.\n   (a) mild (b) severe (c) brief (d) welcome\n5. Far from being ___, the new manager was warm and friendly to everyone.\n   (a) aloof (b) kind (c) helpful (d) cheerful\n6. The city's population grew ___, doubling in just ten years.\n   (a) slowly (b) rapidly (c) slightly (d) steadily\n7. She was ___ about her chances of winning; she was sure she would succeed.\n   (a) pessimistic (b) confident (c) doubtful (d) uncertain\n8. The evidence was ___, so the judge could not reach a firm conclusion.\n   (a) conclusive (b) inconclusive (c) clear (d) strong\n9. The speaker's argument was both ___ and ___: it was clear and convincing.\n   (a) vague … weak (b) lucid … persuasive (c) long … boring (d) confusing … strong\n10. Despite his ___ income, he managed to save money every month.\n    (a) large (b) modest (c) growing (d) generous\n\n**Answers and clue words**:\n1. **(b) daunting** — *Although* signals **contrast** with *simple*.\n2. **(c) refuted** — *had to abandon it* shows the evidence went **against** the theory.\n3. **(a) punctual** — *Because* signals **cause**; arriving early → punctual.\n4. **(b) severe** — *so … that rivers dried up* signals an extreme degree.\n5. **(a) aloof** — *Far from being* signals the **opposite** of *warm and friendly*.\n6. **(b) rapidly** — *doubling in ten years* = fast growth.\n7. **(b) confident** — the semicolon introduces an **explanation** (*sure she would succeed*).\n8. **(b) inconclusive** — *could not reach a firm conclusion*.\n9. **(b) lucid … persuasive** — the colon restates: *clear and convincing*.\n10. **(b) modest** — *Despite* signals contrast with *managed to save*."
+    },
+    {
+      "heading": "Two-blank questions and common traps",
+      "body": "**Two-blank questions** require both words to fit. Solve them efficiently:\n\n1. **Start with the easier blank** — the one with clearer clues.\n2. **Eliminate** every option whose word for that blank doesn't fit.\n3. Test the remaining options using the **second** blank.\n4. **Read the full sentence** with your choice to check it makes sense.\n\n**Example**: *The new policy was ___ by farmers, who believed it would ___ their incomes.*\n(a) welcomed … reduce (b) opposed … increase (c) welcomed … increase (d) ignored … double\n- If farmers believed it would **increase** income, they would **welcome** it. If they believed it would **reduce** income, they would **oppose** it.\n- Only **(c)** has a consistent relationship. (a) and (b) are logically contradictory.\n\n**Relationship between blanks**:\n- **Same direction** (*and, also, moreover, because, so*): both words positive or both negative.\n- **Opposite direction** (*but, although, however, despite, yet, while*): one positive, one negative.\n\n**Common traps**:\n- **Words that sound right but don't fit the logic**: always identify the **signal word** first.\n- **Extreme words**: options like *always, never, completely, totally* may be too strong for the context.\n- **Similar-looking words**: *affect/effect, eminent/imminent, illusion/allusion, precede/proceed, adapt/adopt*. Read every letter.\n- **Grammar mismatch**: the blank after *an* needs a word starting with a vowel sound; a blank after *was* followed by *by* usually needs a past participle (passive).\n- **Collocation**: some words naturally go together (*heavy rain*, *make a decision*, *pose a threat*, *reach a conclusion*).\n\n**Signal words summary**:\n- **Contrast**: *although, though, but, however, despite, in spite of, yet, while, whereas, nevertheless, on the other hand, rather than, instead, unlike, far from*.\n- **Support/continuation**: *and, also, moreover, furthermore, in addition, similarly, likewise*.\n- **Cause/effect**: *because, since, as, so, therefore, thus, consequently, as a result, hence*.\n- **Restatement/definition**: *that is, in other words, namely*, colon (:), semicolon (;), dashes.\n- **Example**: *for example, for instance, such as*.\n\n**Exam strategy**: cover the options, read the sentence, **predict** your own word, then choose the option closest to your prediction. This avoids being tempted by attractive but wrong options."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "scholastic-aptitude-sentence-completion-fc1",
+      "front": "First step in sentence completion",
+      "back": "Predict the missing word from context."
+    },
+    {
+      "id": "scholastic-aptitude-sentence-completion-fc2",
+      "front": "Signal words for contrast",
+      "back": "although, but, however, despite."
+    },
+    {
+      "id": "scholastic-aptitude-sentence-completion-fc3",
+      "front": "Signal words for cause",
+      "back": "because, since, so, therefore."
+    },
+    {
+      "id": "scholastic-aptitude-sentence-completion-fc4",
+      "front": "Strategy for two blanks",
+      "back": "Solve the easier blank first."
+    },
+    {
+      "id": "scholastic-aptitude-sentence-completion-fc5",
+      "front": "Effect of 'not' on the needed word",
+      "back": "It reverses the meaning."
+    },
+    {
+      "id": "scholastic-aptitude-sentence-completion-fc6",
+      "front": "Contrast clue words",
+      "back": "but, although, however, despite, yet."
+    },
+    {
+      "id": "scholastic-aptitude-sentence-completion-fc7",
+      "front": "Same-direction clue words",
+      "back": "and, because, so, therefore, moreover."
+    },
+    {
+      "id": "scholastic-aptitude-sentence-completion-fc8",
+      "front": "Two-blank questions",
+      "back": "Fill the easier blank first and eliminate."
+    },
+    {
+      "id": "scholastic-aptitude-sentence-completion-fc9",
+      "front": "Article clue 'an ___'",
+      "back": "Answer begins with a vowel sound."
+    },
+    {
+      "id": "scholastic-aptitude-sentence-completion-fc10",
+      "front": "After 'very' you need",
+      "back": "An adjective (or adverb)."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Although the exam was long, it was not ___.",
+      "options": {
+        "A": "lengthy",
+        "B": "endless",
+        "C": "tiring and long",
+        "D": "difficult"
+      },
+      "answer": "D",
+      "explanation": "Contrast with long.",
+      "id": "scholastic-aptitude-sentence-completion-q1"
+    },
+    {
+      "text": "The scientist was ___; she repeated every experiment three times.",
+      "options": {
+        "A": "careless",
+        "B": "thorough",
+        "C": "lazy",
+        "D": "uncertain"
+      },
+      "answer": "B",
+      "explanation": "Repeating shows thoroughness.",
+      "id": "scholastic-aptitude-sentence-completion-q2"
+    },
+    {
+      "text": "Because the road was ___, the bus arrived late.",
+      "options": {
+        "A": "blocked",
+        "B": "empty",
+        "C": "new",
+        "D": "wide"
+      },
+      "answer": "A",
+      "explanation": "Cause of delay.",
+      "id": "scholastic-aptitude-sentence-completion-q3"
+    },
+    {
+      "text": "Water is ___ in the desert, so people store it carefully.",
+      "options": {
+        "A": "plentiful",
+        "B": "cheap",
+        "C": "scarce",
+        "D": "useless"
+      },
+      "answer": "C",
+      "explanation": "Storage implies shortage.",
+      "id": "scholastic-aptitude-sentence-completion-q4"
+    },
+    {
+      "text": "He is usually talkative, but today he is unusually ___.",
+      "options": {
+        "A": "noisy",
+        "B": "happy",
+        "C": "quiet",
+        "D": "busy"
+      },
+      "answer": "C",
+      "explanation": "Contrast with talkative.",
+      "id": "scholastic-aptitude-sentence-completion-q5"
+    },
+    {
+      "text": "Although the task seemed ___, she finished it in ten minutes.",
+      "options": {
+        "A": "difficult",
+        "B": "easy",
+        "C": "simple",
+        "D": "quick"
+      },
+      "answer": "A",
+      "explanation": "Contrast.",
+      "id": "scholastic-aptitude-sentence-completion-q6"
+    },
+    {
+      "text": "He was so ___ that he never gave up, even after many failures.",
+      "options": {
+        "A": "lazy",
+        "B": "weak",
+        "C": "careless",
+        "D": "persistent"
+      },
+      "answer": "D",
+      "explanation": "Same direction.",
+      "id": "scholastic-aptitude-sentence-completion-q7"
+    },
+    {
+      "text": "The medicine was ___; the patient recovered quickly.",
+      "options": {
+        "A": "harmful",
+        "B": "effective",
+        "C": "useless",
+        "D": "expensive"
+      },
+      "answer": "B",
+      "explanation": "Restatement.",
+      "id": "scholastic-aptitude-sentence-completion-q8"
+    },
+    {
+      "text": "Unlike her ___ brother, Meron is very talkative.",
+      "options": {
+        "A": "noisy",
+        "B": "friendly",
+        "C": "quiet",
+        "D": "funny"
+      },
+      "answer": "C",
+      "explanation": "Unlike → opposite.",
+      "id": "scholastic-aptitude-sentence-completion-q9"
+    },
+    {
+      "text": "The theory was at first ___ but later ___ by new evidence.",
+      "options": {
+        "A": "accepted ... proved",
+        "B": "rejected ... confirmed",
+        "C": "praised ... supported",
+        "D": "ignored ... ignored"
+      },
+      "answer": "B",
+      "explanation": "Contrast.",
+      "id": "scholastic-aptitude-sentence-completion-q10"
+    },
+    {
+      "text": "She is an ___ student who always gets top marks.",
+      "options": {
+        "A": "excellent",
+        "B": "lazy",
+        "C": "poor",
+        "D": "average"
+      },
+      "answer": "A",
+      "explanation": "an + vowel, positive.",
+      "id": "scholastic-aptitude-sentence-completion-q11"
+    },
+    {
+      "id": "scholastic-aptitude-sentence-completion-q12",
+      "text": "Despite the heavy rain, the football match was not ______.",
+      "options": {
+        "A": "Played",
+        "B": "Cancelled",
+        "C": "Watched",
+        "D": "Enjoyed"
+      },
+      "answer": "B",
+      "explanation": "\"Despite\" shows a contrast: you would expect rain to cancel the match, but it did not."
+    },
+    {
+      "id": "scholastic-aptitude-sentence-completion-q13",
+      "text": "She was so ______ in the story that she finished the whole book in one night.",
+      "options": {
+        "A": "Confused",
+        "B": "Bored",
+        "C": "Tired",
+        "D": "Absorbed"
+      },
+      "answer": "D",
+      "explanation": "Being absorbed (deeply interested) explains why she read it all at once."
+    },
+    {
+      "id": "scholastic-aptitude-sentence-completion-q14",
+      "text": "The medicine had no effect, and the patient's condition remained ______.",
+      "options": {
+        "A": "Perfect",
+        "B": "Improved",
+        "C": "Cured",
+        "D": "Unchanged"
+      },
+      "answer": "D",
+      "explanation": "\"No effect\" means the condition stayed the same."
+    },
+    {
+      "id": "scholastic-aptitude-sentence-completion-q15",
+      "text": "Because the bridge was ______, the trucks had to take a longer road.",
+      "options": {
+        "A": "Open",
+        "B": "Closed",
+        "C": "Wide",
+        "D": "New"
+      },
+      "answer": "B",
+      "explanation": "Only a closed bridge would force the trucks to go another way."
+    },
+    {
+      "id": "scholastic-aptitude-sentence-completion-q16",
+      "text": "Abebe is very ______; he never tells lies.",
+      "options": {
+        "A": "Shy",
+        "B": "Dishonest",
+        "C": "Rude",
+        "D": "Honest"
+      },
+      "answer": "D",
+      "explanation": "Never telling lies describes an honest person."
+    },
+    {
+      "id": "scholastic-aptitude-sentence-completion-q17",
+      "text": "The farmers' harvest was poor ______ the lack of rain.",
+      "options": {
+        "A": "Instead of",
+        "B": "In spite of",
+        "C": "Because of",
+        "D": "Except for"
+      },
+      "answer": "C",
+      "explanation": "The lack of rain is the cause of the poor harvest."
+    },
+    {
+      "id": "scholastic-aptitude-sentence-completion-q18",
+      "text": "Neither the teacher nor the students ______ present at the meeting.",
+      "options": {
+        "A": "Is",
+        "B": "Was",
+        "C": "Were",
+        "D": "Be"
+      },
+      "answer": "C",
+      "explanation": "With \"neither … nor\", the verb agrees with the nearer subject, \"students\", which is plural."
+    },
+    {
+      "id": "scholastic-aptitude-sentence-completion-q19",
+      "context": "Word substitution: choose the word that best keeps the meaning of the sentence if it replaces the word in quotation marks.",
+      "text": "The engineer's 'meticulous' attention to detail in the design of the building ensured that everything was perfectly executed, from the architecture to the finishing touches.",
+      "options": {
+        "A": "reckless",
+        "B": "thorough",
+        "C": "curious",
+        "D": "imprecise"
+      },
+      "answer": "B",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-sentence-completion-q20",
+      "text": "As soon as all the 'indispensable' forms have been filled out, we will process our applications.",
+      "options": {
+        "A": "requisite",
+        "B": "nonessential",
+        "C": "tentative",
+        "D": "imprecise"
+      },
+      "answer": "A",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-sentence-completion-q21",
+      "text": "Ali is all the time 'gluttonous' to explore a wide range of topics, seeking to learn more and never satisfied with just the basics.",
+      "options": {
+        "A": "voracious",
+        "B": "excessive",
+        "C": "limited",
+        "D": "disinterested"
+      },
+      "answer": "A",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-sentence-completion-q22",
+      "text": "I've always been somewhat 'introverted', preferring to reflect quietly rather than engage in constant chatter with friends.",
+      "options": {
+        "A": "outgoing",
+        "B": "reserved",
+        "C": "indifferent",
+        "D": "verbose"
+      },
+      "answer": "B",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-sentence-completion-q23",
+      "text": "She wanted to impress all her dinner guests with the food she served, so she carefully studied the necessary 'culinary' arts.",
+      "options": {
+        "A": "architectural",
+        "B": "literary",
+        "C": "cooking",
+        "D": "gardening"
+      },
+      "answer": "C",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-sentence-completion-q24",
+      "text": "Choose the grammatically correct sentence.",
+      "options": {
+        "A": "Neither the players nor the manager be ready for the next press conference.",
+        "B": "Neither the players nor the manager were ready for the next press conference.",
+        "C": "Neither the players nor the manager is ready for the next press conference.",
+        "D": "Neither the players nor the manager have been ready for the next press conference."
+      },
+      "answer": "C",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-sentence-completion-q25",
+      "text": "Choose the grammatically correct sentence.",
+      "options": {
+        "A": "I personally believe the team has played wonderful in the match.",
+        "B": "I personally believe the team have played wonderful in the match.",
+        "C": "I personally believe the team has played wonderfully in the match.",
+        "D": "I personally believe the team played wonderful in the match. 2 | SAT, 2017/2025 SAT Model Exam 1"
+      },
+      "answer": "C",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-sentence-completion-q26",
+      "text": "Choose the grammatically correct sentence.",
+      "options": {
+        "A": "Ali is one of the authorities who is responsible for the decision.",
+        "B": "Ali is one of the authorities who are responsible for the decision.",
+        "C": "Ali is one of the authority who is responsible for the decision.",
+        "D": "Ali is one of the authority who are responsible for the decision."
+      },
+      "answer": "B",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

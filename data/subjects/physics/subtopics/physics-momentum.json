@@ -1,0 +1,793 @@
+{
+  "id": "physics-momentum",
+  "summary": "Linear momentum, impulse, conservation of momentum, and elastic and inelastic collisions.",
+  "keyPoints": [
+    "Momentum p = mv; it is a vector with unit kg·m/s.",
+    "Impulse = force × time = change in momentum (FΔt = Δp).",
+    "Law of conservation of momentum: in a closed system the total momentum before = total momentum after.",
+    "In an elastic collision kinetic energy is also conserved; in an inelastic collision some is lost.",
+    "In a perfectly inelastic collision the bodies stick together and move with a common velocity."
+  ],
+  "notes": [
+    {
+      "heading": "Momentum and impulse",
+      "body": "Momentum measures how hard it is to stop a moving body. A slow truck can have more momentum than a fast bicycle.\n\nImpulse FΔt = Δp. To reduce the force in a collision, make the stopping time longer: air bags, crumple zones, bending your knees when landing, and catching a ball with moving hands."
+    },
+    {
+      "heading": "Conservation of momentum",
+      "body": "When no external force acts, total momentum is conserved:\nm₁u₁ + m₂u₂ = m₁v₁ + m₂v₂.\n\nRecoil: a gun and bullet start at rest (total p = 0). After firing, the bullet's forward momentum equals the gun's backward momentum, so m_gun v_gun = m_bullet v_bullet."
+    },
+    {
+      "heading": "Types of collision",
+      "body": "• Elastic: momentum and kinetic energy both conserved (e.g. ideal billiard balls, gas molecules).\n• Inelastic: momentum conserved, some KE turned into heat, sound or deformation.\n• Perfectly inelastic: the bodies stick together: m₁u₁ + m₂u₂ = (m₁ + m₂)v."
+    },
+    {
+      "heading": "Impulse, force–time graphs and safety",
+      "body": "**Impulse** = F × Δt = change in momentum Δp = m(v − u). Unit N·s (= kg·m/s).\n- On a **force–time graph**, impulse = **area under the curve**.\n\n**Newton's second law in momentum form**: F = Δp/Δt — force equals the **rate of change of momentum**.\n\n**Safety applications** — increasing collision time reduces force for the same change in momentum:\n- **Seat belts** and **airbags** stretch/cushion, increasing stopping time.\n- **Crumple zones** in cars deform gradually.\n- **Helmets** with foam padding.\n- Bending knees when landing from a jump; catching a ball by moving hands back.\n- Sand pits for long jumpers; padded gym mats.\n\nExample: a 70 kg passenger travelling at 15 m/s is stopped:\n- by an airbag in 0.5 s: F = 70 × 15/0.5 = **2 100 N**.\n- by hitting the dashboard in 0.01 s: F = **105 000 N** — fatal.\n\n**Rockets**: hot gases are pushed out backwards at high speed; by conservation of momentum the rocket gains forward momentum — works in empty space (no air needed)."
+    },
+    {
+      "heading": "Collision and explosion calculations",
+      "body": "**Conservation of momentum**: in an isolated system, total momentum before = total momentum after.\n\n**Perfectly inelastic collision** (bodies stick together): m₁u₁ + m₂u₂ = (m₁ + m₂)v.\nExample: a 2 000 kg truck at 10 m/s hits a stationary 1 000 kg car and they stick: v = 20 000/3 000 = **6.67 m/s**. KE before = 100 000 J; KE after = ½ × 3 000 × 6.67² ≈ 66 700 J → about a third of the KE is lost to heat, sound and deformation.\n\n**Elastic collision**: both momentum **and kinetic energy** are conserved (e.g. gas molecules, near-elastic snooker balls). For equal masses with one at rest, they **exchange velocities**.\n\n**Explosions/recoil** (start at rest, total momentum zero): m₁v₁ + m₂v₂ = 0 → objects move in opposite directions.\nExample: a 4 kg rifle fires a 0.01 kg bullet at 400 m/s → recoil speed = 0.01 × 400/4 = **1 m/s**.\n\n**Coefficient of restitution** e = (relative speed after)/(relative speed before): e = 1 elastic, e = 0 perfectly inelastic."
+    },
+    {
+      "heading": "Rockets, recoil and real-world momentum",
+      "body": "**Momentum** p = mv (kg·m/s), a vector. **Newton's second law in momentum form**: F = Δp/Δt — the net force equals the rate of change of momentum.\n\n**Recoil**: when a gun fires, the bullet gains forward momentum and the gun gains an equal backward momentum (total momentum stays zero).\n- A 4 kg rifle fires a 0.02 kg bullet at 400 m/s: 0 = 0.02 × 400 + 4v → **v = −2 m/s** (the rifle recoils at 2 m/s). Holding the rifle firmly against the shoulder adds the body's mass, reducing the recoil speed.\n\n**Rockets and jet engines**: hot gases are pushed backwards at high speed; by conservation of momentum (and Newton's third law) the rocket is pushed forwards. Rockets work in space because they don't need air to push against. Squid and octopus use the same principle (jet propulsion).\n\n**Sport**: 'follow through' when kicking a football or hitting a tennis ball increases the contact time, increasing the impulse (FΔt) and so the change in momentum and the ball's speed.\n\n**Catching**: moving your hands back when catching a hard ball increases the stopping time, reducing the force on your hands.\n\n**Momentum and kinetic energy**: KE = p²/(2m). Two objects with the same momentum: the lighter one has more KE (harder to stop safely in a given distance).\n\n**2D collisions**: momentum is conserved separately in the x and y directions — used in snooker, accident investigation and particle physics.\n\n**Example — railway trucks**: a 10 000 kg truck at 3 m/s hits and couples to a stationary 5 000 kg truck. 30 000 = 15 000v → v = **2 m/s**. KE before 45 000 J, after 30 000 J → 15 000 J converted to heat and sound (an inelastic collision)."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Momentum",
+      "formula": "p = mv",
+      "where": ""
+    },
+    {
+      "name": "Impulse",
+      "formula": "FΔt = Δp = mv − mu",
+      "where": ""
+    },
+    {
+      "name": "Conservation of momentum",
+      "formula": "m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂",
+      "where": "no external force"
+    }
+  ],
+  "examples": [
+    {
+      "question": "A 0.15 kg ball moving at 20 m/s is hit back at 30 m/s by a bat. Contact lasts 0.01 s. Find the impulse and average force.",
+      "solution": "Take the original direction as positive: Δp = 0.15(−30 − 20) = −7.5 N·s. Average force = 7.5/0.01 = 750 N (opposite to the ball's original motion)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-momentum-fc1",
+      "front": "Momentum",
+      "back": "p = mv, unit kg·m/s; a vector."
+    },
+    {
+      "id": "physics-momentum-fc2",
+      "front": "Impulse",
+      "back": "Force × time = change in momentum."
+    },
+    {
+      "id": "physics-momentum-fc3",
+      "front": "Law of conservation of momentum",
+      "back": "With no external force, total momentum before = total momentum after."
+    },
+    {
+      "id": "physics-momentum-fc4",
+      "front": "Elastic collision",
+      "back": "Both momentum and kinetic energy are conserved."
+    },
+    {
+      "id": "physics-momentum-fc5",
+      "front": "Inelastic collision",
+      "back": "Momentum conserved; kinetic energy is not."
+    },
+    {
+      "id": "physics-momentum-fc6",
+      "front": "Why do air bags reduce injury?",
+      "back": "They increase the stopping time, so the force (Δp ÷ Δt) is smaller."
+    },
+    {
+      "id": "physics-momentum-fc7",
+      "front": "Why does a gun recoil?",
+      "back": "Conservation of momentum: bullet goes forward, gun moves back with equal momentum."
+    },
+    {
+      "id": "physics-momentum-fc8",
+      "front": "Area under a force–time graph",
+      "back": "Impulse."
+    },
+    {
+      "id": "physics-momentum-fc9",
+      "front": "Why airbags reduce injury",
+      "back": "They increase stopping time, reducing force."
+    },
+    {
+      "id": "physics-momentum-fc10",
+      "front": "Recoil equation (from rest)",
+      "back": "m₁v₁ = −m₂v₂."
+    }
+  ],
+  "questions": [
+    {
+      "text": "What is the momentum of a 1500 kg car moving at 20 m/s?",
+      "options": {
+        "A": "75 kg·m/s",
+        "B": "30 000 kg·m/s",
+        "C": "3000 kg·m/s",
+        "D": "1520 kg·m/s"
+      },
+      "answer": "B",
+      "explanation": "p = mv = 1500 × 20 = 30 000 kg·m/s.",
+      "id": "physics-momentum-q1"
+    },
+    {
+      "text": "A 2 kg trolley at 3 m/s hits and sticks to a stationary 1 kg trolley. What is their common velocity?",
+      "options": {
+        "A": "1 m/s",
+        "B": "3 m/s",
+        "C": "2 m/s",
+        "D": "6 m/s"
+      },
+      "answer": "C",
+      "explanation": "2 × 3 + 0 = (2 + 1)v → v = 2 m/s.",
+      "id": "physics-momentum-q2"
+    },
+    {
+      "text": "A 4 kg gun fires a 0.02 kg bullet at 400 m/s. What is the gun's recoil speed?",
+      "options": {
+        "A": "2 m/s",
+        "B": "8 m/s",
+        "C": "0.5 m/s",
+        "D": "20 m/s"
+      },
+      "answer": "A",
+      "explanation": "4 × v = 0.02 × 400 = 8 → v = 2 m/s.",
+      "id": "physics-momentum-q3"
+    },
+    {
+      "text": "In which collision is kinetic energy conserved?",
+      "options": {
+        "A": "Perfectly inelastic",
+        "B": "Elastic",
+        "C": "Inelastic",
+        "D": "All collisions"
+      },
+      "answer": "B",
+      "explanation": "Only elastic collisions conserve kinetic energy; momentum is conserved in all of them.",
+      "id": "physics-momentum-q4"
+    },
+    {
+      "text": "A footballer kicks a ball with a force of 200 N for 0.05 s. What impulse is given?",
+      "options": {
+        "A": "4000 N·s",
+        "B": "200 N·s",
+        "C": "0.25 N·s",
+        "D": "10 N·s"
+      },
+      "answer": "D",
+      "explanation": "Impulse = FΔt = 200 × 0.05 = 10 N·s.",
+      "id": "physics-momentum-q5"
+    },
+    {
+      "text": "Bending your knees when landing from a jump reduces the force because it:",
+      "options": {
+        "A": "reduces your momentum",
+        "B": "increases your mass",
+        "C": "reduces gravity",
+        "D": "increases the stopping time"
+      },
+      "answer": "D",
+      "explanation": "The same change in momentum spread over a longer time means a smaller force.",
+      "id": "physics-momentum-q6"
+    },
+    {
+      "text": "A 3 kg ball at 4 m/s hits a stationary 1 kg ball and they stick. Common velocity:",
+      "options": {
+        "A": "4 m/s",
+        "B": "12 m/s",
+        "C": "3 m/s",
+        "D": "1 m/s"
+      },
+      "answer": "C",
+      "explanation": "12/4.",
+      "id": "physics-momentum-q7"
+    },
+    {
+      "text": "A force of 50 N acts for 0.2 s. Impulse:",
+      "options": {
+        "A": "10 N·s",
+        "B": "250 N·s",
+        "C": "0.004 N·s",
+        "D": "50 N·s"
+      },
+      "answer": "A",
+      "explanation": "50 × 0.2.",
+      "id": "physics-momentum-q8"
+    },
+    {
+      "text": "Crumple zones in cars work by:",
+      "options": {
+        "A": "increasing mass",
+        "B": "reducing speed before impact",
+        "C": "adding momentum",
+        "D": "increasing collision time"
+      },
+      "answer": "D",
+      "explanation": "Lower force.",
+      "id": "physics-momentum-q9"
+    },
+    {
+      "text": "A 60 kg skater pushes a 40 kg skater; the 40 kg one moves at 3 m/s. The 60 kg skater moves at:",
+      "options": {
+        "A": "3 m/s",
+        "B": "2 m/s backward",
+        "C": "4.5 m/s",
+        "D": "1 m/s"
+      },
+      "answer": "B",
+      "explanation": "120/60.",
+      "id": "physics-momentum-q10"
+    },
+    {
+      "text": "A 2 kg object's momentum changes from 10 to 30 kg·m/s in 4 s. Average force:",
+      "options": {
+        "A": "10 N",
+        "B": "20 N",
+        "C": "80 N",
+        "D": "5 N"
+      },
+      "answer": "D",
+      "explanation": "20/4.",
+      "id": "physics-momentum-q11"
+    },
+    {
+      "id": "physics-momentum-q12",
+      "text": "Which one of the following statements is correct about the impulse on an object?",
+      "options": {
+        "A": "The impulse on an object is changed when the net force acting on the object is zero.",
+        "B": "The area under the curve of momentum versus time graph is the impulse on an object.",
+        "C": "Impulse is the change in momentum when a force is exerted on an object for a very short period of time.",
+        "D": "Impulse is the rate of change in momentum due to external force exerted on an object for a very short period of time."
+      },
+      "answer": "C",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-momentum-q13",
+      "text": "Consider two collisions that occurred between two trollies having the same mass, moving with the same speed, and in opposite directions, Collision 1:- after collision the two trollies bounce back with the same speed. Collision 2:- after collision the two trollies stick together due to magnetic coupler. Which of the following statement is correct about the two collisions?",
+      "options": {
+        "A": "Both collisions are elastic.",
+        "B": "Collision 1 is elastic and collision 2 is inelastic.",
+        "C": "Both collisions are inelastic.",
+        "D": "Collision 1 is inelastic and collision 2 is elastic."
+      },
+      "answer": "B",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-momentum-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q37.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-momentum-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q38.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-momentum-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q42.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "Thrust = u(dm/dt) = 500 × 1 = 500 N.",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-momentum-q17",
+      "text": "Which of the following statements is true for collisions?",
+      "options": {
+        "A": "Momentum is conserved in elastic collisions but not in inelastic collisions.",
+        "B": "Total kinetic energy is not conserved in inelastic collisions, but momentum is conserved.",
+        "C": "Total kinetic energy is conserved in elastic collisions, but momentum is not conserved.",
+        "D": "Total kinetic energy and momentum are both conserved in all types of collisions."
+      },
+      "answer": "B",
+      "explanation": "The printed question asks which statement is false, but A, C and D are all false. PassMatric has reworded it to ask which is true: B.",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-momentum-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q2.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-momentum-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q5.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-momentum-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q7.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-momentum-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q13.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "After the collision V = √(2gH) = 3 m/s. Momentum: 0.01v = 1.01 × 3, so v = 303 m/s.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-momentum-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q14.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "x-momentum: −2mv + 3mv = 3m·vₓ, so vₓ = v/3 ≈ 0.33v. Using momentum in y and conservation of kinetic energy gives the 2m particle's speed² = 1.4v², so its KE = ½(2m)(1.4v²) = 1.4mv².",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-momentum-q23",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q28.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-momentum-q24",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q31.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "F = (number × mass × speed)/time = 120 × 0.01 × 800/60 = 16 N.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-momentum-q25",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q35.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "Momentum: 5v + 2 × 20 = 0, so v = −8 m/s.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-momentum-q26",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q37.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "0.8 × 24 = 1.2v, so v = 16 m/s.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-momentum-q27",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q38.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "Momenta: 0.4(15, 10) + 0.25(25, −10) = (12.25, 1.5). Third piece (0.35 kg): v = −(12.25, 1.5)/0.35 ≈ (−35, −4.3) m/s.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-momentum-q28",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q53.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-momentum-q29",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q54.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-momentum-q30",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q60.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "Equal and opposite momenta, and KE = p²/2m, so the 0.4 kg piece has 10 × 100 J = 1000 J.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-momentum-q31",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q78.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-momentum-q32",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q87.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-momentum-q33",
+      "text": "A 20 g bullet passes through a plate of mass 1 kg and then stops inside a second plate of mass 2.98 kg. Both plates, initially at rest, end up moving with equal speeds. What percentage of its initial speed did the bullet lose in the first plate?",
+      "options": {
+        "A": "20%",
+        "B": "25%",
+        "C": "30%",
+        "D": "45%"
+      },
+      "answer": "B",
+      "explanation": "Second plate: 0.02u₁ = 3V. First plate: 0.02u = V + 0.02u₁ = 4V. So u₁/u = 3/4: a 25% loss.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-momentum-q34",
+      "text": "A boat of mass 1000 kg moves at 5 m/s. A person of mass 60 kg (with no horizontal velocity) jumps into it. What is the new velocity of the boat?",
+      "options": {
+        "A": "4.71 m/s",
+        "B": "4.71 cm/s",
+        "C": "47.1 m/s",
+        "D": "47.1 cm/s"
+      },
+      "answer": "A",
+      "explanation": "1000 × 5 = 1060v, so v ≈ 4.71 m/s.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-momentum-q35",
+      "text": "A 10 g disc is held up in the air by firing 5 g bullets at it from below at 10 per second. The bullets rebound with the same speed. With what speed are the bullets fired? (g = 9.8 m/s²)",
+      "options": {
+        "A": "49 cm/s",
+        "B": "98 cm/s",
+        "C": "147 cm/s",
+        "D": "196 cm/s"
+      },
+      "answer": "B",
+      "explanation": "Force = 10 × 2 × 0.005 × v = 0.1v must equal the weight 0.098 N, so v = 0.98 m/s = 98 cm/s.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-momentum-q36",
+      "text": "Bodies of mass 2 kg and 4 kg move towards each other with velocities 20 m/s and −10 m/s under their mutual gravity. What is the velocity of their centre of mass?",
+      "options": {
+        "A": "5 m/s",
+        "B": "6 m/s",
+        "C": "8 m/s",
+        "D": "Zero"
+      },
+      "answer": "D",
+      "explanation": "v_cm = (2 × 20 + 4 × (−10))/6 = 0.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-momentum-q37",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q30.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-momentum-q38",
+      "text": "The total linear momentum of a system of particles:",
+      "options": {
+        "A": "changes when a net external force acts on the system.",
+        "B": "remains constant under all circumstances.",
+        "C": "does not change under the influence of a net external torque.",
+        "D": "changes when a net external torque acts on the system."
+      },
+      "answer": "A",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-momentum-q39",
+      "text": "The SI unit of momentum is:",
+      "options": {
+        "A": "kg·m/s",
+        "B": "kg",
+        "C": "kg/s",
+        "D": "kg/m"
+      },
+      "answer": "A",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-momentum-q40",
+      "text": "Which is correct about collisions?",
+      "options": {
+        "A": "Momentum is conserved in every kind of collision.",
+        "B": "Kinetic energy is conserved only in elastic collisions.",
+        "C": "Kinetic energy is not conserved in an explosion.",
+        "D": "All of the above"
+      },
+      "answer": "D",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-momentum-q41",
+      "text": "The net external force on a system of particles is zero. Which quantity may still change with time?",
+      "options": {
+        "A": "The momentum of the system",
+        "B": "The kinetic energy of the system",
+        "C": "The velocity of the centre of mass",
+        "D": "The acceleration of the centre of mass"
+      },
+      "answer": "B",
+      "explanation": "Internal forces (an explosion, a spring) can change the kinetic energy. (PassMatric replaced option D, 'the position of the centre of mass', which can also change when the centre of mass is moving.)",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-momentum-q42",
+      "text": "A 5 kg mass A and a 2 kg mass B, initially at rest, push apart. B moves off at 20 m/s to the right. What is A's recoil velocity (right positive)?",
+      "options": {
+        "A": "−8 m/s",
+        "B": "−20 m/s",
+        "C": "20 m/s",
+        "D": "8 m/s"
+      },
+      "answer": "A",
+      "explanation": "0 = 5v + 2 × 20, so v = −8 m/s (8 m/s to the left).",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-momentum-q43",
+      "text": "The area under a force–time graph represents:",
+      "options": {
+        "A": "Impulse",
+        "B": "Acceleration",
+        "C": "Velocity",
+        "D": "Work done"
+      },
+      "answer": "A",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-momentum-q44",
+      "text": "Four masses sit on a light rod: 3 kg at end A, 3 kg 3 m from A, 3 kg 6 m from A, and 2 kg 7 m from A. How far from A is the centre of mass?",
+      "options": {
+        "A": "3.73 m",
+        "B": "2.09 m",
+        "C": "2.45 m",
+        "D": "5.86 m"
+      },
+      "answer": "A",
+      "explanation": "x = (0 + 9 + 18 + 14)/11 = 41/11 ≈ 3.73 m.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-momentum-q45",
+      "text": "A 4 kg block moving at 8 m/s to the right collides head-on with a 2 kg block moving at 10 m/s to the left. If the collision is completely inelastic, how much kinetic energy is lost?",
+      "options": {
+        "A": "216 J",
+        "B": "128 J",
+        "C": "100 J",
+        "D": "12 J"
+      },
+      "answer": "A",
+      "explanation": "Final v = (32 − 20)/6 = 2 m/s. KE before = 128 + 100 = 228 J, after = 12 J; lost 216 J.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-momentum-q46",
+      "text": "The momentum of a 10 kg ball equals that of a 20 kg block moving at 5 m/s. What is the kinetic energy of the ball?",
+      "options": {
+        "A": "200 J",
+        "B": "500 J",
+        "C": "300 J",
+        "D": "400 J"
+      },
+      "answer": "B",
+      "explanation": "p = 100 kg m/s, so the ball moves at 10 m/s: KE = ½ × 10 × 100 = 500 J.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-momentum-q47",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q12.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "After the collision, V = √(2gh) = 3 m/s. Momentum: 0.01v = 1.01 × 3 → v = 303 m/s.",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-momentum-q48",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q13.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-momentum-q49",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q4.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "Common speed = (0.25 × 4) ÷ 1.0 = 1 m/s. KE before = ½ × 0.25 × 4² = 2 J; KE after = ½ × 1.0 × 1² = 0.5 J. Loss = 1.5 J.",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "physics-momentum-q50",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q22.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "From 0 to 2 s the velocity is 4 m ÷ 2 s = 2 m/s; after 2 s the particle is at rest. Impulse = change in momentum = 0.1 × (0 − 2) = −0.2 kg·m/s.",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

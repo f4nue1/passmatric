@@ -1,0 +1,337 @@
+{
+  "id": "mathematics-frustums-composite",
+  "summary": "Frustums of cones and pyramids, and surface areas and volumes of composite solids.",
+  "keyPoints": [
+    "A frustum is what remains when the top of a cone or pyramid is cut off parallel to the base.",
+    "Frustum of a cone: V = (πh/3)(R² + Rr + r²).",
+    "Curved surface of a cone frustum = π(R + r)l, where l = √(h² + (R − r)²).",
+    "Frustum of a pyramid: V = (h/3)(A₁ + A₂ + √(A₁A₂)).",
+    "Composite solids: add or subtract volumes of the parts; for surface area, include only exposed faces."
+  ],
+  "notes": [
+    {
+      "heading": "Using similar cones",
+      "body": "A frustum can also be found as (big cone) − (small cone). The small cone is similar to the big one, so their dimensions are in the same ratio."
+    },
+    {
+      "heading": "Composite example",
+      "body": "A cylinder (r = 3, h = 10) topped with a hemisphere (r = 3): V = 90π + 18π = 108π. Exposed surface = base 9π + curved cylinder 60π + hemisphere 18π = 87π."
+    },
+    {
+      "heading": "Frustum of a cone and pyramid",
+      "body": "A **frustum** is what remains when the top of a cone or pyramid is cut off parallel to the base.\n\n**Frustum of a cone** (radii R and r, height h, slant l):\n- V = (πh/3)(R² + Rr + r²)\n- Curved surface = π(R + r)l, where l = √(h² + (R − r)²)\n- Total surface = π(R + r)l + πR² + πr²\n\n**Frustum of a pyramid** (base areas A₁, A₂, height h):\n- V = (h/3)(A₁ + A₂ + √(A₁A₂))\n\nAlternative method: volume of the big cone − volume of the small cone (use similar triangles to find the missing height)."
+    },
+    {
+      "heading": "Composite solids",
+      "body": "Break the solid into simple shapes, then add (or subtract) volumes and surface areas.\n- **Volume**: add volumes of parts (subtract holes).\n- **Surface area**: add only the **exposed** surfaces (do not count joined faces).\n\nExample: a toy is a cone (r = 3, h = 4) on a hemisphere (r = 3).\n- V = ⅓π(9)(4) + ⅔π(27) = 12π + 18π = **30π cm³**.\n- Surface = cone curved (π × 3 × 5 = 15π) + hemisphere curved (2π × 9 = 18π) = **33π cm²**."
+    },
+    {
+      "heading": "Frustum formulas and derivation",
+      "body": "A **frustum** is what remains when the top of a cone or pyramid is cut off by a plane parallel to the base (a bucket, a lampshade, a flower pot).\n\n**Method 1 — subtract cones**: V(frustum) = V(large cone) − V(small cone), using similar triangles to find the missing heights.\n\n**Example**: a frustum has radii R = 6 and r = 3, height 4. The small cone is similar to the large one with ratio 3 : 6 = 1 : 2, so if the small cone has height x, the large has 2x and 2x − x = 4 → x = 4. Large cone height 8.\nV = ⅓π(36)(8) − ⅓π(9)(4) = 96π − 12π = **84π ≈ 263.9**.\n\n**Method 2 — formula**: **V = ⅓πh(R² + Rr + r²)** = ⅓π(4)(36 + 18 + 9) = ⅓π(4)(63) = 84π ✓.\n\n**Frustum of a pyramid**: V = ⅓h(A₁ + √(A₁A₂) + A₂), where A₁ and A₂ are the areas of the two parallel faces.\n- Square bases 6 × 6 and 3 × 3, height 4: V = ⅓ × 4 × (36 + 18 + 9) = **84**.\n\n**Surface area of a conical frustum**:\n- Slant height l = √(h² + (R − r)²). Above: l = √(16 + 9) = 5.\n- Curved surface = **π(R + r)l** = π(9)(5) = 45π.\n- Total (closed) = 45π + 36π + 9π = 90π. An open bucket has only the bottom: 45π + 9π = 54π.\n\n**Similar-solid shortcut**: the cut-off cone has volume ratio (r/R)³ with the whole cone. Here (½)³ = ⅛, so the frustum is ⅞ of the large cone: ⅞ × 96π = 84π ✓."
+    },
+    {
+      "heading": "Composite solids: strategy and examples",
+      "body": "A **composite solid** is made of two or more basic solids. **Strategy**:\n1. Split the solid into familiar parts (cylinder, cone, hemisphere, cuboid…).\n2. **Volume**: add the parts' volumes (subtract any hollow parts).\n3. **Surface area**: add only the **exposed** surfaces — leave out faces where the parts join.\n\n**Example 1 — rocket shape**: a cylinder (r = 3, h = 10) with a cone (h = 4) on top.\n- V = π(9)(10) + ⅓π(9)(4) = 90π + 12π = **102π**.\n- SA: cone slant l = 5 → curved cone 15π; cylinder curved 60π; base circle 9π → total **84π** (the joining circle is not counted).\n\n**Example 2 — capsule/medicine pill**: a cylinder of length 10 and radius 2 with hemispheres on both ends (together a sphere).\n- V = π(4)(10) + (4/3)π(8) = 40π + 32π/3 = **152π/3 ≈ 159.2**.\n- SA = 2π(2)(10) + 4π(4) = 40π + 16π = **56π**.\n\n**Example 3 — hollow pipe**: outer radius 5, inner radius 4, length 20. Volume of material = π(25 − 16)(20) = **180π**.\n\n**Example 4 — cuboid with a cylindrical hole**: a 10 × 10 × 10 cube with a hole of radius 2 drilled straight through. V = 1 000 − π(4)(10) = 1 000 − 40π ≈ **874.3**. Surface area = 600 − 2(4π) + 2π(2)(10) = 600 + 32π ≈ 700.5 (two circles removed, the inside of the hole added).\n\n**Example 5 — grain silo**: a cylinder (r = 4 m, h = 10 m) topped by a hemisphere: V = 160π + (2/3)(64)π ≈ 636.6 m³.\n\n**Common errors**: counting hidden faces, mixing diameter and radius, and forgetting the ⅓ for cones and pyramids."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Cone frustum",
+      "formula": "V = (πh/3)(R² + Rr + r²)",
+      "where": ""
+    },
+    {
+      "name": "Pyramid frustum",
+      "formula": "V = (h/3)(A₁ + A₂ + √(A₁A₂))",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "A bucket is a frustum with top radius 15 cm, bottom radius 10 cm and height 24 cm. Find its volume (leave π).",
+      "solution": "V = (π × 24/3)(225 + 150 + 100) = 8π × 475 = 3800π cm³ ≈ 11 938 cm³ ≈ 11.9 litres."
+    },
+    {
+      "question": "A cylinder (r = 5, h = 10) has a cone of the same base and height 6 cut out of it. Find the remaining volume.",
+      "solution": "Cylinder: 250π. Cone: ⅓π(25)(6) = 50π. Remaining: 200π."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-frustums-composite-fc1",
+      "front": "Frustum",
+      "back": "The part of a cone or pyramid left after cutting off the top parallel to the base."
+    },
+    {
+      "id": "mathematics-frustums-composite-fc2",
+      "front": "Volume of a cone frustum",
+      "back": "(πh/3)(R² + Rr + r²)."
+    },
+    {
+      "id": "mathematics-frustums-composite-fc3",
+      "front": "Slant height of a cone frustum",
+      "back": "√(h² + (R − r)²)."
+    },
+    {
+      "id": "mathematics-frustums-composite-fc4",
+      "front": "Volume of a pyramid frustum",
+      "back": "(h/3)(A₁ + A₂ + √(A₁A₂))."
+    },
+    {
+      "id": "mathematics-frustums-composite-fc5",
+      "front": "Composite solid volume",
+      "back": "Add (or subtract) the volumes of the parts."
+    },
+    {
+      "id": "mathematics-frustums-composite-fc6",
+      "front": "Slant height of a frustum",
+      "back": "√(h² + (R − r)²)."
+    },
+    {
+      "id": "mathematics-frustums-composite-fc7",
+      "front": "Surface area of a composite solid",
+      "back": "Add only exposed faces."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Volume of a cone frustum with R = 4, r = 2, h = 3:",
+      "options": {
+        "A": "24π",
+        "B": "28π",
+        "C": "56π",
+        "D": "12π"
+      },
+      "answer": "B",
+      "explanation": "π(16 + 8 + 4).",
+      "id": "mathematics-frustums-composite-q1"
+    },
+    {
+      "text": "A frustum has R = 7, r = 4, h = 4. Its slant height is:",
+      "options": {
+        "A": "3",
+        "B": "√65",
+        "C": "11",
+        "D": "5"
+      },
+      "answer": "D",
+      "explanation": "√(16 + 9).",
+      "id": "mathematics-frustums-composite-q2"
+    },
+    {
+      "text": "A cylinder (r = 2, h = 5) with a cone (r = 2, h = 3) on top has volume:",
+      "options": {
+        "A": "20π",
+        "B": "32π",
+        "C": "24π",
+        "D": "28π"
+      },
+      "answer": "C",
+      "explanation": "20π + 4π.",
+      "id": "mathematics-frustums-composite-q3"
+    },
+    {
+      "text": "Volume of a square pyramid frustum with base areas 16 and 4 and height 3:",
+      "options": {
+        "A": "28",
+        "B": "20",
+        "C": "84",
+        "D": "36"
+      },
+      "answer": "A",
+      "explanation": "(3/3)(16 + 4 + 8).",
+      "id": "mathematics-frustums-composite-q4"
+    },
+    {
+      "text": "A hemisphere of radius 3 is removed from a cube of edge 6. Volume left:",
+      "options": {
+        "A": "216 − 18π",
+        "B": "216 − 36π",
+        "C": "216 − 9π",
+        "D": "216"
+      },
+      "answer": "A",
+      "explanation": "Hemisphere = (2/3)π × 27 = 18π.",
+      "id": "mathematics-frustums-composite-q5"
+    },
+    {
+      "text": "The slant height of a frustum with R = 7, r = 4, h = 4 is:",
+      "options": {
+        "A": "3",
+        "B": "5",
+        "C": "7",
+        "D": "√65"
+      },
+      "answer": "B",
+      "explanation": "√(16 + 9).",
+      "id": "mathematics-frustums-composite-q6"
+    },
+    {
+      "text": "Volume of a frustum with R = 2, r = 1, h = 3 (leave π):",
+      "options": {
+        "A": "5π",
+        "B": "9π",
+        "C": "3π",
+        "D": "7π"
+      },
+      "answer": "D",
+      "explanation": "π(4 + 2 + 1).",
+      "id": "mathematics-frustums-composite-q7"
+    },
+    {
+      "text": "A hemisphere of radius 3 sits on a cylinder of radius 3 and height 5. Total volume:",
+      "options": {
+        "A": "45π",
+        "B": "18π",
+        "C": "63π",
+        "D": "81π"
+      },
+      "answer": "C",
+      "explanation": "45π + 18π.",
+      "id": "mathematics-frustums-composite-q8"
+    },
+    {
+      "text": "A frustum of a pyramid has base areas 16 and 4 and height 3. Volume:",
+      "options": {
+        "A": "20",
+        "B": "28",
+        "C": "60",
+        "D": "84"
+      },
+      "answer": "B",
+      "explanation": "(3/3)(16 + 4 + 8).",
+      "id": "mathematics-frustums-composite-q9"
+    },
+    {
+      "text": "When finding the surface area of a cone on top of a cylinder, you should:",
+      "options": {
+        "A": "exclude the joined faces",
+        "B": "include the joined base",
+        "C": "double all faces",
+        "D": "use only the cone"
+      },
+      "answer": "A",
+      "explanation": "Exposed only.",
+      "id": "mathematics-frustums-composite-q10"
+    },
+    {
+      "id": "mathematics-frustums-composite-q11",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q28.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-frustums-composite-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q55.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-frustums-composite-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q28.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-frustums-composite-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q27.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "Total surface area = πl(R + r) + π(R² + r²) = π × 6 × 7 + π(16 + 9) = 42π + 25π = 67π cm². (The worksheet key gives B, 74π cm².)",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-frustums-composite-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q28.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-frustums-composite-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q10.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-frustums-composite-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q48.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-frustums-composite-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q36.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-frustums-composite-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q37.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    }
+  ]
+}

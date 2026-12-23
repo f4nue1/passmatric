@@ -1,0 +1,540 @@
+{
+  "id": "physics-describing-motion",
+  "summary": "Position, distance and displacement, speed and velocity: the words used to describe how things move.",
+  "keyPoints": [
+    "Motion is a change of position with time, measured relative to a reference point (frame of reference).",
+    "Distance is the total path length (scalar); displacement is the straight-line change in position with direction (vector).",
+    "Speed = distance ÷ time (scalar); velocity = displacement ÷ time (vector).",
+    "Average speed uses the whole journey; instantaneous speed is the speed at one moment (what a speedometer shows).",
+    "Uniform motion means equal displacements in equal time intervals: constant velocity."
+  ],
+  "notes": [
+    {
+      "heading": "Frame of reference",
+      "body": "Whether something is moving depends on what you compare it with. A passenger sitting in a moving bus is at rest relative to the bus but moving relative to the road. The object or point we measure from is the frame of reference.\n\nIn exam questions, unless told otherwise, measure motion relative to the ground."
+    },
+    {
+      "heading": "Distance and displacement",
+      "body": "• Distance: how much ground was covered. Always positive, no direction. Unit: metre (m).\n• Displacement: the straight line from the start point to the end point, with a direction.\n\nExample: you walk 3 m east, then 4 m north. Distance = 3 + 4 = 7 m. Displacement = √(3² + 4²) = 5 m, pointing north-east of the start.\n\nIf you return to where you started, the displacement is zero even though the distance is not."
+    },
+    {
+      "heading": "Speed and velocity",
+      "body": "Average speed = total distance ÷ total time.\nAverage velocity = displacement ÷ time taken.\n\nThe SI unit for both is m/s. To change km/h to m/s, divide by 3.6 (e.g. 72 km/h = 20 m/s). To change m/s to km/h, multiply by 3.6.\n\nAn athlete running one full lap of a 400 m track in 50 s has average speed 8 m/s but average velocity 0, because the displacement is zero."
+    },
+    {
+      "heading": "Uniform and non-uniform motion",
+      "body": "Uniform motion: the velocity stays the same (same speed, same direction), so equal distances are covered in equal times.\n\nNon-uniform motion: the speed or direction changes. A car in town traffic, a falling stone, and a car going round a bend are all non-uniform."
+    },
+    {
+      "heading": "Average speed vs average velocity problems",
+      "body": "- **Average speed** = total distance ÷ total time (scalar).\n- **Average velocity** = total displacement ÷ total time (vector).\n\nA common trap: the average speed for two equal-distance legs is **not** the simple average of the two speeds.\nExample: a bus goes 60 km to Adama at 60 km/h and returns at 40 km/h.\n- Time out = 1 h; time back = 1.5 h; total distance 120 km in 2.5 h.\n- Average speed = 120/2.5 = **48 km/h** (not 50).\n- Average velocity = 0 (it returns to the start).\n\nFor **equal times**, the average speed *is* the simple average.\n\n**Unit conversion**: 1 m/s = 3.6 km/h, so 72 km/h = 72 ÷ 3.6 = **20 m/s**.\n\n**Instantaneous speed** is what a speedometer shows: the speed at a particular moment (the slope of the distance–time graph at that point)."
+    },
+    {
+      "heading": "Worked examples on distance, displacement, speed and velocity",
+      "body": "**Example 1 — round trip**: a runner completes one lap of a 400 m track in 80 s. Distance = 400 m; displacement = **0** (back at the start). Average speed = 400/80 = **5 m/s**; average velocity = **0**.\n\n**Example 2 — half lap**: after half a lap (track treated as a circle of circumference 400 m, radius ≈ 63.7 m), distance = 200 m, displacement = diameter ≈ **127 m** across the track.\n\n**Example 3 — journey with stops**: a bus travels from Addis Ababa to Adama (about 100 km) in 1.5 h, stops for 30 min, then travels another 80 km in 1 h. Average speed = total distance ÷ total time = 180 km ÷ 3 h = **60 km/h** (stops count in the total time).\n\n**Example 4 — two speeds**: a car goes 60 km at 30 km/h and returns at 60 km/h. Times: 2 h + 1 h = 3 h; average speed = 120/3 = **40 km/h** (not 45).\n\n**Example 5 — displacement in 2D**: a student walks 120 m east then 50 m north in 2 minutes. Displacement = √(120² + 50²) = **130 m** at tan⁻¹(50/120) ≈ 22.6° north of east; average velocity = 130/120 ≈ **1.08 m/s** in that direction; average speed = 170/120 ≈ 1.42 m/s.\n\n**Instantaneous speed** is the speed at one moment (what a speedometer shows); **average speed** is over the whole trip.\n\n**Uniform motion**: equal distances in equal time intervals (constant velocity). **Non-uniform motion**: the speed or direction changes — most real motion.\n\n**Ticker-tape timers** make dots at equal time intervals (often 50 per second): evenly spaced dots → constant speed; increasing spacing → accelerating."
+    },
+    {
+      "heading": "Exam focus: motion vocabulary",
+      "body": "- **Distance** is a scalar (total path); **displacement** is a vector (straight line from start to finish with direction).\n- **Speed** = distance/time; **velocity** = displacement/time.\n- **Average speed** = total distance ÷ total time, including stops.\n- A body can have **constant speed but changing velocity** (circular motion).\n- If displacement is zero, average velocity is zero, even if the distance is large.\n- Always state units (m, m/s) and directions for vectors."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Average speed",
+      "formula": "v = d ÷ t",
+      "where": "d = total distance (m), t = time (s)"
+    },
+    {
+      "name": "Average velocity",
+      "formula": "v = Δx ÷ Δt",
+      "where": "Δx = displacement (m), Δt = time taken (s)"
+    },
+    {
+      "name": "Unit conversion",
+      "formula": "1 m/s = 3.6 km/h",
+      "where": "divide km/h by 3.6 to get m/s"
+    }
+  ],
+  "examples": [
+    {
+      "question": "A cyclist rides 12 km north in 30 minutes, then 4 km south in 10 minutes. Find the average speed and the average velocity.",
+      "solution": "Total distance = 16 km, total time = 40 min = 2/3 h. Average speed = 16 ÷ (2/3) = 24 km/h.\nDisplacement = 12 − 4 = 8 km north. Average velocity = 8 ÷ (2/3) = 12 km/h north."
+    },
+    {
+      "question": "A runner completes 2.5 laps of a 400 m circular track in 200 s. Find the average speed and the magnitude of the average velocity if the track's diameter is 127 m.",
+      "solution": "Distance = 2.5 × 400 = 1 000 m → average speed = 1 000/200 = 5 m/s.\nAfter 2.5 laps the runner is diametrically opposite the start: displacement = 127 m → average velocity = 127/200 ≈ 0.64 m/s."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-describing-motion-fc1",
+      "front": "Frame of reference",
+      "back": "The point or object relative to which position and motion are measured."
+    },
+    {
+      "id": "physics-describing-motion-fc2",
+      "front": "Distance vs displacement",
+      "back": "Distance: total path length, scalar. Displacement: straight-line change in position with direction, vector."
+    },
+    {
+      "id": "physics-describing-motion-fc3",
+      "front": "Average speed formula",
+      "back": "Average speed = total distance ÷ total time."
+    },
+    {
+      "id": "physics-describing-motion-fc4",
+      "front": "Average velocity formula",
+      "back": "Average velocity = displacement ÷ time."
+    },
+    {
+      "id": "physics-describing-motion-fc5",
+      "front": "Convert 54 km/h to m/s",
+      "back": "54 ÷ 3.6 = 15 m/s."
+    },
+    {
+      "id": "physics-describing-motion-fc6",
+      "front": "Displacement after a full lap of a circular track",
+      "back": "Zero: you end where you started."
+    },
+    {
+      "id": "physics-describing-motion-fc7",
+      "front": "Instantaneous speed",
+      "back": "The speed at one particular instant, as shown by a speedometer."
+    },
+    {
+      "id": "physics-describing-motion-fc8",
+      "front": "Uniform motion",
+      "back": "Motion at constant velocity: equal displacements in equal time intervals."
+    },
+    {
+      "id": "physics-describing-motion-fc9",
+      "front": "Average speed for equal distances at v₁ and v₂",
+      "back": "2v₁v₂/(v₁ + v₂)."
+    },
+    {
+      "id": "physics-describing-motion-fc10",
+      "front": "72 km/h in m/s",
+      "back": "20 m/s."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A girl walks 6 m east and then 8 m west. What are her distance and displacement?",
+      "options": {
+        "A": "14 m; 2 m west",
+        "B": "14 m; 2 m east",
+        "C": "2 m; 14 m west",
+        "D": "10 m; 10 m west"
+      },
+      "answer": "A",
+      "explanation": "Distance adds the path lengths: 6 + 8 = 14 m. Displacement: 8 m west − 6 m east = 2 m west.",
+      "id": "physics-describing-motion-q1"
+    },
+    {
+      "text": "Which quantity is a vector?",
+      "options": {
+        "A": "Speed",
+        "B": "Displacement",
+        "C": "Distance",
+        "D": "Time"
+      },
+      "answer": "B",
+      "explanation": "Displacement has both size and direction. Speed, distance and time are scalars.",
+      "id": "physics-describing-motion-q2"
+    },
+    {
+      "text": "A bus travels 180 km in 3 hours. What is its average speed in m/s?",
+      "options": {
+        "A": "60 m/s",
+        "B": "50 m/s",
+        "C": "16.7 m/s",
+        "D": "3.6 m/s"
+      },
+      "answer": "C",
+      "explanation": "Average speed = 180 km ÷ 3 h = 60 km/h = 60 ÷ 3.6 ≈ 16.7 m/s.",
+      "id": "physics-describing-motion-q3"
+    },
+    {
+      "text": "A runner completes one lap of a 400 m track in 80 s. What is the average velocity for the lap?",
+      "options": {
+        "A": "5 m/s",
+        "B": "400 m/s",
+        "C": "80 m/s",
+        "D": "0 m/s"
+      },
+      "answer": "D",
+      "explanation": "The runner ends at the starting point, so the displacement and the average velocity are both zero.",
+      "id": "physics-describing-motion-q4"
+    },
+    {
+      "text": "A passenger sits still in a moving train. Relative to which of these is the passenger at rest?",
+      "options": {
+        "A": "The railway track",
+        "B": "A tree beside the line",
+        "C": "The train seat",
+        "D": "A station platform"
+      },
+      "answer": "C",
+      "explanation": "The passenger does not change position relative to the train, so is at rest in the train's frame of reference.",
+      "id": "physics-describing-motion-q5"
+    },
+    {
+      "text": "What does a car's speedometer show?",
+      "options": {
+        "A": "Instantaneous speed",
+        "B": "Average speed",
+        "C": "Displacement",
+        "D": "Acceleration"
+      },
+      "answer": "A",
+      "explanation": "A speedometer shows how fast the car is going at that instant.",
+      "id": "physics-describing-motion-q6"
+    },
+    {
+      "text": "A car travels 30 km at 30 km/h and then 30 km at 60 km/h. Its average speed is:",
+      "options": {
+        "A": "45 km/h",
+        "B": "40 km/h",
+        "C": "50 km/h",
+        "D": "35 km/h"
+      },
+      "answer": "B",
+      "explanation": "60 km in 1.5 h.",
+      "id": "physics-describing-motion-q7"
+    },
+    {
+      "text": "108 km/h in m/s is:",
+      "options": {
+        "A": "38.9 m/s",
+        "B": "18 m/s",
+        "C": "300 m/s",
+        "D": "30 m/s"
+      },
+      "answer": "D",
+      "explanation": "108/3.6.",
+      "id": "physics-describing-motion-q8"
+    },
+    {
+      "text": "A person walks 4 km east then 3 km north in 2 h. Average velocity magnitude:",
+      "options": {
+        "A": "2.5 km/h",
+        "B": "3.5 km/h",
+        "C": "7 km/h",
+        "D": "1 km/h"
+      },
+      "answer": "A",
+      "explanation": "5 km/2 h.",
+      "id": "physics-describing-motion-q9"
+    },
+    {
+      "text": "A speedometer measures:",
+      "options": {
+        "A": "average speed",
+        "B": "displacement",
+        "C": "instantaneous speed",
+        "D": "acceleration"
+      },
+      "answer": "C",
+      "explanation": "At a moment.",
+      "id": "physics-describing-motion-q10"
+    },
+    {
+      "text": "An athlete runs one full lap of a 400 m track in 80 s. Average velocity:",
+      "options": {
+        "A": "0",
+        "B": "5 m/s",
+        "C": "80 m/s",
+        "D": "400 m/s"
+      },
+      "answer": "A",
+      "explanation": "Back to start.",
+      "id": "physics-describing-motion-q11"
+    },
+    {
+      "id": "physics-describing-motion-q12",
+      "text": "Instantaneous velocity is different from average velocity in that; instantaneous velocity is",
+      "options": {
+        "A": "the velocity at a particular instant of time.",
+        "B": "in opposite direction to the displacement of the moving object.",
+        "C": "the total displacement to the time taken.",
+        "D": "the average velocity during the time of acceleration."
+      },
+      "answer": "A",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-describing-motion-q13",
+      "text": "Which of the following is a set of coordinates that can be used to determine the positions of objects?",
+      "options": {
+        "A": "Motion",
+        "B": "Frame of reference",
+        "C": "Position",
+        "D": "Distance"
+      },
+      "answer": "B",
+      "source": "Physics Grade 10 Practice Questions, First Semester 2016 E.C. (Chercher Secondary School)"
+    },
+    {
+      "id": "physics-describing-motion-q14",
+      "text": "Which one of the following is wrong about displacement?",
+      "options": {
+        "A": "It depends on the path.",
+        "B": "It is the shortest distance between the initial and final positions.",
+        "C": "It is independent of the path.",
+        "D": "It is a vector quantity."
+      },
+      "answer": "A",
+      "source": "Physics Grade 10 Practice Questions, First Semester 2016 E.C. (Chercher Secondary School)"
+    },
+    {
+      "id": "physics-describing-motion-q15",
+      "text": "Suppose a bus travels 300 km from Adama to Chiro in 90 minutes. What is its average speed?",
+      "options": {
+        "A": "200 km/h",
+        "B": "100 m/s",
+        "C": "200 m/s",
+        "D": "100 km/h"
+      },
+      "answer": "A",
+      "explanation": "300 km ÷ 1.5 h = 200 km/h.",
+      "source": "Physics Grade 10 Practice Questions, First Semester 2016 E.C. (Chercher Secondary School)"
+    },
+    {
+      "id": "physics-describing-motion-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q15.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-describing-motion-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q16.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "Time = (d/3)/30 + (2d/3)/60 = d/90 + d/90 = d/45, so the average speed is 45 km/h.",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-describing-motion-q19",
+      "text": "A particle moves along the x axis. Its position varies with time as x = −4t + 2t², where x is in metres and t is in seconds. What is the displacement of the particle from t = 0 to t = 1 s?",
+      "options": {
+        "A": "0",
+        "B": "−2 m",
+        "C": "4 m",
+        "D": "3 m"
+      },
+      "answer": "B",
+      "explanation": "x(1) = −4 + 2 = −2 m and x(0) = 0, so the displacement is −2 m.",
+      "source": "Physics Grade 11 Unit 3 Worksheet: Motion (Kush Academy)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-describing-motion-q20",
+      "text": "A car travels along a straight line at a constant speed of 20 m/s for a distance d, then another distance d in the same direction at a constant speed of 36 km/h. What is the average speed for the whole trip?",
+      "options": {
+        "A": "48 km/h",
+        "B": "54 km/h",
+        "C": "24 km/h",
+        "D": "60 km/h"
+      },
+      "answer": "A",
+      "explanation": "36 km/h = 10 m/s. Average speed = 2d/(d/20 + d/10) = 40/3 m/s ≈ 13.3 m/s = 48 km/h.",
+      "source": "Physics Grade 11 Unit 3 Worksheet: Motion (Kush Academy)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-describing-motion-q21",
+      "text": "A car moves 8 km due east and then 6 km due north in 2 hours. What is the magnitude of its average velocity?",
+      "options": {
+        "A": "7 km/h",
+        "B": "5 m/s",
+        "C": "10 km/h",
+        "D": "5 km/h"
+      },
+      "answer": "D",
+      "explanation": "Displacement = √(8² + 6²) = 10 km, so 10/2 = 5 km/h.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-describing-motion-q22",
+      "text": "A car travels at a constant 20 m/s for a distance d and then another distance d in the same direction at a constant 36 km/h. What is its average speed for the whole trip?",
+      "options": {
+        "A": "23 km/h",
+        "B": "48 km/h",
+        "C": "54 km/h",
+        "D": "60 km/h"
+      },
+      "answer": "B",
+      "explanation": "36 km/h = 10 m/s. Average = 2d/(d/20 + d/10) = 13.3 m/s = 48 km/h.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-describing-motion-q23",
+      "text": "A body moves at 15 m/s for 8 s and then covers 300 m at 25 m/s along a straight line. What is its average speed for the whole path?",
+      "options": {
+        "A": "10 m/s",
+        "B": "21 m/s",
+        "C": "20 m/s",
+        "D": "14 m/s"
+      },
+      "answer": "B",
+      "explanation": "Total distance = 120 + 300 = 420 m in 8 + 12 = 20 s: 21 m/s.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-describing-motion-q24",
+      "text": "The position of a particle is x(t) = 6t² − t³ (x in metres, t in seconds). What are its stopping time and its position at that moment?",
+      "options": {
+        "A": "2 s and 16 m",
+        "B": "4 s and 32 m",
+        "C": "8 s and 64 m",
+        "D": "3 s and 24 m"
+      },
+      "answer": "B",
+      "explanation": "v = 12t − 3t² = 0 at t = 4 s; x(4) = 96 − 64 = 32 m.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-describing-motion-q25",
+      "text": "The position of a body is x(t) = −t² + 10t (SI units). Which statement is INCORRECT?",
+      "options": {
+        "A": "The initial velocity is 10 m/s.",
+        "B": "The stopping time is 5 s.",
+        "C": "The acceleration is −1.0 m/s².",
+        "D": "The stopping distance is 25 m."
+      },
+      "answer": "C",
+      "explanation": "v = 10 − 2t, so the acceleration is −2 m/s², not −1.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-describing-motion-q26",
+      "text": "In which motion is the instantaneous velocity always equal to the average velocity over the whole motion?",
+      "options": {
+        "A": "A ball thrown upward that falls back into the thrower's hand",
+        "B": "A car that starts from rest and accelerates at 1 m/s²",
+        "C": "A stone that completes one full circle at constant speed",
+        "D": "A spacecraft drifting through space at constant velocity"
+      },
+      "answer": "D",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-describing-motion-q27",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q44.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "v = dx/dt = 48 − 12t² = 0 → t = 2 s.",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-describing-motion-q28",
+      "text": "Alem runs a distance of 3 km east and then 4 km north. What are Alem's displacement and distance, respectively?",
+      "options": {
+        "A": "7 km and 5 km",
+        "B": "5 km and 7 km",
+        "C": "9 km and 16 km",
+        "D": "16 km and 9 km"
+      },
+      "answer": "B",
+      "explanation": "Displacement = √(3² + 4²) = 5 km; distance = 3 + 4 = 7 km.",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-describing-motion-q29",
+      "context": "Questions 10 to 12: the position of a particle moving along the x-axis is x(t) = 6 + 8t + 2t², where x is in metres and t in seconds.",
+      "text": "What is the instantaneous velocity at t = 2 s?",
+      "options": {
+        "A": "1.6 m/s",
+        "B": "16 m/s",
+        "C": "8 m/s",
+        "D": "0.8 m/s"
+      },
+      "answer": "B",
+      "explanation": "v = dx/dt = 8 + 4t = 16 m/s at t = 2 s.",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-describing-motion-q30",
+      "text": "A bus travels 20 km north in 5 seconds. What is its average velocity?",
+      "options": {
+        "A": "4 km/s north",
+        "B": "4 km/s south",
+        "C": "100 km/s south",
+        "D": "100 km/s north"
+      },
+      "answer": "A",
+      "explanation": "v = 20 km ÷ 5 s = 4 km/s, in the direction of the displacement (north). The original options leave out '/s'.",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-describing-motion-q31",
+      "text": "Which of the following is NOT true about uniform motion?",
+      "options": {
+        "A": "An object travels with constant velocity.",
+        "B": "The acceleration of the object is zero.",
+        "C": "It covers equal distances in equal time intervals.",
+        "D": "The acceleration of the object is constant (non-zero)."
+      },
+      "answer": "D",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-describing-motion-q32",
+      "text": "Which statement does NOT describe uniform rectilinear motion?",
+      "options": {
+        "A": "Distance is proportional to the square of time.",
+        "B": "The slope of the distance–time graph is the same at all times.",
+        "C": "The magnitude of the velocity does not change.",
+        "D": "The average speed equals the speed at any instant."
+      },
+      "answer": "A",
+      "explanation": "s ∝ t² describes uniform acceleration.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-describing-motion-q33",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q8.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "During the 4th second (t = 3 s to 4 s): s(4) = 52 m and s(3) = 32 m, so the average velocity is 20 m/s.",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    }
+  ]
+}

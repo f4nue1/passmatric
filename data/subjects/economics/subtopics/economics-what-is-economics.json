@@ -1,0 +1,285 @@
+{
+  "id": "economics-what-is-economics",
+  "summary": "The meaning and scope of economics, microeconomics and macroeconomics, positive and normative economics, and methods of economic analysis.",
+  "keyPoints": [
+    "Economics studies how individuals and societies use scarce resources to satisfy unlimited wants.",
+    "Microeconomics studies individual units (consumers, firms, markets); macroeconomics studies the whole economy (GDP, inflation, unemployment).",
+    "Positive economics describes 'what is' and can be tested; normative economics states 'what ought to be' (value judgements).",
+    "Economists use models and assumptions, including ceteris paribus (other things being equal).",
+    "Methods: inductive (from facts to general laws) and deductive (from general principles to specific conclusions)."
+  ],
+  "notes": [
+    {
+      "heading": "Definitions",
+      "body": "Adam Smith: the science of wealth. Alfred Marshall: the study of mankind in the ordinary business of life (welfare). Lionel Robbins: the science of human behaviour as a relationship between ends and scarce means with alternative uses (scarcity)."
+    },
+    {
+      "heading": "Economic models",
+      "body": "Simplified representations of reality using variables, equations and graphs (e.g. the demand curve). Variables can be endogenous (explained in the model) or exogenous (given from outside)."
+    },
+    {
+      "heading": "Why study economics?",
+      "body": "Economics helps us understand everyday choices and national problems:\n- **Individuals**: how to spend income, save, choose a career or start a business.\n- **Firms**: what to produce, how much, at what price, with which technology.\n- **Government**: how to tax, spend, reduce poverty, control inflation and create jobs.\n\nIn a developing country like Ethiopia, economics helps explain issues such as food prices, unemployment, foreign exchange shortages and the choice between investing in roads, schools or factories."
+    },
+    {
+      "heading": "Steps of the scientific method in economics",
+      "body": "1. **Identify the problem** (e.g. why have teff prices risen?).\n2. **Make assumptions** and form a **hypothesis** (e.g. prices rose because of lower supply after drought).\n3. **Collect data** (prices, rainfall, production).\n4. **Test** the hypothesis using data and analysis.\n5. **Draw conclusions** — accept, reject or revise the theory.\n\nEconomists cannot usually do laboratory experiments, so they rely on **observation**, **statistics** and **models**."
+    },
+    {
+      "heading": "Common mistakes in economic thinking",
+      "body": "- **Fallacy of composition**: assuming what is true for one is true for all. (If one farmer grows more, he earns more; if *all* farmers grow more, prices may fall and they may earn less.)\n- **Post hoc fallacy**: assuming that because B happened after A, A caused B.\n- **Ignoring ceteris paribus**: forgetting that other factors may have changed.\n- Confusing **positive** and **normative** statements."
+    },
+    {
+      "heading": "Microeconomics and macroeconomics; positive and normative",
+      "body": "**Economics** studies how individuals, firms, governments and societies make **choices** about using **scarce resources** to satisfy **unlimited wants**.\n\n**Two main branches**:\n- **Microeconomics** studies the behaviour of **individual units** — a consumer, a household, a firm, or a single market. Examples: how a household decides what to buy with its income; how a coffee farmer in Jimma decides how much to produce; how the price of teff is set in a local market; wages in a particular industry.\n- **Macroeconomics** studies the **economy as a whole** — total output (GDP), the general price level (inflation), unemployment, economic growth, the balance of payments, government budgets and money supply. Examples: why Ethiopia's inflation rose; what causes recessions; how the National Bank's policies affect the economy.\n- The two are connected: national outcomes are the sum of millions of individual decisions.\n\n**Positive vs normative economics**:\n- **Positive statements** describe **what is** — they can be tested with evidence and proven true or false. Example: 'An increase in the price of fuel reduces the quantity of fuel demanded.' 'Ethiopia's population is growing at over 2% per year.'\n- **Normative statements** describe **what ought to be** — they involve **value judgements** and cannot be proven by facts alone. They often contain words like *should*, *ought*, *better*, *fair*. Example: 'The government should subsidise fertiliser for farmers.' 'Inequality is too high.'\n- Economists use positive analysis to inform normative policy debates.\n\n**Economics as a social science**: it studies human behaviour, which is less predictable than physical objects; economists cannot usually run controlled experiments, so they rely on **models**, observation and statistics, and use the assumption of ***ceteris paribus*** ('other things being equal') to isolate the effect of one variable at a time."
+    },
+    {
+      "heading": "Basic economic problems and key terms",
+      "body": "**The central economic problem — scarcity**: resources (land, labour, capital, entrepreneurship) are **limited**, while human wants are **unlimited**. Therefore every society must make choices.\n\n**The three basic economic questions** every society must answer:\n1. **What to produce** (and how much)? — e.g. more food or more factories; teff or coffee.\n2. **How to produce?** — which combination of resources and technology: labour-intensive (many workers, simple tools) or capital-intensive (machines)?\n3. **For whom to produce?** — how output is **distributed** among people (by income, need, or government decision).\n\nSome textbooks add: **When to produce?** (now or in the future — consumption vs investment) and **How to ensure growth?**\n\n**Key terms**:\n- **Wants**: desires for goods and services; **needs** are basic requirements for survival (food, shelter, clothing).\n- **Goods**: tangible products (bread, phones); **services**: intangible activities (teaching, banking, transport).\n- **Utility**: the satisfaction gained from consuming a good or service.\n- **Opportunity cost**: the value of the **next best alternative given up** when a choice is made. Example: if a student spends Saturday working for 300 birr instead of studying, the opportunity cost of working is the study time lost (and the opportunity cost of studying would be the 300 birr).\n- **Rational choice**: people compare **marginal benefits** and **marginal costs** — they continue an activity as long as the extra benefit is at least as large as the extra cost.\n- **Economic agents**: households (consumers, owners of factors), firms (producers) and the government; plus the foreign sector in an open economy.\n- **Efficiency**: getting the maximum output from given resources (no waste); **equity**: fairness in distribution — the two may conflict."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "economics-what-is-economics-fc1",
+      "front": "Economics",
+      "back": "Study of how scarce resources are used to satisfy unlimited wants."
+    },
+    {
+      "id": "economics-what-is-economics-fc2",
+      "front": "Microeconomics",
+      "back": "Study of individual consumers, firms and markets."
+    },
+    {
+      "id": "economics-what-is-economics-fc3",
+      "front": "Macroeconomics",
+      "back": "Study of the economy as a whole."
+    },
+    {
+      "id": "economics-what-is-economics-fc4",
+      "front": "Positive statement",
+      "back": "A testable statement about what is."
+    },
+    {
+      "id": "economics-what-is-economics-fc5",
+      "front": "Normative statement",
+      "back": "A value judgement about what ought to be."
+    },
+    {
+      "id": "economics-what-is-economics-fc6",
+      "front": "Ceteris paribus",
+      "back": "Other things being equal."
+    },
+    {
+      "id": "economics-what-is-economics-fc7",
+      "front": "Robbins' definition focuses on",
+      "back": "Scarcity and choice."
+    },
+    {
+      "id": "economics-what-is-economics-fc8",
+      "front": "Fallacy of composition",
+      "back": "Assuming what is true for one individual is true for the whole."
+    },
+    {
+      "id": "economics-what-is-economics-fc9",
+      "front": "Post hoc fallacy",
+      "back": "Assuming that because B followed A, A caused B."
+    },
+    {
+      "id": "economics-what-is-economics-fc10",
+      "front": "Hypothesis",
+      "back": "A testable explanation of an economic relationship."
+    },
+    {
+      "id": "economics-what-is-economics-fc11",
+      "front": "Why economists use models",
+      "back": "To simplify reality and focus on key relationships."
+    },
+    {
+      "id": "economics-what-is-economics-fc12",
+      "front": "Endogenous variable",
+      "back": "A variable explained inside the model."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which is a macroeconomic topic?",
+      "options": {
+        "A": "National unemployment rate",
+        "B": "Price of teff in a market",
+        "C": "A firm's costs",
+        "D": "A consumer's budget"
+      },
+      "answer": "A",
+      "explanation": "Economy-wide.",
+      "id": "economics-what-is-economics-q1"
+    },
+    {
+      "text": "'The government should raise the minimum wage' is a:",
+      "options": {
+        "A": "positive statement",
+        "B": "fact",
+        "C": "normative statement",
+        "D": "model"
+      },
+      "answer": "C",
+      "explanation": "Value judgement.",
+      "id": "economics-what-is-economics-q2"
+    },
+    {
+      "text": "Ceteris paribus means:",
+      "options": {
+        "A": "all things change",
+        "B": "other things being equal",
+        "C": "in the long run",
+        "D": "at equilibrium"
+      },
+      "answer": "B",
+      "explanation": "Hold other factors constant.",
+      "id": "economics-what-is-economics-q3"
+    },
+    {
+      "text": "The scarcity definition of economics was given by:",
+      "options": {
+        "A": "Adam Smith",
+        "B": "Alfred Marshall",
+        "C": "Karl Marx",
+        "D": "Lionel Robbins"
+      },
+      "answer": "D",
+      "explanation": "Robbins.",
+      "id": "economics-what-is-economics-q4"
+    },
+    {
+      "text": "Reasoning from general principles to specific conclusions is the ___ method.",
+      "options": {
+        "A": "inductive",
+        "B": "deductive",
+        "C": "normative",
+        "D": "historical"
+      },
+      "answer": "B",
+      "explanation": "Deductive.",
+      "id": "economics-what-is-economics-q5"
+    },
+    {
+      "text": "'If one person stands at a football match they see better, so if all stand all see better' is an example of:",
+      "options": {
+        "A": "fallacy of composition",
+        "B": "post hoc fallacy",
+        "C": "ceteris paribus",
+        "D": "normative economics"
+      },
+      "answer": "A",
+      "explanation": "Composition.",
+      "id": "economics-what-is-economics-q6"
+    },
+    {
+      "text": "Which is the first step of the scientific method in economics?",
+      "options": {
+        "A": "Draw conclusions",
+        "B": "Identify the problem",
+        "C": "Test data",
+        "D": "Make policy"
+      },
+      "answer": "B",
+      "explanation": "Start with the question.",
+      "id": "economics-what-is-economics-q7"
+    },
+    {
+      "text": "'Unemployment in Ethiopia fell last year' is a ___ statement.",
+      "options": {
+        "A": "normative",
+        "B": "value",
+        "C": "positive",
+        "D": "hypothetical"
+      },
+      "answer": "C",
+      "explanation": "Testable fact.",
+      "id": "economics-what-is-economics-q8"
+    },
+    {
+      "text": "Economists mainly rely on ___ rather than laboratory experiments.",
+      "options": {
+        "A": "guesses",
+        "B": "religion",
+        "C": "astrology",
+        "D": "observation and data"
+      },
+      "answer": "D",
+      "explanation": "Empirical.",
+      "id": "economics-what-is-economics-q9"
+    },
+    {
+      "text": "Which question belongs to microeconomics?",
+      "options": {
+        "A": "Why did national inflation rise?",
+        "B": "What is GDP growth?",
+        "C": "How does a farmer decide how much teff to plant?",
+        "D": "How large is the national debt?"
+      },
+      "answer": "C",
+      "explanation": "Individual decision.",
+      "id": "economics-what-is-economics-q10"
+    },
+    {
+      "id": "economics-what-is-economics-q11",
+      "text": "Economics is best defined as the study of",
+      "options": {
+        "A": "The stock market",
+        "B": "How to make money in business",
+        "C": "Government budgets",
+        "D": "How people use scarce resources to satisfy unlimited wants"
+      },
+      "answer": "D",
+      "explanation": "Scarcity, meaning unlimited wants and limited resources, is the central problem economics studies."
+    },
+    {
+      "id": "economics-what-is-economics-q12",
+      "text": "Which of the following is a normative economic statement?",
+      "options": {
+        "A": "The unemployment rate rose last year",
+        "B": "A higher price reduces quantity demanded",
+        "C": "Inflation was 20% in 2023",
+        "D": "The government should raise the minimum wage"
+      },
+      "answer": "D",
+      "explanation": "Normative statements contain value judgements such as \"should\". Positive statements can be tested with facts."
+    },
+    {
+      "id": "economics-what-is-economics-q13",
+      "text": "Microeconomics studies",
+      "options": {
+        "A": "National output and inflation",
+        "B": "Government budget deficits",
+        "C": "The behaviour of individual households and firms",
+        "D": "World trade balances"
+      },
+      "answer": "C",
+      "explanation": "Microeconomics looks at individual decision makers and markets. Macroeconomics looks at the whole economy."
+    },
+    {
+      "id": "economics-what-is-economics-q14",
+      "text": "The study of the structure and performance of national economies and of the policies that governments use to try to affect economic performance is:",
+      "options": {
+        "A": "Microeconomics",
+        "B": "Macroeconomics",
+        "C": "Business cycle",
+        "D": "Economic development"
+      },
+      "answer": "B",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-what-is-economics-q15",
+      "text": "Which of the following is a key question macroeconomics seeks to answer?",
+      "options": {
+        "A": "What causes individual behaviour in markets?",
+        "B": "What are the factors affecting the demand for goods?",
+        "C": "How can a nation increase its rate of economic growth?",
+        "D": "What determines the pricing of individual goods?"
+      },
+      "answer": "C",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

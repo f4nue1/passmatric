@@ -1,0 +1,223 @@
+{
+  "subject": "physics",
+  "grade": 10,
+  "book": "Physics Student Textbook, Grade 10 (new curriculum)",
+  "units": [
+    {
+      "number": 1,
+      "title": "Vector Quantities",
+      "sections": [
+        {
+          "number": "1.1",
+          "title": "Scalars and Vectors"
+        },
+        {
+          "number": "1.2",
+          "title": "Vector Representations"
+        },
+        {
+          "number": "1.3",
+          "title": "Vector Addition and Subtraction"
+        },
+        {
+          "number": "1.4",
+          "title": "Graphical Method of Vector Addition"
+        },
+        {
+          "number": "1.5",
+          "title": "Vector Resolution"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Uniformly Accelerated Motion",
+      "sections": [
+        {
+          "number": "2.1",
+          "title": "Position and Displacement"
+        },
+        {
+          "number": "2.2",
+          "title": "Average Velocity and Instantaneous Velocity"
+        },
+        {
+          "number": "2.3",
+          "title": "Acceleration"
+        },
+        {
+          "number": "2.4",
+          "title": "Equations of Motion with Constant Acceleration"
+        },
+        {
+          "number": "2.5",
+          "title": "Graphical Representation of Uniformly Accelerated Motion"
+        },
+        {
+          "number": "2.6",
+          "title": "Relative Velocity in One Dimension"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Elasticity and Static Equilibrium of Rigid Body",
+      "sections": [
+        {
+          "number": "3.1",
+          "title": "Elasticity and Plasticity"
+        },
+        {
+          "number": "3.2",
+          "title": "Density and Specific Gravity"
+        },
+        {
+          "number": "3.3",
+          "title": "Stress and Strain"
+        },
+        {
+          "number": "3.4",
+          "title": "The Young Modulus"
+        },
+        {
+          "number": "3.5",
+          "title": "Static Equilibrium"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Static and Current Electricity",
+      "sections": [
+        {
+          "number": "4.1",
+          "title": "Charges in Nature"
+        },
+        {
+          "number": "4.2",
+          "title": "Methods of Charging a Body"
+        },
+        {
+          "number": "4.3",
+          "title": "The Electroscope"
+        },
+        {
+          "number": "4.4",
+          "title": "Electrical Discharge"
+        },
+        {
+          "number": "4.5",
+          "title": "Coulomb's Law of Electrostatics"
+        },
+        {
+          "number": "4.6",
+          "title": "The Electric Field"
+        },
+        {
+          "number": "4.7",
+          "title": "Electric Circuits"
+        },
+        {
+          "number": "4.8",
+          "title": "Current, Voltage, and Ohm's Law"
+        },
+        {
+          "number": "4.9",
+          "title": "Combination of Resistors in a Circuit"
+        },
+        {
+          "number": "4.10",
+          "title": "Voltmeter and Ammeter Connection in a Circuit"
+        },
+        {
+          "number": "4.11",
+          "title": "Electrical Safety in General and Local Context"
+        },
+        {
+          "number": "4.12",
+          "title": "Electric Projects"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Magnetism",
+      "sections": [
+        {
+          "number": "5.1",
+          "title": "Magnet"
+        },
+        {
+          "number": "5.2",
+          "title": "Magnetic Field"
+        },
+        {
+          "number": "5.3",
+          "title": "The Earth's Magnetic Field and the Compass"
+        },
+        {
+          "number": "5.4",
+          "title": "Magnetic Field of a Current-Carrying Conductor"
+        },
+        {
+          "number": "5.5",
+          "title": "Magnetic Force on a Moving Charge in a Uniform Magnetic Field"
+        },
+        {
+          "number": "5.6",
+          "title": "Magnetic Force on a Current-Carrying Wire"
+        },
+        {
+          "number": "5.7",
+          "title": "Magnetic Force between Two Parallel Current-Carrying Wires"
+        },
+        {
+          "number": "5.8",
+          "title": "Applications of Magnetism"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Electromagnetic Waves and Geometrical Optics",
+      "sections": [
+        {
+          "number": "6.1",
+          "title": "Electromagnetic (EM) Waves"
+        },
+        {
+          "number": "6.2",
+          "title": "EM Spectrum"
+        },
+        {
+          "number": "6.3",
+          "title": "Light as a Wave"
+        },
+        {
+          "number": "6.4",
+          "title": "Laws of Reflection and Refraction"
+        },
+        {
+          "number": "6.5",
+          "title": "Mirrors and Lenses"
+        },
+        {
+          "number": "6.6",
+          "title": "Human Eye and Optical Instruments"
+        },
+        {
+          "number": "6.7",
+          "title": "Primary Colors of Light and Human Vision"
+        },
+        {
+          "number": "6.8",
+          "title": "Color Addition of Light"
+        },
+        {
+          "number": "6.9",
+          "title": "Color Subtraction of Light Using Filters"
+        }
+      ]
+    }
+  ]
+}

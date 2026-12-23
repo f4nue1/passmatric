@@ -1,0 +1,159 @@
+{
+  "subject": "biology",
+  "grade": 10,
+  "book": "Biology Student Textbook, Grade 10 (new curriculum)",
+  "units": [
+    {
+      "number": 1,
+      "title": "Sub-fields of Biology",
+      "sections": [
+        {
+          "number": "1.1",
+          "title": "Sub-fields of Biology"
+        },
+        {
+          "number": "1.2",
+          "title": "Pure and Applied Fields of Biology"
+        },
+        {
+          "number": "1.3",
+          "title": "Major Discoveries in Biology"
+        },
+        {
+          "number": "1.4",
+          "title": "Contributions of Biological Discoveries to Society and the Environment"
+        },
+        {
+          "number": "1.5",
+          "title": "Major Discoveries by Ethiopian Biologists"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Plants",
+      "sections": [
+        {
+          "number": "2.1",
+          "title": "Characteristics of Plants"
+        },
+        {
+          "number": "2.2",
+          "title": "Non-flowering and Flowering Plants"
+        },
+        {
+          "number": "2.3",
+          "title": "Structure and Function of Plant Parts"
+        },
+        {
+          "number": "2.4",
+          "title": "Reproduction in Plants"
+        },
+        {
+          "number": "2.5",
+          "title": "Seeds (Monocots and Dicots)"
+        },
+        {
+          "number": "2.6",
+          "title": "Seed Dispersal and Germination"
+        },
+        {
+          "number": "2.7",
+          "title": "Photosynthesis"
+        },
+        {
+          "number": "2.8",
+          "title": "Transport in Plants"
+        },
+        {
+          "number": "2.9",
+          "title": "Response in Plants"
+        },
+        {
+          "number": "2.10",
+          "title": "Medicinal Plants"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Biochemical Molecules",
+      "sections": [
+        {
+          "number": "3.1.1",
+          "title": "Inorganic Molecules: Water"
+        },
+        {
+          "number": "3.1.2",
+          "title": "Inorganic Ions"
+        },
+        {
+          "number": "3.1.3",
+          "title": "Organic Molecules"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Cell Division",
+      "sections": [
+        {
+          "number": "4.1",
+          "title": "What Is a Cell Cycle?"
+        },
+        {
+          "number": "4.2",
+          "title": "Cell Division"
+        },
+        {
+          "number": "4.3",
+          "title": "Renowned Ethiopian Geneticist"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Human Biology",
+      "sections": [
+        {
+          "number": "5.1",
+          "title": "The Digestive System"
+        },
+        {
+          "number": "5.2",
+          "title": "The Circulatory and Lymphatic Systems"
+        },
+        {
+          "number": "5.3",
+          "title": "The Breathing System"
+        },
+        {
+          "number": "5.4",
+          "title": "The Excretory (Urinary) System"
+        },
+        {
+          "number": "5.5",
+          "title": "The Immune System"
+        },
+        {
+          "number": "5.6",
+          "title": "Renowned Physicians in Ethiopia"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Ecological Interactions",
+      "sections": [
+        {
+          "number": "6.1",
+          "title": "Trophic Levels"
+        },
+        {
+          "number": "6.2",
+          "title": "Cycling of Materials in an Ecosystem"
+        }
+      ]
+    }
+  ]
+}

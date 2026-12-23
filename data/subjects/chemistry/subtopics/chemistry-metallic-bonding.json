@@ -1,0 +1,397 @@
+{
+  "id": "chemistry-metallic-bonding",
+  "summary": "Metallic bonding, the electron-sea model, and the main types of crystalline solids.",
+  "keyPoints": [
+    "Metallic bonding: positive metal ions in a 'sea' of delocalised electrons.",
+    "This explains metals' conductivity, malleability, ductility, lustre and high melting points.",
+    "More delocalised electrons and smaller ions give stronger metallic bonds (Mg melts higher than Na).",
+    "Crystalline solids: ionic (NaCl), covalent network (diamond, SiO₂), molecular (ice, I₂) and metallic (Cu).",
+    "Diamond and graphite are allotropes of carbon with very different properties."
+  ],
+  "notes": [
+    {
+      "heading": "Electron-sea model",
+      "body": "Valence electrons leave the metal atoms and move freely through the whole structure.\n• Conductivity: delocalised electrons carry charge and heat.\n• Malleable and ductile: layers of ions can slide without breaking the bonding.\n• Lustre: free electrons reflect light."
+    },
+    {
+      "heading": "Types of crystals",
+      "body": "• Ionic: ions, strong electrostatic forces, high mp, brittle (NaCl).\n• Covalent network: atoms joined by covalent bonds throughout, very high mp, hard (diamond, quartz).\n• Molecular: molecules held by weak intermolecular forces, low mp, soft (ice, sugar, iodine).\n• Metallic: cations and electrons, variable mp, conduct (Fe, Cu).\nAmorphous solids (glass, plastic) have no regular pattern."
+    },
+    {
+      "heading": "Diamond and graphite",
+      "body": "Diamond: each C bonded to 4 others in a 3D tetrahedral network; hardest natural substance, does not conduct; used in cutting tools.\nGraphite: each C bonded to 3 others in flat layers with delocalised electrons; soft, slippery, conducts; used in pencils, lubricants and electrodes."
+    },
+    {
+      "heading": "Explaining metallic properties",
+      "body": "**Metallic bond**: attraction between a lattice of **positive metal ions** and a **'sea' of delocalised electrons**.\n\nThe electron-sea model explains:\n- **Electrical conductivity**: delocalised electrons move freely when a voltage is applied.\n- **Thermal conductivity**: free electrons transfer kinetic energy quickly.\n- **Malleability** (hammered into sheets) and **ductility** (drawn into wires): layers of ions can **slide** over each other without breaking the bond, since the electron sea holds them together.\n- **Lustre** (shiny): free electrons reflect light.\n- **High melting points** (most metals): strong attraction between ions and electrons.\n\n**Strength of metallic bonding** increases with:\n- More **delocalised electrons** per atom (higher charge on ion).\n- **Smaller ion** size.\nExample: Mg (2 electrons, mp 650°C) > Na (1 electron, mp 98°C); Al (3 electrons, mp 660°C). Down group 1, melting points decrease (larger ions)."
+    },
+    {
+      "heading": "Comparing the four types of solids",
+      "body": "**1. Ionic solids** (NaCl, MgO): ions held by ionic bonds; high mp; hard, brittle; conduct only when molten/aqueous; often water-soluble.\n\n**2. Simple molecular solids** (ice, iodine, sugar, dry ice CO₂): molecules held by weak **intermolecular forces**; low mp; soft; non-conductors.\n\n**3. Giant covalent (network) solids**:\n- **Diamond**: each C bonded to **4** others tetrahedrally → very hard, very high mp (~3 550°C), no free electrons → **non-conductor**; used in cutting tools and jewellery.\n- **Graphite**: each C bonded to **3** others in hexagonal **layers**; one delocalised electron per C → **conducts electricity**; weak forces between layers → layers slide → soft, slippery; used in pencils, lubricants, electrodes.\n- **Silicon dioxide (quartz, sand)**: hard, high mp.\n- **Graphene** (single layer of graphite) and **fullerenes** (C₆₀) are other forms. Diamond, graphite and fullerenes are **allotropes** of carbon.\n\n**4. Metallic solids** (Fe, Cu, Al): conduct in solid and liquid states, malleable, ductile, lustrous.\n\n**Alloys** (mixtures of metals) are harder than pure metals because different-sized atoms disrupt the layers so they cannot slide easily: steel (Fe + C), brass (Cu + Zn), bronze (Cu + Sn), solder."
+    },
+    {
+      "heading": "Alloys and metallic strength",
+      "body": "**Strength of metallic bonding** depends on:\n- **Number of delocalised electrons per atom**: Na (1) < Mg (2) < Al (3) — melting points 98°C, 650°C, 660°C, and Al is harder.\n- **Size and charge of the metal ions**: smaller, more highly charged ions attract the electron sea more strongly.\n- Down Group 1, the ions get larger and melting points fall: Li 181°C, Na 98°C, K 63°C, Cs 28°C.\n- Transition metals have high melting points (iron 1 538°C, tungsten 3 422°C — used for lamp filaments) because d electrons also join the electron sea.\n\n**Alloys**: mixtures of a metal with other elements (metals or carbon). The different-sized atoms **disrupt the regular layers**, making it harder for layers to slide over each other — so alloys are usually **harder and stronger** than pure metals (and often more corrosion-resistant).\n- **Steel**: iron + small amounts of carbon (mild steel ≈ 0.25% C — construction, car bodies; high-carbon steel — tools, knives).\n- **Stainless steel**: iron + chromium (≥ 10.5%) + nickel — resists rusting; cutlery, sinks, medical tools.\n- **Brass**: copper + zinc — musical instruments, door handles, taps (harder than copper and doesn't corrode easily).\n- **Bronze**: copper + tin — statues, medals, bells (used since the Bronze Age; Aksumite coins included bronze).\n- **Solder**: tin + lead (or lead-free tin + silver/copper) — low melting point, joins electrical components.\n- **Duralumin**: aluminium + copper + magnesium — strong and light, for aircraft.\n- **Gold alloys**: pure gold (24 carat) is soft; jewellery is often 18 carat (75% gold) mixed with copper and silver for hardness — Ethiopian goldsmiths traditionally made filigree crosses and jewellery.\n\n**Malleability and ductility explained**: the layers of ions can slide over each other without breaking the metallic bond, because the electron sea moves with them and keeps holding the ions together."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-metallic-bonding-fc1",
+      "front": "Metallic bond",
+      "back": "Attraction between metal cations and a sea of delocalised electrons."
+    },
+    {
+      "id": "chemistry-metallic-bonding-fc2",
+      "front": "Why do metals conduct electricity?",
+      "back": "Delocalised electrons can move freely."
+    },
+    {
+      "id": "chemistry-metallic-bonding-fc3",
+      "front": "Why are metals malleable?",
+      "back": "Layers of ions slide without breaking metallic bonding."
+    },
+    {
+      "id": "chemistry-metallic-bonding-fc4",
+      "front": "Example of a covalent network solid",
+      "back": "Diamond (or quartz, SiO₂)."
+    },
+    {
+      "id": "chemistry-metallic-bonding-fc5",
+      "front": "Example of a molecular solid",
+      "back": "Ice, iodine or sugar."
+    },
+    {
+      "id": "chemistry-metallic-bonding-fc6",
+      "front": "Why does graphite conduct?",
+      "back": "Each carbon has one delocalised electron between layers."
+    },
+    {
+      "id": "chemistry-metallic-bonding-fc7",
+      "front": "Allotropes",
+      "back": "Different structural forms of the same element (diamond, graphite)."
+    },
+    {
+      "id": "chemistry-metallic-bonding-fc8",
+      "front": "Why metals are malleable",
+      "back": "Layers of ions slide without breaking the bonding."
+    },
+    {
+      "id": "chemistry-metallic-bonding-fc9",
+      "front": "Why graphite conducts",
+      "back": "One delocalised electron per carbon atom."
+    },
+    {
+      "id": "chemistry-metallic-bonding-fc10",
+      "front": "Allotropes of carbon",
+      "back": "Diamond, graphite, fullerenes, graphene."
+    },
+    {
+      "id": "chemistry-metallic-bonding-fc11",
+      "front": "Why alloys are harder",
+      "back": "Different-sized atoms stop layers sliding."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which property of metals is due to delocalised electrons?",
+      "options": {
+        "A": "Electrical conductivity",
+        "B": "Brittleness",
+        "C": "Low density",
+        "D": "Solubility in water"
+      },
+      "answer": "A",
+      "explanation": "Free electrons carry current.",
+      "id": "chemistry-metallic-bonding-q1"
+    },
+    {
+      "text": "Diamond is very hard because:",
+      "options": {
+        "A": "it has delocalised electrons",
+        "B": "it is ionic",
+        "C": "each carbon is covalently bonded to four others in 3D",
+        "D": "its molecules are small"
+      },
+      "answer": "C",
+      "explanation": "A giant covalent network.",
+      "id": "chemistry-metallic-bonding-q2"
+    },
+    {
+      "text": "Which solid has the lowest melting point?",
+      "options": {
+        "A": "NaCl",
+        "B": "Iodine",
+        "C": "Diamond",
+        "D": "Iron"
+      },
+      "answer": "B",
+      "explanation": "Iodine is a molecular solid held by weak forces.",
+      "id": "chemistry-metallic-bonding-q3"
+    },
+    {
+      "text": "Graphite is used as a lubricant because:",
+      "options": {
+        "A": "its layers slide over each other",
+        "B": "it is very hard",
+        "C": "it is a metal",
+        "D": "it is ionic"
+      },
+      "answer": "A",
+      "explanation": "Weak forces between layers.",
+      "id": "chemistry-metallic-bonding-q4"
+    },
+    {
+      "text": "Magnesium has a higher melting point than sodium because Mg:",
+      "options": {
+        "A": "is heavier",
+        "B": "is a non-metal",
+        "C": "has fewer electrons",
+        "D": "has more delocalised electrons and a smaller, more charged ion"
+      },
+      "answer": "D",
+      "explanation": "Stronger metallic bonding.",
+      "id": "chemistry-metallic-bonding-q5"
+    },
+    {
+      "text": "Which has the highest melting point?",
+      "options": {
+        "A": "Mg",
+        "B": "Na",
+        "C": "K",
+        "D": "Rb"
+      },
+      "answer": "A",
+      "explanation": "More delocalised electrons.",
+      "id": "chemistry-metallic-bonding-q6"
+    },
+    {
+      "text": "Diamond does not conduct electricity because it:",
+      "options": {
+        "A": "has ions",
+        "B": "has no delocalised electrons",
+        "C": "is a metal",
+        "D": "is molecular"
+      },
+      "answer": "B",
+      "explanation": "All 4 electrons bonded.",
+      "id": "chemistry-metallic-bonding-q7"
+    },
+    {
+      "text": "Iodine crystals are an example of a:",
+      "options": {
+        "A": "giant ionic solid",
+        "B": "simple molecular solid",
+        "C": "giant covalent solid",
+        "D": "metallic solid"
+      },
+      "answer": "B",
+      "explanation": "I₂ molecules.",
+      "id": "chemistry-metallic-bonding-q8"
+    },
+    {
+      "text": "Metals conduct electricity because of:",
+      "options": {
+        "A": "mobile ions",
+        "B": "protons",
+        "C": "delocalised electrons",
+        "D": "neutrons"
+      },
+      "answer": "C",
+      "explanation": "Electron sea.",
+      "id": "chemistry-metallic-bonding-q9"
+    },
+    {
+      "text": "Brass is an alloy of:",
+      "options": {
+        "A": "copper and zinc",
+        "B": "copper and tin",
+        "C": "iron and carbon",
+        "D": "lead and tin"
+      },
+      "answer": "A",
+      "explanation": "Cu + Zn.",
+      "id": "chemistry-metallic-bonding-q10"
+    },
+    {
+      "id": "chemistry-metallic-bonding-q11",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q8.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-metallic-bonding-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q78.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-metallic-bonding-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q84.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-metallic-bonding-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q85.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-metallic-bonding-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q86.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-metallic-bonding-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q87.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-metallic-bonding-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q88.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-metallic-bonding-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q89.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-metallic-bonding-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q90.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-metallic-bonding-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q91.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-metallic-bonding-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q98.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-metallic-bonding-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q95.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-metallic-bonding-q23",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q96.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-metallic-bonding-q24",
+      "text": "Which of the following is NOT true of about properties of metallic bonding?",
+      "options": {
+        "A": "It gives rise to excellent electrical conductivity",
+        "B": "Valence electrons are free to move throughout the structure",
+        "C": "The conductivity of electric current is due to the presence free ions",
+        "D": "The strength of metallic bond affect physical properties of metals"
+      },
+      "answer": "C",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

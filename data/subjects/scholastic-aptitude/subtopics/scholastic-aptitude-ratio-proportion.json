@@ -1,0 +1,358 @@
+{
+  "id": "scholastic-aptitude-ratio-proportion",
+  "summary": "Ratios, sharing in a ratio, direct and inverse proportion, rates and unit rates.",
+  "keyPoints": [
+    "A ratio compares quantities: a : b; simplify by dividing by the GCF.",
+    "To share an amount in ratio a : b, divide it into a + b parts.",
+    "Direct proportion: as one doubles, the other doubles (y = kx).",
+    "Inverse proportion: as one doubles, the other halves (xy = k), e.g. workers and time.",
+    "Unit rate: the amount per one unit (price per kg, km per hour)."
+  ],
+  "notes": [
+    {
+      "heading": "Examples",
+      "body": "Share 600 birr in ratio 2 : 3 → 240 and 360.\n5 kg of sugar costs 250 birr → 8 kg costs 400 birr (direct).\n6 workers take 10 days → 15 workers take 4 days (inverse: 60 worker-days)."
+    },
+    {
+      "heading": "Combining ratios",
+      "body": "A : B = 2 : 3 and B : C = 4 : 5 → make B equal: 8 : 12 : 15."
+    },
+    {
+      "heading": "Ratios basics",
+      "body": "A **ratio** compares quantities of the same kind: *boys : girls = 3 : 5*.\n- Simplify like fractions: *24 : 36 = 2 : 3*.\n- **Sharing in a ratio**: total parts = sum; one part = amount ÷ total parts.\n  *Share 1 200 birr in ratio 2 : 3 : 5 → 10 parts → 1 part = 120 → 240, 360, 600.*\n- **Fraction of total**: in 3 : 5, boys are 3/8 of the class.\n- Ratios with different units must be converted first (*50 cm : 2 m = 50 : 200 = 1 : 4*)."
+    },
+    {
+      "heading": "Direct and inverse proportion",
+      "body": "- **Direct proportion**: both increase together at the same rate (y = kx). *If 4 books cost 120 birr, 7 books cost 120/4 × 7 = 210 birr.* (unitary method)\n- **Inverse proportion**: one increases as the other decreases (xy = k). *6 workers finish a job in 10 days → 1 worker takes 60 days → 15 workers take 60/15 = 4 days.*\n\n**Work problems**: if A does a job in a days and B in b days, together they take **ab/(a+b)** days (combine rates: 1/a + 1/b).\n*A: 6 days, B: 3 days → together 18/9 = 2 days.*\n\n**Speed**: distance = speed × time; at a fixed distance, speed and time are inversely proportional."
+    },
+    {
+      "heading": "Combining and changing ratios",
+      "body": "**Combining ratios**: A : B = 2 : 3 and B : C = 4 : 5 → make B the same (LCM of 3 and 4 = 12): A : B = 8 : 12, B : C = 12 : 15 → **A : B : C = 8 : 12 : 15**.\n\n**Changing ratios**: a class has boys : girls = 3 : 2 with 30 students (18 boys, 12 girls). If 6 more girls join, the new ratio = 18 : 18 = **1 : 1**.\n\n**Mixtures**: *mix 3 kg of tea at 60 birr/kg with 2 kg at 80 birr/kg → average = (180 + 160)/5 = 68 birr/kg.*\n\n**Ages**: *The ratio of A's age to B's is 3 : 4; in 5 years it will be 4 : 5. Let ages be 3x and 4x: (3x+5)/(4x+5) = 4/5 → 15x + 25 = 16x + 20 → x = 5 → ages 15 and 20.*"
+    },
+    {
+      "heading": "Practice set: ratio and proportion",
+      "body": "**Solve each problem** (answers below):\n\n1. Divide 1 200 birr between Abebe and Kebede in the ratio 3 : 5.\n2. The ratio of boys to girls in a class is 4 : 5. If there are 20 boys, how many girls are there?\n3. Simplify 2.4 : 3.6.\n4. If 6 workers can build a wall in 10 days, how long would 15 workers take (at the same rate)?\n5. A car uses 8 litres of fuel to travel 100 km. How much fuel is needed for 350 km?\n6. If A : B = 2 : 3 and B : C = 4 : 5, find A : B : C.\n7. The ages of a father and son are in the ratio 7 : 2. The father is 35. In how many years will the ratio be 2 : 1?\n8. A map has a scale of 1 : 50 000. Two towns are 6 cm apart on the map. What is the real distance?\n9. Two numbers are in the ratio 5 : 7. If 4 is added to each, the ratio becomes 3 : 4. Find the numbers.\n10. A mixture of 40 litres contains milk and water in the ratio 3 : 1. How much water must be added to make the ratio 3 : 2?\n\n**Answers**:\n1. Total parts = 8; one part = 150 → Abebe **450 birr**, Kebede **750 birr**.\n2. 4 parts = 20 → 1 part = 5 → girls = 5 × 5 = **25**.\n3. Multiply by 10: 24 : 36 → divide by 12 → **2 : 3**.\n4. **Inverse** proportion: 6 × 10 = 60 worker-days; 60 ÷ 15 = **4 days**.\n5. **Direct** proportion: 8 × 350/100 = **28 litres**.\n6. Make B equal: A : B = 8 : 12; B : C = 12 : 15 → **A : B : C = 8 : 12 : 15**.\n7. Son = 10. In *x* years: (35 + *x*) / (10 + *x*) = 2 → 35 + *x* = 20 + 2*x* → *x* = **15 years**.\n8. 6 × 50 000 = 300 000 cm = **3 km**.\n9. Let the numbers be 5*k* and 7*k*: (5*k* + 4)/(7*k* + 4) = 3/4 → 20*k* + 16 = 21*k* + 12 → *k* = 4 → numbers **20 and 28**.\n10. Milk = 30 L, water = 10 L. For 3 : 2, water should be 20 L → add **10 litres**.\n\n**Key ideas**: in a **direct** proportion, both quantities increase together (*y = kx*); in an **inverse** proportion, one increases as the other decreases (*xy = k*). Always ask: *if one quantity doubles, does the other double or halve?*"
+    },
+    {
+      "heading": "Work, speed and mixture problems using ratios",
+      "body": "**Work problems**:\n- If A can finish a job in *a* days, A's **rate** = 1/*a* of the job per day.\n- Working together: combined rate = 1/*a* + 1/*b*; time together = 1 ÷ (1/*a* + 1/*b*) = ***ab* / (*a* + *b*)**.\n- **Example**: Hanna can paint a room in 6 hours; Selam in 3 hours. Together: 6 × 3 / (6 + 3) = 18/9 = **2 hours**.\n- **Example**: A pipe fills a tank in 4 hours; another empties it in 6 hours. Both open: rate = 1/4 − 1/6 = 1/12 → **12 hours** to fill.\n\n**Speed ratios**:\n- For the **same distance**, time is **inversely** proportional to speed: if speeds are in the ratio 3 : 4, times are in the ratio **4 : 3**.\n- For the **same time**, distance is **directly** proportional to speed.\n- **Average speed** for equal distances at speeds *u* and *v* = **2*uv* / (*u* + *v*)** (not the simple average). Example: 60 km/h out and 40 km/h back → 2 × 60 × 40 / 100 = **48 km/h**.\n\n**Mixtures and alloys**:\n- **Alligation rule** (mixing two kinds at different prices to get a mean price): ratio of quantities = (dearer price − mean) : (mean − cheaper price).\n- **Example**: Coffee at 300 birr/kg is mixed with coffee at 200 birr/kg to give a mixture costing 240 birr/kg. Ratio (cheap : dear) = (300 − 240) : (240 − 200) = 60 : 40 = **3 : 2**.\n\n**Partnership** — profit is shared in the ratio of **capital × time**:\n- **Example**: A invests 10 000 birr for 12 months; B invests 15 000 birr for 8 months. Ratio = 120 000 : 120 000 = **1 : 1** → equal shares.\n\n**Changing ratios**:\n- If a ratio *a* : *b* becomes *c* : *d* after adding *x* to both, set up (*a k* + *x*)/(*b k* + *x*) = *c*/*d* and solve.\n- **Percentages from ratios**: in a ratio 2 : 3, the first part is 2/5 = **40%** of the total.\n\n**Tip**: write the ratio as **parts**, find the **value of one part**, then multiply. This 'unitary method' solves most ratio questions quickly."
+    }
+  ],
+  "examples": [
+    {
+      "question": "8 men can build a wall in 15 days. How many days would 12 men take?",
+      "solution": "Inverse proportion: 8 × 15 = 120 man-days. 120 ÷ 12 = 10 days."
+    },
+    {
+      "question": "A pipe fills a tank in 4 hours; another fills it in 6 hours. How long together?",
+      "solution": "Rates: 1/4 + 1/6 = 3/12 + 2/12 = 5/12 per hour. Time = 12/5 = 2.4 hours = 2 hours 24 minutes."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "scholastic-aptitude-ratio-proportion-fc1",
+      "front": "Sharing in ratio a : b",
+      "back": "Divide into a + b equal parts."
+    },
+    {
+      "id": "scholastic-aptitude-ratio-proportion-fc2",
+      "front": "Direct proportion",
+      "back": "y = kx."
+    },
+    {
+      "id": "scholastic-aptitude-ratio-proportion-fc3",
+      "front": "Inverse proportion",
+      "back": "xy = constant."
+    },
+    {
+      "id": "scholastic-aptitude-ratio-proportion-fc4",
+      "front": "Workers and time are",
+      "back": "Inversely proportional."
+    },
+    {
+      "id": "scholastic-aptitude-ratio-proportion-fc5",
+      "front": "Unit rate",
+      "back": "Amount per one unit."
+    },
+    {
+      "id": "scholastic-aptitude-ratio-proportion-fc6",
+      "front": "Sharing 600 in ratio 1 : 2",
+      "back": "200 and 400."
+    },
+    {
+      "id": "scholastic-aptitude-ratio-proportion-fc7",
+      "front": "Time for A and B together",
+      "back": "ab/(a + b)."
+    },
+    {
+      "id": "scholastic-aptitude-ratio-proportion-fc8",
+      "front": "Combine A:B = 2:3 and B:C = 4:5",
+      "back": "8 : 12 : 15."
+    },
+    {
+      "id": "scholastic-aptitude-ratio-proportion-fc9",
+      "front": "Unitary method",
+      "back": "Find the value of one unit first."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Divide 450 in the ratio 4 : 5. The larger part is:",
+      "options": {
+        "A": "250",
+        "B": "200",
+        "C": "225",
+        "D": "270"
+      },
+      "answer": "A",
+      "explanation": "450/9 × 5.",
+      "id": "scholastic-aptitude-ratio-proportion-q1"
+    },
+    {
+      "text": "If 3 pens cost 45 birr, 7 pens cost:",
+      "options": {
+        "A": "90",
+        "B": "115",
+        "C": "135",
+        "D": "105"
+      },
+      "answer": "D",
+      "explanation": "15 each.",
+      "id": "scholastic-aptitude-ratio-proportion-q2"
+    },
+    {
+      "text": "8 workers build a wall in 6 days. How long for 12 workers?",
+      "options": {
+        "A": "4 days",
+        "B": "9 days",
+        "C": "3 days",
+        "D": "5 days"
+      },
+      "answer": "A",
+      "explanation": "48 worker-days ÷ 12.",
+      "id": "scholastic-aptitude-ratio-proportion-q3"
+    },
+    {
+      "text": "A : B = 3 : 4 and B : C = 2 : 5. A : C =",
+      "options": {
+        "A": "6 : 5",
+        "B": "3 : 5",
+        "C": "3 : 10",
+        "D": "6 : 20"
+      },
+      "answer": "C",
+      "explanation": "A : B : C = 6 : 8 : 20 = 3 : 4 : 10.",
+      "id": "scholastic-aptitude-ratio-proportion-q4"
+    },
+    {
+      "text": "A car travels 240 km in 3 hours. Its speed is:",
+      "options": {
+        "A": "72 km/h",
+        "B": "80 km/h",
+        "C": "60 km/h",
+        "D": "90 km/h"
+      },
+      "answer": "B",
+      "explanation": "240/3.",
+      "id": "scholastic-aptitude-ratio-proportion-q5"
+    },
+    {
+      "text": "The ratio 18 : 24 simplified is:",
+      "options": {
+        "A": "9 : 12",
+        "B": "2 : 3",
+        "C": "3 : 4",
+        "D": "6 : 9"
+      },
+      "answer": "C",
+      "explanation": "Divide by 6.",
+      "id": "scholastic-aptitude-ratio-proportion-q6"
+    },
+    {
+      "text": "Divide 900 in the ratio 4 : 5. The larger share is:",
+      "options": {
+        "A": "400",
+        "B": "450",
+        "C": "540",
+        "D": "500"
+      },
+      "answer": "D",
+      "explanation": "900/9 × 5.",
+      "id": "scholastic-aptitude-ratio-proportion-q7"
+    },
+    {
+      "text": "If 5 pens cost 75 birr, 8 pens cost:",
+      "options": {
+        "A": "115",
+        "B": "125",
+        "C": "120",
+        "D": "600"
+      },
+      "answer": "C",
+      "explanation": "15 each.",
+      "id": "scholastic-aptitude-ratio-proportion-q8"
+    },
+    {
+      "text": "10 workers take 12 days. 15 workers take:",
+      "options": {
+        "A": "18 days",
+        "B": "8 days",
+        "C": "10 days",
+        "D": "6 days"
+      },
+      "answer": "B",
+      "explanation": "120/15.",
+      "id": "scholastic-aptitude-ratio-proportion-q9"
+    },
+    {
+      "text": "A does a job in 10 days and B in 15 days. Together they take:",
+      "options": {
+        "A": "6 days",
+        "B": "12.5 days",
+        "C": "25 days",
+        "D": "5 days"
+      },
+      "answer": "A",
+      "explanation": "150/25.",
+      "id": "scholastic-aptitude-ratio-proportion-q10"
+    },
+    {
+      "text": "A : B = 1 : 2 and B : C = 3 : 4. A : C is:",
+      "options": {
+        "A": "3 : 8",
+        "B": "1 : 4",
+        "C": "3 : 4",
+        "D": "1 : 2"
+      },
+      "answer": "A",
+      "explanation": "3:6:8.",
+      "id": "scholastic-aptitude-ratio-proportion-q11"
+    },
+    {
+      "text": "Simplify 45 : 60.",
+      "options": {
+        "A": "4 : 5",
+        "B": "9 : 10",
+        "C": "3 : 4",
+        "D": "5 : 6"
+      },
+      "answer": "C",
+      "explanation": "÷15.",
+      "id": "scholastic-aptitude-ratio-proportion-q12"
+    },
+    {
+      "id": "scholastic-aptitude-ratio-proportion-q13",
+      "text": "600 Birr is shared in the ratio 2 : 3. What is the larger share?",
+      "options": {
+        "A": "240 Birr",
+        "B": "300 Birr",
+        "C": "360 Birr",
+        "D": "400 Birr"
+      },
+      "answer": "C",
+      "explanation": "600 ÷ 5 = 120 per part, so the larger share is 3 × 120 = 360 Birr."
+    },
+    {
+      "id": "scholastic-aptitude-ratio-proportion-q14",
+      "text": "If 5 pens cost 60 Birr, how much do 8 pens cost?",
+      "options": {
+        "A": "80 Birr",
+        "B": "90 Birr",
+        "C": "96 Birr",
+        "D": "100 Birr"
+      },
+      "answer": "C",
+      "explanation": "One pen costs 12 Birr, so 8 pens cost 96 Birr."
+    },
+    {
+      "id": "scholastic-aptitude-ratio-proportion-q15",
+      "text": "6 workers build a wall in 10 days. How long would 4 workers, working at the same rate, take?",
+      "options": {
+        "A": "6 days",
+        "B": "12 days",
+        "C": "15 days",
+        "D": "20 days"
+      },
+      "answer": "C",
+      "explanation": "Total work = 6 × 10 = 60 worker-days, and 60 ÷ 4 = 15 days."
+    },
+    {
+      "id": "scholastic-aptitude-ratio-proportion-q16",
+      "text": "The ratio of boys to girls in a class is 3 : 5. There are 24 boys. How many girls are there?",
+      "options": {
+        "A": "15",
+        "B": "32",
+        "C": "40",
+        "D": "45"
+      },
+      "answer": "C",
+      "explanation": "24 ÷ 3 = 8 per part, so girls = 5 × 8 = 40."
+    },
+    {
+      "id": "scholastic-aptitude-ratio-proportion-q17",
+      "text": "On a map with scale 1 : 50,000, two towns are 4 cm apart. What is the real distance?",
+      "options": {
+        "A": "200 m",
+        "B": "20 km",
+        "C": "2 km",
+        "D": "200 km"
+      },
+      "answer": "C",
+      "explanation": "4 × 50,000 = 200,000 cm = 2,000 m = 2 km."
+    },
+    {
+      "id": "scholastic-aptitude-ratio-proportion-q18",
+      "text": "A car travels 180 km in 3 hours. What is its average speed?",
+      "options": {
+        "A": "50 km/h",
+        "B": "60 km/h",
+        "C": "90 km/h",
+        "D": "540 km/h"
+      },
+      "answer": "B",
+      "explanation": "Speed = 180 ÷ 3 = 60 km/h."
+    },
+    {
+      "id": "scholastic-aptitude-ratio-proportion-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/scholastic-aptitude/scholastic-aptitude-model-2017-oeb-q41.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-ratio-proportion-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/scholastic-aptitude/scholastic-aptitude-model-2017-oeb-q44.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "The official answer key gives C, which looks like a mistake; PassMatric worked out this answer. Same perimeter: 4s = 3t, so s : t = 3 : 4 (square side : triangle side).",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "scholastic-aptitude-ratio-proportion-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/scholastic-aptitude/scholastic-aptitude-model-2017-oeb-q46.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "A first gets 5% of 7400 = 370. The other 7030 is shared in the ratio 6500×6 : 8400×5 : 10000×3 = 39 : 42 : 30. B's share = 7030 × 42/111 = 2660.",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

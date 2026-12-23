@@ -1,0 +1,228 @@
+{
+  "id": "mathematics-cramers-rule",
+  "summary": "The adjoint matrix, inverses using determinants, and solving systems of linear equations by Cramer's rule.",
+  "keyPoints": [
+    "The adjoint (adjugate) adj A is the transpose of the cofactor matrix.",
+    "A⁻¹ = (1/det A) · adj A, provided det A ≠ 0.",
+    "Cramer's rule: for AX = B, xᵢ = det Aᵢ / det A, where Aᵢ replaces column i of A by B.",
+    "Cramer's rule works only when det A ≠ 0 (unique solution).",
+    "A · adj A = (det A) I."
+  ],
+  "notes": [
+    {
+      "heading": "2 × 2 Cramer's rule",
+      "body": "ax + by = e, cx + dy = f: D = ad − bc, Dₓ = ed − bf, D_y = af − ec; x = Dₓ/D, y = D_y/D.\nExample: 2x + 3y = 8, x − y = −1: D = −5, Dₓ = −8 + 3 = −5, D_y = −2 − 8 = −10 → x = 1, y = 2."
+    },
+    {
+      "heading": "3 × 3",
+      "body": "For three equations, compute D and Dₓ, D_y, D_z using 3 × 3 determinants. It is systematic but needs four determinants."
+    },
+    {
+      "heading": "Cramer's rule steps",
+      "body": "For AX = B with det A = D ≠ 0:\n- **x = Dₓ/D, y = Dᵧ/D, z = D_z/D**, where Dₓ is the determinant of A with the **x-column replaced** by B (and similarly for y, z).\n\nExample: 3x + 2y = 16, x − y = 2.\n- D = det[[3, 2], [1, −1]] = −3 − 2 = −5\n- Dₓ = det[[16, 2], [2, −1]] = −16 − 4 = −20\n- Dᵧ = det[[3, 16], [1, 2]] = 6 − 16 = −10\n- x = −20/−5 = **4**, y = −10/−5 = **2**."
+    },
+    {
+      "heading": "When Cramer's rule fails",
+      "body": "- If **D = 0**, Cramer's rule cannot be used: the system has **no solution** (if some Dₓ, Dᵧ ≠ 0) or **infinitely many** (if all are 0 — for 2 × 2).\n- Cramer's rule is efficient for 2 × 2 and 3 × 3 systems but slow for larger ones (elimination is better).\n\nExample: x + 2y = 4, 2x + 4y = 9: D = 4 − 4 = 0, Dₓ = 16 − 18 = −2 ≠ 0 → **no solution**."
+    },
+    {
+      "heading": "Adjoint method for the inverse",
+      "body": "For a square matrix A with det A ≠ 0: **A⁻¹ = (1/det A) × adj(A)**, where adj(A) is the **adjoint (adjugate)** — the **transpose of the cofactor matrix**.\n\n**Steps for a 3 × 3 matrix**:\n1. Compute det A (stop if it is 0).\n2. Find all nine cofactors Cᵢⱼ = (−1)^(i+j) Mᵢⱼ.\n3. Transpose the cofactor matrix to get adj(A).\n4. Divide by det A.\n\n**Example**: A = [[1, 2, 3], [0, 1, 4], [5, 6, 0]].\n- det A = 1(0 − 24) − 2(0 − 20) + 3(0 − 5) = −24 + 40 − 15 = **1**.\n- Cofactors: C₁₁ = −24, C₁₂ = 20, C₁₃ = −5; C₂₁ = 18, C₂₂ = −15, C₂₃ = 4; C₃₁ = 5, C₃₂ = −4, C₃₃ = 1.\n- adj(A) = transpose = [[−24, 18, 5], [20, −15, −4], [−5, 4, 1]].\n- A⁻¹ = adj(A)/1 = [[−24, 18, 5], [20, −15, −4], [−5, 4, 1]].\n- Check the first entry of AA⁻¹: 1(−24) + 2(20) + 3(−5) = 1 ✓.\n\n**2 × 2 case**: adj([[a, b], [c, d]]) = [[d, −b], [−c, a]] — this is exactly the 2 × 2 inverse formula.\n\n**Useful identity**: A × adj(A) = (det A) I. Also det(adj A) = (det A)^(n−1) for an n × n matrix."
+    },
+    {
+      "heading": "Cramer's rule worked examples and limits",
+      "body": "**Cramer's rule** solves AX = B when **det A ≠ 0**:\n**xᵢ = det Aᵢ / det A**, where Aᵢ is A with its i-th column replaced by B.\n\n**2 × 2 example**: 2x + 3y = 13, 5x − y = 7.\n- D = |2 3; 5 −1| = −2 − 15 = −17.\n- Dₓ = |13 3; 7 −1| = −13 − 21 = −34 → x = −34/−17 = **2**.\n- Dᵧ = |2 13; 5 7| = 14 − 65 = −51 → y = −51/−17 = **3**.\n\n**3 × 3 example**: x + y + z = 6, 2y + 5z = −4, 2x + 5y − z = 27.\n- D = |1 1 1; 0 2 5; 2 5 −1| = 1(−2 − 25) − 1(0 − 10) + 1(0 − 4) = −27 + 10 − 4 = **−21**.\n- Dₓ = |6 1 1; −4 2 5; 27 5 −1| = 6(−27) − 1(4 − 135) + 1(−20 − 54) = −162 + 131 − 74 = −105 → **x = 5**.\n- Dᵧ = |1 6 1; 0 −4 5; 2 27 −1| = 1(4 − 135) − 6(0 − 10) + 1(0 + 8) = −131 + 60 + 8 = −63 → **y = 3**.\n- D_z = |1 1 6; 0 2 −4; 2 5 27| = 1(54 + 20) − 1(0 + 8) + 6(0 − 4) = 74 − 8 − 24 = 42 → **z = −2**.\nCheck: 5 + 3 − 2 = 6 ✓; 6 − 10 = −4 ✓; 10 + 15 + 2 = 27 ✓.\n\n**When D = 0**: Cramer's rule cannot be used. If D = 0 and all of Dₓ, Dᵧ, D_z are 0, the system may have infinitely many solutions (or none — check by elimination); if D = 0 and any Dᵢ ≠ 0, there is **no solution**.\n\n**Pros and cons**: Cramer's rule gives a formula for each variable separately (handy for finding just one unknown), but for large systems Gaussian elimination is far faster."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Inverse",
+      "formula": "A⁻¹ = adj A / det A",
+      "where": ""
+    },
+    {
+      "name": "Cramer's rule",
+      "formula": "xᵢ = det Aᵢ / det A",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "Use Cramer's rule: 2x − y = 7, x + 3y = 0.",
+      "solution": "D = 6 + 1 = 7. Dₓ = det[[7, −1], [0, 3]] = 21. Dᵧ = det[[2, 7], [1, 0]] = −7.\nx = 21/7 = 3, y = −7/7 = −1."
+    },
+    {
+      "question": "For the 3 × 3 system x + y + z = 3, x − y + z = 1, x + y − z = 1, find x using Cramer's rule.",
+      "solution": "D = det[[1,1,1],[1,−1,1],[1,1,−1]] = 1(1 − 1) − 1(−1 − 1) + 1(1 + 1) = 0 + 2 + 2 = 4.\nDₓ = det[[3,1,1],[1,−1,1],[1,1,−1]] = 3(0) − 1(−2) + 1(2) = 4. x = 4/4 = 1."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-cramers-rule-fc1",
+      "front": "Adjoint of A",
+      "back": "Transpose of the matrix of cofactors."
+    },
+    {
+      "id": "mathematics-cramers-rule-fc2",
+      "front": "Inverse using the adjoint",
+      "back": "A⁻¹ = adj A / det A."
+    },
+    {
+      "id": "mathematics-cramers-rule-fc3",
+      "front": "Cramer's rule for x",
+      "back": "x = Dₓ / D."
+    },
+    {
+      "id": "mathematics-cramers-rule-fc4",
+      "front": "How is Dₓ formed?",
+      "back": "Replace the x-column with the constants."
+    },
+    {
+      "id": "mathematics-cramers-rule-fc5",
+      "front": "When can Cramer's rule be used?",
+      "back": "When det A ≠ 0."
+    },
+    {
+      "id": "mathematics-cramers-rule-fc6",
+      "front": "A · adj A",
+      "back": "(det A) I."
+    },
+    {
+      "id": "mathematics-cramers-rule-fc7",
+      "front": "Dₓ",
+      "back": "Determinant with the x-column replaced by constants."
+    },
+    {
+      "id": "mathematics-cramers-rule-fc8",
+      "front": "When D = 0",
+      "back": "Cramer's rule cannot be used."
+    },
+    {
+      "id": "mathematics-cramers-rule-fc9",
+      "front": "Best use of Cramer's rule",
+      "back": "Small (2 × 2, 3 × 3) systems."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Using Cramer's rule for x + y = 3, x − y = 1, D =",
+      "options": {
+        "A": "2",
+        "B": "0",
+        "C": "−2",
+        "D": "1"
+      },
+      "answer": "C",
+      "explanation": "(1)(−1) − (1)(1).",
+      "id": "mathematics-cramers-rule-q1"
+    },
+    {
+      "text": "For 3x + 2y = 7, x + y = 3, the value of x is:",
+      "options": {
+        "A": "2",
+        "B": "1",
+        "C": "3",
+        "D": "−1"
+      },
+      "answer": "B",
+      "explanation": "D = 1, Dₓ = 7 − 6 = 1.",
+      "id": "mathematics-cramers-rule-q2"
+    },
+    {
+      "text": "Cramer's rule cannot be used when:",
+      "options": {
+        "A": "det A = 0",
+        "B": "det A = 1",
+        "C": "det A < 0",
+        "D": "the constants are zero"
+      },
+      "answer": "A",
+      "explanation": "Division by zero.",
+      "id": "mathematics-cramers-rule-q3"
+    },
+    {
+      "text": "The adjoint of [a b; c d] is:",
+      "options": {
+        "A": "[a c; b d]",
+        "B": "[−a b; c −d]",
+        "C": "[d c; b a]",
+        "D": "[d −b; −c a]"
+      },
+      "answer": "D",
+      "explanation": "Transpose of cofactors.",
+      "id": "mathematics-cramers-rule-q4"
+    },
+    {
+      "text": "For 2x − y = 3, x + 2y = 4, y =",
+      "options": {
+        "A": "2",
+        "B": "−1",
+        "C": "5/2",
+        "D": "1"
+      },
+      "answer": "D",
+      "explanation": "D = 5, D_y = 8 − 3 = 5.",
+      "id": "mathematics-cramers-rule-q5"
+    },
+    {
+      "text": "For x + y = 3, 2x − y = 0, D =",
+      "options": {
+        "A": "3",
+        "B": "1",
+        "C": "−3",
+        "D": "−1"
+      },
+      "answer": "C",
+      "explanation": "−1 − 2.",
+      "id": "mathematics-cramers-rule-q6"
+    },
+    {
+      "text": "Using the same system, Dₓ =",
+      "options": {
+        "A": "−3",
+        "B": "3",
+        "C": "6",
+        "D": "0"
+      },
+      "answer": "A",
+      "explanation": "det[[3, 1], [0, −1]] = −3.",
+      "id": "mathematics-cramers-rule-q7"
+    },
+    {
+      "text": "Therefore x =",
+      "options": {
+        "A": "2",
+        "B": "−1",
+        "C": "3",
+        "D": "1"
+      },
+      "answer": "D",
+      "explanation": "−3/−3.",
+      "id": "mathematics-cramers-rule-q8"
+    },
+    {
+      "text": "If D = 0 and Dₓ ≠ 0, the system has:",
+      "options": {
+        "A": "a unique solution",
+        "B": "no solution",
+        "C": "infinitely many solutions",
+        "D": "x = 0"
+      },
+      "answer": "B",
+      "explanation": "Inconsistent.",
+      "id": "mathematics-cramers-rule-q9"
+    },
+    {
+      "text": "To find Dᵧ you replace:",
+      "options": {
+        "A": "the x-column",
+        "B": "the constants with zeros",
+        "C": "the y-column with the constants",
+        "D": "all columns"
+      },
+      "answer": "C",
+      "explanation": "y-column.",
+      "id": "mathematics-cramers-rule-q10"
+    }
+  ]
+}

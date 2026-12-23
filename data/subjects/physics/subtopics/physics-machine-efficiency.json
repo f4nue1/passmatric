@@ -1,0 +1,248 @@
+{
+  "id": "physics-machine-efficiency",
+  "summary": "Work input and output, efficiency of machines, and why no real machine is 100% efficient.",
+  "keyPoints": [
+    "Work input = effort × distance moved by effort; work output = load × distance moved by load.",
+    "Efficiency = work output ÷ work input × 100% = MA ÷ VR × 100%.",
+    "Real machines are less than 100% efficient because of friction and the weight of moving parts.",
+    "For an ideal (frictionless) machine MA = VR.",
+    "Efficiency can be improved by lubrication and by using lighter moving parts."
+  ],
+  "notes": [
+    {
+      "heading": "Efficiency",
+      "body": "Efficiency η = (useful work out ÷ work put in) × 100%.\nBecause MA = L/E and VR = d_E/d_L: η = (MA ÷ VR) × 100%.\n\nExample: a pulley system with VR = 4 lifts 800 N with 250 N effort. MA = 3.2, η = 3.2 ÷ 4 = 80%."
+    },
+    {
+      "heading": "Why efficiency is below 100%",
+      "body": "• Friction between moving parts turns some input work into heat.\n• Part of the effort lifts the machine's own moving parts (e.g. the lower pulley block).\n• Ropes may stretch.\n\nThis is why MA is always less than VR in a real machine."
+    },
+    {
+      "heading": "Improving efficiency",
+      "body": "Oil the moving parts, use ball bearings, make the moving parts light, and keep the machine clean and well maintained."
+    },
+    {
+      "heading": "Work input, output and losses",
+      "body": "- **Work input** = effort × distance moved by effort.\n- **Work output (useful)** = load × distance moved by load.\n- **Efficiency** η = work output ÷ work input × 100% = MA/VR × 100%.\n- **Wasted energy** = input − output (mostly heat from friction, also sound, and lifting moving parts like the pulley block).\n\nNo real machine is 100% efficient — that would require no friction at all (and would violate the second law of thermodynamics for heat engines).\n\n**Typical efficiencies**: electric motor 80–95%; large transformer ~99%; car petrol engine 20–30%; diesel engine ~35–40%; human body ~25%; incandescent bulb ~5% (LED ~40%); hydroelectric turbine-generator ~90%; traditional three-stone fire ~10% (improved stoves 25–40%).\n\n**Why the MA of a pulley system rises with load**: the friction and the weight of the movable block are a smaller fraction of a larger load, so efficiency improves.\n\n**Improving efficiency**: lubrication, ball bearings, streamlining, lighter moving parts, regular maintenance, insulation (heat engines), using better materials."
+    },
+    {
+      "heading": "Why MA is less than VR: a closer look",
+      "body": "In an **ideal machine** (no friction, weightless parts), **work output = work input**, so MA = VR and efficiency is 100%.\n\nIn a **real machine**, part of the effort is used to overcome **friction** and to lift **moving parts** (such as the lower pulley block), so the actual load lifted is smaller → **MA < VR** and **efficiency < 100%**.\n\n**VR depends only on geometry** (number of rope sections, lengths of lever arms, number of gear teeth) and is fixed for a given machine. **MA depends on the load** and on friction — it is measured experimentally.\n\n**Experiment — pulley system efficiency**:\n1. Measure the effort needed to lift different loads (using a spring balance).\n2. Calculate MA = load/effort for each.\n3. Measure the distances moved by the effort and load to find VR (or count rope sections).\n4. Calculate efficiency = MA/VR × 100%.\n5. Plot efficiency against load: efficiency **rises** with load and levels off, because friction and the weight of the moving block become a smaller fraction of the total.\n\n**Example**: a block-and-tackle with VR = 4 has a movable block weighing 20 N; friction is negligible. To lift 180 N, the effort must support 200 N over 4 strands → effort = 50 N → MA = 180/50 = **3.6** → efficiency = **90%**. With a 20 N load: effort = 40/4 = 10 N → MA = 2 → efficiency = **50%**."
+    },
+    {
+      "heading": "Efficiency of energy-converting devices",
+      "body": "Efficiency applies to any device that converts energy:\n- **Electric motor**: electrical → kinetic; 80–95%. Losses: heating of coils (I²R), friction in bearings, eddy currents.\n- **Transformer**: up to 99%. Losses: resistance of coils, eddy currents, hysteresis.\n- **Petrol engine**: chemical → kinetic, about 25–30%; most energy leaves as heat in the exhaust and cooling system.\n- **Power stations**: thermal (coal, diesel) about 35–40%; hydroelectric up to about 90%.\n- **Solar panels**: about 15–22% of sunlight converted to electricity.\n- **Lighting**: incandescent bulb about 5%, compact fluorescent about 20%, LED about 40%.\n- **Cooking**: three-stone fire about 10%; improved biomass stove (e.g. *mirt* injera stove, *lakech* charcoal stove) about 20–30%; electric *mitad* higher at the point of use.\n\n**Example**: an electric kettle rated 2 000 W heats 1 kg of water from 20°C to 100°C in 3 minutes. Useful energy = 1 × 4 200 × 80 = 336 000 J; input = 2 000 × 180 = 360 000 J → efficiency ≈ **93%**.\n\n**Example**: a motor takes 500 W and lifts a 40 kg mass 5 m in 5 s. Useful power = 40 × 10 × 5/5 = 400 W → efficiency = **80%**; wasted power 100 W (as heat and sound).\n\n**Why efficiency matters**: lower energy bills, less fuel used, less pollution and CO₂, and less wood cut for cooking — improving stove efficiency in Ethiopia reduces deforestation and indoor smoke."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Efficiency",
+      "formula": "η = (W_out ÷ W_in) × 100% = (MA ÷ VR) × 100%",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "An effort of 50 N moves 4 m to lift a 150 N load through 1 m. Find the work input, work output, efficiency and energy wasted.",
+      "solution": "Input = 50 × 4 = 200 J. Output = 150 × 1 = 150 J. Efficiency = 75%. Wasted = 50 J."
+    },
+    {
+      "question": "A motor of input power 2 kW and efficiency 80% lifts a 400 kg load. How long does it take to lift it 10 m (g = 10)?",
+      "solution": "Useful power = 1 600 W. Work needed = 400 × 10 × 10 = 40 000 J. t = 40 000/1 600 = 25 s."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-machine-efficiency-fc1",
+      "front": "Efficiency formula",
+      "back": "η = work output ÷ work input × 100% = MA ÷ VR × 100%."
+    },
+    {
+      "id": "physics-machine-efficiency-fc2",
+      "front": "Work input of a machine",
+      "back": "Effort × distance moved by effort."
+    },
+    {
+      "id": "physics-machine-efficiency-fc3",
+      "front": "Work output of a machine",
+      "back": "Load × distance moved by load."
+    },
+    {
+      "id": "physics-machine-efficiency-fc4",
+      "front": "For an ideal machine",
+      "back": "MA = VR and efficiency = 100%."
+    },
+    {
+      "id": "physics-machine-efficiency-fc5",
+      "front": "Main reason real machines are below 100% efficiency",
+      "back": "Friction (plus the weight of moving parts)."
+    },
+    {
+      "id": "physics-machine-efficiency-fc6",
+      "front": "Can efficiency exceed 100%?",
+      "back": "No; that would create energy."
+    },
+    {
+      "id": "physics-machine-efficiency-fc7",
+      "front": "Main cause of energy loss in machines",
+      "back": "Friction (producing heat)."
+    },
+    {
+      "id": "physics-machine-efficiency-fc8",
+      "front": "Why no machine is 100% efficient",
+      "back": "Some energy is always lost (friction, heat, sound)."
+    },
+    {
+      "id": "physics-machine-efficiency-fc9",
+      "front": "Ways to improve efficiency",
+      "back": "Lubrication, bearings, lighter parts."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A machine has VR = 5 and MA = 4. What is its efficiency?",
+      "options": {
+        "A": "125%",
+        "B": "80%",
+        "C": "20%",
+        "D": "9%"
+      },
+      "answer": "B",
+      "explanation": "η = MA ÷ VR × 100% = 4 ÷ 5 × 100% = 80%.",
+      "id": "physics-machine-efficiency-q1"
+    },
+    {
+      "text": "A person does 500 J of work with a machine that delivers 400 J of useful work. Efficiency?",
+      "options": {
+        "A": "125%",
+        "B": "100 J",
+        "C": "20%",
+        "D": "80%"
+      },
+      "answer": "D",
+      "explanation": "η = 400 ÷ 500 × 100% = 80%.",
+      "id": "physics-machine-efficiency-q2"
+    },
+    {
+      "text": "Why is MA always less than VR in a real machine?",
+      "options": {
+        "A": "Because the load is too small",
+        "B": "Because VR has no unit",
+        "C": "Because power is lost to gravity",
+        "D": "Because of friction and moving parts' weight"
+      },
+      "answer": "D",
+      "explanation": "Extra effort is needed to overcome friction and lift moving parts, which lowers MA.",
+      "id": "physics-machine-efficiency-q3"
+    },
+    {
+      "text": "Which would improve a machine's efficiency?",
+      "options": {
+        "A": "Lubricating the moving parts",
+        "B": "Using heavier moving parts",
+        "C": "Using rusty bearings",
+        "D": "Increasing friction"
+      },
+      "answer": "A",
+      "explanation": "Lubrication reduces friction, so less input work is wasted as heat.",
+      "id": "physics-machine-efficiency-q4"
+    },
+    {
+      "text": "A 300 N load is raised 2 m using an effort of 100 N that moves 8 m. Efficiency?",
+      "options": {
+        "A": "133%",
+        "B": "25%",
+        "C": "75%",
+        "D": "60%"
+      },
+      "answer": "C",
+      "explanation": "Output = 300 × 2 = 600 J; input = 100 × 8 = 800 J; η = 600/800 = 75%.",
+      "id": "physics-machine-efficiency-q5"
+    },
+    {
+      "text": "Work input 500 J, work output 400 J. Efficiency:",
+      "options": {
+        "A": "125%",
+        "B": "80%",
+        "C": "20%",
+        "D": "90%"
+      },
+      "answer": "B",
+      "explanation": "400/500.",
+      "id": "physics-machine-efficiency-q6"
+    },
+    {
+      "text": "An effort of 100 N moves 5 m to raise 400 N by 1 m. Efficiency:",
+      "options": {
+        "A": "20%",
+        "B": "400%",
+        "C": "50%",
+        "D": "80%"
+      },
+      "answer": "D",
+      "explanation": "400/500.",
+      "id": "physics-machine-efficiency-q7"
+    },
+    {
+      "text": "Lubricating a machine:",
+      "options": {
+        "A": "decreases efficiency",
+        "B": "has no effect",
+        "C": "increases efficiency",
+        "D": "increases friction"
+      },
+      "answer": "C",
+      "explanation": "Less friction.",
+      "id": "physics-machine-efficiency-q8"
+    },
+    {
+      "text": "Which typically has the highest efficiency?",
+      "options": {
+        "A": "Car engine",
+        "B": "Incandescent bulb",
+        "C": "Human body",
+        "D": "Large transformer"
+      },
+      "answer": "D",
+      "explanation": "~99%.",
+      "id": "physics-machine-efficiency-q9"
+    },
+    {
+      "text": "A machine wastes 30% of its input energy. Its efficiency:",
+      "options": {
+        "A": "30%",
+        "B": "70%",
+        "C": "130%",
+        "D": "100%"
+      },
+      "answer": "B",
+      "explanation": "100 − 30.",
+      "id": "physics-machine-efficiency-q10"
+    },
+    {
+      "text": "The efficiency of a pulley system usually increases when the load:",
+      "options": {
+        "A": "increases",
+        "B": "decreases",
+        "C": "is removed",
+        "D": "is zero"
+      },
+      "answer": "A",
+      "explanation": "Losses relatively smaller.",
+      "id": "physics-machine-efficiency-q11"
+    },
+    {
+      "id": "physics-machine-efficiency-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q5.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

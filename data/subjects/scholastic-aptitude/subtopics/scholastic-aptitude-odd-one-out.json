@@ -1,0 +1,359 @@
+{
+  "id": "scholastic-aptitude-odd-one-out",
+  "summary": "Classification questions: finding the word, number or item that does not belong to a group.",
+  "keyPoints": [
+    "Find the common feature shared by most items; the odd one lacks it.",
+    "Features can be meaning (all fruits), word class, letters, number properties (prime, even, square) or function.",
+    "Look for the most specific rule that fits all but one item.",
+    "Number classification: primes, squares, cubes, multiples, odd/even.",
+    "If two answers seem possible, choose the one that differs in the most important way."
+  ],
+  "notes": [
+    {
+      "heading": "Examples",
+      "body": "Apple, Banana, Carrot, Mango → Carrot (vegetable).\n4, 9, 16, 20, 25 → 20 (not a perfect square).\nNile, Awash, Tana, Omo → Tana (a lake, others rivers)."
+    },
+    {
+      "heading": "Letter groups",
+      "body": "ACE, BDF, GIK, MNP → MNP (others skip one letter each time)."
+    },
+    {
+      "heading": "Types of odd-one-out questions",
+      "body": "1. **Words — category**: *mango, banana, carrot, orange* → carrot (vegetable).\n2. **Words — function/property**: *pen, pencil, chalk, eraser* → eraser (doesn't write).\n3. **Words — grammar**: *quickly, slowly, friendly, loudly* → friendly (adjective).\n4. **Numbers — property**: *3, 5, 9, 11* → 9 (not prime).\n5. **Numbers — pattern**: *16, 25, 36, 48* → 48 (not a square).\n6. **Letter groups**: *ACE, BDF, GIK, MOR* → MOR (others +2, +2; MOR is +2, +3).\n7. **Figures**: different number of sides, symmetry, shading."
+    },
+    {
+      "heading": "Number properties to check",
+      "body": "- **Even/odd**\n- **Prime/composite**\n- **Squares** (1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144...)\n- **Cubes** (1, 8, 27, 64, 125, 216...)\n- **Multiples** of a number (all divisible by 7 except one?)\n- **Digit sum** (all have digit sum 9?)\n- **Pairs**: *(3, 9), (4, 16), (5, 25), (6, 30)* → (6, 30) (others are n, n²).\n- **Difference/relationship inside numbers**: *246, 369, 4812, 5715* → each is n, 2n, 3n... check carefully."
+    },
+    {
+      "heading": "Strategy",
+      "body": "1. Look for the **most obvious** grouping first (category, type).\n2. If several answers seem possible, choose the one with the **strongest/clearest** difference.\n3. For words, consider: category, use, place, material, grammar, number of letters, vowels, meaning (synonyms/antonyms).\n4. For letter groups, convert letters to numbers and check gaps.\n5. Don't overthink — exam questions usually have one clear rule.\n\nExamples:\n- *Nile, Amazon, Sahara, Congo* → **Sahara** (desert, others rivers).\n- *Addis Ababa, Nairobi, Lagos, Cairo* → **Lagos** (not a capital).\n- *Copper, iron, gold, wood* → **wood** (not a metal)."
+    },
+    {
+      "heading": "Practice set: odd one out (words, numbers and letters)",
+      "body": "**Find the odd one out** (answers below):\n\n**Words**:\n1. (a) Nile (b) Awash (c) Tana (d) Omo\n2. (a) Violin (b) Guitar (c) Flute (d) Harp\n3. (a) Square (b) Rectangle (c) Triangle (d) Rhombus\n4. (a) Copper (b) Iron (c) Bronze (d) Gold\n5. (a) Kidney (b) Liver (c) Heart (d) Femur\n6. (a) Happy (b) Joyful (c) Cheerful (d) Gloomy\n7. (a) Lion (b) Tiger (c) Leopard (d) Wolf\n\n**Numbers**:\n8. (a) 9 (b) 25 (c) 36 (d) 50\n9. (a) 13 (b) 17 (c) 21 (d) 29\n10. (a) 27 (b) 64 (c) 125 (d) 150\n11. (a) 18 (b) 24 (c) 32 (d) 42\n12. (a) 121 (b) 144 (c) 169 (d) 182\n\n**Letter groups**:\n13. (a) ACE (b) BDF (c) GIK (d) MOR\n14. (a) AZ (b) BY (c) CX (d) DV\n15. (a) EFG (b) KLM (c) PQS (d) UVW\n\n**Answers and reasons**:\n1. **(c) Tana** — a lake; the others are rivers.\n2. **(c) Flute** — a wind instrument; the others are string instruments.\n3. **(c) Triangle** — three sides; the others are quadrilaterals.\n4. **(c) Bronze** — an alloy (copper + tin); the others are pure metals (elements).\n5. **(d) Femur** — a bone; the others are organs.\n6. **(d) Gloomy** — negative; the others mean happy.\n7. **(d) Wolf** — a member of the dog family; the others are big cats.\n8. **(d) 50** — not a perfect square (9 = 3², 25 = 5², 36 = 6²).\n9. **(c) 21** — not prime (21 = 3 × 7).\n10. **(d) 150** — not a perfect cube (27 = 3³, 64 = 4³, 125 = 5³).\n11. **(c) 32** — the others are multiples of 6 (18, 24, 42); 32 is not.\n12. **(d) 182** — not a perfect square (121 = 11², 144 = 12², 169 = 13²).\n13. **(d) MOR** — the others skip one letter each time (A_C_E); M_O__R skips two the second time.\n14. **(d) DV** — the others are **opposite letter pairs** (A↔Z, B↔Y, C↔X; positions add to 27). D's opposite is W.\n15. **(c) PQS** — the others are three consecutive letters."
+    },
+    {
+      "heading": "Strategy for odd-one-out questions",
+      "body": "**Step 1 — Look for the most obvious category first**. Ask: *What do most of these have in common?* (Type, use, place, form, meaning.)\n\n**Step 2 — If several answers seem possible, look for a more specific rule**. The best answer is the one that is odd by the **clearest and most specific** rule. Example: *dog, cat, cow, hen* — the **hen** is odd (a bird; the others are mammals), though one might argue *cow* (farm animal) — but *dog* and *cat* are also often farm animals, so the bird/mammal rule is clearer.\n\n**Common word categories to check**:\n- **Living things**: mammals vs birds vs reptiles vs insects (*spider* is an arachnid, not an insect — 8 legs); herbivores vs carnivores; domestic vs wild.\n- **Geography**: countries vs cities vs capitals; rivers vs lakes vs mountains; continents vs countries.\n- **Science**: elements vs compounds vs alloys; organs vs bones vs tissues; planets vs stars vs moons (*the Sun* is a star; *the Moon* is a satellite).\n- **Grammar**: nouns vs verbs vs adjectives; synonyms vs antonyms; positive vs negative meaning.\n- **Function**: tools for cutting vs measuring vs writing; instruments for playing (string/wind/percussion).\n- **Units**: length vs mass vs time vs temperature (*metre, gram, second, kelvin*).\n\n**Common number properties to check** (in this order):\n1. **Even / odd**.\n2. **Prime / composite** (primes under 50: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47).\n3. **Perfect squares** (1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144, 169, 196, 225) and **cubes** (1, 8, 27, 64, 125, 216, 343).\n4. **Multiples** of a number (divisibility by 3, 4, 5, 6, 7, 9, 11).\n5. **Digit sums** — e.g. 234, 342, 423, 444 → digit sums 9, 9, 9, 12 → **444** is odd.\n6. **Number pairs**: in pairs like 3–9, 4–16, 5–25, 6–30, the rule *second = first²* fails for **6–30**.\n\n**Letter groups**: convert letters to **positions** (A = 1 … Z = 26) and check **gaps** between letters, **vowels vs consonants**, **opposite pairs** (sum = 27), and **symmetry**.\n\n**Time management**: don't spend more than about **45–60 seconds** on one item; if two answers seem equally good, choose the one with the more **objective** (scientific/mathematical) rule."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "scholastic-aptitude-odd-one-out-fc1",
+      "front": "Odd one out: 9, 16, 25, 30",
+      "back": "30 (not a square)."
+    },
+    {
+      "id": "scholastic-aptitude-odd-one-out-fc2",
+      "front": "Odd one out: 2, 3, 5, 9, 11",
+      "back": "9 (not prime)."
+    },
+    {
+      "id": "scholastic-aptitude-odd-one-out-fc3",
+      "front": "Odd one out: Nile, Awash, Tana, Omo",
+      "back": "Tana (lake)."
+    },
+    {
+      "id": "scholastic-aptitude-odd-one-out-fc4",
+      "front": "Strategy for classification",
+      "back": "Find the feature most items share."
+    },
+    {
+      "id": "scholastic-aptitude-odd-one-out-fc5",
+      "front": "Odd one out: 3, 5, 9, 11",
+      "back": "9 (not prime)."
+    },
+    {
+      "id": "scholastic-aptitude-odd-one-out-fc6",
+      "front": "Odd one out: Nile, Amazon, Sahara, Congo",
+      "back": "Sahara (desert)."
+    },
+    {
+      "id": "scholastic-aptitude-odd-one-out-fc7",
+      "front": "Odd one out: 16, 25, 36, 48",
+      "back": "48 (not a square)."
+    },
+    {
+      "id": "scholastic-aptitude-odd-one-out-fc8",
+      "front": "Odd one out: Addis Ababa, Nairobi, Lagos, Cairo",
+      "back": "Lagos (not a capital)."
+    },
+    {
+      "id": "scholastic-aptitude-odd-one-out-fc9",
+      "front": "Letter groups technique",
+      "back": "Convert letters to numbers and check gaps."
+    },
+    {
+      "id": "scholastic-aptitude-odd-one-out-fc10",
+      "front": "If several answers seem possible",
+      "back": "Choose the clearest difference."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Find the odd one out: Physics, Chemistry, Biology, Football",
+      "options": {
+        "A": "Football",
+        "B": "Physics",
+        "C": "Chemistry",
+        "D": "Biology"
+      },
+      "answer": "A",
+      "explanation": "Not a science.",
+      "id": "scholastic-aptitude-odd-one-out-q1"
+    },
+    {
+      "text": "Find the odd one out: 3, 5, 7, 9, 11",
+      "options": {
+        "A": "3",
+        "B": "5",
+        "C": "11",
+        "D": "9"
+      },
+      "answer": "D",
+      "explanation": "9 is not prime.",
+      "id": "scholastic-aptitude-odd-one-out-q2"
+    },
+    {
+      "text": "Find the odd one out: 8, 27, 64, 100, 125",
+      "options": {
+        "A": "8",
+        "B": "100",
+        "C": "27",
+        "D": "125"
+      },
+      "answer": "B",
+      "explanation": "Not a cube.",
+      "id": "scholastic-aptitude-odd-one-out-q3"
+    },
+    {
+      "text": "Find the odd one out: Eagle, Sparrow, Bat, Crow",
+      "options": {
+        "A": "Bat",
+        "B": "Eagle",
+        "C": "Sparrow",
+        "D": "Crow"
+      },
+      "answer": "A",
+      "explanation": "Bat is a mammal.",
+      "id": "scholastic-aptitude-odd-one-out-q4"
+    },
+    {
+      "text": "Find the odd one out: Square, Triangle, Circle, Rectangle",
+      "options": {
+        "A": "Square",
+        "B": "Circle",
+        "C": "Triangle",
+        "D": "Rectangle"
+      },
+      "answer": "B",
+      "explanation": "No straight sides.",
+      "id": "scholastic-aptitude-odd-one-out-q5"
+    },
+    {
+      "text": "Find the odd one out: ACE, BDF, CEG, DEF",
+      "options": {
+        "A": "ACE",
+        "B": "BDF",
+        "C": "DEF",
+        "D": "CEG"
+      },
+      "answer": "C",
+      "explanation": "Others skip one letter.",
+      "id": "scholastic-aptitude-odd-one-out-q6"
+    },
+    {
+      "text": "Find the odd one: carrot, potato, mango, onion",
+      "options": {
+        "A": "mango",
+        "B": "carrot",
+        "C": "potato",
+        "D": "onion"
+      },
+      "answer": "A",
+      "explanation": "Fruit.",
+      "id": "scholastic-aptitude-odd-one-out-q7"
+    },
+    {
+      "text": "Find the odd one: 2, 3, 7, 9, 11",
+      "options": {
+        "A": "9",
+        "B": "2",
+        "C": "3",
+        "D": "11"
+      },
+      "answer": "A",
+      "explanation": "Not prime.",
+      "id": "scholastic-aptitude-odd-one-out-q8"
+    },
+    {
+      "text": "Find the odd one: 8, 27, 64, 100",
+      "options": {
+        "A": "8",
+        "B": "100",
+        "C": "27",
+        "D": "64"
+      },
+      "answer": "B",
+      "explanation": "Not a cube.",
+      "id": "scholastic-aptitude-odd-one-out-q9"
+    },
+    {
+      "text": "Find the odd one: ACE, FHJ, KMO, PRU",
+      "options": {
+        "A": "ACE",
+        "B": "FHJ",
+        "C": "PRU",
+        "D": "KMO"
+      },
+      "answer": "C",
+      "explanation": "+2,+3.",
+      "id": "scholastic-aptitude-odd-one-out-q10"
+    },
+    {
+      "text": "Find the odd one: happily, quickly, lovely, sadly",
+      "options": {
+        "A": "happily",
+        "B": "quickly",
+        "C": "sadly",
+        "D": "lovely"
+      },
+      "answer": "D",
+      "explanation": "Adjective.",
+      "id": "scholastic-aptitude-odd-one-out-q11"
+    },
+    {
+      "text": "Find the odd one: Lion, Tiger, Leopard, Cow",
+      "options": {
+        "A": "Lion",
+        "B": "Tiger",
+        "C": "Cow",
+        "D": "Leopard"
+      },
+      "answer": "C",
+      "explanation": "Not a wild cat.",
+      "id": "scholastic-aptitude-odd-one-out-q12"
+    },
+    {
+      "id": "scholastic-aptitude-odd-one-out-q13",
+      "text": "Which word does NOT belong with the others?",
+      "options": {
+        "A": "Cow",
+        "B": "Tiger",
+        "C": "Leopard",
+        "D": "Lion"
+      },
+      "answer": "A",
+      "explanation": "Lions, tigers and leopards are wild big cats that hunt. A cow is a domestic plant-eater."
+    },
+    {
+      "id": "scholastic-aptitude-odd-one-out-q14",
+      "text": "Which one does NOT belong with the others?",
+      "options": {
+        "A": "Square",
+        "B": "Triangle",
+        "C": "Circle",
+        "D": "Cube"
+      },
+      "answer": "D",
+      "explanation": "A cube is a three-dimensional solid. The others are flat shapes."
+    },
+    {
+      "id": "scholastic-aptitude-odd-one-out-q15",
+      "text": "Which number does NOT belong with the others?",
+      "options": {
+        "A": "7",
+        "B": "11",
+        "C": "13",
+        "D": "15"
+      },
+      "answer": "D",
+      "explanation": "7, 11 and 13 are prime. 15 = 3 × 5 is not."
+    },
+    {
+      "id": "scholastic-aptitude-odd-one-out-q16",
+      "text": "Which one does NOT belong with the others?",
+      "options": {
+        "A": "Mercury",
+        "B": "Moon",
+        "C": "Venus",
+        "D": "Mars"
+      },
+      "answer": "B",
+      "explanation": "The Moon is a natural satellite. The others are planets."
+    },
+    {
+      "id": "scholastic-aptitude-odd-one-out-q17",
+      "text": "Which city does NOT belong with the others?",
+      "options": {
+        "A": "Lagos",
+        "B": "Nairobi",
+        "C": "Cairo",
+        "D": "Addis Ababa"
+      },
+      "answer": "A",
+      "explanation": "Lagos is not a capital city (Nigeria's capital is Abuja). The others are national capitals."
+    },
+    {
+      "id": "scholastic-aptitude-odd-one-out-q18",
+      "text": "Which one does NOT belong with the others?",
+      "options": {
+        "A": "Metre",
+        "B": "Centimetre",
+        "C": "Kilogram",
+        "D": "Kilometre"
+      },
+      "answer": "C",
+      "explanation": "The kilogram measures mass. The others measure length."
+    },
+    {
+      "id": "scholastic-aptitude-odd-one-out-q19",
+      "text": "Which number does NOT belong with the others?",
+      "options": {
+        "A": "25",
+        "B": "36",
+        "C": "49",
+        "D": "63"
+      },
+      "answer": "D",
+      "explanation": "25, 36 and 49 are perfect squares. 63 is not."
+    },
+    {
+      "id": "scholastic-aptitude-odd-one-out-q20",
+      "text": "Which is the odd one out?",
+      "options": {
+        "A": "Apple",
+        "B": "Carrot",
+        "C": "Grape",
+        "D": "Banana"
+      },
+      "answer": "B",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-odd-one-out-q21",
+      "text": "Which is the odd one out?",
+      "options": {
+        "A": "London",
+        "B": "Paris",
+        "C": "New York",
+        "D": "California"
+      },
+      "answer": "D",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-odd-one-out-q22",
+      "text": "Which is the odd one out?",
+      "options": {
+        "A": "Lion",
+        "B": "Tiger",
+        "C": "Elephant",
+        "D": "Leopard"
+      },
+      "answer": "C",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

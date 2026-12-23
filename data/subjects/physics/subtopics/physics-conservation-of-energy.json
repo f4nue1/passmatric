@@ -1,0 +1,531 @@
+{
+  "id": "physics-conservation-of-energy",
+  "summary": "Energy cannot be created or destroyed, only changed from one form to another; mechanical energy and efficiency of energy changes.",
+  "keyPoints": [
+    "Law of conservation of energy: the total energy of an isolated system stays constant.",
+    "Mechanical energy = KE + PE. Without friction, it is conserved: mgh = ½mv² for a falling body.",
+    "With friction, some mechanical energy changes into heat and sound, but the total energy is still conserved.",
+    "Forms of energy include kinetic, potential, thermal, chemical, electrical, nuclear, light and sound.",
+    "Renewable sources (solar, wind, hydro, geothermal) are replaced naturally; non-renewable ones (coal, oil, gas, uranium) are not."
+  ],
+  "notes": [
+    {
+      "heading": "Energy changes",
+      "body": "Energy is transformed, not used up:\n• A hydroelectric dam such as GERD: PE of water → KE → electrical energy.\n• A torch: chemical (battery) → electrical → light and heat.\n• A car engine: chemical (fuel) → heat → kinetic.\n• Photosynthesis: light → chemical."
+    },
+    {
+      "heading": "Conservation of mechanical energy",
+      "body": "For a body falling freely (no air resistance): PE at the top = KE at the bottom.\nmgh = ½mv² → v = √(2gh).\n\nA pendulum swaps PE and KE: maximum PE at the ends of the swing, maximum KE at the bottom."
+    },
+    {
+      "heading": "Energy resources",
+      "body": "Ethiopia gets most of its electricity from hydropower, plus wind (e.g. Ashegoda, Adama) and geothermal (Aluto Langano). These are renewable and produce little pollution. Fossil fuels are non-renewable and release CO₂."
+    },
+    {
+      "heading": "Applying energy conservation",
+      "body": "**Law of conservation of energy**: energy cannot be created or destroyed, only transformed from one form to another; the total energy of an isolated system is constant.\n\n**Mechanical energy** (no friction): KE + PE = constant → mgh₁ + ½mv₁² = mgh₂ + ½mv₂².\n- Speed after falling height h from rest: **v = √(2gh)** (independent of mass and path shape!).\n- Example: a stone dropped from 45 m → v = √900 = **30 m/s** (g = 10).\n- A pendulum bob released 0.2 m above its lowest point → speed at bottom = √4 = **2 m/s**.\n- Roller coaster from 20 m to 5 m → v = √(2 × 10 × 15) = **17.3 m/s**.\n\n**With friction/air resistance**: initial energy = final energy + work done against friction (lost as heat).\nExample: a 2 kg block slides from rest down a 5 m high slope and reaches 8 m/s at the bottom. PE = 100 J; KE = 64 J → **36 J** lost to friction (heat).\n\n**Energy transformations examples**: hydroelectric dam (PE → KE → electrical); car engine (chemical → thermal → kinetic); solar panel (light → electrical); battery (chemical → electrical); loudspeaker (electrical → sound); photosynthesis (light → chemical)."
+    },
+    {
+      "heading": "Renewable and non-renewable energy in Ethiopia",
+      "body": "**Non-renewable** (finite): coal, oil, natural gas, nuclear fuels.\n- Advantages: reliable, high energy density. Disadvantages: pollution, CO₂ emissions, will run out, mostly imported in Ethiopia.\n\n**Renewable**:\n- **Hydropower** (~90% of Ethiopia's electricity): **GERD** on the Blue Nile (~5 150 MW), Gibe III, Tekeze, Beles. PE of stored water → KE → turbines → electricity. Clean but affected by drought; displaces people and ecosystems.\n- **Wind**: Ashegoda (Tigray), Adama I and II, Aysha (Somali region).\n- **Geothermal**: Rift Valley — Aluto Langano, Corbetti, Tulu Moye; heat from hot rocks produces steam.\n- **Solar**: high sunshine; solar home systems and lanterns in rural areas; solar water heaters.\n- **Biomass**: firewood, charcoal, dung (still the main household energy) — causes deforestation and indoor smoke; **biogas** is a cleaner use of dung.\n\nEthiopia exports electricity to Djibouti, Kenya and Sudan. Using energy efficiently (LED bulbs, improved *mitad* stoves) saves money and resources."
+    },
+    {
+      "heading": "Energy flow diagrams and efficiency calculations",
+      "body": "**Law of conservation of energy**: energy cannot be created or destroyed, only **transferred** or **transformed**; the total stays constant. In real devices some energy is always 'wasted', usually as **heat** (and sound) that spreads into the surroundings — it is not lost, just no longer useful.\n\n**Sankey diagrams** show energy flows with arrows whose widths are proportional to the amount of energy. For an old filament lamp: 100 J electrical in → 5 J light (useful) + 95 J heat (wasted) → efficiency **5%**. An LED: 100 J in → about 40 J light → about 40%.\n\n**Efficiency** = useful energy (or power) output ÷ total input × 100%.\n\n**Energy transformations to know**:\n- Hydroelectric dam (GERD, Gibe III): gravitational PE of stored water → KE of falling water → KE of turbine → electrical energy.\n- Wind turbine (Adama): KE of wind → electrical.\n- Geothermal (Aluto Langano): internal (thermal) energy of hot rocks → steam KE → electrical.\n- Solar panel: light → electrical (about 15–22% efficient). Solar water heater: light → thermal.\n- Car engine: chemical → thermal → kinetic (+ sound, heat; about 25–30% efficient).\n- Human body: chemical (food) → kinetic + thermal.\n- Battery torch: chemical → electrical → light + heat.\n- Burning firewood or charcoal for cooking: chemical → thermal (traditional three-stone fire only about 10% efficient).\n\n**Pendulum and energy**: at the highest points all energy is PE; at the lowest point all is KE (ignoring air resistance). Speed at the bottom from height h: v = √(2gh). Air resistance gradually converts mechanical energy into heat, so the swings die away (**damping**).\n\n**Example**: a 2 kg ball dropped from 5 m hits the ground at √(2 × 10 × 5) = 10 m/s. If it bounces to 3.2 m, energy lost = 2 × 10 × 1.8 = **36 J** (36% of the original 100 J)."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Conservation of mechanical energy",
+      "formula": "KE₁ + PE₁ = KE₂ + PE₂",
+      "where": "no friction"
+    },
+    {
+      "name": "Speed after falling height h",
+      "formula": "v = √(2gh)",
+      "where": "starting from rest"
+    }
+  ],
+  "examples": [
+    {
+      "question": "A 0.5 kg ball is thrown upward at 12 m/s. Using energy conservation, find its maximum height (g = 10).",
+      "solution": "½mv² = mgh → h = v²/2g = 144/20 = 7.2 m."
+    },
+    {
+      "question": "Water falls 100 m at a dam at a rate of 1 000 kg/s. If 80% of the PE becomes electricity, find the power output (g = 10).",
+      "solution": "PE per second = 1 000 × 10 × 100 = 1 000 000 J/s = 1 MW. Output = 0.8 × 1 MW = 800 kW."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-conservation-of-energy-fc1",
+      "front": "Law of conservation of energy",
+      "back": "Energy cannot be created or destroyed, only transformed."
+    },
+    {
+      "id": "physics-conservation-of-energy-fc2",
+      "front": "Mechanical energy",
+      "back": "The sum of kinetic and potential energy."
+    },
+    {
+      "id": "physics-conservation-of-energy-fc3",
+      "front": "Speed of a body after falling height h from rest (no friction)",
+      "back": "v = √(2gh)."
+    },
+    {
+      "id": "physics-conservation-of-energy-fc4",
+      "front": "Where does 'lost' mechanical energy go when friction acts?",
+      "back": "Into thermal energy (heat) and sound."
+    },
+    {
+      "id": "physics-conservation-of-energy-fc5",
+      "front": "Energy change in a hydroelectric plant",
+      "back": "Gravitational PE of water → kinetic → electrical."
+    },
+    {
+      "id": "physics-conservation-of-energy-fc6",
+      "front": "Three renewable energy sources",
+      "back": "Solar, wind, hydro (also geothermal, biomass)."
+    },
+    {
+      "id": "physics-conservation-of-energy-fc7",
+      "front": "Pendulum: where is KE greatest?",
+      "back": "At the lowest point of the swing."
+    },
+    {
+      "id": "physics-conservation-of-energy-fc8",
+      "front": "Speed after falling height h from rest",
+      "back": "v = √(2gh)."
+    },
+    {
+      "id": "physics-conservation-of-energy-fc9",
+      "front": "Main source of Ethiopia's electricity",
+      "back": "Hydropower."
+    },
+    {
+      "id": "physics-conservation-of-energy-fc10",
+      "front": "Energy chain in a hydroelectric dam",
+      "back": "PE → KE → electrical."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A stone falls 20 m from rest. Ignoring air resistance, what is its speed just before it lands? (g = 10 m/s²)",
+      "options": {
+        "A": "10 m/s",
+        "B": "20 m/s",
+        "C": "200 m/s",
+        "D": "400 m/s"
+      },
+      "answer": "B",
+      "explanation": "v = √(2gh) = √(2 × 10 × 20) = √400 = 20 m/s.",
+      "id": "physics-conservation-of-energy-q1"
+    },
+    {
+      "text": "Which energy change happens in a battery-powered torch?",
+      "options": {
+        "A": "Light → chemical",
+        "B": "Kinetic → electrical",
+        "C": "Nuclear → light",
+        "D": "Chemical → electrical → light"
+      },
+      "answer": "D",
+      "explanation": "The battery stores chemical energy, which becomes electrical then light (and heat).",
+      "id": "physics-conservation-of-energy-q2"
+    },
+    {
+      "text": "Which is a non-renewable energy source?",
+      "options": {
+        "A": "Coal",
+        "B": "Wind",
+        "C": "Solar",
+        "D": "Geothermal"
+      },
+      "answer": "A",
+      "explanation": "Coal takes millions of years to form, so it cannot be replaced.",
+      "id": "physics-conservation-of-energy-q3"
+    },
+    {
+      "text": "A swinging pendulum has its maximum potential energy:",
+      "options": {
+        "A": "at the lowest point",
+        "B": "half-way down",
+        "C": "it is constant",
+        "D": "at the ends of the swing"
+      },
+      "answer": "D",
+      "explanation": "At the ends it is highest and momentarily still: all PE, no KE.",
+      "id": "physics-conservation-of-energy-q4"
+    },
+    {
+      "text": "A sliding block slows down on a rough floor. What happens to its kinetic energy?",
+      "options": {
+        "A": "It is destroyed",
+        "B": "It becomes potential energy",
+        "C": "It changes mainly into heat",
+        "D": "It becomes nuclear energy"
+      },
+      "answer": "C",
+      "explanation": "Friction changes kinetic energy into thermal energy; total energy is conserved.",
+      "id": "physics-conservation-of-energy-q5"
+    },
+    {
+      "text": "A ball dropped from 20 m reaches the ground at (g = 10):",
+      "options": {
+        "A": "10 m/s",
+        "B": "20 m/s",
+        "C": "200 m/s",
+        "D": "40 m/s"
+      },
+      "answer": "B",
+      "explanation": "√400.",
+      "id": "physics-conservation-of-energy-q6"
+    },
+    {
+      "text": "A 1 kg object at 5 m height has PE (g = 10):",
+      "options": {
+        "A": "5 J",
+        "B": "0.5 J",
+        "C": "50 J",
+        "D": "500 J"
+      },
+      "answer": "C",
+      "explanation": "mgh.",
+      "id": "physics-conservation-of-energy-q7"
+    },
+    {
+      "text": "In a car engine, chemical energy is converted mainly into:",
+      "options": {
+        "A": "thermal and kinetic energy",
+        "B": "light",
+        "C": "nuclear energy",
+        "D": "sound only"
+      },
+      "answer": "A",
+      "explanation": "Heat and motion.",
+      "id": "physics-conservation-of-energy-q8"
+    },
+    {
+      "text": "A 2 kg block slides from 10 m height and reaches 12 m/s at the bottom (g = 10). Energy lost to friction:",
+      "options": {
+        "A": "200 J",
+        "B": "144 J",
+        "C": "56 J",
+        "D": "0"
+      },
+      "answer": "C",
+      "explanation": "200 − 144.",
+      "id": "physics-conservation-of-energy-q9"
+    },
+    {
+      "text": "Which is a renewable energy source?",
+      "options": {
+        "A": "Coal",
+        "B": "Natural gas",
+        "C": "Diesel",
+        "D": "Geothermal"
+      },
+      "answer": "D",
+      "explanation": "Rift Valley heat.",
+      "id": "physics-conservation-of-energy-q10"
+    },
+    {
+      "text": "The speed of a body falling from height h without air resistance depends on:",
+      "options": {
+        "A": "its mass",
+        "B": "h and g only",
+        "C": "its shape",
+        "D": "its colour"
+      },
+      "answer": "B",
+      "explanation": "√(2gh).",
+      "id": "physics-conservation-of-energy-q11"
+    },
+    {
+      "id": "physics-conservation-of-energy-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-esslce-2006-neaea-q46.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "Energy conservation: mgh = ½mv² → h = v²/2g = 4/20 = 0.2 m.",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-conservation-of-energy-q13",
+      "text": "A 5.0 kg stone is dropped from a top of 30.0 m building. At a height of 10.0 m above the ground, 60% of its initial potential energy is converted to kinetic energy. Which of the following statements is correct about the transformation of energy for the stone?",
+      "options": {
+        "A": "The sum of its potential energy and kinetic energy is the same at every point during its fall.",
+        "B": "6.7 % of its gravitational potential energy is dissipated due to air resistance.",
+        "C": "60% of its original potential energy is converted to heat energy due to air resistance.",
+        "D": "The remaining 40% of the energy is still available as gravitational potential energy."
+      },
+      "answer": "B",
+      "explanation": "At 10 m the stone has lost 2/3 (66.7%) of its potential energy, but only 60% became kinetic energy, so 6.7% was lost to air resistance.",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-conservation-of-energy-q14",
+      "text": "A pendulum bob of mass 1 kg hangs on a 10 m string. It is pulled aside to 60° from the vertical and released. What is its speed at the lowest point? (g = 10 m/s²)",
+      "options": {
+        "A": "100 m/s",
+        "B": "10 m/s",
+        "C": "20 m/s",
+        "D": "4 m/s"
+      },
+      "answer": "B",
+      "explanation": "Height drop h = L(1 − cos 60°) = 5 m, so v = √(2gh) = √100 = 10 m/s.",
+      "source": "Physics Grade 11 Unit 3 Worksheet: Motion (Kush Academy)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-conservation-of-energy-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q16.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "k = 100 N/1 m = 100 N/m. Spring energy = ½ × 100 × 2² = 200 J = mg d sin 30° = 50d, so d = 4 m.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-conservation-of-energy-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q63.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-conservation-of-energy-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q67.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-conservation-of-energy-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q68.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-conservation-of-energy-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q71.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-conservation-of-energy-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q73.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "v(3 s) = 30 m/s and v(6 s) = 60 m/s. KE ratio = 30² : (60² − 30²) = 900 : 2700 = 1/3.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-conservation-of-energy-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q77.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-conservation-of-energy-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q80.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-conservation-of-energy-q23",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q82.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "At 10 m, one-third (33.3%) of the original PE remains. 60% became KE, so 100 − 33.3 − 60 = 6.7% was lost to air resistance.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-conservation-of-energy-q24",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q84.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "½mv² = ½kA²: A = 3 × √(1/100) = 0.3 m.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-conservation-of-energy-q25",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q100.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "v = √(2gh) = √(2 × 10 × 0.1) ≈ 1.4 m/s.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-conservation-of-energy-q26",
+      "text": "A ball of mass m is suspended at the end of a massless string of length L. The pendulum is lifted to a 45° angle with the vertical and released. At the low point of its swing, the kinetic energy of the ball is:",
+      "options": {
+        "A": "mgL/4",
+        "B": "mgL/2",
+        "C": "mgL(1 − √2/2)",
+        "D": "mgL"
+      },
+      "answer": "C",
+      "explanation": "PassMatric cleaned up the options: the original printed them with stray square-root signs (for example m√(gL/2 (1 − √2/2))), which do not have units of energy. The ball drops a height L − L cos 45° = L(1 − √2/2), so KE = mgL(1 − √2/2).",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-conservation-of-energy-q27",
+      "text": "Which 1 kg mass has the greatest speed at its equilibrium position? (g = 10 m/s²)",
+      "options": {
+        "A": "A mass on a spring (k = 100 N/m) on a smooth horizontal surface, released from a compression of 10 cm",
+        "B": "A mass oscillating in a smooth bowl, released from 5 cm above the bottom",
+        "C": "A pendulum bob released from 10 cm above its lowest point",
+        "D": "They cannot be compared."
+      },
+      "answer": "C",
+      "explanation": "A: ½kx² = 0.5 J, v = 1 m/s. B: v = √(2gh) = 1 m/s. C: v = √2 ≈ 1.4 m/s.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-conservation-of-energy-q28",
+      "text": "A simple pendulum of length 1 m and bob mass 0.5 kg is released from rest with the string horizontal (point A). What is the speed at the lowest point B? (g = 10 m/s²)",
+      "options": {
+        "A": "2√2 m/s",
+        "B": "20 m/s",
+        "C": "2√5 m/s",
+        "D": "2 m/s"
+      },
+      "answer": "C",
+      "explanation": "v = √(2gL) = √20 = 2√5 m/s. (The printed option C reads √5, a misprint.)",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-conservation-of-energy-q29",
+      "text": "The same pendulum (L = 1 m, m = 0.5 kg, released from horizontal) passes point C, where the string makes 53° with the vertical. What is its kinetic energy at C? (g = 10 m/s², cos 53° = 0.6)",
+      "options": {
+        "A": "2 J",
+        "B": "3 J",
+        "C": "5 J",
+        "D": "7 J"
+      },
+      "answer": "B",
+      "explanation": "C is L cos 53° = 0.6 m below A, so KE = mg × 0.6 = 3 J.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-conservation-of-energy-q30",
+      "text": "For the same pendulum, what is the potential energy at C, measured from the lowest point B?",
+      "options": {
+        "A": "2 J",
+        "B": "3 J",
+        "C": "5 J",
+        "D": "7 J"
+      },
+      "answer": "A",
+      "explanation": "C is L(1 − cos 53°) = 0.4 m above B: PE = 0.5 × 10 × 0.4 = 2 J.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-conservation-of-energy-q31",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q15.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    }
+  ]
+}

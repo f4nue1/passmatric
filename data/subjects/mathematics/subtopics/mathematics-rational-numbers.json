@@ -1,0 +1,354 @@
+{
+  "id": "mathematics-rational-numbers",
+  "summary": "Natural numbers, integers, divisibility, primes, GCF and LCM, and rational numbers as fractions and decimals.",
+  "keyPoints": [
+    "ℕ = {1, 2, 3, …}; whole numbers include 0; ℤ = {…, −2, −1, 0, 1, 2, …}.",
+    "A prime number has exactly two factors (1 and itself); 1 is not prime; 2 is the only even prime.",
+    "Every integer greater than 1 can be written uniquely as a product of primes (fundamental theorem of arithmetic).",
+    "GCF × LCM = a × b for two positive integers a and b.",
+    "A rational number can be written as p/q with p, q integers and q ≠ 0; its decimal either terminates or repeats."
+  ],
+  "notes": [
+    {
+      "heading": "Divisibility tests",
+      "body": "By 2: last digit even. By 3: digit sum divisible by 3. By 4: last two digits divisible by 4. By 5: last digit 0 or 5. By 6: by 2 and 3. By 9: digit sum divisible by 9. By 10: last digit 0."
+    },
+    {
+      "heading": "Converting repeating decimals",
+      "body": "x = 0.333…: 10x − x = 3 → x = 1/3. For 0.272727…: 100x − x = 27 → x = 27/99 = 3/11.\nA fraction in lowest terms terminates only when its denominator has no prime factors other than 2 and 5."
+    },
+    {
+      "heading": "Operations with fractions",
+      "body": "- **Add/subtract**: common denominator (use the LCM): 2/3 + 3/4 = 8/12 + 9/12 = **17/12**.\n- **Multiply**: multiply numerators and denominators (cancel first): 4/9 × 3/8 = 12/72 = **1/6**.\n- **Divide**: multiply by the reciprocal: 3/5 ÷ 9/10 = 3/5 × 10/9 = **2/3**.\n- **Mixed numbers**: convert to improper fractions first: 2⅓ = 7/3.\n\nOrder of operations: **BODMAS/PEMDAS** — brackets, orders (powers), division/multiplication (left to right), addition/subtraction (left to right)."
+    },
+    {
+      "heading": "Decimals and repeating decimals",
+      "body": "- A fraction in lowest terms gives a **terminating decimal** if the denominator has **only factors 2 and/or 5** (e.g. 3/8, 7/20); otherwise it **repeats** (1/3, 2/7, 5/6).\n\n**Converting repeating decimals to fractions**:\n- x = 0.777... → 10x = 7.777... → 9x = 7 → x = **7/9**.\n- x = 0.363636... → 100x = 36.36... → 99x = 36 → x = 36/99 = **4/11**.\n- x = 0.1666... → 10x = 1.666..., 100x = 16.666... → 90x = 15 → x = **1/6**.\n\nShortcut: 0.ab̅ (pure repeating, 2 digits) = ab/99."
+    },
+    {
+      "heading": "Properties and density",
+      "body": "- Rational numbers are **closed** under addition, subtraction, multiplication and division (except by 0).\n- **Density**: between any two rational numbers there is another rational number, e.g. their average: between 1/3 and 1/2 is (1/3 + 1/2)/2 = **5/12**.\n- **Additive inverse** of a/b is −a/b; **multiplicative inverse (reciprocal)** of a/b is b/a (a ≠ 0).\n- **Comparing**: cross-multiply: 5/7 vs 7/10 → 50 vs 49 → 5/7 > 7/10."
+    },
+    {
+      "heading": "Primes, factors, GCD and LCM",
+      "body": "A **prime number** has exactly two factors, 1 and itself: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, … (2 is the only even prime; 1 is neither prime nor composite). A **composite** number has more than two factors.\n\n**Fundamental Theorem of Arithmetic**: every integer greater than 1 can be written as a product of primes in exactly one way (apart from order). 360 = 2³ × 3² × 5.\n\n**Number of factors**: if n = p^a × q^b × r^c, then n has (a + 1)(b + 1)(c + 1) factors. 360 has (3 + 1)(2 + 1)(1 + 1) = **24** factors.\n\n**Greatest common divisor (GCD/HCF)**: take each common prime to its **lowest** power.\n**Least common multiple (LCM)**: take every prime to its **highest** power.\n- 72 = 2³ × 3², 120 = 2³ × 3 × 5.\n- GCD = 2³ × 3 = 24; LCM = 2³ × 3² × 5 = 360.\n- Check: GCD × LCM = 24 × 360 = 8 640 = 72 × 120 ✓ (true for any two numbers).\n\n**Euclidean algorithm** for the GCD (fast for large numbers): divide and keep the remainder.\nGCD(252, 198): 252 = 1 × 198 + 54; 198 = 3 × 54 + 36; 54 = 1 × 36 + 18; 36 = 2 × 18 + 0 → GCD = **18**.\n\n**Word problems**:\n- 'Largest size that divides exactly' → GCD (e.g. cutting ribbons of 48 cm and 72 cm into equal longest pieces: 24 cm).\n- 'When will they next coincide' → LCM (bells ringing every 12 and 18 minutes ring together every 36 minutes).\n\n**Relatively prime (coprime)** numbers have GCD = 1, e.g. 8 and 15. A fraction a/b is in lowest terms when GCD(a, b) = 1."
+    },
+    {
+      "heading": "Integers and rational numbers: rules and traps",
+      "body": "**Integers** ℤ = {…, −2, −1, 0, 1, 2, …}.\n- Sign rules: (+)(+) = +, (−)(−) = +, (+)(−) = −. Same for division.\n- Subtracting a negative is adding: 5 − (−3) = 8.\n- Order of operations: brackets, powers, ×/÷ left to right, +/− left to right. −3² = −9 but (−3)² = 9.\n\n**Rational numbers** ℚ are numbers that can be written p/q with p, q integers and q ≠ 0. Every integer is rational (7 = 7/1), every terminating decimal is rational (0.75 = 3/4), and every repeating decimal is rational.\n\n**When does p/q terminate?** In lowest terms, the decimal terminates exactly when the denominator has **no prime factors other than 2 and 5**. 7/40 terminates (40 = 2³ × 5); 5/12 repeats (12 contains 3).\n\n**Comparing fractions**: cross-multiply or use a common denominator. Which is larger, 5/8 or 7/11? 5 × 11 = 55, 7 × 8 = 56 → 7/11 is larger.\n\n**Density**: between any two rationals there is another, e.g. their average. Between 1/3 and 1/2: (1/3 + 1/2)/2 = 5/12.\n\n**Closure**: ℚ is closed under +, −, × and ÷ (by non-zero). ℤ is not closed under ÷ (3 ÷ 4 ∉ ℤ). ℕ is not closed under subtraction (3 − 5 ∉ ℕ).\n\n**Worked example**: simplify (2/3 − 1/4) ÷ (5/6).\n2/3 − 1/4 = 8/12 − 3/12 = 5/12. Then 5/12 ÷ 5/6 = 5/12 × 6/5 = 6/12 = **1/2**.\n\n**Traps**: dividing by zero is undefined; 0/5 = 0 but 5/0 has no value. A mixed number 2¾ means 2 + ¾ = 11/4, not 2 × ¾."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "GCF–LCM relation",
+      "formula": "GCF(a,b) × LCM(a,b) = a × b",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "Evaluate 1½ + 2/3 × 9/4 − 5/6.",
+      "solution": "Multiplication first: 2/3 × 9/4 = 18/12 = 3/2.\n1½ = 3/2. So 3/2 + 3/2 − 5/6 = 3 − 5/6 = 13/6 = 2⅙."
+    },
+    {
+      "question": "Express 2.4545... as a fraction.",
+      "solution": "x = 2.4545...; 100x = 245.4545... → 99x = 243 → x = 243/99 = 27/11."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-rational-numbers-fc1",
+      "front": "Prime number",
+      "back": "A number with exactly two factors: 1 and itself."
+    },
+    {
+      "id": "mathematics-rational-numbers-fc2",
+      "front": "Is 1 prime?",
+      "back": "No."
+    },
+    {
+      "id": "mathematics-rational-numbers-fc3",
+      "front": "Relation between GCF and LCM",
+      "back": "GCF(a, b) × LCM(a, b) = a × b."
+    },
+    {
+      "id": "mathematics-rational-numbers-fc4",
+      "front": "Rational number",
+      "back": "A number expressible as p/q, q ≠ 0."
+    },
+    {
+      "id": "mathematics-rational-numbers-fc5",
+      "front": "Decimal form of a rational number",
+      "back": "Terminating or repeating."
+    },
+    {
+      "id": "mathematics-rational-numbers-fc6",
+      "front": "Divisibility rule for 9",
+      "back": "The sum of the digits is divisible by 9."
+    },
+    {
+      "id": "mathematics-rational-numbers-fc7",
+      "front": "0.444… as a fraction",
+      "back": "4/9."
+    },
+    {
+      "id": "mathematics-rational-numbers-fc8",
+      "front": "When does a fraction terminate?",
+      "back": "Denominator (lowest terms) has only factors 2 and 5."
+    },
+    {
+      "id": "mathematics-rational-numbers-fc9",
+      "front": "0.4̅ as a fraction",
+      "back": "4/9."
+    },
+    {
+      "id": "mathematics-rational-numbers-fc10",
+      "front": "0.12̅ (12 repeating) as a fraction",
+      "back": "12/99 = 4/33."
+    },
+    {
+      "id": "mathematics-rational-numbers-fc11",
+      "front": "Density property",
+      "back": "Between two rationals there is always another."
+    }
+  ],
+  "questions": [
+    {
+      "text": "The GCF of 36 and 48 is:",
+      "options": {
+        "A": "12",
+        "B": "6",
+        "C": "24",
+        "D": "144"
+      },
+      "answer": "A",
+      "explanation": "36 = 2²·3², 48 = 2⁴·3 → 2²·3 = 12.",
+      "id": "mathematics-rational-numbers-q1"
+    },
+    {
+      "text": "The LCM of 12 and 18 is:",
+      "options": {
+        "A": "6",
+        "B": "72",
+        "C": "36",
+        "D": "216"
+      },
+      "answer": "C",
+      "explanation": "2²·3² = 36.",
+      "id": "mathematics-rational-numbers-q2"
+    },
+    {
+      "text": "0.363636… written as a fraction in lowest terms is:",
+      "options": {
+        "A": "36/100",
+        "B": "9/25",
+        "C": "4/11",
+        "D": "3/8"
+      },
+      "answer": "C",
+      "explanation": "36/99 = 4/11.",
+      "id": "mathematics-rational-numbers-q3"
+    },
+    {
+      "text": "Which fraction has a terminating decimal?",
+      "options": {
+        "A": "1/3",
+        "B": "2/7",
+        "C": "5/6",
+        "D": "7/20"
+      },
+      "answer": "D",
+      "explanation": "20 = 2²·5.",
+      "id": "mathematics-rational-numbers-q4"
+    },
+    {
+      "text": "If GCF(a, b) = 6 and a × b = 216, then LCM(a, b) =",
+      "options": {
+        "A": "36",
+        "B": "30",
+        "C": "12",
+        "D": "1296"
+      },
+      "answer": "A",
+      "explanation": "216 ÷ 6 = 36.",
+      "id": "mathematics-rational-numbers-q5"
+    },
+    {
+      "text": "Which fraction gives a terminating decimal?",
+      "options": {
+        "A": "1/3",
+        "B": "5/12",
+        "C": "2/9",
+        "D": "7/40"
+      },
+      "answer": "D",
+      "explanation": "40 = 2³ × 5.",
+      "id": "mathematics-rational-numbers-q6"
+    },
+    {
+      "text": "0.272727... equals:",
+      "options": {
+        "A": "27/100",
+        "B": "3/11",
+        "C": "27/90",
+        "D": "2/7"
+      },
+      "answer": "B",
+      "explanation": "27/99.",
+      "id": "mathematics-rational-numbers-q7"
+    },
+    {
+      "text": "3/4 ÷ 9/16 =",
+      "options": {
+        "A": "4/3",
+        "B": "27/64",
+        "C": "3/4",
+        "D": "12/9 = 1/3"
+      },
+      "answer": "A",
+      "explanation": "3/4 × 16/9 = 4/3.",
+      "id": "mathematics-rational-numbers-q8"
+    },
+    {
+      "text": "A rational number between 1/4 and 1/2 is:",
+      "options": {
+        "A": "1/5",
+        "B": "3/8",
+        "C": "5/8",
+        "D": "3/4"
+      },
+      "answer": "B",
+      "explanation": "Average.",
+      "id": "mathematics-rational-numbers-q9"
+    },
+    {
+      "text": "2/5 + 1/3 =",
+      "options": {
+        "A": "3/8",
+        "B": "3/15",
+        "C": "11/15",
+        "D": "2/15"
+      },
+      "answer": "C",
+      "explanation": "6/15 + 5/15.",
+      "id": "mathematics-rational-numbers-q10"
+    },
+    {
+      "id": "mathematics-rational-numbers-q11",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q13.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-rational-numbers-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q9.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-rational-numbers-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q46.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-rational-numbers-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q12.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-rational-numbers-q15",
+      "text": "Question 37 (shown above). The bar is over the digits 425: x = 3.1425425…",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q37.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-rational-numbers-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q15.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-rational-numbers-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q29.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-rational-numbers-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q1.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "mathematics-rational-numbers-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q2.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

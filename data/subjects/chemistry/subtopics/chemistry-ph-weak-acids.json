@@ -1,0 +1,521 @@
+{
+  "id": "chemistry-ph-weak-acids",
+  "summary": "Self-ionization of water, Kw, pH and pOH calculations, and equilibria of weak acids and bases (Ka, Kb).",
+  "keyPoints": [
+    "Water self-ionizes: Kw = [H₃O⁺][OH⁻] = 1.0 × 10⁻¹⁴ at 25 °C.",
+    "pH = −log[H₃O⁺]; pOH = −log[OH⁻]; pH + pOH = 14.",
+    "Strong acid: [H⁺] = acid concentration (0.01 M HCl → pH 2).",
+    "Weak acid: Ka = [H⁺][A⁻] ÷ [HA]; [H⁺] ≈ √(Ka × C).",
+    "For a conjugate pair Ka × Kb = Kw; a larger Ka (smaller pKa) means a stronger acid."
+  ],
+  "notes": [
+    {
+      "heading": "pH calculations",
+      "body": "0.001 M HCl: [H⁺] = 10⁻³ → pH 3.\n0.01 M NaOH: [OH⁻] = 10⁻² → pOH 2 → pH 12.\nNeutral water: [H⁺] = [OH⁻] = 10⁻⁷ → pH 7."
+    },
+    {
+      "heading": "Weak acids",
+      "body": "Acetic acid (Ka = 1.8 × 10⁻⁵), 0.1 M: [H⁺] ≈ √(1.8 × 10⁻⁶) ≈ 1.34 × 10⁻³ → pH ≈ 2.87.\nPercent ionization = [H⁺] ÷ C × 100 (about 1.3% here); it increases as the solution is diluted."
+    },
+    {
+      "heading": "Weak bases",
+      "body": "NH₃ + H₂O ⇌ NH₄⁺ + OH⁻, Kb = [NH₄⁺][OH⁻] ÷ [NH₃] = 1.8 × 10⁻⁵. [OH⁻] ≈ √(Kb × C). pKa = −log Ka; pKb = −log Kb; pKa + pKb = 14."
+    },
+    {
+      "heading": "pH and pOH calculations",
+      "body": "**pH = −log[H⁺]**; **pOH = −log[OH⁻]**; **pH + pOH = 14** (at 25°C).\n[H⁺] = 10^(−pH).\n\n**Strong acids/bases** (complete ionisation):\n- 0.01 M HCl → [H⁺] = 0.01 = 10⁻² → **pH 2**.\n- 0.005 M H₂SO₄ → [H⁺] = 0.01 → pH 2 (dibasic).\n- 0.001 M NaOH → [OH⁻] = 10⁻³ → pOH 3 → **pH 11**.\n- 0.05 M Ca(OH)₂ → [OH⁻] = 0.10 → pOH 1 → pH 13.\n\n**Scale**: pH < 7 acidic, 7 neutral, > 7 basic. Each pH unit = a **10-fold** change in [H⁺] (pH 3 is 100 times more acidic than pH 5).\n\nCommon pH values: stomach acid 1–2, lemon juice 2, vinegar 3, coffee 5, rain 5.6, pure water 7, blood 7.4, baking soda 8.5, ammonia solution 11, bleach 12–13."
+    },
+    {
+      "heading": "Weak acid and weak base equilibria",
+      "body": "**Weak acid**: HA ⇌ H⁺ + A⁻; **Ka = [H⁺][A⁻]/[HA]**. Larger Ka (smaller **pKa** = −log Ka) → stronger acid.\n\n**Approximation** (when ionisation is small): **[H⁺] ≈ √(Ka × C)**.\nExample: 0.10 M acetic acid, Ka = 1.8 × 10⁻⁵:\n[H⁺] = √(1.8 × 10⁻⁶) = 1.34 × 10⁻³ M → **pH ≈ 2.87**.\n**Percent ionisation** = [H⁺]/C × 100 = 1.34 × 10⁻³/0.10 × 100 = **1.34%** (increases on dilution).\n\n**Weak base**: B + H₂O ⇌ BH⁺ + OH⁻; **Kb = [BH⁺][OH⁻]/[B]**; [OH⁻] ≈ √(Kb × C).\nExample: 0.10 M NH₃, Kb = 1.8 × 10⁻⁵ → [OH⁻] = 1.34 × 10⁻³ → pOH 2.87 → **pH 11.13**.\n\n**Relationship for conjugate pairs**: **Ka × Kb = Kw** (1.0 × 10⁻¹⁴); pKa + pKb = 14.\n\n**Polyprotic acids** ionise in steps with Ka₁ > Ka₂ > Ka₃ (H₃PO₄, H₂CO₃)."
+    },
+    {
+      "heading": "pH of strong acids, strong bases and dilution",
+      "body": "**Definitions**: pH = −log[H⁺]; pOH = −log[OH⁻]; at 25°C **Kw = [H⁺][OH⁻] = 1.0 × 10⁻¹⁴**, so **pH + pOH = 14**.\n\n**Strong acids** (HCl, HNO₃, HBr, HI, H₂SO₄ first proton, HClO₄) ionise completely: [H⁺] = acid concentration (× number of H⁺ for diprotic, approximately).\n- 0.010 M HCl: [H⁺] = 10⁻² → **pH = 2**.\n- 0.0050 M H₂SO₄ (assume full ionisation): [H⁺] = 0.010 → **pH = 2**.\n- 2.5 × 10⁻³ M HNO₃: pH = −log(2.5 × 10⁻³) ≈ **2.60**.\n\n**Strong bases** (NaOH, KOH, Ba(OH)₂, Ca(OH)₂) dissociate completely.\n- 0.0010 M NaOH: [OH⁻] = 10⁻³ → pOH = 3 → **pH = 11**.\n- 0.020 M Ba(OH)₂: [OH⁻] = 0.040 → pOH ≈ 1.40 → **pH ≈ 12.60**.\n\n**Dilution**: diluting a strong acid **10 times** raises the pH by **1** unit (0.1 M HCl pH 1 → 0.01 M pH 2). But diluting an acid can never make it alkaline — very dilute acid approaches pH 7.\n\n**From pH to concentration**: [H⁺] = 10^(−pH). pH 3.7 → [H⁺] = 10⁻³·⁷ ≈ **2.0 × 10⁻⁴ M**.\n\n**Each pH unit is a factor of 10**: pH 3 is 10 times more acidic than pH 4 and 100 times more acidic than pH 5.\n\n**Mixing a strong acid and base**: 25 mL of 0.10 M HCl + 20 mL of 0.10 M NaOH. Excess H⁺ = 2.5 × 10⁻³ − 2.0 × 10⁻³ = 5.0 × 10⁻⁴ mol in 45 mL → [H⁺] ≈ 0.0111 M → **pH ≈ 1.95**.\n\n**Typical pH values**: stomach acid 1–2; lemon juice 2; vinegar 3; coffee 5; rain 5.6; pure water 7; blood 7.4; sea water 8; baking soda 9; soap 10; household ammonia 11; bleach 12–13; oven cleaner 13–14."
+    },
+    {
+      "heading": "Weak acid and base calculations with Ka, Kb and percent ionisation",
+      "body": "**Weak acid HA** ⇌ H⁺ + A⁻: **Ka = [H⁺][A⁻]/[HA]**; pKa = −log Ka. Smaller Ka (larger pKa) = weaker acid.\n**Approximation**: if the acid is weak and not too dilute, [H⁺] ≈ **√(Ka × c)**.\n\n**Example 1**: 0.10 M ethanoic acid, Ka = 1.8 × 10⁻⁵.\n[H⁺] = √(1.8 × 10⁻⁶) ≈ 1.34 × 10⁻³ M → **pH ≈ 2.87** (compare 0.10 M HCl, pH 1).\n**Percent ionisation** = 1.34 × 10⁻³/0.10 × 100 ≈ **1.3%** — most molecules stay un-ionised.\n\n**Example 2 — finding Ka from pH**: a 0.050 M solution of a weak acid has pH 3.00. [H⁺] = 1.0 × 10⁻³ → Ka = (1.0 × 10⁻³)²/(0.050 − 0.001) ≈ **2.0 × 10⁻⁵**.\n\n**Example 3 — weak base**: 0.20 M NH₃, Kb = 1.8 × 10⁻⁵. [OH⁻] = √(Kb × c) = √(3.6 × 10⁻⁶) ≈ 1.9 × 10⁻³ → pOH ≈ 2.72 → **pH ≈ 11.28**.\n\n**Ka × Kb = Kw** for a conjugate pair: Kb(CH₃COO⁻) = 10⁻¹⁴/1.8 × 10⁻⁵ ≈ **5.6 × 10⁻¹⁰**.\n\n**Dilution and weak acids**: diluting a weak acid **increases** its percentage ionisation (Le Chatelier — fewer particles favours the side with more particles), so the pH rises by less than 1 unit per 10-fold dilution.\n\n**Polyprotic acids** ionise in steps with decreasing Ka: H₃PO₄ (Ka₁ = 7.5 × 10⁻³, Ka₂ = 6.2 × 10⁻⁸, Ka₃ ≈ 4.8 × 10⁻¹³); H₂CO₃ (Ka₁ = 4.3 × 10⁻⁷). The pH is mainly determined by the first step.\n\n**Strong vs weak — same concentration**: a weak acid has a **higher pH**, **lower conductivity**, and reacts **more slowly** with magnesium or carbonates — but **neutralises the same amount of base** (the equilibrium shifts as H⁺ is used up)."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Water",
+      "formula": "Kw = [H⁺][OH⁻] = 10⁻¹⁴",
+      "where": "25 °C"
+    },
+    {
+      "name": "pH",
+      "formula": "pH = −log[H⁺]",
+      "where": ""
+    },
+    {
+      "name": "pH and pOH",
+      "formula": "pH + pOH = 14",
+      "where": ""
+    },
+    {
+      "name": "Weak acid",
+      "formula": "[H⁺] ≈ √(Ka C)",
+      "where": ""
+    },
+    {
+      "name": "Conjugate pair",
+      "formula": "Ka Kb = Kw",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "Calculate the pH of 0.020 M HNO₃ and of a solution with [OH⁻] = 4.0 × 10⁻⁴ M. (log 2 = 0.30, log 4 = 0.60)",
+      "solution": "HNO₃: [H⁺] = 2.0 × 10⁻² → pH = 2 − 0.30 = 1.70.\n[OH⁻] = 4.0 × 10⁻⁴ → pOH = 4 − 0.60 = 3.40 → pH = 10.60."
+    },
+    {
+      "question": "A 0.010 M solution of a weak acid HA has pH 4.0. Calculate Ka.",
+      "solution": "[H⁺] = 1.0 × 10⁻⁴ = [A⁻]. Ka = (1.0 × 10⁻⁴)² / (0.010 − 0.0001) ≈ 1.0 × 10⁻⁸ / 0.010 = 1.0 × 10⁻⁶."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-ph-weak-acids-fc1",
+      "front": "Kw at 25 °C",
+      "back": "1.0 × 10⁻¹⁴."
+    },
+    {
+      "id": "chemistry-ph-weak-acids-fc2",
+      "front": "pH definition",
+      "back": "pH = −log[H₃O⁺]."
+    },
+    {
+      "id": "chemistry-ph-weak-acids-fc3",
+      "front": "pH + pOH",
+      "back": "14 at 25 °C."
+    },
+    {
+      "id": "chemistry-ph-weak-acids-fc4",
+      "front": "pH of 0.01 M HCl",
+      "back": "2."
+    },
+    {
+      "id": "chemistry-ph-weak-acids-fc5",
+      "front": "Ka expression",
+      "back": "Ka = [H⁺][A⁻] ÷ [HA]."
+    },
+    {
+      "id": "chemistry-ph-weak-acids-fc6",
+      "front": "[H⁺] for a weak acid",
+      "back": "≈ √(Ka × C)."
+    },
+    {
+      "id": "chemistry-ph-weak-acids-fc7",
+      "front": "Relation of Ka and Kb for a conjugate pair",
+      "back": "Ka × Kb = Kw."
+    },
+    {
+      "id": "chemistry-ph-weak-acids-fc8",
+      "front": "Smaller pKa means",
+      "back": "Stronger acid."
+    },
+    {
+      "id": "chemistry-ph-weak-acids-fc9",
+      "front": "pH formula",
+      "back": "pH = −log[H⁺]."
+    },
+    {
+      "id": "chemistry-ph-weak-acids-fc10",
+      "front": "[H⁺] for a weak acid (approx.)",
+      "back": "√(Ka × C)."
+    },
+    {
+      "id": "chemistry-ph-weak-acids-fc11",
+      "front": "Ka × Kb",
+      "back": "Kw = 1.0 × 10⁻¹⁴."
+    },
+    {
+      "id": "chemistry-ph-weak-acids-fc12",
+      "front": "pH of 0.001 M HCl",
+      "back": "3."
+    }
+  ],
+  "questions": [
+    {
+      "text": "What is the pH of 0.0001 M HCl?",
+      "options": {
+        "A": "4",
+        "B": "1",
+        "C": "3",
+        "D": "10"
+      },
+      "answer": "A",
+      "explanation": "[H⁺] = 10⁻⁴ → pH 4.",
+      "id": "chemistry-ph-weak-acids-q1"
+    },
+    {
+      "text": "A solution has pOH 3. Its pH is:",
+      "options": {
+        "A": "3",
+        "B": "7",
+        "C": "11",
+        "D": "14"
+      },
+      "answer": "C",
+      "explanation": "pH = 14 − 3 = 11.",
+      "id": "chemistry-ph-weak-acids-q2"
+    },
+    {
+      "text": "What is [OH⁻] in a solution with [H⁺] = 10⁻⁵ M?",
+      "options": {
+        "A": "10⁻⁵ M",
+        "B": "10⁻⁹ M",
+        "C": "10⁻⁷ M",
+        "D": "10⁻¹⁴ M"
+      },
+      "answer": "B",
+      "explanation": "Kw ÷ [H⁺] = 10⁻¹⁴ ÷ 10⁻⁵.",
+      "id": "chemistry-ph-weak-acids-q3"
+    },
+    {
+      "text": "A weak acid has Ka = 1 × 10⁻⁶ and C = 0.01 M. Its [H⁺] is about:",
+      "options": {
+        "A": "10⁻² M",
+        "B": "10⁻⁴ M",
+        "C": "10⁻⁶ M",
+        "D": "10⁻⁸ M"
+      },
+      "answer": "B",
+      "explanation": "√(10⁻⁶ × 10⁻²) = 10⁻⁴.",
+      "id": "chemistry-ph-weak-acids-q4"
+    },
+    {
+      "text": "Which acid is strongest?",
+      "options": {
+        "A": "pKa 4.8",
+        "B": "pKa 9.3",
+        "C": "pKa 7.0",
+        "D": "pKa 3.2"
+      },
+      "answer": "D",
+      "explanation": "Lowest pKa = largest Ka.",
+      "id": "chemistry-ph-weak-acids-q5"
+    },
+    {
+      "text": "The pH of 0.0001 M HCl is:",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "10",
+        "D": "1"
+      },
+      "answer": "B",
+      "explanation": "10⁻⁴.",
+      "id": "chemistry-ph-weak-acids-q6"
+    },
+    {
+      "text": "The pH of 0.01 M NaOH is:",
+      "options": {
+        "A": "2",
+        "B": "10",
+        "C": "7",
+        "D": "12"
+      },
+      "answer": "D",
+      "explanation": "pOH 2.",
+      "id": "chemistry-ph-weak-acids-q7"
+    },
+    {
+      "text": "A solution of pH 2 has how many times more H⁺ than one of pH 4?",
+      "options": {
+        "A": "2",
+        "B": "20",
+        "C": "100",
+        "D": "1 000"
+      },
+      "answer": "C",
+      "explanation": "10².",
+      "id": "chemistry-ph-weak-acids-q8"
+    },
+    {
+      "text": "A larger Ka indicates a:",
+      "options": {
+        "A": "stronger acid",
+        "B": "weaker acid",
+        "C": "stronger base",
+        "D": "neutral solution"
+      },
+      "answer": "A",
+      "explanation": "More ionised.",
+      "id": "chemistry-ph-weak-acids-q9"
+    },
+    {
+      "text": "[H⁺] for 0.1 M of a weak acid with Ka = 1 × 10⁻⁵ is about:",
+      "options": {
+        "A": "1 × 10⁻⁵ M",
+        "B": "1 × 10⁻⁶ M",
+        "C": "0.1 M",
+        "D": "1 × 10⁻³ M"
+      },
+      "answer": "D",
+      "explanation": "√(10⁻⁶).",
+      "id": "chemistry-ph-weak-acids-q10"
+    },
+    {
+      "text": "If pKa of an acid is 4.75, pKb of its conjugate base is:",
+      "options": {
+        "A": "4.75",
+        "B": "9.25",
+        "C": "14",
+        "D": "18.75"
+      },
+      "answer": "B",
+      "explanation": "14 − 4.75.",
+      "id": "chemistry-ph-weak-acids-q11"
+    },
+    {
+      "id": "chemistry-ph-weak-acids-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q55.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-ph-weak-acids-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q78.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-ph-weak-acids-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q81.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-ph-weak-acids-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q83.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-ph-weak-acids-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q84.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-ph-weak-acids-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q85.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-ph-weak-acids-q18",
+      "text": "A solution has a hydroxide ion concentration of [OH⁻] = 2.5 × 10⁻³ M. Using Kw = 1.0 × 10⁻¹⁴, how would you determine the hydronium ion concentration [H₃O⁺] at 25O c",
+      "options": {
+        "A": "[H₃O⁺] = (1.0 × 10⁻¹⁴) / (2.5 × 10⁻³)",
+        "B": "[H₃O⁺] = (2.5 × 10⁻³) × (1.0 × 10⁻¹⁴)",
+        "C": "[H₃O⁺] = (1.0 × 10⁻¹⁴) + (2.5 × 10⁻³)",
+        "D": "[H₃O⁺] = (1.0 × 10⁻¹⁴) - (2.5 × 10⁻³)"
+      },
+      "answer": "A",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-ph-weak-acids-q19",
+      "text": "If a 0.05 M solution of Ba(OH)₂ completely dissociates in water, what is the [OH−] and pH?",
+      "options": {
+        "A": "[OH-]=0.05M, pH = 2",
+        "B": "[OH-]=0.10M, pH = 13",
+        "C": "[OH-]=0.025M, pH = 1.6",
+        "D": "[OH-]=0.01M, pH = 2"
+      },
+      "answer": "B",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-ph-weak-acids-q20",
+      "text": "Two students argue about the hydroxide ion concentration in a solution with a pH of 4. Student A suggested [OH-] =1.0×10-10 M, while Student B suggested [OH-] =1.0×10−4 M. Who is correct?",
+      "options": {
+        "A": "Student A, because pOH =14−PH and [OH-]=10-pOH",
+        "B": "Student B, because in acidic solutions [OH-] is greater than [H+].",
+        "C": "Neither, because [OH-] can't be calculated from pH",
+        "D": "Both are correct because pH and pOH are independent values."
+      },
+      "answer": "A",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-ph-weak-acids-q21",
+      "text": "A student observes that a 0.1 M solution of hypochlorous acid (HClO) has a pH of approximately 4.2. What does this observation imply about HClO?",
+      "options": {
+        "A": "HClO is a strong acid because it produces H+ ions.",
+        "B": "HClO is a strong base because its pH is less than 7.",
+        "C": "HClO is a weak acid because it only partially ionizes in water.",
+        "D": "HClO is a neutral substance because its pH is not extremely low."
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-ph-weak-acids-q22",
+      "text": "Given that the Kb for methylamine (CH3NH2) is 4.4 × 10-4 at 25°C, what can be concluded about the strength of its conjugate acid, methylammonium ion (CH3NH3 +)?",
+      "options": {
+        "A": "CH3NH3 + is a strong acid.",
+        "B": "CH3NH3 + is a weaker acid than H3O+",
+        "C": "CH3NH3 + has a Ka value greater than Kb.",
+        "D": "CH3NH3 + is a negligible acid."
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-ph-weak-acids-q23",
+      "text": "Which mathematical expression correctly represents the acid dissociation constant (Ka) for a generic weak acid, HA, in water?",
+      "options": {
+        "A": "Ka = ([H3O+][A-])/([HA])",
+        "B": "Ka = [H3O+][A-]",
+        "C": "Ka = ([HA])/([H3O+][A-])",
+        "D": "Ka = ([HA][H2O])/([H3O+][A-])"
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-ph-weak-acids-q24",
+      "text": "Consider two weak acids, HX and HY, with pKa(HX) = 4.0 and pKa(HY) = 6.0. If equimolar solutions of both acids are prepared, which statement is TRUE?",
+      "options": {
+        "A": "HY is a stronger acid than HX.",
+        "B": "The conjugate base of HX is stronger than the conjugate base of HY.",
+        "C": "HX will have a lower percent ionization than HY.",
+        "D": "HX will produce a lower pH than HY."
+      },
+      "answer": "D",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-ph-weak-acids-q25",
+      "text": "What is the percent ionization of a 0.25 M solution of hydrofluoric acid (HF), if its Ka = 6.8 × 10-4?",
+      "options": {
+        "A": "0.17",
+        "B": "2.7",
+        "C": "6.7",
+        "D": "5.2"
+      },
+      "answer": "D",
+      "explanation": "[H⁺] = √(Ka × C) = √(6.8 × 10⁻⁴ × 0.25) ≈ 0.013 M. Percent ionization = 0.013 ÷ 0.25 × 100 ≈ 5.2%.",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-ph-weak-acids-q26",
+      "text": "A 0.20 M solution of hypochlorous acid (HClO, Ka = 3.0 × 10-8) is prepared. When a small amount of solid sodium hypochlorite (NaClO) is added to this solution, how does the equilibrium concentration of H+ ions change?",
+      "options": {
+        "A": "The concentration of H+ ions increases significantly.",
+        "B": "The concentration of H+ ions decreases significantly.",
+        "C": "The concentration of H+ ions remains essentially unchanged.",
+        "D": "The concentration of H+ ions first increases, then decreases."
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-ph-weak-acids-q27",
+      "text": "A cup of coffee has a hydroxide ion concentration of 1.0 × 10–10 M. What is the pH of this coffee?",
+      "options": {
+        "A": "4",
+        "B": "7",
+        "C": "6",
+        "D": "2"
+      },
+      "answer": "A",
+      "explanation": "pOH = −log(1.0 × 10⁻¹⁰) = 10, so pH = 14 − 10 = 4.",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-ph-weak-acids-q28",
+      "text": "What is the pOH of a 0.50 M solution of ammonia? The Kb value for ammonia is 1.8 × 10–5 .",
+      "options": {
+        "A": "2.50",
+        "B": "4.74",
+        "C": "0.70",
+        "D": "2.72"
+      },
+      "answer": "A",
+      "explanation": "[OH⁻] = √(Kb × C) = √(1.8 × 10⁻⁵ × 0.50) = 3.0 × 10⁻³ M, so pOH = −log(3.0 × 10⁻³) ≈ 2.52, closest to 2.50.",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-ph-weak-acids-q29",
+      "text": "You have two unknown solutions, A and B. Solution A is 0.1 M of a weak acid and has a pH of 2.0. Solution B is 0.1 M of a different weak acid and has a pH of 3.0. Which of the following conclusions can be drawn?",
+      "options": {
+        "A": "Solution A contains a weaker acid than Solution B.",
+        "B": "The conjugate base in Solution A is stronger than the conjugate base in Solution B.",
+        "C": "Solution A has a higher concentration of H+ ions at equilibrium than Solution B.",
+        "D": "The percent ionization of the acid in Solution B is greater than that in Solution A."
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-ph-weak-acids-q30",
+      "text": "You are presented with two 0.01 M solutions: Solution X (pH 2.0) and Solution Y (pH 5.0). Which of the following statements provides the best explanation for their pH values?",
+      "options": {
+        "A": "Solution X is a strong acid, and Solution Y is a strong base.",
+        "B": "Solution X is a weak acid, and Solution Y is a weak base.",
+        "C": "Solution X is a strong acid, and Solution Y is a weak acid.",
+        "D": "Both solutions are strong acids, but Solution Y is more dilute."
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

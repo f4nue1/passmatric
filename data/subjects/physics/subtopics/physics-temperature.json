@@ -1,0 +1,453 @@
+{
+  "id": "physics-temperature",
+  "summary": "Temperature and heat, temperature scales and absolute zero.",
+  "keyPoints": [
+    "Temperature measures how hot or cold a body is: the average kinetic energy of its particles.",
+    "Heat is energy transferred from a hotter body to a colder one because of a temperature difference.",
+    "Celsius: ice point 0 °C, steam point 100 °C. Kelvin: T(K) = T(°C) + 273.",
+    "Fahrenheit: ice point 32 °F, steam point 212 °F; F = 9/5 C + 32.",
+    "Absolute zero, 0 K (−273 °C), is the lowest possible temperature."
+  ],
+  "notes": [
+    {
+      "heading": "Heat versus temperature",
+      "body": "A bathtub of warm water holds more thermal energy than a cup of boiling water, even though the cup is hotter. Temperature is about how hot (average particle energy); heat is energy in transit. Heat flows from high to low temperature until thermal equilibrium is reached."
+    },
+    {
+      "heading": "Temperature scales",
+      "body": "A scale needs two fixed points: the lower fixed point (pure melting ice) and the upper fixed point (steam from boiling water at standard pressure).\n• Celsius: 0 and 100.\n• Fahrenheit: 32 and 212.\n• Kelvin: 273 and 373.\nConversions: K = °C + 273; °F = (9/5)°C + 32; °C = (5/9)(°F − 32).\n\nA change of 1 K equals a change of 1 °C. −40 °C = −40 °F."
+    },
+    {
+      "heading": "Absolute zero",
+      "body": "At 0 K particles have the least possible energy. The Kelvin scale starts there, so it has no negative values. It is the SI scale of temperature."
+    },
+    {
+      "heading": "Converting between temperature scales",
+      "body": "- **Celsius (°C)**: ice point 0°C, steam point 100°C (at 1 atm).\n- **Fahrenheit (°F)**: ice point 32°F, steam point 212°F.\n- **Kelvin (K)**: absolute scale; 0 K = absolute zero = −273.15°C. No degree sign.\n\n**Conversions**:\n- **K = °C + 273** (e.g. 27°C = 300 K; 77 K = −196°C, liquid nitrogen).\n- **°F = (9/5)°C + 32** (e.g. 37°C = 98.6°F; 100°C = 212°F).\n- **°C = (5/9)(°F − 32)** (e.g. 50°F = 10°C).\n- −40° is the same on Celsius and Fahrenheit.\n\nA temperature **change** of 1°C equals a change of 1 K (and 1.8°F).\n\n**General formula for any linear scale** with fixed points: (T − lower fixed point)/(upper − lower) is the same on all scales.\nExample: a faulty thermometer reads 5° in melting ice and 95° in steam. When it reads 50°, the true temperature = (50 − 5)/(95 − 5) × 100 = **50°C**.\n\n**Heat vs temperature**: temperature measures the average kinetic energy of particles; heat (thermal energy transferred) depends also on mass and material. A bathtub of warm water has more thermal energy than a cup of boiling water."
+    },
+    {
+      "heading": "Kinetic theory view of temperature",
+      "body": "**Temperature** is a measure of the **average kinetic energy** of the particles in a substance. **Heat (thermal energy transfer)** is energy that flows from a hotter body to a colder one because of a temperature difference.\n\n**Kinetic theory**:\n- All matter is made of tiny particles in constant random motion.\n- **Solids**: particles vibrate about fixed positions, held by strong forces.\n- **Liquids**: particles are close together but can slide past each other.\n- **Gases**: particles are far apart and move rapidly and randomly, colliding with each other and the container walls (causing pressure).\n- Heating increases the particles' kinetic energy → higher temperature (or a change of state).\n\n**Brownian motion** (seen in smoke particles under a microscope, or pollen grains in water) — the random jiggling of visible particles hit by invisible, fast-moving molecules — is evidence for the kinetic theory.\n\n**Temperature vs internal energy**: a bathtub of warm water (40°C) has far more internal energy than a cup of boiling water (100°C) because it contains many more particles, even though its temperature is lower.\n\n**Thermal equilibrium**: when two bodies are in contact, heat flows from hot to cold until they reach the **same temperature**. This is the basis of how thermometers work (the **zeroth law of thermodynamics**: if A and B are each in equilibrium with C, they are in equilibrium with each other).\n\n**Body temperature**: normal is about **37°C** (36.1–37.2°C); above 38°C is a **fever**; below 35°C is hypothermia."
+    },
+    {
+      "heading": "Temperature scales: fixed points and conversions",
+      "body": "**Fixed points** are standard, reproducible temperatures used to calibrate scales:\n- **Lower fixed point (ice point)**: melting pure ice at standard pressure — **0°C**, **32°F**, **273.15 K**.\n- **Upper fixed point (steam point)**: steam above pure water boiling at standard atmospheric pressure (101.3 kPa) — **100°C**, **212°F**, **373.15 K**.\n- The **fundamental interval** is 100 divisions on the Celsius and Kelvin scales and 180 on the Fahrenheit scale.\n\n**Conversions**:\n- **K = °C + 273** (precisely 273.15).\n- **°F = (9/5)°C + 32**; **°C = (5/9)(°F − 32)**.\n- A temperature **change** of 1°C equals a change of 1 K (and 1.8°F).\n\n**Examples**:\n- 25°C → 298 K; 77°F.\n- 98.6°F → (5/9)(66.6) = **37°C**.\n- −40°C = **−40°F** (the scales cross here).\n- Liquid nitrogen boils at 77 K = −196°C.\n\n**General formula for any scale**: (θ − lower fixed point)/(upper − lower) is the same on all scales. On a faulty thermometer reading 5° in melting ice and 95° in steam, a reading of 50° corresponds to (50 − 5)/90 × 100 = **50°C**; a reading of 23° → 20°C.\n\n**Absolute zero** (0 K = −273.15°C): the lowest possible temperature, where particles have minimum energy. Gas laws use **kelvin**: doubling the kelvin temperature of a gas at constant volume doubles its pressure (doubling °C does not)."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Kelvin",
+      "formula": "T(K) = T(°C) + 273",
+      "where": ""
+    },
+    {
+      "name": "Fahrenheit",
+      "formula": "F = (9/5)C + 32",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "Convert 25°C to kelvin and Fahrenheit, and 104°F to Celsius.",
+      "solution": "25 + 273 = 298 K. (9/5)(25) + 32 = 77°F. (5/9)(104 − 32) = 40°C."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-temperature-fc1",
+      "front": "Temperature",
+      "back": "A measure of how hot a body is; related to the average kinetic energy of its particles."
+    },
+    {
+      "id": "physics-temperature-fc2",
+      "front": "Heat",
+      "back": "Energy transferred because of a temperature difference."
+    },
+    {
+      "id": "physics-temperature-fc3",
+      "front": "Convert °C to K",
+      "back": "Add 273."
+    },
+    {
+      "id": "physics-temperature-fc4",
+      "front": "Convert °C to °F",
+      "back": "F = (9/5)C + 32."
+    },
+    {
+      "id": "physics-temperature-fc5",
+      "front": "Absolute zero",
+      "back": "0 K = −273 °C, the lowest possible temperature."
+    },
+    {
+      "id": "physics-temperature-fc6",
+      "front": "Fixed points of the Celsius scale",
+      "back": "0 °C (melting ice) and 100 °C (boiling water at 1 atm)."
+    },
+    {
+      "id": "physics-temperature-fc7",
+      "front": "Temperature that is the same in °C and °F",
+      "back": "−40."
+    },
+    {
+      "id": "physics-temperature-fc8",
+      "front": "Kelvin from Celsius",
+      "back": "K = °C + 273."
+    },
+    {
+      "id": "physics-temperature-fc9",
+      "front": "Fahrenheit from Celsius",
+      "back": "°F = (9/5)°C + 32."
+    },
+    {
+      "id": "physics-temperature-fc10",
+      "front": "Temperature equal on °C and °F",
+      "back": "−40°."
+    },
+    {
+      "id": "physics-temperature-fc11",
+      "front": "Normal body temperature in °F",
+      "back": "98.6°F."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Convert 27 °C to kelvin.",
+      "options": {
+        "A": "246 K",
+        "B": "300 K",
+        "C": "27 K",
+        "D": "327 K"
+      },
+      "answer": "B",
+      "explanation": "T = 27 + 273 = 300 K.",
+      "id": "physics-temperature-q1"
+    },
+    {
+      "text": "Convert 50 °C to Fahrenheit.",
+      "options": {
+        "A": "90 °F",
+        "B": "82 °F",
+        "C": "122 °F",
+        "D": "50 °F"
+      },
+      "answer": "C",
+      "explanation": "F = 9/5 × 50 + 32 = 90 + 32 = 122 °F.",
+      "id": "physics-temperature-q2"
+    },
+    {
+      "text": "Which statement is correct?",
+      "options": {
+        "A": "Heat and temperature are the same thing",
+        "B": "Heat flows from cold to hot",
+        "C": "Kelvin temperatures can be negative",
+        "D": "Temperature measures average particle kinetic energy"
+      },
+      "answer": "D",
+      "explanation": "Temperature relates to average kinetic energy; heat is energy transferred.",
+      "id": "physics-temperature-q3"
+    },
+    {
+      "text": "What is absolute zero on the Celsius scale?",
+      "options": {
+        "A": "−273 °C",
+        "B": "0 °C",
+        "C": "−100 °C",
+        "D": "−373 °C"
+      },
+      "answer": "A",
+      "explanation": "0 K = −273 °C.",
+      "id": "physics-temperature-q4"
+    },
+    {
+      "text": "The temperature of a room rises by 10 °C. By how much does it rise in kelvin?",
+      "options": {
+        "A": "283 K",
+        "B": "18 K",
+        "C": "10 K",
+        "D": "263 K"
+      },
+      "answer": "C",
+      "explanation": "A temperature change of 1 °C equals 1 K.",
+      "id": "physics-temperature-q5"
+    },
+    {
+      "text": "100°C in kelvin:",
+      "options": {
+        "A": "173 K",
+        "B": "212 K",
+        "C": "373 K",
+        "D": "100 K"
+      },
+      "answer": "C",
+      "explanation": "+273.",
+      "id": "physics-temperature-q6"
+    },
+    {
+      "text": "−273°C corresponds to:",
+      "options": {
+        "A": "0 K",
+        "B": "273 K",
+        "C": "−273 K",
+        "D": "100 K"
+      },
+      "answer": "A",
+      "explanation": "Absolute zero.",
+      "id": "physics-temperature-q7"
+    },
+    {
+      "text": "68°F in Celsius:",
+      "options": {
+        "A": "36°C",
+        "B": "20°C",
+        "C": "68°C",
+        "D": "40°C"
+      },
+      "answer": "B",
+      "explanation": "(5/9)(36).",
+      "id": "physics-temperature-q8"
+    },
+    {
+      "text": "A temperature rise of 10°C equals a rise of:",
+      "options": {
+        "A": "283 K",
+        "B": "18 K",
+        "C": "50 K",
+        "D": "10 K"
+      },
+      "answer": "D",
+      "explanation": "Same size.",
+      "id": "physics-temperature-q9"
+    },
+    {
+      "text": "Temperature is a measure of the particles':",
+      "options": {
+        "A": "total energy",
+        "B": "average kinetic energy",
+        "C": "mass",
+        "D": "potential energy"
+      },
+      "answer": "B",
+      "explanation": "Average KE.",
+      "id": "physics-temperature-q10"
+    },
+    {
+      "id": "physics-temperature-q11",
+      "text": "On a scale X, the ice point is 50 °X and the steam point is 200 °X. What does 60 °C read on scale X?",
+      "options": {
+        "A": "90 °X",
+        "B": "140 °X",
+        "C": "15 °X",
+        "D": "333 °X"
+      },
+      "answer": "B",
+      "explanation": "X = 50 + 60 × (150/100) = 140 °X.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-temperature-q12",
+      "text": "Three metals with different specific heat capacities are in contact and in thermal equilibrium. What can be said about their temperatures?",
+      "options": {
+        "A": "They must be different because their specific heat capacities differ.",
+        "B": "They must be the same.",
+        "C": "Their internal energies must differ.",
+        "D": "Their kinetic energies must differ."
+      },
+      "answer": "B",
+      "explanation": "That is what thermal equilibrium means (the zeroth law).",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-temperature-q13",
+      "text": "An ideal gas is at 300 K. To what temperature must it be raised to double the rms speed of its molecules?",
+      "options": {
+        "A": "450 K",
+        "B": "600 K",
+        "C": "800 K",
+        "D": "1200 K"
+      },
+      "answer": "D",
+      "explanation": "v_rms ∝ √T, so T must be 4 × 300 = 1200 K.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-temperature-q14",
+      "text": "Which is NOT one of the assumptions of the kinetic theory of gases?",
+      "options": {
+        "A": "Particles do not interact except during collisions.",
+        "B": "Collisions are perfectly elastic.",
+        "C": "The speeds of the particles are all the same (uniformly distributed).",
+        "D": "The volume of the particles is negligible compared with the volume of the gas."
+      },
+      "answer": "C",
+      "explanation": "The molecules have a spread of speeds.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-temperature-q15",
+      "text": "The temperature of a gas is due to:",
+      "options": {
+        "A": "The kinetic energy of its molecules",
+        "B": "The potential energy of its molecules",
+        "C": "Attractive forces between molecules",
+        "D": "Repulsive forces between molecules"
+      },
+      "answer": "A",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-temperature-q16",
+      "text": "Which statement is correct? (ρ is the density of an ideal gas, m the mass of a molecule, and ⟨c²⟩ the mean square speed)",
+      "options": {
+        "A": "P = ½ρ⟨c²⟩",
+        "B": "For a mixture of two gases with equal partial pressures and equal numbers of molecules in a container, m₂/m₁ = ⟨c₁²⟩/⟨c₂²⟩",
+        "C": "For two gases in equilibrium in a container, P₂/P₁ = √(⟨c₁²⟩/⟨c₂²⟩)",
+        "D": "For two gases in equilibrium in a container, P₂/P₁ = √(⟨c₂²⟩/⟨c₁²⟩)"
+      },
+      "answer": "B",
+      "explanation": "P = ⅓(N/V)m⟨c²⟩. Equal P and N means m₁⟨c₁²⟩ = m₂⟨c₂²⟩. (A has ½ instead of ⅓.)",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-temperature-q17",
+      "text": "Identical containers A and B with frictionless pistons hold the same ideal gas at the same temperature and volume V; the gas masses are m_A and m_B. Each expands isothermally to 2V. The pressure changes are ΔP and 1.5ΔP. Then:",
+      "options": {
+        "A": "4m_A = 9m_B",
+        "B": "2m_A = 3m_B",
+        "C": "3m_A = 2m_B",
+        "D": "9m_A = 4m_B"
+      },
+      "answer": "C",
+      "explanation": "Doubling V halves P, so ΔP = P/2 ∝ m. m_B = 1.5 m_A, i.e. 3m_A = 2m_B.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-temperature-q18",
+      "text": "Which is NOT one of the assumptions of the kinetic theory of an ideal gas?",
+      "options": {
+        "A": "Molecules move randomly and obey Newton's laws.",
+        "B": "Internal energy is the random kinetic energy of the particles.",
+        "C": "Molecules interact through long-range forces during inelastic collisions.",
+        "D": "No kinetic energy is lost in collisions."
+      },
+      "answer": "C",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-temperature-q19",
+      "text": "On a phase diagram, the point where the fusion, vapour-pressure and sublimation curves meet is the:",
+      "options": {
+        "A": "Boiling point",
+        "B": "Triple point",
+        "C": "Critical point"
+      },
+      "answer": "B",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-temperature-q20",
+      "text": "The temperature outside is −22 °F. What is it in Celsius?",
+      "options": {
+        "A": "−20 °C",
+        "B": "−35 °C",
+        "C": "−30 °C",
+        "D": "−12 °C"
+      },
+      "answer": "C",
+      "explanation": "(−22 − 32) × 5/9 = −30 °C.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-temperature-q21",
+      "text": "'Two bodies each in thermal equilibrium with a third body are in thermal equilibrium with each other.' This is:",
+      "options": {
+        "A": "The first law of thermodynamics",
+        "B": "The zeroth law of thermodynamics",
+        "C": "The second law of thermodynamics",
+        "D": "The third law of thermodynamics"
+      },
+      "answer": "B",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-temperature-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q6.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "ρ = PM/(RT), so ρ ∝ P/T: ρ₂ = 0.5 × (3 × 10⁴/10⁵) × (40/30) = 0.2 kg/m³.",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-temperature-q23",
+      "text": "The kinetic molecular theory of gases predicts that at a given temperature:",
+      "options": {
+        "A": "all molecules in the gas have the same average energy.",
+        "B": "all molecules in the gas have the same average speed.",
+        "C": "light gas molecules have lower average energies than heavy ones.",
+        "D": "heavy gas molecules have lower average energies than light ones."
+      },
+      "answer": "A",
+      "explanation": "Average kinetic energy depends only on temperature (3/2 kT); lighter molecules move faster but have the same average energy.",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-temperature-q24",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q31.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "P = nRT/V = 2 × 8.31 × 308/(5 × 10⁻³) ≈ 1.02 × 10⁶ Pa.",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-temperature-q25",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q32.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-temperature-q26",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q8.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "subject": "mathematics",
+  "grade": 10,
+  "book": "Mathematics Student Textbook, Grade 10 (new curriculum)",
+  "units": [
+    {
+      "number": 1,
+      "title": "Relations and Functions",
+      "sections": [
+        {
+          "number": "1.1",
+          "title": "Relations"
+        },
+        {
+          "number": "1.2",
+          "title": "Functions"
+        },
+        {
+          "number": "1.3",
+          "title": "Applications of Relations and Functions"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Polynomial Functions",
+      "sections": [
+        {
+          "number": "2.1",
+          "title": "Definition of a Polynomial Function"
+        },
+        {
+          "number": "2.2",
+          "title": "Operations on Polynomial Functions"
+        },
+        {
+          "number": "2.3",
+          "title": "Theorems on Polynomial Functions"
+        },
+        {
+          "number": "2.4",
+          "title": "Zeros of Polynomial Functions"
+        },
+        {
+          "number": "2.5",
+          "title": "Graphs of Polynomial Functions"
+        },
+        {
+          "number": "2.6",
+          "title": "Applications"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Exponential and Logarithmic Functions",
+      "sections": [
+        {
+          "number": "3.1",
+          "title": "Exponents and Logarithms"
+        },
+        {
+          "number": "3.2",
+          "title": "The Exponential Functions and Their Graphs"
+        },
+        {
+          "number": "3.3",
+          "title": "The Logarithmic Functions and Their Graphs"
+        },
+        {
+          "number": "3.4",
+          "title": "Solving Exponential and Logarithmic Equations"
+        },
+        {
+          "number": "3.5",
+          "title": "Relation between Exponential and Logarithmic Functions"
+        },
+        {
+          "number": "3.6",
+          "title": "Applications"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Trigonometric Functions",
+      "sections": [
+        {
+          "number": "4.1",
+          "title": "Radian Measure of an Angle"
+        },
+        {
+          "number": "4.2",
+          "title": "Basic Trigonometric Functions"
+        },
+        {
+          "number": "4.3",
+          "title": "Trigonometric Identities and Equations"
+        },
+        {
+          "number": "4.4",
+          "title": "Applications"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Circles",
+      "sections": [
+        {
+          "number": "5.1",
+          "title": "Symmetrical Properties of Circles"
+        },
+        {
+          "number": "5.2",
+          "title": "Angle Properties of Circles"
+        },
+        {
+          "number": "5.3",
+          "title": "Arc Length, Perimeters and Areas of Segments and Sectors"
+        },
+        {
+          "number": "5.4",
+          "title": "Theorems on Angles and Arcs Determined by Lines Intersecting a Circle"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Solid Figures",
+      "sections": [
+        {
+          "number": "6.1",
+          "title": "Revision of Cylinders and Prisms"
+        },
+        {
+          "number": "6.2",
+          "title": "Pyramids, Cones and Spheres"
+        },
+        {
+          "number": "6.3",
+          "title": "Frustums of Pyramids and Cones"
+        },
+        {
+          "number": "6.4",
+          "title": "Surface Areas and Volumes of Composed Solids"
+        },
+        {
+          "number": "6.5",
+          "title": "Applications"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Coordinate Geometry",
+      "sections": [
+        {
+          "number": "7.1",
+          "title": "Distance between Two Points"
+        },
+        {
+          "number": "7.2",
+          "title": "Division of a Line Segment"
+        },
+        {
+          "number": "7.3",
+          "title": "Equation of a Line"
+        },
+        {
+          "number": "7.4",
+          "title": "Slopes of Parallel and Perpendicular Lines"
+        },
+        {
+          "number": "7.5",
+          "title": "Equation of a Circle"
+        },
+        {
+          "number": "7.6",
+          "title": "Applications"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "id": "economics-trade-theories",
+  "summary": "Domestic and international trade, absolute and comparative advantage, and the gains from trade.",
+  "keyPoints": [
+    "Domestic (internal) trade takes place within a country (wholesale and retail); international trade crosses borders (imports and exports).",
+    "Reasons for international trade: differences in resources, climate, technology and costs; economies of scale; variety.",
+    "Absolute advantage (Adam Smith): a country can produce a good with fewer resources than another.",
+    "Comparative advantage (David Ricardo): a country should specialise in the good with the lowest opportunity cost, even if it has no absolute advantage.",
+    "Heckscher–Ohlin theory: countries export goods that use their abundant factors intensively (e.g. labour-abundant countries export labour-intensive goods)."
+  ],
+  "notes": [
+    {
+      "heading": "Example of comparative advantage",
+      "body": "Ethiopia: 1 worker-day makes 10 kg coffee or 5 m cloth. Country B: 1 worker-day makes 12 kg coffee or 12 m cloth. Opportunity cost of 1 kg coffee: Ethiopia 0.5 m cloth, B 1 m cloth → Ethiopia has comparative advantage in coffee; B in cloth (B has absolute advantage in both)."
+    },
+    {
+      "heading": "Gains and costs",
+      "body": "Gains: lower prices, more variety, larger markets, technology transfer, efficiency. Costs: dependence, competition hurting infant industries, terms-of-trade problems for primary exporters."
+    },
+    {
+      "heading": "Domestic trade",
+      "body": "**Domestic (internal/home) trade** is buying and selling within a country.\n- **Wholesale trade**: buying in bulk from producers and selling in smaller quantities to retailers. Functions: storage, transport, financing, risk-bearing, grading and packing.\n- **Retail trade**: selling to final consumers — shops, supermarkets, kiosks, open markets (e.g. **Merkato** in Addis Ababa), street vendors, online shops.\n\nIn Ethiopia, the **Ethiopian Commodity Exchange (ECX)** organises trade in coffee, sesame and other commodities."
+    },
+    {
+      "heading": "Absolute vs comparative advantage worked example",
+      "body": "Output per worker per day:\n- Ethiopia: 6 kg coffee or 3 m cloth\n- Kenya: 4 kg coffee or 4 m cloth\n\n**Absolute advantage**: Ethiopia in coffee (6 > 4); Kenya in cloth (4 > 3).\n\n**Opportunity costs**:\n- Ethiopia: 1 kg coffee costs 0.5 m cloth; 1 m cloth costs 2 kg coffee.\n- Kenya: 1 kg coffee costs 1 m cloth; 1 m cloth costs 1 kg coffee.\n\n**Comparative advantage**: Ethiopia in coffee (0.5 < 1); Kenya in cloth (1 < 2).\n\nBoth gain if they trade at a rate between 0.5 and 1 m cloth per kg of coffee (the **terms of trade** range)."
+    },
+    {
+      "heading": "Other trade theories",
+      "body": "- **Mercantilism**: exports good, imports bad; accumulate gold (zero-sum view).\n- **Absolute advantage** (Adam Smith, 1776).\n- **Comparative advantage** (David Ricardo, 1817).\n- **Heckscher–Ohlin** (factor endowments).\n- **Product life cycle** (Vernon): new products made in rich countries, later production moves to poorer countries.\n- **New trade theory** (Krugman): economies of scale and product variety explain trade between similar countries.\n\nLimitations of comparative advantage: assumes no transport costs, full employment, mobile factors within countries, constant costs; can lock poor countries into primary exports."
+    },
+    {
+      "heading": "Why countries trade and terms of trade",
+      "body": "**International trade** is the exchange of goods, services and capital across national borders.\n\n**Reasons countries trade**:\n- **Uneven distribution of natural resources** — Ethiopia has coffee-growing highlands and gold, but no oil; Saudi Arabia has oil but little farmland.\n- **Differences in climate**, factor endowments (labour, capital, land) and technology.\n- **Specialisation and comparative advantage** — producing what a country does relatively best and trading for the rest increases total output.\n- **Economies of scale** — access to larger markets lets firms produce more at lower cost.\n- **Greater variety** of goods for consumers and **competition** that improves quality and lowers prices.\n- **Access to technology** and capital goods that cannot be produced domestically.\n\n**Internal (domestic) vs international trade**: international trade involves **different currencies**, **different laws and regulations**, **tariffs and quotas**, **longer distances and higher transport costs**, **lower factor mobility** between countries, and different languages and cultures.\n\n**Terms of trade (TOT)**: the rate at which a country's exports exchange for its imports:\n\n**TOT = (Index of export prices ÷ Index of import prices) × 100**\n\n- If TOT **rises** (improves), each unit of exports buys **more** imports.\n- If TOT **falls** (deteriorates), the country must export more to buy the same imports.\n- **Example**: export price index rises from 100 to 110; import price index rises from 100 to 125 → TOT = (110/125) × 100 = **88** — a **12% deterioration**.\n- **Prebisch–Singer hypothesis**: over the long run, the prices of primary commodities (coffee, minerals) tend to fall relative to manufactured goods, so the terms of trade of commodity exporters (like many African countries) tend to **deteriorate** — an argument for diversification and industrialisation.\n- Ethiopia's terms of trade fluctuate strongly with world **coffee and gold prices** (exports) and **fuel prices** (imports).\n\n**Ethiopia's main exports**: coffee (the largest single export), gold, oilseeds (sesame), pulses, cut flowers, khat (chat), livestock and meat, textiles and garments, leather products; plus **services** — Ethiopian Airlines is a major source of service export earnings. **Main imports**: fuel, machinery and vehicles, metals, chemicals and fertiliser, wheat and edible oil, medicines, electronics."
+    },
+    {
+      "heading": "Heckscher–Ohlin and other trade theories; gains and costs",
+      "body": "**Absolute advantage** (Adam Smith): a country has an absolute advantage if it can produce a good **more efficiently** (with fewer resources) than another. Each country should specialise in what it produces absolutely better.\n\n**Comparative advantage** (David Ricardo, 1817): even if one country is better at producing **everything**, both countries gain by specialising in the good with the **lowest opportunity cost**.\n- **Example**: in one day, Ethiopia can produce 10 bags of coffee **or** 5 bags of wheat; Kenya can produce 6 bags of coffee **or** 6 bags of wheat.\n- Ethiopia's opportunity cost of 1 coffee = 0.5 wheat; Kenya's = 1 wheat → **Ethiopia has a comparative advantage in coffee**.\n- Ethiopia's opportunity cost of 1 wheat = 2 coffee; Kenya's = 1 coffee → **Kenya has a comparative advantage in wheat**.\n- If both specialise and trade at a rate between 0.5 and 1 wheat per coffee (e.g. 1 coffee for 0.75 wheat), both countries can consume beyond their own PPFs.\n\n**Heckscher–Ohlin (factor endowment) theory**: countries export goods that use **intensively** the factors they have in **abundance**, and import goods that use their scarce factors.\n- **Labour-abundant** countries (Ethiopia, Bangladesh) export **labour-intensive** goods (garments, leather, flowers, coffee); **capital-abundant** countries (Germany, Japan) export capital-intensive goods (machinery, cars).\n- **Leontief paradox**: the USA, a capital-rich country, was found (1953) to export relatively labour-intensive goods — showing the theory's limits (differences in skills/technology matter).\n\n**Other theories**:\n- **Product life-cycle theory** (Raymond Vernon): new products are first made and exported by innovating countries; as they mature and standardise, production moves to lower-cost countries.\n- **New trade theory** (Paul Krugman): economies of scale and product differentiation explain trade between similar countries (e.g. cars traded between Germany and France).\n- **Porter's competitive advantage** ('diamond' model).\n\n**Gains from trade**: higher total output and consumption, lower prices, variety, economies of scale, technology transfer, foreign exchange earnings, employment in export industries.\n\n**Costs / risks**: dependence on a few primary exports and volatile world prices; competition that harms infant industries; job losses in import-competing sectors; deteriorating terms of trade; environmental damage; vulnerability to global shocks."
+    }
+  ],
+  "examples": [
+    {
+      "question": "Country A: 1 worker makes 10 shirts or 5 radios. Country B: 1 worker makes 6 shirts or 6 radios. Which country should specialise in which good?",
+      "solution": "Opportunity cost of 1 radio: A = 10/5 = 2 shirts; B = 6/6 = 1 shirt.\nOpportunity cost of 1 shirt: A = 0.5 radio; B = 1 radio.\nA has comparative advantage in shirts (0.5 < 1); B in radios (1 < 2)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "economics-trade-theories-fc1",
+      "front": "Absolute advantage",
+      "back": "Producing a good with fewer resources than another country."
+    },
+    {
+      "id": "economics-trade-theories-fc2",
+      "front": "Comparative advantage",
+      "back": "Producing a good at a lower opportunity cost."
+    },
+    {
+      "id": "economics-trade-theories-fc3",
+      "front": "Who developed comparative advantage?",
+      "back": "David Ricardo."
+    },
+    {
+      "id": "economics-trade-theories-fc4",
+      "front": "Heckscher–Ohlin theory",
+      "back": "Countries export goods using their abundant factors."
+    },
+    {
+      "id": "economics-trade-theories-fc5",
+      "front": "Domestic trade",
+      "back": "Trade within a country."
+    },
+    {
+      "id": "economics-trade-theories-fc6",
+      "front": "Ethiopia's main comparative-advantage export",
+      "back": "Coffee (also flowers, oilseeds)."
+    },
+    {
+      "id": "economics-trade-theories-fc7",
+      "front": "Wholesaler",
+      "back": "Buys in bulk from producers and sells to retailers."
+    },
+    {
+      "id": "economics-trade-theories-fc8",
+      "front": "Retailer",
+      "back": "Sells to final consumers."
+    },
+    {
+      "id": "economics-trade-theories-fc9",
+      "front": "Terms-of-trade range for mutual gain",
+      "back": "Between the two countries' opportunity costs."
+    },
+    {
+      "id": "economics-trade-theories-fc10",
+      "front": "Ricardo's comparative advantage published",
+      "back": "1817."
+    },
+    {
+      "id": "economics-trade-theories-fc11",
+      "front": "New trade theory",
+      "back": "Trade explained by economies of scale and variety (Krugman)."
+    },
+    {
+      "id": "economics-trade-theories-fc12",
+      "front": "Mercantilist view of trade",
+      "back": "Exports good, imports bad; zero-sum."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Trade based on lower opportunity cost reflects:",
+      "options": {
+        "A": "comparative advantage",
+        "B": "absolute advantage",
+        "C": "protectionism",
+        "D": "dumping"
+      },
+      "answer": "A",
+      "explanation": "Ricardo.",
+      "id": "economics-trade-theories-q1"
+    },
+    {
+      "text": "Country A: 1 day makes 4 shirts or 2 bags. Opportunity cost of 1 bag in A is:",
+      "options": {
+        "A": "0.5 shirts",
+        "B": "4 shirts",
+        "C": "8 shirts",
+        "D": "2 shirts"
+      },
+      "answer": "D",
+      "explanation": "4/2.",
+      "id": "economics-trade-theories-q2"
+    },
+    {
+      "text": "The theory of comparative advantage was developed by:",
+      "options": {
+        "A": "Adam Smith",
+        "B": "David Ricardo",
+        "C": "Keynes",
+        "D": "Marx"
+      },
+      "answer": "B",
+      "explanation": "Ricardo.",
+      "id": "economics-trade-theories-q3"
+    },
+    {
+      "text": "According to Heckscher–Ohlin, a labour-abundant country exports:",
+      "options": {
+        "A": "capital-intensive goods",
+        "B": "nothing",
+        "C": "labour-intensive goods",
+        "D": "only services"
+      },
+      "answer": "C",
+      "explanation": "Abundant factor.",
+      "id": "economics-trade-theories-q4"
+    },
+    {
+      "text": "A country with absolute advantage in both goods should:",
+      "options": {
+        "A": "produce both and not trade",
+        "B": "import both",
+        "C": "specialise where its comparative advantage is greatest",
+        "D": "stop production"
+      },
+      "answer": "C",
+      "explanation": "Comparative advantage still applies.",
+      "id": "economics-trade-theories-q5"
+    },
+    {
+      "text": "Country X: 1 worker makes 8 kg teff or 4 kg honey. Opportunity cost of 1 kg honey is:",
+      "options": {
+        "A": "0.5 kg teff",
+        "B": "4 kg teff",
+        "C": "2 kg teff",
+        "D": "8 kg teff"
+      },
+      "answer": "C",
+      "explanation": "8/4.",
+      "id": "economics-trade-theories-q6"
+    },
+    {
+      "text": "Which function belongs to wholesalers?",
+      "options": {
+        "A": "Selling single items to consumers",
+        "B": "Storing goods in bulk",
+        "C": "Printing money",
+        "D": "Collecting taxes"
+      },
+      "answer": "B",
+      "explanation": "Storage.",
+      "id": "economics-trade-theories-q7"
+    },
+    {
+      "text": "A limitation of comparative advantage theory is that it assumes:",
+      "options": {
+        "A": "no transport costs",
+        "B": "high transport costs",
+        "C": "unemployment",
+        "D": "monopoly"
+      },
+      "answer": "A",
+      "explanation": "Simplifying assumption.",
+      "id": "economics-trade-theories-q8"
+    },
+    {
+      "text": "Trade between similar rich countries in cars is best explained by:",
+      "options": {
+        "A": "mercantilism",
+        "B": "absolute advantage",
+        "C": "barter",
+        "D": "new trade theory"
+      },
+      "answer": "D",
+      "explanation": "Scale and variety.",
+      "id": "economics-trade-theories-q9"
+    },
+    {
+      "text": "Merkato in Addis Ababa is an example of:",
+      "options": {
+        "A": "a stock exchange",
+        "B": "wholesale and retail domestic trade",
+        "C": "foreign trade only",
+        "D": "a central bank"
+      },
+      "answer": "B",
+      "explanation": "Open market.",
+      "id": "economics-trade-theories-q10"
+    },
+    {
+      "id": "economics-trade-theories-q11",
+      "text": "The theory that countries gain by specializing in goods they produce at the lowest opportunity cost is",
+      "options": {
+        "A": "Comparative advantage",
+        "B": "Absolute advantage",
+        "C": "Mercantilism",
+        "D": "Protectionism"
+      },
+      "answer": "A",
+      "explanation": "Comparative advantage depends on opportunity cost, not on absolute productivity."
+    },
+    {
+      "id": "economics-trade-theories-q12",
+      "text": "The theory of comparative advantage was developed by",
+      "options": {
+        "A": "Adam Smith",
+        "B": "John Maynard Keynes",
+        "C": "David Ricardo",
+        "D": "Karl Marx"
+      },
+      "answer": "C",
+      "explanation": "Ricardo set it out in 1817. Adam Smith developed absolute advantage."
+    },
+    {
+      "id": "economics-trade-theories-q13",
+      "text": "A tax on imported goods is called",
+      "options": {
+        "A": "A subsidy",
+        "B": "A quota",
+        "C": "A tariff",
+        "D": "An embargo"
+      },
+      "answer": "C",
+      "explanation": "A quota limits the quantity of imports. A tariff taxes them."
+    }
+  ]
+}

@@ -1,0 +1,1066 @@
+{
+  "subject": "mathematics",
+  "topics": [
+    {
+      "id": "mathematics-sets",
+      "title": "Sets",
+      "summary": "Describing sets, set notation, and union, intersection, complement and Venn diagrams.",
+      "subtopics": [
+        {
+          "id": "mathematics-set-notation",
+          "title": "Describing sets and set notation",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 0,
+              "sections": [
+                "0.1",
+                "0.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-set-operations",
+          "title": "Operations on sets and Venn diagrams",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 0,
+              "sections": [
+                "0.3",
+                "0.4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mathematics-numbers",
+      "title": "The Number System",
+      "summary": "Integers, rational and irrational numbers, real numbers, radicals and exponents.",
+      "subtopics": [
+        {
+          "id": "mathematics-rational-numbers",
+          "title": "Natural numbers, integers and rational numbers",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 1,
+              "sections": [
+                "1.1",
+                "1.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-real-numbers",
+          "title": "Irrational numbers, real numbers and radicals",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 1,
+              "sections": [
+                "1.3",
+                "1.4",
+                "1.5"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mathematics-equations",
+      "title": "Solving Equations",
+      "summary": "Linear equations and systems, quadratic and other non-linear equations, and word problems.",
+      "subtopics": [
+        {
+          "id": "mathematics-linear-equations",
+          "title": "Linear equations and systems in two variables",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 2,
+              "sections": [
+                "2.1",
+                "2.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-nonlinear-equations",
+          "title": "Quadratic and other non-linear equations",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 2,
+              "sections": [
+                "2.3",
+                "2.4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mathematics-inequalities",
+      "title": "Solving Inequalities",
+      "summary": "Linear, absolute-value and quadratic inequalities, and systems of inequalities.",
+      "subtopics": [
+        {
+          "id": "mathematics-linear-inequalities",
+          "title": "Linear inequalities and systems of inequalities",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 3,
+              "sections": [
+                "3.1",
+                "3.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-other-inequalities",
+          "title": "Absolute-value and quadratic inequalities",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 3,
+              "sections": [
+                "3.3",
+                "3.4",
+                "3.5"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mathematics-functions",
+      "title": "Relations and Functions",
+      "summary": "Relations, functions and their types, composition and inverses.",
+      "subtopics": [
+        {
+          "id": "mathematics-relations",
+          "title": "Relations and their inverses",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 1,
+              "sections": [
+                "1.1"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 1,
+              "sections": [
+                "1.1",
+                "1.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-functions",
+          "title": "Functions and types of functions",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 1,
+              "sections": [
+                "1.2",
+                "1.3"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 1,
+              "sections": [
+                "1.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-composition-inverse",
+          "title": "Composition of functions and inverse functions",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 1,
+              "sections": [
+                "1.4",
+                "1.5",
+                "1.6"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mathematics-polynomials",
+      "title": "Polynomial Functions",
+      "summary": "Polynomial operations, the remainder and factor theorems, zeros and graphs.",
+      "subtopics": [
+        {
+          "id": "mathematics-polynomial-operations",
+          "title": "Polynomial functions and operations",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 2,
+              "sections": [
+                "2.1",
+                "2.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-polynomial-theorems",
+          "title": "Remainder and factor theorems and zeros",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 2,
+              "sections": [
+                "2.3",
+                "2.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-polynomial-graphs",
+          "title": "Graphs of polynomial functions",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 2,
+              "sections": [
+                "2.5",
+                "2.6"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mathematics-rational-functions",
+      "title": "Rational Expressions and Functions",
+      "summary": "Simplifying rational expressions, rational equations and inequalities, and rational graphs.",
+      "subtopics": [
+        {
+          "id": "mathematics-rational-expressions",
+          "title": "Rational expressions",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 2,
+              "sections": [
+                "2.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-rational-equations",
+          "title": "Rational equations and inequalities",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 2,
+              "sections": [
+                "2.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-rational-graphs",
+          "title": "Rational functions and their graphs",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 2,
+              "sections": [
+                "2.3",
+                "2.4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mathematics-exponential-log",
+      "title": "Exponential and Logarithmic Functions",
+      "summary": "Laws of exponents and logarithms, their graphs, and solving exponential and log equations.",
+      "subtopics": [
+        {
+          "id": "mathematics-exponents-logs",
+          "title": "Exponents and logarithms",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 3,
+              "sections": [
+                "3.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-exp-log-graphs",
+          "title": "Exponential and logarithmic functions and their graphs",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 3,
+              "sections": [
+                "3.2",
+                "3.3",
+                "3.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-exp-log-equations",
+          "title": "Exponential and logarithmic equations and applications",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 3,
+              "sections": [
+                "3.4",
+                "3.6"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mathematics-trigonometry",
+      "title": "Trigonometry",
+      "summary": "Trigonometric ratios, radian measure, trigonometric functions and identities.",
+      "subtopics": [
+        {
+          "id": "mathematics-trig-ratios",
+          "title": "Right triangles and trigonometric ratios",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 4,
+              "sections": [
+                "4.1",
+                "4.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-radians",
+          "title": "Radian measure",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 4,
+              "sections": [
+                "4.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-trig-functions",
+          "title": "Trigonometric functions and their graphs",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 4,
+              "sections": [
+                "4.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-trig-identities",
+          "title": "Trigonometric identities, equations and applications",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 4,
+              "sections": [
+                "4.3",
+                "4.4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mathematics-plane-geometry",
+      "title": "Polygons, Congruence and Similarity",
+      "summary": "Angles of polygons, congruent and similar figures, and ratios of perimeters and areas.",
+      "subtopics": [
+        {
+          "id": "mathematics-polygons",
+          "title": "Interior and exterior angles of polygons",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 5,
+              "sections": [
+                "5.1",
+                "5.2",
+                "5.3",
+                "5.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-similarity",
+          "title": "Congruent and similar figures",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 6,
+              "sections": [
+                "6.1",
+                "6.2",
+                "6.3",
+                "6.7"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-similar-areas",
+          "title": "Perimeters, areas and construction of similar figures",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 6,
+              "sections": [
+                "6.4",
+                "6.5",
+                "6.6"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mathematics-circles",
+      "title": "Circles",
+      "summary": "Chords and tangents, angle properties, arcs, sectors and segments.",
+      "subtopics": [
+        {
+          "id": "mathematics-circle-properties",
+          "title": "Symmetry and angle properties of circles",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 5,
+              "sections": [
+                "5.1",
+                "5.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-arcs-sectors",
+          "title": "Arc length and areas of sectors and segments",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 5,
+              "sections": [
+                "5.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-circle-theorems",
+          "title": "Angles formed by intersecting chords, secants and tangents",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 5,
+              "sections": [
+                "5.4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mathematics-solids",
+      "title": "Solid Figures",
+      "summary": "Surface area and volume of prisms, cylinders, pyramids, cones, spheres and frustums.",
+      "subtopics": [
+        {
+          "id": "mathematics-prisms-pyramids",
+          "title": "Prisms, cylinders, pyramids, cones and spheres",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 6,
+              "sections": [
+                "6.1",
+                "6.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-frustums-composite",
+          "title": "Frustums and composite solids",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 6,
+              "sections": [
+                "6.3",
+                "6.4",
+                "6.5"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mathematics-coordinate-geometry",
+      "title": "Coordinate Geometry",
+      "summary": "Distance and section formulas, equations of lines, slopes, and equations of circles.",
+      "subtopics": [
+        {
+          "id": "mathematics-distance-division",
+          "title": "Distance between points and dividing a segment",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 7,
+              "sections": [
+                "7.1",
+                "7.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-lines",
+          "title": "Equations of lines, parallel and perpendicular lines",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 7,
+              "sections": [
+                "7.3",
+                "7.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-circle-equations",
+          "title": "Equation of a circle",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 7,
+              "sections": [
+                "7.5",
+                "7.6"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mathematics-vectors-transformations",
+      "title": "Vectors and Transformations",
+      "summary": "Vectors in two dimensions, dot and cross products, and translations, reflections and rotations.",
+      "subtopics": [
+        {
+          "id": "mathematics-vector-basics",
+          "title": "Vectors and their representation",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 7,
+              "sections": [
+                "7.1",
+                "7.2"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 5,
+              "sections": [
+                "5.1",
+                "5.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-vector-operations",
+          "title": "Vector operations and position vectors",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 7,
+              "sections": [
+                "7.3",
+                "7.4",
+                "7.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-vector-products",
+          "title": "Scalar and vector products and their applications",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 5,
+              "sections": [
+                "5.3",
+                "5.4",
+                "5.5",
+                "5.6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-translation-reflection",
+          "title": "Translations and reflections",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 6,
+              "sections": [
+                "6.1",
+                "6.2",
+                "6.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-rotation",
+          "title": "Rotations and applications of transformations",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 6,
+              "sections": [
+                "6.4",
+                "6.5"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mathematics-matrices",
+      "title": "Matrices and Determinants",
+      "summary": "Matrix operations, row reduction, systems of equations, determinants, inverses and Cramer's rule.",
+      "subtopics": [
+        {
+          "id": "mathematics-matrix-basics",
+          "title": "Matrices and matrix operations",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 3,
+              "sections": [
+                "3.1",
+                "3.2",
+                "3.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-matrix-systems",
+          "title": "Row operations and systems of linear equations",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 3,
+              "sections": [
+                "3.4",
+                "3.5",
+                "3.6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-matrix-inverse",
+          "title": "Inverse of a matrix and applications",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 3,
+              "sections": [
+                "3.7",
+                "3.8"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-determinants",
+          "title": "Determinants, minors and cofactors",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 4,
+              "sections": [
+                "4.1",
+                "4.2",
+                "4.3",
+                "4.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-cramers-rule",
+          "title": "Inverses by determinants and Cramer's rule",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 4,
+              "sections": [
+                "4.5",
+                "4.6",
+                "4.7"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mathematics-sequences",
+      "title": "Sequences and Series",
+      "summary": "Arithmetic and geometric sequences, sigma notation, partial and infinite sums.",
+      "subtopics": [
+        {
+          "id": "mathematics-sequences",
+          "title": "Sequences; arithmetic and geometric sequences",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 1,
+              "sections": [
+                "1.1",
+                "1.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-series",
+          "title": "Sigma notation, partial sums and infinite series",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 1,
+              "sections": [
+                "1.3",
+                "1.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-sequence-applications",
+          "title": "Applications of sequences and series",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 1,
+              "sections": [
+                "1.5"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mathematics-calculus",
+      "title": "Introduction to Calculus",
+      "summary": "Limits and derivatives, applications of derivatives, and integration.",
+      "subtopics": [
+        {
+          "id": "mathematics-derivatives",
+          "title": "Introduction to derivatives",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 2,
+              "sections": [
+                "2.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-derivative-applications",
+          "title": "Applications of derivatives",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 2,
+              "sections": [
+                "2.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-integration",
+          "title": "Introduction to integration",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 2,
+              "sections": [
+                "2.3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mathematics-statistics",
+      "title": "Statistics",
+      "summary": "Types of data, grouped data and graphs, averages, measures of dispersion and sampling.",
+      "subtopics": [
+        {
+          "id": "mathematics-statistical-data",
+          "title": "Statistical data and types of data",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 8,
+              "sections": [
+                "8.1"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 7,
+              "sections": [
+                "7.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-grouped-data",
+          "title": "Grouped data and its graphs",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 7,
+              "sections": [
+                "7.2",
+                "7.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-central-tendency",
+          "title": "Mean, median and mode",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 7,
+              "sections": [
+                "7.4",
+                "7.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-dispersion",
+          "title": "Measures of dispersion",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 3,
+              "sections": [
+                "3.1",
+                "3.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-frequency-curves-sampling",
+          "title": "Frequency curves and sampling techniques",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 3,
+              "sections": [
+                "3.3",
+                "3.4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mathematics-probability",
+      "title": "Counting and Probability",
+      "summary": "The counting principle, permutations, combinations, the binomial theorem and probability.",
+      "subtopics": [
+        {
+          "id": "mathematics-counting",
+          "title": "Counting principle, permutations and combinations",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 8,
+              "sections": [
+                "8.1",
+                "8.2",
+                "8.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-binomial-theorem",
+          "title": "The binomial theorem",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 8,
+              "sections": [
+                "8.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-probability",
+          "title": "Experiments, events and probability",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 8,
+              "sections": [
+                "8.2"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 8,
+              "sections": [
+                "8.5",
+                "8.6",
+                "8.7",
+                "8.8"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mathematics-linear-programming",
+      "title": "Linear Programming",
+      "summary": "Graphing systems of inequalities and finding maximum and minimum values.",
+      "subtopics": [
+        {
+          "id": "mathematics-linear-programming",
+          "title": "Graphical solution and optimization",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 4,
+              "sections": [
+                "4.1",
+                "4.2",
+                "4.3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mathematics-business-math",
+      "title": "Mathematics in Business",
+      "summary": "Percentages, profit and loss, interest, annuities, saving and borrowing, and taxation.",
+      "subtopics": [
+        {
+          "id": "mathematics-business-basics",
+          "title": "Basic business mathematics and the time value of money",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 5,
+              "sections": [
+                "5.1",
+                "5.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathematics-saving-tax",
+          "title": "Saving, investing, borrowing and taxation",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 5,
+              "sections": [
+                "5.3",
+                "5.4"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "id": "mathematics-exp-log-graphs",
+  "summary": "Exponential and logarithmic functions, their graphs and properties, and their relationship as inverses.",
+  "keyPoints": [
+    "f(x) = bˣ (b > 0, b ≠ 1): domain ℝ, range y > 0, passes through (0, 1), horizontal asymptote y = 0.",
+    "If b > 1 the function increases (growth); if 0 < b < 1 it decreases (decay).",
+    "g(x) = log_b x: domain x > 0, range ℝ, passes through (1, 0), vertical asymptote x = 0.",
+    "bˣ and log_b x are inverse functions; their graphs are reflections in y = x.",
+    "Transformations: y = bˣ⁻ʰ + k shifts the graph h right and k up."
+  ],
+  "notes": [
+    {
+      "heading": "Comparing graphs",
+      "body": "y = 2ˣ and y = (½)ˣ are reflections of each other in the y-axis. y = log₂ x is the reflection of y = 2ˣ in y = x."
+    },
+    {
+      "heading": "Domain of log functions",
+      "body": "y = log(x − 3) needs x − 3 > 0 → x > 3; vertical asymptote x = 3."
+    },
+    {
+      "heading": "Graph of y = aˣ",
+      "body": "For **a > 1** (e.g. y = 2ˣ):\n- domain: all real numbers; range: **y > 0**\n- passes through **(0, 1)** and (1, a)\n- **increasing**; horizontal asymptote **y = 0** (x-axis)\n\nFor **0 < a < 1** (e.g. y = (1/2)ˣ): decreasing, same domain, range, intercept and asymptote.\n\ny = aˣ and y = a⁻ˣ = (1/a)ˣ are **reflections in the y-axis**.\n\nTransformations: y = 2ˣ + 3 shifts up 3 (asymptote y = 3); y = 2ˣ⁻¹ shifts right 1."
+    },
+    {
+      "heading": "Graph of y = log_a x",
+      "body": "For **a > 1**:\n- domain: **x > 0**; range: all real numbers\n- passes through **(1, 0)** and (a, 1)\n- increasing; vertical asymptote **x = 0** (y-axis)\n\ny = log_a x is the **inverse** of y = aˣ — the graphs are **reflections in the line y = x**.\n\nDomain of y = log(x − 2): x − 2 > 0 → **x > 2** (asymptote x = 2).\nDomain of y = log(4 − x²): 4 − x² > 0 → **−2 < x < 2**."
+    },
+    {
+      "heading": "Features of exponential graphs",
+      "body": "**y = aˣ** (a > 0, a ≠ 1):\n- Domain ℝ; range (0, ∞) — the graph is always **above** the x-axis.\n- Passes through **(0, 1)** and (1, a).\n- **Horizontal asymptote y = 0**.\n- a > 1: **increasing** (growth), e.g. y = 2ˣ, y = eˣ. The larger a, the steeper for x > 0.\n- 0 < a < 1: **decreasing** (decay), e.g. y = (½)ˣ. Note (½)ˣ = 2⁻ˣ — it is the reflection of 2ˣ in the y-axis.\n- One-to-one, so it has an inverse (the logarithm).\n\n**Table for y = 2ˣ**: x = −2, −1, 0, 1, 2, 3 → y = ¼, ½, 1, 2, 4, 8.\n\n**Transformations**: y = a^(x − h) + k has asymptote **y = k** and passes through (h, 1 + k).\n- y = 2ˣ − 3: shift down 3, asymptote y = −3, y-intercept −2, x-intercept where 2ˣ = 3 → x = log₂ 3 ≈ 1.58.\n- y = 3^(x+1): shift left 1, y-intercept 3.\n- y = −2ˣ: reflect in x-axis, range (−∞, 0).\n- y = 5·2ˣ: y-intercept 5.\n\n**Exponential growth vs linear growth**: linear functions add a constant each step; exponential functions **multiply** by a constant each step. Eventually any exponential growth (a > 1) overtakes any polynomial.\n\n**Comparing**: 2ˣ and x² meet at x = 2 and x = 4 (and once for negative x ≈ −0.77); for x > 4, 2ˣ > x²."
+    },
+    {
+      "heading": "Features of logarithmic graphs and using them",
+      "body": "**y = log_a x** is the inverse of y = aˣ — its graph is the **reflection in y = x**.\n- Domain (0, ∞); range ℝ.\n- Passes through **(1, 0)** and (a, 1).\n- **Vertical asymptote x = 0**.\n- a > 1: increasing slowly; 0 < a < 1: decreasing.\n- log_a x < 0 for 0 < x < 1 (when a > 1).\n\n**Table for y = log₂ x**: x = ¼, ½, 1, 2, 4, 8 → y = −2, −1, 0, 1, 2, 3 (the 2ˣ table with columns swapped).\n\n**Domains of log functions** — the argument must be **positive**:\n- y = log(x − 3): x > 3, asymptote x = 3.\n- y = ln(5 − 2x): x < 2.5.\n- y = log(x² − 4): x < −2 or x > 2.\n- y = log|x|: all x ≠ 0.\n\n**Transformations**: y = log_a (x − h) + k has asymptote **x = h** and passes through (h + 1, k).\n- y = log₂ (x + 4) − 1: asymptote x = −4, passes through (−3, −1); x-intercept where log₂(x + 4) = 1 → x = −2.\n\n**Solving graphically**: the number of solutions of 2ˣ = 3 − x equals the number of intersections of y = 2ˣ and y = 3 − x: they meet once, at **x = 1** (both sides equal 2).\n\n**Real-world log scales**: Richter scale (each unit = 10× amplitude), pH = −log[H⁺], decibels = 10 log(I/I₀). A magnitude-6 earthquake has 100 times the amplitude of a magnitude-4.\n\n**Exam tip**: if asked which graph is y = log₀.₅ x, look for a decreasing curve through (1, 0) with a vertical asymptote at x = 0."
+    }
+  ],
+  "examples": [
+    {
+      "question": "State the domain, range and asymptote of y = 3ˣ − 2.",
+      "solution": "Domain: all real numbers. Range: y > −2. Horizontal asymptote: y = −2."
+    },
+    {
+      "question": "Find the domain of f(x) = ln(2x − 6).",
+      "solution": "2x − 6 > 0 → x > 3."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-exp-log-graphs-fc1",
+      "front": "Domain of y = bˣ",
+      "back": "All real numbers."
+    },
+    {
+      "id": "mathematics-exp-log-graphs-fc2",
+      "front": "Range of y = bˣ",
+      "back": "y > 0."
+    },
+    {
+      "id": "mathematics-exp-log-graphs-fc3",
+      "front": "Point on every y = bˣ",
+      "back": "(0, 1)."
+    },
+    {
+      "id": "mathematics-exp-log-graphs-fc4",
+      "front": "Point on every y = log_b x",
+      "back": "(1, 0)."
+    },
+    {
+      "id": "mathematics-exp-log-graphs-fc5",
+      "front": "Asymptote of y = log_b x",
+      "back": "x = 0 (vertical)."
+    },
+    {
+      "id": "mathematics-exp-log-graphs-fc6",
+      "front": "Exponential decay",
+      "back": "y = bˣ with 0 < b < 1."
+    },
+    {
+      "id": "mathematics-exp-log-graphs-fc7",
+      "front": "Relationship between bˣ and log_b x",
+      "back": "Inverse functions."
+    },
+    {
+      "id": "mathematics-exp-log-graphs-fc8",
+      "front": "y-intercept of y = aˣ",
+      "back": "(0, 1)."
+    },
+    {
+      "id": "mathematics-exp-log-graphs-fc9",
+      "front": "x-intercept of y = log_a x",
+      "back": "(1, 0)."
+    },
+    {
+      "id": "mathematics-exp-log-graphs-fc10",
+      "front": "Asymptote of y = log_a x",
+      "back": "x = 0."
+    },
+    {
+      "id": "mathematics-exp-log-graphs-fc11",
+      "front": "y = aˣ and y = log_a x are reflections in",
+      "back": "the line y = x."
+    }
+  ],
+  "questions": [
+    {
+      "text": "The range of f(x) = 3ˣ is:",
+      "options": {
+        "A": "all real numbers",
+        "B": "y ≥ 0",
+        "C": "y > 1",
+        "D": "y > 0"
+      },
+      "answer": "D",
+      "explanation": "Exponentials are always positive.",
+      "id": "mathematics-exp-log-graphs-q1"
+    },
+    {
+      "text": "The domain of f(x) = log(x + 2) is:",
+      "options": {
+        "A": "x > −2",
+        "B": "x > 2",
+        "C": "x ≥ −2",
+        "D": "all real x"
+      },
+      "answer": "A",
+      "explanation": "x + 2 > 0.",
+      "id": "mathematics-exp-log-graphs-q2"
+    },
+    {
+      "text": "Which function is decreasing?",
+      "options": {
+        "A": "y = 2ˣ",
+        "B": "y = eˣ",
+        "C": "y = (0.5)ˣ",
+        "D": "y = log₃ x"
+      },
+      "answer": "C",
+      "explanation": "0 < b < 1.",
+      "id": "mathematics-exp-log-graphs-q3"
+    },
+    {
+      "text": "The horizontal asymptote of y = 2ˣ + 3 is:",
+      "options": {
+        "A": "y = 0",
+        "B": "y = 3",
+        "C": "y = 2",
+        "D": "x = 3"
+      },
+      "answer": "B",
+      "explanation": "Shifted up 3.",
+      "id": "mathematics-exp-log-graphs-q4"
+    },
+    {
+      "text": "The graph of y = log₂ x passes through:",
+      "options": {
+        "A": "(0, 1)",
+        "B": "(2, 2)",
+        "C": "(0, 0)",
+        "D": "(1, 0)"
+      },
+      "answer": "D",
+      "explanation": "log₂ 1 = 0.",
+      "id": "mathematics-exp-log-graphs-q5"
+    },
+    {
+      "text": "The range of y = 5ˣ is:",
+      "options": {
+        "A": "all real numbers",
+        "B": "y ≥ 0",
+        "C": "y > 0",
+        "D": "y > 1"
+      },
+      "answer": "C",
+      "explanation": "Always positive.",
+      "id": "mathematics-exp-log-graphs-q6"
+    },
+    {
+      "text": "The domain of y = log(x + 4) is:",
+      "options": {
+        "A": "x > 4",
+        "B": "x > −4",
+        "C": "x ≥ −4",
+        "D": "all real numbers"
+      },
+      "answer": "B",
+      "explanation": "x + 4 > 0.",
+      "id": "mathematics-exp-log-graphs-q7"
+    },
+    {
+      "text": "Which point lies on y = log₂ x?",
+      "options": {
+        "A": "(2, 0)",
+        "B": "(0, 1)",
+        "C": "(4, 2)",
+        "D": "(1, 1)"
+      },
+      "answer": "C",
+      "explanation": "2² = 4.",
+      "id": "mathematics-exp-log-graphs-q8"
+    },
+    {
+      "text": "The graph of y = (1/3)ˣ is:",
+      "options": {
+        "A": "decreasing",
+        "B": "increasing",
+        "C": "constant",
+        "D": "a line"
+      },
+      "answer": "A",
+      "explanation": "Base < 1.",
+      "id": "mathematics-exp-log-graphs-q9"
+    },
+    {
+      "text": "The horizontal asymptote of y = 2ˣ + 5 is:",
+      "options": {
+        "A": "y = 0",
+        "B": "x = 5",
+        "C": "y = 2",
+        "D": "y = 5"
+      },
+      "answer": "D",
+      "explanation": "Shift up 5.",
+      "id": "mathematics-exp-log-graphs-q10"
+    },
+    {
+      "id": "mathematics-exp-log-graphs-q11",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q19.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-exp-log-graphs-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q21.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "For x > 0, 3ˣ grows faster than 2ˣ, so the steeper curve must be labelled y = 3ˣ (and for x < 0 it lies below y = 2ˣ). Only graph D labels them this way. (The worksheet key gives C, which swaps the labels.)",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-exp-log-graphs-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q6.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-exp-log-graphs-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q7.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-exp-log-graphs-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q9.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-exp-log-graphs-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q28.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "The domain of f(x) = aˣ is ℝ, which is the range of g(x) = logₐ x. g has no y-intercept, so D is false. (The worksheet key gives D.)",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    }
+  ]
+}

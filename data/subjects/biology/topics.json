@@ -1,0 +1,1076 @@
+{
+  "subject": "biology",
+  "topics": [
+    {
+      "id": "biology-intro",
+      "title": "Biology, Science and Technology",
+      "summary": "What biology is, how biologists work, major discoveries, and how biology is applied in technology and society.",
+      "subtopics": [
+        {
+          "id": "biology-what-is-biology",
+          "title": "What biology is and its sub-fields",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 1,
+              "sections": [
+                "1.1",
+                "1.2"
+              ]
+            },
+            {
+              "grade": 10,
+              "unit": 1,
+              "sections": [
+                "1.1",
+                "1.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-scientific-method",
+          "title": "The scientific method",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 1,
+              "sections": [
+                "1.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-lab-tools",
+          "title": "Tools of a biologist, the microscope and lab safety",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 1,
+              "sections": [
+                "1.4",
+                "1.5",
+                "1.6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-discoveries",
+          "title": "Major discoveries in biology and Ethiopian biologists",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 1,
+              "sections": [
+                "1.3",
+                "1.4",
+                "1.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-biology-technology",
+          "title": "Biology and technology, and ethics in biology",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 1,
+              "sections": [
+                "1.1",
+                "1.2",
+                "1.3",
+                "1.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-applications",
+          "title": "Applications of biology: conservation, food security and biotechnology",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 1,
+              "sections": [
+                "1.1",
+                "1.2",
+                "1.3",
+                "1.4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biology-classification",
+      "title": "Characteristics and Classification of Living Things",
+      "summary": "The features of life, how organisms are named and grouped, and the five kingdoms.",
+      "subtopics": [
+        {
+          "id": "biology-characteristics-of-life",
+          "title": "Characteristics of living things",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 2,
+              "sections": [
+                "2.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-taxonomy",
+          "title": "Taxonomy and binomial nomenclature",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 2,
+              "sections": [
+                "2.2",
+                "2.3",
+                "2.4",
+                "2.7"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-five-kingdoms",
+          "title": "The five kingdoms and common Ethiopian plants and animals",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 2,
+              "sections": [
+                "2.5",
+                "2.6"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biology-cell",
+      "title": "The Cell",
+      "summary": "Cell theory, cell structure, plant and animal cells, transport across membranes and levels of organization.",
+      "subtopics": [
+        {
+          "id": "biology-cell-theory",
+          "title": "What a cell is and the cell theory",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 3,
+              "sections": [
+                "3.1",
+                "3.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-cell-structure",
+          "title": "Cell structure, organelles and types of cells",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 3,
+              "sections": [
+                "3.3",
+                "3.4",
+                "3.5",
+                "3.6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-cell-environment",
+          "title": "The cell and its environment; levels of organization",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 3,
+              "sections": [
+                "3.7",
+                "3.8"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biology-biochemistry",
+      "title": "Biochemical Molecules and Enzymes",
+      "summary": "Water, ions and the organic molecules of life; how enzymes work and what affects them.",
+      "subtopics": [
+        {
+          "id": "biology-water-ions",
+          "title": "Water and inorganic ions",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 3,
+              "sections": [
+                "3.1.1",
+                "3.1.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-organic-molecules",
+          "title": "Carbohydrates, lipids, proteins and nucleic acids",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 3,
+              "sections": [
+                "3.1.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-enzymes",
+          "title": "Enzymes: properties, structure and mechanism",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 3,
+              "sections": [
+                "3.1",
+                "3.2",
+                "3.3",
+                "3.4",
+                "3.5",
+                "3.6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-enzyme-factors",
+          "title": "Factors affecting enzymes and uses of enzymes",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 3,
+              "sections": [
+                "3.7",
+                "3.8",
+                "3.9",
+                "3.10"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biology-energy",
+      "title": "Photosynthesis and Respiration",
+      "summary": "How plants capture light energy and how cells release energy from food.",
+      "subtopics": [
+        {
+          "id": "biology-photosynthesis",
+          "title": "Photosynthesis",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 2,
+              "sections": [
+                "2.7"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 3,
+              "sections": [
+                "3.2",
+                "3.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-cellular-respiration",
+          "title": "Cellular metabolism and respiration",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 3,
+              "sections": [
+                "3.1",
+                "3.4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biology-genetics",
+      "title": "Cell Division and Genetics",
+      "summary": "Mitosis and meiosis, DNA and protein synthesis, Mendel's laws, and applied genetics.",
+      "subtopics": [
+        {
+          "id": "biology-cell-division",
+          "title": "The cell cycle, mitosis and meiosis",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 4,
+              "sections": [
+                "4.1",
+                "4.2",
+                "4.3"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 4,
+              "sections": [
+                "4.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-dna-protein-synthesis",
+          "title": "DNA, RNA and protein synthesis",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 4,
+              "sections": [
+                "4.1",
+                "4.2",
+                "4.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-mendelian-inheritance",
+          "title": "Mendelian inheritance and sex determination",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 4,
+              "sections": [
+                "4.5",
+                "4.6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-non-mendelian",
+          "title": "Non-Mendelian inheritance and pedigrees",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 4,
+              "sections": [
+                "4.7",
+                "4.8"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-applied-genetics",
+          "title": "Genetic disorders, testing, gene therapy and breeding",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 4,
+              "sections": [
+                "4.9",
+                "4.10",
+                "4.11",
+                "4.12"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biology-microorganisms",
+      "title": "Microorganisms",
+      "summary": "Bacteria, archaea, fungi, protozoa and viruses; disease transmission and uses of microbes.",
+      "subtopics": [
+        {
+          "id": "biology-bacteria-archaea",
+          "title": "Bacteria and archaea",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 2,
+              "sections": [
+                "2.1",
+                "2.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-fungi-protozoa",
+          "title": "Fungi and protozoa",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 2,
+              "sections": [
+                "2.3",
+                "2.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-viruses",
+          "title": "Viruses",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 2,
+              "sections": [
+                "2.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-microbes-disease",
+          "title": "Normal microbiota, disease transmission and control of microbes",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 2,
+              "sections": [
+                "2.6",
+                "2.7",
+                "2.9"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-uses-of-microbes",
+          "title": "Uses of microorganisms and Ethiopian microbiologists",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 2,
+              "sections": [
+                "2.8",
+                "2.11"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biology-plants",
+      "title": "Plants",
+      "summary": "Plant groups, structure, reproduction, seeds, transport, responses and medicinal plants.",
+      "subtopics": [
+        {
+          "id": "biology-plant-groups",
+          "title": "Characteristics of plants; flowering and non-flowering plants",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 2,
+              "sections": [
+                "2.1",
+                "2.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-plant-structure",
+          "title": "Structure and function of plant parts",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 2,
+              "sections": [
+                "2.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-plant-reproduction",
+          "title": "Reproduction in plants, seeds, dispersal and germination",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 2,
+              "sections": [
+                "2.4",
+                "2.5",
+                "2.6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-plant-transport",
+          "title": "Transport, responses and medicinal plants",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 2,
+              "sections": [
+                "2.8",
+                "2.9",
+                "2.10"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biology-animals",
+      "title": "Animals",
+      "summary": "Animal characteristics and groups, reproduction, insects, behaviour and homeostasis.",
+      "subtopics": [
+        {
+          "id": "biology-animal-groups",
+          "title": "Characteristics of animals; invertebrates and vertebrates",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 2,
+              "sections": [
+                "2.1",
+                "2.2",
+                "2.7"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-animal-reproduction-behaviour",
+          "title": "Animal reproduction, insects and behaviour",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 2,
+              "sections": [
+                "2.3",
+                "2.4",
+                "2.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-homeostasis",
+          "title": "Homeostasis in animals and humans",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 2,
+              "sections": [
+                "2.6"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 5,
+              "sections": [
+                "5.3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biology-nutrition-health",
+      "title": "Nutrition and Health",
+      "summary": "Food and nutrients, balanced diets, deficiency diseases, substance abuse and diseases.",
+      "subtopics": [
+        {
+          "id": "biology-nutrition",
+          "title": "Food, nutrients and balanced diets",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 5,
+              "sections": [
+                "5.1",
+                "5.2",
+                "5.3",
+                "5.4",
+                "5.9"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-malnutrition",
+          "title": "Deficiency diseases and malnutrition",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 5,
+              "sections": [
+                "5.5",
+                "5.6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-substance-abuse",
+          "title": "Substance abuse",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 5,
+              "sections": [
+                "5.7"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 5,
+              "sections": [
+                "5.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-diseases",
+          "title": "Infectious and non-infectious diseases",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 5,
+              "sections": [
+                "5.8"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biology-human-body",
+      "title": "Human Body Systems",
+      "summary": "Digestion, circulation, breathing, excretion, immunity, movement, nerves, senses and hormones.",
+      "subtopics": [
+        {
+          "id": "biology-digestive-system",
+          "title": "The digestive system",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 5,
+              "sections": [
+                "5.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-circulatory-system",
+          "title": "The circulatory and lymphatic systems",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 5,
+              "sections": [
+                "5.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-breathing-system",
+          "title": "The breathing system",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 5,
+              "sections": [
+                "5.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-excretory-system",
+          "title": "The excretory (urinary) system",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 5,
+              "sections": [
+                "5.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-immune-system",
+          "title": "The immune system",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 5,
+              "sections": [
+                "5.5",
+                "5.6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-musculoskeletal",
+          "title": "The musculoskeletal system",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 5,
+              "sections": [
+                "5.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-nervous-system",
+          "title": "The nervous system",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 5,
+              "sections": [
+                "5.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-sense-organs",
+          "title": "Sense organs",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 5,
+              "sections": [
+                "5.2.1",
+                "5.2.2",
+                "5.2.3",
+                "5.2.4",
+                "5.2.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-endocrine-system",
+          "title": "The endocrine system",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 5,
+              "sections": [
+                "5.2.6"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biology-reproduction",
+      "title": "Reproduction",
+      "summary": "Asexual reproduction, the human reproductive system, the menstrual cycle, pregnancy, family planning and STIs.",
+      "subtopics": [
+        {
+          "id": "biology-asexual-reproduction",
+          "title": "Asexual reproduction",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 4,
+              "sections": [
+                "4.1",
+                "4.2",
+                "4.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-human-reproductive-system",
+          "title": "The human reproductive system",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 4,
+              "sections": [
+                "4.4",
+                "4.5",
+                "4.6",
+                "4.7"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 5,
+              "sections": [
+                "5.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-menstrual-cycle-pregnancy",
+          "title": "The menstrual cycle, fertilization and pregnancy",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 4,
+              "sections": [
+                "4.8",
+                "4.9"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-family-planning-stis",
+          "title": "Birth control, STIs and harmful traditional practices",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 4,
+              "sections": [
+                "4.10",
+                "4.11"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 5,
+              "sections": [
+                "5.3",
+                "5.4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biology-evolution",
+      "title": "Evolution",
+      "summary": "Theories and evidence of evolution, natural selection and other mechanisms, human evolution.",
+      "subtopics": [
+        {
+          "id": "biology-evolution-theories",
+          "title": "Theories of evolution and the evidence for it",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 4,
+              "sections": [
+                "4.1.1",
+                "4.1.2",
+                "4.1.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-evolution-mechanisms",
+          "title": "Natural selection, mutation, genetic drift, gene flow and extinction",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 4,
+              "sections": [
+                "4.1.4",
+                "4.1.6",
+                "4.1.7",
+                "4.1.8",
+                "4.1.9"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-human-evolution",
+          "title": "Human evolution and Ethiopian discoveries",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 4,
+              "sections": [
+                "4.1.5",
+                "4.2",
+                "4.3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biology-ecology",
+      "title": "Ecology",
+      "summary": "Ecosystems, relationships, energy flow, nutrient cycles, populations, resources and human impact.",
+      "subtopics": [
+        {
+          "id": "biology-ecology-basics",
+          "title": "Ecological terms, ecosystems and biomes",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 6,
+              "sections": [
+                "6.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-ecological-relationships",
+          "title": "Ecological relationships",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 6,
+              "sections": [
+                "6.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-energy-flow",
+          "title": "Trophic levels, food webs and ecological pyramids",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 6,
+              "sections": [
+                "6.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-nutrient-cycles",
+          "title": "Cycling of materials in ecosystems",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 6,
+              "sections": [
+                "6.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-population-ecology",
+          "title": "Population size, density and growth",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 6,
+              "sections": [
+                "6.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-conservation",
+          "title": "Natural resources and their conservation in Ethiopia",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 6,
+              "sections": [
+                "6.2",
+                "6.3",
+                "6.4",
+                "6.6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-human-impact",
+          "title": "Impact of human activities on the environment",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 6,
+              "sections": [
+                "6.5"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biology-climate-change",
+      "title": "Climate Change",
+      "summary": "Causes and effects of climate change on biodiversity and farming, and international agreements.",
+      "subtopics": [
+        {
+          "id": "biology-climate-causes-effects",
+          "title": "Causes and effects of climate change",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 6,
+              "sections": [
+                "6.1",
+                "6.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biology-climate-conventions",
+          "title": "International climate conventions",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 6,
+              "sections": [
+                "6.3"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

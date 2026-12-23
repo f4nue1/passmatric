@@ -1,0 +1,351 @@
+{
+  "subject": "english",
+  "grade": 11,
+  "book": "English Student Textbook, Grade 11 (new curriculum)",
+  "units": [
+    {
+      "number": 1,
+      "title": "Environmental Hazards",
+      "sections": [
+        {
+          "number": "1B.2",
+          "title": "Asking for and Giving Opinions"
+        },
+        {
+          "number": "1B.4",
+          "title": "Pronunciation of Pure Vowels"
+        },
+        {
+          "number": "1D.2",
+          "title": "Contextual Use of Words"
+        },
+        {
+          "number": "1D.3",
+          "title": "Word Attack Skills"
+        },
+        {
+          "number": "1E.1",
+          "title": "The Simple Present Tense"
+        },
+        {
+          "number": "1E.2",
+          "title": "Describing Processes: Present Passive"
+        },
+        {
+          "number": "1E.3",
+          "title": "The Simple Future Tense"
+        },
+        {
+          "number": "1E.4",
+          "title": "Adverbial Clauses of Concession"
+        },
+        {
+          "number": "1E.5",
+          "title": "Types of Nouns"
+        },
+        {
+          "number": "1F.3",
+          "title": "Punctuation and Mechanics"
+        },
+        {
+          "number": "1F.4",
+          "title": "Errors in Sentence Structure"
+        },
+        {
+          "number": "1F.5",
+          "title": "Report Writing"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Civilization",
+      "sections": [
+        {
+          "number": "2B.1",
+          "title": "Pronunciation: Diphthongs"
+        },
+        {
+          "number": "2B.3",
+          "title": "Expressing Preferences"
+        },
+        {
+          "number": "2D.1",
+          "title": "Meaning in Context"
+        },
+        {
+          "number": "2E.1",
+          "title": "The Past and Past Perfect Tenses"
+        },
+        {
+          "number": "2E.2",
+          "title": "Direct and Reported Speech"
+        },
+        {
+          "number": "2E.3",
+          "title": "Relative Clauses"
+        },
+        {
+          "number": "2E.4",
+          "title": "The Uses of \"let\" and \"make\""
+        },
+        {
+          "number": "2F.1",
+          "title": "Summary Writing"
+        },
+        {
+          "number": "2F.2",
+          "title": "Writing a Narrative Essay"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Causes of Road Traffic Accidents",
+      "sections": [
+        {
+          "number": "3D.2",
+          "title": "Word Formation: Prefixes and Suffixes"
+        },
+        {
+          "number": "3D.3",
+          "title": "Phrasal Verbs"
+        },
+        {
+          "number": "3E.1",
+          "title": "Adverbial Clauses of Reason"
+        },
+        {
+          "number": "3E.2",
+          "title": "Adverbial Clauses of Result"
+        },
+        {
+          "number": "3F.1",
+          "title": "Semicolon, Apostrophe and Hyphen"
+        },
+        {
+          "number": "3F.3",
+          "title": "Cause–Effect Writing"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "People and Natural Resources",
+      "sections": [
+        {
+          "number": "4B.1",
+          "title": "Pronunciation: Triphthongs"
+        },
+        {
+          "number": "4B.3",
+          "title": "Asking for and Giving Directions"
+        },
+        {
+          "number": "4B.4",
+          "title": "Expressing Complaints"
+        },
+        {
+          "number": "4D.1",
+          "title": "Word Formation: Opposites"
+        },
+        {
+          "number": "4E.1",
+          "title": "Parts of Speech"
+        },
+        {
+          "number": "4E.2",
+          "title": "Simple Future and Future Perfect Tenses"
+        },
+        {
+          "number": "4E.3",
+          "title": "Adverbial Clauses of Purpose"
+        },
+        {
+          "number": "4F.1",
+          "title": "Ellipsis, Parentheses and Quotation Marks"
+        },
+        {
+          "number": "4F.2",
+          "title": "Descriptive Writing"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Irrigation",
+      "sections": [
+        {
+          "number": "5B.3",
+          "title": "Debate"
+        },
+        {
+          "number": "5E.1",
+          "title": "Adverb Clauses of Reason (Review)"
+        },
+        {
+          "number": "5E.2",
+          "title": "Verbs Followed by Gerunds, Infinitives or Both"
+        },
+        {
+          "number": "5E.3",
+          "title": "Participial Phrases"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Global Warming",
+      "sections": [
+        {
+          "number": "6D.1",
+          "title": "Guessing Meaning from Context"
+        },
+        {
+          "number": "6D.2",
+          "title": "Phrasal Verbs"
+        },
+        {
+          "number": "6E.1",
+          "title": "Adverbial Clauses of Comparison"
+        },
+        {
+          "number": "6E.2",
+          "title": "Conditional Clauses"
+        },
+        {
+          "number": "6E.3",
+          "title": "Present, Past and Future Tenses (Review)"
+        },
+        {
+          "number": "6F.2",
+          "title": "Compare-and-Contrast Essay"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Patriotism",
+      "sections": [
+        {
+          "number": "7E.1",
+          "title": "Adverbs and Their Categories"
+        },
+        {
+          "number": "7E.2",
+          "title": "Adverbial Clauses of Time"
+        },
+        {
+          "number": "7E.3",
+          "title": "Adverbial Clauses of Place"
+        },
+        {
+          "number": "7E.4",
+          "title": "Order of Adjectives"
+        },
+        {
+          "number": "7E.5",
+          "title": "Modal Auxiliary Verbs"
+        },
+        {
+          "number": "7E.6",
+          "title": "Types and Forms of Questions"
+        },
+        {
+          "number": "7E.7",
+          "title": "Tag Questions"
+        },
+        {
+          "number": "7F.1",
+          "title": "Writing Descriptive Essays"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Efficiency of Health Services",
+      "sections": [
+        {
+          "number": "8E.1",
+          "title": "Adverbial Clauses of Manner"
+        },
+        {
+          "number": "8E.2",
+          "title": "Adverb Clauses of Comparison"
+        },
+        {
+          "number": "8E.3",
+          "title": "Passive Voice in All Tenses"
+        },
+        {
+          "number": "8E.4",
+          "title": "Quantifiers"
+        },
+        {
+          "number": "8F.2",
+          "title": "Cohesive Devices"
+        },
+        {
+          "number": "8F.4",
+          "title": "Argumentative Essay"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Indigenous Conflict Resolution",
+      "sections": [
+        {
+          "number": "9D.1",
+          "title": "Semantic Relationships between Words"
+        },
+        {
+          "number": "9D.2",
+          "title": "Idiomatic Expressions"
+        },
+        {
+          "number": "9E.1",
+          "title": "Nominative and Accusative Cases"
+        },
+        {
+          "number": "9F.1",
+          "title": "Thesis Statements and Cohesion in Expository Texts"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Artificial Intelligence",
+      "sections": [
+        {
+          "number": "10D.2",
+          "title": "Homophones and Homographs"
+        },
+        {
+          "number": "10E.1",
+          "title": "Conditionals (Review)"
+        },
+        {
+          "number": "10E.2",
+          "title": "Adverbial Clauses of Condition"
+        },
+        {
+          "number": "10E.3",
+          "title": "Present Simple and Present Progressive (Review)"
+        },
+        {
+          "number": "10E.4",
+          "title": "Types of Adjectives"
+        },
+        {
+          "number": "10F.2",
+          "title": "Reported Speech in Report Writing"
+        },
+        {
+          "number": "10F.3",
+          "title": "Writing an Article or Radio Report"
+        }
+      ]
+    }
+  ]
+}

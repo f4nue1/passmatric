@@ -1,0 +1,716 @@
+{
+  "id": "physics-heat-transfer",
+  "summary": "The three ways heat travels: conduction, convection and radiation, and how to reduce heat loss.",
+  "keyPoints": [
+    "Conduction: heat passes through a material by particle vibrations and free electrons; metals are good conductors.",
+    "Convection: heat is carried by the movement of a fluid (liquid or gas) as warm, less dense fluid rises.",
+    "Radiation: heat travels as infrared electromagnetic waves and needs no medium.",
+    "Dull black surfaces are the best absorbers and emitters of radiation; shiny white surfaces are the best reflectors.",
+    "A vacuum flask reduces conduction, convection and radiation."
+  ],
+  "notes": [
+    {
+      "heading": "Conduction",
+      "body": "In solids, hot particles vibrate more and pass energy to neighbours. In metals free electrons carry energy quickly, so metals are good conductors. Wood, plastic, air and wool are poor conductors (insulators).\n\nCooking pots have metal bodies and plastic or wooden handles."
+    },
+    {
+      "heading": "Convection",
+      "body": "Heated fluid expands, becomes less dense and rises; cooler fluid sinks to replace it, setting up a convection current.\nExamples: heating water in a kettle; sea breezes by day (land heats faster, warm air rises, cool air flows in from the sea) and land breezes at night; the heating element at the bottom of a kettle and the freezer at the top of a fridge."
+    },
+    {
+      "heading": "Radiation",
+      "body": "All objects emit infrared radiation; hotter objects emit more. It travels through a vacuum, which is how the Sun's heat reaches Earth.\nBlack, dull surfaces absorb and emit well; white, shiny surfaces reflect. That is why white clothes are cooler in sunshine and why solar water heaters are painted black."
+    },
+    {
+      "heading": "Vacuum flask",
+      "body": "• Vacuum between double walls: stops conduction and convection.\n• Silvered walls: reflect radiation.\n• Insulating stopper: reduces convection and conduction at the top."
+    },
+    {
+      "heading": "Comparing conduction, convection and radiation",
+      "body": "**Conduction**: transfer through a material **without the material moving**; particles vibrate and pass energy to neighbours; in metals, **free electrons** carry energy quickly.\n- Good conductors: metals (silver, copper, aluminium). Poor conductors (**insulators**): wood, plastic, air, wool, glass, water.\n- Rate depends on: temperature difference, cross-sectional area, thickness (thinner → faster), and material (thermal conductivity k): Q/t = kAΔT/d.\n\n**Convection**: transfer by the **movement of a fluid** (liquid or gas); warm fluid expands, becomes **less dense** and rises; cooler, denser fluid sinks → **convection current**. Cannot occur in solids or a vacuum.\n- Examples: sea and land breezes (e.g. around Lake Tana), heating water in a pot, refrigerator freezer compartment at the top, heaters placed low in rooms, hot-air balloons.\n\n**Radiation**: transfer by **infrared electromagnetic waves**; needs **no medium** (Sun's heat reaches Earth through space).\n- **Dull black** surfaces are the best **absorbers and emitters**; **shiny white/silver** surfaces are the poorest (best reflectors).\n- Hotter objects radiate more (∝ T⁴, Stefan's law).\n- Examples: solar water heaters painted black; white houses and clothes in hot lowlands; silver emergency blankets."
+    },
+    {
+      "heading": "Everyday applications and the greenhouse effect",
+      "body": "- **Vacuum (thermos) flask**: vacuum between double walls stops conduction and convection; **silvered walls** reduce radiation; stopper (cork/plastic) reduces conduction and convection at the top.\n- **Cooking pots**: metal bodies (conduct), plastic or wooden handles (insulate).\n- **Clothing**: wool and *gabi* (thick cotton shawl) trap air (a poor conductor) — layers keep you warm in cold highland nights.\n- **Double glazing** and roof insulation trap air.\n- **Clay water pots (insera)**: evaporation through the porous clay cools the water.\n- **Improved injera stoves (mirt)**: insulation reduces heat loss, saving firewood.\n- **Car radiators**: coolant conducts heat away from the engine; fins increase surface area for convection and radiation.\n\n**Greenhouse effect**: short-wavelength sunlight passes through glass (or the atmosphere); the warmed ground re-emits **longer-wavelength infrared**, which glass (or greenhouse gases like CO₂, CH₄, H₂O) absorbs and traps → warming. Used in greenhouses for flower farms near Addis Ababa and Holeta."
+    },
+    {
+      "heading": "Conductivity, insulation and radiation calculations",
+      "body": "**Rate of conduction** through a slab: **Q/t = kAΔθ/d** — greater for a larger area A, a bigger temperature difference Δθ, a thinner slab d, and a higher **thermal conductivity k**.\n- Typical k (W/(m·K)): copper ≈ 400, aluminium ≈ 240, steel ≈ 50, glass ≈ 1, brick ≈ 0.6, water ≈ 0.6, wood ≈ 0.15, wool ≈ 0.04, still air ≈ 0.025.\n- Example: a glass window 2 m² in area and 4 mm thick, with 20°C inside and 10°C outside: Q/t = 1 × 2 × 10/0.004 = **5 000 W** — a lot! **Double glazing** traps a layer of air (a poor conductor) and greatly reduces heat loss.\n\n**Insulators work by trapping air**: wool, feathers, fur, fibreglass, polystyrene foam, and the traditional *gabi* (thick cotton shawl) used in the cold highlands. Animals fluff up fur or feathers in the cold.\n\n**Why metals feel colder than wood** at the same room temperature: metals conduct heat away from your hand faster.\n\n**Radiation**: all objects emit infrared radiation; hotter objects emit much more — **Stefan–Boltzmann law**: P = **εσAT⁴** (σ = 5.67 × 10⁻⁸ W/(m²·K⁴), T in kelvin, ε = emissivity: 1 for a perfect black body, close to 0 for shiny surfaces).\n- Doubling the kelvin temperature increases the power radiated **16 times**.\n- **Dull black** surfaces are the best **absorbers and emitters**; **shiny white/silver** surfaces are the poorest (best reflectors).\n- **Leslie's cube** experiment: a cube of hot water with different faces (black, white, shiny, dull) shows the black dull face emits the most radiation.\n\n**Applications**: solar water heaters and solar cookers (black absorbers, glass covers, reflectors); white-painted houses and roofs in hot lowlands; shiny emergency blankets for marathon runners and accident victims; cooling fins on engines and fridges painted black; firefighters' shiny protective suits.\n\n**Convection currents** explain sea and land breezes, the placement of heaters low and air conditioners high in a room, and the freezer compartment at the **top** of a fridge (cold air sinks and circulates)."
+    }
+  ],
+  "examples": [
+    {
+      "question": "Explain why a metal spoon feels colder than a wooden spoon in the same room, even though they are at the same temperature.",
+      "solution": "Metal is a good conductor, so it conducts heat away from your hand quickly; wood is an insulator and removes heat slowly. Your hand senses the rate of heat loss, not the temperature."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-heat-transfer-fc1",
+      "front": "Conduction",
+      "back": "Heat transfer through a material by particle vibrations and free electrons, without the material moving."
+    },
+    {
+      "id": "physics-heat-transfer-fc2",
+      "front": "Convection",
+      "back": "Heat transfer by the movement of a fluid itself."
+    },
+    {
+      "id": "physics-heat-transfer-fc3",
+      "front": "Radiation",
+      "back": "Heat transfer by infrared waves; needs no medium."
+    },
+    {
+      "id": "physics-heat-transfer-fc4",
+      "front": "Why are metals good conductors?",
+      "back": "They have free electrons that carry energy quickly."
+    },
+    {
+      "id": "physics-heat-transfer-fc5",
+      "front": "Best absorber and emitter of radiation",
+      "back": "A dull black surface."
+    },
+    {
+      "id": "physics-heat-transfer-fc6",
+      "front": "How does a vacuum flask stop heat transfer?",
+      "back": "Vacuum stops conduction and convection; silvered walls reflect radiation."
+    },
+    {
+      "id": "physics-heat-transfer-fc7",
+      "front": "Sea breeze",
+      "back": "By day land heats faster; warm air rises over land, cool air flows in from the sea."
+    },
+    {
+      "id": "physics-heat-transfer-fc8",
+      "front": "Heat transfer needing no medium",
+      "back": "Radiation."
+    },
+    {
+      "id": "physics-heat-transfer-fc9",
+      "front": "Why metals conduct heat well",
+      "back": "Free electrons transfer energy."
+    },
+    {
+      "id": "physics-heat-transfer-fc10",
+      "front": "How a vacuum flask reduces radiation",
+      "back": "Silvered walls reflect infrared."
+    },
+    {
+      "id": "physics-heat-transfer-fc11",
+      "front": "Convection occurs in",
+      "back": "Liquids and gases (fluids) only."
+    }
+  ],
+  "questions": [
+    {
+      "text": "How does heat from the Sun reach the Earth?",
+      "options": {
+        "A": "Radiation",
+        "B": "Conduction",
+        "C": "Convection",
+        "D": "All three"
+      },
+      "answer": "A",
+      "explanation": "Space is a vacuum; only radiation can cross it.",
+      "id": "physics-heat-transfer-q1"
+    },
+    {
+      "text": "Why is the heating element of an electric kettle placed at the bottom?",
+      "options": {
+        "A": "To heat by radiation",
+        "B": "Because metal conducts",
+        "C": "To reduce cost",
+        "D": "So convection currents heat all the water"
+      },
+      "answer": "D",
+      "explanation": "Hot water rises and cold water sinks, circulating heat.",
+      "id": "physics-heat-transfer-q2"
+    },
+    {
+      "text": "Which surface is the best emitter of radiation?",
+      "options": {
+        "A": "Dull black",
+        "B": "Shiny white",
+        "C": "Shiny silver",
+        "D": "Polished white"
+      },
+      "answer": "A",
+      "explanation": "Dull black surfaces emit and absorb radiation best.",
+      "id": "physics-heat-transfer-q3"
+    },
+    {
+      "text": "The silvered walls of a vacuum flask reduce heat transfer by:",
+      "options": {
+        "A": "conduction",
+        "B": "convection",
+        "C": "radiation",
+        "D": "evaporation"
+      },
+      "answer": "C",
+      "explanation": "Shiny surfaces reflect infrared radiation.",
+      "id": "physics-heat-transfer-q4"
+    },
+    {
+      "text": "Why do cooking pots often have wooden handles?",
+      "options": {
+        "A": "Wood is a good conductor",
+        "B": "Wood is a poor conductor",
+        "C": "Wood reflects radiation",
+        "D": "Wood is denser"
+      },
+      "answer": "B",
+      "explanation": "Wood is an insulator, so the handle stays cool.",
+      "id": "physics-heat-transfer-q5"
+    },
+    {
+      "text": "Heat from the Sun reaches the Earth mainly by:",
+      "options": {
+        "A": "radiation",
+        "B": "conduction",
+        "C": "convection",
+        "D": "evaporation"
+      },
+      "answer": "A",
+      "explanation": "Through vacuum.",
+      "id": "physics-heat-transfer-q6"
+    },
+    {
+      "text": "A sea breeze during the day blows:",
+      "options": {
+        "A": "from land to sea",
+        "B": "upward only",
+        "C": "from sea to land",
+        "D": "it doesn't occur"
+      },
+      "answer": "C",
+      "explanation": "Land heats faster.",
+      "id": "physics-heat-transfer-q7"
+    },
+    {
+      "text": "Which is the best conductor of heat?",
+      "options": {
+        "A": "Wood",
+        "B": "Copper",
+        "C": "Air",
+        "D": "Plastic"
+      },
+      "answer": "B",
+      "explanation": "Metal.",
+      "id": "physics-heat-transfer-q8"
+    },
+    {
+      "text": "Solar water heater panels are painted:",
+      "options": {
+        "A": "white",
+        "B": "shiny silver",
+        "C": "transparent",
+        "D": "dull black"
+      },
+      "answer": "D",
+      "explanation": "Best absorber.",
+      "id": "physics-heat-transfer-q9"
+    },
+    {
+      "text": "The vacuum in a thermos flask prevents:",
+      "options": {
+        "A": "radiation only",
+        "B": "evaporation only",
+        "C": "all heat transfer completely",
+        "D": "conduction and convection"
+      },
+      "answer": "D",
+      "explanation": "No particles.",
+      "id": "physics-heat-transfer-q10"
+    },
+    {
+      "text": "Heaters are placed near the floor of a room to make use of:",
+      "options": {
+        "A": "conduction",
+        "B": "convection",
+        "C": "radiation",
+        "D": "reflection"
+      },
+      "answer": "B",
+      "explanation": "Warm air rises.",
+      "id": "physics-heat-transfer-q11"
+    },
+    {
+      "id": "physics-heat-transfer-q12",
+      "text": "If the internal energy of a system decreases, which conclusion about heat and work fits?",
+      "options": {
+        "A": "Heat is added to the system and work is done by the system",
+        "B": "Heat is removed from the system and work is done by the system",
+        "C": "Heat is removed from the system and work is done on the system",
+        "D": "Heat is added to the system and work is done on the system"
+      },
+      "answer": "B",
+      "explanation": "ΔU = Q − W. Removing heat (Q < 0) while the system does work (W > 0) must lower U; the other combinations need not.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-heat-transfer-q13",
+      "text": "A system's internal energy rises by 400 J while it does 200 J of work on its surroundings. How much heat does it absorb or give out?",
+      "options": {
+        "A": "−600 J",
+        "B": "−200 J",
+        "C": "600 J",
+        "D": "200 J"
+      },
+      "answer": "C",
+      "explanation": "Q = ΔU + W = 400 + 200 = 600 J absorbed.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-heat-transfer-q14",
+      "text": "A heat engine working between 100 °C and 700 °C has an efficiency of 40% of the Carnot maximum. How much heat must it take from the hot reservoir to do 5000 J of work?",
+      "options": {
+        "A": "810.8 J",
+        "B": "81 J",
+        "C": "20.3 J",
+        "D": "20 259.32 J"
+      },
+      "answer": "D",
+      "explanation": "Carnot: 1 − 373/973 ≈ 0.617; actual ≈ 0.247. Q_h = 5000/0.247 ≈ 2.03 × 10⁴ J.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-heat-transfer-q15",
+      "text": "A heat engine takes 500 cal/s from a water bath at 27 °C and rejects 400 cal/s to a colder reservoir. What is its efficiency?",
+      "options": {
+        "A": "80%",
+        "B": "75%",
+        "C": "25%",
+        "D": "20%"
+      },
+      "answer": "D",
+      "explanation": "η = 1 − 400/500 = 20%.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-heat-transfer-q16",
+      "text": "Which statement is correct?",
+      "options": {
+        "A": "An irreversible process can be reversed through a finite change in the system.",
+        "B": "Complete conversion of heat from a hot source into work is possible.",
+        "C": "Some processes give an overall decrease in entropy.",
+        "D": "Entropy is a measure of the disorder of a system."
+      },
+      "answer": "D",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-heat-transfer-q17",
+      "text": "The change in entropy is zero for:",
+      "options": {
+        "A": "Reversible isobaric processes",
+        "B": "Reversible adiabatic processes",
+        "C": "Reversible isothermal processes",
+        "D": "Reversible processes in which no work is done"
+      },
+      "answer": "B",
+      "explanation": "Reversible and adiabatic means Q = 0, so ΔS = Q/T = 0.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-heat-transfer-q18",
+      "text": "A heat engine is to have a Carnot efficiency of 65.0% with its cold reservoir at 20.0 °C. What must the hot reservoir temperature be?",
+      "options": {
+        "A": "57 °C",
+        "B": "310 °C",
+        "C": "564 °C",
+        "D": "807 °C"
+      },
+      "answer": "C",
+      "explanation": "T_h = 293/0.35 ≈ 837 K ≈ 564 °C.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-heat-transfer-q19",
+      "text": "A cup of coffee at 80 °C is left on a table in a 20 °C room. What happens to its thermal energy and molecular motion?",
+      "options": {
+        "A": "Thermal energy decreases and the molecules move more slowly.",
+        "B": "Thermal energy increases and the molecules move more slowly.",
+        "C": "Thermal energy decreases and the molecules move faster.",
+        "D": "Thermal energy increases and the molecules move faster."
+      },
+      "answer": "A",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-heat-transfer-q20",
+      "text": "What does a curve between two points on a P–V diagram represent?",
+      "options": {
+        "A": "The state of the system",
+        "B": "A thermodynamic process",
+        "C": "Work done in a cyclic process",
+        "D": "Work done on or by the system"
+      },
+      "answer": "B",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-heat-transfer-q21",
+      "text": "Heat flows from:",
+      "options": {
+        "A": "High pressure to low pressure",
+        "B": "Higher emissivity to lower emissivity",
+        "C": "High density to low density",
+        "D": "High temperature to low temperature"
+      },
+      "answer": "D",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-heat-transfer-q22",
+      "text": "An external force of 220 N pushes the piston of a cylinder containing 1.25 g of ammonia through 10 cm. Assuming the process is adiabatic, what is the rise in temperature? (specific heat capacity of ammonia c = 2200 J/kg K)",
+      "options": {
+        "A": "4 K",
+        "B": "0.004 K",
+        "C": "8 K",
+        "D": "0.008 K"
+      },
+      "answer": "C",
+      "explanation": "W = 220 × 0.1 = 22 J = mcΔT, so ΔT = 22/(1.25 × 10⁻³ × 2200) = 8 K.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-heat-transfer-q23",
+      "text": "Which statement is NOT correct?",
+      "options": {
+        "A": "No process can decrease the total entropy of the universe.",
+        "B": "Heat cannot flow on its own from a cooler body to a hotter one.",
+        "C": "Heat from a hot source cannot be converted completely into work.",
+        "D": "Spreading out random kinetic energy by heating does not increase entropy overall."
+      },
+      "answer": "D",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-heat-transfer-q24",
+      "text": "A heat engine working at maximum efficiency has an efficiency of 25%. The cold reservoir is at 300 K. What is the hot reservoir temperature?",
+      "options": {
+        "A": "500 K",
+        "B": "450 K",
+        "C": "350 K",
+        "D": "400 K"
+      },
+      "answer": "D",
+      "explanation": "T_h = 300/0.75 = 400 K.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-heat-transfer-q25",
+      "text": "Which statement is correct for any thermodynamic system?",
+      "options": {
+        "A": "Internal energy changes in every process.",
+        "B": "Internal energy and entropy are state functions.",
+        "C": "The change in entropy can never be zero.",
+        "D": "The work done in an adiabatic process is always zero."
+      },
+      "answer": "B",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-heat-transfer-q26",
+      "text": "Cylinders A and B with pistons hold equal amounts of an ideal diatomic gas at 300 K. A's piston is free; B's is fixed. The same heat is given to each. If A's temperature rises by 30 K, by how much does B's rise?",
+      "options": {
+        "A": "30 K",
+        "B": "18 K",
+        "C": "50 K",
+        "D": "42 K"
+      },
+      "answer": "D",
+      "explanation": "A is at constant pressure, B at constant volume: ΔT_B = ΔT_A × C_p/C_v = 30 × 1.4 = 42 K.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-heat-transfer-q27",
+      "text": "A heat engine working between 127 °C and 527 °C has an efficiency of 40% of the maximum. How much heat does it take from the hot reservoir to do 4 kJ of work?",
+      "options": {
+        "A": "4 kJ",
+        "B": "20 kJ",
+        "C": "0.8 kJ",
+        "D": "5 kJ"
+      },
+      "answer": "B",
+      "explanation": "Carnot = 1 − 400/800 = 0.5; actual 0.2; Q_h = 4/0.2 = 20 kJ.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-heat-transfer-q28",
+      "text": "An ideal gas goes round the cycle a → b → c → a: ab is a straight line from low pressure and volume up to high pressure and volume, bc is at constant volume (pressure falls), and ca is at constant pressure back to a. In ab the gas gains 576 J of heat and does 320 J of work; in bc it loses 67 J of heat; in ca 238 J of work is done on it. How much heat does it gain in ca?",
+      "options": {
+        "A": "238 J",
+        "B": "−256 J",
+        "C": "−427 J",
+        "D": "−67 J"
+      },
+      "answer": "C",
+      "explanation": "ΔU_ab = 256 J, ΔU_bc = −67 J, so ΔU_ca = −189 J. Q_ca = ΔU + W = −189 − 238 = −427 J.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-heat-transfer-q29",
+      "text": "If a system undergoes a reversible process:",
+      "options": {
+        "A": "It must not interact with its surroundings.",
+        "B": "It must be possible to restore the surroundings only.",
+        "C": "It must be possible to restore both the system and the surroundings to their original states.",
+        "D": "It must be possible to restore the system only."
+      },
+      "answer": "C",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-heat-transfer-q30",
+      "text": "Which reversible processes make up a Carnot cycle?",
+      "options": {
+        "A": "Isometric and isobaric",
+        "B": "Isobaric and adiabatic",
+        "C": "Isometric and adiabatic",
+        "D": "Isothermal and adiabatic"
+      },
+      "answer": "D",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-heat-transfer-q31",
+      "text": "An ideal gas goes clockwise round a rectangle on a P–V diagram with corners (V, 3P), (3V, 3P), (3V, P) and (V, P). What is the net work done ON the gas per cycle?",
+      "options": {
+        "A": "2PV",
+        "B": "−2PV",
+        "C": "−4PV",
+        "D": "Zero"
+      },
+      "answer": "C",
+      "explanation": "Clockwise: the gas does work equal to the area 2V × 2P = 4PV, so the work done on it is −4PV.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-heat-transfer-q32",
+      "text": "A device that turns heat energy into mechanical energy is:",
+      "options": {
+        "A": "A transformer",
+        "B": "A refrigerant",
+        "C": "A generator",
+        "D": "An engine"
+      },
+      "answer": "D",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-heat-transfer-q33",
+      "text": "In an adiabatic process:",
+      "options": {
+        "A": "Heat can go into the system but not out.",
+        "B": "No heat goes into or out of the system.",
+        "C": "Heat can go out but not in.",
+        "D": "Heat can go both in and out."
+      },
+      "answer": "B",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-heat-transfer-q34",
+      "text": "The second law of thermodynamics states that",
+      "options": {
+        "A": "the increase in the internal energy of a system is equal to the sum of the energy entering the system through heating, and work done on the system.",
+        "B": "two bodies that are separately in thermal equilibrium with a third body must be in thermal equilibrium with each other.",
+        "C": "no process is possible in which there is an overall decrease in the entropy of the universe.",
+        "D": "no process is possible in which there is an overall increase in the entropy of the universe."
+      },
+      "answer": "C",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-heat-transfer-q35",
+      "text": "If 25 J is taken away by heat from a system, and the system does 20 J of work, what is the change in internal energy of the system?",
+      "options": {
+        "A": "45.0 J",
+        "B": "-45.0 J",
+        "C": "5.0 J",
+        "D": "-5.0 J"
+      },
+      "answer": "B",
+      "explanation": "ΔU = Q − W = (−25) − 20 = −45 J.",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-heat-transfer-q36",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q5.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-heat-transfer-q37",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q7.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "ΔQ = ΔU + ΔW. In an isothermal process (ideal gas) ΔU = 0, so ΔQ = ΔW.",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-heat-transfer-q38",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q39.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-heat-transfer-q39",
+      "text": "The second law of thermodynamics states that:",
+      "options": {
+        "A": "no process is possible in which there is an overall decrease in the entropy of the universe.",
+        "B": "the spontaneous transfer of energy from a cooler body to a hotter body is not possible.",
+        "C": "energy is neither created nor destroyed but is transferred from one body to another.",
+        "D": "both A and B",
+        "E": "all of the above"
+      },
+      "answer": "D",
+      "explanation": "A and B are two statements of the second law. C is the first law (conservation of energy).",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-heat-transfer-q40",
+      "text": "For a reversible process, the total entropy of the system and its surroundings:",
+      "options": {
+        "A": "increases",
+        "B": "decreases",
+        "C": "does not change",
+        "D": "undergoes a finite change"
+      },
+      "answer": "C",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-heat-transfer-q41",
+      "text": "Which statement is NOT true?",
+      "options": {
+        "A": "When heat Q flows from a hot reservoir to a cold one, the cold reservoir's entropy increases.",
+        "B": "The cold reservoir's entropy gain is greater than the hot reservoir's entropy loss.",
+        "C": "The entropy change between two equilibrium states does not depend only on the initial and final states.",
+        "D": "Metals conduct heat well because they have many free electrons."
+      },
+      "answer": "C",
+      "explanation": "Entropy is a state function.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-heat-transfer-q42",
+      "text": "A gas expands from 0.4 m³ to 0.6 m³ at a constant pressure of 2 × 10⁵ Pa. How much work does the gas do?",
+      "options": {
+        "A": "−2 × 10⁴ J",
+        "B": "−4 × 10⁴ J",
+        "C": "2 × 10⁴ J",
+        "D": "4 × 10⁴ J"
+      },
+      "answer": "D",
+      "explanation": "W = PΔV = 2 × 10⁵ × 0.2 = 4 × 10⁴ J.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-heat-transfer-q43",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q33.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-heat-transfer-q44",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q34.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "PV^γ = constant: P₂ = P₁(V₁/V₂)^γ = 1 × 4^1.5 = 8 atm.",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-heat-transfer-q45",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q35.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-heat-transfer-q46",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q23.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

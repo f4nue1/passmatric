@@ -1,0 +1,283 @@
+{
+  "id": "biology-ecological-relationships",
+  "summary": "Relationships between organisms: competition, predation, mutualism, commensalism, parasitism and amensalism.",
+  "keyPoints": [
+    "Competition: organisms compete for limited resources (food, light, space, mates); intra- or interspecific.",
+    "Predation: one organism (predator) kills and eats another (prey).",
+    "Mutualism (+/+): both benefit, e.g. Rhizobium and legumes, bees and flowers, oxpeckers and cattle.",
+    "Commensalism (+/0): one benefits, the other is unaffected, e.g. epiphytes on trees, cattle egrets with cattle.",
+    "Parasitism (+/−): the parasite benefits and harms the host, e.g. tapeworm, ticks, mistletoe, Plasmodium."
+  ],
+  "notes": [
+    {
+      "heading": "Predator–prey cycles",
+      "body": "Prey numbers rise, then predator numbers rise; more predators reduce prey; then predators fall, and the cycle repeats. Predators keep prey populations healthy and in balance."
+    },
+    {
+      "heading": "Parasites",
+      "body": "Ectoparasites live outside the host (ticks, lice, fleas); endoparasites inside (tapeworm, liver fluke). Parasites often have adaptations such as hooks and suckers, resistant eggs and complex life cycles with more than one host. Lichens are a mutualism between a fungus and an alga."
+    },
+    {
+      "heading": "Types of interactions",
+      "body": "- **Competition** (−/−): for food, water, light, space, mates.\n  - **Intraspecific**: within the same species (usually stronger — same needs).\n  - **Interspecific**: between different species.\n- **Predation** (+/−): predator kills and eats prey (lion and zebra; owl and mouse).\n- **Symbiosis** (close long-term relationships):\n  - **Mutualism** (+/+): both benefit — *Rhizobium* and legumes; mycorrhizae; lichens (fungus + alga); oxpeckers and cattle; bees and flowers; gut bacteria and humans.\n  - **Commensalism** (+/0): one benefits, the other is unaffected — epiphytic orchids on trees; cattle egrets feeding near grazing cattle.\n  - **Parasitism** (+/−): parasite lives on/in a host and harms it — tapeworms, ticks, lice, *Plasmodium*, mistletoe, *Striga* (witchweed, a parasitic plant damaging sorghum and maize in Ethiopia).\n- **Amensalism** (−/0): one is harmed, the other unaffected — *Penicillium* inhibiting bacteria."
+    },
+    {
+      "heading": "Predator–prey dynamics and parasite adaptations",
+      "body": "**Predator–prey cycles**: when prey numbers rise, predators have more food and increase; more predators reduce prey; with fewer prey, predators decline; prey recover. The predator peak **lags behind** the prey peak.\n\n**Adaptations of predators**: sharp teeth/claws, speed, camouflage, forward-facing eyes (judge distance), hunting in groups.\n**Adaptations of prey**: camouflage, warning colours, side-facing eyes (wide view), speed, living in herds, spines, toxins.\n\n**Adaptations of parasites**:\n- **Ectoparasites** (ticks, lice, fleas): claws/hooks to grip, mouthparts to pierce skin and suck blood.\n- **Endoparasites** (tapeworm): hooks and suckers, thick cuticle resisting digestive enzymes, absorb digested food through body surface (no gut), produce huge numbers of eggs, use **intermediate hosts** (cattle for beef tapeworm; snails for *Schistosoma*).\n\n**Biological control**: using a natural predator or parasite to control a pest (e.g. weevils to control water hyacinth on Lake Tana)."
+    },
+    {
+      "heading": "Competition and its outcomes",
+      "body": "**Competition** happens when organisms need the same **limited** resource — food, water, light, space, minerals, nesting sites or mates.\n- **Intraspecific competition**: between members of the **same species** — usually the most intense, because they have identical needs (teff seedlings sown too densely, males competing for females). It regulates population size and drives natural selection.\n- **Interspecific competition**: between **different species** that share resources (weeds and crops competing for light, water and nitrogen; lions and hyenas competing for prey).\n\n**Outcomes**:\n- **Competitive exclusion**: one species outcompetes and eliminates the other (Gause's experiments with two *Paramecium* species — one died out when grown together).\n- **Resource partitioning**: species divide the resource (different feeding heights, times or prey sizes) and coexist — e.g. giraffes browse high, gerenuks mid-level, and dik-diks low on the same acacias.\n\n**Agricultural application**: weeding, correct spacing, crop rotation and intercropping reduce harmful competition; invasive weeds like ***Parthenium hysterophorus*** and ***Prosopis juliflora*** (in Afar) outcompete crops and pasture."
+    },
+    {
+      "heading": "Symbiosis, predation and adaptations",
+      "body": "**Predation**: a predator kills and eats prey (lion and zebra; Ethiopian wolf and mole-rat; owls and rats).\n- **Predator adaptations**: sharp teeth and claws, speed, camouflage, keen senses, hunting in groups.\n- **Prey adaptations**: camouflage, warning colours (poisonous frogs), mimicry, speed, living in herds, spines (porcupine), shells, chemical defences.\n- **Predator–prey cycles**: prey numbers rise → predators increase (more food) → prey decline → predators decline (starvation) → prey recover; predator peaks **lag behind** prey peaks.\n- **Herbivory** is similar: grazers eat plants; plants defend with thorns (*Acacia*), toxins and tough leaves.\n\n**Symbiosis** (living closely together):\n- **Mutualism** (both benefit, +/+): *Rhizobium* in legume root nodules (bacteria get sugars, plant gets nitrogen); **mycorrhizal fungi** and roots; **lichens** (fungus + alga); bees and flowers; oxpeckers removing ticks from cattle; cellulose-digesting microbes in cattle rumens and termite guts.\n- **Commensalism** (one benefits, other unaffected, +/0): cattle egrets eating insects disturbed by grazing cattle; epiphytes (orchids, ferns) on tree branches; barnacles on whales.\n- **Parasitism** (+/−): the parasite lives on or in a **host** and harms it — **ectoparasites** (ticks, lice, fleas, mites) and **endoparasites** (tapeworms, *Plasmodium*, liver flukes, *Schistosoma*). Plant parasites include ***Striga*** (witchweed), which attacks sorghum and maize roots, and dodder.\n\n**Parasite adaptations**: hooks and suckers (tapeworm scolex), thick protective cuticles, huge egg production, complex life cycles with intermediate hosts or **vectors**, and reduced digestive systems in gut parasites (they absorb digested food)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-ecological-relationships-fc1",
+      "front": "Mutualism",
+      "back": "Both species benefit."
+    },
+    {
+      "id": "biology-ecological-relationships-fc2",
+      "front": "Commensalism",
+      "back": "One benefits; the other is unaffected."
+    },
+    {
+      "id": "biology-ecological-relationships-fc3",
+      "front": "Parasitism",
+      "back": "One benefits; the other (host) is harmed."
+    },
+    {
+      "id": "biology-ecological-relationships-fc4",
+      "front": "Interspecific competition",
+      "back": "Competition between different species."
+    },
+    {
+      "id": "biology-ecological-relationships-fc5",
+      "front": "Lichen",
+      "back": "Mutualism between a fungus and an alga."
+    },
+    {
+      "id": "biology-ecological-relationships-fc6",
+      "front": "Ectoparasite example",
+      "back": "Tick (also lice, fleas)."
+    },
+    {
+      "id": "biology-ecological-relationships-fc7",
+      "front": "Predation",
+      "back": "One organism kills and eats another."
+    },
+    {
+      "id": "biology-ecological-relationships-fc8",
+      "front": "Intraspecific competition",
+      "back": "Competition within the same species."
+    },
+    {
+      "id": "biology-ecological-relationships-fc9",
+      "front": "Striga",
+      "back": "Parasitic witchweed attacking sorghum and maize."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Bees collecting nectar while pollinating flowers is an example of:",
+      "options": {
+        "A": "mutualism",
+        "B": "parasitism",
+        "C": "commensalism",
+        "D": "competition"
+      },
+      "answer": "A",
+      "explanation": "Both benefit.",
+      "id": "biology-ecological-relationships-q1"
+    },
+    {
+      "text": "A tapeworm living in a human intestine is an example of:",
+      "options": {
+        "A": "mutualism",
+        "B": "parasitism",
+        "C": "commensalism",
+        "D": "predation"
+      },
+      "answer": "B",
+      "explanation": "The worm benefits and harms the host.",
+      "id": "biology-ecological-relationships-q2"
+    },
+    {
+      "text": "Orchids growing on tree branches without harming them show:",
+      "options": {
+        "A": "parasitism",
+        "B": "mutualism",
+        "C": "competition",
+        "D": "commensalism"
+      },
+      "answer": "D",
+      "explanation": "The orchid gets light; the tree is unaffected.",
+      "id": "biology-ecological-relationships-q3"
+    },
+    {
+      "text": "Two lion prides fighting over territory is:",
+      "options": {
+        "A": "interspecific competition",
+        "B": "mutualism",
+        "C": "intraspecific competition",
+        "D": "predation"
+      },
+      "answer": "C",
+      "explanation": "Competition within the same species.",
+      "id": "biology-ecological-relationships-q4"
+    },
+    {
+      "text": "In a predator–prey cycle, predator numbers usually peak:",
+      "options": {
+        "A": "before prey numbers",
+        "B": "at the same time",
+        "C": "never",
+        "D": "after prey numbers"
+      },
+      "answer": "D",
+      "explanation": "Predators respond to more food after a delay.",
+      "id": "biology-ecological-relationships-q5"
+    },
+    {
+      "text": "The relationship between Rhizobium and bean plants is:",
+      "options": {
+        "A": "parasitism",
+        "B": "commensalism",
+        "C": "mutualism",
+        "D": "predation"
+      },
+      "answer": "C",
+      "explanation": "Both benefit.",
+      "id": "biology-ecological-relationships-q6"
+    },
+    {
+      "text": "Ticks feeding on cattle is an example of:",
+      "options": {
+        "A": "parasitism",
+        "B": "mutualism",
+        "C": "commensalism",
+        "D": "competition"
+      },
+      "answer": "A",
+      "explanation": "Host harmed.",
+      "id": "biology-ecological-relationships-q7"
+    },
+    {
+      "text": "In predator–prey cycles, the predator population peak:",
+      "options": {
+        "A": "comes before the prey peak",
+        "B": "comes after the prey peak",
+        "C": "is always constant",
+        "D": "has no relation"
+      },
+      "answer": "B",
+      "explanation": "Lag.",
+      "id": "biology-ecological-relationships-q8"
+    },
+    {
+      "text": "An orchid growing on a tree without harming it shows:",
+      "options": {
+        "A": "parasitism",
+        "B": "mutualism",
+        "C": "commensalism",
+        "D": "predation"
+      },
+      "answer": "C",
+      "explanation": "+/0.",
+      "id": "biology-ecological-relationships-q9"
+    },
+    {
+      "text": "Tapeworms lack a gut because they:",
+      "options": {
+        "A": "photosynthesise",
+        "B": "do not need food",
+        "C": "eat soil",
+        "D": "absorb digested food from the host"
+      },
+      "answer": "D",
+      "explanation": "Adaptation.",
+      "id": "biology-ecological-relationships-q10"
+    },
+    {
+      "text": "Using weevils to reduce water hyacinth is:",
+      "options": {
+        "A": "chemical control",
+        "B": "mechanical control",
+        "C": "genetic engineering",
+        "D": "biological control"
+      },
+      "answer": "D",
+      "explanation": "Natural enemy.",
+      "id": "biology-ecological-relationships-q11"
+    },
+    {
+      "id": "biology-ecological-relationships-q12",
+      "text": "A relationship in which one organism is benefited and another organism is neither benefited nor harmed is called:",
+      "options": {
+        "A": "Parasitism",
+        "B": "Mutualism",
+        "C": "Competition",
+        "D": "Commensalism"
+      },
+      "answer": "D",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-ecological-relationships-q13",
+      "text": "Fires, hurricanes, and other natural disturbances can result in",
+      "options": {
+        "A": "Commensalism",
+        "B": "Competition",
+        "C": "Parasitism",
+        "D": "Succession"
+      },
+      "answer": "D",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-ecological-relationships-q14",
+      "text": "Organisms that live near or on the ocean floor are called",
+      "options": {
+        "A": "Parasite",
+        "B": "Benthos",
+        "C": "Plankton",
+        "D": "Mangroves"
+      },
+      "answer": "B",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-ecological-relationships-q15",
+      "text": "The relationship between a tick and its host is an example of:",
+      "options": {
+        "A": "Mutualism",
+        "B": "Parasitism",
+        "C": "Commensalism",
+        "D": "Succession"
+      },
+      "answer": "B",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-ecological-relationships-q16",
+      "text": "If a newly introduced species fills a niche that is normally occupied by a native species, the species compete. One of the species may die out as a result of",
+      "options": {
+        "A": "competitive exclusion",
+        "B": "predation",
+        "C": "commensalism",
+        "D": "mutualism"
+      },
+      "answer": "A",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    }
+  ]
+}

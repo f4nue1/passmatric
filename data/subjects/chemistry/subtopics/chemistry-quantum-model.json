@@ -1,0 +1,788 @@
+{
+  "id": "chemistry-quantum-model",
+  "summary": "The quantum-mechanical atom: quantum numbers, orbitals, and writing electron configurations.",
+  "keyPoints": [
+    "Electrons are described by four quantum numbers: n (shell), l (subshell shape), mₗ (orbital orientation), mₛ (spin).",
+    "Subshells s, p, d, f hold 2, 6, 10 and 14 electrons; each orbital holds at most 2 electrons.",
+    "Aufbau principle: fill lowest-energy orbitals first (1s 2s 2p 3s 3p 4s 3d 4p…).",
+    "Pauli exclusion principle: no two electrons in an atom have the same four quantum numbers.",
+    "Hund's rule: electrons occupy equal-energy orbitals singly before pairing."
+  ],
+  "notes": [
+    {
+      "heading": "Quantum numbers",
+      "body": "• n = 1, 2, 3… (size and energy).\n• l = 0 to n − 1 (s = 0, p = 1, d = 2, f = 3).\n• mₗ = −l … +l (number of orbitals: s 1, p 3, d 5, f 7).\n• mₛ = +½ or −½.\nMaximum electrons in shell n = 2n²."
+    },
+    {
+      "heading": "Orbitals",
+      "body": "An orbital is a region where an electron is likely to be found (Heisenberg's uncertainty principle means we cannot know exact paths). s orbitals are spherical; p orbitals are dumbbell-shaped along x, y and z."
+    },
+    {
+      "heading": "Electron configurations",
+      "body": "Na (11): 1s² 2s² 2p⁶ 3s¹ or [Ne] 3s¹.\nFe (26): [Ar] 4s² 3d⁶.\nExceptions: Cr is [Ar] 4s¹ 3d⁵ and Cu is [Ar] 4s¹ 3d¹⁰, because half-filled and filled d subshells are extra stable.\nOrbital diagram for N (2p³): three unpaired electrons, one in each p orbital (Hund's rule)."
+    },
+    {
+      "heading": "Rules for filling orbitals",
+      "body": "1. **Aufbau principle**: electrons fill the **lowest energy** orbitals first. Order: 1s 2s 2p 3s 3p **4s 3d** 4p 5s 4d 5p 6s 4f 5d 6p ... (diagonal rule).\n2. **Pauli exclusion principle**: no two electrons in an atom can have the same four quantum numbers → each orbital holds **at most 2 electrons** with **opposite spins**.\n3. **Hund's rule**: in orbitals of equal energy (e.g. the three 2p), electrons occupy **separate orbitals singly** with parallel spins before pairing.\n\n**Capacity**: s = 2 (1 orbital), p = 6 (3), d = 10 (5), f = 14 (7). Shell n holds **2n²** electrons.\n\nExamples:\n- O (8): 1s² 2s² 2p⁴ — 2 unpaired electrons.\n- Fe (26): 1s² 2s² 2p⁶ 3s² 3p⁶ **4s² 3d⁶** = [Ar] 4s² 3d⁶.\n- **Exceptions**: Cr = [Ar] 4s¹ 3d⁵ and Cu = [Ar] 4s¹ 3d¹⁰ (half-filled and filled d subshells are extra stable).\n- Ions: transition metals lose **4s electrons first**: Fe²⁺ = [Ar] 3d⁶; Fe³⁺ = [Ar] 3d⁵."
+    },
+    {
+      "heading": "Quantum numbers and orbital shapes",
+      "body": "Four quantum numbers describe each electron:\n- **Principal (n)** = 1, 2, 3, ... — shell, size and energy.\n- **Azimuthal/angular momentum (l)** = 0 to n − 1 — subshell shape: l = 0 **s** (spherical), 1 **p** (dumbbell), 2 **d** (clover), 3 **f**.\n- **Magnetic (mₗ)** = −l to +l — orientation (number of orbitals = 2l + 1): p has px, py, pz.\n- **Spin (mₛ)** = +½ or −½.\n\nExample: for n = 3: l = 0, 1, 2 → 3s, 3p, 3d; total orbitals = n² = 9; max electrons = 18.\n\n**Heisenberg uncertainty principle**: we cannot know both the exact position and momentum of an electron at the same time → electrons are described by **probability** (orbitals, electron clouds).\n**de Broglie**: electrons have wave properties (λ = h/mv).\n\n**Valence electrons** (outer shell) determine chemical properties and position in the periodic table: the last subshell filled gives the **block** (s, p, d, f)."
+    },
+    {
+      "heading": "Writing configurations for ions and exceptions",
+      "body": "**Aufbau order of filling**: 1s 2s 2p 3s 3p **4s 3d** 4p 5s 4d 5p 6s 4f 5d 6p…\n\n**Examples (atoms)**:\n- ₈O: 1s² 2s² 2p⁴.\n- ₁₇Cl: 1s² 2s² 2p⁶ 3s² 3p⁵ = [Ne] 3s² 3p⁵.\n- ₂₀Ca: [Ar] 4s².\n- ₂₆Fe: [Ar] 3d⁶ 4s².\n- ₃₅Br: [Ar] 3d¹⁰ 4s² 4p⁵.\n\n**Exceptions** (half-filled and filled d subshells are extra stable):\n- ₂₄**Cr**: [Ar] **3d⁵ 4s¹** (not 3d⁴ 4s²).\n- ₂₉**Cu**: [Ar] **3d¹⁰ 4s¹** (not 3d⁹ 4s²).\n\n**Ions**:\n- Anions: add electrons to the next available orbital: Cl⁻ = [Ne] 3s² 3p⁶ = [Ar]; O²⁻ = 1s² 2s² 2p⁶.\n- Cations of main-group elements: remove from the outermost shell: Na⁺ = 1s² 2s² 2p⁶; Al³⁺ = [Ne].\n- **Transition metal cations lose 4s electrons first**, before 3d: Fe²⁺ = [Ar] **3d⁶**; Fe³⁺ = [Ar] **3d⁵** (half-filled — why Fe³⁺ is quite stable); Cu²⁺ = [Ar] 3d⁹; Zn²⁺ = [Ar] 3d¹⁰.\n\n**Unpaired electrons and magnetism**: by **Hund's rule**, electrons occupy separate orbitals in a subshell with parallel spins before pairing. Substances with unpaired electrons are **paramagnetic** (attracted to a magnet); all paired → **diamagnetic**.\n- N (2p³): 3 unpaired. O (2p⁴): 2 unpaired. Fe³⁺ (3d⁵): 5 unpaired. Zn²⁺ (3d¹⁰): 0.\n\n**Valence electrons and position**: the outer configuration gives the block and group: ns² np⁵ → Group 17 (halogens), p-block; period = highest n."
+    },
+    {
+      "heading": "Quick check",
+      "body": "How many orbitals are in the n = 3 shell? n² = **9** (one 3s, three 3p, five 3d), holding up to 2n² = **18** electrons."
+    }
+  ],
+  "examples": [
+    {
+      "question": "Write the electron configuration of sulfur (Z = 16) and state the number of unpaired electrons and valence electrons.",
+      "solution": "S: 1s² 2s² 2p⁶ 3s² 3p⁴. The 3p⁴ has one pair and two single electrons → 2 unpaired. Valence electrons = 3s² 3p⁴ = 6."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-quantum-model-fc1",
+      "front": "Principal quantum number n",
+      "back": "Gives the shell (energy level)."
+    },
+    {
+      "id": "chemistry-quantum-model-fc2",
+      "front": "Maximum electrons in an s, p, d, f subshell",
+      "back": "2, 6, 10, 14."
+    },
+    {
+      "id": "chemistry-quantum-model-fc3",
+      "front": "Maximum electrons in shell n",
+      "back": "2n²."
+    },
+    {
+      "id": "chemistry-quantum-model-fc4",
+      "front": "Aufbau principle",
+      "back": "Fill orbitals in order of increasing energy."
+    },
+    {
+      "id": "chemistry-quantum-model-fc5",
+      "front": "Pauli exclusion principle",
+      "back": "No two electrons have the same four quantum numbers; max 2 per orbital, opposite spins."
+    },
+    {
+      "id": "chemistry-quantum-model-fc6",
+      "front": "Hund's rule",
+      "back": "Fill equal-energy orbitals singly before pairing."
+    },
+    {
+      "id": "chemistry-quantum-model-fc7",
+      "front": "Configuration of Cl (17)",
+      "back": "1s² 2s² 2p⁶ 3s² 3p⁵."
+    },
+    {
+      "id": "chemistry-quantum-model-fc8",
+      "front": "Why is Cu [Ar] 4s¹ 3d¹⁰?",
+      "back": "A full d subshell is extra stable."
+    },
+    {
+      "id": "chemistry-quantum-model-fc9",
+      "front": "Electron configuration of Cr",
+      "back": "[Ar] 4s¹ 3d⁵."
+    },
+    {
+      "id": "chemistry-quantum-model-fc10",
+      "front": "Max electrons in shell n",
+      "back": "2n²."
+    }
+  ],
+  "questions": [
+    {
+      "text": "What is the electron configuration of oxygen (Z = 8)?",
+      "options": {
+        "A": "1s² 2s⁴ 2p²",
+        "B": "1s² 2p⁶",
+        "C": "1s² 2s² 2p⁴",
+        "D": "1s² 2s² 2p⁶"
+      },
+      "answer": "C",
+      "explanation": "2 + 2 + 4 = 8 electrons.",
+      "id": "chemistry-quantum-model-q1"
+    },
+    {
+      "text": "The maximum number of electrons in the n = 3 shell is:",
+      "options": {
+        "A": "8",
+        "B": "9",
+        "C": "32",
+        "D": "18"
+      },
+      "answer": "D",
+      "explanation": "2n² = 2 × 9 = 18.",
+      "id": "chemistry-quantum-model-q2"
+    },
+    {
+      "text": "How many orbitals are in a d subshell?",
+      "options": {
+        "A": "1",
+        "B": "5",
+        "C": "3",
+        "D": "7"
+      },
+      "answer": "B",
+      "explanation": "mₗ = −2 to +2: five values.",
+      "id": "chemistry-quantum-model-q3"
+    },
+    {
+      "text": "Which rule says electrons fill equal-energy orbitals singly first?",
+      "options": {
+        "A": "Hund's rule",
+        "B": "Aufbau principle",
+        "C": "Pauli principle",
+        "D": "Octet rule"
+      },
+      "answer": "A",
+      "explanation": "Hund's rule of maximum multiplicity.",
+      "id": "chemistry-quantum-model-q4"
+    },
+    {
+      "text": "Which subshell is filled immediately after 4s?",
+      "options": {
+        "A": "4p",
+        "B": "3d",
+        "C": "4d",
+        "D": "5s"
+      },
+      "answer": "B",
+      "explanation": "The order is 4s then 3d then 4p.",
+      "id": "chemistry-quantum-model-q5"
+    },
+    {
+      "text": "For l = 1 the subshell is:",
+      "options": {
+        "A": "s",
+        "B": "d",
+        "C": "f",
+        "D": "p"
+      },
+      "answer": "D",
+      "explanation": "l = 0 is s, 1 is p, 2 is d, 3 is f.",
+      "id": "chemistry-quantum-model-q6"
+    },
+    {
+      "text": "The maximum number of electrons in a d subshell is:",
+      "options": {
+        "A": "2",
+        "B": "10",
+        "C": "6",
+        "D": "14"
+      },
+      "answer": "B",
+      "explanation": "5 orbitals.",
+      "id": "chemistry-quantum-model-q7"
+    },
+    {
+      "text": "Which orbital is filled before 3d?",
+      "options": {
+        "A": "4p",
+        "B": "5s",
+        "C": "4s",
+        "D": "4d"
+      },
+      "answer": "C",
+      "explanation": "Aufbau.",
+      "id": "chemistry-quantum-model-q8"
+    },
+    {
+      "text": "The electron configuration of Na (Z = 11) is:",
+      "options": {
+        "A": "1s² 2s² 2p⁷",
+        "B": "1s² 2s² 2p⁶ 3p¹",
+        "C": "1s² 2s² 2p⁶ 3s¹",
+        "D": "1s² 2s² 3s¹"
+      },
+      "answer": "C",
+      "explanation": "11 electrons.",
+      "id": "chemistry-quantum-model-q9"
+    },
+    {
+      "text": "For l = 1, the subshell is:",
+      "options": {
+        "A": "s",
+        "B": "p",
+        "C": "d",
+        "D": "f"
+      },
+      "answer": "B",
+      "explanation": "l = 1.",
+      "id": "chemistry-quantum-model-q10"
+    },
+    {
+      "text": "Number of unpaired electrons in nitrogen (1s² 2s² 2p³):",
+      "options": {
+        "A": "3",
+        "B": "1",
+        "C": "2",
+        "D": "0"
+      },
+      "answer": "A",
+      "explanation": "Hund's rule.",
+      "id": "chemistry-quantum-model-q11"
+    },
+    {
+      "text": "Fe²⁺ has the configuration:",
+      "options": {
+        "A": "[Ar] 4s² 3d⁴",
+        "B": "[Ar] 4s² 3d⁶",
+        "C": "[Ar] 3d⁵",
+        "D": "[Ar] 3d⁶"
+      },
+      "answer": "D",
+      "explanation": "Loses 4s first.",
+      "id": "chemistry-quantum-model-q12"
+    },
+    {
+      "id": "chemistry-quantum-model-q13",
+      "text": "Which model describes electrons using orbitals and probability distributions?",
+      "options": {
+        "A": "Dalton's model",
+        "B": "Thomson's model",
+        "C": "Quantum mechanical model",
+        "D": "Rutherford's model"
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-quantum-model-q14",
+      "text": "The principal quantum number is represented by:",
+      "options": {
+        "A": "l",
+        "B": "mₗ",
+        "C": "n",
+        "D": "mₛ"
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-quantum-model-q15",
+      "text": "The azimuthal quantum number determines the:",
+      "options": {
+        "A": "Size of the orbital",
+        "B": "Shape of the orbital",
+        "C": "Spin of the electron",
+        "D": "Nuclear charge"
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-quantum-model-q16",
+      "text": "The maximum number of electrons in an orbital is:",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "6",
+        "D": "10"
+      },
+      "answer": "B",
+      "explanation": "Pauli exclusion principle: at most two electrons, with opposite spins.",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-quantum-model-q17",
+      "text": "The shape of an s-orbital is:",
+      "options": {
+        "A": "Dumbbell",
+        "B": "Spherical",
+        "C": "Double dumbbell",
+        "D": "Linear"
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-quantum-model-q18",
+      "text": "The shape of a p-orbital is generally:",
+      "options": {
+        "A": "Spherical",
+        "B": "Dumbbell",
+        "C": "Circular",
+        "D": "Cubical"
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-quantum-model-q19",
+      "text": "How many orbitals are present in a p-subshell?",
+      "options": {
+        "A": "1",
+        "B": "3",
+        "C": "5",
+        "D": "7"
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-quantum-model-q20",
+      "text": "How many electrons can a d-subshell accommodate?",
+      "options": {
+        "A": "2",
+        "B": "6",
+        "C": "10",
+        "D": "14"
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-quantum-model-q21",
+      "text": "The maximum number of electrons in the third principal energy level is:",
+      "options": {
+        "A": "8",
+        "B": "18",
+        "C": "32",
+        "D": "2"
+      },
+      "answer": "B",
+      "explanation": "Maximum electrons in shell n = 2n² = 2 × 3² = 18.",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-quantum-model-q22",
+      "text": "Which principle states that electrons occupy lower-energy orbitals first?",
+      "options": {
+        "A": "Hund's rule",
+        "B": "Aufbau principle",
+        "C": "Pauli exclusion principle",
+        "D": "Heisenberg principle"
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-quantum-model-q23",
+      "text": "Hund's rule states that electrons:",
+      "options": {
+        "A": "Pair before occupying empty orbitals",
+        "B": "Occupy degenerate orbitals singly before pairing",
+        "C": "Have identical quantum numbers",
+        "D": "Always occupy the highest energy level"
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-quantum-model-q24",
+      "text": "Which element has the electronic configuration 1s² 2s² 2p⁶ 3s¹?",
+      "options": {
+        "A": "Neon",
+        "B": "Sodium",
+        "C": "Magnesium",
+        "D": "Aluminium"
+      },
+      "answer": "B",
+      "explanation": "1s² 2s² 2p⁶ 3s¹ has 11 electrons: sodium.",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-quantum-model-q25",
+      "text": "The principal quantum number determines the main energy level.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-quantum-model-q26",
+      "text": "An s-subshell contains three orbitals.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": "B",
+      "explanation": "An s subshell has one orbital; a p subshell has three.",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-quantum-model-q27",
+      "text": "A p-subshell can accommodate a maximum of six electrons.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": "A",
+      "explanation": "3 orbitals × 2 electrons = 6.",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-quantum-model-q28",
+      "text": "Two electrons in the same orbital must have opposite spins.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": "A",
+      "explanation": "Pauli exclusion principle.",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-quantum-model-q29",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q41.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-quantum-model-q30",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q44.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-quantum-model-q31",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q54.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-quantum-model-q32",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q55.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-quantum-model-q33",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q56.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-quantum-model-q34",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q57.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-quantum-model-q35",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q58.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-quantum-model-q36",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q59.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-quantum-model-q37",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q60.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-quantum-model-q38",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q61.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-quantum-model-q39",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q62.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-quantum-model-q40",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q63.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-quantum-model-q41",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q64.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-quantum-model-q42",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q65.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-quantum-model-q43",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q66.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-quantum-model-q44",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q67.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-quantum-model-q45",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q68.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-quantum-model-q46",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q69.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-quantum-model-q47",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q71.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-quantum-model-q48",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q72.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-quantum-model-q49",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q74.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-quantum-model-q50",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q76.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-quantum-model-q51",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q78.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-quantum-model-q52",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q79.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-quantum-model-q53",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q80.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-quantum-model-q54",
+      "text": "Which one of the following sets of quantum numbers could be those of the distinguishing (last) electron of Cr at s-orbital?",
+      "options": {
+        "A": "n = 3, l = 0, ml = 0, ms = +1/2",
+        "B": "n = 3, l = 2, ml = -1, ms = +1/2",
+        "C": "n = 4, l = 1, ml = 3, ms = -1/2",
+        "D": "n = 4, l = 0, ml = 0, ms = -1/2"
+      },
+      "answer": "D",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

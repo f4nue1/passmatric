@@ -1,0 +1,282 @@
+{
+  "id": "chemistry-alcohols-ethers",
+  "summary": "Alcohols (–OH) and ethers (R–O–R'): naming, classification, properties, preparation and reactions.",
+  "keyPoints": [
+    "Alcohols contain the hydroxyl group –OH; general formula CₙH₂ₙ₊₁OH; names end in -ol.",
+    "Primary, secondary and tertiary alcohols have the –OH carbon attached to 1, 2 or 3 other carbons.",
+    "Hydrogen bonding gives alcohols higher boiling points than alkanes, and small alcohols dissolve in water.",
+    "Reactions: combustion, oxidation (primary → aldehyde → carboxylic acid; secondary → ketone; tertiary resists), dehydration to alkenes, esterification, reaction with Na giving H₂.",
+    "Ethers (R–O–R') have no O–H, so they boil lower than alcohols; diethyl ether was an early anaesthetic."
+  ],
+  "notes": [
+    {
+      "heading": "Making ethanol",
+      "body": "Fermentation: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂ (yeast, 30–40 °C, no air), as in tella and tej making. Industrially: hydration of ethene. Distillation concentrates the alcohol (e.g. areke)."
+    },
+    {
+      "heading": "Oxidation",
+      "body": "With acidified K₂Cr₂O₇ (orange → green):\nethanol → ethanal → ethanoic acid;\npropan-2-ol → propanone;\n2-methylpropan-2-ol (tertiary) → no reaction. This distinguishes the three classes."
+    },
+    {
+      "heading": "Uses and dangers",
+      "body": "Ethanol: beverages, fuel (blended with petrol), solvent, antiseptic. Methanol: industrial solvent, very poisonous (can cause blindness). Ethylene glycol: antifreeze. Glycerol: cosmetics and explosives."
+    },
+    {
+      "heading": "Classification, naming and properties of alcohols",
+      "body": "**Alcohols**: contain the **hydroxyl group –OH**; general formula **CₙH₂ₙ₊₁OH**. Names end in **-ol**: methanol, ethanol, propan-1-ol, propan-2-ol, butan-1-ol.\n\n**Classification** by the carbon bearing –OH:\n- **Primary (1°)**: C attached to one other C — ethanol CH₃CH₂OH, propan-1-ol.\n- **Secondary (2°)**: attached to two C — propan-2-ol CH₃CH(OH)CH₃.\n- **Tertiary (3°)**: attached to three C — 2-methylpropan-2-ol (CH₃)₃COH.\n\n**Polyhydric alcohols**: ethane-1,2-diol (ethylene glycol — antifreeze); propane-1,2,3-triol (**glycerol** — from fats, used in cosmetics, soap).\n\n**Physical properties**: **hydrogen bonding** → much higher boiling points than alkanes of similar mass (ethanol 78°C vs propane −42°C); small alcohols **mix completely with water**; solubility decreases as the carbon chain grows.\n\n**Methanol** is very **toxic** (blindness, death) — sometimes found in illicitly distilled spirits."
+    },
+    {
+      "heading": "Reactions of alcohols and ethers",
+      "body": "- **Combustion**: C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O (clean blue flame — biofuel blended with petrol in Ethiopia).\n- **With sodium**: 2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂ (slower than water).\n- **Oxidation** (acidified K₂Cr₂O₇ turns **orange → green**):\n  - **1° → aldehyde → carboxylic acid** (ethanol → ethanal → ethanoic acid). Distil off the aldehyde to stop early; reflux to reach the acid.\n  - **2° → ketone** (propan-2-ol → propanone).\n  - **3° → not oxidised** (no colour change) — a way to distinguish them.\n  - The **breathalyser** test uses this colour change.\n- **Dehydration** (conc. H₂SO₄, 170°C): C₂H₅OH → C₂H₄ + H₂O.\n- **Esterification** with carboxylic acids (see esters).\n- **Fermentation**: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂ (yeast, anaerobic, ~30°C) — *tella*, *tej*, *areke*, beer; also ethanol from molasses at Ethiopian sugar factories.\n\n**Ethers** (R–O–R'): e.g. diethyl ether (ethoxyethane) C₂H₅OC₂H₅ — once used as an anaesthetic; volatile, very flammable, low boiling point (35°C — no H-bonding between ether molecules); good solvents. Ethers are **isomers** of alcohols (C₂H₆O: ethanol and dimethyl ether)."
+    },
+    {
+      "heading": "Primary, secondary and tertiary alcohols compared",
+      "body": "**Classification** depends on how many carbon atoms are attached to the carbon bearing the –OH:\n- **Primary (1°)**: one carbon (or none, for methanol) — ethanol CH₃CH₂OH, propan-1-ol.\n- **Secondary (2°)**: two carbons — propan-2-ol CH₃CH(OH)CH₃, butan-2-ol.\n- **Tertiary (3°)**: three carbons — 2-methylpropan-2-ol (CH₃)₃COH.\n\n**Oxidation with acidified potassium dichromate(VI)** (orange Cr₂O₇²⁻ → green Cr³⁺):\n- **Primary** → **aldehyde** (distil off immediately) → **carboxylic acid** (heat under reflux with excess oxidant). Ethanol → ethanal → ethanoic acid.\n- **Secondary** → **ketone** only. Propan-2-ol → propanone.\n- **Tertiary** → **no reaction** (no H on the –OH carbon) — the solution stays orange.\nThis is a useful test to tell the three types apart.\n\n**Physical properties**:\n- Higher boiling points than alkanes of similar mass, because of **hydrogen bonding** (ethanol 78°C vs propane −42°C).\n- Small alcohols (methanol, ethanol, propanol) mix completely with water; solubility decreases as the carbon chain gets longer (the non-polar part dominates).\n- Boiling point increases with chain length; branched isomers boil lower.\n\n**Other reactions**:\n- **With sodium**: 2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂ (fizzing, slower than water) — test for –OH.\n- **Dehydration** (conc. H₂SO₄ or Al₂O₃, heat) → alkene + water.\n- **Esterification** with carboxylic acids (acid catalyst) → ester + water.\n- **Combustion**: C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O — clean, blue flame (fuel, spirit lamps).\n- **Substitution** with HCl/PCl₅ → haloalkanes."
+    },
+    {
+      "heading": "Ethanol in Ethiopian life and the chemistry of ethers",
+      "body": "**Ethanol production**:\n- **Fermentation**: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂, by **yeast** enzymes (zymase), at about 25–35°C, **without oxygen** (anaerobic); stops at about 12–15% ethanol when the yeast is killed. Higher concentrations require **fractional distillation**.\n- **Traditional drinks**: ***tella*** (from barley, maize or sorghum, flavoured with *gesho* leaves — *Rhamnus prinoides*), ***tej*** (honey wine, also with *gesho*), ***areki*** (distilled spirit — much higher ethanol content), ***borde***, ***korefe***.\n- **Industrial**: fermentation of molasses from sugar factories (renewable); or **hydration of ethene** with steam (300°C, 60–70 atm, H₃PO₄ catalyst — fast, continuous, pure product, but uses non-renewable oil).\n\n**Uses of ethanol**: alcoholic drinks; **solvent** (perfumes, medicines, varnishes); **fuel** (blended with petrol); **antiseptic** — 70% ethanol hand sanitisers were produced in large quantities in Ethiopia during COVID-19; making esters and ethanoic acid.\n\n**Dangers**: alcohol is a depressant drug — slows reactions (drink-driving accidents), damages the liver (cirrhosis), and causes addiction and social harm. **Methanol** is extremely toxic (blindness and death) — badly made distilled spirits can contain dangerous methanol.\n\n**Ethers** (R–O–R'): an oxygen between two carbon groups.\n- **Ethoxyethane (diethyl ether)**, C₂H₅OC₂H₅: once a common **anaesthetic**; excellent solvent; very **volatile** (boils at 35°C) and extremely **flammable**.\n- Made by dehydrating two ethanol molecules with concentrated H₂SO₄ at about 140°C (lower temperature than for ethene).\n- Ethers have **no O–H bond**, so they cannot hydrogen-bond with each other — much lower boiling points than isomeric alcohols (dimethyl ether −24°C vs ethanol 78°C).\n- Fairly unreactive (don't react with sodium) — useful as solvents.\n- **MTBE** (methyl tert-butyl ether) was used to boost petrol octane number."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-alcohols-ethers-fc1",
+      "front": "Functional group of alcohols",
+      "back": "Hydroxyl, –OH."
+    },
+    {
+      "id": "chemistry-alcohols-ethers-fc2",
+      "front": "General formula of alcohols",
+      "back": "CₙH₂ₙ₊₁OH."
+    },
+    {
+      "id": "chemistry-alcohols-ethers-fc3",
+      "front": "Primary alcohol",
+      "back": "–OH carbon is bonded to one other carbon."
+    },
+    {
+      "id": "chemistry-alcohols-ethers-fc4",
+      "front": "Oxidation of a primary alcohol",
+      "back": "Gives an aldehyde, then a carboxylic acid."
+    },
+    {
+      "id": "chemistry-alcohols-ethers-fc5",
+      "front": "Oxidation of a secondary alcohol",
+      "back": "Gives a ketone."
+    },
+    {
+      "id": "chemistry-alcohols-ethers-fc6",
+      "front": "Fermentation equation",
+      "back": "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂."
+    },
+    {
+      "id": "chemistry-alcohols-ethers-fc7",
+      "front": "Colour change of acidified dichromate when it oxidizes an alcohol",
+      "back": "Orange to green."
+    },
+    {
+      "id": "chemistry-alcohols-ethers-fc8",
+      "front": "Why do alcohols boil higher than alkanes of similar mass?",
+      "back": "Hydrogen bonding between –OH groups."
+    },
+    {
+      "id": "chemistry-alcohols-ethers-fc9",
+      "front": "Oxidation product of a secondary alcohol",
+      "back": "Ketone."
+    },
+    {
+      "id": "chemistry-alcohols-ethers-fc10",
+      "front": "Which alcohols resist oxidation?",
+      "back": "Tertiary alcohols."
+    },
+    {
+      "id": "chemistry-alcohols-ethers-fc11",
+      "front": "Colour change of acidified dichromate when oxidising",
+      "back": "Orange to green."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Propan-2-ol is a:",
+      "options": {
+        "A": "secondary alcohol",
+        "B": "primary alcohol",
+        "C": "tertiary alcohol",
+        "D": "ether"
+      },
+      "answer": "A",
+      "explanation": "The –OH carbon is bonded to two other carbons.",
+      "id": "chemistry-alcohols-ethers-q1"
+    },
+    {
+      "text": "Oxidation of ethanol with excess acidified dichromate gives:",
+      "options": {
+        "A": "ethene",
+        "B": "ethane",
+        "C": "ethyl ethanoate",
+        "D": "ethanoic acid"
+      },
+      "answer": "D",
+      "explanation": "Primary alcohol → aldehyde → acid.",
+      "id": "chemistry-alcohols-ethers-q2"
+    },
+    {
+      "text": "Which alcohol is NOT oxidized by acidified K₂Cr₂O₇?",
+      "options": {
+        "A": "Ethanol",
+        "B": "Propan-1-ol",
+        "C": "2-methylpropan-2-ol",
+        "D": "Propan-2-ol"
+      },
+      "answer": "C",
+      "explanation": "Tertiary alcohols resist oxidation.",
+      "id": "chemistry-alcohols-ethers-q3"
+    },
+    {
+      "text": "Sodium reacts with ethanol to release:",
+      "options": {
+        "A": "oxygen",
+        "B": "hydrogen",
+        "C": "carbon dioxide",
+        "D": "ethene"
+      },
+      "answer": "B",
+      "explanation": "2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂.",
+      "id": "chemistry-alcohols-ethers-q4"
+    },
+    {
+      "text": "Which is an ether?",
+      "options": {
+        "A": "CH₃OH",
+        "B": "CH₃CHO",
+        "C": "CH₃COOH",
+        "D": "CH₃OCH₃"
+      },
+      "answer": "D",
+      "explanation": "R–O–R'.",
+      "id": "chemistry-alcohols-ethers-q5"
+    },
+    {
+      "text": "Dehydration of ethanol with hot concentrated H₂SO₄ gives:",
+      "options": {
+        "A": "ethene",
+        "B": "ethanal",
+        "C": "ethane",
+        "D": "methanol"
+      },
+      "answer": "A",
+      "explanation": "Water is removed to form a C=C bond.",
+      "id": "chemistry-alcohols-ethers-q6"
+    },
+    {
+      "text": "Oxidising ethanol fully gives:",
+      "options": {
+        "A": "ethanoic acid",
+        "B": "ethanal",
+        "C": "ethene",
+        "D": "ethane"
+      },
+      "answer": "A",
+      "explanation": "Primary → acid.",
+      "id": "chemistry-alcohols-ethers-q7"
+    },
+    {
+      "text": "Ethanol has a higher boiling point than propane mainly because of:",
+      "options": {
+        "A": "hydrogen bonding",
+        "B": "ionic bonds",
+        "C": "greater mass",
+        "D": "metallic bonding"
+      },
+      "answer": "A",
+      "explanation": "–OH.",
+      "id": "chemistry-alcohols-ethers-q8"
+    },
+    {
+      "text": "Which alcohol is not oxidised by acidified K₂Cr₂O₇?",
+      "options": {
+        "A": "Ethanol",
+        "B": "Propan-2-ol",
+        "C": "2-methylpropan-2-ol",
+        "D": "Methanol"
+      },
+      "answer": "C",
+      "explanation": "Tertiary.",
+      "id": "chemistry-alcohols-ethers-q9"
+    },
+    {
+      "text": "Ethanol and dimethyl ether are:",
+      "options": {
+        "A": "homologues",
+        "B": "isomers",
+        "C": "allotropes",
+        "D": "isotopes"
+      },
+      "answer": "B",
+      "explanation": "C₂H₆O.",
+      "id": "chemistry-alcohols-ethers-q10"
+    },
+    {
+      "text": "Dehydration of ethanol produces:",
+      "options": {
+        "A": "ethane",
+        "B": "ethanal",
+        "C": "ethanoic acid",
+        "D": "ethene"
+      },
+      "answer": "D",
+      "explanation": "Loses water.",
+      "id": "chemistry-alcohols-ethers-q11"
+    },
+    {
+      "id": "chemistry-alcohols-ethers-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q54.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-alcohols-ethers-q13",
+      "text": "Which of the following correctly defines alcohol?",
+      "options": {
+        "A": "hydrocarbon containing an oxygen atom",
+        "B": "A compound containing a hydroxyl(-OH) group attached to a carbon atom",
+        "C": "A compound with an oxygen atom bonded to two alkyl groups",
+        "D": "A compound containing carbonyl (-C=O) group"
+      },
+      "answer": "B",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-alcohols-ethers-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-model-2017-oeb-q35.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-alcohols-ethers-q15",
+      "text": "Which one of the following about alcohol NOT true?",
+      "options": {
+        "A": "dihydric and the trihydric alcohols have higher boiling points than monohydric alcohols of similar molecular size",
+        "B": "The solubility of alcohols in water increases with increasing carbon number.",
+        "C": "The water solubility of dihydric and trihydric alcohols are higher than those of monohydric alcohols of similar molecular mass.",
+        "D": "The boiling point of a branched isomer is lower than that of its isomeric straight-chain alcohol."
+      },
+      "answer": "B",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

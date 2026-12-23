@@ -1,0 +1,1565 @@
+{
+  "subject": "history",
+  "topics": [
+    {
+      "id": "history-discipline",
+      "title": "History and Human Origins",
+      "summary": "What history is, how historians work, human evolution, the Stone Age and the first states.",
+      "subtopics": [
+        {
+          "id": "history-what-is-history",
+          "title": "History, prehistory and historiography",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 1,
+              "sections": [
+                "1.1",
+                "1.2"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 1,
+              "sections": [
+                "1.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-human-evolution",
+          "title": "Human evolution and the Stone Age",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 1,
+              "sections": [
+                "1.3",
+                "1.4"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 1,
+              "sections": [
+                "1.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-emergence-of-states",
+          "title": "The emergence of states",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 1,
+              "sections": [
+                "1.5"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 1,
+              "sections": [
+                "1.3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "history-ancient-world",
+      "title": "Ancient World Civilizations to c. 500 AD",
+      "summary": "Ancient Egypt, Kush and other African civilizations; Asia, Europe and Latin America; the rise of Christianity.",
+      "subtopics": [
+        {
+          "id": "history-ancient-africa",
+          "title": "Ancient civilizations of Africa",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 2,
+              "sections": [
+                "2.1"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 2,
+              "sections": [
+                "2.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-ancient-asia",
+          "title": "Ancient civilizations of Asia",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 2,
+              "sections": [
+                "2.2"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 2,
+              "sections": [
+                "2.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-ancient-europe",
+          "title": "Greece and Rome",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 2,
+              "sections": [
+                "2.4"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 2,
+              "sections": [
+                "2.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-ancient-latin-america",
+          "title": "Ancient civilizations of Latin America",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 2,
+              "sections": [
+                "2.3"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 2,
+              "sections": [
+                "2.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-christianity",
+          "title": "The rise and spread of Christianity",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 2,
+              "sections": [
+                "2.5"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 2,
+              "sections": [
+                "2.5"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "history-early-ethiopia",
+      "title": "Ethiopia and the Horn to the 13th Century",
+      "summary": "Peoples and languages, pre-Aksumite states, Aksum, the Zagwe, Damot, the Sultanate of Shewa and the Bete-Israel.",
+      "subtopics": [
+        {
+          "id": "history-peoples-of-the-horn",
+          "title": "Languages, religions and peoples of Ethiopia and the Horn",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 3,
+              "sections": [
+                "3.1"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 3,
+              "sections": [
+                "3.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-pre-aksumite",
+          "title": "Pre-Aksumite states",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 3,
+              "sections": [
+                "3.2"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 3,
+              "sections": [
+                "3.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-aksum",
+          "title": "The Aksumite kingdom",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 3,
+              "sections": [
+                "3.3"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 3,
+              "sections": [
+                "3.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-zagwe",
+          "title": "The Zagwe dynasty",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 3,
+              "sections": [
+                "3.4"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 3,
+              "sections": [
+                "3.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-shewa-damot",
+          "title": "The Sultanate of Shewa, Damot and the Bete-Israel",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 3,
+              "sections": [
+                "3.5"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 3,
+              "sections": [
+                "3.4",
+                "3.6",
+                "3.7"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "history-middle-ages",
+      "title": "The Middle Ages and the Early Modern World",
+      "summary": "Feudal Europe, medieval Asia, early capitalism, explorations, the Renaissance, the Reformation and the Enlightenment.",
+      "subtopics": [
+        {
+          "id": "history-medieval-europe",
+          "title": "The Middle Ages in Europe",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 4,
+              "sections": [
+                "4.1"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 4,
+              "sections": [
+                "4.1",
+                "4.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-medieval-asia",
+          "title": "The Middle Ages in Asia",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 4,
+              "sections": [
+                "4.2"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 4,
+              "sections": [
+                "4.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-early-capitalism",
+          "title": "Early capitalism and the age of exploration",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 4,
+              "sections": [
+                "4.3",
+                "4.4"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 4,
+              "sections": [
+                "4.4",
+                "4.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-renaissance-reformation",
+          "title": "The Renaissance and the Reformation",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 4,
+              "sections": [
+                "4.5",
+                "4.6"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 4,
+              "sections": [
+                "4.6",
+                "4.7"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-enlightenment",
+          "title": "The Scientific Revolution and the Enlightenment",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 4,
+              "sections": [
+                "4.8"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "history-africa-to-1500",
+      "title": "Peoples and States of Africa to 1500",
+      "summary": "African peoples, states of North, West, Central, Eastern and Southern Africa, Islam and trans-Saharan trade.",
+      "subtopics": [
+        {
+          "id": "history-african-peoples",
+          "title": "Languages, peoples and early states of Africa",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 5,
+              "sections": [
+                "5.1"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 5,
+              "sections": [
+                "5.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-north-africa-islam",
+          "title": "North Africa and the spread of Islam",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 5,
+              "sections": [
+                "5.2",
+                "5.3"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 5,
+              "sections": [
+                "5.2",
+                "5.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-west-africa",
+          "title": "States of West Africa",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 5,
+              "sections": [
+                "5.4"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 5,
+              "sections": [
+                "5.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-central-east-south-africa",
+          "title": "Central, Eastern and Southern Africa",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 5,
+              "sections": [
+                "5.5",
+                "5.6"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 5,
+              "sections": [
+                "5.5",
+                "5.6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-african-trade",
+          "title": "Trans-Saharan trade and contacts within and beyond Africa",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 5,
+              "sections": [
+                "5.7",
+                "5.8",
+                "5.9"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 5,
+              "sections": [
+                "5.7"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "history-africa-outside-world",
+      "title": "Africa and the Outside World, 1500–1880s",
+      "summary": "Contacts with Europe and Asia, the slave trade, \"legitimate\" trade, white settlement and explorers.",
+      "subtopics": [
+        {
+          "id": "history-african-contacts",
+          "title": "Medieval African states and contacts with the outside world",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 6,
+              "sections": [
+                "6.1"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 6,
+              "sections": [
+                "6.1",
+                "6.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-slave-trade",
+          "title": "Slavery and the slave trade",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 6,
+              "sections": [
+                "6.2"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 6,
+              "sections": [
+                "6.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-legitimate-trade",
+          "title": "\"Legitimate\" trade and white settlement in South Africa",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 6,
+              "sections": [
+                "6.3",
+                "6.4"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 6,
+              "sections": [
+                "6.4",
+                "6.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-explorers-missionaries",
+          "title": "European explorers and missionaries",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 6,
+              "sections": [
+                "6.5"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 6,
+              "sections": [
+                "6.6"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "history-medieval-ethiopia",
+      "title": "Ethiopia, 13th to Mid-16th Century",
+      "summary": "The \"Solomonic\" kingdom, Muslim sultanates, the wars with Adal, southern states, population movements and Gadaa.",
+      "subtopics": [
+        {
+          "id": "history-solomonic-kingdom",
+          "title": "The Christian kingdom under the \"Solomonic\" dynasty",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 7,
+              "sections": [
+                "7.1"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 7,
+              "sections": [
+                "7.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-muslim-sultanates",
+          "title": "Islam and the Muslim sultanates",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 7,
+              "sections": [
+                "7.2"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 7,
+              "sections": [
+                "7.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-adal-wars",
+          "title": "The Christian kingdom and the Sultanate of Adal",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 7,
+              "sections": [
+                "7.3"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 7,
+              "sections": [
+                "7.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-southern-states",
+          "title": "Southern and central states of Ethiopia",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 7,
+              "sections": [
+                "7.4"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 7,
+              "sections": [
+                "7.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-population-movements",
+          "title": "Population movements, expansion and integration",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 7,
+              "sections": [
+                "7.5"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 7,
+              "sections": [
+                "7.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-gadaa-egalitarian",
+          "title": "The Gadaa system and egalitarian systems of governance",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 7,
+              "sections": [
+                "7.6",
+                "7.7",
+                "7.8"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "history-ethiopia-1550-1855",
+      "title": "Ethiopia, Mid-16th to Mid-19th Century",
+      "summary": "Peoples and states of the regions, the Gondarine period, Zemene Mesafint and the rise of Shewa.",
+      "subtopics": [
+        {
+          "id": "history-regional-states",
+          "title": "Peoples and states of southern, western and eastern Ethiopia",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 8,
+              "sections": [
+                "8.1"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 8,
+              "sections": [
+                "8.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-gondar",
+          "title": "The Gondarine period",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 8,
+              "sections": [
+                "8.2"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 8,
+              "sections": [
+                "8.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-zemene-mesafint",
+          "title": "Zemene Mesafint, the Yejju dynasty and the kingdom of Shewa",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 8,
+              "sections": [
+                "8.3",
+                "8.4",
+                "8.5"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "history-revolutions",
+      "title": "The Age of Revolutions, 1750s–1815",
+      "summary": "The Industrial Revolution, the American and French revolutions, Napoleon and the Congress of Vienna.",
+      "subtopics": [
+        {
+          "id": "history-industrial-revolution",
+          "title": "The Industrial Revolution and industrial capitalism",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 4,
+              "sections": [
+                "4.7"
+              ]
+            },
+            {
+              "grade": 9,
+              "unit": 9,
+              "sections": [
+                "9.1"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 9,
+              "sections": [
+                "9.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-american-revolution",
+          "title": "The American War of Independence",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 9,
+              "sections": [
+                "9.4"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 9,
+              "sections": [
+                "9.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-french-revolution",
+          "title": "The French Revolution",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 9,
+              "sections": [
+                "9.2"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 9,
+              "sections": [
+                "9.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-napoleon",
+          "title": "Napoleon and the Congress of Vienna",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 9,
+              "sections": [
+                "9.3",
+                "9.5"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 9,
+              "sections": [
+                "9.4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "history-capitalism-nationalism",
+      "title": "Capitalism and Nationalism, 1815–1914",
+      "summary": "Capitalism, nationalism, the unification of Italy and Germany, the American Civil War and the Eastern Question.",
+      "subtopics": [
+        {
+          "id": "history-capitalism",
+          "title": "Development of capitalism",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 1,
+              "sections": [
+                "1.1"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 1,
+              "sections": [
+                "1.1",
+                "1.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-nationalism",
+          "title": "Nationalism and the unification of Italy and Germany",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 1,
+              "sections": [
+                "1.2"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 1,
+              "sections": [
+                "1.3",
+                "1.4",
+                "1.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-civil-war-eastern-question",
+          "title": "The American Civil War and the Eastern Question",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 1,
+              "sections": [
+                "1.6",
+                "1.7"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "history-colonial-africa",
+      "title": "Africa and the Colonial Experience, 1880s–1960s",
+      "summary": "Why Europe colonized Africa, the scramble, colonial rule, African resistance and the effects of colonialism.",
+      "subtopics": [
+        {
+          "id": "history-colonial-motives",
+          "title": "Background and motives of colonialism",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 2,
+              "sections": [
+                "2.1",
+                "2.2"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 2,
+              "sections": [
+                "2.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-scramble",
+          "title": "The scramble for Africa and the Berlin Conference",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 2,
+              "sections": [
+                "2.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-colonial-rule",
+          "title": "Colonial policies and administration",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 2,
+              "sections": [
+                "2.4"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 2,
+              "sections": [
+                "2.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-african-resistance",
+          "title": "African resistance and the impact of colonial rule",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 2,
+              "sections": [
+                "2.5",
+                "2.6"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 2,
+              "sections": [
+                "2.2"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "history-modern-ethiopia",
+      "title": "Ethiopia, Mid-19th Century to 1941",
+      "summary": "Trade, the making of the modern state, Adwa, power struggles, and the Italian occupation.",
+      "subtopics": [
+        {
+          "id": "history-long-distance-trade",
+          "title": "Long-distance trade and cottage industry",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 3,
+              "sections": [
+                "3.1"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 3,
+              "sections": [
+                "3.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-modern-state",
+          "title": "The making of the modern Ethiopian state, 1855–1913",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 3,
+              "sections": [
+                "3.2"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 3,
+              "sections": [
+                "3.2",
+                "3.3",
+                "3.6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-adwa",
+          "title": "External aggression and the victory of Adwa",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 3,
+              "sections": [
+                "3.3"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 3,
+              "sections": [
+                "3.4",
+                "3.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-elite-power-struggle",
+          "title": "Power struggle among the ruling elites, 1906–1935",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 3,
+              "sections": [
+                "3.4"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 3,
+              "sections": [
+                "3.7"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-italian-occupation",
+          "title": "Fascist Italian aggression and patriotic resistance",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 3,
+              "sections": [
+                "3.5"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "history-world-wars",
+      "title": "The Age of World Wars, 1914–1945",
+      "summary": "World War I, the Russian Revolution, the League of Nations, the Depression, fascism and World War II.",
+      "subtopics": [
+        {
+          "id": "history-world-war-one",
+          "title": "The First World War",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 4,
+              "sections": [
+                "4.1"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 4,
+              "sections": [
+                "4.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-russian-revolution",
+          "title": "The Russian Revolution",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 4,
+              "sections": [
+                "4.2"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 4,
+              "sections": [
+                "4.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-interwar",
+          "title": "The League of Nations, the Depression, fascism and Nazism",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 4,
+              "sections": [
+                "4.3",
+                "4.4",
+                "4.5"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 4,
+              "sections": [
+                "4.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-world-war-two",
+          "title": "The Second World War",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 4,
+              "sections": [
+                "4.6"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 4,
+              "sections": [
+                "4.4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "history-since-1945",
+      "title": "The World since 1945",
+      "summary": "The United Nations, the Cold War, Asia, non-alignment, the Middle East and the fall of the Soviet bloc.",
+      "subtopics": [
+        {
+          "id": "history-un-postwar",
+          "title": "Aftermath of WWII, the UN and post-war recovery",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 5,
+              "sections": [
+                "5.1"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 5,
+              "sections": [
+                "5.1",
+                "5.2",
+                "5.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-cold-war",
+          "title": "The Cold War",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 5,
+              "sections": [
+                "5.2"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 5,
+              "sections": [
+                "5.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-asia-cold-war",
+          "title": "Asia during the Cold War and the Non-Aligned Movement",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 5,
+              "sections": [
+                "5.3",
+                "5.4"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 5,
+              "sections": [
+                "5.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-middle-east",
+          "title": "The Arab–Israeli conflict and the Middle East",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 5,
+              "sections": [
+                "5.5"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 5,
+              "sections": [
+                "5.6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-soviet-collapse",
+          "title": "The collapse of the Soviet Union and the communist bloc",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 5,
+              "sections": [
+                "5.6"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 5,
+              "sections": [
+                "5.7"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "history-ethiopia-1941-1991",
+      "title": "Ethiopia, 1941–1991",
+      "summary": "Restored imperial rule, opposition, the 1974 revolution, the Derg, and its fall.",
+      "subtopics": [
+        {
+          "id": "history-imperial-restoration",
+          "title": "Restoration of imperial rule and reforms",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 6,
+              "sections": [
+                "6.1"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 6,
+              "sections": [
+                "6.1",
+                "6.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-imperial-opposition",
+          "title": "Opposition to the monarchy",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 6,
+              "sections": [
+                "6.2"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 6,
+              "sections": [
+                "6.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-revolution-1974",
+          "title": "The 1974 revolution and the Derg's reforms",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 6,
+              "sections": [
+                "6.3"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 6,
+              "sections": [
+                "6.4",
+                "6.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-fall-of-derg",
+          "title": "Wars and the fall of the Derg",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 6,
+              "sections": [
+                "6.4"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 6,
+              "sections": [
+                "6.6"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "history-africa-since-1960",
+      "title": "Africa since the 1960s",
+      "summary": "Independence, politics and economic struggle in independent Africa, and contemporary issues.",
+      "subtopics": [
+        {
+          "id": "history-african-independence",
+          "title": "The road to independence",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 7,
+              "sections": [
+                "7.1"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 7,
+              "sections": [
+                "7.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-independent-africa",
+          "title": "Politics, economy and society in independent Africa",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 7,
+              "sections": [
+                "7.2",
+                "7.3"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 7,
+              "sections": [
+                "7.2",
+                "7.3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "history-post-1991",
+      "title": "Ethiopia after 1991",
+      "summary": "The transitional government, the 1995 constitution, socio-economic issues, the Nile and peacekeeping.",
+      "subtopics": [
+        {
+          "id": "history-transitional-government",
+          "title": "The transitional government and the 1995 constitution",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 8,
+              "sections": [
+                "8.1"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 8,
+              "sections": [
+                "8.1",
+                "8.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-nile-socioeconomic",
+          "title": "The Nile (Abay) basin, development and socio-economic issues",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 8,
+              "sections": [
+                "8.2"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 8,
+              "sections": [
+                "8.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-peacekeeping",
+          "title": "Ethiopia's role in peacekeeping",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 8,
+              "sections": [
+                "8.4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "history-heritage",
+      "title": "Indigenous Knowledge and Heritage",
+      "summary": "Indigenous knowledge systems and their role in development, and Ethiopia's heritages.",
+      "subtopics": [
+        {
+          "id": "history-indigenous-knowledge",
+          "title": "Indigenous knowledge and development",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 9,
+              "sections": [
+                "9.1"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 9,
+              "sections": [
+                "9.1",
+                "9.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-heritages",
+          "title": "Heritages of Ethiopia",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 9,
+              "sections": [
+                "9.2"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

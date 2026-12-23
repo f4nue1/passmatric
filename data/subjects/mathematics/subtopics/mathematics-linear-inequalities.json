@@ -1,0 +1,268 @@
+{
+  "id": "mathematics-linear-inequalities",
+  "summary": "Solving linear inequalities in one variable, interval notation, and graphing systems of linear inequalities in two variables.",
+  "keyPoints": [
+    "Solve linear inequalities like equations, but reverse the sign when multiplying or dividing by a negative number.",
+    "Interval notation: [a, b] includes endpoints; (a, b) excludes them; ∞ always uses a round bracket.",
+    "A compound inequality a < x < b means x > a and x < b.",
+    "The graph of ax + by < c is a half-plane; the boundary is dashed for < or > and solid for ≤ or ≥.",
+    "The solution of a system of inequalities is the region where all half-planes overlap."
+  ],
+  "notes": [
+    {
+      "heading": "Testing points",
+      "body": "To decide which side to shade, test a point not on the line, often (0, 0). If it satisfies the inequality, shade its side."
+    },
+    {
+      "heading": "Example",
+      "body": "−3x + 5 ≤ 11 → −3x ≤ 6 → x ≥ −2, i.e. [−2, ∞)."
+    },
+    {
+      "heading": "Solving linear inequalities",
+      "body": "Solve like an equation, **but** when you **multiply or divide by a negative number, reverse the inequality sign**.\n\nExample: −3x + 5 > 11 → −3x > 6 → **x < −2**.\n\n**Compound inequalities**: −1 ≤ 2x + 3 < 9 → −4 ≤ 2x < 6 → **−2 ≤ x < 3**.\n\nShow solutions on a **number line**: open circle for < or >, closed (filled) circle for ≤ or ≥.\n\nInterval notation: x < −2 → (−∞, −2); −2 ≤ x < 3 → [−2, 3)."
+    },
+    {
+      "heading": "Graphing inequalities in two variables",
+      "body": "To graph y > 2x − 1:\n1. Draw the boundary line y = 2x − 1 — **dashed** for < or >, **solid** for ≤ or ≥.\n2. **Test a point** not on the line (usually (0, 0)): 0 > −1 ✓ true → shade the side containing (0, 0).\n3. For a **system**, the solution is the region where all shadings **overlap** (feasible region).\n\nShortcut: for y > mx + c shade **above** the line; y < mx + c shade **below**."
+    },
+    {
+      "heading": "Rules for solving inequalities",
+      "body": "An inequality compares two expressions using <, >, ≤ or ≥. Solving it means finding **all** values that make it true — usually an interval, not a single number.\n\n**Rules**:\n1. Adding or subtracting the same number on both sides keeps the sign.\n2. Multiplying or dividing by a **positive** number keeps the sign.\n3. Multiplying or dividing by a **negative** number **reverses** the sign. −2x > 6 → x < −3.\n4. Taking reciprocals of two positive numbers reverses the sign: 2 < 5 → 1/2 > 1/5.\n\n**Example**: 3(x − 2) − 4 ≤ 5x + 2 → 3x − 10 ≤ 5x + 2 → −2x ≤ 12 → **x ≥ −6**.\n\n**Writing answers**:\n- Set-builder: {x | x ≥ −6}.\n- Interval notation: [−6, ∞). Square bracket = included (≤, ≥); round bracket = excluded (<, >); ∞ always takes a round bracket.\n- Number line: a **closed (filled) dot** for included endpoints, an **open dot** for excluded.\n\n**Compound (double) inequalities**: −3 < 2x + 1 ≤ 7 → subtract 1 throughout: −4 < 2x ≤ 6 → divide by 2: **−2 < x ≤ 3**, i.e. (−2, 3].\n- 'And' means intersection: x > 1 and x < 4 → (1, 4).\n- 'Or' means union: x < −1 or x > 2 → (−∞, −1) ∪ (2, ∞).\n- x > 5 and x < 2 has **no solution**.\n\n**Integer solutions**: how many integers satisfy −2 < x ≤ 3? They are −1, 0, 1, 2, 3 → **5**.\n\n**Word problem**: a taxi charges 30 birr plus 12 birr per km. How far can you go with at most 150 birr? 30 + 12d ≤ 150 → d ≤ 10 km."
+    },
+    {
+      "heading": "Systems of inequalities and feasible regions",
+      "body": "A **linear inequality in two variables**, such as 2x + y ≤ 6, describes a **half-plane**.\n\n**Graphing steps**:\n1. Draw the boundary line 2x + y = 6 (intercepts (3, 0) and (0, 6)).\n2. Use a **solid line** for ≤ or ≥ (boundary included) and a **dashed line** for < or > (not included).\n3. **Test a point** not on the line — (0, 0) is easiest: 0 ≤ 6 is true, so shade the side containing the origin.\n4. If the line passes through the origin, test another point such as (1, 0).\n\n**Shortcut**: for y > mx + c shade **above** the line; for y < mx + c shade **below**. For x > a shade to the right of the vertical line x = a.\n\n**Systems**: the solution is the region where all shadings **overlap** (the feasible region).\n\n**Example**: x ≥ 0, y ≥ 0, x + y ≤ 5, y ≤ 2x.\n- Vertices: (0, 0); intersection of y = 2x and x + y = 5 → 3x = 5 → (5/3, 10/3); and (5, 0).\n- The feasible region is the triangle with these vertices.\n\n**Writing inequalities from a graph**: find the equation of each boundary line, then use a test point from the shaded region to decide the sign.\n\n**Linking to linear programming**: an objective such as P = 3x + 2y reaches its maximum or minimum at a **vertex** of the feasible region. For the triangle above: P(0,0) = 0, P(5/3,10/3) = 5 + 20/3 ≈ 11.7, P(5,0) = 15 → maximum **15** at (5, 0).\n\n**Common errors**: forgetting to flip the sign when dividing by a negative; shading the wrong side (always test a point); using a solid line for a strict inequality."
+    }
+  ],
+  "examples": [
+    {
+      "question": "Solve 4 − 2x ≤ 3x − 11.",
+      "solution": "4 + 11 ≤ 3x + 2x → 15 ≤ 5x → x ≥ 3."
+    },
+    {
+      "question": "Find the integers satisfying −5 < 3x + 1 ≤ 7.",
+      "solution": "−6 < 3x ≤ 6 → −2 < x ≤ 2 → integers −1, 0, 1, 2."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-linear-inequalities-fc1",
+      "front": "Rule when dividing by a negative",
+      "back": "Reverse the inequality sign."
+    },
+    {
+      "id": "mathematics-linear-inequalities-fc2",
+      "front": "[a, b) in words",
+      "back": "a ≤ x < b."
+    },
+    {
+      "id": "mathematics-linear-inequalities-fc3",
+      "front": "Boundary line for y > 2x + 1",
+      "back": "Dashed."
+    },
+    {
+      "id": "mathematics-linear-inequalities-fc4",
+      "front": "Boundary line for y ≤ x",
+      "back": "Solid."
+    },
+    {
+      "id": "mathematics-linear-inequalities-fc5",
+      "front": "Test point method",
+      "back": "Substitute a point (often the origin) to see which side to shade."
+    },
+    {
+      "id": "mathematics-linear-inequalities-fc6",
+      "front": "Solution of a system of inequalities",
+      "back": "The overlapping (common) region."
+    },
+    {
+      "id": "mathematics-linear-inequalities-fc7",
+      "front": "Multiply an inequality by a negative",
+      "back": "Reverse the sign."
+    },
+    {
+      "id": "mathematics-linear-inequalities-fc8",
+      "front": "Dashed boundary line",
+      "back": "Strict inequality (< or >)."
+    },
+    {
+      "id": "mathematics-linear-inequalities-fc9",
+      "front": "Feasible region",
+      "back": "Overlap of all inequality regions."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Solve 5 − 2x > 11.",
+      "options": {
+        "A": "x > −3",
+        "B": "x > 3",
+        "C": "x < 3",
+        "D": "x < −3"
+      },
+      "answer": "D",
+      "explanation": "−2x > 6 → x < −3.",
+      "id": "mathematics-linear-inequalities-q1"
+    },
+    {
+      "text": "The solution set of −1 ≤ 2x + 3 < 9 is:",
+      "options": {
+        "A": "(−2, 3]",
+        "B": "[−2, 3)",
+        "C": "[−1, 3)",
+        "D": "[−2, 6)"
+      },
+      "answer": "B",
+      "explanation": "−4 ≤ 2x < 6 → −2 ≤ x < 3.",
+      "id": "mathematics-linear-inequalities-q2"
+    },
+    {
+      "text": "Which point satisfies y > 2x − 1?",
+      "options": {
+        "A": "(0, 0)",
+        "B": "(2, 2)",
+        "C": "(3, 4)",
+        "D": "(1, 1)"
+      },
+      "answer": "A",
+      "explanation": "0 > −1 is true.",
+      "id": "mathematics-linear-inequalities-q3"
+    },
+    {
+      "text": "The boundary of 3x + 2y ≥ 6 is drawn as a:",
+      "options": {
+        "A": "dashed line",
+        "B": "curve",
+        "C": "solid line",
+        "D": "point"
+      },
+      "answer": "C",
+      "explanation": "≥ includes the boundary.",
+      "id": "mathematics-linear-inequalities-q4"
+    },
+    {
+      "text": "How many positive integers satisfy 3x − 4 < 11?",
+      "options": {
+        "A": "3",
+        "B": "5",
+        "C": "6",
+        "D": "4"
+      },
+      "answer": "D",
+      "explanation": "x < 5: 1, 2, 3, 4.",
+      "id": "mathematics-linear-inequalities-q5"
+    },
+    {
+      "text": "Solve −2x > 8.",
+      "options": {
+        "A": "x > −4",
+        "B": "x > 4",
+        "C": "x < 4",
+        "D": "x < −4"
+      },
+      "answer": "D",
+      "explanation": "Reverse sign.",
+      "id": "mathematics-linear-inequalities-q6"
+    },
+    {
+      "text": "Solve 3x − 4 ≤ 11.",
+      "options": {
+        "A": "x ≥ 5",
+        "B": "x ≤ 5",
+        "C": "x ≤ 7/3",
+        "D": "x < 5"
+      },
+      "answer": "B",
+      "explanation": "3x ≤ 15.",
+      "id": "mathematics-linear-inequalities-q7"
+    },
+    {
+      "text": "The solution of 1 < x + 3 ≤ 5 is:",
+      "options": {
+        "A": "4 < x ≤ 8",
+        "B": "−2 < x ≤ 2",
+        "C": "−2 ≤ x < 2",
+        "D": "x ≤ 2"
+      },
+      "answer": "B",
+      "explanation": "Subtract 3.",
+      "id": "mathematics-linear-inequalities-q8"
+    },
+    {
+      "text": "Is (0, 0) in the region y > 3x + 2?",
+      "options": {
+        "A": "Yes",
+        "B": "On the line",
+        "C": "Cannot tell",
+        "D": "No"
+      },
+      "answer": "D",
+      "explanation": "0 > 2 false.",
+      "id": "mathematics-linear-inequalities-q9"
+    },
+    {
+      "text": "How many positive integers satisfy 2x − 1 < 9?",
+      "options": {
+        "A": "5",
+        "B": "6",
+        "C": "4",
+        "D": "3"
+      },
+      "answer": "C",
+      "explanation": "x < 5: 1, 2, 3, 4.",
+      "id": "mathematics-linear-inequalities-q10"
+    },
+    {
+      "id": "mathematics-linear-inequalities-q11",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q52.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-linear-inequalities-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q6.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-linear-inequalities-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q11.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-linear-inequalities-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q15.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

@@ -1,0 +1,516 @@
+{
+  "id": "chemistry-isotopes",
+  "summary": "Atomic number, mass number, isotopes, and how to calculate relative atomic mass from isotope abundances.",
+  "keyPoints": [
+    "Atomic number (Z) = number of protons; in a neutral atom it also equals the number of electrons.",
+    "Mass number (A) = protons + neutrons; neutrons = A − Z.",
+    "Isotopes are atoms of the same element with different numbers of neutrons.",
+    "Relative atomic mass is the weighted average mass of an element's isotopes compared with 1/12 of a carbon-12 atom.",
+    "Ions form when atoms lose electrons (cations, positive) or gain electrons (anions, negative)."
+  ],
+  "notes": [
+    {
+      "heading": "Notation",
+      "body": "ᴬ_Z X. Example: ³⁵₁₇Cl has 17 protons, 18 neutrons and 17 electrons. The ion ³⁵₁₇Cl⁻ has 18 electrons."
+    },
+    {
+      "heading": "Isotopes",
+      "body": "Hydrogen has three: protium ¹H (0 neutrons), deuterium ²H (1) and tritium ³H (2). Carbon-12 and carbon-14 both have 6 protons. Isotopes have the same chemical properties (same electrons) but different physical properties such as mass and stability."
+    },
+    {
+      "heading": "Relative atomic mass",
+      "body": "A_r = Σ (isotope mass × % abundance) ÷ 100.\nChlorine: 75% ³⁵Cl and 25% ³⁷Cl → (35 × 75 + 37 × 25)/100 = 35.5.\nA mass spectrometer measures isotope masses and abundances."
+    },
+    {
+      "heading": "Calculating relative atomic mass",
+      "body": "**Isotopes**: atoms of the same element with the **same number of protons** but **different numbers of neutrons** (different mass numbers). They have the **same chemical properties** (same electron arrangement) but slightly different physical properties (mass, density).\n\n**Relative atomic mass (Aᵣ)** = weighted average of isotope masses:\nAᵣ = Σ(isotope mass × % abundance) ÷ 100\n\nExample — chlorine: ³⁵Cl (75%) and ³⁷Cl (25%):\nAᵣ = (35 × 75 + 37 × 25) ÷ 100 = (2 625 + 925) ÷ 100 = **35.5**.\n\nFinding abundance: boron has Aᵣ = 10.8, isotopes ¹⁰B and ¹¹B. Let x = % of ¹⁰B:\n10x + 11(100 − x) = 1 080 → −x = −20 → **x = 20%** ¹⁰B, 80% ¹¹B.\n\nThe **mass spectrometer** separates isotopes by mass-to-charge ratio and measures their abundances."
+    },
+    {
+      "heading": "Radioisotopes and their uses",
+      "body": "Some isotopes have unstable nuclei and are **radioactive** (radioisotopes), emitting:\n- **Alpha (α)**: helium nucleus ⁴₂He; stopped by paper; mass number −4, atomic number −2.\n- **Beta (β⁻)**: fast electron; stopped by aluminium; atomic number +1.\n- **Gamma (γ)**: electromagnetic radiation; reduced by thick lead/concrete; no change in A or Z.\n\n**Half-life**: time for half of the radioactive nuclei to decay. After n half-lives, the fraction left = (1/2)ⁿ.\nExample: 80 g of an isotope with half-life 5 days → after 15 days (3 half-lives) → 80 × 1/8 = **10 g**.\n\n**Uses**:\n- **Carbon-14**: dating organic remains (half-life ~5 730 years) — used to date archaeological finds.\n- **Cobalt-60**: cancer radiotherapy, sterilising medical equipment and food.\n- **Iodine-131**: diagnosing and treating thyroid disorders.\n- **Technetium-99m**: medical imaging.\n- **Uranium-235**: nuclear power.\n- Tracers in agriculture (fertiliser uptake) and industry (detecting leaks)."
+    },
+    {
+      "heading": "Relative atomic mass problems: forward and reverse",
+      "body": "**Relative atomic mass (Aᵣ)** = weighted average mass of an element's isotopes relative to 1/12 of a carbon-12 atom.\n**Aᵣ = Σ(isotope mass × fractional abundance)**.\n\n**Example 1 — chlorine**: Cl-35 (75%) and Cl-37 (25%). Aᵣ = 35 × 0.75 + 37 × 0.25 = **35.5**.\n\n**Example 2 — magnesium**: Mg-24 (79.0%), Mg-25 (10.0%), Mg-26 (11.0%). Aᵣ = 18.96 + 2.50 + 2.86 = **24.32**.\n\n**Example 3 — reverse problem (finding abundance)**: boron has isotopes B-10 and B-11 and Aᵣ = 10.8. Let the fraction of B-10 = x: 10x + 11(1 − x) = 10.8 → 11 − x = 10.8 → **x = 0.2** → 20% B-10, 80% B-11.\n\n**Example 4 — copper**: Aᵣ = 63.55; isotopes Cu-63 and Cu-65. 63x + 65(1 − x) = 63.55 → x = 0.725 → **72.5% Cu-63**, 27.5% Cu-65.\n\n**Example 5 — finding an unknown isotope mass**: gallium is 60% Ga-69 and 40% of another isotope; Aᵣ = 69.8. 69 × 0.6 + 0.4m = 69.8 → 41.4 + 0.4m = 69.8 → **m = 71** (Ga-71).\n\n**Why Aᵣ is not a whole number**: it is an average of isotopes (and actual isotope masses are not exact integers).\n\n**Mass spectrometer**: vaporises and ionises a sample, accelerates the ions, deflects them in a magnetic field according to mass-to-charge ratio, and detects them. The **mass spectrum** shows each isotope's mass (x-axis) and relative abundance (peak height) — used to calculate Aᵣ, identify unknown compounds, test athletes for drugs, and date rocks."
+    },
+    {
+      "heading": "Isotopes in nature and science",
+      "body": "**Isotopes of hydrogen**: protium ¹H (no neutrons, 99.98%), deuterium ²H or D (1 neutron; 'heavy water' D₂O used as a moderator in some nuclear reactors), tritium ³H (2 neutrons; radioactive, used in luminous signs and fusion research).\n\n**Isotopes of carbon**: C-12 (98.9%, the standard for atomic masses), C-13 (1.1%, stable — used in NMR spectroscopy and breath tests for stomach bacteria), C-14 (trace, radioactive — radiocarbon dating).\n\n**Same chemistry, different physics**: isotopes have the same number of protons and electrons, so they have the **same chemical properties** (same electron configuration). They differ in **mass**, so they have slightly different **physical properties** — density, rate of diffusion, melting and boiling points (heavy water boils at 101.4°C and freezes at 3.8°C), and some are radioactive.\n\n**Separating isotopes** relies on mass differences — e.g. gas diffusion or centrifuges for uranium-235 enrichment (natural uranium is 99.3% U-238 and only 0.7% U-235; reactors need about 3–5% U-235).\n\n**Isotope uses (summary)**:\n- **Medicine**: Tc-99m imaging, I-131 thyroid treatment, Co-60 radiotherapy.\n- **Agriculture**: N-15 and P-32 track fertiliser uptake by crops; isotopes help Ethiopian researchers study soil erosion and water sources.\n- **Hydrology**: O-18 and deuterium ratios trace where groundwater comes from — useful for managing wells in dry regions.\n- **Dating**: C-14 (organic remains up to ~50 000 years), K-40/Ar-40 (volcanic rocks — dating Ethiopian fossil sites), U-238/Pb-206 (oldest rocks).\n- **Industry**: Am-241 smoke detectors; gamma radiography; thickness gauges.\n- **Energy**: U-235 and Pu-239 fuel nuclear reactors."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Neutrons",
+      "formula": "N = A − Z",
+      "where": ""
+    },
+    {
+      "name": "Relative atomic mass",
+      "formula": "A_r = Σ(mass × %abundance) ÷ 100",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "Magnesium has isotopes ²⁴Mg (79%), ²⁵Mg (10%) and ²⁶Mg (11%). Calculate its relative atomic mass.",
+      "solution": "Aᵣ = (24 × 79 + 25 × 10 + 26 × 11) ÷ 100 = (1 896 + 250 + 286) ÷ 100 = 2 432 ÷ 100 = 24.32."
+    },
+    {
+      "question": "A sample of iodine-131 (half-life 8 days) has an activity of 1 600 counts/min. What is its activity after 32 days?",
+      "solution": "32 ÷ 8 = 4 half-lives → 1 600 × (1/2)⁴ = 100 counts/min."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-isotopes-fc1",
+      "front": "Atomic number",
+      "back": "Number of protons in the nucleus."
+    },
+    {
+      "id": "chemistry-isotopes-fc2",
+      "front": "Mass number",
+      "back": "Protons + neutrons."
+    },
+    {
+      "id": "chemistry-isotopes-fc3",
+      "front": "Number of neutrons",
+      "back": "A − Z."
+    },
+    {
+      "id": "chemistry-isotopes-fc4",
+      "front": "Isotopes",
+      "back": "Same element (same Z), different numbers of neutrons."
+    },
+    {
+      "id": "chemistry-isotopes-fc5",
+      "front": "Do isotopes have the same chemical properties?",
+      "back": "Yes, because they have the same electron arrangement."
+    },
+    {
+      "id": "chemistry-isotopes-fc6",
+      "front": "Relative atomic mass formula",
+      "back": "Σ(mass × abundance) ÷ 100."
+    },
+    {
+      "id": "chemistry-isotopes-fc7",
+      "front": "Number of electrons in Mg²⁺ (Z = 12)",
+      "back": "10."
+    },
+    {
+      "id": "chemistry-isotopes-fc8",
+      "front": "Half-life",
+      "back": "Time for half the radioactive nuclei to decay."
+    },
+    {
+      "id": "chemistry-isotopes-fc9",
+      "front": "Isotope used for dating organic remains",
+      "back": "Carbon-14."
+    }
+  ],
+  "questions": [
+    {
+      "text": "How many neutrons are in ²⁷₁₃Al?",
+      "options": {
+        "A": "14",
+        "B": "13",
+        "C": "27",
+        "D": "40"
+      },
+      "answer": "A",
+      "explanation": "27 − 13 = 14.",
+      "id": "chemistry-isotopes-q1"
+    },
+    {
+      "text": "Boron has 20% ¹⁰B and 80% ¹¹B. Its relative atomic mass is:",
+      "options": {
+        "A": "10.2",
+        "B": "10.5",
+        "C": "10.8",
+        "D": "11.0"
+      },
+      "answer": "C",
+      "explanation": "(10 × 20 + 11 × 80)/100 = 10.8.",
+      "id": "chemistry-isotopes-q2"
+    },
+    {
+      "text": "Which pair are isotopes?",
+      "options": {
+        "A": "¹⁴C and ¹⁴N",
+        "B": "¹²C and ¹⁴C",
+        "C": "O₂ and O₃",
+        "D": "Na and Na⁺"
+      },
+      "answer": "B",
+      "explanation": "Same atomic number (6), different mass numbers.",
+      "id": "chemistry-isotopes-q3"
+    },
+    {
+      "text": "How many electrons does S²⁻ have? (Z = 16)",
+      "options": {
+        "A": "14",
+        "B": "16",
+        "C": "18",
+        "D": "32"
+      },
+      "answer": "C",
+      "explanation": "It has gained 2 electrons: 16 + 2 = 18.",
+      "id": "chemistry-isotopes-q4"
+    },
+    {
+      "text": "Isotopes of an element differ in their number of:",
+      "options": {
+        "A": "protons",
+        "B": "electrons",
+        "C": "chemical properties",
+        "D": "neutrons"
+      },
+      "answer": "D",
+      "explanation": "Only the neutron number differs.",
+      "id": "chemistry-isotopes-q5"
+    },
+    {
+      "text": "Copper: ⁶³Cu (70%) and ⁶⁵Cu (30%). Aᵣ =",
+      "options": {
+        "A": "63.6",
+        "B": "64.0",
+        "C": "63.0",
+        "D": "64.4"
+      },
+      "answer": "A",
+      "explanation": "(4410 + 1950)/100.",
+      "id": "chemistry-isotopes-q6"
+    },
+    {
+      "text": "After 3 half-lives, the fraction of a radioisotope remaining is:",
+      "options": {
+        "A": "1/8",
+        "B": "1/3",
+        "C": "1/6",
+        "D": "1/9"
+      },
+      "answer": "A",
+      "explanation": "(1/2)³.",
+      "id": "chemistry-isotopes-q7"
+    },
+    {
+      "text": "Which radiation is stopped by a sheet of paper?",
+      "options": {
+        "A": "Beta",
+        "B": "Alpha",
+        "C": "Gamma",
+        "D": "X-rays"
+      },
+      "answer": "B",
+      "explanation": "Alpha.",
+      "id": "chemistry-isotopes-q8"
+    },
+    {
+      "text": "Cobalt-60 is used for:",
+      "options": {
+        "A": "dating fossils",
+        "B": "making fertiliser",
+        "C": "thyroid imaging only",
+        "D": "cancer radiotherapy"
+      },
+      "answer": "D",
+      "explanation": "Gamma source.",
+      "id": "chemistry-isotopes-q9"
+    },
+    {
+      "text": "Which instrument measures isotope abundances?",
+      "options": {
+        "A": "Thermometer",
+        "B": "Burette",
+        "C": "Mass spectrometer",
+        "D": "pH meter"
+      },
+      "answer": "C",
+      "explanation": "m/z.",
+      "id": "chemistry-isotopes-q10"
+    },
+    {
+      "id": "chemistry-isotopes-q11",
+      "text": "The atomic number of an element represents the number of:",
+      "options": {
+        "A": "Neutrons",
+        "B": "Protons",
+        "C": "Nucleons",
+        "D": "Protons and neutrons"
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-isotopes-q12",
+      "text": "The mass number of an atom is the total number of:",
+      "options": {
+        "A": "Protons and electrons",
+        "B": "Electrons and neutrons",
+        "C": "Protons and neutrons",
+        "D": "Only neutrons"
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-isotopes-q13",
+      "text": "Isotopes are atoms having:",
+      "options": {
+        "A": "Different atomic numbers",
+        "B": "Same mass numbers",
+        "C": "Same atomic numbers but different mass numbers",
+        "D": "Different numbers of protons"
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-isotopes-q14",
+      "text": "Which of the following is an example of isotopes?",
+      "options": {
+        "A": "¹²C and ¹⁴C",
+        "B": "²³Na and ²⁴Mg",
+        "C": "¹H and ⁴He",
+        "D": "¹⁶O and ²³Na"
+      },
+      "answer": "A",
+      "explanation": "Isotopes have the same atomic number but different mass numbers: carbon-12 and carbon-14.",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-isotopes-q15",
+      "text": "Isotopes have the same number of protons but different numbers of neutrons.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-isotopes-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q13.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-isotopes-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q14.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-isotopes-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q15.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-isotopes-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q16.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-isotopes-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q17.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-isotopes-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q18.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-isotopes-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q19.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-isotopes-q23",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q20.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-isotopes-q24",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q1.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-isotopes-q25",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q10.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-isotopes-q26",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q88.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-isotopes-q27",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q92.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-isotopes-q28",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q94.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-isotopes-q29",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q59.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-isotopes-q30",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q64.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-isotopes-q31",
+      "text": "The atomic mass of element A is 91 atomic mass unit. The only naturally occurring isotopes of element A are A-90 and A-94. The percent abundance in naturally occurring sample of element A are",
+      "options": {
+        "A": "31 % A-90 and 69 % A-94",
+        "B": "75 % A-90 and 25 % A-94",
+        "C": "69 % A-94 and 31 % A-90",
+        "D": "20 % A-94 and 80% A-90"
+      },
+      "answer": "B",
+      "explanation": "Let x be the fraction of A-90: 90x + 94(1 − x) = 91, so 94 − 4x = 91 and x = 0.75. That is 75% A-90 and 25% A-94.",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-isotopes-q32",
+      "text": "An element has three isotopes: Isotope 1: mass = 10 amu, abundance = 2% Isotope 2: mass = 20 amu, abundance = 95% Isotope 3: mass = 30 amu, abundance = 3% Which of the following is the most likely atomic mass for this element without any calculation?",
+      "options": {
+        "A": "About 23.00 amu, because it is the average mass of the isotopes.",
+        "B": "About 20.00 amu, because the heaviest isotopes is the most abundant.",
+        "C": "About 25.00 amu, because it's the median mass of the isotopes.",
+        "D": "About 10.00 amu, because the lightest isotope is the least abundant."
+      },
+      "answer": "B",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

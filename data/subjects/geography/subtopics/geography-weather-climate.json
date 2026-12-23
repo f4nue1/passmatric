@@ -1,0 +1,306 @@
+{
+  "id": "geography-weather-climate",
+  "summary": "The difference between weather and climate, elements of weather and climate, the instruments used to measure them, and the factors (controls) of climate.",
+  "keyPoints": [
+    "Weather is the day-to-day state of the atmosphere; climate is the average weather over a long period (usually 30+ years).",
+    "Elements: temperature, rainfall (precipitation), humidity, air pressure, wind, cloud cover and sunshine.",
+    "Instruments: thermometer (temperature), rain gauge (rainfall), barometer (pressure), hygrometer (humidity), wind vane (direction), anemometer (speed).",
+    "Controls of climate: latitude, altitude, distance from the sea, ocean currents, winds and pressure belts, and relief.",
+    "Temperature falls about 6.5 °C for every 1000 m rise in altitude (normal lapse rate)."
+  ],
+  "notes": [
+    {
+      "heading": "Rainfall types",
+      "body": "Convectional (strong heating causes rising air; common in the tropics), relief/orographic (air forced up mountains; windward side wet, leeward rain shadow dry), frontal/cyclonic (warm and cold air masses meet)."
+    },
+    {
+      "heading": "Pressure and winds",
+      "body": "Air moves from high to low pressure. Global pressure belts: equatorial low (ITCZ), subtropical highs, subpolar lows, polar highs. Trade winds blow towards the equator."
+    },
+    {
+      "heading": "Elements and instruments",
+      "body": "- **Temperature**: thermometer; maximum–minimum thermometer (Six's) kept in a **Stevenson screen** (white, louvred box 1.2 m above ground).\n- **Rainfall**: rain gauge.\n- **Air pressure**: barometer (mercury or aneroid); unit: millibars/hectopascals.\n- **Wind direction**: wind vane; **speed**: anemometer.\n- **Humidity**: hygrometer / wet-and-dry bulb thermometer.\n- **Sunshine**: Campbell–Stokes recorder.\n- **Clouds**: observed visually (cover in oktas).\n\nThe **National Meteorology Agency (NMA)** (now Ethiopian Meteorological Institute) collects and forecasts weather in Ethiopia."
+    },
+    {
+      "heading": "Temperature calculations",
+      "body": "- **Mean daily temperature** = (maximum + minimum) ÷ 2.\n- **Daily range** = maximum − minimum.\n- **Mean annual temperature** = sum of monthly means ÷ 12.\n- **Annual range** = highest monthly mean − lowest monthly mean.\n- **Lapse rate**: temperature falls about **6.5°C per 1000 m** rise (0.65°C per 100 m).\n\nExample: if Awash (about 900 m) is 28°C, a place at 2900 m would be about 28 − (2 × 6.5) = **15°C**."
+    },
+    {
+      "heading": "Factors controlling climate",
+      "body": "1. **Latitude**: angle of the sun's rays → temperature decreases toward the poles.\n2. **Altitude**: higher places are cooler (lapse rate).\n3. **Distance from the sea (continentality)**: coastal places have smaller temperature ranges.\n4. **Ocean currents**: warm currents warm coasts; cold currents (Benguela, Canary) cool coasts and create deserts.\n5. **Prevailing winds** and air masses.\n6. **Relief/aspect**: windward slopes get more rain; leeward slopes are in a **rain shadow**.\n7. **Vegetation and human activity** (urban heat islands)."
+    },
+    {
+      "heading": "Weather vs climate and the elements of weather",
+      "body": "**Weather** is the **day-to-day** (short-term) condition of the atmosphere at a particular place and time — e.g. 'It is cloudy and raining in Addis Ababa this afternoon.'\n\n**Climate** is the **average weather conditions** of a place over a **long period** — usually at least **30 years** (the WMO standard). E.g. 'Addis Ababa has a mild highland climate with a main rainy season from June to September.'\n\n**Elements of weather and climate** and the instruments used to measure them:\n- **Temperature** — **thermometer** (maximum and minimum thermometers; **Six's thermometer** records both); kept in a **Stevenson screen** (a white, louvred box about 1.2 m above the ground, shading instruments while allowing air flow).\n- **Rainfall (precipitation)** — **rain gauge**, measured in millimetres.\n- **Atmospheric pressure** — **barometer** (mercury or aneroid); **barograph** records continuously. Measured in **millibars (mb)** or hectopascals (hPa); average sea-level pressure ≈ **1013 mb**.\n- **Wind direction** — **wind vane**; **wind speed** — **anemometer** (in km/h, m/s or knots; the **Beaufort scale** estimates speed from effects, 0 = calm to 12 = hurricane).\n- **Humidity** (water vapour in the air) — **hygrometer** or **wet-and-dry bulb thermometer (psychrometer)**; **relative humidity** = (actual vapour content ÷ maximum the air can hold at that temperature) × 100%.\n- **Sunshine duration** — **Campbell–Stokes sunshine recorder** (a glass sphere burns a trace on a card).\n- **Cloud cover** — estimated in **oktas** (eighths of the sky covered); cloud types (cirrus, cumulus, stratus, nimbus).\n- **Evaporation** — evaporation pan.\n\n**Weather stations** record these elements regularly; in Ethiopia, the **Ethiopian Meteorology Institute** (formerly the National Meteorological Agency) operates stations, issues forecasts and seasonal outlooks, and provides early warnings for droughts and floods. **Satellites** and **weather radar** supplement ground observations.\n\n**Importance**: agriculture (planting dates), aviation, construction, health (malaria forecasting), water management, disaster preparedness and tourism."
+    },
+    {
+      "heading": "Temperature lapse rate and climate calculations",
+      "body": "**Temperature and altitude**: temperature **decreases with height** in the troposphere at an average **normal (environmental) lapse rate** of about **6.5°C per 1 000 m** (0.65°C per 100 m).\n- Reason: the atmosphere is heated mainly **from below** by the ground (terrestrial radiation); air at higher altitudes is **thinner** (lower pressure) and holds less heat.\n\n**Worked example 1**: Awash (about 900 m) has a mean temperature of 26°C. Estimate the temperature at Addis Ababa (about 2 400 m).\n- Height difference = 2 400 – 900 = 1 500 m.\n- Temperature drop = 1.5 × 6.5 = 9.75°C.\n- Estimated temperature ≈ 26 – 9.75 ≈ **16°C** — close to Addis Ababa's actual annual mean (about 16°C).\n\n**Worked example 2**: Ras Dashen (4 550 m) vs a lowland at 550 m with 30°C. Difference 4 000 m → drop 26°C → about **4°C** at the summit.\n\n**Temperature calculations**:\n- **Mean daily temperature** = (maximum + minimum) ÷ 2. E.g. max 24°C, min 10°C → mean **17°C**.\n- **Daily range** = maximum – minimum = **14°C**.\n- **Mean monthly temperature** = average of daily means for the month.\n- **Mean annual temperature** = sum of the 12 monthly means ÷ 12.\n- **Annual range of temperature** = mean of the hottest month – mean of the coldest month.\n\n**Example (12 monthly means for a highland station, °C)**: 16, 17, 18, 18, 18, 17, 15, 15, 16, 16, 15, 15 → sum = 196 → mean annual ≈ **16.3°C**; annual range = 18 – 15 = **3°C**.\n\n**Key pattern for Ethiopia**: because it is in the **tropics**, the **annual range is small** (often 2–5°C — the sun is high all year), but the **daily (diurnal) range** can be **large** (often 10–15°C or more), especially in the dry season with clear skies (hot days, cold nights). The **coldest months** in the highlands are often the rainy months of **July–August** (cloud cover) or **December–January** (clear nights), and the hottest months are usually **March–May** before the main rains.\n\n**Rainfall calculations**:\n- **Total annual rainfall** = sum of the 12 monthly totals.\n- **Mean monthly rainfall** = annual total ÷ 12.\n- **Percentage of annual rainfall** falling in a season — e.g. if June–September brings 900 mm of 1 200 mm, that is **75%** — showing the dominance of the *kiremt* rains."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Mean daily temperature",
+      "formula": "(Tmax + Tmin) / 2",
+      "where": ""
+    },
+    {
+      "name": "Lapse rate",
+      "formula": "≈ 6.5°C per 1000 m",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "Daily maximum is 26°C and minimum 10°C. Find the mean daily temperature and the daily range.",
+      "solution": "Mean = (26 + 10)/2 = 18°C. Range = 26 − 10 = 16°C."
+    },
+    {
+      "question": "Gondar (2130 m) has a temperature of 20°C. Estimate the temperature on Ras Dashen (4550 m).",
+      "solution": "Height difference = 4550 − 2130 = 2420 m.\nDrop = 2.42 × 6.5 ≈ 15.7°C.\nTemperature ≈ 20 − 15.7 ≈ 4.3°C."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "geography-weather-climate-fc1",
+      "front": "Weather vs climate",
+      "back": "Weather: short-term; climate: long-term average."
+    },
+    {
+      "id": "geography-weather-climate-fc2",
+      "front": "Instrument for air pressure",
+      "back": "Barometer."
+    },
+    {
+      "id": "geography-weather-climate-fc3",
+      "front": "Instrument for wind speed",
+      "back": "Anemometer."
+    },
+    {
+      "id": "geography-weather-climate-fc4",
+      "front": "Instrument for humidity",
+      "back": "Hygrometer."
+    },
+    {
+      "id": "geography-weather-climate-fc5",
+      "front": "Normal lapse rate",
+      "back": "About 6.5 °C per 1000 m."
+    },
+    {
+      "id": "geography-weather-climate-fc6",
+      "front": "Relief (orographic) rainfall",
+      "back": "Rain formed when moist air is forced up a mountain."
+    },
+    {
+      "id": "geography-weather-climate-fc7",
+      "front": "Rain shadow",
+      "back": "Dry leeward side of a mountain."
+    },
+    {
+      "id": "geography-weather-climate-fc8",
+      "front": "Stevenson screen",
+      "back": "White louvred box holding thermometers."
+    },
+    {
+      "id": "geography-weather-climate-fc9",
+      "front": "Anemometer",
+      "back": "Measures wind speed."
+    },
+    {
+      "id": "geography-weather-climate-fc10",
+      "front": "Hygrometer",
+      "back": "Measures humidity."
+    },
+    {
+      "id": "geography-weather-climate-fc11",
+      "front": "Effect of a cold ocean current",
+      "back": "Cools the coast and reduces rainfall."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which instrument measures rainfall?",
+      "options": {
+        "A": "Rain gauge",
+        "B": "Barometer",
+        "C": "Anemometer",
+        "D": "Hygrometer"
+      },
+      "answer": "A",
+      "explanation": "Rain gauge.",
+      "id": "geography-weather-climate-q1"
+    },
+    {
+      "text": "If the temperature at sea level is 30 °C, what is it at 2000 m (normal lapse rate)?",
+      "options": {
+        "A": "24 °C",
+        "B": "10 °C",
+        "C": "36.5 °C",
+        "D": "17 °C"
+      },
+      "answer": "D",
+      "explanation": "30 − 2 × 6.5.",
+      "id": "geography-weather-climate-q2"
+    },
+    {
+      "text": "Climate is best described as:",
+      "options": {
+        "A": "today's weather",
+        "B": "average weather over a long period",
+        "C": "one day's rainfall",
+        "D": "a storm"
+      },
+      "answer": "B",
+      "explanation": "30+ years average.",
+      "id": "geography-weather-climate-q3"
+    },
+    {
+      "text": "Rain formed when moist air rises over mountains is:",
+      "options": {
+        "A": "convectional",
+        "B": "frontal",
+        "C": "relief (orographic)",
+        "D": "cyclonic only"
+      },
+      "answer": "C",
+      "explanation": "Relief rainfall.",
+      "id": "geography-weather-climate-q4"
+    },
+    {
+      "text": "Which factor explains why Addis Ababa is cooler than Gambella?",
+      "options": {
+        "A": "Latitude",
+        "B": "Ocean currents",
+        "C": "Altitude",
+        "D": "Distance from the sea"
+      },
+      "answer": "C",
+      "explanation": "Addis Ababa is much higher.",
+      "id": "geography-weather-climate-q5"
+    },
+    {
+      "text": "Max 30°C, min 14°C. The mean daily temperature is:",
+      "options": {
+        "A": "16°C",
+        "B": "44°C",
+        "C": "8°C",
+        "D": "22°C"
+      },
+      "answer": "D",
+      "explanation": "44/2.",
+      "id": "geography-weather-climate-q6"
+    },
+    {
+      "text": "A place 2000 m higher than one at 25°C will be about:",
+      "options": {
+        "A": "12°C",
+        "B": "18.5°C",
+        "C": "38°C",
+        "D": "6°C"
+      },
+      "answer": "A",
+      "explanation": "25 − 13.",
+      "id": "geography-weather-climate-q7"
+    },
+    {
+      "text": "Wind speed is measured with a(n):",
+      "options": {
+        "A": "wind vane",
+        "B": "barometer",
+        "C": "anemometer",
+        "D": "hygrometer"
+      },
+      "answer": "C",
+      "explanation": "Anemometer.",
+      "id": "geography-weather-climate-q8"
+    },
+    {
+      "text": "Coastal places have a ___ annual temperature range than inland places.",
+      "options": {
+        "A": "larger",
+        "B": "equal",
+        "C": "smaller",
+        "D": "random"
+      },
+      "answer": "C",
+      "explanation": "Maritime effect.",
+      "id": "geography-weather-climate-q9"
+    },
+    {
+      "text": "The dry side of a mountain range is the:",
+      "options": {
+        "A": "leeward side (rain shadow)",
+        "B": "windward side",
+        "C": "summit",
+        "D": "valley"
+      },
+      "answer": "A",
+      "explanation": "Rain shadow.",
+      "id": "geography-weather-climate-q10"
+    },
+    {
+      "id": "geography-weather-climate-q11",
+      "text": "If the altitude of a mountain is 3500 metres above sea level and the temperature at sea level is 25°C, what will be the expected temperature at the top of the mountain?",
+      "options": {
+        "A": "4°C",
+        "B": "10°C",
+        "C": "2.6°C",
+        "D": "11°C"
+      },
+      "answer": "C",
+      "explanation": "Temperature falls by about 6.4°C for every 1000 m (normal lapse rate). 3.5 × 6.4 = 22.4°C, so 25 − 22.4 = 2.6°C.",
+      "source": "Geography Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "geography-weather-climate-q12",
+      "text": "Why does the interior continents (inland areas) are high temperature extremes than coastal locations? Due to:",
+      "options": {
+        "A": "High influence of maritime air.",
+        "B": "Low influence of maritime air.",
+        "C": "Short distance from water bodies.",
+        "D": "Higher solar radiation receiving."
+      },
+      "answer": "B",
+      "source": "Geography Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "geography-weather-climate-q13",
+      "text": "Why does tropical deserts are mostly hot during the day and cold at the night?",
+      "options": {
+        "A": "Dense vegetation cover",
+        "B": "Low cloud cover",
+        "C": "High humidity",
+        "D": "High cloud cover"
+      },
+      "answer": "B",
+      "source": "Geography Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "geography-weather-climate-q14",
+      "text": "Which type of cloud formation is most commonly related with intense rainfall, lightning, and thunderstorms in various regions?",
+      "options": {
+        "A": "Cirrus",
+        "B": "Cumulus",
+        "C": "Nimbostratus",
+        "D": "Cumulonimbus"
+      },
+      "answer": "D",
+      "source": "Geography Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "geography-weather-climate-q15",
+      "context": "Questions 84–87 are based on the climate data of a hypothetical region in the table.",
+      "text": "Which station exhibits the highest annual range of temperature based on the climatic data?",
+      "image": "assets/images/questions/geography/geography-model-2017-oeb-climate-table.png",
+      "options": {
+        "A": "Station I",
+        "B": "Station III",
+        "C": "Station IV",
+        "D": "Station II"
+      },
+      "answer": "B",
+      "explanation": "Annual range = warmest month − coldest month. I: 27 − 26 = 1°C; II: 35 − 25 = 10°C; III: 23 − 11 = 12°C; IV: 34 − 24 = 10°C. Station III has the largest range.",
+      "source": "Geography Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

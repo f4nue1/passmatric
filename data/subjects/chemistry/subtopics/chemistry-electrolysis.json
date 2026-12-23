@@ -1,0 +1,386 @@
+{
+  "id": "chemistry-electrolysis",
+  "summary": "Electrolytic cells, electrolysis of molten and aqueous compounds, and predicting the products.",
+  "keyPoints": [
+    "Electrolysis uses electrical energy to drive a non-spontaneous redox reaction.",
+    "Electrolytes conduct when molten or dissolved because their ions can move.",
+    "In an electrolytic cell the anode is positive (oxidation) and the cathode is negative (reduction).",
+    "Molten salts: the metal forms at the cathode and the non-metal at the anode (molten NaCl → Na + Cl₂).",
+    "Aqueous solutions: the less reactive cation is discharged at the cathode; at the anode, halides give halogens (if concentrated), otherwise water gives O₂."
+  ],
+  "notes": [
+    {
+      "heading": "Molten electrolytes",
+      "body": "Molten PbBr₂: cathode Pb²⁺ + 2e⁻ → Pb; anode 2Br⁻ → Br₂ + 2e⁻ (brown vapour)."
+    },
+    {
+      "heading": "Aqueous electrolytes",
+      "body": "• Dilute H₂SO₄ (acidified water): H₂ at cathode, O₂ at anode, volume ratio 2 : 1.\n• Concentrated NaCl (brine): H₂ at cathode, Cl₂ at anode, NaOH left in solution (the chlor-alkali process).\n• CuSO₄ with inert electrodes: Cu at cathode, O₂ at anode, solution becomes acidic and loses its blue colour.\n• CuSO₄ with copper electrodes: the copper anode dissolves and copper deposits on the cathode (used to purify copper)."
+    },
+    {
+      "heading": "Electrolytic vs voltaic cells",
+      "body": "Voltaic: spontaneous, makes electricity, anode negative. Electrolytic: non-spontaneous, uses electricity, anode positive. In both, oxidation happens at the anode."
+    },
+    {
+      "heading": "Predicting products of electrolysis",
+      "body": "**Electrolysis**: using electricity to decompose an **electrolyte** (ionic compound, molten or dissolved).\n- **Cathode** (negative): **reduction** — cations gain electrons.\n- **Anode** (positive): **oxidation** — anions lose electrons. ('**An Ox, Red Cat**')\n\n**Molten electrolytes**: products are the elements.\n- Molten PbBr₂: cathode Pb²⁺ + 2e⁻ → Pb; anode 2Br⁻ → Br₂ + 2e⁻.\n\n**Aqueous electrolytes** — water can also be electrolysed:\n- **At the cathode**: the **less reactive** species is discharged. If the metal is **below hydrogen** (Cu, Ag), the metal is deposited; if **above** (Na, K, Mg, Al), **H₂** is produced (2H₂O + 2e⁻ → H₂ + 2OH⁻).\n- **At the anode** (inert electrodes): **halide** ions are discharged if **concentrated** (Cl₂, Br₂, I₂); otherwise (sulfate, nitrate, dilute halide), **O₂** is produced (2H₂O → O₂ + 4H⁺ + 4e⁻).\n\n**Examples (inert electrodes)**:\n- Dilute H₂SO₄: H₂ at cathode, O₂ at anode (volume ratio **2 : 1**).\n- Concentrated NaCl (**brine**): H₂ at cathode, Cl₂ at anode, NaOH left in solution — the **chlor-alkali** process.\n- CuSO₄(aq): Cu at cathode, O₂ at anode; blue colour fades."
+    },
+    {
+      "heading": "Active electrodes and applications",
+      "body": "**Active (reactive) electrodes** take part in the reaction.\n- CuSO₄(aq) with **copper electrodes**: the copper **anode dissolves** (Cu → Cu²⁺ + 2e⁻) and copper is **deposited at the cathode**; the solution's colour stays the same.\n- This is used to **purify copper**: impure copper as anode, pure copper as cathode; impurities fall as **anode sludge** (may contain silver and gold).\n\n**Applications**:\n- **Extraction of reactive metals**: aluminium (from Al₂O₃ dissolved in molten **cryolite** to lower the melting point), sodium, magnesium.\n- **Electroplating**: coating objects with a thin layer of metal (silver, chromium, nickel) for appearance and corrosion protection. The object is the **cathode**; the plating metal is the **anode**; the electrolyte contains ions of the plating metal.\n- **Chlor-alkali industry**: Cl₂ (water treatment, PVC, bleach), NaOH (soap, paper), H₂.\n- **Anodising** aluminium to thicken its protective oxide layer.\n\n**Electrolytic vs voltaic cells**: electrolytic cells use electrical energy to drive non-spontaneous reactions; voltaic cells produce electricity from spontaneous reactions."
+    },
+    {
+      "heading": "Electrolysis of brine, copper purification and worked predictions",
+      "body": "**Rules for aqueous solutions (inert electrodes)**:\n- **Cathode (−)**: the **less reactive** of the metal ion or H⁺ is reduced. Metals above hydrogen in the reactivity series (K, Na, Ca, Mg, Al, Zn*) → **hydrogen gas**; metals below (Cu, Ag) → the **metal** is deposited.\n- **Anode (+)**: halide ions (Cl⁻, Br⁻, I⁻) in **concentrated** solution → the **halogen**; otherwise (sulfate, nitrate, dilute halides) → **oxygen** from water/OH⁻.\n\n**Predictions**:\n- **Dilute H₂SO₄**: cathode H₂, anode O₂ (2 : 1 by volume) — effectively the electrolysis of water.\n- **CuSO₄ (carbon electrodes)**: cathode copper (pink deposit), anode O₂; the solution loses its blue colour and becomes acidic.\n- **Concentrated NaCl (brine)**: cathode H₂, anode Cl₂; NaOH remains in solution.\n- **Molten PbBr₂**: cathode lead, anode bromine (brown vapour).\n\n**Chlor-alkali industry (brine electrolysis)**: produces three valuable products:\n- **Chlorine**: water treatment, PVC plastics, bleach, disinfectants, pesticides.\n- **Hydrogen**: margarine, ammonia, fuel.\n- **Sodium hydroxide**: soap, paper, textiles, aluminium extraction.\n- A membrane cell keeps Cl₂ and NaOH apart (they would react to form bleach).\n\n**Purifying copper**: the **impure copper** is the **anode**, a thin sheet of **pure copper** is the **cathode**, and the electrolyte is CuSO₄ solution.\n- Anode: Cu → Cu²⁺ + 2e⁻ (the anode dissolves).\n- Cathode: Cu²⁺ + 2e⁻ → Cu (pure copper, 99.99%, builds up).\n- Impurities fall as **anode sludge**, which contains valuable silver and gold.\n- The concentration of the electrolyte stays constant.\n\n**Aluminium extraction**: Al₂O₃ dissolved in molten **cryolite** (lowers the melting point from ~2 050°C to ~950°C, saving energy); Al³⁺ + 3e⁻ → Al at the cathode; O₂ at the carbon anodes, which burn away (C + O₂ → CO₂) and must be replaced. Huge amounts of electricity are needed — usually near cheap hydroelectric power."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-electrolysis-fc1",
+      "front": "Electrolysis",
+      "back": "Decomposition of an electrolyte by passing electric current."
+    },
+    {
+      "id": "chemistry-electrolysis-fc2",
+      "front": "Charge of the cathode in electrolysis",
+      "back": "Negative."
+    },
+    {
+      "id": "chemistry-electrolysis-fc3",
+      "front": "Products of molten NaCl electrolysis",
+      "back": "Sodium at the cathode, chlorine at the anode."
+    },
+    {
+      "id": "chemistry-electrolysis-fc4",
+      "front": "Products of electrolysis of brine",
+      "back": "H₂ (cathode), Cl₂ (anode), NaOH in solution."
+    },
+    {
+      "id": "chemistry-electrolysis-fc5",
+      "front": "Volume ratio H₂ : O₂ when electrolysing water",
+      "back": "2 : 1."
+    },
+    {
+      "id": "chemistry-electrolysis-fc6",
+      "front": "How is copper purified?",
+      "back": "Electrolysis with an impure copper anode and pure copper cathode in CuSO₄."
+    },
+    {
+      "id": "chemistry-electrolysis-fc7",
+      "front": "Electrolyte",
+      "back": "A substance that conducts electricity when molten or dissolved, and is decomposed by it."
+    },
+    {
+      "id": "chemistry-electrolysis-fc8",
+      "front": "Reaction at the cathode",
+      "back": "Reduction."
+    },
+    {
+      "id": "chemistry-electrolysis-fc9",
+      "front": "Products of electrolysing concentrated brine",
+      "back": "H₂ (cathode), Cl₂ (anode), NaOH (solution)."
+    },
+    {
+      "id": "chemistry-electrolysis-fc10",
+      "front": "Electrolysis of dilute H₂SO₄ gas ratio",
+      "back": "H₂ : O₂ = 2 : 1."
+    },
+    {
+      "id": "chemistry-electrolysis-fc11",
+      "front": "Object to be electroplated is the",
+      "back": "Cathode."
+    },
+    {
+      "id": "chemistry-electrolysis-fc12",
+      "front": "Why cryolite is used in Al extraction",
+      "back": "Lowers the melting point of Al₂O₃."
+    }
+  ],
+  "questions": [
+    {
+      "text": "In the electrolysis of molten lead(II) bromide, what forms at the cathode?",
+      "options": {
+        "A": "Bromine",
+        "B": "Hydrogen",
+        "C": "Lead",
+        "D": "Oxygen"
+      },
+      "answer": "C",
+      "explanation": "Pb²⁺ ions gain electrons.",
+      "id": "chemistry-electrolysis-q1"
+    },
+    {
+      "text": "Electrolysis of concentrated sodium chloride solution gives at the anode:",
+      "options": {
+        "A": "chlorine",
+        "B": "sodium",
+        "C": "hydrogen",
+        "D": "oxygen"
+      },
+      "answer": "A",
+      "explanation": "Concentrated Cl⁻ is discharged.",
+      "id": "chemistry-electrolysis-q2"
+    },
+    {
+      "text": "Why can't solid NaCl be electrolysed?",
+      "options": {
+        "A": "It has no ions",
+        "B": "It is covalent",
+        "C": "It is a metal",
+        "D": "Its ions cannot move"
+      },
+      "answer": "D",
+      "explanation": "Ions must be free to move to the electrodes.",
+      "id": "chemistry-electrolysis-q3"
+    },
+    {
+      "text": "When copper sulphate solution is electrolysed with copper electrodes, the anode:",
+      "options": {
+        "A": "gets heavier",
+        "B": "gives off oxygen",
+        "C": "dissolves",
+        "D": "turns blue"
+      },
+      "answer": "C",
+      "explanation": "Cu → Cu²⁺ + 2e⁻.",
+      "id": "chemistry-electrolysis-q4"
+    },
+    {
+      "text": "In an electrolytic cell, reduction occurs at the:",
+      "options": {
+        "A": "anode",
+        "B": "salt bridge",
+        "C": "power supply",
+        "D": "cathode"
+      },
+      "answer": "D",
+      "explanation": "Cations gain electrons at the cathode.",
+      "id": "chemistry-electrolysis-q5"
+    },
+    {
+      "text": "In the electrolysis of molten NaCl, the product at the cathode is:",
+      "options": {
+        "A": "chlorine",
+        "B": "sodium",
+        "C": "hydrogen",
+        "D": "oxygen"
+      },
+      "answer": "B",
+      "explanation": "Na⁺ reduced.",
+      "id": "chemistry-electrolysis-q6"
+    },
+    {
+      "text": "In the electrolysis of aqueous NaCl (dilute), the gas at the cathode is:",
+      "options": {
+        "A": "H₂",
+        "B": "Cl₂",
+        "C": "O₂",
+        "D": "Na"
+      },
+      "answer": "A",
+      "explanation": "Na above H.",
+      "id": "chemistry-electrolysis-q7"
+    },
+    {
+      "text": "In copper purification, the impure copper is the:",
+      "options": {
+        "A": "cathode",
+        "B": "electrolyte",
+        "C": "anode",
+        "D": "salt bridge"
+      },
+      "answer": "C",
+      "explanation": "Dissolves.",
+      "id": "chemistry-electrolysis-q8"
+    },
+    {
+      "text": "Oxidation occurs at the:",
+      "options": {
+        "A": "cathode",
+        "B": "electrolyte",
+        "C": "voltmeter",
+        "D": "anode"
+      },
+      "answer": "D",
+      "explanation": "An Ox.",
+      "id": "chemistry-electrolysis-q9"
+    },
+    {
+      "text": "Electrolysis of CuSO₄ with inert electrodes produces at the anode:",
+      "options": {
+        "A": "copper",
+        "B": "oxygen",
+        "C": "hydrogen",
+        "D": "sulfur"
+      },
+      "answer": "B",
+      "explanation": "Sulfate not discharged.",
+      "id": "chemistry-electrolysis-q10"
+    },
+    {
+      "text": "During electroplating a spoon with silver, the anode is made of:",
+      "options": {
+        "A": "silver",
+        "B": "the spoon",
+        "C": "carbon",
+        "D": "copper"
+      },
+      "answer": "A",
+      "explanation": "Plating metal.",
+      "id": "chemistry-electrolysis-q11"
+    },
+    {
+      "id": "chemistry-electrolysis-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q80.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-electrolysis-q13",
+      "text": "Which of the following compound would have the same electrolysis of water",
+      "options": {
+        "A": "Concentrated NaCl (aq)",
+        "B": "Diluted HCl (aq)",
+        "C": "Molten Al2O3",
+        "D": "Concentrated NaCl"
+      },
+      "answer": "B",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-electrolysis-q14",
+      "text": "Which of the following is TRUE about metallic conductors?",
+      "options": {
+        "A": "There is flow of electrical energy and transfer of matter",
+        "B": "Electrical conduction through metals does bring about chemical transformations",
+        "C": "Free and mobile electrons of the metallic atoms are responsible for electrical conductance",
+        "D": "Conductivity of metal increases with increase in temperature"
+      },
+      "answer": "C",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-electrolysis-q15",
+      "text": "A For the electrolysis of aqueous copper (II) sulfate, which of the following statements is correct?",
+      "options": {
+        "A": "Cu and O2 are produced in mol ratio of 1:1",
+        "B": "H2 and O2 are produced in mol ratio of 1:1",
+        "C": "H2 and O2 are produced in a mol ratio of 2:1",
+        "D": "Cu and O2 are produced in a mol ratio of 2:1"
+      },
+      "answer": "D",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-electrolysis-q16",
+      "text": "Given the challenges of corrosion in metal products, evaluate the effectiveness of electroplating in preventing rust formation compared to other protective methods used in the manufacturing industry.",
+      "options": {
+        "A": "Electroplating is the most effective method that forms durable protective coating on metals.",
+        "B": "Electroplating is less effective than galvanization because it requires more maintenance.",
+        "C": "Electroplating is ineffective in preventing rust formation at extreme temperatures.",
+        "D": "Electroplating is only effective when metals are combined with nonmetals."
+      },
+      "answer": "A",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-electrolysis-q17",
+      "text": "During the electrolysis of an aqueous solution, what type of chemical reaction occurs at the anode?",
+      "options": {
+        "A": "Reduction",
+        "B": "Oxidation",
+        "C": "Neutralization",
+        "D": "Precipitation"
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-electrolysis-q18",
+      "text": "Suppose that you want to electroplate a spoon made of iron with gold. Which one of the following arrangements will make the process work out correctly?",
+      "options": {
+        "A": "The electrolyte should be made of any soluble salt of iron",
+        "B": "The spoon should be made the cathode of a cell",
+        "C": "The electrolyte can be prepared from any soluble salt of metals",
+        "D": "The cell should be constructed as a simple galvanic cell"
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-electrolysis-q19",
+      "text": "When an aqueous solution of magnesium chloride (MgCl2) is electrolyzed using inert electrodes, H2 gas is produced at the cathode instead of magnesium metal. Which of the following best explains this observation?",
+      "options": {
+        "A": "Magnesium metal reacts spontaneously with water to form H2.",
+        "B": "Water is present in a much higher concentration than Mg2+ ions.",
+        "C": "The reduction potential of water is less negative than that of Mg2+ ions.",
+        "D": "MgCl2 is a weak electrolyte and does not provide enough Mg2+ ions for reduction."
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-electrolysis-q20",
+      "text": "In the electrolytic refining of crude copper, what substance is typically formed and collected at the cathode?",
+      "options": {
+        "A": "Impure copper",
+        "B": "Anode sludge",
+        "C": "Pure copper",
+        "D": "Copper sulfate solution"
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-electrolysis-q21",
+      "text": "Why is the Hall's process for aluminum production performed with molten cryolite (Na3AlF6) as a solvent, rather than simply melting alumina (Al2O3) itself?",
+      "options": {
+        "A": "Cryolite lowers significantly the melting point of alumina.",
+        "B": "Cryolite reacts with aluminum to make it stronger.",
+        "C": "Cryolite acts as a catalyst, speeding up the reduction of alumina.",
+        "D": "Cryolite prevents the carbon electrodes from being consumed."
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-electrolysis-q22",
+      "text": "A concentration cell is constructed by placing identical Cu electrodes in two Cu2+ solutions. If the concentrations of the two Cu2+ solutions are 1.0 M and 0.0020 M, calculate the potential of the cell.",
+      "options": {
+        "A": "0.080 V",
+        "B": "1.2 V",
+        "C": "0.030 V",
+        "D": "1.0 V"
+      },
+      "answer": "A",
+      "explanation": "E = (0.0592/2) × log(1.0/0.0020) = 0.0296 × 2.70 ≈ 0.080 V.",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-electrolysis-q23",
+      "text": "A solution in an electrolytic cell contains Cu2+ (Eo=0.34V), Ag+(Eo=0.80V), and Zn2+ (Eo=-0.76V). If the voltage is initially very low and slowly increased, in which order will the metals be plated out onto the cathode?",
+      "options": {
+        "A": "Zn2+ > Cu2+ > Ag+",
+        "B": "Cu2+ > Zn2+ > Ag+",
+        "C": "Ag+ > Zn2+ > Cu2+",
+        "D": "Ag+ > Cu2+ > Zn2+"
+      },
+      "answer": "D",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

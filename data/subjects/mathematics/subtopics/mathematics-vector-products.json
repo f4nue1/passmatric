@@ -1,0 +1,271 @@
+{
+  "id": "mathematics-vector-products",
+  "summary": "The scalar (dot) product, angle between vectors, perpendicular vectors, projections, and the vector (cross) product with applications.",
+  "keyPoints": [
+    "u · v = u₁v₁ + u₂v₂ (+ u₃v₃) = |u||v| cos θ.",
+    "cos θ = (u · v)/(|u||v|); u ⊥ v ⇔ u · v = 0.",
+    "Scalar projection of u on v = (u · v)/|v|.",
+    "Cross product (3D) u × v is perpendicular to both; |u × v| = |u||v| sin θ.",
+    "|u × v| = area of the parallelogram formed by u and v; half of it is the triangle's area."
+  ],
+  "notes": [
+    {
+      "heading": "Examples",
+      "body": "u = (1, 2), v = (3, −1): u · v = 3 − 2 = 1; |u| = √5, |v| = √10; cos θ = 1/√50.\n(2, 3) · (3, −2) = 0, so they are perpendicular."
+    },
+    {
+      "heading": "Cross product formula",
+      "body": "u × v = (u₂v₃ − u₃v₂, u₃v₁ − u₁v₃, u₁v₂ − u₂v₁). i × j = k, j × k = i, k × i = j; v × u = −(u × v).\nWork done = F · d (physics application)."
+    },
+    {
+      "heading": "Dot (scalar) product",
+      "body": "**a** · **b** = |**a**||**b**| cos θ = a₁b₁ + a₂b₂ (+ a₃b₃).\n- Result is a **scalar**.\n- **a** · **b** = 0 ⟺ **perpendicular** (for non-zero vectors).\n- **a** · **a** = |**a**|².\n- **Angle between vectors**: cos θ = (**a** · **b**)/(|**a**||**b**|).\n- **Projection** of **a** onto **b**: (**a** · **b**)/|**b**| (scalar projection).\n\nExample: **a** = (1, 2), **b** = (3, 1): **a** · **b** = 5; |**a**| = √5, |**b**| = √10; cos θ = 5/√50 = 1/√2 → **θ = 45°**.\n\nWork done W = **F** · **d**."
+    },
+    {
+      "heading": "Cross (vector) product (3D)",
+      "body": "**a** × **b** = (a₂b₃ − a₃b₂, a₃b₁ − a₁b₃, a₁b₂ − a₂b₁).\n- Result is a **vector perpendicular** to both **a** and **b** (right-hand rule).\n- |**a** × **b**| = |**a**||**b**| sin θ = **area of the parallelogram** formed by **a** and **b**; triangle area = ½|**a** × **b**|.\n- **a** × **b** = −(**b** × **a**) (not commutative).\n- **a** × **b** = **0** ⟺ parallel.\n- **i** × **j** = **k**, **j** × **k** = **i**, **k** × **i** = **j**."
+    },
+    {
+      "heading": "Dot product: computing and using angles",
+      "body": "**Dot (scalar) product**: u · v = |u||v| cos θ = u₁v₁ + u₂v₂ (+ u₃v₃ in 3D). The result is a **number**.\n\n**Examples**:\n- (3, 4) · (2, −1) = 6 − 4 = 2.\n- (1, 2, −2) · (3, 0, 4) = 3 + 0 − 8 = −5.\n\n**Angle between vectors**: cos θ = (u · v)/(|u||v|).\n- u = (1, 1), v = (1, 0): cos θ = 1/(√2 × 1) → θ = **45°**.\n- u = (2, 3), v = (−3, 2): u · v = 0 → θ = **90°**.\n\n**Interpreting the sign**: u · v > 0 → acute angle; = 0 → perpendicular; < 0 → obtuse.\n\n**Perpendicular test**: find k so that (k, 2) ⟂ (3, −6): 3k − 12 = 0 → **k = 4**.\n\n**Properties**: u · v = v · u; u · (v + w) = u · v + u · w; v · v = |v|²; i · i = 1, i · j = 0.\n\n**Projection**: the scalar projection of u onto v is (u · v)/|v|; the vector projection is [(u · v)/|v|²] v. Projection of (4, 2) onto (3, 0): scalar 4, vector (4, 0).\n\n**Work done**: W = F · d. A force (5, 2) N moves an object along (3, 4) m: W = 15 + 8 = **23 J**.\n\n**Expanding**: |u + v|² = |u|² + 2u · v + |v|². If |u| = 3, |v| = 4 and u · v = 6, then |u + v| = √(9 + 12 + 16) = √37."
+    },
+    {
+      "heading": "Cross product: areas, normals and volumes",
+      "body": "**Cross (vector) product** (3D only): u × v is a **vector perpendicular to both** u and v, with magnitude |u||v| sin θ and direction by the **right-hand rule**.\n\n**Determinant formula**: for u = (u₁, u₂, u₃) and v = (v₁, v₂, v₃):\nu × v = (u₂v₃ − u₃v₂, u₃v₁ − u₁v₃, u₁v₂ − u₂v₁).\n\n**Example**: (1, 2, 3) × (4, 5, 6) = (2·6 − 3·5, 3·4 − 1·6, 1·5 − 2·4) = **(−3, 6, −3)**. Check: (−3, 6, −3) · (1, 2, 3) = −3 + 12 − 9 = 0 ✓.\n\n**Properties**:\n- u × v = −(v × u) (**not** commutative).\n- u × u = 0; parallel vectors have cross product 0.\n- i × j = k, j × k = i, k × i = j; reversing the order gives the negatives.\n\n**Area of a parallelogram** with sides u and v = |u × v|. **Area of a triangle** = ½|u × v|.\n- Triangle A(0, 0, 0), B(2, 0, 0), C(0, 3, 0): AB→ × AC→ = (0, 0, 6) → area = **3** (matches ½ × 2 × 3).\n- In 2D, for (a, b) and (c, d), the parallelogram area is |ad − bc|.\n\n**Normal vector to a plane** through three points = AB→ × AC→.\n\n**Volume of a parallelepiped** = |u · (v × w)| (the scalar triple product). If it is 0, the three vectors are **coplanar**.\n\n**Torque** τ = r × F. A force (0, 10, 0) N at r = (0.5, 0, 0) m gives τ = (0, 0, 5) N·m.\n\n**Dot vs cross**: dot gives a scalar and uses cos θ (measures alignment); cross gives a vector and uses sin θ (measures perpendicularity and area)."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Dot product",
+      "formula": "u · v = |u||v| cos θ",
+      "where": ""
+    },
+    {
+      "name": "Projection",
+      "formula": "comp_v u = (u · v)/|v|",
+      "where": ""
+    },
+    {
+      "name": "Cross product magnitude",
+      "formula": "|u × v| = |u||v| sin θ",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "Find the angle between a = (2, 0) and b = (1, √3).",
+      "solution": "a · b = 2. |a| = 2, |b| = 2. cos θ = 2/4 = 1/2 → θ = 60°."
+    },
+    {
+      "question": "a = (1, 0, 2), b = (0, 3, 1). Find a × b and the area of the parallelogram they form.",
+      "solution": "a × b = (0×1 − 2×3, 2×0 − 1×1, 1×3 − 0×0) = (−6, −1, 3).\nArea = √(36 + 1 + 9) = √46."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-vector-products-fc1",
+      "front": "Dot product formula",
+      "back": "u₁v₁ + u₂v₂ = |u||v| cos θ."
+    },
+    {
+      "id": "mathematics-vector-products-fc2",
+      "front": "Perpendicular vectors",
+      "back": "Dot product equals 0."
+    },
+    {
+      "id": "mathematics-vector-products-fc3",
+      "front": "Angle between vectors",
+      "back": "cos θ = (u · v)/(|u||v|)."
+    },
+    {
+      "id": "mathematics-vector-products-fc4",
+      "front": "Scalar projection of u on v",
+      "back": "(u · v)/|v|."
+    },
+    {
+      "id": "mathematics-vector-products-fc5",
+      "front": "Magnitude of u × v",
+      "back": "|u||v| sin θ."
+    },
+    {
+      "id": "mathematics-vector-products-fc6",
+      "front": "Area of a parallelogram from vectors",
+      "back": "|u × v|."
+    },
+    {
+      "id": "mathematics-vector-products-fc7",
+      "front": "i × j",
+      "back": "k."
+    },
+    {
+      "id": "mathematics-vector-products-fc8",
+      "front": "a · b in components",
+      "back": "a₁b₁ + a₂b₂ + a₃b₃."
+    },
+    {
+      "id": "mathematics-vector-products-fc9",
+      "front": "|a × b| represents",
+      "back": "Area of the parallelogram."
+    }
+  ],
+  "questions": [
+    {
+      "text": "(2, −1) · (4, 3) =",
+      "options": {
+        "A": "11",
+        "B": "5",
+        "C": "8",
+        "D": "−5"
+      },
+      "answer": "B",
+      "explanation": "8 − 3.",
+      "id": "mathematics-vector-products-q1"
+    },
+    {
+      "text": "For which k are (k, 2) and (3, −6) perpendicular?",
+      "options": {
+        "A": "−4",
+        "B": "1",
+        "C": "4",
+        "D": "12"
+      },
+      "answer": "C",
+      "explanation": "3k − 12 = 0.",
+      "id": "mathematics-vector-products-q2"
+    },
+    {
+      "text": "|u| = 4, |v| = 3, θ = 60°. u · v =",
+      "options": {
+        "A": "12",
+        "B": "6",
+        "C": "6√3",
+        "D": "3"
+      },
+      "answer": "B",
+      "explanation": "12 × ½.",
+      "id": "mathematics-vector-products-q3"
+    },
+    {
+      "text": "The angle between (1, 0) and (1, 1) is:",
+      "options": {
+        "A": "30°",
+        "B": "60°",
+        "C": "90°",
+        "D": "45°"
+      },
+      "answer": "D",
+      "explanation": "cos θ = 1/√2.",
+      "id": "mathematics-vector-products-q4"
+    },
+    {
+      "text": "(1, 0, 0) × (0, 1, 0) =",
+      "options": {
+        "A": "(0, 0, 1)",
+        "B": "(0, 0, −1)",
+        "C": "(1, 1, 0)",
+        "D": "0"
+      },
+      "answer": "A",
+      "explanation": "i × j = k.",
+      "id": "mathematics-vector-products-q5"
+    },
+    {
+      "text": "Area of the parallelogram formed by u = (3, 0, 0) and v = (0, 4, 0):",
+      "options": {
+        "A": "7",
+        "B": "6",
+        "C": "12",
+        "D": "5"
+      },
+      "answer": "C",
+      "explanation": "|u × v| = |(0, 0, 12)|.",
+      "id": "mathematics-vector-products-q6"
+    },
+    {
+      "text": "(3, 4) · (2, −1) =",
+      "options": {
+        "A": "10",
+        "B": "2",
+        "C": "5",
+        "D": "−2"
+      },
+      "answer": "B",
+      "explanation": "6 − 4.",
+      "id": "mathematics-vector-products-q7"
+    },
+    {
+      "text": "For which k are (2, k) and (3, −6) perpendicular?",
+      "options": {
+        "A": "−1",
+        "B": "1",
+        "C": "4",
+        "D": "9"
+      },
+      "answer": "B",
+      "explanation": "6 − 6k = 0.",
+      "id": "mathematics-vector-products-q8"
+    },
+    {
+      "text": "If |a| = 3, |b| = 4 and θ = 60°, a · b =",
+      "options": {
+        "A": "12",
+        "B": "6√3",
+        "C": "3",
+        "D": "6"
+      },
+      "answer": "D",
+      "explanation": "12 × 1/2.",
+      "id": "mathematics-vector-products-q9"
+    },
+    {
+      "text": "i × j =",
+      "options": {
+        "A": "−k",
+        "B": "0",
+        "C": "k",
+        "D": "i"
+      },
+      "answer": "C",
+      "explanation": "Right-hand rule.",
+      "id": "mathematics-vector-products-q10"
+    },
+    {
+      "text": "The dot product of perpendicular vectors is:",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "−1",
+        "D": "their magnitudes multiplied"
+      },
+      "answer": "A",
+      "explanation": "cos 90° = 0.",
+      "id": "mathematics-vector-products-q11"
+    },
+    {
+      "id": "mathematics-vector-products-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q32.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "mathematics-vector-products-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q42.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

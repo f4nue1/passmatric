@@ -1,0 +1,275 @@
+{
+  "id": "economics-macro-variables",
+  "summary": "Key macroeconomic variables, the goals of macroeconomic policy, and the main macroeconomic problems.",
+  "keyPoints": [
+    "Key macroeconomic variables: output (GDP), the price level (inflation), employment, interest rates, the exchange rate and the balance of payments.",
+    "Macroeconomic goals: economic growth, price stability, full employment, a healthy balance of payments, and fair income distribution.",
+    "Macroeconomic problems: inflation, unemployment, slow growth, budget deficits, debt and trade deficits.",
+    "Goals can conflict: for example, lowering unemployment may raise inflation (the Phillips curve trade-off).",
+    "Governments use fiscal and monetary policy to pursue these goals."
+  ],
+  "notes": [
+    {
+      "heading": "Stocks and flows",
+      "body": "A flow is measured over a period (GDP, income, investment); a stock is measured at a point in time (wealth, money supply, capital stock, debt)."
+    },
+    {
+      "heading": "Ethiopia",
+      "body": "Ethiopia's main macro challenges include high inflation, shortage of foreign exchange, a trade deficit, debt and youth unemployment."
+    },
+    {
+      "heading": "Main macroeconomic variables explained",
+      "body": "- **Output (GDP)**: total value of goods and services produced — measures the size of the economy.\n- **Employment/unemployment**: how many people who want work have jobs.\n- **Price level/inflation**: average level of prices and how fast it rises.\n- **Interest rate**: price of borrowing money.\n- **Exchange rate**: price of the domestic currency in foreign currency.\n- **Balance of payments**: transactions with the rest of the world.\n- **Government budget**: revenue vs spending.\n- **Money supply**."
+    },
+    {
+      "heading": "Macroeconomic goals and conflicts",
+      "body": "1. **Economic growth** — rising real GDP.\n2. **Full employment** — low unemployment (some frictional unemployment always exists).\n3. **Price stability** — low, stable inflation (many central banks target about 2–5%; Ethiopia aims for single digits).\n4. **External balance** — sustainable balance of payments and adequate foreign reserves.\n5. **Equitable distribution** of income.\n6. **Sustainable development** and fiscal discipline.\n\n**Conflicts**:\n- growth vs inflation (fast growth may raise prices)\n- full employment vs price stability (Phillips curve)\n- growth vs balance of payments (more income → more imports)\n- growth vs environment"
+    },
+    {
+      "heading": "Ethiopia's recent macroeconomic situation",
+      "body": "- Rapid growth (average about 10% per year from 2004 to 2019).\n- High **inflation** (often above 20–30% in 2021–2024).\n- Persistent **trade deficit** and foreign-currency shortages.\n- Rising public **debt**; debt restructuring under the G20 Common Framework.\n- **2024 reforms**: market-based exchange rate, IMF programme, new monetary policy framework.\n- Large youth **unemployment** and underemployment."
+    },
+    {
+      "heading": "Key macroeconomic indicators and how they are measured",
+      "body": "**Macroeconomics** studies the economy as a whole through **aggregate variables**. The main ones:\n\n- **National output / income (GDP)**: the total market value of final goods and services produced in a country in a year. **Real GDP growth rate** = (Real GDP this year – Real GDP last year) / Real GDP last year × 100. It measures **economic growth**.\n- **General price level and inflation**: measured by the **Consumer Price Index (CPI)** — the cost of a fixed basket of goods and services bought by typical households, compared with a base year. In Ethiopia, the CPI is compiled by the **Ethiopian Statistics Service** (formerly the Central Statistical Agency); food has a large weight in the basket. **Inflation rate** = (CPI this year – CPI last year) / CPI last year × 100.\n- **Unemployment rate** = (number of unemployed / labour force) × 100. The **labour force** includes people of working age who are employed or actively seeking work; it excludes students, retirees and others not looking for work. Ethiopia also measures **underemployment** (people working fewer hours than they want, or in low-productivity work).\n- **Balance of payments**: records a country's transactions with the rest of the world — the **current account** (trade in goods and services, income, transfers such as remittances) and the **capital and financial account** (investment flows, loans).\n- **Exchange rate**: the price of one currency in terms of another (e.g. birr per US dollar).\n- **Interest rates**: the price of borrowing money.\n- **Government budget balance**: revenue minus expenditure; a deficit is financed by borrowing.\n- **Money supply** (M1, M2) and **public debt**.\n\n**Stocks vs flows**: a **flow** is measured **over a period** (GDP per year, income per month, investment, saving); a **stock** is measured **at a point in time** (wealth, capital stock, money supply on a date, public debt, population, foreign reserves)."
+    },
+    {
+      "heading": "Macroeconomic objectives and policy trade-offs",
+      "body": "**Main macroeconomic objectives** of governments:\n1. **Economic growth** — a sustained increase in real GDP (and real GDP per capita) to raise living standards.\n2. **Price stability** — low and stable inflation (many central banks target about 2–5%; developing countries often aim for single-digit inflation).\n3. **Full employment** — low unemployment (only frictional and some structural unemployment remain).\n4. **Balance of payments equilibrium** — a sustainable current account position and adequate foreign reserves.\n5. **Equitable distribution of income** — reducing poverty and inequality.\n6. **Sustainable development** — growth that does not damage the environment for future generations.\n\n**Conflicts (trade-offs) between objectives**:\n- **Inflation vs unemployment**: the **Phillips curve** (A. W. Phillips, 1958) suggested that lower unemployment is associated with higher inflation in the short run. Policies that boost demand to cut unemployment may raise prices; anti-inflation policies may increase unemployment. (In the long run, many economists argue there is no permanent trade-off.)\n- **Growth vs balance of payments**: rapid growth raises incomes and **imports**, which can worsen the current account deficit — a common problem for Ethiopia, which imports fuel, machinery and intermediate goods.\n- **Growth vs environment**: industrial expansion and agricultural land clearing can cause pollution and deforestation.\n- **Growth vs equity**: some growth strategies increase inequality.\n- **Price stability vs growth**: tight monetary policy to fight inflation can slow investment.\n\n**Policy tools**:\n- **Fiscal policy** (government spending and taxation) — Ministry of Finance.\n- **Monetary policy** (money supply, interest rates, credit) — National Bank of Ethiopia.\n- **Exchange rate policy**.\n- **Supply-side policies** (education, infrastructure, deregulation, privatisation).\n- **Prices and incomes policies** (price controls, wage guidelines).\n\n**Ethiopia's situation (2020s)**: strong growth in the previous decade but **high inflation** (often 20–30% or more, driven by money growth, foreign exchange shortages, conflict and global price shocks), a large **trade deficit**, foreign currency shortages and rising debt. In **2024**, Ethiopia adopted a reform programme supported by the **IMF** — a market-determined exchange rate, tighter monetary policy and debt restructuring."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "economics-macro-variables-fc1",
+      "front": "Macroeconomic goals",
+      "back": "Growth, price stability, full employment, external balance, equity."
+    },
+    {
+      "id": "economics-macro-variables-fc2",
+      "front": "Flow variable",
+      "back": "Measured over a period of time (e.g. GDP)."
+    },
+    {
+      "id": "economics-macro-variables-fc3",
+      "front": "Stock variable",
+      "back": "Measured at a point in time (e.g. wealth)."
+    },
+    {
+      "id": "economics-macro-variables-fc4",
+      "front": "Phillips curve",
+      "back": "Short-run trade-off between inflation and unemployment."
+    },
+    {
+      "id": "economics-macro-variables-fc5",
+      "front": "Main macro policy tools",
+      "back": "Fiscal and monetary policy."
+    },
+    {
+      "id": "economics-macro-variables-fc6",
+      "front": "Six macroeconomic goals",
+      "back": "Growth, full employment, price stability, external balance, equity, sustainability."
+    },
+    {
+      "id": "economics-macro-variables-fc7",
+      "front": "Conflict between growth and the balance of payments",
+      "back": "Higher income increases imports."
+    },
+    {
+      "id": "economics-macro-variables-fc8",
+      "front": "Interest rate",
+      "back": "The price of borrowing money."
+    },
+    {
+      "id": "economics-macro-variables-fc9",
+      "front": "Exchange rate",
+      "back": "Price of domestic currency in foreign currency."
+    },
+    {
+      "id": "economics-macro-variables-fc10",
+      "front": "Why some unemployment always exists",
+      "back": "Frictional unemployment (people changing jobs)."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which is a macroeconomic goal?",
+      "options": {
+        "A": "Maximising one firm's profit",
+        "B": "Price stability",
+        "C": "Raising the price of teff",
+        "D": "Increasing one worker's wage"
+      },
+      "answer": "B",
+      "explanation": "Economy-wide goal.",
+      "id": "economics-macro-variables-q1"
+    },
+    {
+      "text": "Which is a stock variable?",
+      "options": {
+        "A": "Wealth",
+        "B": "GDP",
+        "C": "Annual income",
+        "D": "Investment per year"
+      },
+      "answer": "A",
+      "explanation": "Point in time.",
+      "id": "economics-macro-variables-q2"
+    },
+    {
+      "text": "The Phillips curve shows a trade-off between:",
+      "options": {
+        "A": "growth and trade",
+        "B": "taxes and spending",
+        "C": "inflation and unemployment",
+        "D": "exports and imports"
+      },
+      "answer": "C",
+      "explanation": "Phillips curve.",
+      "id": "economics-macro-variables-q3"
+    },
+    {
+      "text": "Which is a macroeconomic problem?",
+      "options": {
+        "A": "A firm's rising costs",
+        "B": "A consumer's budget",
+        "C": "One market's surplus",
+        "D": "High national unemployment"
+      },
+      "answer": "D",
+      "explanation": "Economy-wide.",
+      "id": "economics-macro-variables-q4"
+    },
+    {
+      "text": "GDP measured over a year is a:",
+      "options": {
+        "A": "stock",
+        "B": "flow",
+        "C": "constant",
+        "D": "price index"
+      },
+      "answer": "B",
+      "explanation": "Flow.",
+      "id": "economics-macro-variables-q5"
+    },
+    {
+      "text": "Rapid growth that increases imports may worsen the:",
+      "options": {
+        "A": "inflation rate only",
+        "B": "balance of payments",
+        "C": "population",
+        "D": "interest rate"
+      },
+      "answer": "B",
+      "explanation": "More imports.",
+      "id": "economics-macro-variables-q6"
+    },
+    {
+      "text": "Which is a goal of macroeconomic policy?",
+      "options": {
+        "A": "Maximising one firm's sales",
+        "B": "Higher price of one good",
+        "C": "Lower wages for all",
+        "D": "Price stability"
+      },
+      "answer": "D",
+      "explanation": "Macro goal.",
+      "id": "economics-macro-variables-q7"
+    },
+    {
+      "text": "The price of borrowing money is the:",
+      "options": {
+        "A": "interest rate",
+        "B": "exchange rate",
+        "C": "tax rate",
+        "D": "inflation rate"
+      },
+      "answer": "A",
+      "explanation": "Interest.",
+      "id": "economics-macro-variables-q8"
+    },
+    {
+      "text": "Ethiopia's 2024 reforms included:",
+      "options": {
+        "A": "fixing the exchange rate",
+        "B": "abolishing the central bank",
+        "C": "a market-based exchange rate",
+        "D": "ending all imports"
+      },
+      "answer": "C",
+      "explanation": "Float.",
+      "id": "economics-macro-variables-q9"
+    },
+    {
+      "text": "Which pair of goals often conflict in the short run?",
+      "options": {
+        "A": "Growth and higher income",
+        "B": "Equity and fairness",
+        "C": "Exports and growth",
+        "D": "Low unemployment and low inflation"
+      },
+      "answer": "D",
+      "explanation": "Phillips curve.",
+      "id": "economics-macro-variables-q10"
+    },
+    {
+      "id": "economics-macro-variables-q11",
+      "text": "Unemployment caused by a mismatch between workers' skills and the jobs available is",
+      "options": {
+        "A": "Frictional",
+        "B": "Cyclical",
+        "C": "Structural",
+        "D": "Seasonal"
+      },
+      "answer": "C",
+      "explanation": "Structural unemployment comes from changes in the structure of the economy, such as new technology."
+    },
+    {
+      "id": "economics-macro-variables-q12",
+      "text": "Inflation caused by rising production costs, such as wages and fuel, is",
+      "options": {
+        "A": "Demand-pull inflation",
+        "B": "Disinflation",
+        "C": "Deflation",
+        "D": "Cost-push inflation"
+      },
+      "answer": "D",
+      "explanation": "Higher costs push firms to raise prices."
+    },
+    {
+      "id": "economics-macro-variables-q13",
+      "text": "How does the domestic economy interact with the rest of the world, according to macroeconomics?",
+      "options": {
+        "A": "Through microeconomic decisions",
+        "B": "Through trade balance and exchange rates",
+        "C": "Through global pricing systems",
+        "D": "Through corporate decision-making"
+      },
+      "answer": "B",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-macro-variables-q14",
+      "text": "Which macroeconomic goal is most crucial for sustaining long-term economic growth?",
+      "options": {
+        "A": "Achieving full employment",
+        "B": "Reducing government debt",
+        "C": "Ensuring fair distribution of income",
+        "D": "Maintaining price stability"
+      },
+      "answer": "A",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-macro-variables-q15",
+      "text": "A person is out of labor force if she/he:",
+      "options": {
+        "A": "Is employed but currently looking for better job",
+        "B": "Is laid off and looking for working",
+        "C": "Is retired",
+        "D": "Voluntarily quit and looking for work"
+      },
+      "answer": "C",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

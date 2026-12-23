@@ -1,0 +1,240 @@
+{
+  "id": "mathematics-linear-equations",
+  "summary": "Solving linear equations in one variable and systems of two linear equations by substitution, elimination and graphing.",
+  "keyPoints": [
+    "A linear equation in one variable has the form ax + b = 0 with solution x = −b/a (a ≠ 0).",
+    "A system of two linear equations can be solved by substitution, elimination or graphing.",
+    "One solution: lines intersect; no solution: lines parallel; infinitely many: same line.",
+    "For a₁x + b₁y = c₁ and a₂x + b₂y = c₂: unique solution if a₁/a₂ ≠ b₁/b₂.",
+    "Always check by substituting the solution into both equations."
+  ],
+  "notes": [
+    {
+      "heading": "Elimination",
+      "body": "Make the coefficients of one variable opposites, then add.\n2x + 3y = 12 and x − 3y = −3 → adding: 3x = 9, x = 3; then 3 − 3y = −3 → y = 2."
+    },
+    {
+      "heading": "Number of solutions",
+      "body": "No solution when a₁/a₂ = b₁/b₂ ≠ c₁/c₂. Infinitely many when a₁/a₂ = b₁/b₂ = c₁/c₂."
+    },
+    {
+      "heading": "Solving linear equations in one variable",
+      "body": "Steps:\n1. Remove brackets (expand).\n2. Clear fractions by multiplying both sides by the **LCD**.\n3. Collect variable terms on one side, numbers on the other.\n4. Divide by the coefficient.\n5. **Check** by substitution.\n\nExample: (x + 1)/3 − (x − 2)/4 = 2 → multiply by 12: 4(x + 1) − 3(x − 2) = 24 → 4x + 4 − 3x + 6 = 24 → x + 10 = 24 → **x = 14**."
+    },
+    {
+      "heading": "Substitution and word problems",
+      "body": "**Substitution method** for a system:\n1. Solve one equation for one variable.\n2. Substitute into the other.\n3. Solve, then back-substitute.\n\nExample: y = 2x − 1 and 3x + y = 9 → 3x + 2x − 1 = 9 → x = 2, y = 3.\n\n**Word problem**: *Tickets cost 50 birr (adult) and 20 birr (child). 30 tickets sold for 1 080 birr.* Let a = adults, c = children: a + c = 30; 50a + 20c = 1080 → 50a + 20(30 − a) = 1080 → 30a = 480 → **a = 16, c = 14**."
+    },
+    {
+      "heading": "Graphical meaning and special systems",
+      "body": "A linear equation in two variables, ax + by = c, has a **straight-line** graph. Each point on the line is a solution, so a single equation has infinitely many solutions.\n\nA **system** of two linear equations asks for the point(s) on **both** lines:\n- Lines **intersect** at one point → **one unique solution** (consistent, independent). Slopes differ.\n- Lines are **parallel** → **no solution** (inconsistent). Same slope, different intercepts.\n- Lines **coincide** → **infinitely many solutions** (dependent). One equation is a multiple of the other.\n\n**Quick test using coefficients** for a₁x + b₁y = c₁ and a₂x + b₂y = c₂:\n- a₁/a₂ ≠ b₁/b₂ → unique solution.\n- a₁/a₂ = b₁/b₂ ≠ c₁/c₂ → no solution.\n- a₁/a₂ = b₁/b₂ = c₁/c₂ → infinitely many.\n\n**Example**: for what k does 2x + 3y = 5 and 4x + ky = 7 have no solution? Need 2/4 = 3/k → k = 6, and then 5/7 ≠ 2/4 ✓. So **k = 6**.\n\n**Solving by graphing**: plot both lines using intercepts (set x = 0, then y = 0) and read the intersection. It is quick but imprecise for fractional answers — use algebra to confirm.\n\n**Equations that become linear**: 2/x + 3/y = 13, 5/x − 4/y = −2. Let u = 1/x, v = 1/y: 2u + 3v = 13, 5u − 4v = −2 → u = 2, v = 3 → x = 1/2, y = 1/3."
+    },
+    {
+      "heading": "Word problems: setting up equations",
+      "body": "**Method**: (1) define the unknowns clearly, (2) translate each sentence into an equation, (3) solve, (4) check the answer makes sense in context.\n\n**Age problem.** A father is 4 times as old as his son. In 20 years he will be twice as old. Let son = s, father = 4s. 4s + 20 = 2(s + 20) → 4s + 20 = 2s + 40 → s = 10. Son 10, father **40**.\n\n**Money/tickets.** 300 tickets were sold; adult tickets cost 50 birr and child tickets 20 birr; total 10 500 birr. a + c = 300, 50a + 20c = 10 500. Substitute c = 300 − a: 50a + 6 000 − 20a = 10 500 → 30a = 4 500 → a = **150**, c = 150.\n\n**Mixture.** How many litres of 20% and 50% acid make 30 L of 30% acid? x + y = 30, 0.2x + 0.5y = 9 → 0.2x + 0.5(30 − x) = 9 → −0.3x = −6 → x = **20 L** of 20%, 10 L of 50%.\n\n**Motion (upstream/downstream).** A boat travels 36 km downstream in 2 h and returns in 3 h. Let boat speed b, current c: b + c = 18, b − c = 12 → b = **15 km/h**, c = 3 km/h.\n\n**Digits.** The digits of a two-digit number add to 9; reversing them increases the number by 27. Number = 10t + u: t + u = 9, (10u + t) − (10t + u) = 27 → u − t = 3 → u = 6, t = 3 → **36**.\n\n**Elimination tip**: multiply equations so one variable has opposite coefficients, then add. **Substitution tip**: best when one variable already has coefficient 1."
+    }
+  ],
+  "examples": [
+    {
+      "question": "Solve 3x + 2y = 16 and 2x − y = 6.",
+      "solution": "From the second: y = 2x − 6. Substitute: 3x + 2(2x − 6) = 16 → 7x = 28 → x = 4, y = 2."
+    },
+    {
+      "question": "Solve 3(2x − 5) = 4x + 7.",
+      "solution": "6x − 15 = 4x + 7 → 2x = 22 → x = 11."
+    },
+    {
+      "question": "Solve: 2x + 3y = 12 and 4x − y = 10.",
+      "solution": "From the second: y = 4x − 10. Substitute: 2x + 3(4x − 10) = 12 → 14x = 42 → x = 3, y = 2."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-linear-equations-fc1",
+      "front": "Solution of ax + b = 0",
+      "back": "x = −b/a."
+    },
+    {
+      "id": "mathematics-linear-equations-fc2",
+      "front": "Three methods for systems",
+      "back": "Substitution, elimination, graphing."
+    },
+    {
+      "id": "mathematics-linear-equations-fc3",
+      "front": "Parallel lines in a system",
+      "back": "No solution."
+    },
+    {
+      "id": "mathematics-linear-equations-fc4",
+      "front": "Same line in a system",
+      "back": "Infinitely many solutions."
+    },
+    {
+      "id": "mathematics-linear-equations-fc5",
+      "front": "Condition for a unique solution",
+      "back": "a₁/a₂ ≠ b₁/b₂."
+    },
+    {
+      "id": "mathematics-linear-equations-fc6",
+      "front": "Elimination method",
+      "back": "Add or subtract equations to remove one variable."
+    },
+    {
+      "id": "mathematics-linear-equations-fc7",
+      "front": "First step with fractional equations",
+      "back": "Multiply both sides by the LCD."
+    },
+    {
+      "id": "mathematics-linear-equations-fc8",
+      "front": "Substitution method",
+      "back": "Solve one equation for a variable and substitute."
+    },
+    {
+      "id": "mathematics-linear-equations-fc9",
+      "front": "System with parallel lines",
+      "back": "No solution."
+    },
+    {
+      "id": "mathematics-linear-equations-fc10",
+      "front": "System with identical lines",
+      "back": "Infinitely many solutions."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Solve 3(x − 2) = 2x + 5.",
+      "options": {
+        "A": "x = 11",
+        "B": "x = 3",
+        "C": "x = 7",
+        "D": "x = −1"
+      },
+      "answer": "A",
+      "explanation": "3x − 6 = 2x + 5 → x = 11.",
+      "id": "mathematics-linear-equations-q1"
+    },
+    {
+      "text": "Solve: x + y = 10, x − y = 4.",
+      "options": {
+        "A": "(6, 4)",
+        "B": "(3, 7)",
+        "C": "(7, 3)",
+        "D": "(5, 5)"
+      },
+      "answer": "C",
+      "explanation": "2x = 14 → x = 7, y = 3.",
+      "id": "mathematics-linear-equations-q2"
+    },
+    {
+      "text": "The system 2x + 4y = 6 and x + 2y = 5 has:",
+      "options": {
+        "A": "one solution",
+        "B": "infinitely many solutions",
+        "C": "two solutions",
+        "D": "no solution"
+      },
+      "answer": "D",
+      "explanation": "2/1 = 4/2 ≠ 6/5: parallel lines.",
+      "id": "mathematics-linear-equations-q3"
+    },
+    {
+      "text": "For what k does kx + 3y = 6, 2x + y = 2 have infinitely many solutions?",
+      "options": {
+        "A": "k = 2",
+        "B": "k = 6",
+        "C": "k = 3",
+        "D": "k = 1"
+      },
+      "answer": "B",
+      "explanation": "k/2 = 3/1 = 6/2 → k = 6.",
+      "id": "mathematics-linear-equations-q4"
+    },
+    {
+      "text": "Tickets cost 50 birr (adult) and 20 birr (child). 10 tickets cost 320 birr. How many adult tickets?",
+      "options": {
+        "A": "6",
+        "B": "4",
+        "C": "5",
+        "D": "8"
+      },
+      "answer": "B",
+      "explanation": "a + c = 10, 50a + 20c = 320 → 30a = 120 → a = 4.",
+      "id": "mathematics-linear-equations-q5"
+    },
+    {
+      "text": "Solve 5x − 7 = 2x + 8.",
+      "options": {
+        "A": "x = 5",
+        "B": "x = 3",
+        "C": "x = 1/3",
+        "D": "x = −5"
+      },
+      "answer": "A",
+      "explanation": "3x = 15.",
+      "id": "mathematics-linear-equations-q6"
+    },
+    {
+      "text": "Solve x/2 + x/3 = 10.",
+      "options": {
+        "A": "x = 6",
+        "B": "x = 60",
+        "C": "x = 12",
+        "D": "x = 5"
+      },
+      "answer": "C",
+      "explanation": "5x/6 = 10.",
+      "id": "mathematics-linear-equations-q7"
+    },
+    {
+      "text": "The sum of two numbers is 25 and their difference is 7. The larger is:",
+      "options": {
+        "A": "18",
+        "B": "9",
+        "C": "14",
+        "D": "16"
+      },
+      "answer": "D",
+      "explanation": "(25+7)/2.",
+      "id": "mathematics-linear-equations-q8"
+    },
+    {
+      "id": "mathematics-linear-equations-q9",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q59.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-linear-equations-q10",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q6.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-linear-equations-q11",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q23.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "id": "economics-money",
+  "summary": "The evolution of money, its functions and qualities, types of money, and the demand for and supply of money.",
+  "keyPoints": [
+    "Barter (direct exchange) requires a double coincidence of wants, so money developed.",
+    "Functions: medium of exchange, unit of account (measure of value), store of value, standard of deferred payment.",
+    "Qualities: acceptability, durability, portability, divisibility, homogeneity, scarcity, recognisability.",
+    "Evolution: commodity money (salt bars, cattle) → metallic coins → paper money → bank (credit) money → electronic money.",
+    "Demand for money (Keynes): transactions, precautionary and speculative motives; supply of money is controlled by the central bank (National Bank of Ethiopia)."
+  ],
+  "notes": [
+    {
+      "heading": "Money supply measures",
+      "body": "M1: currency plus demand deposits. M2: M1 plus savings and time deposits. Broad money includes more liquid assets."
+    },
+    {
+      "heading": "Ethiopian money history",
+      "body": "Amole (salt bars), Maria Theresa thaler, Menelik's coins, the Ethiopian dollar, and the birr (introduced in 1945 as the Ethiopian dollar, renamed birr in 1976)."
+    },
+    {
+      "heading": "Evolution of money",
+      "body": "1. **Barter**: direct exchange of goods. Problems: double coincidence of wants, no common measure of value, indivisibility (you cannot split a cow), difficulty storing wealth.\n2. **Commodity money**: goods with their own value used as money — salt bars (amole), cattle, cowrie shells, iron bars.\n3. **Metallic money**: gold and silver coins (Aksumite coins, the Maria Theresa thaler).\n4. **Paper money**: first backed by gold (convertible), now **fiat money** — valuable because the government declares it legal tender.\n5. **Bank (credit) money**: cheques and deposits.\n6. **Electronic/digital money**: cards, mobile money (telebirr, M-Pesa), internet banking."
+    },
+    {
+      "heading": "Demand for money (Keynes's liquidity preference)",
+      "body": "People hold money (liquidity) for three motives:\n1. **Transactions motive**: for everyday purchases — depends mainly on **income**.\n2. **Precautionary motive**: for emergencies — also depends on income.\n3. **Speculative motive**: to wait for better investment opportunities — depends **inversely on the interest rate** (when interest rates are high, people hold less idle money and buy bonds).\n\nSo money demand rises with income and falls with the interest rate."
+    },
+    {
+      "heading": "Supply of money and the value of money",
+      "body": "- The central bank controls **currency**; commercial banks create **deposits** (credit creation).\n- **Narrow money (M1)**: currency in circulation + demand deposits.\n- **Broad money (M2/M3)**: M1 + savings and time deposits (+ other near-money).\n\nThe **value of money** is its purchasing power. When prices rise (inflation), the value of money **falls**. If the money supply grows faster than output, inflation tends to follow (quantity theory: MV = PY)."
+    },
+    {
+      "heading": "Functions and characteristics of money",
+      "body": "**Money** is anything that is **generally accepted** as a means of payment for goods and services and for settling debts.\n\n**Problems of barter** (direct exchange of goods for goods), which money solves:\n- **Double coincidence of wants**: each trader must want exactly what the other offers.\n- **No common measure of value** — difficult to compare the values of many goods.\n- **Indivisibility** of some goods (you cannot divide a cow to buy a small item).\n- **Difficulty of storing wealth** — many goods perish.\n- **No standard for deferred payments** (loans).\n\n**Functions of money**:\n- **Primary functions**:\n  1. **Medium of exchange** — accepted in payment, removing the need for a double coincidence of wants (the most important function).\n  2. **Measure (unit) of value / unit of account** — prices of all goods are expressed in a common unit (e.g. birr).\n- **Secondary functions**:\n  3. **Store of value** — wealth can be held in money for future use (but inflation reduces its value).\n  4. **Standard of deferred payment** — debts and future payments are expressed in money.\n- **Contingent functions**: basis of credit, transfer of value between places, measuring national income, equalising marginal utilities.\n\n**Characteristics (qualities) of good money**:\n- **General acceptability**.\n- **Durability** — does not wear out quickly.\n- **Portability** — easy to carry.\n- **Divisibility** — can be divided into smaller units (birr and santim; 1 birr = 100 santim).\n- **Homogeneity / uniformity** — each unit of the same value is identical.\n- **Scarcity / stability of value** — its supply must be limited.\n- **Recognisability** and difficulty to counterfeit (Ethiopia changed its banknotes in **2020**, partly to fight counterfeiting and illegal cash hoarding, and introduced a new 200-birr note).\n\n**Kinds of money**: **commodity money** (salt bars — *amole* — in historical Ethiopia, cattle, gold), **metallic coins**, **paper money (fiat money** — valuable because the government declares it legal tender), **bank (deposit) money** — cheques and transfers, and **electronic money** (mobile money such as **telebirr**, launched in 2021, and M-PESA)."
+    },
+    {
+      "heading": "Quantity theory and the value of money",
+      "body": "**The value of money** is its **purchasing power** — the quantity of goods and services one unit of money can buy. It is **inversely related to the general price level**: when prices rise (inflation), the value of money falls.\n- Value of money = 1 / P (where P is the price level).\n\n**The quantity theory of money (Fisher's equation of exchange)** — Irving Fisher (1911):\n\n**MV = PT**\n\n- **M** = money supply.\n- **V** = **velocity of circulation** — the average number of times each unit of money is spent in a period.\n- **P** = general price level.\n- **T** = volume of transactions (often replaced by real output **Y**: **MV = PY**).\n\n**Classical assumptions**: V is **constant** in the short run (determined by payment habits and institutions), and T (or Y) is fixed at full employment. Therefore **P changes in direct proportion to M** — doubling the money supply doubles the price level. This is why classical economists and **monetarists** (Milton Friedman: 'inflation is always and everywhere a monetary phenomenon') blame inflation on excessive money growth.\n\n**Example**: M = 1 000 billion birr, V = 4, Y = 2 000 billion units of output.\n- P = MV / Y = (1 000 × 4) / 2 000 = **2**.\n- If M increases by 20% to 1 200 billion (V and Y constant): P = 4 800 / 2 000 = **2.4** — a 20% rise in prices.\n- If output also grew by 10% (Y = 2 200): P = 4 800 / 2 200 ≈ 2.18 — a smaller rise of about 9%.\n\n**Cambridge cash-balance approach** (Marshall, Pigou): **M = kPY**, where *k* is the proportion of nominal income people wish to hold as money (k = 1/V).\n\n**Criticisms**: velocity is **not constant** (it changes with interest rates, financial innovation, expectations); the economy is often **not at full employment** — in a recession, more money can increase output rather than prices (Keynes); and money supply may itself respond to economic activity.\n\n**Relevance to Ethiopia**: rapid growth in money supply — partly from government borrowing from the National Bank to finance deficits — has been one cause of high **inflation** (often above 20% in recent years), which is why recent monetary policy aims to limit credit growth and direct central bank financing of the government."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "economics-money-fc1",
+      "front": "Barter",
+      "back": "Direct exchange of goods without money."
+    },
+    {
+      "id": "economics-money-fc2",
+      "front": "Double coincidence of wants",
+      "back": "Each party has what the other wants."
+    },
+    {
+      "id": "economics-money-fc3",
+      "front": "Four functions of money",
+      "back": "Medium of exchange, unit of account, store of value, standard of deferred payment."
+    },
+    {
+      "id": "economics-money-fc4",
+      "front": "Three motives for holding money (Keynes)",
+      "back": "Transactions, precautionary, speculative."
+    },
+    {
+      "id": "economics-money-fc5",
+      "front": "Ethiopia's central bank",
+      "back": "National Bank of Ethiopia."
+    },
+    {
+      "id": "economics-money-fc6",
+      "front": "M1",
+      "back": "Currency plus demand deposits."
+    },
+    {
+      "id": "economics-money-fc7",
+      "front": "Fiat money",
+      "back": "Money with value because the government declares it legal tender."
+    },
+    {
+      "id": "economics-money-fc8",
+      "front": "Legal tender",
+      "back": "Money that must be accepted for payment of debts."
+    },
+    {
+      "id": "economics-money-fc9",
+      "front": "Transactions demand for money depends on",
+      "back": "Income."
+    },
+    {
+      "id": "economics-money-fc10",
+      "front": "Speculative demand for money depends on",
+      "back": "The interest rate (inversely)."
+    },
+    {
+      "id": "economics-money-fc11",
+      "front": "Broad money",
+      "back": "M1 plus savings and time deposits."
+    },
+    {
+      "id": "economics-money-fc12",
+      "front": "Value of money during inflation",
+      "back": "Falls."
+    }
+  ],
+  "questions": [
+    {
+      "text": "The main problem of barter is:",
+      "options": {
+        "A": "inflation",
+        "B": "too much money",
+        "C": "lack of double coincidence of wants",
+        "D": "high interest"
+      },
+      "answer": "C",
+      "explanation": "Hard to match wants.",
+      "id": "economics-money-q1"
+    },
+    {
+      "text": "When money is used to compare prices, it serves as a:",
+      "options": {
+        "A": "store of value",
+        "B": "medium of exchange",
+        "C": "deferred payment",
+        "D": "unit of account"
+      },
+      "answer": "D",
+      "explanation": "Measure of value.",
+      "id": "economics-money-q2"
+    },
+    {
+      "text": "Holding money for emergencies is the ___ motive.",
+      "options": {
+        "A": "transactions",
+        "B": "speculative",
+        "C": "precautionary",
+        "D": "investment"
+      },
+      "answer": "C",
+      "explanation": "Precautionary.",
+      "id": "economics-money-q3"
+    },
+    {
+      "text": "Which quality means money can be divided into smaller units?",
+      "options": {
+        "A": "Durability",
+        "B": "Divisibility",
+        "C": "Portability",
+        "D": "Scarcity"
+      },
+      "answer": "B",
+      "explanation": "Divisibility.",
+      "id": "economics-money-q4"
+    },
+    {
+      "text": "Ethiopia's money supply is controlled by the:",
+      "options": {
+        "A": "National Bank of Ethiopia",
+        "B": "Commercial Bank of Ethiopia",
+        "C": "Ministry of Trade",
+        "D": "World Bank"
+      },
+      "answer": "A",
+      "explanation": "Central bank.",
+      "id": "economics-money-q5"
+    },
+    {
+      "text": "Paper money not backed by gold is called:",
+      "options": {
+        "A": "commodity money",
+        "B": "fiat money",
+        "C": "barter",
+        "D": "near money"
+      },
+      "answer": "B",
+      "explanation": "Fiat.",
+      "id": "economics-money-q6"
+    },
+    {
+      "text": "The speculative demand for money is inversely related to:",
+      "options": {
+        "A": "income",
+        "B": "population",
+        "C": "the interest rate",
+        "D": "exports"
+      },
+      "answer": "C",
+      "explanation": "Keynes.",
+      "id": "economics-money-q7"
+    },
+    {
+      "text": "Which is a problem of barter?",
+      "options": {
+        "A": "Divisibility of goods",
+        "B": "Too much money",
+        "C": "Inflation",
+        "D": "Indivisibility of some goods"
+      },
+      "answer": "D",
+      "explanation": "Cannot split a cow.",
+      "id": "economics-money-q8"
+    },
+    {
+      "text": "Cowrie shells used as money are an example of:",
+      "options": {
+        "A": "commodity money",
+        "B": "fiat money",
+        "C": "bank money",
+        "D": "electronic money"
+      },
+      "answer": "A",
+      "explanation": "Commodity.",
+      "id": "economics-money-q9"
+    },
+    {
+      "text": "If prices double, the value of money:",
+      "options": {
+        "A": "doubles",
+        "B": "stays the same",
+        "C": "rises slightly",
+        "D": "halves"
+      },
+      "answer": "D",
+      "explanation": "Purchasing power.",
+      "id": "economics-money-q10"
+    },
+    {
+      "text": "M1 consists of:",
+      "options": {
+        "A": "only coins",
+        "B": "time deposits only",
+        "C": "currency and demand deposits",
+        "D": "bonds and shares"
+      },
+      "answer": "C",
+      "explanation": "Narrow money.",
+      "id": "economics-money-q11"
+    },
+    {
+      "id": "economics-money-q12",
+      "text": "Which function of money removes the need for a \"double coincidence of wants\"?",
+      "options": {
+        "A": "Medium of exchange",
+        "B": "Store of value",
+        "C": "Standard of deferred payment",
+        "D": "Unit of account"
+      },
+      "answer": "A",
+      "explanation": "With money, goods are sold for money and money is used to buy, so barter partners are not needed."
+    },
+    {
+      "id": "economics-money-q13",
+      "text": "High inflation weakens mainly which function of money?",
+      "options": {
+        "A": "Medium of exchange",
+        "B": "Store of value",
+        "C": "Unit of account",
+        "D": "Legal tender"
+      },
+      "answer": "B",
+      "explanation": "Rising prices reduce what saved money can buy later."
+    }
+  ]
+}

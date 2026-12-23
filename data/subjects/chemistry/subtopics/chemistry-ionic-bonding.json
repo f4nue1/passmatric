@@ -1,0 +1,464 @@
+{
+  "id": "chemistry-ionic-bonding",
+  "summary": "Why atoms bond, the octet rule, Lewis symbols, ionic bonds and the properties of ionic compounds.",
+  "keyPoints": [
+    "Atoms bond to reach a stable arrangement, usually a full outer shell of 8 electrons (octet rule).",
+    "Ionic bonding: a metal transfers electrons to a non-metal, forming oppositely charged ions held by electrostatic attraction.",
+    "Lewis (electron-dot) symbols show valence electrons.",
+    "Ionic compounds form giant lattices: high melting points, brittle, soluble in water, conduct when molten or dissolved.",
+    "Lattice energy is the energy released when gaseous ions form one mole of a solid lattice; higher charges and smaller ions give larger lattice energy."
+  ],
+  "notes": [
+    {
+      "heading": "Forming ions",
+      "body": "Na (2,8,1) loses one electron → Na⁺ (2,8). Cl (2,8,7) gains one → Cl⁻ (2,8,8). They attract to form NaCl.\nMg → Mg²⁺ + 2e⁻; O + 2e⁻ → O²⁻; MgO.\nFormulas balance charges: Ca²⁺ and Cl⁻ give CaCl₂; Al³⁺ and O²⁻ give Al₂O₃."
+    },
+    {
+      "heading": "Properties of ionic compounds",
+      "body": "• High melting and boiling points (strong forces throughout the lattice).\n• Hard but brittle: shifting layers bring like charges together.\n• Usually soluble in water, insoluble in organic solvents.\n• Conduct electricity when molten or in solution (ions free to move), not as solids."
+    },
+    {
+      "heading": "Exceptions to the octet rule",
+      "body": "Some atoms are stable with fewer (B in BF₃, 6 electrons) or more (S in SF₆, P in PCl₅) than eight valence electrons; H is stable with 2."
+    },
+    {
+      "heading": "Lattice energy, formulas and naming",
+      "body": "**Ionic bond**: electrostatic attraction between oppositely charged ions, formed when a **metal transfers electrons** to a **non-metal** (large electronegativity difference, typically > 1.7).\n\n**Lewis (dot-and-cross) representation**: Na• + •Cl (7 dots) → [Na]⁺ [:Cl:]⁻ (8 electrons).\n\n**Writing formulas** — balance the charges (criss-cross the valencies):\n- Mg²⁺ and Cl⁻ → **MgCl₂**\n- Al³⁺ and O²⁻ → **Al₂O₃**\n- Ca²⁺ and PO₄³⁻ → **Ca₃(PO₄)₂**\n- NH₄⁺ and SO₄²⁻ → **(NH₄)₂SO₄**\n\n**Common polyatomic ions**: OH⁻ hydroxide, NO₃⁻ nitrate, SO₄²⁻ sulfate, CO₃²⁻ carbonate, HCO₃⁻ hydrogencarbonate, PO₄³⁻ phosphate, NH₄⁺ ammonium.\n\n**Lattice energy**: energy released when gaseous ions form 1 mol of ionic solid. Larger for **smaller ions** and **higher charges** → higher melting point. MgO (Mg²⁺, O²⁻; mp 2 852°C) > NaCl (Na⁺, Cl⁻; mp 801°C)."
+    },
+    {
+      "heading": "The Born–Haber cycle (outline) and crystal structure",
+      "body": "Formation of NaCl(s) from Na(s) and ½Cl₂(g) can be broken into steps (Hess's law):\n1. **Atomisation** of Na: Na(s) → Na(g) (endothermic).\n2. **Ionisation** of Na: Na(g) → Na⁺(g) + e⁻ (endothermic, IE₁).\n3. **Atomisation** of Cl: ½Cl₂(g) → Cl(g) (endothermic, ½ bond energy).\n4. **Electron affinity** of Cl: Cl(g) + e⁻ → Cl⁻(g) (exothermic).\n5. **Lattice formation**: Na⁺(g) + Cl⁻(g) → NaCl(s) (very exothermic).\nΔH_f = sum of all steps. The large lattice energy is what makes ionic compound formation favourable.\n\n**Crystal structure**: ions arranged in a regular **giant ionic lattice**. In NaCl each Na⁺ is surrounded by **6** Cl⁻ and vice versa (**coordination number 6**, face-centred cubic). CsCl has coordination number 8.\n\n**Properties explained**: high melting points (strong forces throughout the lattice), hard but **brittle** (shifting layers brings like charges together → repulsion), conduct electricity when **molten or dissolved** (mobile ions) but not as solids, often soluble in water (polar solvent)."
+    },
+    {
+      "heading": "Dot-and-cross diagrams and formulas of ionic compounds",
+      "body": "**Forming ionic bonds**: metal atoms **transfer** electrons to non-metal atoms; the resulting oppositely charged ions attract each other strongly (electrostatic attraction) in all directions, forming a **giant ionic lattice**.\n\n**Dot-and-cross diagrams** (show only outer electrons; dots for one atom's electrons, crosses for the other's; put each ion in square brackets with its charge):\n- **NaCl**: Na (2,8,1) gives 1 electron to Cl (2,8,7) → [Na]⁺ (2,8) and [Cl]⁻ (2,8,8).\n- **MgO**: Mg gives 2 electrons to O → [Mg]²⁺ and [O]²⁻.\n- **CaCl₂**: Ca gives one electron to each of two Cl atoms → [Ca]²⁺ 2[Cl]⁻.\n- **Na₂O**: two Na atoms each give one electron to O → 2[Na]⁺ [O]²⁻.\n- **Al₂O₃**: two Al atoms give 3 electrons each (6 total) to three O atoms (2 each).\n\n**Writing formulas — 'swap and drop' the charges**:\n- Al³⁺ and O²⁻ → **Al₂O₃**; Ca²⁺ and PO₄³⁻ → **Ca₃(PO₄)₂**; NH₄⁺ and SO₄²⁻ → **(NH₄)₂SO₄**; Fe³⁺ and OH⁻ → **Fe(OH)₃**.\n- Simplify if possible: Mg²⁺ and O²⁻ → MgO (not Mg₂O₂).\n\n**Common polyatomic ions**: NH₄⁺ (ammonium), OH⁻ (hydroxide), NO₃⁻ (nitrate), HCO₃⁻ (hydrogencarbonate), CO₃²⁻ (carbonate), SO₄²⁻ (sulfate), SO₃²⁻ (sulfite), PO₄³⁻ (phosphate), CH₃COO⁻ (ethanoate).\n\n**Which elements form ionic bonds?** Generally a metal with a non-metal, especially when the **electronegativity difference is large** (greater than about 1.7–2.0)."
+    },
+    {
+      "heading": "Explaining properties of ionic compounds and lattice strength",
+      "body": "**Properties and their explanations**:\n- **High melting and boiling points** (NaCl 801°C; MgO 2 852°C): a lot of energy is needed to overcome the strong electrostatic forces between many ions in the lattice.\n- **Hard but brittle**: a sharp blow shifts layers so that ions of the **same charge** line up next to each other; they repel and the crystal shatters.\n- **Conduct electricity when molten or dissolved** (ions are free to move and carry charge), but **not as solids** (ions fixed in the lattice). This is why molten salts can be electrolysed.\n- **Often soluble in water** (polar water molecules surround and separate the ions — hydration) but **insoluble in non-polar solvents** like petrol or hexane. Some, such as CaCO₃, AgCl and BaSO₄, are insoluble in water because the lattice is too strong.\n\n**Lattice strength (lattice energy)** increases with:\n- **Higher ionic charges**: MgO (2+, 2−) has a much higher lattice energy and melting point than NaCl (1+, 1−) — roughly four times stronger attraction.\n- **Smaller ions** (closer together): NaF > NaCl > NaBr > NaI in lattice energy and melting point; LiF > NaF > KF.\n\n**Uses linked to properties**: MgO and Al₂O₃ (high melting points) line furnaces and kilns as **refractory** materials; molten NaCl is electrolysed to make sodium and chlorine; ionic compounds in solution (electrolytes) — oral rehydration salts restore Na⁺ and K⁺ in the body.\n\n**Crystal structure of NaCl**: a cubic lattice where each Na⁺ is surrounded by **6** Cl⁻ ions and each Cl⁻ by 6 Na⁺ (coordination number 6:6). Caesium chloride has coordination 8:8 because Cs⁺ is larger."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-ionic-bonding-fc1",
+      "front": "Octet rule",
+      "back": "Atoms tend to gain, lose or share electrons to get 8 outer electrons."
+    },
+    {
+      "id": "chemistry-ionic-bonding-fc2",
+      "front": "Ionic bond",
+      "back": "Electrostatic attraction between oppositely charged ions formed by electron transfer."
+    },
+    {
+      "id": "chemistry-ionic-bonding-fc3",
+      "front": "Formula of magnesium chloride",
+      "back": "MgCl₂."
+    },
+    {
+      "id": "chemistry-ionic-bonding-fc4",
+      "front": "Formula of aluminium oxide",
+      "back": "Al₂O₃."
+    },
+    {
+      "id": "chemistry-ionic-bonding-fc5",
+      "front": "When do ionic compounds conduct?",
+      "back": "When molten or dissolved in water."
+    },
+    {
+      "id": "chemistry-ionic-bonding-fc6",
+      "front": "Why are ionic compounds brittle?",
+      "back": "A shift in layers brings like charges together, which repel."
+    },
+    {
+      "id": "chemistry-ionic-bonding-fc7",
+      "front": "Lattice energy",
+      "back": "Energy released when gaseous ions form one mole of ionic solid."
+    },
+    {
+      "id": "chemistry-ionic-bonding-fc8",
+      "front": "Formula of aluminium sulfate",
+      "back": "Al₂(SO₄)₃."
+    },
+    {
+      "id": "chemistry-ionic-bonding-fc9",
+      "front": "Factors increasing lattice energy",
+      "back": "Smaller ions and higher charges."
+    },
+    {
+      "id": "chemistry-ionic-bonding-fc10",
+      "front": "Coordination number in NaCl",
+      "back": "6."
+    },
+    {
+      "id": "chemistry-ionic-bonding-fc11",
+      "front": "Why ionic solids are brittle",
+      "back": "Shifted layers bring like charges together, causing repulsion."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which pair forms an ionic compound?",
+      "options": {
+        "A": "C and O",
+        "B": "Na and Cl",
+        "C": "H and Cl",
+        "D": "N and H"
+      },
+      "answer": "B",
+      "explanation": "A reactive metal and a reactive non-metal.",
+      "id": "chemistry-ionic-bonding-q1"
+    },
+    {
+      "text": "Calcium (group 2) and nitrogen (group 15) form:",
+      "options": {
+        "A": "CaN",
+        "B": "Ca₂N₃",
+        "C": "CaN₂",
+        "D": "Ca₃N₂"
+      },
+      "answer": "D",
+      "explanation": "Ca²⁺ and N³⁻: 3 × (+2) = 2 × (−3).",
+      "id": "chemistry-ionic-bonding-q2"
+    },
+    {
+      "text": "Solid sodium chloride does not conduct electricity because:",
+      "options": {
+        "A": "it has no ions",
+        "B": "it has free electrons",
+        "C": "its ions cannot move",
+        "D": "it is covalent"
+      },
+      "answer": "C",
+      "explanation": "Ions are fixed in the lattice.",
+      "id": "chemistry-ionic-bonding-q3"
+    },
+    {
+      "text": "Which compound has the highest lattice energy?",
+      "options": {
+        "A": "MgO",
+        "B": "NaCl",
+        "C": "KCl",
+        "D": "KBr"
+      },
+      "answer": "A",
+      "explanation": "Mg²⁺ and O²⁻ have higher charges and are small.",
+      "id": "chemistry-ionic-bonding-q4"
+    },
+    {
+      "text": "Which molecule is an exception to the octet rule?",
+      "options": {
+        "A": "BF₃",
+        "B": "CH₄",
+        "C": "NH₃",
+        "D": "H₂O"
+      },
+      "answer": "A",
+      "explanation": "Boron has only 6 valence electrons in BF₃.",
+      "id": "chemistry-ionic-bonding-q5"
+    },
+    {
+      "text": "The formula of calcium nitrate is:",
+      "options": {
+        "A": "CaNO₃",
+        "B": "Ca₂NO₃",
+        "C": "Ca(NO₃)₂",
+        "D": "Ca₃N₂"
+      },
+      "answer": "C",
+      "explanation": "Ca²⁺, 2 NO₃⁻.",
+      "id": "chemistry-ionic-bonding-q6"
+    },
+    {
+      "text": "Which has the highest melting point?",
+      "options": {
+        "A": "MgO",
+        "B": "NaCl",
+        "C": "KCl",
+        "D": "NaBr"
+      },
+      "answer": "A",
+      "explanation": "2+ and 2− charges.",
+      "id": "chemistry-ionic-bonding-q7"
+    },
+    {
+      "text": "Ionic compounds conduct electricity when:",
+      "options": {
+        "A": "molten or dissolved",
+        "B": "solid",
+        "C": "cold",
+        "D": "powdered"
+      },
+      "answer": "A",
+      "explanation": "Mobile ions.",
+      "id": "chemistry-ionic-bonding-q8"
+    },
+    {
+      "text": "Which pair forms an ionic bond?",
+      "options": {
+        "A": "C and O",
+        "B": "Na and Cl",
+        "C": "H and Cl",
+        "D": "N and H"
+      },
+      "answer": "B",
+      "explanation": "Metal + non-metal.",
+      "id": "chemistry-ionic-bonding-q9"
+    },
+    {
+      "text": "The formula of ammonium phosphate is:",
+      "options": {
+        "A": "NH₄PO₄",
+        "B": "NH₄(PO₄)₃",
+        "C": "(NH₄)₃PO₄",
+        "D": "(NH₄)₂PO₄"
+      },
+      "answer": "C",
+      "explanation": "3 × +1 = 3−.",
+      "id": "chemistry-ionic-bonding-q10"
+    },
+    {
+      "text": "In the Born–Haber cycle, electron affinity of chlorine is usually:",
+      "options": {
+        "A": "endothermic",
+        "B": "zero",
+        "C": "the lattice energy",
+        "D": "exothermic"
+      },
+      "answer": "D",
+      "explanation": "Energy released.",
+      "id": "chemistry-ionic-bonding-q11"
+    },
+    {
+      "id": "chemistry-ionic-bonding-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q4.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-ionic-bonding-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q5.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-ionic-bonding-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q6.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-ionic-bonding-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q9.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-ionic-bonding-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q11.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-ionic-bonding-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q12.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-ionic-bonding-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q18.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-ionic-bonding-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q24.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-ionic-bonding-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q30.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-ionic-bonding-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q82.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-ionic-bonding-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q83.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-ionic-bonding-q23",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q84.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-ionic-bonding-q24",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q89.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-ionic-bonding-q25",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q90.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-ionic-bonding-q26",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q97.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-ionic-bonding-q27",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q32.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-ionic-bonding-q28",
+      "text": "Which of the following best describes the nature of chemical bonds?",
+      "options": {
+        "A": "A repulsive force that separate atoms",
+        "B": "A temporary interaction between particles",
+        "C": "An attractive force that holds atoms or ions together",
+        "D": "A force that change atomic nuclei"
+      },
+      "answer": "C",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-ionic-bonding-q29",
+      "text": "Which of the following condition favors the formation of an ionic bond?",
+      "options": {
+        "A": "Low ionization energy of metal and high electron affinity of non-metal",
+        "B": "High ionization energy of metal and low ionization energy of non-metal",
+        "C": "High electron affinity of metals and low ionization energy of non-metal",
+        "D": "Large atomic size of nonmetal"
+      },
+      "answer": "A",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

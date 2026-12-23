@@ -1,0 +1,257 @@
+{
+  "id": "mathematics-translation-reflection",
+  "summary": "Transformations of the plane: translations by a vector and reflections in the axes and lines such as y = x.",
+  "keyPoints": [
+    "A translation by (a, b) maps (x, y) → (x + a, y + b); shape, size and orientation stay the same.",
+    "Reflection in the x-axis: (x, y) → (x, −y); in the y-axis: (x, y) → (−x, y).",
+    "Reflection in y = x: (x, y) → (y, x); in y = −x: (x, y) → (−y, −x).",
+    "Translations and reflections are isometries: they preserve distance and angles.",
+    "Reflections reverse orientation (clockwise becomes anticlockwise)."
+  ],
+  "notes": [
+    {
+      "heading": "Translating graphs",
+      "body": "Translating y = f(x) by (a, b) gives y = f(x − a) + b. Example: y = x² translated by (2, −3) gives y = (x − 2)² − 3."
+    },
+    {
+      "heading": "Reflection in other lines",
+      "body": "In the line x = k: (x, y) → (2k − x, y). In the line y = k: (x, y) → (x, 2k − y)."
+    },
+    {
+      "heading": "Translations",
+      "body": "A **translation** slides every point by the same vector (a, b): (x, y) → **(x + a, y + b)**.\n- Shape, size and orientation are unchanged (an **isometry**).\n\n**Translating graphs**:\n- y = f(x − h) + k shifts the graph **h right** and **k up**.\n- y = (x − 3)² + 2 is y = x² shifted 3 right and 2 up (vertex (3, 2)).\n- y = f(x + 2) shifts **left** 2."
+    },
+    {
+      "heading": "Reflections",
+      "body": "Common reflections of the point (x, y):\n- in the **x-axis**: (x, −y)\n- in the **y-axis**: (−x, y)\n- in the line **y = x**: (y, x)\n- in the line **y = −x**: (−y, −x)\n- in the **origin** (point reflection): (−x, −y)\n- in the line **x = a**: (2a − x, y); in **y = b**: (x, 2b − y)\n\nGraphs: y = −f(x) reflects in the x-axis; y = f(−x) reflects in the y-axis.\n\nReflection **reverses orientation** but preserves size and shape."
+    },
+    {
+      "heading": "Translation rules and vectors",
+      "body": "A **transformation** maps every point of a figure (the object) to a new point (the image). **Isometries** (translations, reflections, rotations) preserve lengths and angles, so the image is **congruent** to the object.\n\n**Translation** by vector (a, b): **(x, y) → (x + a, y + b)**. Every point moves the same distance in the same direction.\n- Translating triangle A(1, 2), B(4, 2), C(2, 5) by (−3, 1) gives A′(−2, 3), B′(1, 3), C′(−1, 6).\n- Finding the vector: if P(2, −1) maps to P′(7, 3), the translation vector is **(5, 4)**.\n- **Composition**: translating by (2, 1) then (−5, 3) equals one translation by (−3, 4).\n- **Inverse**: undo a translation by (a, b) with (−a, −b).\n\n**Translating graphs**:\n- y = f(x) + k: up k units.\n- y = f(x − h): right h units.\n- Translating y = x² by (3, −2) gives y = (x − 3)² − 2 (vertex at (3, −2)).\n- The circle x² + y² = 9 translated by (−1, 4) becomes (x + 1)² + (y − 4)² = 9.\n\n**Properties of a translation**: orientation is preserved (the image is not flipped); no point stays fixed (unless the vector is zero); lines map to parallel lines.\n\n**Exam tip**: describe a translation fully by giving its **vector**, e.g. 'translation by (−3, 1)'."
+    },
+    {
+      "heading": "Reflection rules and symmetry",
+      "body": "A **reflection** in a line (the mirror line) maps each point to its mirror image: the mirror line is the **perpendicular bisector** of every segment PP′.\n\n**Coordinate rules**:\n- In the **x-axis**: (x, y) → (x, −y).\n- In the **y-axis**: (x, y) → (−x, y).\n- In **y = x**: (x, y) → (y, x).\n- In **y = −x**: (x, y) → (−y, −x).\n- In the vertical line **x = a**: (x, y) → (2a − x, y).\n- In the horizontal line **y = b**: (x, y) → (x, 2b − y).\n- In the **origin** (point reflection): (x, y) → (−x, −y) — same as a 180° rotation.\n\n**Examples**:\n- (3, −5) in y = x → (−5, 3).\n- (4, 1) in x = 2 → (0, 1).\n- (−2, 6) in y = 1 → (−2, −4).\n\n**Finding the mirror line**: it is the perpendicular bisector of PP′. P(1, 3) → P′(5, 3): mirror line **x = 3**.\n\n**Reflecting graphs**: y = −f(x) reflects in the x-axis; y = f(−x) in the y-axis; the inverse function f⁻¹ is the reflection in y = x.\n\n**Properties**: reflection reverses **orientation** (clockwise labels become anticlockwise); points on the mirror line are fixed; reflecting twice in the same line returns the original.\n\n**Two reflections**: in two **parallel** lines a distance d apart = a translation of 2d; in two **intersecting** lines at angle θ = a rotation of 2θ about the intersection.\n\n**Line symmetry**: a figure has line symmetry if a reflection maps it onto itself — a rectangle has 2 lines, a square 4, a regular hexagon 6, a circle infinitely many. Letters A, H, M, T, U, V, W have vertical symmetry."
+    }
+  ],
+  "examples": [
+    {
+      "question": "Reflect the triangle with vertices A(1, 2), B(4, 2), C(1, 5) in the line y = x.",
+      "solution": "A′(2, 1), B′(2, 4), C′(5, 1)."
+    },
+    {
+      "question": "Find the image of P(3, −2) under the translation (−5, 4) followed by reflection in the x-axis.",
+      "solution": "Translation: (−2, 2). Reflection in the x-axis: (−2, −2)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-translation-reflection-fc1",
+      "front": "Translation by (a, b)",
+      "back": "(x, y) → (x + a, y + b)."
+    },
+    {
+      "id": "mathematics-translation-reflection-fc2",
+      "front": "Reflection in the x-axis",
+      "back": "(x, y) → (x, −y)."
+    },
+    {
+      "id": "mathematics-translation-reflection-fc3",
+      "front": "Reflection in the y-axis",
+      "back": "(x, y) → (−x, y)."
+    },
+    {
+      "id": "mathematics-translation-reflection-fc4",
+      "front": "Reflection in y = x",
+      "back": "(x, y) → (y, x)."
+    },
+    {
+      "id": "mathematics-translation-reflection-fc5",
+      "front": "Isometry",
+      "back": "A transformation that preserves distance."
+    },
+    {
+      "id": "mathematics-translation-reflection-fc6",
+      "front": "Reflection in x = k",
+      "back": "(x, y) → (2k − x, y)."
+    },
+    {
+      "id": "mathematics-translation-reflection-fc7",
+      "front": "y = f(x − h) + k",
+      "back": "Shift h right and k up."
+    }
+  ],
+  "questions": [
+    {
+      "text": "The image of (3, −5) after translation by (−2, 4) is:",
+      "options": {
+        "A": "(5, −9)",
+        "B": "(1, 9)",
+        "C": "(−6, −20)",
+        "D": "(1, −1)"
+      },
+      "answer": "D",
+      "explanation": "(3 − 2, −5 + 4).",
+      "id": "mathematics-translation-reflection-q1"
+    },
+    {
+      "text": "The reflection of (4, 7) in the line y = x is:",
+      "options": {
+        "A": "(7, 4)",
+        "B": "(−4, 7)",
+        "C": "(4, −7)",
+        "D": "(−7, −4)"
+      },
+      "answer": "A",
+      "explanation": "Swap coordinates.",
+      "id": "mathematics-translation-reflection-q2"
+    },
+    {
+      "text": "The reflection of (2, −3) in the y-axis is:",
+      "options": {
+        "A": "(2, 3)",
+        "B": "(−2, −3)",
+        "C": "(−2, 3)",
+        "D": "(3, 2)"
+      },
+      "answer": "B",
+      "explanation": "Change the sign of x.",
+      "id": "mathematics-translation-reflection-q3"
+    },
+    {
+      "text": "y = x² translated by (0, 5) becomes:",
+      "options": {
+        "A": "y = x² + 5",
+        "B": "y = (x − 5)²",
+        "C": "y = (x + 5)²",
+        "D": "y = x² − 5"
+      },
+      "answer": "A",
+      "explanation": "Shift up 5.",
+      "id": "mathematics-translation-reflection-q4"
+    },
+    {
+      "text": "The reflection of (1, 2) in the line x = 3 is:",
+      "options": {
+        "A": "(−1, 2)",
+        "B": "(1, 4)",
+        "C": "(3, 2)",
+        "D": "(5, 2)"
+      },
+      "answer": "D",
+      "explanation": "2(3) − 1 = 5.",
+      "id": "mathematics-translation-reflection-q5"
+    },
+    {
+      "text": "The image of (4, −3) reflected in the y-axis is:",
+      "options": {
+        "A": "(4, 3)",
+        "B": "(−3, 4)",
+        "C": "(−4, 3)",
+        "D": "(−4, −3)"
+      },
+      "answer": "D",
+      "explanation": "(−x, y).",
+      "id": "mathematics-translation-reflection-q6"
+    },
+    {
+      "text": "Translating (2, 5) by (3, −1) gives:",
+      "options": {
+        "A": "(−1, 6)",
+        "B": "(6, −5)",
+        "C": "(5, 4)",
+        "D": "(5, 6)"
+      },
+      "answer": "C",
+      "explanation": "Add.",
+      "id": "mathematics-translation-reflection-q7"
+    },
+    {
+      "text": "The image of (2, 7) reflected in y = x is:",
+      "options": {
+        "A": "(−2, −7)",
+        "B": "(7, 2)",
+        "C": "(−7, −2)",
+        "D": "(2, −7)"
+      },
+      "answer": "B",
+      "explanation": "Swap.",
+      "id": "mathematics-translation-reflection-q8"
+    },
+    {
+      "text": "y = (x + 4)² is y = x² shifted:",
+      "options": {
+        "A": "4 right",
+        "B": "4 left",
+        "C": "4 up",
+        "D": "4 down"
+      },
+      "answer": "B",
+      "explanation": "x + 4 → left.",
+      "id": "mathematics-translation-reflection-q9"
+    },
+    {
+      "text": "Reflection of (3, 1) in the line x = 5 is:",
+      "options": {
+        "A": "(−3, 1)",
+        "B": "(3, 9)",
+        "C": "(2, 1)",
+        "D": "(7, 1)"
+      },
+      "answer": "D",
+      "explanation": "2(5) − 3.",
+      "id": "mathematics-translation-reflection-q10"
+    },
+    {
+      "text": "Which transformation reverses orientation?",
+      "options": {
+        "A": "Reflection",
+        "B": "Translation",
+        "C": "Rotation",
+        "D": "Enlargement"
+      },
+      "answer": "A",
+      "explanation": "Mirror.",
+      "id": "mathematics-translation-reflection-q11"
+    },
+    {
+      "id": "mathematics-translation-reflection-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q39.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "mathematics-translation-reflection-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q41.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "mathematics-translation-reflection-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q59.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

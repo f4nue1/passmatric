@@ -1,0 +1,266 @@
+{
+  "id": "biology-applied-genetics",
+  "summary": "Genetic disorders, genetic testing and counselling, gene therapy, genetic engineering and plant and animal breeding.",
+  "keyPoints": [
+    "Genetic disorders can be due to gene mutations (sickle-cell anaemia, albinism) or chromosome changes (Down syndrome, Turner, Klinefelter).",
+    "Genetic testing and counselling help families understand the risk of inherited conditions.",
+    "Gene therapy aims to treat disease by inserting a working copy of a gene into cells.",
+    "Genetic engineering transfers genes using restriction enzymes, ligase and vectors (plasmids).",
+    "Selective breeding and modern biotechnology improve crops and livestock."
+  ],
+  "notes": [
+    {
+      "heading": "Disorders",
+      "body": "Sickle-cell anaemia: a single base substitution in the haemoglobin gene; carriers are protected against malaria. Albinism: recessive, no melanin. Down syndrome: three copies of chromosome 21 (47 chromosomes). Turner syndrome: XO. Klinefelter: XXY."
+    },
+    {
+      "heading": "Genetic engineering steps",
+      "body": "1. Cut the desired gene out using restriction enzymes (sticky ends).\n2. Cut a plasmid with the same enzyme.\n3. Join the gene into the plasmid using DNA ligase (recombinant DNA).\n4. Insert into bacteria, which multiply and make the product (e.g. insulin).\nGMOs include Bt cotton (insect resistant) and golden rice. Concerns: safety, gene flow to wild plants, and corporate control of seeds."
+    },
+    {
+      "heading": "Breeding",
+      "body": "Selective breeding chooses parents with desired traits (high-yield teff, drought-tolerant maize, high-milk cattle). Hybrid vigour comes from crossing different varieties. Artificial insemination spreads good genes in cattle."
+    },
+    {
+      "heading": "Genetic engineering and GMOs",
+      "body": "**Genetic engineering (recombinant DNA technology)**: transferring a gene from one organism to another.\n**Steps** (e.g. making human insulin):\n1. Identify and cut out the human insulin gene using **restriction enzymes** (cut DNA at specific sequences, leaving 'sticky ends').\n2. Cut a bacterial **plasmid** (vector) with the same restriction enzyme.\n3. Join the gene into the plasmid with **DNA ligase** → recombinant plasmid.\n4. Insert the plasmid into bacteria; select the transformed bacteria.\n5. Grow them in **fermenters**; extract and purify insulin.\n\n**Genetically modified organisms (GMOs)**:\n- **Bt crops** (e.g. Bt cotton — approved in Ethiopia in 2018) produce a toxin that kills insect pests.\n- **Golden rice**: makes beta-carotene (vitamin A).\n- Herbicide-resistant and drought-tolerant crops (e.g. TELA maize trials).\n\n**Concerns**: effects on biodiversity, gene transfer to wild plants, safety testing, farmer dependence on seed companies — Ethiopia regulates GMOs through its biosafety law."
+    },
+    {
+      "heading": "Selective breeding, cloning and DNA technology",
+      "body": "**Selective breeding (artificial selection)**: humans choose parents with desired traits and breed them over many generations.\n- Examples: high-yield, disease-resistant **teff** varieties (e.g. *Quncho*), rust-resistant wheat, crossbred dairy cattle (local Boran × Holstein) for more milk.\n- Disadvantage: reduced genetic variation (inbreeding), which increases susceptibility to disease.\n\n**Cloning**: making genetically identical copies.\n- Plants: cuttings, tissue culture.\n- Animals: **somatic cell nuclear transfer** (Dolly the sheep, 1996): nucleus from a body cell inserted into an enucleated egg → embryo implanted in a surrogate.\n\n**Other applications**:\n- **DNA fingerprinting/profiling**: identifies individuals (crime investigation, paternity tests) using unique DNA patterns separated by **gel electrophoresis**; **PCR** copies small DNA samples.\n- **Gene therapy**: replacing faulty genes to treat genetic disorders.\n- **Genetic counselling and screening**: advising families with risks of disorders like sickle cell anaemia."
+    },
+    {
+      "heading": "Genetic disorders, counselling and testing",
+      "body": "**Types of genetic disorder**:\n- **Autosomal recessive**: albinism, **sickle-cell anaemia**, **cystic fibrosis**, phenylketonuria (PKU). Two carrier parents have a ¼ chance of an affected child each pregnancy.\n- **Autosomal dominant**: Huntington's disease, achondroplasia (dwarfism), polydactyly. One affected heterozygous parent → ½ chance.\n- **X-linked recessive**: haemophilia, red–green colour blindness, Duchenne muscular dystrophy.\n- **Chromosomal**: Down syndrome (trisomy 21, more likely with increasing maternal age), Turner (XO), Klinefelter (XXY).\n\n**Genetic counselling** helps families understand risks using pedigrees and tests, and supports their decisions.\n**Genetic testing**: carrier screening, **prenatal tests** (amniocentesis, chorionic villus sampling, ultrasound), newborn screening (PKU, controlled by diet), and DNA tests for disease risk.\n\n**Gene therapy** tries to treat disorders by inserting working copies of genes into a patient's cells (e.g. trials for sickle-cell disease and some inherited blindness). It is still expensive and experimental.\n\n**Consanguineous marriage** (between close relatives) increases the chance that both parents carry the same rare recessive allele."
+    },
+    {
+      "heading": "DNA technology in forensics, medicine and Ethiopian agriculture",
+      "body": "**DNA fingerprinting (profiling)**: DNA from blood, hair or saliva is copied by **PCR**, cut or analysed at regions that vary between people, and separated by **gel electrophoresis**. The banding pattern is unique (except identical twins).\n- Uses: identifying criminals, freeing the wrongly accused, paternity tests (each child's bands come half from the mother and half from the father), identifying disaster victims, and tracing endangered-species trade.\n\n**Producing medicines with GM organisms**: human insulin, growth hormone, clotting factors for haemophiliacs, hepatitis B vaccine (made in yeast).\n\n**GM crops**: Bt crops make a protein toxic to certain insect pests (less spraying); herbicide-tolerant crops; **Golden Rice** with beta-carotene to fight vitamin A deficiency; drought- and disease-tolerant varieties. In Ethiopia, Bt cotton has been approved and research has tested GM maize for drought and insect tolerance.\n\n**Selective breeding in Ethiopia**: crossing local Boran cattle with Holstein-Friesian for more milk while keeping heat and disease tolerance; improved teff (Quncho), wheat with rust resistance, and highland maize. **Marker-assisted selection** uses DNA markers to speed up breeding.\n\n**Cloning**: plants by cuttings and tissue culture; animals by **somatic cell nuclear transfer** (Dolly the sheep, 1996).\n\n**Concerns**: reduced genetic diversity, ethical questions, safety testing, and access for poor farmers."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-applied-genetics-fc1",
+      "front": "Cause of Down syndrome",
+      "back": "An extra chromosome 21 (trisomy 21)."
+    },
+    {
+      "id": "biology-applied-genetics-fc2",
+      "front": "Sickle-cell anaemia mutation type",
+      "back": "A single base substitution."
+    },
+    {
+      "id": "biology-applied-genetics-fc3",
+      "front": "Advantage of being a sickle-cell carrier",
+      "back": "Some protection against malaria."
+    },
+    {
+      "id": "biology-applied-genetics-fc4",
+      "front": "Restriction enzymes",
+      "back": "Cut DNA at specific base sequences."
+    },
+    {
+      "id": "biology-applied-genetics-fc5",
+      "front": "DNA ligase",
+      "back": "Joins pieces of DNA together."
+    },
+    {
+      "id": "biology-applied-genetics-fc6",
+      "front": "Vector in genetic engineering",
+      "back": "A carrier of DNA into a cell, e.g. a plasmid or virus."
+    },
+    {
+      "id": "biology-applied-genetics-fc7",
+      "front": "Gene therapy",
+      "back": "Treating disease by inserting working genes into a patient's cells."
+    },
+    {
+      "id": "biology-applied-genetics-fc8",
+      "front": "Selective breeding",
+      "back": "Choosing parents with desired traits to breed."
+    },
+    {
+      "id": "biology-applied-genetics-fc9",
+      "front": "Enzyme that cuts DNA at specific sites",
+      "back": "Restriction enzyme."
+    },
+    {
+      "id": "biology-applied-genetics-fc10",
+      "front": "Enzyme that joins DNA fragments",
+      "back": "DNA ligase."
+    },
+    {
+      "id": "biology-applied-genetics-fc11",
+      "front": "Common vector in genetic engineering",
+      "back": "Bacterial plasmid."
+    },
+    {
+      "id": "biology-applied-genetics-fc12",
+      "front": "Bt crops",
+      "back": "GM crops producing an insecticidal toxin."
+    },
+    {
+      "id": "biology-applied-genetics-fc13",
+      "front": "Technique to copy small DNA samples",
+      "back": "PCR (polymerase chain reaction)."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A person with Down syndrome usually has how many chromosomes?",
+      "options": {
+        "A": "45",
+        "B": "46",
+        "C": "48",
+        "D": "47"
+      },
+      "answer": "D",
+      "explanation": "Three copies of chromosome 21.",
+      "id": "biology-applied-genetics-q1"
+    },
+    {
+      "text": "Which enzyme joins a gene into a plasmid?",
+      "options": {
+        "A": "DNA ligase",
+        "B": "Restriction enzyme",
+        "C": "Amylase",
+        "D": "RNA polymerase"
+      },
+      "answer": "A",
+      "explanation": "Ligase seals the sugar–phosphate backbone.",
+      "id": "biology-applied-genetics-q2"
+    },
+    {
+      "text": "Klinefelter syndrome has the sex chromosomes:",
+      "options": {
+        "A": "XO",
+        "B": "XYY",
+        "C": "XXY",
+        "D": "XX"
+      },
+      "answer": "C",
+      "explanation": "An extra X in a male.",
+      "id": "biology-applied-genetics-q3"
+    },
+    {
+      "text": "Insulin for diabetics is now produced by:",
+      "options": {
+        "A": "selective breeding",
+        "B": "genetically engineered bacteria",
+        "C": "cloning sheep",
+        "D": "plant extraction"
+      },
+      "answer": "B",
+      "explanation": "The human gene is inserted into bacteria.",
+      "id": "biology-applied-genetics-q4"
+    },
+    {
+      "text": "The purpose of genetic counselling is to:",
+      "options": {
+        "A": "change a person's genes",
+        "B": "breed new crops",
+        "C": "inform families about the risks of inherited conditions",
+        "D": "make vaccines"
+      },
+      "answer": "C",
+      "explanation": "It helps families make informed decisions.",
+      "id": "biology-applied-genetics-q5"
+    },
+    {
+      "text": "In genetic engineering, the gene is inserted into a plasmid using:",
+      "options": {
+        "A": "restriction enzymes only",
+        "B": "amylase",
+        "C": "DNA ligase",
+        "D": "RNA polymerase"
+      },
+      "answer": "C",
+      "explanation": "Joins.",
+      "id": "biology-applied-genetics-q6"
+    },
+    {
+      "text": "Choosing cows that produce the most milk to breed is:",
+      "options": {
+        "A": "selective breeding",
+        "B": "genetic engineering",
+        "C": "cloning",
+        "D": "mutation"
+      },
+      "answer": "A",
+      "explanation": "Artificial selection.",
+      "id": "biology-applied-genetics-q7"
+    },
+    {
+      "text": "Dolly the sheep was produced by:",
+      "options": {
+        "A": "selective breeding",
+        "B": "somatic cell nuclear transfer",
+        "C": "IVF only",
+        "D": "grafting"
+      },
+      "answer": "B",
+      "explanation": "Cloning.",
+      "id": "biology-applied-genetics-q8"
+    },
+    {
+      "text": "DNA fingerprinting is used in:",
+      "options": {
+        "A": "making bread",
+        "B": "photosynthesis",
+        "C": "vaccination only",
+        "D": "crime investigation and paternity testing"
+      },
+      "answer": "D",
+      "explanation": "Identification.",
+      "id": "biology-applied-genetics-q9"
+    },
+    {
+      "text": "A disadvantage of selective breeding is:",
+      "options": {
+        "A": "increased variation",
+        "B": "faster mutations",
+        "C": "no improvement",
+        "D": "reduced genetic variation"
+      },
+      "answer": "D",
+      "explanation": "Inbreeding.",
+      "id": "biology-applied-genetics-q10"
+    },
+    {
+      "text": "Golden rice was engineered to produce:",
+      "options": {
+        "A": "insulin",
+        "B": "beta-carotene (vitamin A precursor)",
+        "C": "Bt toxin",
+        "D": "vitamin C"
+      },
+      "answer": "B",
+      "explanation": "Vitamin A.",
+      "id": "biology-applied-genetics-q11"
+    },
+    {
+      "id": "biology-applied-genetics-q12",
+      "text": "What is the function of Ti plasmid in agriculture?",
+      "options": {
+        "A": "vector of glyphosate resistance gene",
+        "B": "source of enzyme breakdown of glyphosate",
+        "C": "enhance plants to produce pesticide",
+        "D": "enhance the growth of plants"
+      },
+      "answer": "C",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-applied-genetics-q13",
+      "text": "What are genetically modified organisms?",
+      "options": {
+        "A": "Organisms that have received genetic material via recombinant technology.",
+        "B": "Organisms that have donate genetic material for recipient organisms.",
+        "C": "Organism that is used as a vector to transmit gene of interest.",
+        "D": "Organism that is used as a source enzyme to cut gene of interest from source organism"
+      },
+      "answer": "A",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

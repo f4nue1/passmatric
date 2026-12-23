@@ -1,0 +1,309 @@
+{
+  "id": "mathematics-relations",
+  "summary": "Relations as sets of ordered pairs, domain and range, graphs of relations, and the inverse of a relation.",
+  "keyPoints": [
+    "A relation is a set of ordered pairs (x, y).",
+    "The domain is the set of first coordinates; the range is the set of second coordinates.",
+    "Relations can be shown as lists, tables, arrow diagrams, graphs or rules.",
+    "The inverse relation R⁻¹ swaps each pair: (x, y) → (y, x).",
+    "The graph of R⁻¹ is the reflection of R in the line y = x; domain and range swap."
+  ],
+  "notes": [
+    {
+      "heading": "Example",
+      "body": "R = {(1, 2), (2, 4), (3, 6)}: domain {1, 2, 3}, range {2, 4, 6}. R⁻¹ = {(2, 1), (4, 2), (6, 3)}."
+    },
+    {
+      "heading": "Relations defined by rules",
+      "body": "R = {(x, y) | y > x + 1} is the region above the line y = x + 1. Its inverse is {(x, y) | x > y + 1}."
+    },
+    {
+      "heading": "Relations, domain and range",
+      "body": "A **relation** from A to B is a set of ordered pairs (a, b), a subset of the **Cartesian product** A × B.\n- **Domain**: set of first elements; **range**: set of second elements.\n- n(A × B) = n(A) × n(B).\n\nExample: R = {(1, 2), (2, 4), (3, 6)} → domain {1, 2, 3}, range {2, 4, 6}.\n\n**Inverse relation** R⁻¹: swap each pair: {(2, 1), (4, 2), (6, 3)}.\n\nRelations can be shown by ordered pairs, tables, arrow diagrams, graphs or rules (e.g. R = {(x, y) | y = 2x})."
+    },
+    {
+      "heading": "Graphing relations defined by inequalities",
+      "body": "Example: R = {(x, y) | y ≤ x + 1 and y ≥ 0, x ≤ 3}.\n- Draw y = x + 1 (solid), y = 0 and x = 3.\n- Shade the region satisfying all conditions.\n\n**Domain and range from a rule**:\n- R = {(x, y) | y = √(x − 2)} → domain x ≥ 2, range y ≥ 0.\n- R = {(x, y) | y = 1/(x − 1)} → domain x ≠ 1, range y ≠ 0.\n- R = {(x, y) | x² + y² = 9} → domain −3 ≤ x ≤ 3, range −3 ≤ y ≤ 3 (circle — a relation but **not** a function)."
+    },
+    {
+      "heading": "Domain, range and inverse of a relation",
+      "body": "A **relation** from set A to set B is any set of ordered pairs (a, b) with a ∈ A and b ∈ B — that is, any subset of A × B. If n(A) = m and n(B) = n, there are 2^(mn) possible relations.\n\n**Ways to represent a relation**: a list of ordered pairs, a table, an arrow (mapping) diagram, a graph, or a rule (e.g. y = 2x + 1, y > x).\n\n**Domain** = set of first coordinates; **range** = set of second coordinates.\n- R = {(1, 4), (2, 5), (3, 4), (3, 6)}: domain {1, 2, 3}, range {4, 5, 6}.\n\n**Inverse relation** R⁻¹: swap each pair. R⁻¹ = {(4, 1), (5, 2), (4, 3), (6, 3)}. Domain of R⁻¹ = range of R, and vice versa. The graph of R⁻¹ is the **reflection of R in the line y = x**.\n\n**Inverse from a rule**: swap x and y and solve for y. R: y = 3x − 2 → R⁻¹: x = 3y − 2 → y = (x + 2)/3.\n\n**Domain and range from rules**:\n- y = √(x − 3): domain x ≥ 3, range y ≥ 0.\n- x² + y² = 25 (circle): domain −5 ≤ x ≤ 5, range −5 ≤ y ≤ 5.\n- y = 1/(x − 2): domain all reals except 2; range all reals except 0.\n\n**Relation defined on a set**: on A = {1, 2, 3, 4}, 'x divides y' gives R = {(1,1), (1,2), (1,3), (1,4), (2,2), (2,4), (3,3), (4,4)}."
+    },
+    {
+      "heading": "Types of relations and graphing inequality relations",
+      "body": "For a relation R on a set A:\n- **Reflexive**: every element is related to itself — (a, a) ∈ R for all a. ('is equal to', '≤', 'divides').\n- **Symmetric**: if (a, b) ∈ R then (b, a) ∈ R. ('is a sibling of', 'is parallel to').\n- **Transitive**: if (a, b) and (b, c) ∈ R then (a, c) ∈ R. ('<', 'is an ancestor of').\n- **Equivalence relation**: reflexive, symmetric and transitive. Examples: 'has the same birthday as', 'is congruent to', 'leaves the same remainder when divided by 3'. It splits a set into non-overlapping classes.\n\n**Check**: on A = {1, 2, 3}, R = {(1,1), (2,2), (3,3), (1,2), (2,1)} is reflexive, symmetric and transitive → equivalence relation with classes {1, 2} and {3}.\n'<' on ℝ is transitive but neither reflexive nor symmetric.\n\n**Graphing relations given by inequalities**:\n- y ≥ x²: draw the parabola solid and shade **inside** (above).\n- y < 2x − 1: dashed line, shade below.\n- x² + y² ≤ 9: solid circle of radius 3, shade inside.\n- Combined: {(x, y) | y ≥ x² and y ≤ 4} is the region between the parabola and the line y = 4, for −2 ≤ x ≤ 2.\n\n**Relation vs function**: every function is a relation, but a relation is a function only if each x-value has **exactly one** y-value. The circle x² + y² = 25 is a relation but not a function (x = 3 gives y = ±4).\n\n**Exam tip**: when asked for the domain of a relation shown as a shaded region, read the leftmost and rightmost x-values of the region."
+    }
+  ],
+  "examples": [
+    {
+      "question": "A = {1, 2, 3}, B = {a, b}. Find n(A × B) and list A × B.",
+      "solution": "n = 3 × 2 = 6. A × B = {(1, a), (1, b), (2, a), (2, b), (3, a), (3, b)}."
+    },
+    {
+      "question": "Find the domain and range of R = {(x, y) | y = x² − 4}.",
+      "solution": "Domain: all real numbers. Since x² ≥ 0, y ≥ −4. Range: y ≥ −4."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-relations-fc1",
+      "front": "Relation",
+      "back": "A set of ordered pairs."
+    },
+    {
+      "id": "mathematics-relations-fc2",
+      "front": "Domain",
+      "back": "The set of first coordinates."
+    },
+    {
+      "id": "mathematics-relations-fc3",
+      "front": "Range",
+      "back": "The set of second coordinates."
+    },
+    {
+      "id": "mathematics-relations-fc4",
+      "front": "Inverse of a relation",
+      "back": "Swap x and y in every pair."
+    },
+    {
+      "id": "mathematics-relations-fc5",
+      "front": "Graph of R⁻¹",
+      "back": "Reflection of R in the line y = x."
+    },
+    {
+      "id": "mathematics-relations-fc6",
+      "front": "Domain of R⁻¹",
+      "back": "The range of R."
+    },
+    {
+      "id": "mathematics-relations-fc7",
+      "front": "n(A × B)",
+      "back": "n(A) × n(B)."
+    },
+    {
+      "id": "mathematics-relations-fc8",
+      "front": "Inverse relation",
+      "back": "Swap the coordinates of each pair."
+    },
+    {
+      "id": "mathematics-relations-fc9",
+      "front": "Is a circle x² + y² = r² a function?",
+      "back": "No — it fails the vertical line test."
+    }
+  ],
+  "questions": [
+    {
+      "text": "The range of {(1, 5), (2, 7), (3, 5)} is:",
+      "options": {
+        "A": "{1, 2, 3}",
+        "B": "{5, 7, 5}",
+        "C": "{5, 7}",
+        "D": "{1, 5}"
+      },
+      "answer": "C",
+      "explanation": "Second coordinates, listed once.",
+      "id": "mathematics-relations-q1"
+    },
+    {
+      "text": "The inverse of {(2, 3), (4, 5)} is:",
+      "options": {
+        "A": "{(2, 3), (4, 5)}",
+        "B": "{(−2, −3), (−4, −5)}",
+        "C": "{(3, 4), (2, 5)}",
+        "D": "{(3, 2), (5, 4)}"
+      },
+      "answer": "D",
+      "explanation": "Swap coordinates.",
+      "id": "mathematics-relations-q2"
+    },
+    {
+      "text": "The graph of the inverse of a relation is its reflection in:",
+      "options": {
+        "A": "the x-axis",
+        "B": "the line y = x",
+        "C": "the y-axis",
+        "D": "the origin"
+      },
+      "answer": "B",
+      "explanation": "Swapping x and y.",
+      "id": "mathematics-relations-q3"
+    },
+    {
+      "text": "If R = {(x, y) | y = 2x + 1}, then R⁻¹ is:",
+      "options": {
+        "A": "y = 2x − 1",
+        "B": "y = (x + 1)/2",
+        "C": "y = (x − 1)/2",
+        "D": "y = −2x − 1"
+      },
+      "answer": "C",
+      "explanation": "x = 2y + 1 → y = (x − 1)/2.",
+      "id": "mathematics-relations-q4"
+    },
+    {
+      "text": "The domain of R⁻¹ equals:",
+      "options": {
+        "A": "the domain of R",
+        "B": "the range of R",
+        "C": "all real numbers",
+        "D": "the empty set"
+      },
+      "answer": "B",
+      "explanation": "Coordinates swap.",
+      "id": "mathematics-relations-q5"
+    },
+    {
+      "text": "n(A) = 4, n(B) = 3. n(A × B) =",
+      "options": {
+        "A": "7",
+        "B": "64",
+        "C": "12",
+        "D": "81"
+      },
+      "answer": "C",
+      "explanation": "4 × 3.",
+      "id": "mathematics-relations-q6"
+    },
+    {
+      "text": "The domain of {(2, 5), (3, 7), (4, 5)} is:",
+      "options": {
+        "A": "{5, 7}",
+        "B": "{2, 3, 4}",
+        "C": "{2, 3, 4, 5, 7}",
+        "D": "{5}"
+      },
+      "answer": "B",
+      "explanation": "First elements.",
+      "id": "mathematics-relations-q7"
+    },
+    {
+      "text": "The inverse of {(1, 4), (2, 5)} is:",
+      "options": {
+        "A": "{(4, 1), (5, 2)}",
+        "B": "{(1, 4), (2, 5)}",
+        "C": "{(−1, −4), (−2, −5)}",
+        "D": "{(4, 5)}"
+      },
+      "answer": "A",
+      "explanation": "Swap.",
+      "id": "mathematics-relations-q8"
+    },
+    {
+      "text": "The range of y = √x is:",
+      "options": {
+        "A": "all real numbers",
+        "B": "y > 0",
+        "C": "y ≤ 0",
+        "D": "y ≥ 0"
+      },
+      "answer": "D",
+      "explanation": "Square root non-negative.",
+      "id": "mathematics-relations-q9"
+    },
+    {
+      "text": "The domain of y = 1/(x + 3) is:",
+      "options": {
+        "A": "x ≠ 3",
+        "B": "x > −3",
+        "C": "all real numbers",
+        "D": "x ≠ −3"
+      },
+      "answer": "D",
+      "explanation": "Denominator ≠ 0.",
+      "id": "mathematics-relations-q10"
+    },
+    {
+      "id": "mathematics-relations-q11",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q52.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-relations-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q24.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-relations-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q43.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "A relation from A to B need not use every element of A, so its domain is only a subset of A. Statements A, B and D always hold. (The worksheet key gives B.)",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-relations-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q25.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-relations-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q14.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-relations-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q24.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-relations-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q16.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

@@ -1,0 +1,322 @@
+{
+  "id": "mathematics-polynomial-graphs",
+  "summary": "Graphs of polynomial functions: end behaviour, intercepts, turning points, behaviour at zeros, and the location theorem.",
+  "keyPoints": [
+    "End behaviour is set by the leading term: even degree, both ends the same way; odd degree, opposite ways.",
+    "If the leading coefficient is positive, the right end rises.",
+    "At a zero of odd multiplicity the graph crosses the x-axis; at even multiplicity it touches and turns.",
+    "A polynomial of degree n has at most n − 1 turning points.",
+    "Location (intermediate value) theorem: if P(a) and P(b) have opposite signs, P has a zero between a and b."
+  ],
+  "notes": [
+    {
+      "heading": "Sketching steps",
+      "body": "1. Find the y-intercept P(0). 2. Find the zeros and multiplicities. 3. Decide end behaviour. 4. Plot extra points. 5. Join smoothly."
+    },
+    {
+      "heading": "Example",
+      "body": "P(x) = −(x − 1)²(x + 2): degree 3, leading coefficient negative, so it rises on the left and falls on the right. Crosses at x = −2, touches at x = 1, y-intercept −2."
+    },
+    {
+      "heading": "End behaviour and turning points",
+      "body": "For P(x) = aₙxⁿ + ...:\n- **Even degree, aₙ > 0**: both ends **up** (↑ ↑). Even, aₙ < 0: both **down**.\n- **Odd degree, aₙ > 0**: left **down**, right **up** (↓ ↑). Odd, aₙ < 0: left up, right down.\n- A degree-n polynomial has at most **n real zeros** and at most **n − 1 turning points**.\n\n**Multiplicity of zeros**:\n- **Odd** multiplicity (e.g. (x − 2)¹ or (x − 2)³): the graph **crosses** the x-axis.\n- **Even** multiplicity (e.g. (x − 2)²): the graph **touches** the axis and turns back."
+    },
+    {
+      "heading": "Sketching a polynomial: worked example",
+      "body": "Sketch P(x) = (x + 1)(x − 2)².\n1. **Degree** 3, leading coefficient +1 → falls left, rises right.\n2. **Zeros**: x = −1 (crosses), x = 2 (multiplicity 2, touches).\n3. **y-intercept**: P(0) = (1)(4) = **4**.\n4. Sign: x < −1 negative; −1 < x < 2 positive; x > 2 positive.\n5. Sketch: comes from below, crosses at −1, rises through (0, 4), turns, touches the axis at 2, then rises."
+    },
+    {
+      "heading": "End behaviour, intercepts and turning points",
+      "body": "**End behaviour** depends only on the **leading term** aₙxⁿ:\n- n even, aₙ > 0: both ends **up** (like x²).\n- n even, aₙ < 0: both ends **down**.\n- n odd, aₙ > 0: falls left, **rises right** (like x³).\n- n odd, aₙ < 0: rises left, falls right.\n\n**Intercepts**:\n- y-intercept = P(0) = the constant term.\n- x-intercepts = real zeros. At a zero of **odd** multiplicity the graph **crosses** the x-axis; at **even** multiplicity it **touches** (bounces). Multiplicity 3 crosses with a flattening (an inflection).\n\n**Turning points**: a polynomial of degree n has **at most n − 1** turning points. A cubic has 0 or 2; a quartic has 1 or 3.\n\n**Number of real zeros**: at most n. Odd-degree polynomials always have at least one real zero (the ends go in opposite directions).\n\n**Intermediate value theorem**: if P(a) and P(b) have opposite signs, P has a zero between a and b. P(x) = x³ − 2x − 5: P(2) = −1, P(3) = 16 → a root between 2 and 3 (≈ 2.09).\n\n**Reading a polynomial from its graph**: zeros at −2 (crosses), 1 (touches) and y-intercept −4 → P(x) = a(x + 2)(x − 1)². P(0) = a(2)(1) = −4 → a = −2.\n\n**Symmetry**: only even powers → even function (y-axis symmetry); only odd powers → odd function (origin symmetry)."
+    },
+    {
+      "heading": "Full sketching example and sign analysis",
+      "body": "**Sketch P(x) = −x³ + 3x² + x − 3.**\n1. **Factorise**: group → −x²(x − 3) + (x − 3) = (x − 3)(1 − x²) = −(x − 3)(x − 1)(x + 1).\n2. **Zeros**: −1, 1, 3 (all multiplicity 1, so the graph crosses each).\n3. **y-intercept**: P(0) = −3.\n4. **End behaviour**: leading term −x³ → rises to the left, falls to the right.\n5. **Sign chart**:\n- x < −1: P(−2) = 8 + 12 − 2 − 3 = 15 > 0 (above the axis).\n- −1 < x < 1: P(0) = −3 < 0 (below).\n- 1 < x < 3: P(2) = −8 + 12 + 2 − 3 = 3 > 0 (above).\n- x > 3: P(4) = −64 + 48 + 4 − 3 = −15 < 0 (below).\n6. **Draw** a smooth curve through the intercepts following the signs, with one turning point between −1 and 1 and one between 1 and 3.\n\n**Solving polynomial inequalities from the sign chart**: P(x) ≥ 0 when **x ≤ −1 or 1 ≤ x ≤ 3**.\n\n**Example with repeated roots**: P(x) = x(x − 2)²: zeros 0 (crosses), 2 (touches); positive leading coefficient, odd degree → falls left, rises right. The graph comes up through the origin, rises, turns, and touches the axis at x = 2 before rising again. P(x) > 0 for 0 < x < 2 and x > 2.\n\n**Using calculus later**: turning points are where P′(x) = 0. For P(x) = x³ − 3x, P′(x) = 3x² − 3 = 0 → x = ±1 → turning points (−1, 2) and (1, −2).\n\n**Common errors**: forgetting the negative leading coefficient; crossing at an even-multiplicity zero; drawing sharp corners — polynomial graphs are always smooth and continuous."
+    }
+  ],
+  "examples": [
+    {
+      "question": "Describe the end behaviour of P(x) = −2x⁴ + 3x − 1.",
+      "solution": "Even degree, negative leading coefficient → both ends go down (as x → ±∞, P(x) → −∞)."
+    },
+    {
+      "question": "Find the zeros and their multiplicities of P(x) = x³(x − 4)².",
+      "solution": "x = 0 (multiplicity 3, crosses) and x = 4 (multiplicity 2, touches)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-polynomial-graphs-fc1",
+      "front": "End behaviour of even degree with positive leading coefficient",
+      "back": "Both ends rise."
+    },
+    {
+      "id": "mathematics-polynomial-graphs-fc2",
+      "front": "End behaviour of odd degree with positive leading coefficient",
+      "back": "Falls left, rises right."
+    },
+    {
+      "id": "mathematics-polynomial-graphs-fc3",
+      "front": "Zero of even multiplicity",
+      "back": "Graph touches the x-axis and turns."
+    },
+    {
+      "id": "mathematics-polynomial-graphs-fc4",
+      "front": "Maximum turning points of a degree-5 polynomial",
+      "back": "4."
+    },
+    {
+      "id": "mathematics-polynomial-graphs-fc5",
+      "front": "Location theorem",
+      "back": "Sign change between a and b means a zero between them."
+    },
+    {
+      "id": "mathematics-polynomial-graphs-fc6",
+      "front": "y-intercept of P(x)",
+      "back": "P(0)."
+    },
+    {
+      "id": "mathematics-polynomial-graphs-fc7",
+      "front": "Maximum turning points of a degree-n polynomial",
+      "back": "n − 1."
+    },
+    {
+      "id": "mathematics-polynomial-graphs-fc8",
+      "front": "Zero of odd multiplicity",
+      "back": "Graph crosses the x-axis."
+    },
+    {
+      "id": "mathematics-polynomial-graphs-fc9",
+      "front": "End behaviour of odd degree, positive leading coefficient",
+      "back": "Down on the left, up on the right."
+    }
+  ],
+  "questions": [
+    {
+      "text": "The graph of y = −2x⁴ + x has ends that:",
+      "options": {
+        "A": "both rise",
+        "B": "rise left, fall right",
+        "C": "both fall",
+        "D": "fall left, rise right"
+      },
+      "answer": "C",
+      "explanation": "Even degree, negative leading coefficient.",
+      "id": "mathematics-polynomial-graphs-q1"
+    },
+    {
+      "text": "At x = 3, the graph of y = (x − 3)²(x + 1):",
+      "options": {
+        "A": "crosses",
+        "B": "has an asymptote",
+        "C": "is undefined",
+        "D": "touches and turns"
+      },
+      "answer": "D",
+      "explanation": "Even multiplicity.",
+      "id": "mathematics-polynomial-graphs-q2"
+    },
+    {
+      "text": "The maximum number of turning points of a cubic is:",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": "n − 1 = 2.",
+      "id": "mathematics-polynomial-graphs-q3"
+    },
+    {
+      "text": "P(1) = −3 and P(2) = 4. By the location theorem, P has a zero:",
+      "options": {
+        "A": "between 1 and 2",
+        "B": "at 1",
+        "C": "at 2",
+        "D": "greater than 2"
+      },
+      "answer": "A",
+      "explanation": "The sign changes.",
+      "id": "mathematics-polynomial-graphs-q4"
+    },
+    {
+      "text": "The y-intercept of y = (x − 2)(x + 3)(x − 1) is:",
+      "options": {
+        "A": "−6",
+        "B": "0",
+        "C": "2",
+        "D": "6"
+      },
+      "answer": "D",
+      "explanation": "(−2)(3)(−1) = 6.",
+      "id": "mathematics-polynomial-graphs-q5"
+    },
+    {
+      "text": "The maximum number of turning points of a degree-5 polynomial is:",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "3"
+      },
+      "answer": "A",
+      "explanation": "n − 1.",
+      "id": "mathematics-polynomial-graphs-q6"
+    },
+    {
+      "text": "At x = 3, the graph of P(x) = (x − 3)²(x + 1):",
+      "options": {
+        "A": "crosses",
+        "B": "has an asymptote",
+        "C": "touches and turns",
+        "D": "is undefined"
+      },
+      "answer": "C",
+      "explanation": "Even multiplicity.",
+      "id": "mathematics-polynomial-graphs-q7"
+    },
+    {
+      "text": "The y-intercept of P(x) = (x − 1)(x + 2)(x − 3) is:",
+      "options": {
+        "A": "−6",
+        "B": "6",
+        "C": "1",
+        "D": "0"
+      },
+      "answer": "B",
+      "explanation": "(−1)(2)(−3).",
+      "id": "mathematics-polynomial-graphs-q8"
+    },
+    {
+      "text": "As x → ∞, P(x) = −x³ + 2x →",
+      "options": {
+        "A": "+∞",
+        "B": "0",
+        "C": "2",
+        "D": "−∞"
+      },
+      "answer": "D",
+      "explanation": "Odd, negative.",
+      "id": "mathematics-polynomial-graphs-q9"
+    },
+    {
+      "text": "How many real zeros can a cubic polynomial have at most?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "1"
+      },
+      "answer": "B",
+      "explanation": "Degree 3.",
+      "id": "mathematics-polynomial-graphs-q10"
+    },
+    {
+      "id": "mathematics-polynomial-graphs-q11",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q16.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polynomial-graphs-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q33.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polynomial-graphs-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q54.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polynomial-graphs-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q40.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "f(x) = −x² + 3x − 8 opens downward, so its vertex is a maximum: x = 3/2, f(3/2) = −9/4 + 9/2 − 8 = −23/4. (The worksheet key gives A.)",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-polynomial-graphs-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q26.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polynomial-graphs-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q12.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polynomial-graphs-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q23.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polynomial-graphs-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q48.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    }
+  ]
+}

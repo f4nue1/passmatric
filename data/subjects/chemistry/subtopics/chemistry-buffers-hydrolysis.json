@@ -1,0 +1,534 @@
+{
+  "id": "chemistry-buffers-hydrolysis",
+  "summary": "The common ion effect, buffer solutions and the Henderson–Hasselbalch equation, and hydrolysis of salts.",
+  "keyPoints": [
+    "Common ion effect: adding an ion already present suppresses the ionization of a weak electrolyte.",
+    "A buffer resists pH change when small amounts of acid or base are added.",
+    "Buffers are a weak acid + its salt (CH₃COOH/CH₃COONa) or a weak base + its salt (NH₃/NH₄Cl).",
+    "Henderson–Hasselbalch: pH = pKa + log([A⁻] ÷ [HA]).",
+    "Salts hydrolyse: strong acid + weak base salts are acidic (NH₄Cl); weak acid + strong base salts are basic (CH₃COONa); strong + strong are neutral (NaCl)."
+  ],
+  "notes": [
+    {
+      "heading": "How buffers work",
+      "body": "In an acetate buffer, added H⁺ reacts with CH₃COO⁻ to form CH₃COOH; added OH⁻ reacts with CH₃COOH to form CH₃COO⁻ and water. The ratio changes little, so pH barely changes.\nBlood is buffered at about pH 7.4 by the H₂CO₃/HCO₃⁻ system."
+    },
+    {
+      "heading": "Henderson–Hasselbalch",
+      "body": "Equal concentrations of acid and salt: pH = pKa. For acetic acid (pKa 4.74), a buffer with [A⁻] = 10 × [HA] has pH 5.74. Buffers work best within pKa ± 1."
+    },
+    {
+      "heading": "Salt hydrolysis",
+      "body": "NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺ makes NH₄Cl acidic.\nCH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻ makes sodium acetate basic.\nNa₂CO₃ (washing soda) solution is basic for the same reason."
+    },
+    {
+      "heading": "Buffer composition and calculations",
+      "body": "A **buffer** resists changes in pH when small amounts of acid or base are added.\n**Composition**: a **weak acid + its conjugate base** (CH₃COOH/CH₃COONa) or a **weak base + its conjugate acid** (NH₃/NH₄Cl).\n\n**How it works** (acetate buffer):\n- Added H⁺ is removed by the base: CH₃COO⁻ + H⁺ → CH₃COOH.\n- Added OH⁻ is removed by the acid: CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O.\n\n**Henderson–Hasselbalch equation**: **pH = pKa + log([A⁻]/[HA])**.\n- When [A⁻] = [HA], **pH = pKa** (maximum buffering capacity).\n- Example: 0.20 M CH₃COONa and 0.10 M CH₃COOH (pKa 4.74): pH = 4.74 + log 2 = 4.74 + 0.30 = **5.04**.\n- Basic buffer: pOH = pKb + log([BH⁺]/[B]).\n\n**Buffer capacity**: higher concentrations of both components → resists larger additions.\n\n**Biological buffers**: blood pH (7.35–7.45) is kept by the **carbonic acid/hydrogencarbonate** buffer (H₂CO₃/HCO₃⁻), plus phosphate and protein buffers. Buffers are also used in shampoos, medicines, food and fermentation."
+    },
+    {
+      "heading": "Salt hydrolysis and the pH of salt solutions",
+      "body": "**Hydrolysis**: reaction of salt ions with water that changes the pH.\n\n- **Strong acid + strong base** salts (NaCl, KNO₃, Na₂SO₄): no hydrolysis → **neutral (pH 7)**.\n- **Weak acid + strong base** salts (CH₃COONa, Na₂CO₃, NaHCO₃): the anion is a base → CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻ → **basic (pH > 7)**. That's why washing soda (Na₂CO₃) solution feels slippery.\n- **Strong acid + weak base** salts (NH₄Cl, NH₄NO₃, (NH₄)₂SO₄): the cation is an acid → NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺ → **acidic (pH < 7)**. Ammonium fertilisers can acidify soils.\n- Small, highly charged metal ions (Al³⁺, Fe³⁺) also make solutions acidic: [Al(H₂O)₆]³⁺ ⇌ [Al(H₂O)₅OH]²⁺ + H⁺.\n- **Weak acid + weak base** (CH₃COONH₄): depends on the relative Ka and Kb.\n\n**pH of a salt of a weak acid**: Kb = Kw/Ka; [OH⁻] = √(Kb × C).\nExample: 0.10 M CH₃COONa: Kb = 10⁻¹⁴/1.8 × 10⁻⁵ = 5.6 × 10⁻¹⁰; [OH⁻] = √(5.6 × 10⁻¹¹) = 7.5 × 10⁻⁶ → pOH 5.13 → **pH 8.87**."
+    },
+    {
+      "heading": "Buffers in blood, soil and industry; worked buffer problems",
+      "body": "**A buffer** resists changes in pH when small amounts of acid or base are added (or on dilution). It contains a **weak acid and its conjugate base** (CH₃COOH/CH₃COO⁻) or a **weak base and its conjugate acid** (NH₃/NH₄⁺), in similar amounts.\n\n**How the ethanoate buffer works**:\n- Add H⁺: CH₃COO⁻ + H⁺ → CH₃COOH (the conjugate base mops it up).\n- Add OH⁻: CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O (the weak acid neutralises it).\n- The ratio [A⁻]/[HA] changes only slightly, so the pH barely changes.\n\n**Henderson–Hasselbalch**: **pH = pKa + log([A⁻]/[HA])**.\n- **Example 1**: 0.10 M CH₃COOH + 0.20 M CH₃COONa (pKa = 4.74): pH = 4.74 + log 2 = **5.04**.\n- **Example 2 — adding acid**: 1.0 L of buffer with 0.10 mol HA and 0.10 mol A⁻ (pH = pKa = 4.74). Add 0.010 mol HCl → HA = 0.11, A⁻ = 0.09 → pH = 4.74 + log(0.09/0.11) ≈ **4.65** (only 0.09 lower). Adding the same acid to 1 L of pure water would drop the pH from 7 to 2!\n- **Example 3 — designing a buffer**: to make pH 5.00 with ethanoic acid: log([A⁻]/[HA]) = 0.26 → ratio ≈ **1.8 : 1**.\n- A buffer works best within **pKa ± 1**, and has the greatest capacity when [A⁻] = [HA].\n\n**Natural and practical buffers**:\n- **Blood**: H₂CO₃/HCO₃⁻ buffer (with phosphate and proteins) keeps pH at 7.35–7.45. **Acidosis** (pH too low, e.g. in uncontrolled diabetes or kidney failure) and **alkalosis** (e.g. hyperventilation — sometimes felt as altitude sickness) are dangerous.\n- **Cells**: phosphate buffer (H₂PO₄⁻/HPO₄²⁻).\n- **Soils**: clay and humus buffer soil pH, so liming must be calculated for the soil's buffering capacity.\n- **Oceans**: the carbonate system buffers sea water (but extra CO₂ is slowly acidifying oceans).\n- **Industry and labs**: fermentation (brewing, yoghurt), shampoos, eye drops, injections and pH-meter calibration solutions (pH 4, 7, 10)."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Henderson–Hasselbalch",
+      "formula": "pH = pKa + log([A⁻] ÷ [HA])",
+      "where": ""
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-buffers-hydrolysis-fc1",
+      "front": "Buffer",
+      "back": "A solution that resists pH change on adding small amounts of acid or base."
+    },
+    {
+      "id": "chemistry-buffers-hydrolysis-fc2",
+      "front": "Components of an acidic buffer",
+      "back": "A weak acid and its salt (conjugate base)."
+    },
+    {
+      "id": "chemistry-buffers-hydrolysis-fc3",
+      "front": "Henderson–Hasselbalch equation",
+      "back": "pH = pKa + log([A⁻]/[HA])."
+    },
+    {
+      "id": "chemistry-buffers-hydrolysis-fc4",
+      "front": "pH of a buffer with equal acid and salt",
+      "back": "pH = pKa."
+    },
+    {
+      "id": "chemistry-buffers-hydrolysis-fc5",
+      "front": "Main buffer in blood",
+      "back": "Carbonic acid / hydrogencarbonate (H₂CO₃/HCO₃⁻)."
+    },
+    {
+      "id": "chemistry-buffers-hydrolysis-fc6",
+      "front": "Is NH₄Cl solution acidic, basic or neutral?",
+      "back": "Acidic."
+    },
+    {
+      "id": "chemistry-buffers-hydrolysis-fc7",
+      "front": "Is CH₃COONa solution acidic, basic or neutral?",
+      "back": "Basic."
+    },
+    {
+      "id": "chemistry-buffers-hydrolysis-fc8",
+      "front": "Common ion effect",
+      "back": "Adding an ion already in equilibrium suppresses ionization."
+    },
+    {
+      "id": "chemistry-buffers-hydrolysis-fc9",
+      "front": "Buffer composition",
+      "back": "Weak acid + its conjugate base (or weak base + conjugate acid)."
+    },
+    {
+      "id": "chemistry-buffers-hydrolysis-fc10",
+      "front": "pH when [A⁻] = [HA]",
+      "back": "pH = pKa."
+    },
+    {
+      "id": "chemistry-buffers-hydrolysis-fc11",
+      "front": "Main blood buffer",
+      "back": "Carbonic acid/hydrogencarbonate."
+    },
+    {
+      "id": "chemistry-buffers-hydrolysis-fc12",
+      "front": "pH of NH₄Cl solution",
+      "back": "Acidic (< 7)."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which pair makes a buffer?",
+      "options": {
+        "A": "CH₃COOH and CH₃COONa",
+        "B": "HCl and NaCl",
+        "C": "NaOH and NaCl",
+        "D": "HNO₃ and KNO₃"
+      },
+      "answer": "A",
+      "explanation": "A weak acid with its conjugate base.",
+      "id": "chemistry-buffers-hydrolysis-q1"
+    },
+    {
+      "text": "A buffer contains equal moles of a weak acid (pKa 4.2) and its salt. Its pH is:",
+      "options": {
+        "A": "2.1",
+        "B": "7.0",
+        "C": "4.2",
+        "D": "8.4"
+      },
+      "answer": "C",
+      "explanation": "log(1) = 0, so pH = pKa.",
+      "id": "chemistry-buffers-hydrolysis-q2"
+    },
+    {
+      "text": "An aqueous solution of NH₄Cl is:",
+      "options": {
+        "A": "basic",
+        "B": "acidic",
+        "C": "neutral",
+        "D": "a buffer"
+      },
+      "answer": "B",
+      "explanation": "NH₄⁺ hydrolyses to give H₃O⁺.",
+      "id": "chemistry-buffers-hydrolysis-q3"
+    },
+    {
+      "text": "Adding sodium acetate to acetic acid solution:",
+      "options": {
+        "A": "increases ionization of the acid",
+        "B": "has no effect",
+        "C": "makes it a strong acid",
+        "D": "decreases ionization of the acid"
+      },
+      "answer": "D",
+      "explanation": "Common ion effect.",
+      "id": "chemistry-buffers-hydrolysis-q4"
+    },
+    {
+      "text": "Which salt gives a neutral solution?",
+      "options": {
+        "A": "KCl",
+        "B": "Na₂CO₃",
+        "C": "NH₄NO₃",
+        "D": "CH₃COOK"
+      },
+      "answer": "A",
+      "explanation": "Made from a strong acid and a strong base.",
+      "id": "chemistry-buffers-hydrolysis-q5"
+    },
+    {
+      "text": "Which pair forms a buffer?",
+      "options": {
+        "A": "HCl/NaCl",
+        "B": "NaOH/NaCl",
+        "C": "CH₃COOH/CH₃COONa",
+        "D": "HNO₃/KNO₃"
+      },
+      "answer": "C",
+      "explanation": "Weak acid + salt.",
+      "id": "chemistry-buffers-hydrolysis-q6"
+    },
+    {
+      "text": "A solution of sodium acetate is:",
+      "options": {
+        "A": "basic",
+        "B": "acidic",
+        "C": "neutral",
+        "D": "strongly acidic"
+      },
+      "answer": "A",
+      "explanation": "Anion hydrolyses.",
+      "id": "chemistry-buffers-hydrolysis-q7"
+    },
+    {
+      "text": "A buffer with [A⁻]/[HA] = 10 and pKa = 5 has pH:",
+      "options": {
+        "A": "4",
+        "B": "6",
+        "C": "5",
+        "D": "15"
+      },
+      "answer": "B",
+      "explanation": "5 + log 10.",
+      "id": "chemistry-buffers-hydrolysis-q8"
+    },
+    {
+      "text": "Normal blood pH is about:",
+      "options": {
+        "A": "6.4",
+        "B": "8.4",
+        "C": "7.4",
+        "D": "5.4"
+      },
+      "answer": "C",
+      "explanation": "7.35–7.45.",
+      "id": "chemistry-buffers-hydrolysis-q9"
+    },
+    {
+      "text": "When acid is added to an acetate buffer, the H⁺ reacts with:",
+      "options": {
+        "A": "CH₃COOH",
+        "B": "Na⁺",
+        "C": "water only",
+        "D": "CH₃COO⁻"
+      },
+      "answer": "D",
+      "explanation": "Conjugate base.",
+      "id": "chemistry-buffers-hydrolysis-q10"
+    },
+    {
+      "id": "chemistry-buffers-hydrolysis-q11",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q66.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-buffers-hydrolysis-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q87.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-buffers-hydrolysis-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q88.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-buffers-hydrolysis-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q89.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-buffers-hydrolysis-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q90.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-buffers-hydrolysis-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q91.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-buffers-hydrolysis-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q92.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-buffers-hydrolysis-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q93.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-buffers-hydrolysis-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q94.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-buffers-hydrolysis-q20",
+      "text": "Which of the following is the Net Effect for addition of sodium acetate (CH3COONa) to acetic acid (CH3COOH) solution?",
+      "options": {
+        "A": "[H3O+] increase",
+        "B": "[OH-] increase",
+        "C": "pH decrease",
+        "D": "ionization level of CH3COOH increase"
+      },
+      "answer": "B",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-buffers-hydrolysis-q21",
+      "text": "Which of the following is an example of a common buffer system?",
+      "options": {
+        "A": "NaCl and HCl",
+        "B": "H₂CO₃ and HCO₃⁻",
+        "C": "H₂SO₄ and SO₄²⁻",
+        "D": "NaOH and H₂O"
+      },
+      "answer": "B",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-buffers-hydrolysis-q22",
+      "text": "What is the primary function of a buffer solution?",
+      "options": {
+        "A": "To speed up chemical reactions",
+        "B": "To completely neutralize acid and base",
+        "C": "To resist pH changes when acids or bases are added",
+        "D": "To prevent neutralization reaction"
+      },
+      "answer": "C",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-buffers-hydrolysis-q23",
+      "text": "If you mix acetic acid (CH₃COOH) with sodium acetate (CH₃COONa), what will be the resulting solution?",
+      "options": {
+        "A": "A strong acid solution",
+        "B": "A strong base solution",
+        "C": "A neutral solution",
+        "D": "A buffer solution"
+      },
+      "answer": "D",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-buffers-hydrolysis-q24",
+      "text": "If a buffer solution has a pH of 7.4 and additional small amount of HCl is added, what will likely happen?",
+      "options": {
+        "A": "The pH will decrease slightly",
+        "B": "The pH will increase significantly",
+        "C": "The buffer will break down immediately",
+        "D": "The pH will remain exactly the same"
+      },
+      "answer": "A",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-buffers-hydrolysis-q25",
+      "text": "Why is the bicarbonate buffer system essential in human blood?",
+      "options": {
+        "A": "It neutralizes strong acids only",
+        "B": "It maintains blood pH within a narrow pH range",
+        "C": "It increases oxygen levels in the blood",
+        "D": "It eliminates carbon dioxide"
+      },
+      "answer": "B",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-buffers-hydrolysis-q26",
+      "text": "Consider potassium phosphate (K₃PO₄) dissolving in water. Why does the solution to be basic?",
+      "options": {
+        "A": "The phosphate ion (from a weak acid) hydrolyzes to produce OH⁻ ions.",
+        "B": "The potassium ion hydrolyzes to produce OH⁻ ions.",
+        "C": "Both ions hydrolyze equally to raise the pH.",
+        "D": "Neither ion hydrolyzes."
+      },
+      "answer": "A",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-buffers-hydrolysis-q27",
+      "text": "In the context of salt hydrolysis, what type of hydrolysis occurs when a salt of a weak acid and a strong base is dissolved in water?",
+      "options": {
+        "A": "Cationic hydrolysis",
+        "B": "Anionic hydrolysis",
+        "C": "Both cationic and anionic hydrolysis",
+        "D": "No hydrolysis occurs"
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-buffers-hydrolysis-q28",
+      "text": "The pKa of a weak monoprotic acid is 4.8. What should be the ratio of [Acid]/[Salt] of a buffer, if pH = 5.8 is required?",
+      "options": {
+        "A": "0.1",
+        "B": "1",
+        "C": "2",
+        "D": "10"
+      },
+      "answer": "A",
+      "explanation": "pH = pKa + log([salt]/[acid]) → 5.8 = 4.8 + log([salt]/[acid]), so [salt]/[acid] = 10 and [acid]/[salt] = 0.1.",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-buffers-hydrolysis-q29",
+      "text": "Why does an aqueous solution of ammonium chloride (NH4Cl) exhibit an acidic pH?",
+      "options": {
+        "A": "The Cl- ion hydrolyzes to produce OH- ions.",
+        "B": "Both NH4 + and Cl- ions hydrolyze, with the NH4 + hydrolysis being more significant.",
+        "C": "The NH4 + ion acts as a weak acid, donating a proton to water to form H3O+ .",
+        "D": "The NH4Cl is a strong electrolyte and directly releases H+ ions."
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-buffers-hydrolysis-q30",
+      "text": "A buffer solution is a mixture that resists significant changes in pH upon the addition of small amounts of acid or base. What is a typical composition of an effective buffer solution?",
+      "options": {
+        "A": "A strong acid and its conjugate base.",
+        "B": "A weak acid and its conjugate base.",
+        "C": "A strong base and its conjugate acid.",
+        "D": "Any salt dissolved in water."
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-buffers-hydrolysis-q31",
+      "text": "Which of the following combinations would most effectively create a buffer solution, when dissolved in water in appropriate molar ratios?",
+      "options": {
+        "A": "HCl and NaCl",
+        "B": "HNO3 and KNO3",
+        "C": "H2SO4 and Na2SO4",
+        "D": "NH3 and NH4Cl"
+      },
+      "answer": "D",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-buffers-hydrolysis-q32",
+      "text": "Which of the following statement is true?",
+      "options": {
+        "A": "Addition of NaCl to a solution of CH3COOH will decrease the pH.",
+        "B": "Addition of HCl to a solution of CH3COOH will increase the pH.",
+        "C": "Addition of NH4Cl to a solution of NH3 will increase the pH.",
+        "D": "Addition of NaNO2 to a solution of HNO2 will increase the pH."
+      },
+      "answer": "D",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-buffers-hydrolysis-q33",
+      "text": "How does a buffer solution primarily resist a change in pH when a small amount of strong acid is added?",
+      "options": {
+        "A": "The conjugate base component reacts with the added acid to form a weak acid.",
+        "B": "The weak acid component dissociates further to neutralize the added acid.",
+        "C": "The strong acid component completely neutralizes the added acid.",
+        "D": "The water molecules in the solution absorb the added acid."
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-buffers-hydrolysis-q34",
+      "text": "You have a buffer solution made from 0.10 M acetic acid (CH3COOH) and 0.10 M sodium acetate (CH3COONa). If you add a small amount of NaOH to this buffer, which species will predominantly react with the added OH- ions?",
+      "options": {
+        "A": "CH3COO- (acetate ion)",
+        "B": "Na+ (sodium ion)",
+        "C": "CH3COOH (acetic acid)",
+        "D": "H2O (water)"
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

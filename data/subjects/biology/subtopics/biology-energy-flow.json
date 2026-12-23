@@ -1,0 +1,352 @@
+{
+  "id": "biology-energy-flow",
+  "summary": "Energy flow in ecosystems: food chains, food webs, trophic levels, the 10% rule and ecological pyramids.",
+  "keyPoints": [
+    "Energy enters ecosystems through producers (photosynthesis) and flows through food chains.",
+    "Trophic levels: producers → primary consumers (herbivores) → secondary consumers → tertiary consumers; decomposers act at every level.",
+    "Only about 10% of the energy at one level passes to the next; the rest is lost as heat, movement and waste.",
+    "This limits food chains to about 4–5 levels.",
+    "Ecological pyramids: numbers, biomass and energy; the pyramid of energy is always upright."
+  ],
+  "notes": [
+    {
+      "heading": "Food chains and webs",
+      "body": "Example: grass → grasshopper → frog → snake → eagle. A food web links many food chains and shows that most animals eat more than one food. Removing one species affects others in the web."
+    },
+    {
+      "heading": "Energy loss",
+      "body": "Energy is lost through respiration (heat), uneaten parts, undigested food in faeces, and excretion. If grass fixes 10 000 kJ, grasshoppers get about 1000 kJ and frogs about 100 kJ.\nEating plant foods directly feeds more people per hectare than feeding plants to animals first."
+    },
+    {
+      "heading": "Pyramids",
+      "body": "Pyramid of numbers can be inverted (one tree with many insects). Pyramid of biomass is usually upright. Pyramid of energy is always upright.\nBiomagnification: toxins such as DDT become more concentrated at higher trophic levels.",
+      "image": "assets/images/notes/biology/energy-pyramid.svg"
+    },
+    {
+      "heading": "Trophic levels and energy transfer",
+      "body": "- **Trophic level 1**: producers (plants, algae) — capture light energy by photosynthesis.\n- **Level 2**: primary consumers (herbivores — e.g. grasshopper, cow, gelada eating grass).\n- **Level 3**: secondary consumers (carnivores eating herbivores — frog, Ethiopian wolf eating giant mole rats).\n- **Level 4**: tertiary consumers (top carnivores — eagle).\n- **Decomposers** break down dead material at all levels.\n\nOnly about **10%** of the energy at one level passes to the next (**10% rule**). The rest is lost as:\n- **Heat** from respiration\n- **Movement** and other life processes\n- **Undigested material** (faeces) and parts not eaten (bones, roots)\n- Excretion (urine)\n\nExample: if producers fix **10 000 kJ**, herbivores get ~**1 000 kJ**, carnivores ~**100 kJ**, top carnivores ~**10 kJ**.\n\nThis is why food chains rarely have more than **4–5 levels**, and why eating plants feeds more people per hectare than eating meat."
+    },
+    {
+      "heading": "Ecological pyramids and bioaccumulation",
+      "body": "**Pyramid of numbers**: the number of organisms at each level — can be **inverted** (one tree supporting many caterpillars).\n**Pyramid of biomass**: dry mass at each level — usually upright.\n**Pyramid of energy**: energy flow per area per time — **always upright** (energy is lost at each level).\n\n**Efficiency of energy transfer** = (energy at higher level ÷ energy at lower level) × 100%.\nExample: 2 000 kJ in plants → 180 kJ in herbivores → efficiency = **9%**.\n\n**Bioaccumulation / biomagnification**: persistent toxins (e.g. **DDT**, mercury, some pesticides) are not broken down or excreted; they become **more concentrated at each trophic level**, so top predators (birds of prey, fish-eating birds, humans) are most affected — e.g. thin eggshells in birds of prey exposed to DDT.\n\n**Food web**: interconnected food chains; more stable than a single chain because animals have alternative foods."
+    },
+    {
+      "heading": "Energy transfer calculations",
+      "body": "**Only about 10%** of the energy at one trophic level is passed to the next (the **10% rule** — actual values range from about 5% to 20%).\n\n**Where the energy goes** at each level:\n- **Respiration** — released as **heat** (the biggest loss, especially in birds and mammals that keep warm).\n- **Not all of the organism is eaten** (roots, bones, hair, fur).\n- **Not all eaten food is digested** — lost in **faeces** (egestion), e.g. cellulose in herbivore diets.\n- **Excretion** (urea in urine).\n- Movement and other activities.\n\n**Example**: grass captures 10 000 kJ/m²/year → grasshoppers 1 000 kJ → frogs 100 kJ → snakes 10 kJ → eagle 1 kJ.\n\n**Efficiency of transfer** = (energy available to the next level ÷ energy at the previous level) × 100.\nIf rabbits receive 2 000 kJ and foxes gain 150 kJ from eating them, efficiency = 150/2 000 × 100 = **7.5%**.\n\n**Producers** capture only about **1–3%** of the sunlight falling on them (much is reflected, passes through leaves, is the wrong wavelength, or evaporates water).\n\n**Consequences**:\n- **Food chains are short** (rarely more than 4–5 links) — too little energy remains for higher levels.\n- **Fewer top predators** — large carnivores need large territories (an Ethiopian wolf pack needs several square kilometres of grassland full of rodents).\n- **Eating lower in the food chain is more efficient**: a field of grain feeds many more people directly than if it is fed to cattle first. This is why cereal and pulse-based diets can feed large populations, and why reducing post-harvest losses matters.\n- **Ectotherms** (reptiles, fish, insects) convert food to body mass more efficiently than **endotherms**, which is why fish and poultry farming are efficient protein sources."
+    },
+    {
+      "heading": "Decomposers, detritivores and productivity",
+      "body": "**Decomposers** (bacteria and fungi) break down dead organisms, faeces and urine by **secreting enzymes** and absorbing the products (saprotrophic nutrition). **Detritivores** (earthworms, termites, woodlice, dung beetles, millipedes) eat dead matter (**detritus**) and break it into smaller pieces, increasing the surface area for decomposers.\n\nWithout them, nutrients would stay locked in dead bodies and plants could not grow. They return **carbon** as CO₂ (by respiration) and **minerals** (nitrogen, phosphorus) to the soil.\n\n**Decomposition is fastest** when it is **warm**, **moist**, with **oxygen** available, and with a large surface area. It is slowed by cold, drying, lack of oxygen (waterlogged soils, peat), acidity, salt and sugar — which is why food is preserved by refrigeration, drying, salting, sugaring, pickling in vinegar and canning.\n\n**Composting** uses this knowledge: crop residues and manure in a moist, aerated heap, turned regularly, decompose in weeks to months into **humus**, improving soil structure and fertility. Ethiopian farmers are encouraged to compost to reduce dependence on chemical fertiliser.\n\n**Productivity**:\n- **Gross primary productivity (GPP)**: total energy captured by producers by photosynthesis.\n- **Net primary productivity (NPP)** = GPP − energy used by plants in respiration — the energy available to consumers.\n- Most productive ecosystems: **tropical rainforests**, swamps, coral reefs and estuaries; least: deserts and open oceans.\n\n**Food webs** are more realistic than food chains because most animals eat several foods; a web with many links is more **stable** — removing one species has less effect."
+    }
+  ],
+  "examples": [
+    {
+      "question": "Grass captures 20 000 kJ; rabbits get 2 000 kJ; foxes get 150 kJ. Calculate the efficiency of transfer from rabbits to foxes.",
+      "solution": "Efficiency = 150 ÷ 2 000 × 100 = 7.5%."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-energy-flow-fc1",
+      "front": "Producer",
+      "back": "An organism that makes its own food (usually by photosynthesis)."
+    },
+    {
+      "id": "biology-energy-flow-fc2",
+      "front": "Primary consumer",
+      "back": "A herbivore that eats producers."
+    },
+    {
+      "id": "biology-energy-flow-fc3",
+      "front": "Trophic level",
+      "back": "A feeding level in a food chain."
+    },
+    {
+      "id": "biology-energy-flow-fc4",
+      "front": "The 10% rule",
+      "back": "About 10% of energy passes to the next trophic level."
+    },
+    {
+      "id": "biology-energy-flow-fc5",
+      "front": "Why are food chains short?",
+      "back": "Energy is lost at each level."
+    },
+    {
+      "id": "biology-energy-flow-fc6",
+      "front": "Which pyramid is always upright?",
+      "back": "The pyramid of energy."
+    },
+    {
+      "id": "biology-energy-flow-fc7",
+      "front": "Food web",
+      "back": "Interconnected food chains in an ecosystem."
+    },
+    {
+      "id": "biology-energy-flow-fc8",
+      "front": "Main way energy is lost between levels",
+      "back": "Respiration (heat)."
+    },
+    {
+      "id": "biology-energy-flow-fc9",
+      "front": "Approximate energy transferred between trophic levels",
+      "back": "10%."
+    },
+    {
+      "id": "biology-energy-flow-fc10",
+      "front": "Main way energy is lost at each level",
+      "back": "Heat from respiration."
+    },
+    {
+      "id": "biology-energy-flow-fc11",
+      "front": "Pyramid that is always upright",
+      "back": "Pyramid of energy."
+    },
+    {
+      "id": "biology-energy-flow-fc12",
+      "front": "Biomagnification",
+      "back": "Toxins become more concentrated up the food chain."
+    },
+    {
+      "id": "biology-energy-flow-fc13",
+      "front": "Why food webs are more stable than chains",
+      "back": "Animals have alternative food sources."
+    }
+  ],
+  "questions": [
+    {
+      "text": "In grass → zebra → lion, the zebra is a:",
+      "options": {
+        "A": "primary consumer",
+        "B": "producer",
+        "C": "secondary consumer",
+        "D": "decomposer"
+      },
+      "answer": "A",
+      "explanation": "It eats the producer.",
+      "id": "biology-energy-flow-q1"
+    },
+    {
+      "text": "If producers contain 50 000 kJ, how much energy reaches secondary consumers (10% rule)?",
+      "options": {
+        "A": "5000 kJ",
+        "B": "50 kJ",
+        "C": "500 kJ",
+        "D": "50 000 kJ"
+      },
+      "answer": "C",
+      "explanation": "50 000 → 5000 → 500.",
+      "id": "biology-energy-flow-q2"
+    },
+    {
+      "text": "Which pyramid can be inverted for a single tree with many caterpillars?",
+      "options": {
+        "A": "Energy",
+        "B": "Numbers",
+        "C": "Biomass",
+        "D": "None"
+      },
+      "answer": "B",
+      "explanation": "One large producer feeds many consumers.",
+      "id": "biology-energy-flow-q3"
+    },
+    {
+      "text": "Most energy lost between trophic levels is lost as:",
+      "options": {
+        "A": "heat from respiration",
+        "B": "light",
+        "C": "sound",
+        "D": "electricity"
+      },
+      "answer": "A",
+      "explanation": "Respiration releases heat.",
+      "id": "biology-energy-flow-q4"
+    },
+    {
+      "text": "Food chains rarely have more than five levels because:",
+      "options": {
+        "A": "animals are too big",
+        "B": "plants stop growing",
+        "C": "decomposers eat them",
+        "D": "too little energy remains at higher levels"
+      },
+      "answer": "D",
+      "explanation": "Only ~10% passes on each time.",
+      "id": "biology-energy-flow-q5"
+    },
+    {
+      "text": "If producers contain 5 000 kJ, approximately how much reaches secondary consumers?",
+      "options": {
+        "A": "500 kJ",
+        "B": "50 kJ",
+        "C": "5 kJ",
+        "D": "2 500 kJ"
+      },
+      "answer": "B",
+      "explanation": "10% twice.",
+      "id": "biology-energy-flow-q6"
+    },
+    {
+      "text": "Which pyramid can be inverted?",
+      "options": {
+        "A": "Pyramid of numbers",
+        "B": "Pyramid of energy",
+        "C": "Both",
+        "D": "Neither"
+      },
+      "answer": "A",
+      "explanation": "One tree, many insects.",
+      "id": "biology-energy-flow-q7"
+    },
+    {
+      "text": "DDT is most concentrated in:",
+      "options": {
+        "A": "producers",
+        "B": "herbivores",
+        "C": "top carnivores",
+        "D": "decomposers"
+      },
+      "answer": "C",
+      "explanation": "Biomagnification.",
+      "id": "biology-energy-flow-q8"
+    },
+    {
+      "text": "Organisms at trophic level 2 are:",
+      "options": {
+        "A": "producers",
+        "B": "primary consumers",
+        "C": "secondary consumers",
+        "D": "decomposers"
+      },
+      "answer": "B",
+      "explanation": "Herbivores.",
+      "id": "biology-energy-flow-q9"
+    },
+    {
+      "text": "Food chains rarely exceed five levels because:",
+      "options": {
+        "A": "too much energy is lost at each level",
+        "B": "there are too many plants",
+        "C": "animals stop eating",
+        "D": "decomposers take all energy"
+      },
+      "answer": "A",
+      "explanation": "10% rule.",
+      "id": "biology-energy-flow-q10"
+    },
+    {
+      "text": "Efficiency of transfer if plants have 1 000 kJ and herbivores 120 kJ:",
+      "options": {
+        "A": "8%",
+        "B": "120%",
+        "C": "1.2%",
+        "D": "12%"
+      },
+      "answer": "D",
+      "explanation": "120/1000.",
+      "id": "biology-energy-flow-q11"
+    },
+    {
+      "id": "biology-energy-flow-q12",
+      "text": "Primary producers are organisms that",
+      "options": {
+        "A": "Rely on other organisms for their energy and food supply",
+        "B": "Consume plant and animal remains and other dead matter",
+        "C": "Use energy they take in from the environment to convert inorganic molecules into complex organic molecules",
+        "D": "Obtain energy by using only plants"
+      },
+      "answer": "C",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-energy-flow-q13",
+      "text": "The series of steps in which a large fish eats a small fish that has eaten algae is a",
+      "options": {
+        "A": "Food chain",
+        "B": "Food web",
+        "C": "Pyramid of numbers",
+        "D": "Pyramid of biomass"
+      },
+      "answer": "A",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-energy-flow-q14",
+      "text": "The total amount of living tissue at each trophic level in an ecosystem can be shown in a (an)",
+      "options": {
+        "A": "Energy pyramid",
+        "B": "Biomass pyramid",
+        "C": "Pyramid of numbers",
+        "D": "Biogeochemical cycle"
+      },
+      "answer": "B",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-energy-flow-q15",
+      "text": "Nutrients move through an ecosystem in:",
+      "options": {
+        "A": "Biogeochemical cycles",
+        "B": "Water cycles",
+        "C": "Energy pyramids",
+        "D": "Ecological pyramids"
+      },
+      "answer": "A",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-energy-flow-q16",
+      "text": "Which is a source of energy for Earth`s living things?",
+      "options": {
+        "A": "Wind energy",
+        "B": "Wind energy and sunlight",
+        "C": "Sunlight only",
+        "D": "Sunlight and chemical energy"
+      },
+      "answer": "D",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-energy-flow-q17",
+      "text": "Which of the following is a primary producer?",
+      "options": {
+        "A": "A producer, like algae",
+        "B": "A carnivore, like a lion",
+        "C": "An omnivore, like a human",
+        "D": "A detritivore, like an earthworm"
+      },
+      "answer": "A",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-energy-flow-q18",
+      "text": "The first organism to repopulate an area affected by a volcanic eruption are called",
+      "options": {
+        "A": "Keystone species",
+        "B": "Primary species",
+        "C": "Climax species",
+        "D": "Pioneer species"
+      },
+      "answer": "D",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-energy-flow-q19",
+      "text": "What do we call organisms that feed on both plants and animals?",
+      "options": {
+        "A": "Herbivores",
+        "B": "Carnivores",
+        "C": "Omnivores",
+        "D": "Detritivores"
+      },
+      "answer": "C",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

@@ -1,0 +1,400 @@
+{
+  "id": "physics-em-waves",
+  "summary": "The electromagnetic spectrum: the family of waves from radio to gamma rays, their properties and uses.",
+  "keyPoints": [
+    "Electromagnetic waves are transverse, need no medium, and travel at c = 3 × 10⁸ m/s in a vacuum.",
+    "Order by increasing frequency (decreasing wavelength): radio, microwaves, infrared, visible light, ultraviolet, X-rays, gamma rays.",
+    "Photon energy E = hf: higher frequency waves carry more energy and are more dangerous.",
+    "Light behaves both as a wave and as particles (photons): wave–particle duality.",
+    "UV, X-rays and gamma rays are ionising and can damage cells."
+  ],
+  "notes": [
+    {
+      "heading": "The spectrum and uses",
+      "body": "• Radio waves: radio and TV broadcasting.\n• Microwaves: cooking, mobile phones, satellite links, radar.\n• Infrared: TV remotes, heaters, night-vision cameras.\n• Visible light: seeing, optical fibres, photography (red has the longest wavelength, violet the shortest).\n• Ultraviolet: sterilising water, detecting forged notes; causes sunburn.\n• X-rays: imaging bones, airport security.\n• Gamma rays: killing cancer cells, sterilising medical equipment."
+    },
+    {
+      "heading": "Speed and wavelength",
+      "body": "c = fλ. An FM station at 100 MHz has λ = 3 × 10⁸ ÷ 10⁸ = 3 m."
+    },
+    {
+      "heading": "Nature of light",
+      "body": "Newton proposed a particle theory; Huygens a wave theory. Young's double-slit interference supported waves; the photoelectric effect (explained by Einstein using photons of energy hf) supported particles. Today light is understood to have both properties."
+    },
+    {
+      "heading": "Properties common to all EM waves and their dangers",
+      "body": "**All electromagnetic waves**:\n- Are **transverse** (oscillating electric and magnetic fields at right angles).\n- Travel at **c = 3.0 × 10⁸ m/s in a vacuum**.\n- **Do not need a medium**.\n- Can be reflected, refracted, diffracted, polarised and show interference.\n- Carry energy; E = hf for each photon.\n\n**Spectrum in order of increasing frequency (decreasing wavelength)**:\nradio → microwaves → infrared → visible (red→violet) → ultraviolet → X-rays → gamma rays.\n(Mnemonic: '**R**aging **M**artians **I**nvaded **V**enus **U**sing **X**-ray **G**uns'.)\n\n**Dangers** (higher frequency → more energy → more harmful):\n- **Microwaves**: internal heating of body tissue.\n- **Infrared**: skin burns.\n- **Ultraviolet**: sunburn, skin cancer, eye damage (cataracts) — high-altitude places like Ethiopia's highlands receive strong UV; wear hats/sunglasses.\n- **X-rays and gamma rays**: **ionising** — damage DNA, cause cancer, radiation sickness. Protected by lead shielding and limiting exposure.\n\n**Sources**: radio — oscillating circuits; IR — hot objects; visible — very hot objects, LEDs; UV — Sun, sterilising lamps; X-rays — electrons hitting a metal target; gamma — radioactive nuclei."
+    },
+    {
+      "heading": "Uses across the spectrum",
+      "body": "- **Radio waves** (λ ~1 mm to km): radio and TV broadcasting (e.g. FM 87.5–108 MHz), radar, communication with ships and aircraft.\n- **Microwaves**: mobile phones, Wi-Fi, satellite TV and communication, microwave ovens (heat water molecules), radar speed cameras.\n- **Infrared**: TV remote controls, thermal imaging cameras (search and rescue, medical diagnosis), night-vision, heaters, cooking (grills), optical fibre communication, intruder alarms.\n- **Visible light**: seeing, photography, lasers, optical fibres.\n- **Ultraviolet**: sterilising water and medical equipment, detecting forged banknotes (fluorescent ink), tanning, vitamin D production in skin, fluorescent lamps.\n- **X-rays**: medical imaging of bones, CT scans, airport security scanners, checking welds, studying crystal structures.\n- **Gamma rays**: cancer radiotherapy, sterilising surgical instruments and food, detecting cracks in metals, medical tracers."
+    },
+    {
+      "heading": "Each region of the spectrum: production, detection and dangers",
+      "body": "Ordered from **longest wavelength/lowest frequency** to shortest/highest. All travel at **c = 3 × 10⁸ m/s** in a vacuum; photon energy E = hf increases from radio to gamma.\n\n- **Radio waves** (λ from about 1 mm to km): produced by oscillating currents in aerials; detected by aerials. Uses: radio and TV broadcasting, communication. Dangers: very low.\n- **Microwaves** (≈1 mm–30 cm): produced by magnetrons and electronic circuits. Uses: mobile phones, Wi-Fi, Bluetooth, satellite TV and GPS, radar, microwave ovens (absorbed by water molecules). Dangers: internal heating of tissue at high intensity.\n- **Infrared** (≈700 nm–1 mm): emitted by all warm objects. Uses: TV remote controls, thermal imaging cameras (finding people in rescues, detecting fevers), night-vision, heaters and grills, optical fibre communication, satellite crop and drought monitoring. Dangers: skin burns.\n- **Visible light** (≈400 nm violet – 700 nm red): seen by the eye; produced by hot objects, LEDs and lasers. Uses: vision, photography, photosynthesis, fibre optics. Dangers: very bright light and lasers damage the retina.\n- **Ultraviolet** (≈10–400 nm): from the Sun, mercury lamps. Uses: detecting forged banknotes (security marks fluoresce), sterilising water and medical equipment, vitamin D production in skin, curing dental fillings. Dangers: sunburn, skin cancer, cataracts — the risk is higher at high altitude such as the Ethiopian highlands, where there is less atmosphere to absorb UV.\n- **X-rays** (≈0.01–10 nm): produced when fast electrons hit a metal target. Uses: medical imaging of bones and teeth (bones absorb more than soft tissue), CT scans, airport security, studying crystal structure. Dangers: ionising — damage cells and DNA; radiographers stand behind lead screens.\n- **Gamma rays** (< 0.01 nm): from radioactive nuclei. Uses: radiotherapy for cancer, sterilising surgical instruments and food, tracers. Dangers: highly penetrating and ionising — cancer and mutations.\n\n**Ionising radiation** (UV at the high end, X-rays, gamma) carries enough energy per photon to knock electrons out of atoms."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Wave speed",
+      "formula": "c = fλ",
+      "where": "c = 3 × 10⁸ m/s"
+    },
+    {
+      "name": "Photon energy",
+      "formula": "E = hf",
+      "where": "h = 6.63 × 10⁻³⁴ J·s"
+    }
+  ],
+  "examples": [
+    {
+      "question": "A microwave oven operates at 2.45 GHz. Find the wavelength of the microwaves.",
+      "solution": "λ = c/f = 3 × 10⁸ / 2.45 × 10⁹ ≈ 0.122 m = 12.2 cm."
+    },
+    {
+      "question": "Visible light has wavelengths from 400 nm to 700 nm. Find the range of frequencies.",
+      "solution": "f = c/λ: 3 × 10⁸/700 × 10⁻⁹ ≈ 4.3 × 10¹⁴ Hz (red) to 3 × 10⁸/400 × 10⁻⁹ = 7.5 × 10¹⁴ Hz (violet)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-em-waves-fc1",
+      "front": "Speed of EM waves in a vacuum",
+      "back": "3 × 10⁸ m/s."
+    },
+    {
+      "id": "physics-em-waves-fc2",
+      "front": "EM spectrum in order of increasing frequency",
+      "back": "Radio, microwave, infrared, visible, ultraviolet, X-ray, gamma."
+    },
+    {
+      "id": "physics-em-waves-fc3",
+      "front": "EM wave with the longest wavelength",
+      "back": "Radio waves."
+    },
+    {
+      "id": "physics-em-waves-fc4",
+      "front": "EM wave with the highest energy",
+      "back": "Gamma rays."
+    },
+    {
+      "id": "physics-em-waves-fc5",
+      "front": "Use of infrared",
+      "back": "TV remote controls, heaters, thermal imaging."
+    },
+    {
+      "id": "physics-em-waves-fc6",
+      "front": "Use of ultraviolet",
+      "back": "Sterilising water, security marks; causes sunburn."
+    },
+    {
+      "id": "physics-em-waves-fc7",
+      "front": "Photon energy",
+      "back": "E = hf, h = 6.63 × 10⁻³⁴ J·s."
+    },
+    {
+      "id": "physics-em-waves-fc8",
+      "front": "Wave–particle duality",
+      "back": "Light shows both wave behaviour (interference) and particle behaviour (photoelectric effect)."
+    },
+    {
+      "id": "physics-em-waves-fc9",
+      "front": "Speed of EM waves in vacuum",
+      "back": "3.0 × 10⁸ m/s."
+    },
+    {
+      "id": "physics-em-waves-fc10",
+      "front": "EM waves used in TV remote controls",
+      "back": "Infrared."
+    },
+    {
+      "id": "physics-em-waves-fc11",
+      "front": "Ionising EM waves",
+      "back": "X-rays and gamma rays (and high-energy UV)."
+    },
+    {
+      "id": "physics-em-waves-fc12",
+      "front": "UV used to detect forged banknotes",
+      "back": "Fluorescent ink glows under UV."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which EM wave has the shortest wavelength?",
+      "options": {
+        "A": "Radio",
+        "B": "Infrared",
+        "C": "Gamma rays",
+        "D": "Ultraviolet"
+      },
+      "answer": "C",
+      "explanation": "Gamma rays have the highest frequency and shortest wavelength.",
+      "id": "physics-em-waves-q1"
+    },
+    {
+      "text": "A radio station broadcasts at 3 × 10⁶ Hz. Wavelength?",
+      "options": {
+        "A": "100 m",
+        "B": "10 m",
+        "C": "1 m",
+        "D": "9 × 10¹⁴ m"
+      },
+      "answer": "A",
+      "explanation": "λ = c/f = 3 × 10⁸ ÷ 3 × 10⁶ = 100 m.",
+      "id": "physics-em-waves-q2"
+    },
+    {
+      "text": "Which radiation is used to see broken bones?",
+      "options": {
+        "A": "Microwaves",
+        "B": "X-rays",
+        "C": "Infrared",
+        "D": "Radio waves"
+      },
+      "answer": "B",
+      "explanation": "X-rays pass through soft tissue but are absorbed by bone.",
+      "id": "physics-em-waves-q3"
+    },
+    {
+      "text": "Which property do all EM waves share?",
+      "options": {
+        "A": "Same speed in a vacuum",
+        "B": "Same frequency",
+        "C": "Same wavelength",
+        "D": "All are visible"
+      },
+      "answer": "A",
+      "explanation": "All travel at 3 × 10⁸ m/s in a vacuum.",
+      "id": "physics-em-waves-q4"
+    },
+    {
+      "text": "The photoelectric effect is evidence that light:",
+      "options": {
+        "A": "is a wave",
+        "B": "needs a medium",
+        "C": "behaves as particles (photons)",
+        "D": "travels slowly"
+      },
+      "answer": "C",
+      "explanation": "Electrons are released only if each photon has enough energy (hf).",
+      "id": "physics-em-waves-q5"
+    },
+    {
+      "text": "Which EM wave has the highest frequency?",
+      "options": {
+        "A": "Radio",
+        "B": "Visible",
+        "C": "X-rays",
+        "D": "Gamma rays"
+      },
+      "answer": "D",
+      "explanation": "Top of spectrum.",
+      "id": "physics-em-waves-q6"
+    },
+    {
+      "text": "Mobile phones use:",
+      "options": {
+        "A": "microwaves",
+        "B": "X-rays",
+        "C": "gamma rays",
+        "D": "ultraviolet"
+      },
+      "answer": "A",
+      "explanation": "Microwaves.",
+      "id": "physics-em-waves-q7"
+    },
+    {
+      "text": "All EM waves travel in a vacuum at:",
+      "options": {
+        "A": "340 m/s",
+        "B": "3 × 10⁶ m/s",
+        "C": "3 × 10⁸ m/s",
+        "D": "different speeds"
+      },
+      "answer": "C",
+      "explanation": "c.",
+      "id": "physics-em-waves-q8"
+    },
+    {
+      "text": "Which radiation causes sunburn?",
+      "options": {
+        "A": "Infrared",
+        "B": "Ultraviolet",
+        "C": "Radio",
+        "D": "Microwave"
+      },
+      "answer": "B",
+      "explanation": "UV.",
+      "id": "physics-em-waves-q9"
+    },
+    {
+      "text": "Thermal imaging cameras detect:",
+      "options": {
+        "A": "ultraviolet",
+        "B": "X-rays",
+        "C": "radio waves",
+        "D": "infrared"
+      },
+      "answer": "D",
+      "explanation": "Heat radiation.",
+      "id": "physics-em-waves-q10"
+    },
+    {
+      "text": "Gamma rays are used to:",
+      "options": {
+        "A": "sterilise surgical instruments",
+        "B": "cook food",
+        "C": "send TV signals",
+        "D": "control TVs"
+      },
+      "answer": "A",
+      "explanation": "Kill microbes.",
+      "id": "physics-em-waves-q11"
+    },
+    {
+      "id": "physics-em-waves-q12",
+      "text": "Which clearly shows the particle nature of light?",
+      "options": {
+        "A": "Refraction by a prism",
+        "B": "The photoelectric effect",
+        "C": "Double-slit diffraction",
+        "D": "Dispersion of white light"
+      },
+      "answer": "B",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-em-waves-q13",
+      "text": "Ultraviolet light on a clean metal surface ejects electrons. What condition is needed?",
+      "options": {
+        "A": "The light must be intense enough.",
+        "B": "The metal's threshold frequency must be below the frequency of the UV light.",
+        "C": "The wavelength must be longer than that of UV light.",
+        "D": "The minimum energy to release an electron equals the work function."
+      },
+      "answer": "B",
+      "explanation": "Emission needs photon energy hf at least the work function, i.e. f above the threshold frequency.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-em-waves-q14",
+      "text": "In the photoelectric effect, the maximum kinetic energy of the photoelectrons increases with the:",
+      "options": {
+        "A": "Frequency of the light",
+        "B": "Intensity of the light",
+        "C": "Speed of light",
+        "D": "Absorbance of the metal"
+      },
+      "answer": "A",
+      "explanation": "KE_max = hf − W.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-em-waves-q15",
+      "text": "Photons of 6 eV eject photoelectrons with a maximum kinetic energy of 4 eV. What is the stopping potential?",
+      "options": {
+        "A": "2 V",
+        "B": "4 V",
+        "C": "6 V",
+        "D": "10 V"
+      },
+      "answer": "B",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-em-waves-q16",
+      "text": "If the intensity of light on a metal surface increases:",
+      "options": {
+        "A": "More photoelectrons are emitted.",
+        "B": "The work function increases.",
+        "C": "The photoelectrons' kinetic energy increases.",
+        "D": "The frequency of emission increases."
+      },
+      "answer": "A",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-em-waves-q17",
+      "text": "Photons always travel at c, yet light seems slower in dense media. Why?",
+      "options": {
+        "A": "In a medium light is re-radiated by electron oscillators, which takes a finite time.",
+        "B": "The electron oscillators add a phase change on re-radiation.",
+        "C": "The medium is a different reference frame, so relativity changes the speed.",
+        "D": "Light does not take a straight path through the medium."
+      },
+      "answer": "A",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-em-waves-q18",
+      "text": "A substance has a work function of 4.0 eV. What is roughly the longest wavelength of light that can eject photoelectrons from it?",
+      "options": {
+        "A": "540 nm",
+        "B": "400 nm",
+        "C": "310 nm",
+        "D": "220 nm"
+      },
+      "answer": "C",
+      "explanation": "λ = hc/W = 1240 eV nm/4.0 eV = 310 nm.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-em-waves-q19",
+      "text": "The direction of travel of an electromagnetic wave is the direction of:",
+      "options": {
+        "A": "E",
+        "B": "B",
+        "C": "B × E",
+        "D": "E × B"
+      },
+      "answer": "D",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-em-waves-q20",
+      "text": "Unlike a mechanical wave, an electromagnetic wave:",
+      "options": {
+        "A": "requires a material medium to travel.",
+        "B": "does not require a material medium to travel.",
+        "C": "is an example of a sound wave.",
+        "D": "is an example of a longitudinal wave."
+      },
+      "answer": "B",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-em-waves-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q38.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "physics-em-waves-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q39.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

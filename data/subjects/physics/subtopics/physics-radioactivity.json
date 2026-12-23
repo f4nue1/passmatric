@@ -1,0 +1,408 @@
+{
+  "id": "physics-radioactivity",
+  "summary": "Radioactive decay: alpha, beta and gamma radiation, decay equations, half-life, detection, uses and safety.",
+  "keyPoints": [
+    "Unstable nuclei decay randomly and spontaneously, emitting radiation.",
+    "Alpha (α): helium nucleus ⁴₂He, very ionising, stopped by paper. Beta (β⁻): fast electron, stopped by a few mm of aluminium. Gamma (γ): EM wave, reduced by thick lead or concrete.",
+    "Alpha decay: A falls by 4, Z by 2. Beta decay: A unchanged, Z rises by 1. Gamma: no change in A or Z.",
+    "Half-life is the time for half the nuclei (or the activity) to decay. After n half-lives, N = N₀ ÷ 2ⁿ.",
+    "Uses: medical tracers and cancer treatment, carbon dating, smoke detectors, thickness gauges, sterilising."
+  ],
+  "notes": [
+    {
+      "heading": "Types of radiation",
+      "body": "• α: charge +2, mass 4 u, range a few cm in air, most ionising.\n• β: charge −1, tiny mass, range about a metre in air.\n• γ: no charge or mass, least ionising, most penetrating.\nIn a magnetic or electric field α and β bend in opposite directions; γ goes straight."
+    },
+    {
+      "heading": "Decay equations",
+      "body": "α: ²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂He\nβ: ¹⁴₆C → ¹⁴₇N + ⁰₋₁e (a neutron becomes a proton)\nBoth mass numbers and atomic numbers must balance on each side."
+    },
+    {
+      "heading": "Half-life",
+      "body": "Example: 80 g of a substance with a half-life of 5 days. After 15 days (3 half-lives): 80 → 40 → 20 → 10 g.\nCarbon-14 (half-life about 5730 years) dates once-living material such as bones and wood, including discoveries in Ethiopia."
+    },
+    {
+      "heading": "Detection and safety",
+      "body": "Detectors: Geiger–Müller tube, cloud chamber, photographic film badges. Background radiation comes from rocks, cosmic rays and medical uses.\nSafety: keep distance, limit exposure time, use shielding, handle sources with tongs, and store in lead boxes."
+    },
+    {
+      "heading": "Decay equations and properties of radiation",
+      "body": "**Radioactive decay** is **random** (cannot predict when a given nucleus will decay) and **spontaneous** (unaffected by temperature, pressure or chemical state).\n\n**Alpha (α)** — ⁴₂He nucleus:\n- A decreases by 4, Z decreases by 2: ²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂He.\n- Most **ionising**; **least penetrating** (stopped by paper or a few cm of air); deflected slightly in fields (positive).\n\n**Beta-minus (β⁻)** — fast electron ⁰₋₁e (a neutron turns into a proton + electron + antineutrino):\n- A unchanged, Z **increases by 1**: ¹⁴₆C → ¹⁴₇N + ⁰₋₁e.\n- Moderately ionising; stopped by a few mm of **aluminium**; deflected strongly (negative).\n\n**Beta-plus (β⁺)** — positron: Z decreases by 1 (used in PET scans).\n\n**Gamma (γ)** — high-energy EM radiation:\n- **No change** in A or Z (emitted after α or β as the nucleus loses excess energy).\n- Least ionising; most penetrating (reduced by thick **lead** or concrete); not deflected.\n\n**Decay series**: ²³⁸U goes through 8 α and 6 β decays to reach stable ²⁰⁶Pb.\nExample: after 2 α and 1 β⁻ decays, ²³⁸₉₂U → A = 238 − 8 = 230; Z = 92 − 4 + 1 = **89** → ²³⁰₈₉Ac."
+    },
+    {
+      "heading": "Half-life calculations and uses",
+      "body": "**Half-life (T½)**: the time for **half** the radioactive nuclei (or activity) to decay.\n- After n half-lives: N = N₀ × (½)ⁿ.\n- Activity A = λN; T½ = 0.693/λ (λ = decay constant). Activity unit: becquerel (Bq) = 1 decay/s.\n- Example: 800 counts/min, T½ = 3 h → after 12 h (4 half-lives): 800/16 = **50 counts/min**.\n- Subtract **background radiation** (from rocks, cosmic rays, radon, food) before calculating.\n\n**Uses**:\n- **Carbon dating** (¹⁴C, T½ = 5 730 years) — dating organic remains; potassium–argon dating (very old volcanic rocks — used to date Ethiopia's hominin fossils such as Lucy at ~3.2 million years).\n- **Medicine**: cobalt-60 (radiotherapy), iodine-131 (thyroid), technetium-99m (imaging, T½ = 6 h).\n- **Industry**: thickness gauges for paper and metal sheets (β), leak detection in pipes, smoke detectors (americium-241, α), sterilising (γ).\n- **Agriculture**: tracers to study fertiliser uptake; sterile insect technique (used in Ethiopia against **tsetse flies** in the Southern Rift Valley).\n\n**Safety**: minimise **time**, maximise **distance**, use **shielding**; handle with tongs; film badges/dosimeters for workers. Unit of dose: sievert (Sv)."
+    },
+    {
+      "heading": "Uses of radioisotopes and radiation dose",
+      "body": "**Choosing a radioisotope** depends on its **type of radiation** (penetrating power) and its **half-life**.\n\n**Medical**:\n- **Radiotherapy**: gamma rays (cobalt-60, or X-rays from linear accelerators) aimed at tumours from several directions to kill cancer cells while sparing healthy tissue.\n- **Tracers**: **technetium-99m** (gamma emitter, half-life **6 hours** — long enough to do the scan, short enough to decay quickly in the body) shows how organs such as the heart, bones and kidneys work. **Iodine-131** diagnoses and treats thyroid problems.\n- **Sterilising** syringes, bandages and surgical instruments with gamma rays (kills bacteria without heating).\n\n**Industry**:\n- **Thickness gauges** for paper, plastic and metal sheets: a **beta** source on one side, a detector on the other — if the count changes, rollers adjust the thickness (alpha would be stopped by any sheet; gamma would pass through almost unchanged).\n- **Leak detection** in underground pipes with a short-lived gamma emitter.\n- **Smoke detectors**: **americium-241** (alpha) ionises air between two plates, producing a small current; smoke absorbs the alpha particles, the current drops and the alarm sounds.\n- **Gamma radiography** checks welds and castings for cracks.\n\n**Dating**:\n- **Carbon-14** (half-life ≈ **5 730 years**): living things keep a constant ratio of C-14; after death it decays. A bone with ¼ of the original C-14 is about 2 × 5 730 ≈ **11 500 years** old. Useful up to about 50 000 years.\n- **Potassium–argon** and **uranium–lead** dating for rocks millions to billions of years old — used to date the volcanic layers around Ethiopian hominin fossils.\n\n**Agriculture**: food irradiation to kill pests and delay spoilage; radiation-induced mutations for new crop varieties; the sterile insect technique against tsetse flies.\n\n**Radiation dose and background**: dose is measured in **sieverts (Sv)**; typical natural background is about 2–3 mSv per year, from **radon** gas from rocks, cosmic rays (higher at high altitude and on flights), food and drink (potassium-40), and the ground; medical X-rays and CT scans add some. Radiation workers wear **film badges** or dosimeters to monitor their exposure.\n\n**Contamination vs irradiation**: **irradiation** is exposure to radiation from outside (the object does not become radioactive); **contamination** means radioactive material gets onto or into something — more dangerous, especially for alpha emitters swallowed or breathed in."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Radioactive decay",
+      "formula": "N = N₀ ÷ 2ⁿ",
+      "where": "n = number of half-lives"
+    },
+    {
+      "name": "Alpha decay",
+      "formula": "ᴬ_Z X → ᴬ⁻⁴_{Z−2} Y + ⁴₂He",
+      "where": ""
+    },
+    {
+      "name": "Beta decay",
+      "formula": "ᴬ_Z X → ᴬ_{Z+1} Y + ⁰₋₁e",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "A sample contains 6.4 × 10¹² radioactive nuclei with a half-life of 10 minutes. How many remain undecayed after 1 hour?",
+      "solution": "1 hour = 6 half-lives → N = 6.4 × 10¹² / 2⁶ = 6.4 × 10¹²/64 = 1.0 × 10¹¹."
+    },
+    {
+      "question": "Wood from an ancient hearth has ¼ of the ¹⁴C activity of living wood. How old is it? (T½ = 5 730 years)",
+      "solution": "¼ = (½)² → 2 half-lives → age ≈ 11 460 years."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-radioactivity-fc1",
+      "front": "Alpha particle",
+      "back": "A helium nucleus ⁴₂He; most ionising; stopped by paper."
+    },
+    {
+      "id": "physics-radioactivity-fc2",
+      "front": "Beta particle",
+      "back": "A fast electron from the nucleus; stopped by a few mm of aluminium."
+    },
+    {
+      "id": "physics-radioactivity-fc3",
+      "front": "Gamma ray",
+      "back": "High-energy EM radiation; reduced by thick lead or concrete."
+    },
+    {
+      "id": "physics-radioactivity-fc4",
+      "front": "Effect of alpha decay on A and Z",
+      "back": "A decreases by 4, Z decreases by 2."
+    },
+    {
+      "id": "physics-radioactivity-fc5",
+      "front": "Effect of beta decay on A and Z",
+      "back": "A unchanged, Z increases by 1."
+    },
+    {
+      "id": "physics-radioactivity-fc6",
+      "front": "Half-life",
+      "back": "Time for half of the radioactive nuclei to decay."
+    },
+    {
+      "id": "physics-radioactivity-fc7",
+      "front": "Remaining fraction after n half-lives",
+      "back": "1 ÷ 2ⁿ."
+    },
+    {
+      "id": "physics-radioactivity-fc8",
+      "front": "Use of carbon-14",
+      "back": "Dating once-living materials."
+    },
+    {
+      "id": "physics-radioactivity-fc9",
+      "front": "Alpha decay changes",
+      "back": "A − 4, Z − 2."
+    },
+    {
+      "id": "physics-radioactivity-fc10",
+      "front": "Beta-minus decay changes",
+      "back": "A unchanged, Z + 1."
+    },
+    {
+      "id": "physics-radioactivity-fc11",
+      "front": "Most penetrating radiation",
+      "back": "Gamma."
+    },
+    {
+      "id": "physics-radioactivity-fc12",
+      "front": "Most ionising radiation",
+      "back": "Alpha."
+    },
+    {
+      "id": "physics-radioactivity-fc13",
+      "front": "Fraction left after n half-lives",
+      "back": "(½)ⁿ."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which radiation is stopped by a sheet of paper?",
+      "options": {
+        "A": "Beta",
+        "B": "Gamma",
+        "C": "X-rays",
+        "D": "Alpha"
+      },
+      "answer": "D",
+      "explanation": "Alpha particles are large and highly ionising, so they have a very short range.",
+      "id": "physics-radioactivity-q1"
+    },
+    {
+      "text": "²²⁶₈₈Ra emits an alpha particle. The new nucleus is:",
+      "options": {
+        "A": "²²²₈₆Rn",
+        "B": "²²⁶₈₉Ac",
+        "C": "²²²₈₈Ra",
+        "D": "²³⁰₉₀Th"
+      },
+      "answer": "A",
+      "explanation": "A falls by 4 (226 → 222), Z by 2 (88 → 86): radon.",
+      "id": "physics-radioactivity-q2"
+    },
+    {
+      "text": "A sample of 64 g has a half-life of 2 hours. How much remains after 6 hours?",
+      "options": {
+        "A": "32 g",
+        "B": "8 g",
+        "C": "16 g",
+        "D": "4 g"
+      },
+      "answer": "B",
+      "explanation": "6 h = 3 half-lives: 64 → 32 → 16 → 8 g.",
+      "id": "physics-radioactivity-q3"
+    },
+    {
+      "text": "In beta decay, inside the nucleus:",
+      "options": {
+        "A": "a proton becomes a neutron",
+        "B": "two protons are lost",
+        "C": "a neutron becomes a proton and an electron",
+        "D": "nothing changes"
+      },
+      "answer": "C",
+      "explanation": "That is why Z increases by 1 and A is unchanged.",
+      "id": "physics-radioactivity-q4"
+    },
+    {
+      "text": "Which radiation is NOT deflected by a magnetic field?",
+      "options": {
+        "A": "Alpha",
+        "B": "Gamma",
+        "C": "Beta",
+        "D": "All are deflected"
+      },
+      "answer": "B",
+      "explanation": "Gamma rays carry no charge.",
+      "id": "physics-radioactivity-q5"
+    },
+    {
+      "text": "Which device detects radiation?",
+      "options": {
+        "A": "Voltmeter",
+        "B": "Barometer",
+        "C": "Transformer",
+        "D": "Geiger–Müller tube"
+      },
+      "answer": "D",
+      "explanation": "The GM tube counts ionising events.",
+      "id": "physics-radioactivity-q6"
+    },
+    {
+      "text": "²²⁶₈₈Ra emits an alpha particle. The product is:",
+      "options": {
+        "A": "²²²₈₆Rn",
+        "B": "²²⁶₈₉Ac",
+        "C": "²²²₈₈Ra",
+        "D": "²³⁰₉₀Th"
+      },
+      "answer": "A",
+      "explanation": "A − 4, Z − 2.",
+      "id": "physics-radioactivity-q7"
+    },
+    {
+      "text": "A radioisotope has a half-life of 2 days. Fraction remaining after 8 days:",
+      "options": {
+        "A": "1/4",
+        "B": "1/16",
+        "C": "1/8",
+        "D": "1/2"
+      },
+      "answer": "B",
+      "explanation": "4 half-lives.",
+      "id": "physics-radioactivity-q8"
+    },
+    {
+      "text": "Which radiation is stopped by a few mm of aluminium?",
+      "options": {
+        "A": "Alpha",
+        "B": "Beta",
+        "C": "Gamma",
+        "D": "X-rays"
+      },
+      "answer": "B",
+      "explanation": "Beta.",
+      "id": "physics-radioactivity-q9"
+    },
+    {
+      "text": "Gamma emission changes the mass number by:",
+      "options": {
+        "A": "0",
+        "B": "−4",
+        "C": "+1",
+        "D": "−1"
+      },
+      "answer": "A",
+      "explanation": "No change.",
+      "id": "physics-radioactivity-q10"
+    },
+    {
+      "text": "Smoke detectors use:",
+      "options": {
+        "A": "gamma emitters",
+        "B": "beta emitters",
+        "C": "X-rays",
+        "D": "alpha emitters (americium-241)"
+      },
+      "answer": "D",
+      "explanation": "Ionisation.",
+      "id": "physics-radioactivity-q11"
+    },
+    {
+      "text": "Radioactive decay is affected by:",
+      "options": {
+        "A": "temperature",
+        "B": "pressure",
+        "C": "none of these",
+        "D": "chemical state"
+      },
+      "answer": "C",
+      "explanation": "Spontaneous.",
+      "id": "physics-radioactivity-q12"
+    },
+    {
+      "id": "physics-radioactivity-q13",
+      "text": "A sample's activity falls from 2000 Bq to 1000 Bq in 10⁶ s. What is its decay constant?",
+      "options": {
+        "A": "6.93 × 10⁵ s⁻¹",
+        "B": "6.93 × 10⁻⁷ s⁻¹",
+        "C": "2 × 10⁶ s⁻¹",
+        "D": "5 × 10⁻⁷ s⁻¹"
+      },
+      "answer": "B",
+      "explanation": "λ = ln 2/T½ = 0.693/10⁶.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-radioactivity-q14",
+      "text": "Radium-224 has a half-life of 3.5 days. What fraction is left after 14 days?",
+      "options": {
+        "A": "1/2",
+        "B": "1/4",
+        "C": "1/8",
+        "D": "1/16"
+      },
+      "answer": "D",
+      "explanation": "Four half-lives.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-radioactivity-q15",
+      "text": "A source's activity falls to one-sixteenth in 32 minutes. What is its half-life?",
+      "options": {
+        "A": "2 min",
+        "B": "4 min",
+        "C": "8 min",
+        "D": "16 min"
+      },
+      "answer": "C",
+      "explanation": "Four half-lives in 32 min.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-radioactivity-q16",
+      "text": "Which is NOT correct about radioactive emissions?",
+      "options": {
+        "A": "Alpha particles are positive and less penetrating than beta and gamma.",
+        "B": "Beta particles are negative and more penetrating than alpha.",
+        "C": "Alpha emissions are the least affected by a magnetic field.",
+        "D": "Gamma rays are the most penetrating."
+      },
+      "answer": "C",
+      "explanation": "Gamma rays are not deflected at all.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-radioactivity-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q48.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "Alpha decay: the daughter has two protons fewer (Z goes from 88 to 86), not more.",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-radioactivity-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q49.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "A = A₀e^(−λt): λ = ln(4000/1000)/10⁶ = 1.386 × 10⁻⁶ s⁻¹.",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-radioactivity-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q50.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "14 days = 4 half-lives, so (½)⁴ = 6.25% remains.",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-radioactivity-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q31.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "physics-radioactivity-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q37.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

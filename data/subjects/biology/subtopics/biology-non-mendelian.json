@@ -1,0 +1,238 @@
+{
+  "id": "biology-non-mendelian",
+  "summary": "Patterns that differ from Mendel's ratios: incomplete dominance, codominance, multiple alleles (ABO blood groups), sex linkage, and pedigree analysis.",
+  "keyPoints": [
+    "Incomplete dominance: the heterozygote is intermediate (red × white snapdragons → pink).",
+    "Codominance: both alleles are fully expressed (AB blood group; roan cattle).",
+    "Multiple alleles: ABO blood groups have three alleles, Iᴬ, Iᴮ and i.",
+    "Sex-linked traits are carried on the X chromosome (colour blindness, haemophilia) and are more common in males.",
+    "Pedigree charts trace a trait through a family to work out how it is inherited."
+  ],
+  "notes": [
+    {
+      "heading": "ABO blood groups",
+      "body": "Iᴬ and Iᴮ are codominant; i is recessive.\nGroup A: IᴬIᴬ or Iᴬi. Group B: IᴮIᴮ or Iᴮi. AB: IᴬIᴮ. O: ii.\nExample: Iᴬi × Iᴮi can give children of all four groups."
+    },
+    {
+      "heading": "Sex linkage",
+      "body": "Colour blindness: Xᶜ recessive. A carrier mother XᶜX and a normal father XY: sons have a 50% chance of colour blindness; daughters 50% carriers. Males need only one recessive allele, so they show the trait more often."
+    },
+    {
+      "heading": "Pedigrees",
+      "body": "Squares = males, circles = females, shaded = affected. Two unaffected parents with an affected child → the trait is recessive. Affected individuals in every generation suggest a dominant trait. Polygenic traits (height, skin colour) show continuous variation."
+    },
+    {
+      "heading": "Codominance, incomplete dominance and multiple alleles",
+      "body": "**Incomplete dominance**: neither allele is fully dominant; the heterozygote is **intermediate**.\n- Snapdragons: red (RR) × white (WW) → all **pink** (RW). Pink × pink → 1 red : 2 pink : 1 white.\n\n**Codominance**: both alleles are **fully expressed** in the heterozygote.\n- Roan cattle: red × white → **roan** (red and white hairs).\n- Blood group **AB**: both A and B antigens present.\n\n**Multiple alleles**: more than two alleles exist in the population (each person still has two).\n- **ABO blood groups**: alleles Iᴬ, Iᴮ (codominant) and i (recessive).\n  - A: IᴬIᴬ or Iᴬi; B: IᴮIᴮ or Iᴮi; AB: IᴬIᴮ; O: ii.\n- Example: Iᴬi × Iᴮi → children can be **A, B, AB or O** (1 : 1 : 1 : 1).\n\n**Polygenic inheritance**: traits controlled by **many genes** show **continuous variation** — height, skin colour, weight, intelligence (also affected by environment)."
+    },
+    {
+      "heading": "Sex-linked inheritance",
+      "body": "Humans: females **XX**, males **XY**. The father determines the sex of the child (50% chance of each).\n\n**Sex-linked genes** are carried on the **X chromosome** (the Y has few genes). Males have only one X, so a single recessive allele shows its effect.\n- **Red–green colour blindness** and **haemophilia** (blood fails to clot) are X-linked recessive.\n- Genotypes: Xᴴ Xᴴ (normal female), Xᴴ Xʰ (**carrier** female), Xʰ Xʰ (affected female — rare), Xᴴ Y (normal male), Xʰ Y (affected male).\n\n**Example**: carrier mother (XᴴXʰ) × normal father (XᴴY):\n- Daughters: 1/2 normal, 1/2 carriers (none affected).\n- Sons: **1/2 normal, 1/2 haemophiliac**.\n\nThat's why X-linked disorders are much more common in males. An affected father passes the allele to **all his daughters** but **none of his sons**.\n\n**Pedigree charts** use squares (male), circles (female), shading (affected) to trace inheritance."
+    },
+    {
+      "heading": "Solving blood group and sex-linked problems",
+      "body": "**ABO blood groups** — three alleles (**multiple alleles**): Iᴬ and Iᴮ are **codominant**; i is recessive.\n- Group A: IᴬIᴬ or Iᴬi; Group B: IᴮIᴮ or Iᴮi; Group AB: IᴬIᴮ; Group O: ii.\n- **Example**: Iᴬi × Iᴮi → IᴬIᴮ, Iᴬi, Iᴮi, ii → children can be **AB, A, B or O**, each with probability ¼.\n- Paternity: a group O child cannot have an AB parent.\n- **Transfusion**: O is the 'universal donor' (no A or B antigens); AB is the 'universal recipient' (no anti-A or anti-B antibodies). The **Rhesus factor** (Rh⁺/Rh⁻) is also checked; an Rh⁻ mother carrying an Rh⁺ baby may need anti-D injections.\n\n**Sex-linked (X-linked) recessive traits** — the gene is on the X chromosome; males (XY) have only one copy, so they show the trait if they inherit one recessive allele.\n- **Haemophilia** (Xʰ): carrier mother XᴴXʰ × normal father XᴴY → daughters XᴴXᴴ or XᴴXʰ (carriers), sons XᴴY (normal) or XʰY (haemophiliac). So **½ of sons** are affected and ½ of daughters are carriers.\n- **Red–green colour blindness**: an affected father (XᵇY) passes Xᵇ to **all** daughters (carriers if the mother is normal) but to **none** of his sons.\n- Sex-linked recessive traits are much more common in males."
+    },
+    {
+      "heading": "Incomplete dominance, codominance and other patterns",
+      "body": "**Incomplete dominance**: the heterozygote has an **intermediate** phenotype.\n- Snapdragon flowers: red (RR) × white (WW) → all **pink** (RW). Pink × pink → **1 red : 2 pink : 1 white** (genotype and phenotype ratios are the same).\n\n**Codominance**: **both** alleles are fully expressed.\n- Roan cattle: red × white → **roan** (red and white hairs mixed).\n- AB blood group; **sickle-cell**: HbᴬHbˢ heterozygotes make both normal and sickle haemoglobin (sickle-cell trait) and have some protection against **malaria**.\n\n**Lethal alleles**: when homozygous they kill the organism, changing ratios (e.g. yellow mice: 2 : 1 instead of 3 : 1).\n\n**Polygenic inheritance**: many genes contribute to one trait (height, skin colour, intelligence), giving **continuous variation** with a bell-shaped distribution; the environment (nutrition, sunlight) also has a strong effect.\n**Discontinuous variation**: distinct categories (blood group, tongue rolling) — usually one or few genes.\n\n**Linked genes**: genes close together on the same chromosome tend to be inherited together, unless separated by crossing over — this breaks Mendel's law of independent assortment.\n\n**Pedigree analysis tips**: a trait that skips generations and appears in children of unaffected parents is **recessive**; one that appears in every generation is usually **dominant**; a trait mostly in males passed through carrier mothers is **X-linked recessive**."
+    }
+  ],
+  "examples": [
+    {
+      "question": "A woman with blood group A (Iᴬi) marries a man with blood group B (Iᴮi). What blood groups can their children have?",
+      "solution": "Gametes: Iᴬ, i and Iᴮ, i → IᴬIᴮ (AB), Iᴬi (A), Iᴮi (B), ii (O). Each with probability 1/4."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-non-mendelian-fc1",
+      "front": "Incomplete dominance",
+      "back": "Heterozygote shows an intermediate phenotype."
+    },
+    {
+      "id": "biology-non-mendelian-fc2",
+      "front": "Codominance",
+      "back": "Both alleles are fully expressed in the heterozygote."
+    },
+    {
+      "id": "biology-non-mendelian-fc3",
+      "front": "Genotype of blood group O",
+      "back": "ii."
+    },
+    {
+      "id": "biology-non-mendelian-fc4",
+      "front": "Genotypes for blood group A",
+      "back": "IᴬIᴬ or Iᴬi."
+    },
+    {
+      "id": "biology-non-mendelian-fc5",
+      "front": "Two sex-linked disorders",
+      "back": "Colour blindness and haemophilia."
+    },
+    {
+      "id": "biology-non-mendelian-fc6",
+      "front": "Why are sex-linked disorders more common in males?",
+      "back": "Males have only one X chromosome."
+    },
+    {
+      "id": "biology-non-mendelian-fc7",
+      "front": "Polygenic inheritance",
+      "back": "A trait controlled by many genes, giving continuous variation."
+    },
+    {
+      "id": "biology-non-mendelian-fc8",
+      "front": "Incomplete dominance example",
+      "back": "Red × white snapdragon → pink."
+    },
+    {
+      "id": "biology-non-mendelian-fc9",
+      "front": "Codominance example",
+      "back": "AB blood group; roan cattle."
+    },
+    {
+      "id": "biology-non-mendelian-fc10",
+      "front": "Why X-linked disorders affect more males",
+      "back": "Males have only one X chromosome."
+    },
+    {
+      "id": "biology-non-mendelian-fc11",
+      "front": "Polygenic traits show",
+      "back": "Continuous variation."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Red snapdragons crossed with white give pink offspring. This is:",
+      "options": {
+        "A": "codominance",
+        "B": "incomplete dominance",
+        "C": "sex linkage",
+        "D": "multiple alleles"
+      },
+      "answer": "B",
+      "explanation": "The heterozygote is intermediate.",
+      "id": "biology-non-mendelian-q1"
+    },
+    {
+      "text": "A person with blood group AB has genotype:",
+      "options": {
+        "A": "IᴬIᴬ",
+        "B": "IᴬIᴮ",
+        "C": "Iᴬi",
+        "D": "ii"
+      },
+      "answer": "B",
+      "explanation": "Iᴬ and Iᴮ are codominant.",
+      "id": "biology-non-mendelian-q2"
+    },
+    {
+      "text": "Parents with blood groups A (Iᴬi) and B (Iᴮi). Probability of a group O child?",
+      "options": {
+        "A": "0",
+        "B": "1/2",
+        "C": "1/4",
+        "D": "3/4"
+      },
+      "answer": "C",
+      "explanation": "i from each parent: 1/2 × 1/2.",
+      "id": "biology-non-mendelian-q3"
+    },
+    {
+      "text": "A carrier mother (XᴴXʰ) and normal father (XᴴY). Chance that a son has haemophilia?",
+      "options": {
+        "A": "50%",
+        "B": "0%",
+        "C": "25%",
+        "D": "100%"
+      },
+      "answer": "A",
+      "explanation": "Sons get X from the mother: 1/2 Xʰ.",
+      "id": "biology-non-mendelian-q4"
+    },
+    {
+      "text": "Human height shows continuous variation because it is:",
+      "options": {
+        "A": "sex-linked",
+        "B": "codominant",
+        "C": "controlled by one gene",
+        "D": "controlled by many genes and the environment"
+      },
+      "answer": "D",
+      "explanation": "Polygenic inheritance.",
+      "id": "biology-non-mendelian-q5"
+    },
+    {
+      "text": "Pink flowers from red × white parents show:",
+      "options": {
+        "A": "complete dominance",
+        "B": "codominance",
+        "C": "incomplete dominance",
+        "D": "sex linkage"
+      },
+      "answer": "C",
+      "explanation": "Intermediate.",
+      "id": "biology-non-mendelian-q6"
+    },
+    {
+      "text": "A person with genotype IᴬIᴮ has blood group:",
+      "options": {
+        "A": "A",
+        "B": "B",
+        "C": "O",
+        "D": "AB"
+      },
+      "answer": "D",
+      "explanation": "Codominance.",
+      "id": "biology-non-mendelian-q7"
+    },
+    {
+      "text": "Parents with blood groups AB and O can have children with groups:",
+      "options": {
+        "A": "AB or O only",
+        "B": "A, B, AB, O",
+        "C": "A or B only",
+        "D": "O only"
+      },
+      "answer": "C",
+      "explanation": "Iᴬi or Iᴮi.",
+      "id": "biology-non-mendelian-q8"
+    },
+    {
+      "text": "A carrier mother and normal father: probability a son has haemophilia:",
+      "options": {
+        "A": "0",
+        "B": "1/4",
+        "C": "1",
+        "D": "1/2"
+      },
+      "answer": "D",
+      "explanation": "Half of sons.",
+      "id": "biology-non-mendelian-q9"
+    },
+    {
+      "text": "An affected father with an X-linked recessive disorder passes the allele to:",
+      "options": {
+        "A": "all sons",
+        "B": "all daughters",
+        "C": "no children",
+        "D": "half of sons"
+      },
+      "answer": "B",
+      "explanation": "Daughters get his X.",
+      "id": "biology-non-mendelian-q10"
+    },
+    {
+      "id": "biology-non-mendelian-q11",
+      "text": "In incomplete dominance:",
+      "options": {
+        "A": "One allele is completely dominant over the other.",
+        "B": "There are more than two alleles for a particular gene.",
+        "C": "Both alleles are expressed equally.",
+        "D": "Neither allele is completely dominant over the other"
+      },
+      "answer": "D",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

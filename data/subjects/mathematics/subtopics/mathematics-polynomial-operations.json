@@ -1,0 +1,335 @@
+{
+  "id": "mathematics-polynomial-operations",
+  "summary": "Polynomial functions: degree, leading coefficient, and adding, subtracting, multiplying and dividing polynomials (long and synthetic division).",
+  "keyPoints": [
+    "A polynomial in x is aₙxⁿ + … + a₁x + a₀ with whole-number powers; n is the degree and aₙ the leading coefficient.",
+    "Constant (degree 0), linear (1), quadratic (2), cubic (3), quartic (4).",
+    "Add or subtract by combining like terms; multiply by distributing every term.",
+    "Division algorithm: P(x) = D(x)·Q(x) + R(x), where deg R < deg D.",
+    "Synthetic division is a shortcut for dividing by (x − c)."
+  ],
+  "notes": [
+    {
+      "heading": "Long division example",
+      "body": "(x³ − 2x² + 4x − 5) ÷ (x − 1): quotient x² − x + 3, remainder −2. Check: (x − 1)(x² − x + 3) − 2 = x³ − 2x² + 4x − 5."
+    },
+    {
+      "heading": "Synthetic division",
+      "body": "Write c (here 1) and the coefficients 1, −2, 4, −5. Bring down 1; multiply by c and add each time: 1, −1, 3, −2. The last number is the remainder."
+    },
+    {
+      "heading": "Polynomial basics",
+      "body": "A **polynomial** in x: aₙxⁿ + ... + a₁x + a₀ with whole-number powers.\n- **Degree**: highest power (3x⁴ − x + 2 has degree 4).\n- **Leading coefficient**: coefficient of the highest power.\n- **Constant term**: a₀.\n- Not polynomials: 1/x, √x, x^(−2).\n\n**Operations**:\n- Add/subtract like terms.\n- Multiply: distribute every term: (x + 2)(x² − x + 3) = x³ + x² + x + 6.\n- Degree of a product = sum of degrees."
+    },
+    {
+      "heading": "Division algorithm and synthetic division",
+      "body": "**Division algorithm**: P(x) = D(x) · Q(x) + R(x), where degree R < degree D.\n\n**Synthetic division** (dividing by x − c):\nDivide P(x) = 2x³ − 3x² + 4x − 5 by x − 2:\n- Write coefficients 2, −3, 4, −5 and c = 2.\n- Bring down 2. 2 × 2 = 4 → −3 + 4 = 1. 1 × 2 = 2 → 4 + 2 = 6. 6 × 2 = 12 → −5 + 12 = 7.\n- Quotient: **2x² + x + 6**, remainder **7**.\n\nRemember to include **0** for missing powers (x³ − 1 → 1, 0, 0, −1)."
+    },
+    {
+      "heading": "Vocabulary and operations",
+      "body": "A **polynomial** in x is an expression aₙxⁿ + aₙ₋₁xⁿ⁻¹ + … + a₁x + a₀ where n is a non-negative integer.\n- **Degree**: highest power (n). **Leading coefficient**: aₙ. **Constant term**: a₀.\n- Not polynomials: 1/x, √x, 2ˣ, x^(−2).\n- Names: degree 0 constant, 1 linear, 2 quadratic, 3 cubic, 4 quartic.\n\n**Adding/subtracting**: combine like terms. (3x³ − 2x + 5) − (x³ + 4x² − 2x − 1) = 2x³ − 4x² + 6.\n\n**Multiplying**: multiply every term by every term. (2x − 3)(x² + x − 4) = 2x³ + 2x² − 8x − 3x² − 3x + 12 = 2x³ − x² − 11x + 12.\nDegree of a product = sum of degrees.\n\n**Special products**:\n- (a + b)² = a² + 2ab + b²\n- (a − b)² = a² − 2ab + b²\n- (a + b)(a − b) = a² − b²\n- (a + b)³ = a³ + 3a²b + 3ab² + b³\n- a³ + b³ = (a + b)(a² − ab + b²); a³ − b³ = (a − b)(a² + ab + b²)\n\n**Factorising techniques**: common factor; difference of squares (x² − 49 = (x − 7)(x + 7)); grouping (x³ + 2x² − 9x − 18 = x²(x + 2) − 9(x + 2) = (x + 2)(x − 3)(x + 3)); trinomials (6x² + x − 2 = (3x + 2)(2x − 1)); sum/difference of cubes (8x³ − 27 = (2x − 3)(4x² + 6x + 9)).\n\n**Equal polynomials** have equal coefficients for each power. If ax² + (b − 1)x + 3 ≡ 2x² + 5x + c, then a = 2, b = 6, c = 3."
+    },
+    {
+      "heading": "Division in practice",
+      "body": "**Division algorithm**: P(x) = D(x)·Q(x) + R(x), where the remainder R has degree less than the divisor D.\n\n**Long division example**: (2x³ − 3x² + 4x − 5) ÷ (x − 2).\n1. 2x³ ÷ x = 2x². Multiply: 2x³ − 4x². Subtract: x² + 4x.\n2. x² ÷ x = x. Multiply: x² − 2x. Subtract: 6x − 5.\n3. 6x ÷ x = 6. Multiply: 6x − 12. Subtract: 7.\nQuotient **2x² + x + 6**, remainder **7**: 2x³ − 3x² + 4x − 5 = (x − 2)(2x² + x + 6) + 7.\n\n**Missing terms**: write zero coefficients. (x³ − 8) ÷ (x − 2): treat as x³ + 0x² + 0x − 8 → quotient x² + 2x + 4, remainder 0.\n\n**Synthetic division** (only for divisors x − c): with c = 2 and coefficients 2, −3, 4, −5:\n- Bring down 2. 2 × 2 = 4; −3 + 4 = 1. 1 × 2 = 2; 4 + 2 = 6. 6 × 2 = 12; −5 + 12 = 7.\n- Row: 2, 1, 6 | 7 → same answer as above.\n- For x + 3, use c = −3. For 2x − 1, divide by x − ½ and then divide the quotient by 2.\n\n**Dividing by a quadratic**: (x⁴ + x³ − x + 2) ÷ (x² + 1) → quotient x² + x − 1, remainder −2x + 3.\n\n**Check** your result by multiplying back: D × Q + R should give P.\n\n**Exam tip**: the remainder when dividing by a linear factor is always a constant; by a quadratic it is at most linear (ax + b)."
+    }
+  ],
+  "examples": [
+    {
+      "question": "Divide x³ − 7x + 6 by x − 1.",
+      "solution": "Coefficients 1, 0, −7, 6; c = 1. Bring down 1; 1 → 0 + 1 = 1; 1 → −7 + 1 = −6; −6 → 6 − 6 = 0.\nQuotient x² + x − 6, remainder 0, so x³ − 7x + 6 = (x − 1)(x² + x − 6) = (x − 1)(x + 3)(x − 2)."
+    },
+    {
+      "question": "Expand (2x − 1)(x² + 3x − 4).",
+      "solution": "2x³ + 6x² − 8x − x² − 3x + 4 = 2x³ + 5x² − 11x + 4."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-polynomial-operations-fc1",
+      "front": "Degree of a polynomial",
+      "back": "The highest power of x."
+    },
+    {
+      "id": "mathematics-polynomial-operations-fc2",
+      "front": "Leading coefficient",
+      "back": "Coefficient of the highest-power term."
+    },
+    {
+      "id": "mathematics-polynomial-operations-fc3",
+      "front": "Division algorithm",
+      "back": "P(x) = D(x)Q(x) + R(x), deg R < deg D."
+    },
+    {
+      "id": "mathematics-polynomial-operations-fc4",
+      "front": "Degree of the product of degree-3 and degree-2 polynomials",
+      "back": "5."
+    },
+    {
+      "id": "mathematics-polynomial-operations-fc5",
+      "front": "Is x^(1/2) + 1 a polynomial?",
+      "back": "No, powers must be whole numbers."
+    },
+    {
+      "id": "mathematics-polynomial-operations-fc6",
+      "front": "Synthetic division is used to divide by",
+      "back": "A linear factor (x − c)."
+    },
+    {
+      "id": "mathematics-polynomial-operations-fc7",
+      "front": "Degree of a product",
+      "back": "Sum of the degrees."
+    },
+    {
+      "id": "mathematics-polynomial-operations-fc8",
+      "front": "Missing power in synthetic division",
+      "back": "Use a 0 coefficient."
+    },
+    {
+      "id": "mathematics-polynomial-operations-fc9",
+      "front": "Is 3x⁻¹ + 2 a polynomial?",
+      "back": "No (negative power)."
+    }
+  ],
+  "questions": [
+    {
+      "text": "The degree of 4x³ − 2x⁵ + 7 is:",
+      "options": {
+        "A": "3",
+        "B": "5",
+        "C": "7",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": "Highest power is 5.",
+      "id": "mathematics-polynomial-operations-q1"
+    },
+    {
+      "text": "(2x² + 3x − 1) + (x² − 5x + 4) =",
+      "options": {
+        "A": "3x² + 8x + 3",
+        "B": "x² − 2x + 3",
+        "C": "3x² − 2x + 3",
+        "D": "3x² − 2x − 5"
+      },
+      "answer": "C",
+      "explanation": "Combine like terms.",
+      "id": "mathematics-polynomial-operations-q2"
+    },
+    {
+      "text": "(x + 2)(x² − 2x + 4) =",
+      "options": {
+        "A": "x³ − 8",
+        "B": "x³ + 4x + 8",
+        "C": "x³ + 2x² + 8",
+        "D": "x³ + 8"
+      },
+      "answer": "D",
+      "explanation": "Sum of cubes.",
+      "id": "mathematics-polynomial-operations-q3"
+    },
+    {
+      "text": "When x³ + 2x² − 5x − 6 is divided by x − 2, the quotient is:",
+      "options": {
+        "A": "x² + 4x + 3",
+        "B": "x² − 4x + 3",
+        "C": "x² + 4x − 3",
+        "D": "x² + 3"
+      },
+      "answer": "A",
+      "explanation": "Synthetic division: 1, 4, 3, remainder 0.",
+      "id": "mathematics-polynomial-operations-q4"
+    },
+    {
+      "text": "Which is NOT a polynomial?",
+      "options": {
+        "A": "3x² + 1",
+        "B": "2/x + 1",
+        "C": "5",
+        "D": "x⁴ − x"
+      },
+      "answer": "B",
+      "explanation": "2/x = 2x⁻¹ has a negative power.",
+      "id": "mathematics-polynomial-operations-q5"
+    },
+    {
+      "text": "The degree of 5x³ − 2x⁶ + x is:",
+      "options": {
+        "A": "6",
+        "B": "3",
+        "C": "1",
+        "D": "5"
+      },
+      "answer": "A",
+      "explanation": "Highest power.",
+      "id": "mathematics-polynomial-operations-q6"
+    },
+    {
+      "text": "(x + 3)(x − 3) =",
+      "options": {
+        "A": "x² + 9",
+        "B": "x² − 6x − 9",
+        "C": "x² + 6x − 9",
+        "D": "x² − 9"
+      },
+      "answer": "D",
+      "explanation": "Difference of squares.",
+      "id": "mathematics-polynomial-operations-q7"
+    },
+    {
+      "text": "Dividing x² + 5x + 7 by x + 2 gives remainder:",
+      "options": {
+        "A": "7",
+        "B": "−3",
+        "C": "1",
+        "D": "3"
+      },
+      "answer": "C",
+      "explanation": "4 − 10 + 7.",
+      "id": "mathematics-polynomial-operations-q8"
+    },
+    {
+      "text": "Which is a polynomial?",
+      "options": {
+        "A": "x² + √x",
+        "B": "3x⁴ − 2x + 1",
+        "C": "1/x + 2",
+        "D": "x^(1/2)"
+      },
+      "answer": "B",
+      "explanation": "Whole-number powers.",
+      "id": "mathematics-polynomial-operations-q9"
+    },
+    {
+      "text": "The quotient of (x³ − 8) ÷ (x − 2) is:",
+      "options": {
+        "A": "x² − 2x + 4",
+        "B": "x² + 4",
+        "C": "x² − 4",
+        "D": "x² + 2x + 4"
+      },
+      "answer": "D",
+      "explanation": "Difference of cubes.",
+      "id": "mathematics-polynomial-operations-q10"
+    },
+    {
+      "id": "mathematics-polynomial-operations-q11",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q7.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polynomial-operations-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q57.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polynomial-operations-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q49.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polynomial-operations-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q50.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polynomial-operations-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q31.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polynomial-operations-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q19.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polynomial-operations-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q20.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "(x + 1)(x² + x − 1) = x³ + 2x² − 1, and (x³ + 2x² − 5x + 3) − (x³ + 2x² − 1) = −5x + 4. So the quotient is x + 1 and the remainder −5x + 4. (The worksheet key gives A.)",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-polynomial-operations-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q47.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polynomial-operations-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q49.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    }
+  ]
+}

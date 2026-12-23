@@ -1,0 +1,1154 @@
+{
+  "id": "chemistry-reaction-rate",
+  "summary": "What reaction rate means, how it is measured, collision theory, and rate laws.",
+  "keyPoints": [
+    "Reaction rate is the change in concentration of a reactant or product per unit time (mol L⁻¹ s⁻¹).",
+    "Rates can be measured by gas volume, mass loss, colour change, or precipitate formation over time.",
+    "Collision theory: particles must collide with enough energy (≥ activation energy) and correct orientation.",
+    "Rate law: rate = k[A]ᵐ[B]ⁿ; orders m and n are found by experiment, not from the equation.",
+    "The rate usually falls as reactants are used up."
+  ],
+  "notes": [
+    {
+      "heading": "Measuring rate",
+      "body": "CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂: collect CO₂ in a gas syringe or measure the loss of mass on a balance. The slope of a concentration–time graph is the rate; it is steepest at the start.\nAverage rate = Δ[ ] ÷ Δt."
+    },
+    {
+      "heading": "Collision theory",
+      "body": "Not every collision is successful. Particles need energy at least equal to the activation energy Eₐ and the right orientation. Anything that increases the number of successful collisions per second increases the rate."
+    },
+    {
+      "heading": "Rate laws and order",
+      "body": "rate = k[A]ᵐ. Zero order: rate independent of [A]. First order: doubling [A] doubles the rate. Second order: doubling [A] quadruples the rate. Overall order = m + n. The rate constant k depends on temperature.\nHalf-life of a first-order reaction t½ = 0.693/k is constant."
+    },
+    {
+      "heading": "Calculating and interpreting rates",
+      "body": "**Rate of reaction** = change in concentration (or amount) ÷ time.\n- Rate = −Δ[reactant]/Δt = +Δ[product]/Δt (units: mol/L·s or M/s).\n- For aA + bB → cC: rate = −(1/a)Δ[A]/Δt = (1/c)Δ[C]/Δt.\n\nExample: in 2N₂O₅ → 4NO₂ + O₂, if [N₂O₅] falls from 0.80 M to 0.40 M in 200 s:\n- Rate of disappearance of N₂O₅ = 0.40/200 = **2.0 × 10⁻³ M/s**.\n- Rate of formation of NO₂ = 2 × that = **4.0 × 10⁻³ M/s**.\n\n**Methods of measuring rate**: volume of gas evolved (gas syringe), mass loss (gas escaping, on a balance), colour change (colorimeter), formation of precipitate (the 'disappearing cross' with sodium thiosulfate and acid), pH or conductivity change.\n\nOn a **concentration–time graph**, rate = **gradient** (slope) of the tangent; the reaction is fastest at the start and slows as reactants are used up."
+    },
+    {
+      "heading": "Rate laws, order and activation energy",
+      "body": "**Rate law**: rate = k[A]ᵐ[B]ⁿ, where k = rate constant; m and n = **orders**, found **experimentally** (not from coefficients); overall order = m + n.\n- **Zero order**: rate independent of [A].\n- **First order**: doubling [A] doubles the rate.\n- **Second order**: doubling [A] quadruples the rate.\n\n**Finding order from data**:\n- Exp 1: [A] = 0.1, rate = 2 × 10⁻³\n- Exp 2: [A] = 0.2, rate = 8 × 10⁻³ → [A] ×2, rate ×4 → **second order** in A.\n\n**Half-life (first order)**: t½ = 0.693/k — constant, independent of concentration (like radioactive decay).\n\n**Activation energy (Eₐ)**: the minimum energy colliding particles need to react. Shown on an **energy profile diagram** as the hump between reactants and the **transition state (activated complex)**. A catalyst lowers Eₐ.\n\n**Arrhenius equation**: k = Ae^(−Eₐ/RT) — k increases with temperature and with lower Eₐ."
+    },
+    {
+      "heading": "Methods of measuring rate in the laboratory",
+      "body": "**Rate** = change in amount (or concentration) of reactant or product ÷ time.\n\n**1. Volume of gas produced**: collect gas in a **gas syringe** (or an inverted measuring cylinder over water) and record the volume at regular intervals.\n- Example: magnesium ribbon + dilute HCl → H₂; marble chips (CaCO₃) + HCl → CO₂; H₂O₂ with MnO₂ catalyst → O₂.\n\n**2. Loss of mass**: carry out the reaction in a flask on a balance with a cotton-wool plug (lets gas escape but stops spray); the mass falls as CO₂ escapes. Works best for heavy gases like CO₂ (H₂ is too light).\n\n**3. Colour change or turbidity**: the **disappearing cross** experiment — sodium thiosulfate + HCl produces a yellow **sulfur precipitate**: Na₂S₂O₃ + 2HCl → 2NaCl + S + SO₂ + H₂O. Time how long until a cross under the flask disappears; rate ∝ **1/time**. A **colorimeter** measures colour intensity more precisely.\n\n**4. Change in pH or conductivity**: measured with probes and data loggers as ions are used up or formed.\n\n**5. Titration of samples**: remove samples at intervals, **quench** them (stop the reaction by cooling or diluting), and titrate to find concentrations.\n\n**Analysing results**:\n- Plot volume (or mass lost) against time: the curve is **steepest at the start** (highest concentration) and flattens when a reactant is used up.\n- **Initial rate** = gradient of the tangent at t = 0.\n- **Mean rate** over an interval = total change ÷ total time. Example: 60 cm³ of gas in 30 s → **2 cm³/s**.\n- If the curve levels off at the same final volume in two experiments, the same amount of limiting reactant was used.\n\n**Units of rate**: cm³/s, g/s, mol/(L·s) (M/s)."
+    },
+    {
+      "heading": "Activation energy and energy profiles",
+      "body": "**Activation energy (Eₐ)**: the minimum energy that colliding particles must have for a reaction to occur — the energy 'hill' that must be climbed to break bonds and reach the **transition state (activated complex)**.\n\n**Energy profile diagrams** (energy against reaction progress):\n- **Exothermic**: products lower than reactants (ΔH negative); Eₐ is the height from reactants to the peak.\n- **Endothermic**: products higher than reactants (ΔH positive).\n- A **catalyst** gives an alternative pathway with a **lower peak** — it lowers Eₐ for both forward and reverse reactions but does **not change ΔH**.\n\n**Maxwell–Boltzmann distribution**: a curve showing how many particles have each kinetic energy. Only particles to the right of Eₐ can react.\n- At **higher temperature**, the curve flattens and shifts right; the area beyond Eₐ increases greatly → many more successful collisions. A 10°C rise often roughly **doubles** the rate.\n- A **catalyst** moves the Eₐ line to the left, so more particles have enough energy (the curve itself doesn't change).\n\n**Arrhenius equation**: k = Ae^(−Eₐ/RT) — the rate constant increases exponentially with temperature and decreases with larger activation energy.\n\n**Why some reactions are slow even though they release energy**: high activation energy. Wood, paper and petrol don't burn until a flame or spark provides enough energy to start the reaction; then the heat released keeps it going. Diamond is thermodynamically less stable than graphite but changes too slowly to notice.\n\n**Examples of rates in daily life**: food spoils faster at room temperature than in a fridge; enzymes speed digestion; powdered fuels (flour, coal dust) can explode; fast-acting medicines dissolve quickly; corrosion of iron roofs is slow but continuous."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Rate law",
+      "formula": "rate = k[A]ᵐ[B]ⁿ",
+      "where": ""
+    },
+    {
+      "name": "First-order half-life",
+      "formula": "t½ = 0.693 ÷ k",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "For the reaction A + B → C: when [A] doubles (B constant) the rate doubles; when [B] doubles (A constant) the rate is unchanged. Write the rate law.",
+      "solution": "First order in A, zero order in B: rate = k[A]. Overall order = 1."
+    },
+    {
+      "question": "A first-order reaction has k = 0.0231 min⁻¹. Find its half-life.",
+      "solution": "t½ = 0.693/0.0231 = 30 min."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-reaction-rate-fc1",
+      "front": "Reaction rate",
+      "back": "Change in concentration per unit time."
+    },
+    {
+      "id": "chemistry-reaction-rate-fc2",
+      "front": "Two ways to measure the rate of a gas-producing reaction",
+      "back": "Gas volume collected, or mass lost over time."
+    },
+    {
+      "id": "chemistry-reaction-rate-fc3",
+      "front": "Collision theory",
+      "back": "Particles must collide with energy ≥ Eₐ and correct orientation."
+    },
+    {
+      "id": "chemistry-reaction-rate-fc4",
+      "front": "Activation energy",
+      "back": "Minimum energy colliding particles need to react."
+    },
+    {
+      "id": "chemistry-reaction-rate-fc5",
+      "front": "Rate law",
+      "back": "rate = k[A]ᵐ[B]ⁿ."
+    },
+    {
+      "id": "chemistry-reaction-rate-fc6",
+      "front": "First-order: doubling [A]",
+      "back": "Doubles the rate."
+    },
+    {
+      "id": "chemistry-reaction-rate-fc7",
+      "front": "Second-order: doubling [A]",
+      "back": "Quadruples the rate."
+    },
+    {
+      "id": "chemistry-reaction-rate-fc8",
+      "front": "Half-life of a first-order reaction",
+      "back": "t½ = 0.693 ÷ k."
+    },
+    {
+      "id": "chemistry-reaction-rate-fc9",
+      "front": "Rate from a concentration–time graph",
+      "back": "Gradient of the tangent."
+    },
+    {
+      "id": "chemistry-reaction-rate-fc10",
+      "front": "Orders in a rate law are found",
+      "back": "Experimentally."
+    },
+    {
+      "id": "chemistry-reaction-rate-fc11",
+      "front": "Second order: doubling concentration",
+      "back": "Rate increases 4 times."
+    },
+    {
+      "id": "chemistry-reaction-rate-fc12",
+      "front": "First-order half-life",
+      "back": "t½ = 0.693/k."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Why does a reaction slow down over time?",
+      "options": {
+        "A": "Reactant concentration decreases",
+        "B": "Activation energy increases",
+        "C": "The catalyst is used up",
+        "D": "Temperature increases"
+      },
+      "answer": "A",
+      "explanation": "Fewer reactant particles mean fewer collisions.",
+      "id": "chemistry-reaction-rate-q1"
+    },
+    {
+      "text": "For rate = k[A]², if [A] is tripled, the rate becomes:",
+      "options": {
+        "A": "3 times",
+        "B": "6 times",
+        "C": "27 times",
+        "D": "9 times"
+      },
+      "answer": "D",
+      "explanation": "3² = 9.",
+      "id": "chemistry-reaction-rate-q2"
+    },
+    {
+      "text": "The minimum energy needed for a collision to produce a reaction is:",
+      "options": {
+        "A": "enthalpy",
+        "B": "kinetic energy",
+        "C": "activation energy",
+        "D": "bond energy"
+      },
+      "answer": "C",
+      "explanation": "Only collisions with at least Eₐ succeed.",
+      "id": "chemistry-reaction-rate-q3"
+    },
+    {
+      "text": "The concentration of a reactant falls from 0.8 to 0.2 mol/L in 30 s. Average rate?",
+      "options": {
+        "A": "0.2 mol L⁻¹ s⁻¹",
+        "B": "0.02 mol L⁻¹ s⁻¹",
+        "C": "0.6 mol L⁻¹ s⁻¹",
+        "D": "18 mol L⁻¹ s⁻¹"
+      },
+      "answer": "B",
+      "explanation": "0.6 ÷ 30 = 0.02.",
+      "id": "chemistry-reaction-rate-q4"
+    },
+    {
+      "text": "The order of a reaction is determined:",
+      "options": {
+        "A": "by experiment",
+        "B": "from the balanced equation",
+        "C": "from molar masses",
+        "D": "from the catalyst"
+      },
+      "answer": "A",
+      "explanation": "Orders must be found experimentally.",
+      "id": "chemistry-reaction-rate-q5"
+    },
+    {
+      "text": "For rate = k[A]², doubling [A] makes the rate:",
+      "options": {
+        "A": "double",
+        "B": "halve",
+        "C": "quadruple",
+        "D": "unchanged"
+      },
+      "answer": "C",
+      "explanation": "2².",
+      "id": "chemistry-reaction-rate-q6"
+    },
+    {
+      "text": "The overall order of rate = k[A][B]² is:",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "4",
+        "D": "3"
+      },
+      "answer": "D",
+      "explanation": "1 + 2.",
+      "id": "chemistry-reaction-rate-q7"
+    },
+    {
+      "text": "If [X] falls from 1.0 M to 0.6 M in 20 s, the average rate is:",
+      "options": {
+        "A": "0.02 M/s",
+        "B": "0.4 M/s",
+        "C": "0.03 M/s",
+        "D": "0.2 M/s"
+      },
+      "answer": "A",
+      "explanation": "0.4/20.",
+      "id": "chemistry-reaction-rate-q8"
+    },
+    {
+      "text": "The half-life of a first-order reaction:",
+      "options": {
+        "A": "depends on initial concentration",
+        "B": "is constant",
+        "C": "increases over time",
+        "D": "is zero"
+      },
+      "answer": "B",
+      "explanation": "0.693/k.",
+      "id": "chemistry-reaction-rate-q9"
+    },
+    {
+      "text": "The disappearing cross experiment measures rate by:",
+      "options": {
+        "A": "gas volume",
+        "B": "formation of a precipitate",
+        "C": "mass gain",
+        "D": "pH"
+      },
+      "answer": "B",
+      "explanation": "Sulfur forms.",
+      "id": "chemistry-reaction-rate-q10"
+    },
+    {
+      "text": "The highest point on an energy profile is the:",
+      "options": {
+        "A": "product",
+        "B": "reactant",
+        "C": "transition state",
+        "D": "catalyst"
+      },
+      "answer": "C",
+      "explanation": "Activated complex.",
+      "id": "chemistry-reaction-rate-q11"
+    },
+    {
+      "id": "chemistry-reaction-rate-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q1.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q2.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q4.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q5.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q6.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q9.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q10.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q13.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q14.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q17.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q19.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q23",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q20.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q24",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q21.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q25",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q22.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q26",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q23.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q27",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q24.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q28",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q28.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q29",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q29.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q30",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q30.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q31",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q31.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q32",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q33.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q33",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q35.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q34",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q36.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q35",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q40.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q36",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q43.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q37",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q44.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q38",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q46.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q39",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q47.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q40",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q48.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q41",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q49.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q42",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q50.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q43",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q51.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q44",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q52.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q45",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q53.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q46",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q54.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q47",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q56.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q48",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q57.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q49",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q58.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q50",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q60.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q51",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q61.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q52",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q62.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q53",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q63.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q54",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q65.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q55",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q66.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q56",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q67.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q57",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q68.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q58",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q69.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q59",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q70.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q60",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q71.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q61",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q72.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q62",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q73.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q63",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q74.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q64",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q75.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q65",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q77.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q66",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q81.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q67",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q82.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q68",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q84.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q69",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q86.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q70",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q87.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q71",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q91.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q72",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q92.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q73",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q95.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q74",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q97.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q75",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q98.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q76",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q99.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q77",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q100.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q78",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q100.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q79",
+      "text": "Which of the following precondition of the reaction is necessarily important?",
+      "options": {
+        "A": "Proper orientation",
+        "B": "Ineffective collision",
+        "C": "High activation energy",
+        "D": "Minimum pressure"
+      },
+      "answer": "A",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-reaction-rate-q80",
+      "text": "For the chemical reaction H2 + Br2 → 2HBr, what can be said of the relative rates of consumption of the reactants when compared to the formation of product?",
+      "options": {
+        "A": "HBr will be produced at half the rate that bromine is consumed.",
+        "B": "HBr will be produced at the same rate that bromine is consumed.",
+        "C": "Br2 and H2 will be consumed at different rates.",
+        "D": "HBr will be produced at twice the rate that bromine is consumed"
+      },
+      "answer": "D",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

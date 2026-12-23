@@ -1,0 +1,250 @@
+{
+  "id": "economics-monopoly",
+  "summary": "Pure monopoly: features, sources of monopoly power, price and output determination, price discrimination, and evaluation.",
+  "keyPoints": [
+    "A monopoly is a single seller of a product with no close substitutes and high barriers to entry.",
+    "Sources: control of resources, patents and licences, economies of scale (natural monopoly), government legislation.",
+    "The monopolist faces the downward-sloping market demand curve; MR < P.",
+    "It maximises profit where MR = MC and charges the price from the demand curve; it can earn supernormal profit in the long run.",
+    "Price discrimination: charging different prices to different customers for the same product, based on differing elasticities."
+  ],
+  "notes": [
+    {
+      "heading": "Evaluation",
+      "body": "Disadvantages: higher price and lower output than competition, allocative inefficiency (P > MC), deadweight loss, less consumer choice. Possible advantages: economies of scale, funds for research and innovation."
+    },
+    {
+      "heading": "Examples in Ethiopia",
+      "body": "Historically state monopolies such as Ethio Telecom (before opening to competition in 2022) and Ethiopian Electric Utility."
+    },
+    {
+      "heading": "Demand, AR and MR",
+      "body": "For a monopolist, AR = P (the demand curve). Because the firm must lower the price on **all** units to sell one more, **MR < AR**.\n\nExample: P = 10 − Q\n- Q = 1: P 9, TR 9, MR 9\n- Q = 2: P 8, TR 16, MR 7\n- Q = 3: P 7, TR 21, MR 5\n- Q = 4: P 6, TR 24, MR 3\n- Q = 5: P 5, TR 25, MR 1\n- Q = 6: P 4, TR 24, MR −1\n\nTR is maximum where MR = 0. For a linear demand curve, MR has the same intercept and **twice the slope**: MR = 10 − 2Q.\n\nA monopolist never produces on the **inelastic** part of demand (where MR < 0)."
+    },
+    {
+      "heading": "Price discrimination conditions",
+      "body": "Price discrimination is possible when:\n1. The firm has **monopoly power**.\n2. Markets can be **separated** (by age, time, location, income).\n3. Different markets have **different elasticities** of demand.\n4. **No resale** (arbitrage) between markets.\n\nRule: charge a **higher price** in the market with **less elastic** demand.\n\nExamples: student and adult tickets, peak and off-peak electricity or transport, different prices for local and foreign tourists at heritage sites."
+    },
+    {
+      "heading": "Regulating monopoly",
+      "body": "Governments may:\n- pass **competition (anti-trust) laws** to prevent monopolies and cartels\n- **regulate prices** of natural monopolies (electricity, water)\n- **nationalise** them (public ownership)\n- **open markets** to competition (privatisation and liberalisation — e.g. Ethiopia's telecom sector in 2021–22)\n- tax excess profits"
+    },
+    {
+      "heading": "Sources of monopoly power and barriers to entry",
+      "body": "A **monopoly** is a market structure with a **single seller** of a product that has **no close substitutes**, and **high barriers to entry** prevent other firms from entering. The monopolist is a **price maker**: the firm's demand curve is the **market demand curve**, which slopes downward.\n\n**Barriers to entry (sources of monopoly power)**:\n- **Legal barriers**: government licences or exclusive rights (e.g. state monopolies in utilities); **patents** (exclusive right to produce an invention for about 20 years); **copyrights** and trademarks.\n- **Control of an essential resource** — e.g. De Beers historically controlled most of the world's diamond supply.\n- **Natural monopoly**: when **economies of scale are so large** that one firm can supply the whole market at a lower average cost than two or more firms — typical for **electricity transmission, water supply, railways and pipelines**, where infrastructure costs are huge. Example: **Ethiopian Electric Utility** distributing electricity.\n- **High start-up costs** (sunk costs) — e.g. building a telecom network or airline.\n- **Strategic barriers**: predatory pricing, exclusive contracts with suppliers, heavy advertising and brand loyalty.\n- **Network effects** — a product becomes more valuable as more people use it (e.g. social media platforms, mobile money systems).\n\n**Examples in Ethiopia (historical and current)**: **Ethio Telecom** was the sole telecom operator until **Safaricom Ethiopia** began services in **2022**; **Ethiopian Electric Power / Utility** (electricity); state control of some imports (e.g. fuel through the Ethiopian Petroleum Supply Enterprise); water and sewerage authorities in cities.\n\n**Pure monopoly is rare**; in practice, firms have **degrees of monopoly power** depending on market share and the availability of substitutes. Competition authorities often treat a firm with a large market share (e.g. above about 25–50%, depending on the country) as having a dominant position."
+    },
+    {
+      "heading": "Monopoly equilibrium and comparison with perfect competition",
+      "body": "**Revenue under monopoly**: because the demand curve slopes downward, the monopolist must **lower the price** on **all units** to sell one more unit. Therefore **MR < AR (price)**. For a linear demand curve P = a – bQ, **MR = a – 2bQ** — MR falls twice as fast as AR.\n\n**Profit maximisation**: the monopolist produces where **MR = MC**, then charges the **highest price consumers will pay** for that quantity (read from the demand curve).\n\n**Worked example**: demand P = 100 – 2Q; MC = ATC = 20 (constant).\n- TR = 100Q – 2Q²; MR = 100 – 4Q.\n- MR = MC: 100 – 4Q = 20 → **Q = 20**.\n- Price: P = 100 – 2(20) = **60 birr**.\n- Profit = (P – ATC) × Q = (60 – 20) × 20 = **800 birr**.\n- **Under perfect competition**, P = MC = 20 → 100 – 2Q = 20 → Q = **40**, P = **20**.\n- So the monopoly produces **half the output** at **three times the price**.\n\n**Deadweight loss**: the loss of total surplus because the monopoly produces less than the socially efficient output. Here = ½ × (60 – 20) × (40 – 20) = **400 birr**.\n\n**Monopoly vs perfect competition**:\n- **Higher price, lower output** under monopoly.\n- **Allocative inefficiency**: P > MC.\n- **Productive inefficiency**: usually not producing at minimum ATC.\n- **Supernormal profits persist in the long run** because of barriers to entry.\n- **X-inefficiency**: lack of competitive pressure may lead to waste and poor service.\n- **Transfer of consumer surplus** to the producer.\n\n**Possible benefits of monopoly**:\n- **Economies of scale** (especially natural monopolies) may give lower costs than many small firms.\n- **Supernormal profits** can finance **research and development** and innovation (justification for patents).\n- Can provide services to remote areas through **cross-subsidisation**.\n\n**A monopoly never produces on the inelastic part of its demand curve**, because there MR is negative — raising price would increase revenue and reduce costs."
+    }
+  ],
+  "examples": [
+    {
+      "question": "A monopolist faces P = 40 − 2Q and has constant MC = 8. Find the profit-maximising output and price.",
+      "solution": "TR = 40Q − 2Q² → MR = 40 − 4Q.\nSet MR = MC: 40 − 4Q = 8 → Q = 8.\nPrice from demand: P = 40 − 16 = 24.\nThe monopolist sells 8 units at 24 birr (P > MC, so allocatively inefficient)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "economics-monopoly-fc1",
+      "front": "Monopoly",
+      "back": "Single seller with no close substitutes."
+    },
+    {
+      "id": "economics-monopoly-fc2",
+      "front": "Barriers to entry examples",
+      "back": "Patents, licences, control of resources, economies of scale."
+    },
+    {
+      "id": "economics-monopoly-fc3",
+      "front": "Natural monopoly",
+      "back": "A firm that can supply the whole market at lowest cost because of economies of scale."
+    },
+    {
+      "id": "economics-monopoly-fc4",
+      "front": "Relationship between MR and P for a monopolist",
+      "back": "MR < P."
+    },
+    {
+      "id": "economics-monopoly-fc5",
+      "front": "Price discrimination",
+      "back": "Charging different prices for the same good to different buyers."
+    },
+    {
+      "id": "economics-monopoly-fc6",
+      "front": "Main disadvantage of monopoly",
+      "back": "Higher prices and lower output."
+    },
+    {
+      "id": "economics-monopoly-fc7",
+      "front": "MR for linear demand P = a − bQ",
+      "back": "MR = a − 2bQ."
+    },
+    {
+      "id": "economics-monopoly-fc8",
+      "front": "Where monopoly TR is maximum",
+      "back": "Where MR = 0."
+    },
+    {
+      "id": "economics-monopoly-fc9",
+      "front": "Condition for price discrimination",
+      "back": "Separate markets with different elasticities and no resale."
+    },
+    {
+      "id": "economics-monopoly-fc10",
+      "front": "Which market gets the higher price?",
+      "back": "The one with less elastic demand."
+    },
+    {
+      "id": "economics-monopoly-fc11",
+      "front": "Deadweight loss",
+      "back": "Lost welfare due to output below the efficient level."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A monopolist maximises profit where:",
+      "options": {
+        "A": "P = MC",
+        "B": "AR = AC",
+        "C": "MR = MC",
+        "D": "P = AVC"
+      },
+      "answer": "C",
+      "explanation": "MR = MC.",
+      "id": "economics-monopoly-q1"
+    },
+    {
+      "text": "For a monopolist, marginal revenue is:",
+      "options": {
+        "A": "greater than price",
+        "B": "equal to price",
+        "C": "zero always",
+        "D": "less than price"
+      },
+      "answer": "D",
+      "explanation": "Downward-sloping demand.",
+      "id": "economics-monopoly-q2"
+    },
+    {
+      "text": "Which is a source of monopoly power?",
+      "options": {
+        "A": "Patents",
+        "B": "Free entry",
+        "C": "Many sellers",
+        "D": "Perfect information"
+      },
+      "answer": "A",
+      "explanation": "Legal barrier.",
+      "id": "economics-monopoly-q3"
+    },
+    {
+      "text": "Charging students lower prices than adults for the same service is:",
+      "options": {
+        "A": "perfect competition",
+        "B": "dumping",
+        "C": "price discrimination",
+        "D": "oligopoly"
+      },
+      "answer": "C",
+      "explanation": "Different prices.",
+      "id": "economics-monopoly-q4"
+    },
+    {
+      "text": "Compared with perfect competition, monopoly usually results in:",
+      "options": {
+        "A": "lower prices",
+        "B": "higher prices and lower output",
+        "C": "more firms",
+        "D": "zero profit"
+      },
+      "answer": "B",
+      "explanation": "Restricts output.",
+      "id": "economics-monopoly-q5"
+    },
+    {
+      "text": "If demand is P = 30 − Q, MR is:",
+      "options": {
+        "A": "30 − Q",
+        "B": "30 − 2Q",
+        "C": "15 − Q",
+        "D": "30"
+      },
+      "answer": "B",
+      "explanation": "Twice the slope.",
+      "id": "economics-monopoly-q6"
+    },
+    {
+      "text": "A monopolist with P = 30 − Q and MC = 10 produces:",
+      "options": {
+        "A": "10 units",
+        "B": "20 units",
+        "C": "15 units",
+        "D": "5 units"
+      },
+      "answer": "A",
+      "explanation": "30 − 2Q = 10 → Q = 10.",
+      "id": "economics-monopoly-q7"
+    },
+    {
+      "text": "A monopolist will not operate where demand is:",
+      "options": {
+        "A": "elastic",
+        "B": "unit elastic",
+        "C": "inelastic",
+        "D": "downward sloping"
+      },
+      "answer": "C",
+      "explanation": "MR negative there.",
+      "id": "economics-monopoly-q8"
+    },
+    {
+      "text": "Peak and off-peak train fares are an example of:",
+      "options": {
+        "A": "perfect competition",
+        "B": "a cartel",
+        "C": "a price ceiling",
+        "D": "price discrimination"
+      },
+      "answer": "D",
+      "explanation": "Time-based discrimination.",
+      "id": "economics-monopoly-q9"
+    },
+    {
+      "text": "Opening a state monopoly to private competitors is called:",
+      "options": {
+        "A": "nationalisation",
+        "B": "collusion",
+        "C": "liberalisation",
+        "D": "dumping"
+      },
+      "answer": "C",
+      "explanation": "Liberalisation.",
+      "id": "economics-monopoly-q10"
+    },
+    {
+      "id": "economics-monopoly-q11",
+      "text": "A monopoly is a market with",
+      "options": {
+        "A": "Many sellers of identical products",
+        "B": "Many sellers of differentiated products",
+        "C": "A few large sellers",
+        "D": "One seller of a product with no close substitutes"
+      },
+      "answer": "D",
+      "explanation": "A monopolist faces the whole market demand curve."
+    },
+    {
+      "id": "economics-monopoly-q12",
+      "text": "Charging different prices to different buyers for the same product, for reasons not related to cost, is",
+      "options": {
+        "A": "Perfect competition",
+        "B": "Price discrimination",
+        "C": "A price ceiling",
+        "D": "A subsidy"
+      },
+      "answer": "B",
+      "explanation": "Firms with market power can charge more to buyers with less elastic demand."
+    }
+  ]
+}

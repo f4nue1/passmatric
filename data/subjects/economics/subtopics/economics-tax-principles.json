@@ -1,0 +1,358 @@
+{
+  "id": "economics-tax-principles",
+  "summary": "Taxes: meaning, purposes, canons (principles) of taxation, direct and indirect taxes, and progressive, proportional and regressive systems.",
+  "keyPoints": [
+    "A tax is a compulsory payment to the government without a direct return service.",
+    "Purposes: raise revenue, redistribute income, discourage harmful goods, stabilise the economy, protect domestic industry.",
+    "Adam Smith's canons of taxation: equity, certainty, convenience and economy; others add productivity, elasticity and simplicity.",
+    "Direct taxes are paid by the person on whom they are levied (income tax, profit tax); indirect taxes are passed on to consumers (VAT, excise, customs duty).",
+    "Progressive: rate rises with income; proportional: same rate; regressive: takes a larger share from low incomes."
+  ],
+  "notes": [
+    {
+      "heading": "Equity",
+      "body": "Horizontal equity: people with equal ability pay equal tax. Vertical equity: people with greater ability pay more. Ability-to-pay vs benefit principles."
+    },
+    {
+      "heading": "Tax incidence",
+      "body": "The final burden of a tax depends on the elasticities of demand and supply: the more inelastic side bears more of the burden."
+    },
+    {
+      "heading": "Canons of taxation explained",
+      "body": "**Adam Smith's four canons**:\n1. **Equity**: people should pay according to their **ability to pay**.\n2. **Certainty**: the amount, time and method of payment should be clear.\n3. **Convenience**: taxes should be collected at a convenient time and way (e.g. PAYE from salaries).\n4. **Economy**: the cost of collecting should be low compared with revenue.\n\n**Modern additions**: productivity (raise enough revenue), elasticity/flexibility (revenue grows with income), simplicity, neutrality (minimal distortion), diversity (several taxes)."
+    },
+    {
+      "heading": "Worked comparison: progressive, proportional, regressive",
+      "body": "Incomes: A = 2000, B = 10 000 birr.\n\n- **Proportional** 10%: A pays 200, B pays 1000 → both pay 10%.\n- **Progressive**: A pays 5% (100), B pays 20% (2000) → rate rises with income.\n- **Regressive**: a fixed tax of 200 birr each → A pays 10%, B pays only 2%.\n\nIndirect taxes like VAT are **regressive in effect**, because poorer people spend a larger share of their income."
+    },
+    {
+      "heading": "Tax incidence and effects",
+      "body": "- **Impact**: the person legally required to pay the tax (e.g. the seller for VAT).\n- **Incidence**: who finally bears the burden.\n- **Shifting**: passing the tax burden to others (forward to consumers or backward to workers/suppliers).\n\nThe more **inelastic** side bears more: if demand is inelastic, consumers pay most of the tax.\n\nEffects of taxes: on work and saving incentives, on prices, on income distribution, on resource allocation (e.g. excise tax reduces smoking)."
+    },
+    {
+      "heading": "Direct vs indirect taxes and classifying tax systems",
+      "body": "A **tax** is a **compulsory payment** to the government without a direct, specific service in return. Taxes are the main source of government revenue for providing public goods and services.\n\n**Objectives of taxation**:\n- **Raising revenue** for public spending (education, health, roads, defence).\n- **Redistributing income** — progressive taxes reduce inequality.\n- **Economic stabilisation** — fiscal policy to manage AD.\n- **Discouraging harmful consumption** — taxes on tobacco, alcohol, sugary drinks (**Pigouvian / 'sin' taxes**), and pollution.\n- **Protecting domestic industries** — import tariffs.\n- **Encouraging priority activities** — tax incentives for investment and exports.\n\n**Direct taxes**: levied on **income or wealth** and paid **directly** by the person or firm on whom they are imposed — the **burden cannot easily be shifted** to others.\n- Examples: **personal income tax** (on salaries), **corporate (business) profit tax**, **rental income tax**, tax on dividends and interest, property tax, capital gains tax.\n- **Advantages**: can be **progressive** (equitable), revenue is predictable, people know what they pay (civic awareness).\n- **Disadvantages**: may discourage work, saving and investment; tax evasion; costly to administer in an economy with a large informal sector.\n\n**Indirect taxes**: levied on **goods and services** (expenditure); the seller pays the tax to the government but can **shift the burden** to buyers through higher prices.\n- Examples: **Value Added Tax (VAT)**, **excise tax** (on specific goods such as alcohol, tobacco, vehicles, fuel), **turnover tax (TOT)**, **customs duties** (import tariffs), export taxes, stamp duty.\n- **Advantages**: hard to evade (collected at the point of sale), wide coverage including the informal sector, convenient, can discourage harmful goods.\n- **Disadvantages**: often **regressive** (poorer people pay a higher share of income), can cause inflation, may reduce demand.\n\n**Classification by rate structure**:\n- **Progressive**: the tax **rate rises** as income rises — the rich pay a larger proportion of their income (e.g. Ethiopia's employment income tax schedule).\n- **Proportional (flat)**: the **same rate** for all income levels (e.g. a flat corporate tax rate).\n- **Regressive**: the effective tax **rate falls** as income rises — the poor pay a larger proportion of their income (many indirect taxes on necessities)."
+    },
+    {
+      "heading": "Adam Smith's canons and modern principles of a good tax",
+      "body": "**Adam Smith's four canons (principles) of taxation** (*The Wealth of Nations*, 1776):\n1. **Canon of equality (equity)**: people should pay according to their **ability to pay**.\n2. **Canon of certainty**: the amount, time and method of payment should be **clear and certain** to the taxpayer, not arbitrary.\n3. **Canon of convenience**: taxes should be collected at a **time and in a manner convenient** to the taxpayer (e.g. income tax deducted from monthly salary — PAYE; VAT at the time of purchase).\n4. **Canon of economy**: the **cost of collection** should be as low as possible relative to the revenue raised.\n\n**Additional (modern) canons**:\n- **Productivity**: the tax should yield significant revenue.\n- **Elasticity / buoyancy**: revenue should grow as national income grows.\n- **Flexibility**: easy to adjust to changing economic conditions.\n- **Simplicity**: easy to understand and comply with.\n- **Neutrality / efficiency**: should not distort economic decisions unnecessarily.\n- **Diversity**: a variety of taxes spreads the burden.\n\n**Two approaches to tax fairness**:\n- **Ability-to-pay principle**: those with higher incomes or wealth should pay more. **Horizontal equity** — people with the **same** income should pay the **same** tax; **vertical equity** — people with **higher** incomes should pay **more**.\n- **Benefit principle**: people should pay according to the **benefits** they receive from government services (e.g. road tolls, fuel taxes for road users, user fees).\n\n**Tax incidence**: who actually bears the burden of a tax.\n- **Impact**: the person on whom the tax is legally imposed.\n- **Incidence**: the person who finally bears the burden.\n- For indirect taxes, incidence depends on **elasticities**: the burden falls more on the side of the market that is **less elastic**. If demand is inelastic (fuel, salt), consumers bear most of the tax; if demand is elastic, producers bear more.\n- **Worked example**: a tax of 10 birr per unit raises the market price from 50 to 57 birr. Consumers bear **7 birr** (70%), producers bear **3 birr** (they receive 47 instead of 50) — suggesting demand is relatively less elastic than supply.\n\n**Taxable capacity**: the maximum tax a country can collect without harming the economy. Ethiopia's **tax-to-GDP ratio** is low (below 10% in recent years, compared with about 15–20% in many African countries), so increasing tax revenue is a key policy aim."
+    }
+  ],
+  "examples": [
+    {
+      "question": "A tax of 10 birr per unit is placed on a good. The price rises from 50 to 57 birr. How is the tax shared?",
+      "solution": "Consumers pay 57 − 50 = 7 birr per unit (70%).\nProducers bear 10 − 7 = 3 birr per unit (30%).\nDemand is relatively more inelastic than supply."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "economics-tax-principles-fc1",
+      "front": "Tax",
+      "back": "Compulsory payment to government without direct return."
+    },
+    {
+      "id": "economics-tax-principles-fc2",
+      "front": "Adam Smith's canons",
+      "back": "Equity, certainty, convenience, economy."
+    },
+    {
+      "id": "economics-tax-principles-fc3",
+      "front": "Direct tax example",
+      "back": "Personal income tax."
+    },
+    {
+      "id": "economics-tax-principles-fc4",
+      "front": "Indirect tax example",
+      "back": "VAT."
+    },
+    {
+      "id": "economics-tax-principles-fc5",
+      "front": "Progressive tax",
+      "back": "Rate increases with income."
+    },
+    {
+      "id": "economics-tax-principles-fc6",
+      "front": "Regressive tax",
+      "back": "Takes a higher share of low incomes."
+    },
+    {
+      "id": "economics-tax-principles-fc7",
+      "front": "Tax incidence",
+      "back": "Who finally bears the tax burden."
+    },
+    {
+      "id": "economics-tax-principles-fc8",
+      "front": "Ability-to-pay principle",
+      "back": "Those with more income pay more tax."
+    },
+    {
+      "id": "economics-tax-principles-fc9",
+      "front": "Benefit principle",
+      "back": "Those who benefit from a public service pay for it."
+    },
+    {
+      "id": "economics-tax-principles-fc10",
+      "front": "Impact vs incidence",
+      "back": "Who pays legally vs who finally bears the burden."
+    },
+    {
+      "id": "economics-tax-principles-fc11",
+      "front": "PAYE",
+      "back": "Pay As You Earn — tax deducted from salaries (convenience)."
+    },
+    {
+      "id": "economics-tax-principles-fc12",
+      "front": "Why VAT can be regressive",
+      "back": "The poor spend a larger share of income."
+    },
+    {
+      "id": "economics-tax-principles-fc13",
+      "front": "Tax shifting",
+      "back": "Passing the burden to others."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A tax whose rate rises as income rises is:",
+      "options": {
+        "A": "proportional",
+        "B": "regressive",
+        "C": "indirect",
+        "D": "progressive"
+      },
+      "answer": "D",
+      "explanation": "Progressive.",
+      "id": "economics-tax-principles-q1"
+    },
+    {
+      "text": "Which is an indirect tax?",
+      "options": {
+        "A": "Income tax",
+        "B": "Profit tax",
+        "C": "Property tax",
+        "D": "VAT"
+      },
+      "answer": "D",
+      "explanation": "VAT.",
+      "id": "economics-tax-principles-q2"
+    },
+    {
+      "text": "The canon that taxes should be clear about amount and timing is:",
+      "options": {
+        "A": "equity",
+        "B": "convenience",
+        "C": "certainty",
+        "D": "economy"
+      },
+      "answer": "C",
+      "explanation": "Certainty.",
+      "id": "economics-tax-principles-q3"
+    },
+    {
+      "text": "A tax that takes a larger percentage from low-income earners is:",
+      "options": {
+        "A": "progressive",
+        "B": "regressive",
+        "C": "proportional",
+        "D": "direct"
+      },
+      "answer": "B",
+      "explanation": "Regressive.",
+      "id": "economics-tax-principles-q4"
+    },
+    {
+      "text": "The burden of a tax falls more on consumers when demand is:",
+      "options": {
+        "A": "inelastic",
+        "B": "elastic",
+        "C": "perfectly elastic",
+        "D": "unit elastic"
+      },
+      "answer": "A",
+      "explanation": "Consumers cannot avoid it.",
+      "id": "economics-tax-principles-q5"
+    },
+    {
+      "text": "A fixed tax of 100 birr on everyone is:",
+      "options": {
+        "A": "progressive",
+        "B": "proportional",
+        "C": "regressive",
+        "D": "direct and progressive"
+      },
+      "answer": "C",
+      "explanation": "Larger share of low incomes.",
+      "id": "economics-tax-principles-q6"
+    },
+    {
+      "text": "A per-unit tax of 8 raises price from 40 to 46. Consumers bear:",
+      "options": {
+        "A": "8",
+        "B": "6",
+        "C": "2",
+        "D": "46"
+      },
+      "answer": "B",
+      "explanation": "46 − 40.",
+      "id": "economics-tax-principles-q7"
+    },
+    {
+      "text": "Deducting tax directly from salaries satisfies the canon of:",
+      "options": {
+        "A": "convenience",
+        "B": "equity",
+        "C": "economy",
+        "D": "productivity"
+      },
+      "answer": "A",
+      "explanation": "Convenient.",
+      "id": "economics-tax-principles-q8"
+    },
+    {
+      "text": "The person legally responsible for paying a tax bears the:",
+      "options": {
+        "A": "incidence",
+        "B": "shifting",
+        "C": "impact",
+        "D": "burden always"
+      },
+      "answer": "C",
+      "explanation": "Impact.",
+      "id": "economics-tax-principles-q9"
+    },
+    {
+      "text": "Taxes that grow automatically as income grows are:",
+      "options": {
+        "A": "inelastic",
+        "B": "regressive",
+        "C": "proportional only",
+        "D": "elastic (buoyant)"
+      },
+      "answer": "D",
+      "explanation": "Elasticity canon.",
+      "id": "economics-tax-principles-q10"
+    },
+    {
+      "id": "economics-tax-principles-q11",
+      "text": "A tax that takes a larger percentage of income from people with higher incomes is",
+      "options": {
+        "A": "Regressive",
+        "B": "Proportional",
+        "C": "Progressive",
+        "D": "Lump-sum"
+      },
+      "answer": "C",
+      "explanation": "Under a progressive tax, the average tax rate rises with income."
+    },
+    {
+      "id": "economics-tax-principles-q12",
+      "text": "Adam Smith's canon of taxation that says taxpayers should know clearly when and how much to pay is",
+      "options": {
+        "A": "Certainty",
+        "B": "Equity",
+        "C": "Convenience",
+        "D": "Economy"
+      },
+      "answer": "A",
+      "explanation": "Certainty means the time, manner and amount of a tax are clear."
+    },
+    {
+      "id": "economics-tax-principles-q13",
+      "text": "What is meant by \"unrequited\" in the definition of tax?",
+      "options": {
+        "A": "Taxes paid voluntarily",
+        "B": "Taxes paid in return for goods",
+        "C": "Taxes paid without a direct return benefit",
+        "D": "Taxes collected based on income"
+      },
+      "answer": "C",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-tax-principles-q14",
+      "text": "What is the key characteristic of a good tax system?",
+      "options": {
+        "A": "It is voluntary and non-binding",
+        "B": "It is simple, financially adequate, and elastic",
+        "C": "It is transparent and arbitrary",
+        "D": "It relies on high tax rates"
+      },
+      "answer": "B",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-tax-principles-q15",
+      "text": "What does a progressive tax system ensure?",
+      "options": {
+        "A": "Everyone pays the same amount of tax",
+        "B": "Higher-income individuals pay a higher share of tax",
+        "C": "Wealthy individuals pay fewer taxes",
+        "D": "Taxes are regressive for all income groups"
+      },
+      "answer": "B",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-tax-principles-q16",
+      "text": "Which principle of taxation ensures that taxpayers are taxed based on their ability to pay?",
+      "options": {
+        "A": "Canon of economy",
+        "B": "Canon of equity",
+        "C": "Canon of fiscal adequacy",
+        "D": "Canon of certainty"
+      },
+      "answer": "B",
+      "explanation": "The official answer key gives D, which looks like a mistake; PassMatric worked out this answer. Adam Smith's canon of equity says people should be taxed according to their ability to pay. The canon of certainty is about taxpayers knowing clearly how much, when and how to pay.",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "economics-tax-principles-q17",
+      "text": "In which situation would the principle of \"tax incidence\" be most relevant?",
+      "options": {
+        "A": "When distributing the burden of tax among different groups",
+        "B": "When determining the source of government revenue",
+        "C": "When calculating tax rates for different commodities",
+        "D": "When establishing the due date for tax payments"
+      },
+      "answer": "A",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-tax-principles-q18",
+      "text": "What is a key difference between direct and indirect taxes?",
+      "options": {
+        "A": "Direct taxes are paid by consumers; indirect taxes are paid by producers",
+        "B": "Direct taxes are paid by the income earner; indirect taxes are paid by consumers",
+        "C": "Direct taxes are not compulsory; indirect taxes are compulsory",
+        "D": "Direct taxes impact consumers, whereas indirect taxes impact producers"
+      },
+      "answer": "B",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-tax-principles-q19",
+      "text": "If a government wants to ensure economic stability and growth, which principle should it adopt when designing a tax system?",
+      "options": {
+        "A": "Simplicity and fairness",
+        "B": "Dependence on foreign aid",
+        "C": "High rates of direct taxes",
+        "D": "Flexibility and economic efficiency"
+      },
+      "answer": "D",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-tax-principles-q20",
+      "text": "In what way does the \"ability-to-pay\" approach relate to vertical equity in taxation?",
+      "options": {
+        "A": "It ensures equal tax obligations for all taxpayers.",
+        "B": "It imposes higher tax burdens on those with greater financial resources.",
+        "C": "It ensures that only the wealthy are taxed at higher rates.",
+        "D": "It is not related to vertical equity."
+      },
+      "answer": "B",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

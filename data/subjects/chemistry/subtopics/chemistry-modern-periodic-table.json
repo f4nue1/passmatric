@@ -1,0 +1,381 @@
+{
+  "id": "chemistry-modern-periodic-table",
+  "summary": "Layout of the modern periodic table: periods, groups, blocks, and families of elements.",
+  "keyPoints": [
+    "Elements are arranged in order of increasing atomic number.",
+    "There are 7 periods (rows) and 18 groups (columns).",
+    "The period number = number of occupied electron shells; for main groups, valence electrons = group number (or group − 10).",
+    "Blocks: s (groups 1–2), p (13–18), d (transition metals, 3–12), f (lanthanides and actinides).",
+    "Families: alkali metals (1), alkaline earth metals (2), halogens (17), noble gases (18)."
+  ],
+  "notes": [
+    {
+      "heading": "Periods and groups",
+      "body": "Elements in the same group have the same number of valence electrons, so similar chemical properties. Elements in a period have the same number of shells.\nExample: S (2,8,6) is in period 3, group 16."
+    },
+    {
+      "heading": "Main families",
+      "body": "• Group 1 alkali metals: soft, very reactive, react with water to give alkalis and hydrogen; reactivity increases down the group.\n• Group 2 alkaline earth metals: reactive, form +2 ions.\n• Group 17 halogens: reactive non-metals, diatomic (F₂, Cl₂); reactivity decreases down the group.\n• Group 18 noble gases: full outer shells, very unreactive.\n• Transition metals: hard, high melting points, coloured compounds, variable oxidation states, catalysts."
+    },
+    {
+      "heading": "Metals, non-metals and metalloids",
+      "body": "Metals are on the left and centre, non-metals on the right, with metalloids (B, Si, Ge, As, Sb, Te) along the staircase line. Metalloids are semiconductors."
+    },
+    {
+      "heading": "Blocks and locating elements",
+      "body": "The modern table has **7 periods** (rows) and **18 groups** (columns).\n- **Period number** = number of occupied electron shells.\n- **Group number** (main groups) = number of valence electrons (groups 1–2) or valence electrons + 10 (groups 13–18).\n\n**Blocks** (by the subshell being filled):\n- **s-block**: groups 1–2 (and He).\n- **p-block**: groups 13–18.\n- **d-block**: groups 3–12 — **transition metals**.\n- **f-block**: lanthanides and actinides (inner transition metals).\n\n**Locating an element from its configuration**:\n- Cl: [Ne] 3s² 3p⁵ → period **3**, 7 valence electrons → group **17**, p-block.\n- Ca: [Ar] 4s² → period 4, group 2, s-block.\n- Fe: [Ar] 4s² 3d⁶ → period 4, group 8, d-block."
+    },
+    {
+      "heading": "Properties of the main families",
+      "body": "- **Group 1 — alkali metals** (Li, Na, K, ...): soft, low density, very reactive (reactivity **increases down** the group); react with water → hydroxide + H₂ (2Na + 2H₂O → 2NaOH + H₂); stored under oil; form +1 ions.\n- **Group 2 — alkaline earth metals** (Be, Mg, Ca, ...): harder, less reactive than group 1; form +2 ions; Ca and Mg compounds cause hard water.\n- **Group 17 — halogens** (F, Cl, Br, I): diatomic, coloured (F pale yellow gas, Cl greenish-yellow gas, Br red-brown liquid, I grey-black solid/purple vapour); reactivity **decreases down** the group; a more reactive halogen **displaces** a less reactive one from its salt (Cl₂ + 2KBr → 2KCl + Br₂); form −1 ions.\n- **Group 18 — noble gases** (He, Ne, Ar, ...): full outer shell, very unreactive, monatomic; uses: He (balloons), Ne (signs), Ar (light bulbs, welding).\n- **Transition metals**: high melting points and densities, form **coloured compounds**, **variable oxidation states** (Fe²⁺/Fe³⁺), good **catalysts** (Fe in Haber process, V₂O₅ in Contact process, Ni in hydrogenation)."
+    },
+    {
+      "heading": "Transition metals and their special properties",
+      "body": "**Transition elements** (d-block, Groups 3–12): their atoms or ions have **partially filled d subshells** (strictly, Zn, Cd and Hg with full d¹⁰ are not true transition elements).\n\n**Characteristic properties**:\n- **Typical metals**: hard, strong, dense, high melting points (except mercury, a liquid), good conductors.\n- **Variable oxidation states**: iron +2 and +3; copper +1 and +2; manganese from +2 to +7 (e.g. MnO₄⁻ in potassium permanganate is +7).\n- **Coloured compounds**: Cu²⁺ (blue), Fe²⁺ (pale green), Fe³⁺ (yellow-brown), Cr³⁺ (green), Co²⁺ (pink), MnO₄⁻ (purple), Cr₂O₇²⁻ (orange). Zn²⁺ and Sc³⁺ (no partly filled d orbitals) are colourless.\n- **Catalysts**: iron in the Haber process (ammonia), vanadium(V) oxide in the Contact process (sulfuric acid), nickel for hydrogenating vegetable oils into margarine, platinum and rhodium in car catalytic converters, MnO₂ decomposing hydrogen peroxide.\n- **Form complex ions** with ligands: [Cu(H₂O)₆]²⁺, [Cu(NH₃)₄(H₂O)₂]²⁺ (deep blue), haemoglobin (iron complex).\n- **Magnetic properties**: Fe, Co, Ni are ferromagnetic.\n\n**Uses**: iron and steel (construction, tools, the GERD dam's reinforcing bars); copper (wiring, plumbing); zinc (galvanising, batteries); chromium and nickel (stainless steel, plating); titanium (aircraft, implants); gold (jewellery, electronics — mined at Lega Dembi and in Tigray and western Ethiopia); tantalum (capacitors in phones — Ethiopia mines tantalum at Kenticha).\n\n**Lanthanides and actinides** (f-block): lanthanides (rare earths) are used in strong magnets for wind turbines and electric cars, phone screens and lasers; actinides are all radioactive (uranium, plutonium — nuclear fuel)."
+    },
+    {
+      "heading": "Using the table to predict properties",
+      "body": "The periodic table lets you predict an element's behaviour from its position.\n\n**Example 1 — rubidium (Group 1, period 5)**: a soft, silvery metal; reacts **more violently** with water than potassium (because reactivity increases down Group 1), forming RbOH (strong alkali) and hydrogen; forms Rb⁺ ions and ionic compounds like RbCl.\n\n**Example 2 — astatine (Group 17, period 6)**: predicted to be a dark solid (halogens darken and change from gas → liquid → solid down the group), **less reactive** than iodine, forming At⁻ and HAt; would not displace iodine from iodides.\n\n**Example 3 — strontium (Group 2)**: reacts with cold water (more readily than calcium) to give Sr(OH)₂ and H₂; forms Sr²⁺; its carbonate decomposes on strong heating; crimson flame.\n\n**Example 4 — selenium (Group 16, below sulfur)**: forms H₂Se (like H₂S, but more toxic), SeO₂, and Se²⁻ ions with metals.\n\n**Formula prediction from group number**:\n- Group 1 (M⁺) + Group 17 (X⁻) → MX (NaCl, KBr).\n- Group 2 (M²⁺) + Group 17 → MX₂ (CaCl₂).\n- Group 2 + Group 16 (X²⁻) → MX (MgO).\n- Group 13 (M³⁺) + Group 16 → M₂X₃ (Al₂O₃).\n- Group 1 + Group 15 (X³⁻) → M₃X (Li₃N).\n\n**Valency pattern across period 3 with hydrogen/oxygen**: NaH, MgH₂, AlH₃, SiH₄, PH₃, H₂S, HCl; oxides Na₂O, MgO, Al₂O₃, SiO₂, P₄O₁₀, SO₃, Cl₂O₇ — oxide character changes from **basic → amphoteric (Al₂O₃) → acidic**.\n\n**Diagonal relationships**: Li resembles Mg, Be resembles Al, B resembles Si — because of similar charge density."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-modern-periodic-table-fc1",
+      "front": "How are elements ordered in the modern table?",
+      "back": "By increasing atomic number."
+    },
+    {
+      "id": "chemistry-modern-periodic-table-fc2",
+      "front": "What do elements in the same group share?",
+      "back": "The same number of valence electrons and similar properties."
+    },
+    {
+      "id": "chemistry-modern-periodic-table-fc3",
+      "front": "Period number tells you",
+      "back": "The number of electron shells."
+    },
+    {
+      "id": "chemistry-modern-periodic-table-fc4",
+      "front": "Group 17 family name",
+      "back": "Halogens."
+    },
+    {
+      "id": "chemistry-modern-periodic-table-fc5",
+      "front": "Group 18 family name",
+      "back": "Noble gases."
+    },
+    {
+      "id": "chemistry-modern-periodic-table-fc6",
+      "front": "d-block elements",
+      "back": "Transition metals (groups 3–12)."
+    },
+    {
+      "id": "chemistry-modern-periodic-table-fc7",
+      "front": "Three metalloids",
+      "back": "Boron, silicon, germanium (also As, Sb, Te)."
+    },
+    {
+      "id": "chemistry-modern-periodic-table-fc8",
+      "front": "Period number tells",
+      "back": "Number of occupied electron shells."
+    },
+    {
+      "id": "chemistry-modern-periodic-table-fc9",
+      "front": "d-block elements are",
+      "back": "Transition metals."
+    },
+    {
+      "id": "chemistry-modern-periodic-table-fc10",
+      "front": "Reactivity trend in group 1",
+      "back": "Increases down the group."
+    },
+    {
+      "id": "chemistry-modern-periodic-table-fc11",
+      "front": "Reactivity trend in group 17",
+      "back": "Decreases down the group."
+    },
+    {
+      "id": "chemistry-modern-periodic-table-fc12",
+      "front": "Transition metal features",
+      "back": "Coloured compounds, variable oxidation states, catalysts."
+    }
+  ],
+  "questions": [
+    {
+      "text": "An element has electron arrangement 2, 8, 7. Its group and period are:",
+      "options": {
+        "A": "group 7, period 2",
+        "B": "group 3, period 17",
+        "C": "group 1, period 3",
+        "D": "group 17, period 3"
+      },
+      "answer": "D",
+      "explanation": "3 shells → period 3; 7 valence electrons → group 17.",
+      "id": "chemistry-modern-periodic-table-q1"
+    },
+    {
+      "text": "Which group contains the most reactive non-metals?",
+      "options": {
+        "A": "Group 1",
+        "B": "Group 17",
+        "C": "Group 2",
+        "D": "Group 18"
+      },
+      "answer": "B",
+      "explanation": "Halogens (especially fluorine).",
+      "id": "chemistry-modern-periodic-table-q2"
+    },
+    {
+      "text": "Noble gases are unreactive because they:",
+      "options": {
+        "A": "are metals",
+        "B": "are heavy",
+        "C": "have full outer electron shells",
+        "D": "are liquids"
+      },
+      "answer": "C",
+      "explanation": "A full valence shell is stable.",
+      "id": "chemistry-modern-periodic-table-q3"
+    },
+    {
+      "text": "Which is a property of transition metals?",
+      "options": {
+        "A": "Soft and low melting",
+        "B": "React violently with water",
+        "C": "Always +1 ions",
+        "D": "Form coloured compounds"
+      },
+      "answer": "D",
+      "explanation": "Many transition metal compounds are coloured.",
+      "id": "chemistry-modern-periodic-table-q4"
+    },
+    {
+      "text": "Silicon is classified as a:",
+      "options": {
+        "A": "metal",
+        "B": "non-metal",
+        "C": "metalloid",
+        "D": "noble gas"
+      },
+      "answer": "C",
+      "explanation": "It has properties between metals and non-metals.",
+      "id": "chemistry-modern-periodic-table-q5"
+    },
+    {
+      "text": "An element with configuration [Ne] 3s² 3p³ is in period and group:",
+      "options": {
+        "A": "3, 5",
+        "B": "2, 15",
+        "C": "3, 15",
+        "D": "5, 3"
+      },
+      "answer": "C",
+      "explanation": "5 valence electrons in p-block.",
+      "id": "chemistry-modern-periodic-table-q6"
+    },
+    {
+      "text": "Which is the most reactive alkali metal listed?",
+      "options": {
+        "A": "Li",
+        "B": "Na",
+        "C": "K",
+        "D": "Cs"
+      },
+      "answer": "D",
+      "explanation": "Down the group.",
+      "id": "chemistry-modern-periodic-table-q7"
+    },
+    {
+      "text": "Cl₂ + 2NaBr → ?",
+      "options": {
+        "A": "No reaction",
+        "B": "2NaCl + Br₂",
+        "C": "NaClBr",
+        "D": "2NaBr + Cl₂"
+      },
+      "answer": "B",
+      "explanation": "Displacement.",
+      "id": "chemistry-modern-periodic-table-q8"
+    },
+    {
+      "text": "Transition metals are found in the:",
+      "options": {
+        "A": "s-block",
+        "B": "p-block",
+        "C": "d-block",
+        "D": "f-block"
+      },
+      "answer": "C",
+      "explanation": "Groups 3–12.",
+      "id": "chemistry-modern-periodic-table-q9"
+    },
+    {
+      "text": "Bromine at room temperature is a:",
+      "options": {
+        "A": "pale yellow gas",
+        "B": "grey solid",
+        "C": "colourless gas",
+        "D": "red-brown liquid"
+      },
+      "answer": "D",
+      "explanation": "Liquid.",
+      "id": "chemistry-modern-periodic-table-q10"
+    },
+    {
+      "id": "chemistry-modern-periodic-table-q11",
+      "text": "Elements in the same group generally have similar:",
+      "options": {
+        "A": "Atomic masses",
+        "B": "Chemical properties",
+        "C": "Numbers of shells",
+        "D": "Neutron numbers"
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-modern-periodic-table-q12",
+      "text": "Which group contains the noble gases?",
+      "options": {
+        "A": "Group 1",
+        "B": "Group 2",
+        "C": "Group 17",
+        "D": "Group 18"
+      },
+      "answer": "D",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-modern-periodic-table-q13",
+      "text": "Which of the following elements is an alkali metal?",
+      "options": {
+        "A": "Chlorine",
+        "B": "Sodium",
+        "C": "Oxygen",
+        "D": "Neon"
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-modern-periodic-table-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q70.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-modern-periodic-table-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q77.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-modern-periodic-table-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q82.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-modern-periodic-table-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q83.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-modern-periodic-table-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q95.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-modern-periodic-table-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q98.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-modern-periodic-table-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q72.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-modern-periodic-table-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q100.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-modern-periodic-table-q22",
+      "text": "What is the period and group of the element with atomic number 19?",
+      "options": {
+        "A": "Period 2, Group IA, p-block element",
+        "B": "Period 4, Group IA, s-block metal",
+        "C": "Period 2, Group IIA, transition metal",
+        "D": "Period 3, Group IIIA, d-block element"
+      },
+      "answer": "B",
+      "explanation": "Element 19 is potassium: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹. Its outer electron is in shell 4, so it is in period 4, group IA (s-block). The printed paper wrote 'Period 3' in option B, which is a misprint; B is the intended answer.",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

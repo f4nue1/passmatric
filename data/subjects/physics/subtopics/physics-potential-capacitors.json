@@ -1,0 +1,892 @@
+{
+  "id": "physics-potential-capacitors",
+  "summary": "Electric potential and potential difference, and capacitors: capacitance, combinations and stored energy.",
+  "keyPoints": [
+    "Potential difference (voltage) is the work done per unit charge: V = W ÷ Q; unit volt (V = J/C).",
+    "Potential of a point charge V = kQ ÷ r; in a uniform field E = V ÷ d.",
+    "A capacitor stores charge: C = Q ÷ V; unit farad (F).",
+    "Parallel-plate capacitor: C = ε₀εᵣA ÷ d.",
+    "Series: 1/C = 1/C₁ + 1/C₂; parallel: C = C₁ + C₂. Energy stored = ½CV²."
+  ],
+  "notes": [
+    {
+      "heading": "Potential difference",
+      "body": "Moving a charge between two points with a p.d. of V transfers energy W = QV. A 12 V battery gives 12 J to each coulomb that passes through it.\n\nThe electronvolt (eV) is the energy an electron gains through 1 V: 1 eV = 1.6 × 10⁻¹⁹ J.\n\nBetween parallel plates the field is uniform: E = V/d."
+    },
+    {
+      "heading": "Capacitors",
+      "body": "Two conducting plates separated by an insulator (dielectric). Charging puts +Q on one plate and −Q on the other. C = Q/V.\nC increases with larger plate area, smaller gap and a dielectric with larger εᵣ.\nUses: camera flashes, smoothing power supplies, tuning radios, timing circuits."
+    },
+    {
+      "heading": "Combinations and energy",
+      "body": "Parallel: C_total = C₁ + C₂ + … (same V across each).\nSeries: 1/C_total = 1/C₁ + 1/C₂ + … (same Q on each); the total is smaller than the smallest.\nEnergy stored: E = ½QV = ½CV² = Q²/2C."
+    },
+    {
+      "heading": "Electric potential and potential energy",
+      "body": "**Potential difference (voltage)** V = W/q — the work done per unit charge moving between two points (1 V = 1 J/C).\n- Work done moving charge q through p.d. V: **W = qV**.\n- An electron accelerated through 1 V gains **1 eV = 1.6 × 10⁻¹⁹ J**.\n\n**Potential due to a point charge**: V = kQ/r (a scalar — add potentials algebraically).\n**Electric potential energy** of two charges: U = kq₁q₂/r.\n\n**Uniform field between parallel plates**: **E = V/d** (V/m = N/C).\nExample: plates 2 cm apart with 400 V → E = 400/0.02 = **20 000 V/m**; force on an electron = eE = 3.2 × 10⁻¹⁵ N.\n\n**Equipotential surfaces**: surfaces of constant potential, always **perpendicular** to field lines; no work is done moving a charge along them.\n\n**Speed of an accelerated electron**: ½mv² = eV → v = √(2eV/m). Through 100 V: v = √(2 × 1.6 × 10⁻¹⁹ × 100 / 9.11 × 10⁻³¹) ≈ **5.9 × 10⁶ m/s** (used in old CRT TVs and X-ray tubes)."
+    },
+    {
+      "heading": "Capacitor calculations",
+      "body": "**Capacitance** C = Q/V (farad, F; usually µF, nF, pF).\n**Parallel-plate capacitor**: C = ε₀εᵣA/d — larger plates, smaller gap and a dielectric increase C. ε₀ = 8.85 × 10⁻¹² F/m.\n\n**Energy stored**: E = ½QV = ½CV² = Q²/(2C).\nExample: a 100 µF capacitor at 12 V stores Q = 1.2 mC and E = ½ × 100 × 10⁻⁶ × 144 = **7.2 mJ**.\n\n**Combinations**:\n- **Parallel**: C = C₁ + C₂ + … (same V; charges add).\n- **Series**: 1/C = 1/C₁ + 1/C₂ + … (same Q; voltages add). Two 6 µF in series = **3 µF**; in parallel = **12 µF**.\n\n**Charging/discharging** through a resistor: exponential; **time constant τ = RC** (time to fall to 37% when discharging). Example: R = 10 kΩ, C = 100 µF → τ = **1 s**.\n\n**Uses**: camera flash, defibrillators, smoothing in power supplies (rectifiers), timing circuits, tuning radios, touch screens, backup power for memory, power-factor correction."
+    },
+    {
+      "heading": "Capacitors in practice: charging, discharging and uses",
+      "body": "**Capacitance** C = Q/V (farad, F). Practical capacitors range from picofarads (pF) to thousands of microfarads (µF); supercapacitors reach hundreds of farads.\n\n**Parallel-plate capacitor**: **C = ε₀εᵣA/d**.\n- Larger plate area A → larger C; smaller separation d → larger C; inserting a **dielectric** (insulator such as paper, mica, ceramic, plastic) with relative permittivity εᵣ multiplies C by εᵣ.\n- Example: plates of area 0.02 m², 1 mm apart in air: C = 8.85 × 10⁻¹² × 0.02/0.001 ≈ **177 pF**. With mica (εᵣ ≈ 6) between them, about 1.06 nF.\n\n**Charging through a resistor**: current starts large and decreases as the capacitor's voltage rises; the charge and voltage rise quickly at first, then level off at the supply voltage. **Discharging**: current, charge and voltage all fall **exponentially**.\n- **Time constant τ = RC**: time to discharge to about **37%** of the initial value (or charge to 63%). Example: R = 10 kΩ, C = 100 µF → τ = **1 s**. After about 5RC the capacitor is essentially fully charged or discharged.\n\n**Energy stored**: E = ½QV = ½CV² = Q²/(2C). A 2 000 µF capacitor at 12 V stores ½ × 2 × 10⁻³ × 144 = **0.144 J**.\n\n**Combinations**: parallel C = C₁ + C₂ (same voltage, charges add); series 1/C = 1/C₁ + 1/C₂ (same charge, voltages add).\n- Example: 3 µF and 6 µF in series → 2 µF; across 12 V each holds Q = 24 µC; V₁ = 8 V, V₂ = 4 V.\n\n**Uses**: camera **flash units** (store energy and release it quickly); **defibrillators** (deliver a large shock to restart the heart); **smoothing** the output of rectifiers in power supplies; timing circuits (RC delays in windscreen wipers, flashing lights); tuning radios (variable capacitors with inductors); touchscreens (detect the change in capacitance when a finger touches); backup power for memory.\n\n**Safety**: large capacitors can hold dangerous charge even after equipment is switched off — discharge them before handling."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Potential difference",
+      "formula": "V = W ÷ Q",
+      "where": "volt = J/C"
+    },
+    {
+      "name": "Capacitance",
+      "formula": "C = Q ÷ V",
+      "where": "farad"
+    },
+    {
+      "name": "Parallel plates",
+      "formula": "C = ε₀εᵣA ÷ d",
+      "where": ""
+    },
+    {
+      "name": "Energy stored",
+      "formula": "E = ½CV²",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "Capacitors of 2 µF, 3 µF and 6 µF are connected (a) in series and (b) in parallel. Find the total capacitance in each case.",
+      "solution": "(a) 1/C = 1/2 + 1/3 + 1/6 = 1 → C = 1 µF. (b) C = 2 + 3 + 6 = 11 µF."
+    },
+    {
+      "question": "How much work is done moving a 5 µC charge through a potential difference of 200 V?",
+      "solution": "W = qV = 5 × 10⁻⁶ × 200 = 1 × 10⁻³ J = 1 mJ."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-potential-capacitors-fc1",
+      "front": "Potential difference",
+      "back": "Work done per unit charge, V = W/Q; unit volt."
+    },
+    {
+      "id": "physics-potential-capacitors-fc2",
+      "front": "Uniform field between plates",
+      "back": "E = V ÷ d."
+    },
+    {
+      "id": "physics-potential-capacitors-fc3",
+      "front": "Capacitance",
+      "back": "C = Q ÷ V; unit farad."
+    },
+    {
+      "id": "physics-potential-capacitors-fc4",
+      "front": "Parallel-plate capacitance",
+      "back": "C = ε₀εᵣA ÷ d."
+    },
+    {
+      "id": "physics-potential-capacitors-fc5",
+      "front": "Capacitors in parallel",
+      "back": "C = C₁ + C₂."
+    },
+    {
+      "id": "physics-potential-capacitors-fc6",
+      "front": "Capacitors in series",
+      "back": "1/C = 1/C₁ + 1/C₂."
+    },
+    {
+      "id": "physics-potential-capacitors-fc7",
+      "front": "Energy stored in a capacitor",
+      "back": "E = ½CV²."
+    },
+    {
+      "id": "physics-potential-capacitors-fc8",
+      "front": "1 electronvolt",
+      "back": "1.6 × 10⁻¹⁹ J."
+    },
+    {
+      "id": "physics-potential-capacitors-fc9",
+      "front": "Energy in a capacitor",
+      "back": "½CV²."
+    },
+    {
+      "id": "physics-potential-capacitors-fc10",
+      "front": "1 electron-volt",
+      "back": "1.6 × 10⁻¹⁹ J."
+    }
+  ],
+  "questions": [
+    {
+      "text": "How much energy is transferred when 3 C of charge passes through a p.d. of 12 V?",
+      "options": {
+        "A": "4 J",
+        "B": "15 J",
+        "C": "36 J",
+        "D": "0.25 J"
+      },
+      "answer": "C",
+      "explanation": "W = QV = 3 × 12 = 36 J.",
+      "id": "physics-potential-capacitors-q1"
+    },
+    {
+      "text": "A 10 μF capacitor is connected to 50 V. What charge does it store?",
+      "options": {
+        "A": "5 C",
+        "B": "500 C",
+        "C": "2 × 10⁻⁷ C",
+        "D": "5 × 10⁻⁴ C"
+      },
+      "answer": "D",
+      "explanation": "Q = CV = 10 × 10⁻⁶ × 50 = 5 × 10⁻⁴ C.",
+      "id": "physics-potential-capacitors-q2"
+    },
+    {
+      "text": "Two 6 μF capacitors are joined in series. The total capacitance is:",
+      "options": {
+        "A": "12 μF",
+        "B": "6 μF",
+        "C": "3 μF",
+        "D": "36 μF"
+      },
+      "answer": "C",
+      "explanation": "1/C = 1/6 + 1/6 = 1/3, so C = 3 μF.",
+      "id": "physics-potential-capacitors-q3"
+    },
+    {
+      "text": "The same two capacitors in parallel give:",
+      "options": {
+        "A": "3 μF",
+        "B": "12 μF",
+        "C": "6 μF",
+        "D": "36 μF"
+      },
+      "answer": "B",
+      "explanation": "Parallel capacitances add: 6 + 6 = 12 μF.",
+      "id": "physics-potential-capacitors-q4"
+    },
+    {
+      "text": "A 2 μF capacitor is charged to 100 V. Energy stored?",
+      "options": {
+        "A": "0.02 J",
+        "B": "200 J",
+        "C": "100 J",
+        "D": "0.01 J"
+      },
+      "answer": "D",
+      "explanation": "E = ½CV² = ½ × 2 × 10⁻⁶ × 10⁴ = 0.01 J.",
+      "id": "physics-potential-capacitors-q5"
+    },
+    {
+      "text": "Moving the plates of a parallel-plate capacitor further apart:",
+      "options": {
+        "A": "decreases C",
+        "B": "increases C",
+        "C": "does not change C",
+        "D": "doubles the charge"
+      },
+      "answer": "A",
+      "explanation": "C = ε₀A/d, so a larger d gives smaller C.",
+      "id": "physics-potential-capacitors-q6"
+    },
+    {
+      "text": "A 10 µF capacitor charged to 100 V holds a charge of:",
+      "options": {
+        "A": "10 mC",
+        "B": "1 mC",
+        "C": "0.1 mC",
+        "D": "1 000 C"
+      },
+      "answer": "B",
+      "explanation": "Q = CV.",
+      "id": "physics-potential-capacitors-q7"
+    },
+    {
+      "text": "Energy stored in that capacitor:",
+      "options": {
+        "A": "0.05 J",
+        "B": "0.5 J",
+        "C": "5 J",
+        "D": "0.005 J"
+      },
+      "answer": "A",
+      "explanation": "½ × 10e-6 × 10⁴.",
+      "id": "physics-potential-capacitors-q8"
+    },
+    {
+      "text": "Two 4 µF capacitors in series give:",
+      "options": {
+        "A": "8 µF",
+        "B": "4 µF",
+        "C": "2 µF",
+        "D": "16 µF"
+      },
+      "answer": "C",
+      "explanation": "Halved.",
+      "id": "physics-potential-capacitors-q9"
+    },
+    {
+      "text": "Work to move 2 C through 12 V:",
+      "options": {
+        "A": "6 J",
+        "B": "14 J",
+        "C": "0.17 J",
+        "D": "24 J"
+      },
+      "answer": "D",
+      "explanation": "qV.",
+      "id": "physics-potential-capacitors-q10"
+    },
+    {
+      "text": "Inserting a dielectric between capacitor plates:",
+      "options": {
+        "A": "decreases C",
+        "B": "has no effect",
+        "C": "makes C zero",
+        "D": "increases C"
+      },
+      "answer": "D",
+      "explanation": "εᵣ > 1.",
+      "id": "physics-potential-capacitors-q11"
+    },
+    {
+      "text": "Field between plates 5 mm apart at 50 V:",
+      "options": {
+        "A": "250 V/m",
+        "B": "10 V/m",
+        "C": "10 000 V/m",
+        "D": "0.25 V/m"
+      },
+      "answer": "C",
+      "explanation": "50/0.005.",
+      "id": "physics-potential-capacitors-q12"
+    },
+    {
+      "id": "physics-potential-capacitors-q13",
+      "text": "Two parallel plates are at 3 V (plate A) and 5 V (plate B). An electron is released between them at O. Which way does it move?",
+      "options": {
+        "A": "Towards A",
+        "B": "Parallel to the plates",
+        "C": "It stays at O",
+        "D": "Towards B"
+      },
+      "answer": "D",
+      "explanation": "Electrons move towards higher potential.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q14",
+      "text": "A 12 μF capacitor is charged to 9 V. How much energy does it store?",
+      "options": {
+        "A": "1 × 10⁻³ J",
+        "B": "54 × 10⁻⁴ J",
+        "C": "4.86 × 10⁻⁴ J",
+        "D": "9.72 × 10⁻⁴ J"
+      },
+      "answer": "C",
+      "explanation": "½CV² = ½ × 12 × 10⁻⁶ × 81 = 4.86 × 10⁻⁴ J.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q15",
+      "text": "A parallel-plate capacitor is 10 μF. If the plate separation is halved, its capacitance becomes:",
+      "options": {
+        "A": "0.2 μF",
+        "B": "5 μF",
+        "C": "10 μF",
+        "D": "20 μF"
+      },
+      "answer": "D",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q16",
+      "text": "Charges of +2.4 × 10⁻⁹ C and +1.6 × 10⁻⁹ C are 2 cm apart in air. What is the potential midway between them?",
+      "options": {
+        "A": "3.6 kV",
+        "B": "0.72 kV",
+        "C": "2.16 kV",
+        "D": "1.44 kV"
+      },
+      "answer": "A",
+      "explanation": "V = 9 × 10⁹ × 4 × 10⁻⁹/0.01 = 3600 V.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q17",
+      "text": "Capacitors of 8 μF, 12 μF and 24 μF are connected (a) in series and (b) in parallel. What is the ratio of the equivalent capacitance in (a) to (b)?",
+      "options": {
+        "A": "1 : 11",
+        "B": "11 : 1",
+        "C": "1 : 1",
+        "D": "1 : 3"
+      },
+      "answer": "A",
+      "explanation": "Series 4 μF, parallel 44 μF.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q18",
+      "text": "What is the potential energy of two equal positive charges of 1 μC each held 1 m apart in air?",
+      "options": {
+        "A": "1 J",
+        "B": "1 eV",
+        "C": "9 × 10⁻³ J",
+        "D": "Zero"
+      },
+      "answer": "C",
+      "explanation": "U = kq²/r = 9 × 10⁹ × 10⁻¹² = 9 × 10⁻³ J. (The printed question says 1 μF; it means 1 μC.)",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q19",
+      "text": "A hollow metal sphere of radius 10 cm is charged to 100 V. What is the potential at its centre?",
+      "options": {
+        "A": "Zero",
+        "B": "100 V",
+        "C": "The same as 50 cm from the surface",
+        "D": "The same as 10 cm from the surface"
+      },
+      "answer": "B",
+      "explanation": "The field inside is zero, so the potential is the same as on the surface.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q20",
+      "text": "Capacitor C₁ = 2 μF is charged to 6.0 V, removed from the battery and connected to an uncharged C₂ = 4 μF. What is the common potential difference?",
+      "options": {
+        "A": "3 V",
+        "B": "1 V",
+        "C": "4 V",
+        "D": "2 V"
+      },
+      "answer": "D",
+      "explanation": "Charge 12 μC is shared over 6 μF: V = 2 V.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q21",
+      "text": "Capacitors of 1 μF and 3 μF in parallel are connected across 300 V. What total energy do they store?",
+      "options": {
+        "A": "0.27 J",
+        "B": "0.18 J",
+        "C": "0.32 J",
+        "D": "0.41 J"
+      },
+      "answer": "B",
+      "explanation": "½ × 4 × 10⁻⁶ × 300² = 0.18 J.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q22",
+      "text": "A uniform field of 50 V/m points along +x. A 5 μC charge moves from the origin to (5 cm, 5 cm). Through what potential difference does it move?",
+      "options": {
+        "A": "−2.5 V",
+        "B": "−2.0 V",
+        "C": "−1.5 V",
+        "D": "−1.0 V"
+      },
+      "answer": "A",
+      "explanation": "ΔV = −EΔx = −50 × 0.05 = −2.5 V.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q23",
+      "text": "Four charges q sit at the corners of a square of side a. What is the electric potential energy of the system?",
+      "options": {
+        "A": "(√2 kq/a)(2√2 + 1)",
+        "B": "(√2 kq²/a)(2√2 − 1)",
+        "C": "(√2 kq²/a)(2√2 + 1)",
+        "D": "(√2 kq/a)(2√2 − 1)"
+      },
+      "answer": "C",
+      "explanation": "Four sides and two diagonals: kq²/a(4 + √2) = (√2 kq²/a)(2√2 + 1).",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q24",
+      "text": "A charge q₀ is carried round a circle of radius r centred on a charge +q, to the diametrically opposite point. What work is done?",
+      "options": {
+        "A": "(1/4πε₀)(q₀/r²) × 2r",
+        "B": "(1/4πε₀)(qq₀/r) × 2r",
+        "C": "(1/4πε₀)(qq₀/r²) × 2r",
+        "D": "Zero"
+      },
+      "answer": "D",
+      "explanation": "The circle is an equipotential.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q25",
+      "text": "When the voltage on a capacitor rises from 80 V to 110 V its charge rises by 9 × 10⁻⁵ C. What is its capacitance?",
+      "options": {
+        "A": "4 μF",
+        "B": "3 μF",
+        "C": "2 μF",
+        "D": "5 μF"
+      },
+      "answer": "B",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q26",
+      "text": "You want to increase a capacitor's stored energy by 10%. By what percentage must you increase its voltage?",
+      "options": {
+        "A": "4.88%",
+        "B": "5.92%",
+        "C": "6.98%",
+        "D": "5.13%"
+      },
+      "answer": "A",
+      "explanation": "U ∝ V², so V × √1.1 = 1.0488 V.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q27",
+      "text": "A hollow metal sphere on an insulating stand is charged positively. The potential inside it is:",
+      "options": {
+        "A": "Zero",
+        "B": "Greater than on the surface",
+        "C": "The same as on the surface",
+        "D": "Less than on the surface"
+      },
+      "answer": "C",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q28",
+      "text": "Why is it reasonable to take the potential of an earthed object as zero?",
+      "options": {
+        "A": "The Earth is an insulator.",
+        "B": "The Earth is so large that its potential hardly changes (its net charge is effectively zero).",
+        "C": "An earthed object cannot exchange charge with the Earth.",
+        "D": "An earthed object is at a higher potential than the Earth."
+      },
+      "answer": "B",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q29",
+      "text": "An air capacitor of 1 pF has its plate separation doubled and the gap filled with wax, giving 2 pF. What is the wax's dielectric constant?",
+      "options": {
+        "A": "2.0",
+        "B": "4.0",
+        "C": "6.0",
+        "D": "8.0"
+      },
+      "answer": "B",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q30",
+      "text": "A small object of mass m and charge q hangs on a thread between vertical capacitor plates a distance d apart, the thread making angle θ with the vertical. What is the potential difference between the plates?",
+      "options": {
+        "A": "mgd tan θ/q",
+        "B": "md tan θ/q",
+        "C": "mgd sin θ/q",
+        "D": "md sin θ/q"
+      },
+      "answer": "A",
+      "explanation": "qE = mg tan θ and V = Ed.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q31",
+      "text": "Moving 2.5 × 10⁻⁶ C from A to B takes 6.3 × 10⁻⁴ J of work. What is the potential difference?",
+      "options": {
+        "A": "4.0 × 10⁻³ V",
+        "B": "2.5 × 10² V",
+        "C": "1.6 × 10⁻¹⁹ V",
+        "D": "1.0 × 10⁻¹⁴ V"
+      },
+      "answer": "B",
+      "explanation": "252 V. (The printed option B reads 2.5 × 10⁻² V; PassMatric has corrected the power of ten.)",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q32",
+      "text": "A charged capacitor is disconnected and its plates pulled slightly apart. What happens?",
+      "options": {
+        "A": "The field between the plates increases.",
+        "B": "The potential difference decreases.",
+        "C": "The stored energy increases.",
+        "D": "Field, potential difference and energy all stay the same."
+      },
+      "answer": "C",
+      "explanation": "Q is fixed and C falls, so V and U = Q²/2C rise; E = σ/ε₀ stays the same.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q33",
+      "text": "C₁ = 2 μF and C₂ = 3 μF are charged in series across 120 V, disconnected and reconnected with like terminals together. What are their final charges?",
+      "options": {
+        "A": "57.6 μC and 86.4 μC",
+        "B": "115.2 μC and 172.8 μC",
+        "C": "144 μC each",
+        "D": "288 μC each"
+      },
+      "answer": "B",
+      "explanation": "Each first holds 144 μC; together 288 μC across 5 μF gives 57.6 V. (The printed option B reads 127.8 μC, a misprint for 172.8 μC.)",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q34",
+      "text": "A polythene sheet (εᵣ = 2.3) 0.25 mm thick is sandwiched between aluminium foil. What foil area gives 0.5 μF?",
+      "options": {
+        "A": "12 m²",
+        "B": "0.6 m²",
+        "C": "6.14 m²",
+        "D": "0.12 m²"
+      },
+      "answer": "C",
+      "explanation": "A = Cd/(ε₀εᵣ) ≈ 6.14 m².",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q35",
+      "text": "Charges of −4 μC at x = −2 cm and +4 μC at x = +2 cm. What is the potential at the origin?",
+      "options": {
+        "A": "1.8 MV",
+        "B": "Zero",
+        "C": "3.6 MV",
+        "D": "4.5 MV"
+      },
+      "answer": "B",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q36",
+      "text": "Two capacitors give 4 μF in parallel; in series they give one quarter of the capacitance of one of them. What are they?",
+      "options": {
+        "A": "3 μF and 4 μF",
+        "B": "1 μF and 3 μF",
+        "C": "1 μF and 4 μF",
+        "D": "2 μF and 2 μF"
+      },
+      "answer": "B",
+      "explanation": "1 + 3 = 4 μF; series 0.75 μF = 3/4.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q37",
+      "text": "An 8 nF capacitor charged to 12 V is disconnected and joined to an uncharged 4 nF capacitor. What is the new voltage on the 8 nF capacitor?",
+      "options": {
+        "A": "8 V",
+        "B": "12 V",
+        "C": "6 V",
+        "D": "9 V"
+      },
+      "answer": "A",
+      "explanation": "96 nC over 12 nF = 8 V.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q38",
+      "text": "A dielectric is inserted into a capacitor while its charge is kept constant. What happens to the voltage and the stored energy?",
+      "options": {
+        "A": "Voltage falls, energy rises.",
+        "B": "Both rise.",
+        "C": "Voltage rises, energy falls.",
+        "D": "Both fall."
+      },
+      "answer": "D",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q39",
+      "text": "An LC circuit with L = 2 H resonates at 500/π Hz. What is C?",
+      "options": {
+        "A": "2 nF",
+        "B": "4 nF",
+        "C": "500 nF",
+        "D": "5 nF"
+      },
+      "answer": "C",
+      "explanation": "LC = 1/(2πf)² = 10⁻⁶, so C = 0.5 μF.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q40",
+      "text": "A proton is released from rest 2.0 m from a fixed 25 μC charge. What is its speed 6.0 m from the charge?",
+      "options": {
+        "A": "2.7 × 10⁶ m/s",
+        "B": "3.3 × 10⁶ m/s",
+        "C": "3.8 × 10⁶ m/s",
+        "D": "4.6 × 10⁶ m/s"
+      },
+      "answer": "C",
+      "explanation": "½mv² = kqQ(1/2 − 1/6) = 1.2 × 10⁻¹⁴ J, so v ≈ 3.8 × 10⁶ m/s.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q41",
+      "text": "According to Gauss's law the net electric flux through any hypothetical closed surface is proportional to the enclosed;",
+      "options": {
+        "A": "Electric field.",
+        "B": "Potential difference.",
+        "C": "Electric current.",
+        "D": "Electric charge."
+      },
+      "answer": "D",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q42",
+      "text": "When a dielectric material placed between two parallel metal plates in the presence of electric fields they enable the plates to store",
+      "options": {
+        "A": "much less charge at a different potential difference.",
+        "B": "the same charge at the same potential difference.",
+        "C": "much more charge at the same potential difference.",
+        "D": "much more charge at a different potential difference."
+      },
+      "answer": "C",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q43",
+      "text": "A parallel-plate capacitor with plate area A and plate separation d stores a charge Q when a potential difference V is kept between the plates. The region between the plates is then completely filled with a dielectric of dielectric constant εᵣ. If E is the electric field between the plates, the energy density stored by the capacitor is:",
+      "options": {
+        "A": "u = ½ε₀εᵣE²",
+        "B": "u = ε₀εᵣQV²/(Ad)",
+        "C": "u = ½εᵣEQ²V",
+        "D": "u = ε₀εᵣV²A/(2dE)"
+      },
+      "answer": "A",
+      "explanation": "Energy stored ÷ volume: u = ½CV²/(Ad) = ½(ε₀εᵣA/d)(Ed)²/(Ad) = ½ε₀εᵣE².",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)"
+    },
+    {
+      "id": "physics-potential-capacitors-q44",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q18.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "Work done moving a charge (W = qEd) grows with distance; field, potential and capacitance all decrease as the distance increases.",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q45",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q21.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "V = k(Q₁ + Q₂)/r with r = 1 cm: 9 × 10⁹ × (2 × 10⁻⁹)/0.01 = 1800 V = 1.8 kV.",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q46",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q25.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q47",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q26.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "C = κε₀A/d = 2 × 8.85 × 10⁻¹² × 4 × 10⁻⁴/0.0885 = 8 × 10⁻¹⁴ F. Energy = ½CV² = ½ × 8 × 10⁻¹⁴ × 400 = 1.6 × 10⁻¹¹ J = 16 × 10⁻¹² J.",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q48",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q27.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "q = q₀e^(−t/RC), so t = RC ln 4. With the printed values RC = 10 × 10⁻⁶ × 10⁴ = 0.1 s and t ≈ 0.14 s, which is not an option. The options fit RC = 1 s (for example 100 kΩ), giving t ≈ 1.4 s, so B is the intended answer.",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q49",
+      "text": "Electric field lines and equipotential surfaces are:",
+      "options": {
+        "A": "Always parallel",
+        "B": "Always perpendicular",
+        "C": "Inclined at some angle",
+        "D": "None of the above"
+      },
+      "answer": "B",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q50",
+      "text": "400 V is applied across a capacitor whose plates are 4 mm apart. What is the electric field between them?",
+      "options": {
+        "A": "2 kV/m",
+        "B": "5 kV/m",
+        "C": "100 kV/m",
+        "D": "10 kV/m"
+      },
+      "answer": "C",
+      "explanation": "E = V/d = 400/0.004 = 10⁵ V/m.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q51",
+      "text": "150 V across the plates of an air parallel-plate capacitor gives a surface charge density of 30 nC/cm². What is the plate separation? (ε₀ = 8.85 × 10⁻¹² F/m)",
+      "options": {
+        "A": "2.24 μm",
+        "B": "5.32 μm",
+        "C": "12.24 μm",
+        "D": "4.42 μm"
+      },
+      "answer": "D",
+      "explanation": "σ = 3 × 10⁻⁴ C/m², E = σ/ε₀ ≈ 3.39 × 10⁷ V/m, d = V/E ≈ 4.42 μm. (The printed question does not say what is asked; PassMatric added the plate separation, which the options fit.)",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q52",
+      "text": "An air-filled parallel-plate capacitor has capacitance 1 pF. The plate separation is doubled and the gap filled with wax, which raises the capacitance to 2 pF. What is the dielectric constant of the wax?",
+      "options": {
+        "A": "2.0",
+        "B": "4.0",
+        "C": "6.0",
+        "D": "8.0"
+      },
+      "answer": "B",
+      "explanation": "C′ = κC/2 = 2 pF, so κ = 4.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q53",
+      "text": "Moving 2.5 × 10⁻⁶ C of charge from A to B in an electric field takes 6.3 × 10⁻⁴ J of work. What is the potential difference between A and B?",
+      "options": {
+        "A": "4 × 10⁻³ V",
+        "B": "2.5 × 10² V",
+        "C": "1.6 × 10⁻¹⁹ V",
+        "D": "1.0 × 10⁻¹⁴ V"
+      },
+      "answer": "B",
+      "explanation": "V = W/q = 252 V ≈ 2.5 × 10² V. (The printed option B reads 2.5 × 10⁻² V; PassMatric has corrected the power of ten.)",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q54",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q44.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "The two 3 μF capacitors in parallel make 6 μF, in series with the 6 μF capacitor. Equal capacitances in series share the 60 V equally: 30 V across C₁ and 30 V across each of C₂ and C₃.",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q55",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q46.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "V = kq/r = 9 × 10⁹ × 6 × 10⁻⁶/0.09 = 6 × 10⁵ V = 600 kV.",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q56",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q47.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "With dielectric constant 2: C = 2ε₀A/d = 2 × 8.85 × 10⁻¹² × 4 × 10⁻⁴/0.0885 = 8 × 10⁻¹⁴ F, and U = ½CV² = ½ × 8 × 10⁻¹⁴ × 400 = 16 × 10⁻¹² J.",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-potential-capacitors-q57",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q30.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

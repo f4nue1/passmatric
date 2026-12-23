@@ -1,0 +1,282 @@
+{
+  "id": "physics-nucleus",
+  "summary": "Structure of the nucleus: protons, neutrons, atomic and mass numbers, isotopes, mass defect and binding energy.",
+  "keyPoints": [
+    "The nucleus contains protons and neutrons (nucleons); electrons orbit outside.",
+    "Atomic number Z = number of protons; mass number A = protons + neutrons; notation ᴬ_Z X.",
+    "Isotopes have the same Z but different numbers of neutrons.",
+    "The strong nuclear force holds nucleons together; it is very strong but very short-ranged.",
+    "Mass defect Δm becomes binding energy E = Δmc²; 1 u ≈ 931.5 MeV."
+  ],
+  "notes": [
+    {
+      "heading": "Discovering the nucleus",
+      "body": "Rutherford fired alpha particles at thin gold foil. Most passed straight through, but a few bounced back. Conclusion: the atom is mostly empty space with a tiny, dense, positive nucleus. Chadwick discovered the neutron in 1932."
+    },
+    {
+      "heading": "Notation and isotopes",
+      "body": "²³⁵₉₂U has 92 protons and 143 neutrons. Carbon-12 and carbon-14 are isotopes: both have 6 protons, but 6 and 8 neutrons. Isotopes have the same chemistry but different nuclear stability."
+    },
+    {
+      "heading": "Binding energy",
+      "body": "A nucleus has slightly less mass than its separate protons and neutrons. This mass defect is the energy that holds it together: E = Δmc². Binding energy per nucleon is highest near iron-56, which is why fusing light nuclei and splitting heavy ones both release energy."
+    },
+    {
+      "heading": "Nuclear forces, size and stability",
+      "body": "**Nucleus**: contains **protons** and **neutrons** (**nucleons**); radius ~10⁻¹⁵ m (femtometre), about **100 000 times smaller** than the atom, yet holds over 99.9% of its mass. Nuclear density ~2 × 10¹⁷ kg/m³.\n- Nuclear radius: R = R₀A^(1/3) (R₀ ≈ 1.2 fm).\n\n**Notation**: ᴬ_Z X — A = mass number (nucleons), Z = atomic number (protons), N = A − Z (neutrons).\n\n**Strong nuclear force**: holds nucleons together against the electric repulsion between protons.\n- Very strong, but **short range** (~10⁻¹⁵ m).\n- Acts between all nucleons (p–p, n–n, p–n).\n\n**Stability**:\n- Light stable nuclei have N ≈ Z (e.g. ¹²C, ¹⁶O).\n- Heavier stable nuclei need **more neutrons than protons** (extra neutrons add strong force without repulsion) — e.g. ²⁰⁸Pb: Z = 82, N = 126.\n- All nuclei with **Z > 83** are radioactive.\n- Too many neutrons → **β⁻ decay**; too many protons → **β⁺ decay** or electron capture; too heavy → **α decay**."
+    },
+    {
+      "heading": "Mass defect and binding energy calculations",
+      "body": "The mass of a nucleus is **less** than the total mass of its separate protons and neutrons — the difference is the **mass defect** (Δm).\n\n**Einstein's mass–energy equivalence**: **E = mc²** (c = 3 × 10⁸ m/s).\n- **1 atomic mass unit (u)** = 1.661 × 10⁻²⁷ kg ≡ **931.5 MeV**.\n- 1 MeV = 1.6 × 10⁻¹³ J.\n\n**Binding energy**: energy needed to separate a nucleus completely into its nucleons = Δm × c².\n**Binding energy per nucleon** measures stability: it peaks near **iron-56 (~8.8 MeV/nucleon)** — the most stable nucleus.\n- **Fusion** of light nuclei (moving up the curve towards iron) releases energy — the Sun.\n- **Fission** of heavy nuclei (uranium, ~7.6 MeV/nucleon) into medium nuclei (~8.5 MeV/nucleon) releases energy — nuclear reactors.\n\nExample: helium-4 (2p + 2n). Mass of parts = 2(1.00728) + 2(1.00867) = 4.03190 u; actual nucleus = 4.00151 u → Δm = **0.03039 u** → BE = 0.03039 × 931.5 ≈ **28.3 MeV** → **7.1 MeV per nucleon**."
+    },
+    {
+      "heading": "Atomic models, nuclear radius and calculations",
+      "body": "**Development of atomic models**:\n- **Dalton (1803)**: atoms are tiny indivisible spheres.\n- **Thomson (1897)**: discovered the **electron**; 'plum pudding' model — electrons embedded in a sphere of positive charge.\n- **Rutherford (1911)**: **gold foil (α-scattering) experiment** by Geiger and Marsden — most α-particles passed straight through (the atom is mostly **empty space**), a few were deflected, and about 1 in 8 000 bounced back (a tiny, dense, positive **nucleus** containing almost all the mass).\n- **Bohr (1913)**: electrons in fixed energy levels (shells); light is emitted or absorbed when they jump between levels.\n- **Chadwick (1932)**: discovered the **neutron**.\n- Modern **quantum model**: electron clouds (orbitals); protons and neutrons are made of **quarks**.\n\n**Size**: an atom is about 10⁻¹⁰ m across; a nucleus about 10⁻¹⁵–10⁻¹⁴ m — the nucleus is about **100 000 times smaller** than the atom (like a pea in the middle of a football stadium). Nuclear radius r = r₀A^(1/3), with r₀ ≈ 1.2 × 10⁻¹⁵ m — so nuclear density is roughly the same for all nuclei (about 2 × 10¹⁷ kg/m³).\n\n**Nuclide notation**: ᴬ_Z X — **A** = mass (nucleon) number (protons + neutrons), **Z** = atomic (proton) number; neutrons N = A − Z.\n- ²³⁸₉₂U: 92 protons, 146 neutrons, 92 electrons in the neutral atom.\n- **Isotopes**: same Z, different A (carbon-12, carbon-13, carbon-14; hydrogen, deuterium, tritium). Same chemistry, different nuclear properties.\n\n**Mass–energy**: E = mc²; 1 u (atomic mass unit) = 1.66 × 10⁻²⁷ kg ≡ **931.5 MeV**.\n**Example — helium-4 binding energy**: 2 protons (2 × 1.00728 u) + 2 neutrons (2 × 1.00867 u) = 4.0319 u; actual nucleus mass 4.0015 u → mass defect 0.0304 u → binding energy ≈ 0.0304 × 931.5 ≈ **28.3 MeV**, or about **7.1 MeV per nucleon**.\n\n**Binding energy per nucleon curve**: rises steeply for light nuclei, peaks near **iron-56** (≈ 8.8 MeV/nucleon — the most stable nucleus), then slowly falls for heavy nuclei. So energy is released by **fusing** light nuclei or **splitting (fission)** heavy nuclei."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Neutron number",
+      "formula": "N = A − Z",
+      "where": ""
+    },
+    {
+      "name": "Mass–energy",
+      "formula": "E = Δm c²",
+      "where": "1 u = 931.5 MeV"
+    }
+  ],
+  "examples": [
+    {
+      "question": "How much energy is released if 1 g of mass is completely converted to energy?",
+      "solution": "E = mc² = 0.001 × (3 × 10⁸)² = 9 × 10¹³ J — about the energy of 20 kilotonnes of TNT."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-nucleus-fc1",
+      "front": "Nucleons",
+      "back": "Protons and neutrons."
+    },
+    {
+      "id": "physics-nucleus-fc2",
+      "front": "Atomic number Z",
+      "back": "Number of protons."
+    },
+    {
+      "id": "physics-nucleus-fc3",
+      "front": "Mass number A",
+      "back": "Number of protons + neutrons."
+    },
+    {
+      "id": "physics-nucleus-fc4",
+      "front": "Number of neutrons",
+      "back": "N = A − Z."
+    },
+    {
+      "id": "physics-nucleus-fc5",
+      "front": "Isotopes",
+      "back": "Atoms with the same number of protons but different numbers of neutrons."
+    },
+    {
+      "id": "physics-nucleus-fc6",
+      "front": "Force that holds the nucleus together",
+      "back": "The strong nuclear force."
+    },
+    {
+      "id": "physics-nucleus-fc7",
+      "front": "Mass–energy relation",
+      "back": "E = mc²."
+    },
+    {
+      "id": "physics-nucleus-fc8",
+      "front": "Conclusion of Rutherford's gold-foil experiment",
+      "back": "The atom has a tiny, dense, positive nucleus and is mostly empty space."
+    },
+    {
+      "id": "physics-nucleus-fc9",
+      "front": "Force holding the nucleus together",
+      "back": "Strong nuclear force (short range)."
+    },
+    {
+      "id": "physics-nucleus-fc10",
+      "front": "Mass defect",
+      "back": "Difference between total nucleon mass and actual nuclear mass."
+    },
+    {
+      "id": "physics-nucleus-fc11",
+      "front": "Most stable nucleus",
+      "back": "Iron-56 (highest binding energy per nucleon)."
+    },
+    {
+      "id": "physics-nucleus-fc12",
+      "front": "1 u in energy",
+      "back": "931.5 MeV."
+    },
+    {
+      "id": "physics-nucleus-fc13",
+      "front": "Einstein's equation",
+      "back": "E = mc²."
+    }
+  ],
+  "questions": [
+    {
+      "text": "How many neutrons are in ²³⁸₉₂U?",
+      "options": {
+        "A": "92",
+        "B": "238",
+        "C": "330",
+        "D": "146"
+      },
+      "answer": "D",
+      "explanation": "N = A − Z = 238 − 92 = 146.",
+      "id": "physics-nucleus-q1"
+    },
+    {
+      "text": "Isotopes of an element have the same:",
+      "options": {
+        "A": "number of protons",
+        "B": "mass number",
+        "C": "number of neutrons",
+        "D": "nuclear mass"
+      },
+      "answer": "A",
+      "explanation": "Same Z, different numbers of neutrons.",
+      "id": "physics-nucleus-q2"
+    },
+    {
+      "text": "In Rutherford's experiment most alpha particles passed straight through the foil. This shows that:",
+      "options": {
+        "A": "the nucleus is large",
+        "B": "electrons are heavy",
+        "C": "the atom is mostly empty space",
+        "D": "alpha particles are negative"
+      },
+      "answer": "C",
+      "explanation": "Only a few hit the tiny nucleus.",
+      "id": "physics-nucleus-q3"
+    },
+    {
+      "text": "The mass defect of a nucleus is converted into:",
+      "options": {
+        "A": "kinetic energy of electrons",
+        "B": "light only",
+        "C": "charge",
+        "D": "binding energy"
+      },
+      "answer": "D",
+      "explanation": "Binding energy E = Δmc² holds the nucleus together.",
+      "id": "physics-nucleus-q4"
+    },
+    {
+      "text": "Which force holds protons together in the nucleus despite their repulsion?",
+      "options": {
+        "A": "Gravity",
+        "B": "Strong nuclear force",
+        "C": "Electromagnetic force",
+        "D": "Friction"
+      },
+      "answer": "B",
+      "explanation": "The strong force acts between nucleons over very short distances.",
+      "id": "physics-nucleus-q5"
+    },
+    {
+      "text": "The number of neutrons in ²³⁵₉₂U is:",
+      "options": {
+        "A": "92",
+        "B": "235",
+        "C": "327",
+        "D": "143"
+      },
+      "answer": "D",
+      "explanation": "235 − 92.",
+      "id": "physics-nucleus-q6"
+    },
+    {
+      "text": "The strong nuclear force:",
+      "options": {
+        "A": "acts over very long distances",
+        "B": "only acts between protons",
+        "C": "is short range and very strong",
+        "D": "is weaker than gravity"
+      },
+      "answer": "C",
+      "explanation": "~10⁻¹⁵ m.",
+      "id": "physics-nucleus-q7"
+    },
+    {
+      "text": "Energy equivalent of a mass defect of 0.01 u:",
+      "options": {
+        "A": "93.15 MeV",
+        "B": "9.315 MeV",
+        "C": "0.9315 MeV",
+        "D": "931.5 MeV"
+      },
+      "answer": "B",
+      "explanation": "0.01 × 931.5.",
+      "id": "physics-nucleus-q8"
+    },
+    {
+      "text": "Which nucleus has the highest binding energy per nucleon?",
+      "options": {
+        "A": "Iron-56",
+        "B": "Hydrogen-1",
+        "C": "Helium-4",
+        "D": "Uranium-238"
+      },
+      "answer": "A",
+      "explanation": "Peak of curve.",
+      "id": "physics-nucleus-q9"
+    },
+    {
+      "text": "Heavy stable nuclei have:",
+      "options": {
+        "A": "more protons than neutrons",
+        "B": "no neutrons",
+        "C": "more neutrons than protons",
+        "D": "equal numbers always"
+      },
+      "answer": "C",
+      "explanation": "Extra neutrons.",
+      "id": "physics-nucleus-q10"
+    },
+    {
+      "text": "The radius of a nucleus is about:",
+      "options": {
+        "A": "10⁻¹⁰ m",
+        "B": "10⁻⁵ m",
+        "C": "10⁻²⁰ m",
+        "D": "10⁻¹⁵ m"
+      },
+      "answer": "D",
+      "explanation": "Femtometre.",
+      "id": "physics-nucleus-q11"
+    },
+    {
+      "id": "physics-nucleus-q12",
+      "text": "In Rutherford's experiment a few alpha particles were scattered through large angles. What did this show?",
+      "options": {
+        "A": "Most of the atom is empty space.",
+        "B": "All of the atom is positive charge.",
+        "C": "All of the atom is negative charge.",
+        "D": "Most of the mass and all the positive charge are in a tiny central nucleus."
+      },
+      "answer": "D",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-nucleus-q13",
+      "text": "A common unit of energy in atomic physics is the:",
+      "options": {
+        "A": "Planck constant",
+        "B": "Electronvolt",
+        "C": "de Broglie wavelength",
+        "D": "Uncertainty principle"
+      },
+      "answer": "B",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    }
+  ]
+}

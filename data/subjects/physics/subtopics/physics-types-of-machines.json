@@ -1,0 +1,289 @@
+{
+  "id": "physics-types-of-machines",
+  "summary": "Simple machines (lever, pulley, inclined plane, wedge, screw, wheel and axle) and how they make work easier.",
+  "keyPoints": [
+    "A machine changes the size or direction of a force to make work easier.",
+    "The six simple machines: lever, pulley, inclined plane, wedge, screw, wheel and axle.",
+    "Levers have three classes depending on where the fulcrum, load and effort are.",
+    "Mechanical advantage MA = load ÷ effort; velocity ratio VR = distance moved by effort ÷ distance moved by load.",
+    "A machine cannot give out more work than is put in."
+  ],
+  "notes": [
+    {
+      "heading": "Levers",
+      "body": "A lever is a rigid bar that turns about a fulcrum (pivot).\n• Class 1: fulcrum between effort and load (crowbar, see-saw, scissors, pliers).\n• Class 2: load between fulcrum and effort (wheelbarrow, bottle opener, nutcracker). Always MA > 1.\n• Class 3: effort between fulcrum and load (tweezers, fishing rod, human forearm). MA < 1 but gives speed and range of movement.\n\nFor a lever: VR = effort arm ÷ load arm."
+    },
+    {
+      "heading": "Pulleys",
+      "body": "• Single fixed pulley: only changes the direction of the force; VR = 1.\n• Single movable pulley: VR = 2.\n• Block and tackle: VR = number of rope sections supporting the load."
+    },
+    {
+      "heading": "Inclined plane, wedge and screw",
+      "body": "Inclined plane (ramp): VR = length of slope ÷ height. A longer, gentler ramp needs less effort over a greater distance.\nWedge: two inclined planes back to back (axe, knife, nail tip).\nScrew: an inclined plane wrapped round a cylinder; VR = 2πr ÷ pitch (jack screw)."
+    },
+    {
+      "heading": "Wheel and axle and gears",
+      "body": "A large wheel fixed to a small axle (steering wheel, screwdriver, door knob). VR = radius of wheel ÷ radius of axle.\nGears: VR = teeth on driven gear ÷ teeth on driving gear."
+    },
+    {
+      "heading": "Mechanical advantage and velocity ratio for each machine",
+      "body": "- **Mechanical advantage (MA)** = load ÷ effort.\n- **Velocity ratio (VR)** = distance moved by effort ÷ distance moved by load (depends only on geometry).\n- **Efficiency** = MA/VR × 100%. For an ideal (frictionless) machine, MA = VR.\n\n**VR of common machines**:\n- **Lever**: VR = effort arm ÷ load arm.\n- **Pulley system**: VR = **number of rope sections supporting the load** (single fixed pulley VR = 1 — only changes direction; single movable VR = 2; block and tackle with 4 strands VR = 4).\n- **Inclined plane**: VR = length of slope ÷ height = 1/sin θ.\n- **Wheel and axle**: VR = radius of wheel ÷ radius of axle (e.g. a well windlass, screwdriver, doorknob).\n- **Screw/screw jack**: VR = 2πL/p (L = handle length, p = pitch).\n- **Gears**: VR = teeth on driven gear ÷ teeth on driving gear.\n\n**Lever classes**:\n- **1st class** (fulcrum between): see-saw, scissors, crowbar, pliers.\n- **2nd class** (load between): wheelbarrow, nutcracker, bottle opener — MA > 1.\n- **3rd class** (effort between): tweezers, fishing rod, human forearm, broom — MA < 1 but gains distance/speed."
+    },
+    {
+      "heading": "Compound machines and the bicycle",
+      "body": "A **compound machine** combines two or more simple machines; its overall mechanical advantage is the **product** of the individual mechanical advantages (and the overall efficiency is the product of the efficiencies).\n\n**Examples**:\n- **Bicycle**: pedals and crank (wheel and axle), chain and sprockets (gears), handlebars (lever), brakes (levers pulling cables).\n- **Scissors**: two first-class levers plus two wedge-shaped blades.\n- **Can opener**: lever + wheel and axle + wedge.\n- **Wheelbarrow**: second-class lever + wheel and axle.\n- **Crane**: pulleys, levers, gears and winch drum.\n- **Traditional plough (*maresha*)**: lever and wedge, pulled by oxen.\n- **Grinding mill**: gears and wheel and axle driven by a motor.\n\n**Gears on a bicycle**: the front sprocket (attached to the pedals) drives the rear sprocket via the chain.\n- Gear ratio = teeth on rear sprocket ÷ teeth on front sprocket.\n- A large front sprocket and small rear sprocket (e.g. 48 : 12) make the wheel turn **4 times** per pedal turn — high speed on flat roads, but more force needed.\n- A small front and large rear sprocket give a **force advantage** for climbing hills (like the steep roads of the highlands).\n\n**Screw**: VR = 2πL/p. A car jack with a 0.3 m handle and a 5 mm pitch has VR = 2π × 0.3/0.005 ≈ **377** — a person can lift a car with a small force.\n\n**Wedge**: a moving inclined plane (axe, knife, chisel, nail point, the front of a plough); a longer, thinner wedge has a greater mechanical advantage.\n\n**Remember**: no machine reduces the **work** needed — machines trade force for distance (or the reverse), or change the direction of a force."
+    },
+    {
+      "heading": "Exam focus: machine formulas",
+      "body": "- MA = load ÷ effort; VR = effort distance ÷ load distance.\n- Efficiency = MA/VR × 100% = work output/work input × 100%.\n- Lever: effort × effort arm = load × load arm.\n- Pulley system VR = number of supporting rope sections.\n- Inclined plane VR = length of slope ÷ height.\n- Wheel and axle VR = R/r; gears VR = teeth on driven ÷ teeth on driver."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Mechanical advantage",
+      "formula": "MA = L ÷ E",
+      "where": "L = load, E = effort"
+    },
+    {
+      "name": "Velocity ratio",
+      "formula": "VR = d_E ÷ d_L",
+      "where": "distances moved by effort and load"
+    },
+    {
+      "name": "Inclined plane",
+      "formula": "VR = l ÷ h",
+      "where": "l = slope length, h = height"
+    },
+    {
+      "name": "Wheel and axle",
+      "formula": "VR = R ÷ r",
+      "where": "R = wheel radius, r = axle radius"
+    }
+  ],
+  "examples": [
+    {
+      "question": "A pulley system with VR 4 lifts a 600 N load with an effort of 200 N. Find MA and efficiency.",
+      "solution": "MA = 600/200 = 3. Efficiency = 3/4 × 100 = 75%."
+    },
+    {
+      "question": "A 5 m ramp rises 1 m. A 1 000 N barrel is pushed up with a 250 N force. Find VR, MA and efficiency.",
+      "solution": "VR = 5/1 = 5. MA = 1 000/250 = 4. Efficiency = 4/5 × 100 = 80%."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-types-of-machines-fc1",
+      "front": "Six simple machines",
+      "back": "Lever, pulley, inclined plane, wedge, screw, wheel and axle."
+    },
+    {
+      "id": "physics-types-of-machines-fc2",
+      "front": "Mechanical advantage",
+      "back": "MA = load ÷ effort."
+    },
+    {
+      "id": "physics-types-of-machines-fc3",
+      "front": "Velocity ratio",
+      "back": "VR = distance moved by effort ÷ distance moved by load."
+    },
+    {
+      "id": "physics-types-of-machines-fc4",
+      "front": "Class 1 lever",
+      "back": "Fulcrum in the middle, e.g. crowbar, see-saw, scissors."
+    },
+    {
+      "id": "physics-types-of-machines-fc5",
+      "front": "Class 2 lever",
+      "back": "Load in the middle, e.g. wheelbarrow, bottle opener."
+    },
+    {
+      "id": "physics-types-of-machines-fc6",
+      "front": "Class 3 lever",
+      "back": "Effort in the middle, e.g. tweezers, human forearm."
+    },
+    {
+      "id": "physics-types-of-machines-fc7",
+      "front": "VR of an inclined plane",
+      "back": "Length of slope ÷ vertical height."
+    },
+    {
+      "id": "physics-types-of-machines-fc8",
+      "front": "VR of a block and tackle",
+      "back": "The number of rope sections supporting the load."
+    },
+    {
+      "id": "physics-types-of-machines-fc9",
+      "front": "Velocity ratio of a pulley system",
+      "back": "Number of supporting rope sections."
+    },
+    {
+      "id": "physics-types-of-machines-fc10",
+      "front": "Wheelbarrow lever class",
+      "back": "Second class."
+    },
+    {
+      "id": "physics-types-of-machines-fc11",
+      "front": "Efficiency in terms of MA and VR",
+      "back": "MA/VR × 100%."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A wheelbarrow is an example of which class of lever?",
+      "options": {
+        "A": "Class 1",
+        "B": "Class 2",
+        "C": "Class 3",
+        "D": "It is not a lever"
+      },
+      "answer": "B",
+      "explanation": "The load (in the tray) is between the fulcrum (wheel) and the effort (handles).",
+      "id": "physics-types-of-machines-q1"
+    },
+    {
+      "text": "A machine lifts a 600 N load with an effort of 200 N. What is its mechanical advantage?",
+      "options": {
+        "A": "0.33",
+        "B": "400",
+        "C": "800",
+        "D": "3"
+      },
+      "answer": "D",
+      "explanation": "MA = load ÷ effort = 600 ÷ 200 = 3.",
+      "id": "physics-types-of-machines-q2"
+    },
+    {
+      "text": "A ramp is 6 m long and rises 1.5 m. What is its velocity ratio?",
+      "options": {
+        "A": "9",
+        "B": "0.25",
+        "C": "4",
+        "D": "7.5"
+      },
+      "answer": "C",
+      "explanation": "VR = length ÷ height = 6 ÷ 1.5 = 4.",
+      "id": "physics-types-of-machines-q3"
+    },
+    {
+      "text": "A single fixed pulley is useful because it:",
+      "options": {
+        "A": "changes the direction of the effort",
+        "B": "halves the effort",
+        "C": "doubles the load",
+        "D": "has VR = 2"
+      },
+      "answer": "A",
+      "explanation": "A fixed pulley has VR = 1; it lets you pull down to lift up.",
+      "id": "physics-types-of-machines-q4"
+    },
+    {
+      "text": "Which tool is a class 3 lever?",
+      "options": {
+        "A": "Tweezers",
+        "B": "Crowbar",
+        "C": "Bottle opener",
+        "D": "Scissors"
+      },
+      "answer": "A",
+      "explanation": "In tweezers the effort is applied between the fulcrum and the load.",
+      "id": "physics-types-of-machines-q5"
+    },
+    {
+      "text": "A wheel of radius 30 cm turns an axle of radius 5 cm. What is the VR?",
+      "options": {
+        "A": "0.17",
+        "B": "25",
+        "C": "6",
+        "D": "150"
+      },
+      "answer": "C",
+      "explanation": "VR = wheel radius ÷ axle radius = 30 ÷ 5 = 6.",
+      "id": "physics-types-of-machines-q6"
+    },
+    {
+      "text": "A machine lifts 800 N with 200 N effort. MA =",
+      "options": {
+        "A": "0.25",
+        "B": "4",
+        "C": "1 000",
+        "D": "600"
+      },
+      "answer": "B",
+      "explanation": "800/200.",
+      "id": "physics-types-of-machines-q7"
+    },
+    {
+      "text": "A single fixed pulley has a VR of:",
+      "options": {
+        "A": "0",
+        "B": "2",
+        "C": "4",
+        "D": "1"
+      },
+      "answer": "D",
+      "explanation": "Changes direction.",
+      "id": "physics-types-of-machines-q8"
+    },
+    {
+      "text": "Tweezers are a lever of class:",
+      "options": {
+        "A": "third",
+        "B": "first",
+        "C": "second",
+        "D": "fourth"
+      },
+      "answer": "A",
+      "explanation": "Effort in middle.",
+      "id": "physics-types-of-machines-q9"
+    },
+    {
+      "text": "A ramp 6 m long and 2 m high has VR:",
+      "options": {
+        "A": "12",
+        "B": "3",
+        "C": "0.33",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": "6/2.",
+      "id": "physics-types-of-machines-q10"
+    },
+    {
+      "text": "A machine has MA 3 and VR 5. Its efficiency:",
+      "options": {
+        "A": "15%",
+        "B": "167%",
+        "C": "60%",
+        "D": "40%"
+      },
+      "answer": "C",
+      "explanation": "3/5.",
+      "id": "physics-types-of-machines-q11"
+    },
+    {
+      "text": "Gears with 10 teeth (driver) and 40 teeth (driven) give a VR of:",
+      "options": {
+        "A": "4",
+        "B": "0.25",
+        "C": "50",
+        "D": "30"
+      },
+      "answer": "A",
+      "explanation": "40/10.",
+      "id": "physics-types-of-machines-q12"
+    },
+    {
+      "id": "physics-types-of-machines-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q6.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

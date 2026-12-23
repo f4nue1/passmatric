@@ -1,0 +1,254 @@
+{
+  "id": "biology-homeostasis",
+  "summary": "Keeping the internal environment constant: negative feedback, temperature control, blood sugar regulation and water balance.",
+  "keyPoints": [
+    "Homeostasis maintains a constant internal environment (temperature, glucose, water, pH).",
+    "Most homeostasis uses negative feedback: a change triggers a response that reverses it.",
+    "Body temperature (about 37 °C) is controlled by the hypothalamus: sweating and vasodilation cool; shivering and vasoconstriction warm.",
+    "Blood glucose is controlled by the pancreas: insulin lowers it; glucagon raises it.",
+    "Water balance is controlled by ADH from the pituitary acting on the kidneys."
+  ],
+  "notes": [
+    {
+      "heading": "Temperature control",
+      "body": "Too hot: sweat glands secrete sweat (evaporation cools), arterioles in the skin widen (vasodilation), hairs lie flat.\nToo cold: shivering produces heat, vasoconstriction reduces heat loss, hairs stand up (goose bumps), metabolism increases."
+    },
+    {
+      "heading": "Blood glucose",
+      "body": "After a meal glucose rises → pancreas releases insulin → liver and muscles take up glucose and store it as glycogen.\nWhen glucose falls → glucagon → liver breaks glycogen into glucose.\nDiabetes: type 1 (no insulin produced, needs injections); type 2 (cells resist insulin; linked to obesity, managed by diet, exercise and drugs)."
+    },
+    {
+      "heading": "Water balance",
+      "body": "Dehydration → hypothalamus detects → pituitary releases more ADH → kidney collecting ducts reabsorb more water → small volume of concentrated urine. Too much water → less ADH → large volume of dilute urine."
+    },
+    {
+      "heading": "The skin and temperature regulation",
+      "body": "**Homeostasis** = keeping the internal environment constant (temperature ~**37°C**, blood glucose, water and salt levels, pH). Controlled by the **hypothalamus** and hormones using **negative feedback**.\n\n**When too hot**:\n- **Sweating** — evaporation removes heat.\n- **Vasodilation** — arterioles near the skin widen → more blood flows near the surface → heat lost by radiation (skin looks red).\n- Hairs lie flat.\n\n**When too cold**:\n- **Shivering** — muscle contractions generate heat.\n- **Vasoconstriction** — arterioles narrow → less blood near the surface → less heat lost (skin looks pale).\n- Hairs stand up (goosebumps) trapping air.\n- Increased metabolism (thyroxine, adrenaline).\n\n**Hypothermia**: body temperature below 35°C. **Heat stroke**: above ~40°C."
+    },
+    {
+      "heading": "Blood glucose and water regulation in detail",
+      "body": "**Blood glucose** (normal ~4–7 mmol/L or 70–110 mg/dL):\n- **Too high** (after a meal) → pancreas releases **insulin** → liver and muscles take in glucose and store it as **glycogen** → glucose falls.\n- **Too low** (fasting, exercise) → pancreas releases **glucagon** → liver breaks glycogen into glucose → glucose rises.\n\n**Water balance (osmoregulation)**:\n- **Dehydrated** (blood too concentrated) → hypothalamus detects → pituitary releases more **ADH** → kidney collecting ducts become **more permeable** → more water reabsorbed → **small volume of concentrated urine**.\n- **Too much water** → less ADH → **large volume of dilute urine**.\n\n**Why homeostasis matters**: enzymes need optimum temperature and pH; cells need the right water balance to avoid shrinking or bursting."
+    },
+    {
+      "heading": "Negative feedback explained",
+      "body": "**Homeostasis** is maintaining a constant internal environment (body temperature, blood glucose, water and salt levels, pH, CO₂) despite changes inside or outside the body. Cells work best — especially their **enzymes** — in stable conditions.\n\n**Parts of a control system**:\n- **Stimulus**: a change from the normal level (the **set point**).\n- **Receptor**: detects the change (temperature receptors in skin and the hypothalamus).\n- **Coordinator/control centre**: processes information and sends instructions (**hypothalamus**, **pancreas**).\n- **Effector**: brings about a response (muscles, glands).\n- **Response**: returns the level to normal.\n\n**Negative feedback**: the response **reverses** the original change. If body temperature rises, mechanisms cool the body; once normal, cooling stops. Levels therefore fluctuate slightly around the set point. Most homeostatic systems use negative feedback.\n\n**Positive feedback**: the response **increases** the change — it is used rarely and only for short events: **oxytocin** during childbirth (contractions cause more oxytocin, which causes stronger contractions), and **blood clotting**. Uncontrolled positive feedback is dangerous (e.g. hypothermia, where cooling slows metabolism, causing further cooling).\n\n**Organs of homeostasis**: **skin** (temperature), **liver** (glucose storage, breaking down toxins, making urea), **pancreas** (insulin and glucagon), **kidneys** (water, salts, urea), **lungs** (CO₂), **hypothalamus and pituitary** (control centre)."
+    },
+    {
+      "heading": "Disorders of homeostasis",
+      "body": "**Diabetes mellitus** — failure of blood glucose control:\n- **Type 1**: the pancreas makes little or no **insulin** (the immune system destroys beta cells); usually starts in childhood; treated with **insulin injections**, diet and monitoring.\n- **Type 2**: body cells stop responding properly to insulin (insulin resistance); linked to **obesity**, inactivity and poor diet; increasing rapidly in Ethiopian cities; controlled by diet, exercise, weight loss and tablets (e.g. metformin), sometimes insulin.\n- **Symptoms**: thirst, frequent urination, tiredness, weight loss, glucose in urine (tested with Benedict's solution or test strips), blurred vision.\n- **Complications**: blindness, kidney failure, heart disease, poor wound healing, foot ulcers and amputation.\n- **Hypoglycaemia** (blood sugar too low, e.g. too much insulin): shaking, sweating, confusion — treat with sugar quickly.\n\n**Temperature disorders**:\n- **Hyperthermia / heat stroke**: body temperature above about 40°C after exertion in hot conditions (the Danakil or Gambella lowlands); confusion and collapse — cool the person and give fluids.\n- **Hypothermia**: below 35°C, from cold exposure (cold, wet highland nights); shivering, then drowsiness — warm slowly.\n- **Fever**: the hypothalamus raises the set point to fight infection.\n\n**Water balance disorders**:\n- **Dehydration** from diarrhoea, vomiting, sweating — dangerous in children; treat with **ORS**.\n- **Diabetes insipidus**: lack of **ADH**, producing large volumes of dilute urine.\n- **Kidney failure**: urea and salts build up; treated by **dialysis** or a kidney transplant."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-homeostasis-fc1",
+      "front": "Homeostasis",
+      "back": "Maintenance of a constant internal environment."
+    },
+    {
+      "id": "biology-homeostasis-fc2",
+      "front": "Negative feedback",
+      "back": "A change triggers a response that reverses the change."
+    },
+    {
+      "id": "biology-homeostasis-fc3",
+      "front": "Part of the brain controlling temperature",
+      "back": "Hypothalamus."
+    },
+    {
+      "id": "biology-homeostasis-fc4",
+      "front": "Two ways the body cools down",
+      "back": "Sweating and vasodilation."
+    },
+    {
+      "id": "biology-homeostasis-fc5",
+      "front": "Hormone that lowers blood glucose",
+      "back": "Insulin."
+    },
+    {
+      "id": "biology-homeostasis-fc6",
+      "front": "Hormone that raises blood glucose",
+      "back": "Glucagon."
+    },
+    {
+      "id": "biology-homeostasis-fc7",
+      "front": "Hormone controlling water reabsorption",
+      "back": "ADH (antidiuretic hormone)."
+    },
+    {
+      "id": "biology-homeostasis-fc8",
+      "front": "Type 1 diabetes",
+      "back": "The pancreas does not produce enough insulin."
+    },
+    {
+      "id": "biology-homeostasis-fc9",
+      "front": "Brain region controlling homeostasis",
+      "back": "Hypothalamus."
+    },
+    {
+      "id": "biology-homeostasis-fc10",
+      "front": "Vasodilation effect",
+      "back": "More blood near the skin, more heat lost."
+    },
+    {
+      "id": "biology-homeostasis-fc11",
+      "front": "Hormone raising blood glucose",
+      "back": "Glucagon."
+    },
+    {
+      "id": "biology-homeostasis-fc12",
+      "front": "ADH when dehydrated",
+      "back": "More ADH released → concentrated urine."
+    },
+    {
+      "id": "biology-homeostasis-fc13",
+      "front": "Normal body temperature",
+      "back": "About 37°C."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which hormone lowers blood sugar?",
+      "options": {
+        "A": "Insulin",
+        "B": "Glucagon",
+        "C": "Adrenaline",
+        "D": "ADH"
+      },
+      "answer": "A",
+      "explanation": "Insulin helps cells take up glucose.",
+      "id": "biology-homeostasis-q1"
+    },
+    {
+      "text": "When the body is too hot, skin arterioles:",
+      "options": {
+        "A": "constrict",
+        "B": "close completely",
+        "C": "do not change",
+        "D": "dilate"
+      },
+      "answer": "D",
+      "explanation": "Vasodilation brings blood near the surface to lose heat.",
+      "id": "biology-homeostasis-q2"
+    },
+    {
+      "text": "After drinking a lot of water, ADH secretion:",
+      "options": {
+        "A": "decreases",
+        "B": "increases",
+        "C": "stops the kidneys",
+        "D": "is unchanged"
+      },
+      "answer": "A",
+      "explanation": "Less water is reabsorbed, so urine is dilute.",
+      "id": "biology-homeostasis-q3"
+    },
+    {
+      "text": "Shivering helps warm the body by:",
+      "options": {
+        "A": "reducing blood flow",
+        "B": "releasing sweat",
+        "C": "producing heat from muscle respiration",
+        "D": "dilating vessels"
+      },
+      "answer": "C",
+      "explanation": "Muscle contractions release heat.",
+      "id": "biology-homeostasis-q4"
+    },
+    {
+      "text": "Homeostatic mechanisms usually work by:",
+      "options": {
+        "A": "positive feedback",
+        "B": "negative feedback",
+        "C": "no feedback",
+        "D": "random changes"
+      },
+      "answer": "B",
+      "explanation": "They reverse deviations from the set point.",
+      "id": "biology-homeostasis-q5"
+    },
+    {
+      "text": "When the body is too hot, arterioles near the skin:",
+      "options": {
+        "A": "constrict",
+        "B": "close completely",
+        "C": "dilate",
+        "D": "make sweat"
+      },
+      "answer": "C",
+      "explanation": "Vasodilation.",
+      "id": "biology-homeostasis-q6"
+    },
+    {
+      "text": "After a meal rich in carbohydrates, the pancreas secretes:",
+      "options": {
+        "A": "glucagon",
+        "B": "ADH",
+        "C": "adrenaline",
+        "D": "insulin"
+      },
+      "answer": "D",
+      "explanation": "Lower glucose.",
+      "id": "biology-homeostasis-q7"
+    },
+    {
+      "text": "Glucose is stored in the liver as:",
+      "options": {
+        "A": "glycogen",
+        "B": "starch",
+        "C": "cellulose",
+        "D": "fat only"
+      },
+      "answer": "A",
+      "explanation": "Glycogen.",
+      "id": "biology-homeostasis-q8"
+    },
+    {
+      "text": "On a very hot day with little water intake, urine is:",
+      "options": {
+        "A": "large and dilute",
+        "B": "small and concentrated",
+        "C": "full of glucose",
+        "D": "unchanged"
+      },
+      "answer": "B",
+      "explanation": "More ADH.",
+      "id": "biology-homeostasis-q9"
+    },
+    {
+      "text": "Shivering helps because it:",
+      "options": {
+        "A": "generates heat",
+        "B": "cools the body",
+        "C": "reduces sweating",
+        "D": "lowers glucose"
+      },
+      "answer": "A",
+      "explanation": "Muscle activity.",
+      "id": "biology-homeostasis-q10"
+    },
+    {
+      "text": "Homeostasis mainly works by:",
+      "options": {
+        "A": "positive feedback",
+        "B": "no feedback",
+        "C": "random change",
+        "D": "negative feedback"
+      },
+      "answer": "D",
+      "explanation": "Negative feedback.",
+      "id": "biology-homeostasis-q11"
+    },
+    {
+      "id": "biology-homeostasis-q12",
+      "text": "What role do receptors play in the homeostasis process?",
+      "options": {
+        "A": "they monitor environmental changes.",
+        "B": "they detect stimuli and send information to the brain.",
+        "C": "they adjust body conditions back towards the set point.",
+        "D": "they regulate the body's response to stimuli."
+      },
+      "answer": "B",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

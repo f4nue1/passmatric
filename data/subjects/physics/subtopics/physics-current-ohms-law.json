@@ -1,0 +1,593 @@
+{
+  "id": "physics-current-ohms-law",
+  "summary": "Electric current, Ohm's law, resistance and resistivity, and electrical energy and power.",
+  "keyPoints": [
+    "Current is the rate of flow of charge: I = Q ÷ t; unit ampere (A).",
+    "Ohm's law: V = IR for an ohmic conductor at constant temperature.",
+    "Resistance R = ρL ÷ A: longer and thinner wires have more resistance; ρ is resistivity (Ω·m).",
+    "Electrical power P = VI = I²R = V²/R; energy E = Pt (kWh for bills).",
+    "Ammeters are connected in series; voltmeters in parallel."
+  ],
+  "notes": [
+    {
+      "heading": "Current",
+      "body": "Conventional current flows from + to −; electrons actually move from − to +. 1 A = 1 C/s.\nA current of 2 A for 5 minutes carries Q = 2 × 300 = 600 C."
+    },
+    {
+      "heading": "Ohm's law and resistance",
+      "body": "V = IR. For an ohmic conductor the I–V graph is a straight line through the origin. A filament lamp is non-ohmic: its resistance rises as it heats up. Diodes conduct in one direction only.\n\nR = ρL/A. Resistance of a metal increases with temperature. Copper has low resistivity, so it is used for wires; nichrome has high resistivity, so it is used in heating elements."
+    },
+    {
+      "heading": "Electromotive force",
+      "body": "The emf ε of a cell is the energy it gives per coulomb. Real cells have internal resistance r: ε = I(R + r), and the terminal p.d. V = ε − Ir."
+    },
+    {
+      "heading": "Energy and power",
+      "body": "P = VI. Energy used E = Pt. Electricity is sold in kilowatt-hours: 1 kWh = 3.6 × 10⁶ J.\nA 2000 W heater used for 3 h uses 6 kWh; at 2 birr per kWh that costs 12 birr."
+    },
+    {
+      "heading": "Current, charge and resistivity calculations",
+      "body": "**Current** I = Q/t (A = C/s). Conventional current flows from + to −; electrons flow the other way.\n- Example: 3 A for 2 minutes → Q = 3 × 120 = **360 C** = 360/1.6 × 10⁻¹⁹ ≈ 2.25 × 10²¹ electrons.\n- **Drift velocity** of electrons is very slow (~mm/s), but the signal travels near the speed of light.\n\n**Ohm's law**: V = IR at **constant temperature** for ohmic conductors (straight I–V graph through the origin).\n**Non-ohmic** devices: filament lamp (resistance increases as it heats — curved I–V), diode (conducts one way), thermistor (R falls with temperature), LDR (R falls with light).\n\n**Resistivity**: **R = ρL/A** — resistance increases with **length**, decreases with **cross-sectional area**, depends on material (ρ: copper 1.7 × 10⁻⁸ Ω·m; nichrome 1.1 × 10⁻⁶ Ω·m).\n- Doubling length → R × 2; doubling diameter → area × 4 → R ÷ 4.\n- Metals' resistance **increases** with temperature; semiconductors' **decreases**. **Superconductors** have zero resistance below a critical temperature.\n\n**EMF and internal resistance**: **ε = V + Ir = I(R + r)**. Terminal voltage V = ε − Ir falls as current increases ('lost volts').\nExample: a 12 V battery with r = 0.5 Ω supplying 4 A → V = 12 − 2 = **10 V**."
+    },
+    {
+      "heading": "Electrical power and energy costs",
+      "body": "**Power**: P = VI = I²R = V²/R (W).\n**Energy**: E = Pt = VIt (J); commercially in **kWh** (1 kWh = 3.6 MJ).\n\nExample: a 1 500 W *mitad* (electric injera stove) used for 2 hours a day for 30 days:\nE = 1.5 kW × 2 h × 30 = **90 kWh**. At 2 birr per kWh → **180 birr** per month (tariffs vary by consumption band).\n\n**Rating of appliances**: '240 V, 60 W' means it uses 60 W when connected to 240 V. Current = 60/240 = **0.25 A**; resistance = V²/P = 57 600/60 = **960 Ω**.\n\n**Saving energy**: LED bulbs (~10 W) give the same light as 60 W incandescent bulbs; switching off appliances; efficient fridges.\n\n**Heating effect** (Joule heating, H = I²Rt): used in kettles, irons, heaters, fuses, electric stoves; wasted in transmission lines (reduced by high-voltage transmission)."
+    },
+    {
+      "heading": "I–V characteristics of components",
+      "body": "An **I–V characteristic** graph shows how current varies with potential difference for a component (measured with an ammeter in series, a voltmeter in parallel, and a variable resistor or variable power supply; reversing the supply gives negative values).\n\n- **Ohmic conductor (fixed resistor, metal wire at constant temperature)**: a **straight line through the origin** — I ∝ V, constant resistance (Ohm's law). Gradient = 1/R.\n- **Filament lamp**: the curve **flattens** at higher voltages — as current increases, the filament heats up, the metal ions vibrate more, and electrons collide more often, so **resistance increases**. Symmetrical for both directions. Non-ohmic.\n- **Semiconductor diode**: almost no current in reverse; in the forward direction, current rises sharply once the voltage exceeds about **0.6–0.7 V** (silicon). Very high resistance in reverse, low in forward. Non-ohmic.\n- **LED**: like a diode but switching on at about 1.8–3.3 V depending on the colour.\n- **Thermistor (NTC)**: resistance **decreases** as temperature increases (more charge carriers released) — used in thermostats, fire alarms and digital thermometers.\n- **Light-dependent resistor (LDR)**: resistance **decreases** as light intensity increases — from about 1 MΩ in the dark to a few hundred ohms in bright light; used in automatic street lights, burglar alarms and camera light meters.\n\n**Resistance of a wire**: R = ρL/A — doubling the length doubles R; doubling the diameter (4× area) quarters R.\n- Copper ρ ≈ 1.7 × 10⁻⁸ Ω·m (excellent conductor, used for wiring); nichrome ≈ 1.1 × 10⁻⁶ Ω·m (heating elements).\n- Example: 10 m of copper wire with A = 1 mm² (10⁻⁶ m²): R = 1.7 × 10⁻⁸ × 10/10⁻⁶ = **0.17 Ω**.\n\n**Temperature and resistance**: metals' resistance increases with temperature; semiconductors' resistance decreases; **superconductors** have zero resistance below a critical temperature (used in MRI magnets).\n\n**Internal resistance**: a real cell has internal resistance r: terminal pd **V = ε − Ir**. A 1.5 V cell with r = 0.5 Ω delivering 1 A has V = **1.0 V**; maximum current (short circuit) = ε/r = 3 A."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Current",
+      "formula": "I = Q ÷ t",
+      "where": "ampere"
+    },
+    {
+      "name": "Ohm's law",
+      "formula": "V = IR",
+      "where": ""
+    },
+    {
+      "name": "Resistivity",
+      "formula": "R = ρL ÷ A",
+      "where": ""
+    },
+    {
+      "name": "Power",
+      "formula": "P = VI = I²R = V² ÷ R",
+      "where": "watt"
+    },
+    {
+      "name": "Cell",
+      "formula": "ε = I(R + r)",
+      "where": "r = internal resistance"
+    }
+  ],
+  "examples": [
+    {
+      "question": "A heating element draws 5 A from a 220 V supply. Find its resistance, power and the energy used in 10 minutes.",
+      "solution": "R = 220/5 = 44 Ω. P = 220 × 5 = 1 100 W. E = 1 100 × 600 = 660 000 J = 0.183 kWh."
+    },
+    {
+      "question": "A wire of resistance 8 Ω is stretched to twice its length (volume unchanged). Find the new resistance.",
+      "solution": "Length × 2 and area ÷ 2 → R = ρL/A increases × 4 → 32 Ω."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-current-ohms-law-fc1",
+      "front": "Electric current",
+      "back": "Rate of flow of charge, I = Q/t; unit ampere."
+    },
+    {
+      "id": "physics-current-ohms-law-fc2",
+      "front": "Ohm's law",
+      "back": "V = IR (constant temperature)."
+    },
+    {
+      "id": "physics-current-ohms-law-fc3",
+      "front": "Resistance of a wire",
+      "back": "R = ρL ÷ A."
+    },
+    {
+      "id": "physics-current-ohms-law-fc4",
+      "front": "Electrical power",
+      "back": "P = VI = I²R = V²/R."
+    },
+    {
+      "id": "physics-current-ohms-law-fc5",
+      "front": "1 kWh in joules",
+      "back": "3.6 × 10⁶ J."
+    },
+    {
+      "id": "physics-current-ohms-law-fc6",
+      "front": "How is an ammeter connected?",
+      "back": "In series."
+    },
+    {
+      "id": "physics-current-ohms-law-fc7",
+      "front": "How is a voltmeter connected?",
+      "back": "In parallel across the component."
+    },
+    {
+      "id": "physics-current-ohms-law-fc8",
+      "front": "Terminal p.d. of a cell with internal resistance",
+      "back": "V = ε − Ir."
+    },
+    {
+      "id": "physics-current-ohms-law-fc9",
+      "front": "Resistivity equation",
+      "back": "R = ρL/A."
+    },
+    {
+      "id": "physics-current-ohms-law-fc10",
+      "front": "EMF and internal resistance",
+      "back": "ε = I(R + r)."
+    },
+    {
+      "id": "physics-current-ohms-law-fc11",
+      "front": "Electrical power formulas",
+      "back": "P = VI = I²R = V²/R."
+    },
+    {
+      "id": "physics-current-ohms-law-fc12",
+      "front": "1 kWh",
+      "back": "3.6 × 10⁶ J."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A current of 0.5 A flows through a 20 Ω resistor. What is the p.d. across it?",
+      "options": {
+        "A": "10 V",
+        "B": "40 V",
+        "C": "0.025 V",
+        "D": "20.5 V"
+      },
+      "answer": "A",
+      "explanation": "V = IR = 0.5 × 20 = 10 V.",
+      "id": "physics-current-ohms-law-q1"
+    },
+    {
+      "text": "How much charge flows when 3 A passes for 2 minutes?",
+      "options": {
+        "A": "6 C",
+        "B": "40 C",
+        "C": "1.5 C",
+        "D": "360 C"
+      },
+      "answer": "D",
+      "explanation": "Q = It = 3 × 120 = 360 C.",
+      "id": "physics-current-ohms-law-q2"
+    },
+    {
+      "text": "A wire's length is doubled and its cross-sectional area halved. Its resistance becomes:",
+      "options": {
+        "A": "the same",
+        "B": "four times as much",
+        "C": "twice as much",
+        "D": "half"
+      },
+      "answer": "B",
+      "explanation": "R = ρL/A: L × 2 and A ÷ 2 give R × 4.",
+      "id": "physics-current-ohms-law-q3"
+    },
+    {
+      "text": "A 240 V kettle draws 10 A. What is its power?",
+      "options": {
+        "A": "24 W",
+        "B": "250 W",
+        "C": "2400 W",
+        "D": "0.04 W"
+      },
+      "answer": "C",
+      "explanation": "P = VI = 240 × 10 = 2400 W.",
+      "id": "physics-current-ohms-law-q4"
+    },
+    {
+      "text": "A 100 W bulb is on for 10 hours. Energy used?",
+      "options": {
+        "A": "10 kWh",
+        "B": "1000 kWh",
+        "C": "0.1 kWh",
+        "D": "1 kWh"
+      },
+      "answer": "D",
+      "explanation": "E = 0.1 kW × 10 h = 1 kWh.",
+      "id": "physics-current-ohms-law-q5"
+    },
+    {
+      "text": "Which component does NOT obey Ohm's law?",
+      "options": {
+        "A": "A metal wire at constant temperature",
+        "B": "A carbon resistor",
+        "C": "A filament lamp",
+        "D": "A constantan wire"
+      },
+      "answer": "C",
+      "explanation": "The filament heats up, so its resistance increases with current.",
+      "id": "physics-current-ohms-law-q6"
+    },
+    {
+      "text": "A current of 2 A flows for 30 s. Charge passed:",
+      "options": {
+        "A": "15 C",
+        "B": "60 C",
+        "C": "32 C",
+        "D": "0.067 C"
+      },
+      "answer": "B",
+      "explanation": "It.",
+      "id": "physics-current-ohms-law-q7"
+    },
+    {
+      "text": "A 12 V supply drives 3 A through a resistor. Resistance:",
+      "options": {
+        "A": "4 Ω",
+        "B": "36 Ω",
+        "C": "0.25 Ω",
+        "D": "15 Ω"
+      },
+      "answer": "A",
+      "explanation": "V/I.",
+      "id": "physics-current-ohms-law-q8"
+    },
+    {
+      "text": "Doubling the length of a wire makes its resistance:",
+      "options": {
+        "A": "double",
+        "B": "half",
+        "C": "four times",
+        "D": "unchanged"
+      },
+      "answer": "A",
+      "explanation": "∝ L.",
+      "id": "physics-current-ohms-law-q9"
+    },
+    {
+      "text": "A 100 W bulb used for 10 hours consumes:",
+      "options": {
+        "A": "10 kWh",
+        "B": "1 000 kWh",
+        "C": "0.1 kWh",
+        "D": "1 kWh"
+      },
+      "answer": "D",
+      "explanation": "0.1 × 10.",
+      "id": "physics-current-ohms-law-q10"
+    },
+    {
+      "text": "A 6 V cell with internal resistance 1 Ω connected to a 5 Ω resistor gives current:",
+      "options": {
+        "A": "1.2 A",
+        "B": "6 A",
+        "C": "1 A",
+        "D": "0.83 A"
+      },
+      "answer": "C",
+      "explanation": "6/6.",
+      "id": "physics-current-ohms-law-q11"
+    },
+    {
+      "text": "The resistance of a filament lamp as it heats up:",
+      "options": {
+        "A": "decreases",
+        "B": "increases",
+        "C": "stays constant",
+        "D": "becomes zero"
+      },
+      "answer": "B",
+      "explanation": "Non-ohmic.",
+      "id": "physics-current-ohms-law-q12"
+    },
+    {
+      "id": "physics-current-ohms-law-q13",
+      "text": "A copper wire of cross-section 2 mm² carries 1.5 A with an electron drift speed of 0.00028 m/s. How many free electrons are there per m³?",
+      "options": {
+        "A": "1.67 × 10²⁸",
+        "B": "1.5 × 10³²",
+        "C": "1.5 × 10²⁵",
+        "D": "1.67 × 10³²"
+      },
+      "answer": "A",
+      "explanation": "n = I/(eAv) ≈ 1.67 × 10²⁸ m⁻³.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-current-ohms-law-q14",
+      "text": "A cell of emf ε and internal resistance r drives current through a resistor R. Which is NOT correct?",
+      "options": {
+        "A": "The voltage across R is Rε/(r + R).",
+        "B": "The current through R is ε/(r + R).",
+        "C": "The current through r is rε/(r + R).",
+        "D": "The power in R is Rε²/(r + R)²."
+      },
+      "answer": "C",
+      "explanation": "The same current ε/(r + R) flows through r.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-current-ohms-law-q15",
+      "text": "A cell gives 0.9 A through a 2 Ω resistor and 0.3 A through a 7 Ω resistor. What is its internal resistance?",
+      "options": {
+        "A": "2 Ω",
+        "B": "1.2 Ω",
+        "C": "1 Ω",
+        "D": "0.5 Ω"
+      },
+      "answer": "D",
+      "explanation": "0.9(2 + r) = 0.3(7 + r) gives r = 0.5 Ω.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-current-ohms-law-q16",
+      "text": "A rod is two materials end to end, each with a 3 mm square cross-section: ρ₁ = 4 × 10⁻³ Ω m, 25 cm long, and ρ₂ = 6 × 10⁻³ Ω m, 40 cm long. What is its total resistance?",
+      "options": {
+        "A": "378 Ω",
+        "B": "267 Ω",
+        "C": "436 Ω",
+        "D": "363 Ω"
+      },
+      "answer": "A",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-current-ohms-law-q17",
+      "text": "Maximum power reaches a load R when the internal resistance r is:",
+      "options": {
+        "A": "r = 2R",
+        "B": "r = R",
+        "C": "r = 3R",
+        "D": "r = 7R"
+      },
+      "answer": "B",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-current-ohms-law-q18",
+      "text": "Wire B has twice the length and twice the radius of wire A (same material). If A's resistance is R, B's is:",
+      "options": {
+        "A": "4R",
+        "B": "2R",
+        "C": "R/2",
+        "D": "R/4"
+      },
+      "answer": "C",
+      "explanation": "R ∝ L/r² = 2/4.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-current-ohms-law-q19",
+      "text": "A piece of aluminium is cooled from room temperature to 80 K. Its resistance:",
+      "options": {
+        "A": "Increases",
+        "B": "Decreases",
+        "C": "Stays the same",
+        "D": "Cannot be predicted"
+      },
+      "answer": "B",
+      "explanation": "Metals' resistance falls as they cool.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-current-ohms-law-q20",
+      "text": "A copper wire is stretched so it gets longer and thinner. As a result:",
+      "options": {
+        "A": "Its resistance falls and its resistivity stays the same.",
+        "B": "Its resistivity falls and its resistance stays the same.",
+        "C": "Its resistance rises and its resistivity stays the same.",
+        "D": "Its resistivity rises and its resistance stays the same."
+      },
+      "answer": "C",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-current-ohms-law-q21",
+      "text": "The terminal voltage of a cell supplying a current is usually less than its emf because of its:",
+      "options": {
+        "A": "Size",
+        "B": "Internal resistance",
+        "C": "Mass",
+        "D": "Energy"
+      },
+      "answer": "B",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-current-ohms-law-q22",
+      "text": "Which statement is NOT true?",
+      "options": {
+        "A": "Any battery or generator is a source of emf.",
+        "B": "When a real cell supplies current, its terminal voltage equals its emf.",
+        "C": "Inside the source, the emf moves charges against the electrostatic force.",
+        "D": "Emf is the work done per unit charge."
+      },
+      "answer": "B",
+      "explanation": "While current flows, the internal resistance makes the terminal voltage smaller.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-current-ohms-law-q23",
+      "text": "A metal rod of resistance R is stretched until its radius is halved. What is its new resistance?",
+      "options": {
+        "A": "2R",
+        "B": "16R",
+        "C": "8R",
+        "D": "4R"
+      },
+      "answer": "B",
+      "explanation": "Area ÷ 4 and length × 4 (same volume), so R × 16.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-current-ohms-law-q24",
+      "text": "A 9 V battery is made of six 1.5 V cells in series, each with internal resistance 0.2 Ω. What is the largest current it can give?",
+      "options": {
+        "A": "7.5 A",
+        "B": "4.5 A",
+        "C": "2 A",
+        "D": "3 A"
+      },
+      "answer": "A",
+      "explanation": "Short circuit: 9/1.2 = 7.5 A.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-current-ohms-law-q25",
+      "text": "A uniform conductor of length L and cross-sectional area A carries a current I when a potential difference V is applied across its ends. If the number of free electrons per unit volume of the conductor is n, and the electron charge is e, then the drift velocity of the electrons in the conductor is 𝐼 𝐼",
+      "options": {
+        "A": "v_d = I/(eLA)",
+        "B": "v_d = I/(neA)",
+        "C": "v_d = I/(neLA)",
+        "D": "v_d = I/(neL)"
+      },
+      "answer": "B",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-current-ohms-law-q26",
+      "text": "What is the difference between direct current (DC) and alternating current (AC)?",
+      "options": {
+        "A": "In DC, charge flows in many directions.",
+        "B": "AC is used in cell phones and flashlights.",
+        "C": "In AC, unlike DC, the direction of charge flow changes periodically.",
+        "D": "DC is the current supplied to offices and houses."
+      },
+      "answer": "C",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-current-ohms-law-q27",
+      "text": "120 C of charge passes in one minute. What is the current?",
+      "options": {
+        "A": "1 A",
+        "B": "2 A",
+        "C": "3 A",
+        "D": "4 A"
+      },
+      "answer": "B",
+      "explanation": "I = Q/t = 120/60 = 2 A.",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-current-ohms-law-q28",
+      "text": "_______ is the opposition to the flow of electric current.",
+      "options": {
+        "A": "Voltage",
+        "B": "Charge",
+        "C": "Resistance",
+        "D": "Power"
+      },
+      "answer": "C",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-current-ohms-law-q29",
+      "text": "Which statement about conductivity and resistivity is correct?",
+      "options": {
+        "A": "Conductivity measures a material's ability to allow an electric current to flow.",
+        "B": "Resistivity measures how well a material conducts electric current.",
+        "C": "A material with low conductivity has low resistivity.",
+        "D": "Both are the same property."
+      },
+      "answer": "A",
+      "explanation": "Resistivity is the reciprocal of conductivity, so a low conductivity means a high resistivity.",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-current-ohms-law-q30",
+      "text": "The product of a material's electrical conductivity and the electric field (σE) is the:",
+      "options": {
+        "A": "charge density",
+        "B": "current density",
+        "C": "effective density",
+        "D": "current"
+      },
+      "answer": "B",
+      "explanation": "J = σE.",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-current-ohms-law-q31",
+      "text": "Find the current density in a wire of cross-sectional area 2 m² carrying a current of 40 A.",
+      "options": {
+        "A": "20 A/m²",
+        "B": "2 A/m²",
+        "C": "40 A/m²",
+        "D": "4 A/m²"
+      },
+      "answer": "A",
+      "explanation": "J = I/A = 40/2 = 20 A/m².",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-current-ohms-law-q32",
+      "text": "A copper wire of cross-section 2 mm² carries 1.5 A. The electron drift speed is 0.00028 m/s. How many free electrons are there per unit volume?",
+      "options": {
+        "A": "1.67 × 10²⁸ m⁻³",
+        "B": "1.5 × 10³² m⁻³",
+        "C": "1.5 × 10²⁵ m⁻³",
+        "D": "1.67 × 10³² m⁻³"
+      },
+      "answer": "A",
+      "explanation": "n = I/(eAv) = 1.5/(1.6 × 10⁻¹⁹ × 2 × 10⁻⁶ × 2.8 × 10⁻⁴) ≈ 1.67 × 10²⁸ m⁻³.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-current-ohms-law-q33",
+      "text": "A rod is made of two materials joined end to end, each with a square cross-section 3 mm on a side. The first has resistivity 4 × 10⁻³ Ω m and is 25 cm long; the second has resistivity 6 × 10⁻³ Ω m and is 40 cm long. What is the resistance between the ends?",
+      "options": {
+        "A": "378 Ω",
+        "B": "267 Ω",
+        "C": "436 Ω",
+        "D": "363 Ω"
+      },
+      "answer": "A",
+      "explanation": "A = 9 × 10⁻⁶ m². R = (4 × 10⁻³ × 0.25 + 6 × 10⁻³ × 0.4)/9 × 10⁻⁶ ≈ 111 + 267 = 378 Ω.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-current-ohms-law-q34",
+      "text": "Maximum power is delivered to a load R when the internal resistance r and R are related by:",
+      "options": {
+        "A": "r = 2R",
+        "B": "r = R",
+        "C": "r = 3R",
+        "D": "r = 7R"
+      },
+      "answer": "B",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-current-ohms-law-q35",
+      "text": "The resistance of an ohmic conductor does NOT depend on:",
+      "options": {
+        "A": "The size of the conductor",
+        "B": "Its temperature",
+        "C": "The material it is made of",
+        "D": "The voltage applied"
+      },
+      "answer": "D",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    }
+  ]
+}

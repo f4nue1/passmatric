@@ -1,0 +1,309 @@
+{
+  "id": "mathematics-nonlinear-equations",
+  "summary": "Equations involving absolute value, and quadratic equations solved by factorising, completing the square and the quadratic formula; the discriminant and Vieta's formulas.",
+  "keyPoints": [
+    "|x| = a (a ≥ 0) gives x = a or x = −a.",
+    "A quadratic equation has the form ax² + bx + c = 0 with a ≠ 0.",
+    "Quadratic formula: x = (−b ± √(b² − 4ac)) / 2a.",
+    "Discriminant Δ = b² − 4ac: Δ > 0 two real roots; Δ = 0 one repeated root; Δ < 0 no real roots.",
+    "Sum of roots = −b/a; product of roots = c/a."
+  ],
+  "notes": [
+    {
+      "heading": "Methods",
+      "body": "Factorising: x² − 5x + 6 = 0 → (x − 2)(x − 3) = 0 → x = 2 or 3.\nCompleting the square: x² + 6x − 7 = 0 → (x + 3)² = 16 → x = 1 or −7."
+    },
+    {
+      "heading": "Equations reducible to quadratics",
+      "body": "x⁴ − 5x² + 4 = 0: let u = x² → u² − 5u + 4 = 0 → u = 1 or 4 → x = ±1, ±2.\nWhen squaring both sides of radical equations, check for extraneous roots."
+    },
+    {
+      "heading": "Solving quadratics",
+      "body": "Standard form: ax² + bx + c = 0.\n1. **Factorisation**: x² − 5x + 6 = 0 → (x − 2)(x − 3) = 0 → x = 2 or 3.\n2. **Completing the square**: x² + 6x − 7 = 0 → (x + 3)² = 16 → x + 3 = ±4 → x = 1 or −7.\n3. **Quadratic formula**: x = [−b ± √(b² − 4ac)] / 2a.\n\n**Discriminant** D = b² − 4ac:\n- D > 0: two distinct real roots\n- D = 0: one repeated real root\n- D < 0: no real roots\n\n**Sum of roots** = −b/a; **product** = c/a."
+    },
+    {
+      "heading": "Systems with one quadratic equation",
+      "body": "Solve by **substitution**:\n\nExample: y = x + 1 and x² + y² = 13.\n→ x² + (x + 1)² = 13 → 2x² + 2x − 12 = 0 → x² + x − 6 = 0 → (x + 3)(x − 2) = 0.\n- x = 2 → y = 3; x = −3 → y = −2.\nSolutions: **(2, 3) and (−3, −2)** — the line meets the circle at two points.\n\nGeometrically, a line and a parabola/circle can meet at 0, 1 (tangent) or 2 points."
+    },
+    {
+      "heading": "The discriminant and nature of roots",
+      "body": "For ax² + bx + c = 0, the **quadratic formula** gives x = (−b ± √(b² − 4ac))/(2a). The **discriminant** Δ = b² − 4ac tells you the nature of the roots without solving:\n- Δ > 0 → two distinct real roots (graph cuts the x-axis twice). If Δ is a perfect square (and a, b, c are rational), the roots are rational and the quadratic factorises.\n- Δ = 0 → one repeated real root x = −b/(2a) (graph touches the x-axis).\n- Δ < 0 → no real roots (graph does not meet the x-axis).\n\n**Example**: for which k does x² + kx + 9 = 0 have equal roots? k² − 36 = 0 → **k = ±6**.\n\n**Example**: show 2x² − 3x + 5 = 0 has no real roots: Δ = 9 − 40 = −31 < 0.\n\n**Sum and product of roots (Vieta)**: if α and β are the roots, α + β = −b/a and αβ = c/a.\n- For 2x² − 7x + 3 = 0: α + β = 7/2, αβ = 3/2.\n- α² + β² = (α + β)² − 2αβ = 49/4 − 3 = 37/4.\n- 1/α + 1/β = (α + β)/αβ = 7/3.\n- A quadratic with roots 3 and −5: x² − (sum)x + product = x² + 2x − 15 = 0.\n\n**Completing the square** (also gives the vertex): x² + 6x − 7 = 0 → (x + 3)² = 16 → x + 3 = ±4 → x = 1 or −7."
+    },
+    {
+      "heading": "Other non-linear equations: methods and checks",
+      "body": "**Equations reducible to quadratics** — substitute:\n- x⁴ − 5x² + 4 = 0: let u = x² → u² − 5u + 4 = 0 → u = 1 or 4 → x = ±1, ±2.\n- 4ˣ − 6·2ˣ + 8 = 0: let u = 2ˣ → u² − 6u + 8 = 0 → u = 2 or 4 → x = 1 or 2.\n- x + 2/x = 3 → x² − 3x + 2 = 0 → x = 1 or 2 (x ≠ 0).\n\n**Radical equations**: isolate the root, square, and **always check** — squaring can create extraneous solutions.\n√(x + 7) = x − 5 → x + 7 = x² − 10x + 25 → x² − 11x + 18 = 0 → x = 9 or 2. Check: x = 9: √16 = 4 = 9 − 5 ✓. x = 2: √9 = 3 but 2 − 5 = −3 ✗. Answer **x = 9** only.\n\n**Absolute-value equations**: |2x − 3| = 7 → 2x − 3 = 7 or 2x − 3 = −7 → x = 5 or −2. |x − 1| = −2 has no solution.\n\n**A linear and a quadratic equation together**: substitute the linear into the quadratic.\ny = x + 1 and x² + y² = 25 → x² + (x + 1)² = 25 → 2x² + 2x − 24 = 0 → x² + x − 12 = 0 → x = 3 or −4 → points (3, 4) and (−4, −3). Geometrically, the line cuts the circle at two points.\n\n**Word problem**: a rectangle has perimeter 34 m and area 60 m². l + w = 17, lw = 60 → w² − 17w + 60 = 0 → w = 5 or 12 → **12 m by 5 m**.\n\n**Exam tip**: never divide both sides by x — you lose the root x = 0. Instead factor: x² = 3x → x(x − 3) = 0 → x = 0 or 3."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Quadratic formula",
+      "formula": "x = (−b ± √(b² − 4ac)) / 2a",
+      "where": ""
+    },
+    {
+      "name": "Discriminant",
+      "formula": "Δ = b² − 4ac",
+      "where": ""
+    },
+    {
+      "name": "Vieta",
+      "formula": "x₁ + x₂ = −b/a, x₁x₂ = c/a",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "Solve 2x² − 7x + 3 = 0.",
+      "solution": "Factorise: (2x − 1)(x − 3) = 0 → x = 1/2 or x = 3."
+    },
+    {
+      "question": "For what value of k does x² + kx + 9 = 0 have equal roots?",
+      "solution": "D = k² − 36 = 0 → k = ±6."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-nonlinear-equations-fc1",
+      "front": "Quadratic formula",
+      "back": "x = (−b ± √(b² − 4ac)) / 2a."
+    },
+    {
+      "id": "mathematics-nonlinear-equations-fc2",
+      "front": "Discriminant",
+      "back": "Δ = b² − 4ac."
+    },
+    {
+      "id": "mathematics-nonlinear-equations-fc3",
+      "front": "Δ < 0 means",
+      "back": "No real roots."
+    },
+    {
+      "id": "mathematics-nonlinear-equations-fc4",
+      "front": "Sum of roots",
+      "back": "−b/a."
+    },
+    {
+      "id": "mathematics-nonlinear-equations-fc5",
+      "front": "Product of roots",
+      "back": "c/a."
+    },
+    {
+      "id": "mathematics-nonlinear-equations-fc6",
+      "front": "Solution of |x − 3| = 5",
+      "back": "x = 8 or x = −2."
+    },
+    {
+      "id": "mathematics-nonlinear-equations-fc7",
+      "front": "Discriminant < 0",
+      "back": "No real roots."
+    },
+    {
+      "id": "mathematics-nonlinear-equations-fc8",
+      "front": "Sum of roots of ax² + bx + c = 0",
+      "back": "−b/a."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Solve x² − 7x + 12 = 0.",
+      "options": {
+        "A": "x = −3, −4",
+        "B": "x = 2, 6",
+        "C": "x = 3, 4",
+        "D": "x = 1, 12"
+      },
+      "answer": "C",
+      "explanation": "(x − 3)(x − 4) = 0.",
+      "id": "mathematics-nonlinear-equations-q1"
+    },
+    {
+      "text": "The discriminant of 2x² − 3x + 5 = 0 is:",
+      "options": {
+        "A": "−31",
+        "B": "49",
+        "C": "31",
+        "D": "−49"
+      },
+      "answer": "A",
+      "explanation": "9 − 40 = −31.",
+      "id": "mathematics-nonlinear-equations-q2"
+    },
+    {
+      "text": "For what k does x² + kx + 9 = 0 have a repeated root (k > 0)?",
+      "options": {
+        "A": "3",
+        "B": "9",
+        "C": "18",
+        "D": "6"
+      },
+      "answer": "D",
+      "explanation": "k² − 36 = 0.",
+      "id": "mathematics-nonlinear-equations-q3"
+    },
+    {
+      "text": "The sum of the roots of 3x² − 12x + 5 = 0 is:",
+      "options": {
+        "A": "−4",
+        "B": "4",
+        "C": "5/3",
+        "D": "12"
+      },
+      "answer": "B",
+      "explanation": "−(−12)/3 = 4.",
+      "id": "mathematics-nonlinear-equations-q4"
+    },
+    {
+      "text": "Solve |2x − 1| = 7.",
+      "options": {
+        "A": "x = 4 only",
+        "B": "x = 3 or x = −4",
+        "C": "x = 4 or x = −3",
+        "D": "x = −3 only"
+      },
+      "answer": "C",
+      "explanation": "2x − 1 = 7 or 2x − 1 = −7.",
+      "id": "mathematics-nonlinear-equations-q5"
+    },
+    {
+      "text": "The roots of x² + 4x − 1 = 0 are:",
+      "options": {
+        "A": "−2 ± √5",
+        "B": "2 ± √5",
+        "C": "−2 ± √3",
+        "D": "−4 ± √5"
+      },
+      "answer": "A",
+      "explanation": "(−4 ± √20)/2 = −2 ± √5.",
+      "id": "mathematics-nonlinear-equations-q6"
+    },
+    {
+      "text": "The roots of x² − 9x + 20 = 0 are:",
+      "options": {
+        "A": "4 and 5",
+        "B": "−4 and −5",
+        "C": "2 and 10",
+        "D": "1 and 20"
+      },
+      "answer": "A",
+      "explanation": "(x−4)(x−5).",
+      "id": "mathematics-nonlinear-equations-q7"
+    },
+    {
+      "text": "The discriminant of 3x² + 2x + 1 = 0 is:",
+      "options": {
+        "A": "8",
+        "B": "16",
+        "C": "−8",
+        "D": "−4"
+      },
+      "answer": "C",
+      "explanation": "4 − 12.",
+      "id": "mathematics-nonlinear-equations-q8"
+    },
+    {
+      "text": "If the roots of x² − 6x + c = 0 are equal, c =",
+      "options": {
+        "A": "6",
+        "B": "9",
+        "C": "36",
+        "D": "−9"
+      },
+      "answer": "B",
+      "explanation": "36 − 4c = 0.",
+      "id": "mathematics-nonlinear-equations-q9"
+    },
+    {
+      "text": "The sum of the roots of 2x² − 8x + 5 = 0 is:",
+      "options": {
+        "A": "−4",
+        "B": "5/2",
+        "C": "4",
+        "D": "8"
+      },
+      "answer": "C",
+      "explanation": "8/2.",
+      "id": "mathematics-nonlinear-equations-q10"
+    },
+    {
+      "text": "Solve x⁴ − 5x² + 4 = 0 (all real roots).",
+      "options": {
+        "A": "±1, ±2",
+        "B": "1, 4",
+        "C": "±1 only",
+        "D": "±2 only"
+      },
+      "answer": "A",
+      "explanation": "Let u = x²: u = 1 or 4.",
+      "id": "mathematics-nonlinear-equations-q11"
+    },
+    {
+      "id": "mathematics-nonlinear-equations-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q58.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-nonlinear-equations-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q52.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "a + b = −3/2 and ab = −5/2, so (a − 1)(b − 1) = ab − (a + b) + 1 = −5/2 + 3/2 + 1 = 0.",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-nonlinear-equations-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q24.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-nonlinear-equations-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q60.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "1 − 3x = 2(x − 2) gives x = 1, and 1 − 3x = −2(x − 2) gives x = −3. Both check out.",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-nonlinear-equations-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q23.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

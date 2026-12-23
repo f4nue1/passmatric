@@ -1,0 +1,267 @@
+{
+  "id": "economics-scarcity-choice",
+  "summary": "Scarcity, choice and opportunity cost, the production possibility frontier (PPF), and the basic economic questions.",
+  "keyPoints": [
+    "Scarcity exists because wants are unlimited but resources are limited; it forces choice.",
+    "Opportunity cost is the value of the next best alternative given up.",
+    "The production possibility frontier shows the maximum combinations of two goods an economy can produce with given resources and technology.",
+    "Points on the PPF are efficient; inside are inefficient (unemployment); outside are unattainable. Economic growth shifts the PPF outward.",
+    "Basic economic questions: What to produce? How to produce? For whom to produce?"
+  ],
+  "notes": [
+    {
+      "heading": "Shape of the PPF",
+      "body": "The PPF is usually concave (bowed outward) because of increasing opportunity cost: resources are not equally suited to producing both goods."
+    },
+    {
+      "heading": "Example",
+      "body": "A farmer can grow 10 sacks of teff or 6 sacks of wheat on a plot. Choosing teff means giving up 6 sacks of wheat (opportunity cost)."
+    },
+    {
+      "heading": "Worked example: opportunity cost on a PPF",
+      "body": "An economy can produce these combinations:\n\n- A: 0 tractors, 100 t food\n- B: 10 tractors, 90 t food\n- C: 20 tractors, 70 t food\n- D: 30 tractors, 40 t food\n- E: 40 tractors, 0 t food\n\nMoving from A to B: 10 tractors cost 10 t food → **1 t per tractor**.\nB to C: 20 t food → **2 t per tractor**.\nC to D: 30 t → **3 t per tractor**.\nD to E: 40 t → **4 t per tractor**.\n\nThe opportunity cost **rises** as more tractors are made — this is why the PPF is **concave** (bowed outward)."
+    },
+    {
+      "heading": "What shifts the PPF?",
+      "body": "**Outward shift (growth)**:\n- more resources (labour, capital, land discovered)\n- better technology\n- better education and skills\n\n**Inward shift**:\n- war or natural disasters destroying resources\n- emigration of skilled workers\n- depletion of natural resources\n\nA change in technology for **only one good** rotates the PPF outward on that good's axis.\n\n**Movement along** the PPF = choosing a different combination (reallocation)."
+    },
+    {
+      "heading": "Free goods and economic goods",
+      "body": "- **Free goods**: unlimited relative to demand, no opportunity cost (air in most places, sunlight).\n- **Economic goods**: scarce, have an opportunity cost and usually a price (food, clothes, education).\n\nEven 'free' public services (like a free school) are not free to society: resources used to provide them could have been used for something else."
+    },
+    {
+      "heading": "Opportunity cost in everyday and national decisions",
+      "body": "**Scarcity** means that resources are insufficient to produce everything people want. It is **relative** — even rich countries and people face scarcity, because wants grow with income. Scarcity forces **choice**, and every choice involves **opportunity cost**.\n\n**Examples of opportunity cost**:\n- **Individual**: a Grade 12 graduate choosing university instead of working: the opportunity cost includes the **income forgone** during four years of study (as well as fees and living costs).\n- **Farmer**: using one hectare for coffee means giving up the teff or maize that could have been grown on it.\n- **Firm**: using money to buy a new machine means not using it to hire more workers or pay dividends.\n- **Government**: spending 10 billion birr on road building means that money cannot be spent on hospitals or schools — the classic '**guns versus butter**' trade-off between defence and civilian goods.\n\n**Important points**:\n- Opportunity cost is the **next best** alternative only, not the sum of all alternatives.\n- It is not always measured in money — time, leisure and other goods count.\n- **Sunk costs** (costs already paid that cannot be recovered) should **not** affect current decisions; only future costs and benefits matter.\n\n**The production possibility frontier (PPF)** shows the maximum combinations of two goods an economy can produce with **fully and efficiently used** resources and given technology.\n- **Points on** the curve: efficient production.\n- **Points inside**: inefficient — unemployment or underused resources.\n- **Points outside**: unattainable with current resources and technology.\n- **Moving along** the curve shows opportunity cost: producing more of one good requires producing less of the other.\n- The PPF is usually **concave (bowed outward)** because of **increasing opportunity cost** — resources are not equally suited to producing both goods."
+    },
+    {
+      "heading": "Quick practice: PPF and opportunity cost",
+      "body": "**Problem**: An economy can produce the following combinations of food and machines:\n\n- A: 100 food, 0 machines\n- B: 90 food, 10 machines\n- C: 70 food, 20 machines\n- D: 40 food, 30 machines\n- E: 0 food, 40 machines\n\n**(a) Opportunity cost of each extra 10 machines**:\n- A → B: 10 food\n- B → C: 20 food\n- C → D: 30 food\n- D → E: 40 food\n\nThe opportunity cost **increases** — this is the **law of increasing opportunity cost**, which gives the PPF its bowed-out shape.\n\n**(b)** Opportunity cost of **one** machine between C and D = 30 ÷ 10 = **3 units of food**.\n\n**(c)** Is the combination 60 food and 20 machines efficient? No — it is **inside** the PPF (point C shows 70 food is possible with 20 machines), so 10 food are being wasted through unemployment or inefficiency.\n\n**(d)** Is 80 food and 30 machines possible? No — it lies **outside** the PPF; it could become possible only with **economic growth** (more resources or better technology), which would **shift the PPF outward**.\n\n**Economic growth and the PPF**:\n- **Outward shift** of the whole curve: increase in resources (labour force growth, capital accumulation, discovery of minerals) or improved technology affecting both goods.\n- **Biased shift**: technology improving only one sector (e.g. better seeds raise food output) shifts the curve outward more along the food axis.\n- **Inward shift**: war, natural disasters, epidemics or emigration of skilled workers destroy resources.\n- Choosing more **capital goods** today (point D rather than B) means less consumption now but **faster growth** later.\n\n**Exam tip**: always state that the PPF assumes **fixed resources, fixed technology, full employment and two goods**."
+    }
+  ],
+  "examples": [
+    {
+      "question": "Using the table in the note, what is the opportunity cost of moving from C (20 tractors, 70 t) to D (30 tractors, 40 t)?",
+      "solution": "Food given up = 70 − 40 = 30 t for 10 extra tractors.\nOpportunity cost = 30 ÷ 10 = 3 t of food per tractor."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "economics-scarcity-choice-fc1",
+      "front": "Scarcity",
+      "back": "Limited resources relative to unlimited wants."
+    },
+    {
+      "id": "economics-scarcity-choice-fc2",
+      "front": "Opportunity cost",
+      "back": "The next best alternative forgone."
+    },
+    {
+      "id": "economics-scarcity-choice-fc3",
+      "front": "PPF",
+      "back": "Curve showing maximum output combinations of two goods."
+    },
+    {
+      "id": "economics-scarcity-choice-fc4",
+      "front": "Point inside the PPF",
+      "back": "Inefficient use or unemployment of resources."
+    },
+    {
+      "id": "economics-scarcity-choice-fc5",
+      "front": "Outward shift of the PPF",
+      "back": "Economic growth."
+    },
+    {
+      "id": "economics-scarcity-choice-fc6",
+      "front": "Three basic economic questions",
+      "back": "What, how, and for whom to produce."
+    },
+    {
+      "id": "economics-scarcity-choice-fc7",
+      "front": "Why the PPF is concave",
+      "back": "Increasing opportunity cost."
+    },
+    {
+      "id": "economics-scarcity-choice-fc8",
+      "front": "Free good",
+      "back": "A good with no opportunity cost (e.g. air)."
+    },
+    {
+      "id": "economics-scarcity-choice-fc9",
+      "front": "Economic good",
+      "back": "A scarce good with an opportunity cost."
+    },
+    {
+      "id": "economics-scarcity-choice-fc10",
+      "front": "Effect of war on the PPF",
+      "back": "Shifts it inward."
+    },
+    {
+      "id": "economics-scarcity-choice-fc11",
+      "front": "Technology improves for one good only",
+      "back": "PPF rotates outward on that good's axis."
+    },
+    {
+      "id": "economics-scarcity-choice-fc12",
+      "front": "Movement along a PPF",
+      "back": "Reallocation of resources between goods."
+    }
+  ],
+  "questions": [
+    {
+      "text": "The opportunity cost of attending university is:",
+      "options": {
+        "A": "the tuition only",
+        "B": "nothing",
+        "C": "the cost of books only",
+        "D": "the best alternative given up, such as earnings from work"
+      },
+      "answer": "D",
+      "explanation": "Next best alternative.",
+      "id": "economics-scarcity-choice-q1"
+    },
+    {
+      "text": "A point outside the PPF is:",
+      "options": {
+        "A": "efficient",
+        "B": "inefficient",
+        "C": "unattainable with current resources",
+        "D": "the equilibrium"
+      },
+      "answer": "C",
+      "explanation": "Beyond capacity.",
+      "id": "economics-scarcity-choice-q2"
+    },
+    {
+      "text": "Which causes the PPF to shift outward?",
+      "options": {
+        "A": "Improvement in technology",
+        "B": "Unemployment",
+        "C": "War destroying factories",
+        "D": "Inflation"
+      },
+      "answer": "A",
+      "explanation": "Growth.",
+      "id": "economics-scarcity-choice-q3"
+    },
+    {
+      "text": "Scarcity exists because:",
+      "options": {
+        "A": "goods are expensive",
+        "B": "people are poor",
+        "C": "wants are unlimited and resources are limited",
+        "D": "markets fail"
+      },
+      "answer": "C",
+      "explanation": "Basic economic problem.",
+      "id": "economics-scarcity-choice-q4"
+    },
+    {
+      "text": "A concave PPF shows:",
+      "options": {
+        "A": "constant opportunity cost",
+        "B": "increasing opportunity cost",
+        "C": "zero opportunity cost",
+        "D": "decreasing scarcity"
+      },
+      "answer": "B",
+      "explanation": "Bowed outward.",
+      "id": "economics-scarcity-choice-q5"
+    },
+    {
+      "text": "If moving from 10 to 20 tractors reduces food from 90 t to 70 t, the opportunity cost per tractor is:",
+      "options": {
+        "A": "1 t",
+        "B": "2 t",
+        "C": "7 t",
+        "D": "20 t"
+      },
+      "answer": "B",
+      "explanation": "20/10.",
+      "id": "economics-scarcity-choice-q6"
+    },
+    {
+      "text": "Which is a free good?",
+      "options": {
+        "A": "Sunlight",
+        "B": "Bread",
+        "C": "Electricity",
+        "D": "Clean bottled water"
+      },
+      "answer": "A",
+      "explanation": "No opportunity cost.",
+      "id": "economics-scarcity-choice-q7"
+    },
+    {
+      "text": "Mass emigration of skilled workers would shift the PPF:",
+      "options": {
+        "A": "outward",
+        "B": "not at all",
+        "C": "only along",
+        "D": "inward"
+      },
+      "answer": "D",
+      "explanation": "Fewer resources.",
+      "id": "economics-scarcity-choice-q8"
+    },
+    {
+      "text": "An improvement in technology only for food production causes the PPF to:",
+      "options": {
+        "A": "shift inward",
+        "B": "rotate outward on the food axis",
+        "C": "stay the same",
+        "D": "become straight"
+      },
+      "answer": "B",
+      "explanation": "Rotation.",
+      "id": "economics-scarcity-choice-q9"
+    },
+    {
+      "text": "A 'free' government school is:",
+      "options": {
+        "A": "free to society",
+        "B": "a free good",
+        "C": "not free to society because resources have alternative uses",
+        "D": "costless"
+      },
+      "answer": "C",
+      "explanation": "Opportunity cost exists.",
+      "id": "economics-scarcity-choice-q10"
+    },
+    {
+      "id": "economics-scarcity-choice-q11",
+      "text": "The value of the next best alternative given up when making a choice is called",
+      "options": {
+        "A": "Sunk cost",
+        "B": "Opportunity cost",
+        "C": "Marginal cost",
+        "D": "Fixed cost"
+      },
+      "answer": "B",
+      "explanation": "Opportunity cost is the best alternative forgone."
+    },
+    {
+      "id": "economics-scarcity-choice-q12",
+      "text": "Points inside a production possibility frontier (PPF) show",
+      "options": {
+        "A": "Unattainable output",
+        "B": "Efficient output",
+        "C": "Unemployed or inefficiently used resources",
+        "D": "Economic growth"
+      },
+      "answer": "C",
+      "explanation": "Inside the PPF, more of one good could be made without giving up any of the other."
+    },
+    {
+      "id": "economics-scarcity-choice-q13",
+      "text": "An outward shift of the whole production possibility frontier shows",
+      "options": {
+        "A": "Economic growth",
+        "B": "Rising unemployment",
+        "C": "Inefficiency",
+        "D": "A fall in resources"
+      },
+      "answer": "A",
+      "explanation": "More resources or better technology let the economy produce more of both goods."
+    }
+  ]
+}

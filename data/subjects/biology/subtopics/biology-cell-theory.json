@@ -1,0 +1,232 @@
+{
+  "id": "biology-cell-theory",
+  "summary": "What a cell is and the cell theory.",
+  "keyPoints": [
+    "The cell is the basic structural and functional unit of life.",
+    "Cell theory: all living things are made of cells; the cell is the basic unit of life; all cells come from pre-existing cells.",
+    "Schleiden (plants, 1838) and Schwann (animals, 1839) proposed that living things are made of cells; Virchow (1855) added that cells come from cells.",
+    "Cells vary greatly in size and shape, related to their function.",
+    "Unicellular organisms consist of one cell; multicellular organisms have many specialised cells."
+  ],
+  "notes": [
+    {
+      "heading": "Cell theory",
+      "body": "1. All organisms are made of one or more cells.\n2. The cell is the smallest unit that can carry out all life processes.\n3. New cells arise only from division of existing cells ('omnis cellula e cellula').\nModern additions: cells contain hereditary material (DNA) passed on during division, and all cells have similar basic chemistry."
+    },
+    {
+      "heading": "Size and shape",
+      "body": "Most cells are microscopic (10–100 μm). Nerve cells are long to carry impulses; red blood cells are biconcave discs to carry oxygen; root hair cells have long extensions to absorb water. Small size gives a large surface area to volume ratio for exchange of materials."
+    },
+    {
+      "heading": "Development of the cell theory",
+      "body": "- **Robert Hooke (1665)**: saw box-like compartments in cork and called them 'cells'.\n- **Leeuwenhoek (1670s)**: saw living single cells (bacteria, protists).\n- **Matthias Schleiden (1838)**: all plants are made of cells.\n- **Theodor Schwann (1839)**: all animals are made of cells.\n- **Rudolf Virchow (1855)**: 'Omnis cellula e cellula' — all cells come from pre-existing cells.\n\n**Modern cell theory** adds:\n- Cells contain hereditary material (DNA) passed on during division.\n- All cells have basically the same chemical composition.\n- Energy flow (metabolism) occurs within cells."
+    },
+    {
+      "heading": "Why cells are small: surface area to volume ratio",
+      "body": "As a cell grows, its **volume increases faster than its surface area**.\n- Cube of side 1 µm: SA = 6, V = 1 → SA:V = **6 : 1**\n- Side 2 µm: SA = 24, V = 8 → **3 : 1**\n- Side 4 µm: SA = 96, V = 64 → **1.5 : 1**\n\nA large cell would not get enough oxygen and nutrients through its membrane, or remove wastes fast enough. So cells stay small, **divide**, or have special shapes (flattened, long and thin, folded membranes like **microvilli**) to increase SA:V.\n\nTypical sizes: bacteria 1–5 µm; animal cells 10–30 µm; plant cells 10–100 µm; human egg ~100 µm; some nerve cells over 1 m long."
+    },
+    {
+      "heading": "The three principles and their evidence",
+      "body": "The modern **cell theory** states:\n1. **All living organisms are made of one or more cells.**\n2. **The cell is the basic unit of structure and function** in living things.\n3. **All cells arise from pre-existing cells** by cell division.\n\nModern additions: cells contain hereditary information (DNA) passed on during division; all cells have basically the same chemical composition; energy flow (metabolism) occurs within cells.\n\n**Evidence**:\n- Microscopes reveal cells in every organism examined — from bacteria to whales.\n- Single cells can carry out all life processes (an *Amoeba* feeds, moves, excretes and reproduces).\n- New cells have only ever been seen forming by division; Pasteur's experiments showed life does not arise spontaneously.\n\n**Exceptions and challenges**:\n- **Viruses** are not cells.\n- **Striated muscle fibres** and some fungal hyphae have many nuclei in one continuous cell (multinucleate).\n- **Red blood cells** in mammals lose their nucleus.\n- The very **first cell** must have arisen from non-living matter long ago."
+    },
+    {
+      "heading": "Unicellular and multicellular life",
+      "body": "**Unicellular organisms** (bacteria, *Amoeba*, *Paramecium*, yeast) perform every function within one cell. They have a large surface area to volume ratio, so diffusion supplies their needs.\n\n**Multicellular organisms** have many cells that **specialise** (differentiate) for particular jobs, organised into tissues, organs and organ systems. Advantages: larger size, longer life, and **division of labour**; disadvantage: cells depend on each other and need transport systems.\n\n**Colonial organisms** (e.g. *Volvox*) are between the two: many similar cells living together, with a little specialisation.\n\n**Cell specialisation examples**:\n- Red blood cell — biconcave, no nucleus, full of haemoglobin → carries oxygen.\n- Nerve cell — long axon → carries impulses quickly over long distances.\n- Sperm — tail and many mitochondria → swims to the egg.\n- Root hair cell — long extension → large surface for absorbing water and minerals.\n- Palisade cell — packed with chloroplasts → photosynthesis.\n\n**Stem cells** are unspecialised cells that can divide and become different cell types; they are found in embryos and in adult bone marrow, and are used in research and treatments such as bone-marrow transplants."
+    },
+    {
+      "heading": "Cell size calculations",
+      "body": "Most cells are microscopic: bacteria 1–5 µm, typical animal cells 10–30 µm, plant cells 20–100 µm. Some are large: a chicken egg yolk (one cell), nerve cells over 1 m long in humans.\n\n**Surface area to volume ratio (SA:V)** for a cube of side L: SA = 6L², V = L³, so SA:V = 6/L.\n- 1 cm cube: 6 : 1. 2 cm cube: 24 : 8 = 3 : 1. 4 cm cube: 96 : 64 = 1.5 : 1.\n- As size increases, **SA:V decreases** — the surface becomes too small to supply the volume by diffusion.\n\nThis explains why cells divide rather than grow indefinitely, why large organisms need specialised exchange surfaces (lungs, gills, villi, root hairs) and transport systems (blood, xylem, phloem), and why small mammals lose heat faster than large ones.\n\n**Ways to increase SA:V**: flattened shapes (leaves, red blood cells), folding (villi, microvilli, alveoli), long thin extensions (root hairs).\n\n**Example**: cell of image width 30 mm seen at ×1 000 → actual size 30 µm."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-cell-theory-fc1",
+      "front": "Cell",
+      "back": "The basic structural and functional unit of life."
+    },
+    {
+      "id": "biology-cell-theory-fc2",
+      "front": "Three parts of cell theory",
+      "back": "All living things are made of cells; the cell is the basic unit of life; cells come from existing cells."
+    },
+    {
+      "id": "biology-cell-theory-fc3",
+      "front": "Who added that cells come from cells?",
+      "back": "Rudolf Virchow."
+    },
+    {
+      "id": "biology-cell-theory-fc4",
+      "front": "Schleiden and Schwann",
+      "back": "Proposed that plants and animals are made of cells."
+    },
+    {
+      "id": "biology-cell-theory-fc5",
+      "front": "Why are cells small?",
+      "back": "To keep a large surface area to volume ratio for exchange."
+    },
+    {
+      "id": "biology-cell-theory-fc6",
+      "front": "Unicellular organism",
+      "back": "An organism made of one cell, e.g. Amoeba."
+    },
+    {
+      "id": "biology-cell-theory-fc7",
+      "front": "Who said 'all cells come from cells'?",
+      "back": "Rudolf Virchow (1855)."
+    },
+    {
+      "id": "biology-cell-theory-fc8",
+      "front": "Schleiden studied",
+      "back": "Plant cells."
+    },
+    {
+      "id": "biology-cell-theory-fc9",
+      "front": "Schwann studied",
+      "back": "Animal cells."
+    },
+    {
+      "id": "biology-cell-theory-fc10",
+      "front": "Why cells stay small",
+      "back": "To keep a high surface area to volume ratio."
+    },
+    {
+      "id": "biology-cell-theory-fc11",
+      "front": "SA:V of a 2 µm cube",
+      "back": "3 : 1."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which is part of the cell theory?",
+      "options": {
+        "A": "Cells arise spontaneously",
+        "B": "Viruses are cells",
+        "C": "All cells come from pre-existing cells",
+        "D": "Only animals have cells"
+      },
+      "answer": "C",
+      "explanation": "Virchow's contribution.",
+      "id": "biology-cell-theory-q1"
+    },
+    {
+      "text": "Who studied plant tissues and concluded plants are made of cells?",
+      "options": {
+        "A": "Schleiden",
+        "B": "Schwann",
+        "C": "Virchow",
+        "D": "Hooke"
+      },
+      "answer": "A",
+      "explanation": "Matthias Schleiden, 1838.",
+      "id": "biology-cell-theory-q2"
+    },
+    {
+      "text": "Why do cells stay small?",
+      "options": {
+        "A": "To save energy",
+        "B": "Because DNA is small",
+        "C": "To avoid being eaten",
+        "D": "To keep a large surface area to volume ratio"
+      },
+      "answer": "D",
+      "explanation": "Exchange across the membrane must keep up with the cell's needs.",
+      "id": "biology-cell-theory-q3"
+    },
+    {
+      "text": "Long thin nerve cells show that:",
+      "options": {
+        "A": "all cells are the same",
+        "B": "cells cannot change",
+        "C": "cells are not living",
+        "D": "cell shape relates to function"
+      },
+      "answer": "D",
+      "explanation": "Their length suits carrying impulses.",
+      "id": "biology-cell-theory-q4"
+    },
+    {
+      "text": "The basic unit of life is the:",
+      "options": {
+        "A": "tissue",
+        "B": "cell",
+        "C": "organ",
+        "D": "atom"
+      },
+      "answer": "B",
+      "explanation": "The cell can carry out all life processes.",
+      "id": "biology-cell-theory-q5"
+    },
+    {
+      "text": "Who concluded that all animals are made of cells?",
+      "options": {
+        "A": "Schwann",
+        "B": "Schleiden",
+        "C": "Virchow",
+        "D": "Hooke"
+      },
+      "answer": "A",
+      "explanation": "Schwann.",
+      "id": "biology-cell-theory-q6"
+    },
+    {
+      "text": "As a cell gets larger, its surface area to volume ratio:",
+      "options": {
+        "A": "increases",
+        "B": "stays the same",
+        "C": "decreases",
+        "D": "doubles"
+      },
+      "answer": "C",
+      "explanation": "Volume grows faster.",
+      "id": "biology-cell-theory-q7"
+    },
+    {
+      "text": "The SA:V ratio of a 3 µm cube is:",
+      "options": {
+        "A": "3 : 1",
+        "B": "1 : 1",
+        "C": "6 : 1",
+        "D": "2 : 1"
+      },
+      "answer": "D",
+      "explanation": "54 : 27.",
+      "id": "biology-cell-theory-q8"
+    },
+    {
+      "text": "Which is NOT part of the cell theory?",
+      "options": {
+        "A": "Cells arise spontaneously from non-living matter",
+        "B": "All living things are made of cells",
+        "C": "Cells come from pre-existing cells",
+        "D": "The cell is the basic unit of life"
+      },
+      "answer": "A",
+      "explanation": "Disproved.",
+      "id": "biology-cell-theory-q9"
+    },
+    {
+      "text": "Microvilli on intestinal cells:",
+      "options": {
+        "A": "reduce surface area",
+        "B": "increase surface area",
+        "C": "store fat",
+        "D": "make proteins"
+      },
+      "answer": "B",
+      "explanation": "Absorption.",
+      "id": "biology-cell-theory-q10"
+    },
+    {
+      "id": "biology-cell-theory-q11",
+      "text": "Which of the following statements best states the cell theory?",
+      "options": {
+        "A": "Cells can arise spontaneously from non-living matter",
+        "B": "Only plant cells can perform photosynthesis",
+        "C": "Cells are only found in multicellular organisms",
+        "D": "Cells are the basic unit of life"
+      },
+      "answer": "D",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

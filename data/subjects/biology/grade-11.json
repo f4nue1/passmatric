@@ -1,0 +1,219 @@
+{
+  "subject": "biology",
+  "grade": 11,
+  "book": "Biology Student Textbook, Grade 11 (new curriculum)",
+  "units": [
+    {
+      "number": 1,
+      "title": "Biology and Technology",
+      "sections": [
+        {
+          "number": "1.1",
+          "title": "Learning from Nature"
+        },
+        {
+          "number": "1.2",
+          "title": "Biology and Technology"
+        },
+        {
+          "number": "1.3",
+          "title": "Impacts of Biology and Technology on Society and the Natural World"
+        },
+        {
+          "number": "1.4",
+          "title": "Ethical Issues in Biology"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Animals",
+      "sections": [
+        {
+          "number": "2.1",
+          "title": "Characteristics of Animals"
+        },
+        {
+          "number": "2.2",
+          "title": "Invertebrates and Vertebrates"
+        },
+        {
+          "number": "2.3",
+          "title": "Reproduction in Animals"
+        },
+        {
+          "number": "2.4",
+          "title": "Economic Importance of Animals (Insects)"
+        },
+        {
+          "number": "2.5",
+          "title": "Animal Behaviour"
+        },
+        {
+          "number": "2.6",
+          "title": "Homeostasis in Animals"
+        },
+        {
+          "number": "2.7",
+          "title": "Renowned Zoologists in Ethiopia"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Enzymes",
+      "sections": [
+        {
+          "number": "3.1",
+          "title": "What Are Enzymes?"
+        },
+        {
+          "number": "3.2",
+          "title": "Properties and Functions of Enzymes"
+        },
+        {
+          "number": "3.3",
+          "title": "Protein Structures"
+        },
+        {
+          "number": "3.4",
+          "title": "Enzyme–Substrate Models"
+        },
+        {
+          "number": "3.5",
+          "title": "Enzyme Regulation"
+        },
+        {
+          "number": "3.6",
+          "title": "Types of Enzymes"
+        },
+        {
+          "number": "3.7",
+          "title": "Factors Affecting Enzyme Action"
+        },
+        {
+          "number": "3.8",
+          "title": "Enzyme Kinetics"
+        },
+        {
+          "number": "3.9",
+          "title": "Application of Enzymes in Industries"
+        },
+        {
+          "number": "3.10",
+          "title": "Malting in Ethiopian Traditional Beverages"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Genetics",
+      "sections": [
+        {
+          "number": "4.1",
+          "title": "The Genetic Materials"
+        },
+        {
+          "number": "4.2",
+          "title": "Structure and Function of DNA and RNA"
+        },
+        {
+          "number": "4.3",
+          "title": "The Process of Cell Division"
+        },
+        {
+          "number": "4.4",
+          "title": "Protein Synthesis"
+        },
+        {
+          "number": "4.5",
+          "title": "Mendelian Inheritance"
+        },
+        {
+          "number": "4.6",
+          "title": "Sex Determination"
+        },
+        {
+          "number": "4.7",
+          "title": "Non-Mendelian Inheritance"
+        },
+        {
+          "number": "4.8",
+          "title": "Human Pedigree Analysis"
+        },
+        {
+          "number": "4.9",
+          "title": "Genetic Disorders"
+        },
+        {
+          "number": "4.10",
+          "title": "Genetic Testing and Counselling"
+        },
+        {
+          "number": "4.11",
+          "title": "Gene Therapy"
+        },
+        {
+          "number": "4.12",
+          "title": "Breeding"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "The Human Body Systems",
+      "sections": [
+        {
+          "number": "5.1",
+          "title": "The Human Musculoskeletal System"
+        },
+        {
+          "number": "5.2",
+          "title": "The Reproductive System"
+        },
+        {
+          "number": "5.3",
+          "title": "Harmful Traditional Practices"
+        },
+        {
+          "number": "5.4",
+          "title": "Family Planning"
+        },
+        {
+          "number": "5.5",
+          "title": "Effects of Alcohol, Khat, Cannabis and Other Drugs on STIs and Unwanted Pregnancy"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Population and Natural Resources",
+      "sections": [
+        {
+          "number": "6.1",
+          "title": "Population"
+        },
+        {
+          "number": "6.2",
+          "title": "Natural Resources"
+        },
+        {
+          "number": "6.3",
+          "title": "Conservation of Natural Resources in Ethiopia"
+        },
+        {
+          "number": "6.4",
+          "title": "Impact of Traffic Accidents on Wild and Domestic Animals"
+        },
+        {
+          "number": "6.5",
+          "title": "Impact of Human Activities on the Environment"
+        },
+        {
+          "number": "6.6",
+          "title": "Indigenous Conservation Practices in Ethiopia"
+        }
+      ]
+    }
+  ]
+}

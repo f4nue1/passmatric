@@ -1,0 +1,289 @@
+{
+  "id": "physics-thermal-expansion",
+  "summary": "How solids, liquids and gases expand when heated, the anomalous expansion of water, and practical effects.",
+  "keyPoints": [
+    "Most substances expand when heated because their particles vibrate more and move further apart.",
+    "Linear expansion: ΔL = αL₀ΔT, where α is the coefficient of linear expansion.",
+    "Area expansion coefficient β ≈ 2α; volume expansion coefficient γ ≈ 3α.",
+    "Water contracts from 0 °C to 4 °C and is densest at 4 °C (anomalous expansion), so lakes freeze from the top.",
+    "Allowances for expansion: gaps in railway lines, expansion joints in bridges, loose power lines in summer."
+  ],
+  "notes": [
+    {
+      "heading": "Expansion of solids",
+      "body": "ΔL = αL₀ΔT. Example: a 100 m steel rail (α = 1.2 × 10⁻⁵ /°C) warming by 30 °C grows by 100 × 1.2 × 10⁻⁵ × 30 = 0.036 m = 3.6 cm.\n\nBimetallic strip: two metals with different α bonded together bend when heated, with the metal that expands more on the outside. Used in thermostats, fire alarms and flashers."
+    },
+    {
+      "heading": "Liquids and gases",
+      "body": "Liquids expand more than solids; gases expand much more than liquids. When a liquid in a flask is heated, the level first drops a little (the glass expands first) then rises (apparent expansion)."
+    },
+    {
+      "heading": "Anomalous expansion of water",
+      "body": "Between 0 °C and 4 °C water contracts when heated. Water is densest at 4 °C. In cold weather the 4 °C water sinks to the bottom of a lake and ice forms on top, insulating the water below so fish survive. Water expanding as it freezes can burst pipes and crack rocks."
+    },
+    {
+      "heading": "Effects and uses",
+      "body": "Problems: rails buckling, bridges cracking, glass breaking when hot water is poured in. Solutions: gaps, rollers, expansion joints. Uses: fitting metal tyres on wheels, loosening tight lids with hot water, thermostats."
+    },
+    {
+      "heading": "Expansion calculations",
+      "body": "**Linear expansion**: ΔL = **αL₀ΔT**, where α = coefficient of linear expansion (per °C or K).\n- Steel α ≈ 12 × 10⁻⁶ /°C; aluminium 23 × 10⁻⁶; brass 19 × 10⁻⁶; glass 9 × 10⁻⁶; Pyrex 3 × 10⁻⁶; invar ~1 × 10⁻⁶.\n- **Area expansion**: ΔA = βA₀ΔT with **β ≈ 2α**.\n- **Volume expansion**: ΔV = γV₀ΔT with **γ ≈ 3α**.\n\nExample: a 100 m steel railway section heated from 10°C to 40°C:\nΔL = 12 × 10⁻⁶ × 100 × 30 = **0.036 m = 3.6 cm** → gaps are left between rails.\n\n**Liquids**: only volume expansion; real expansion = apparent expansion + expansion of the container.\n\n**Gases** expand much more: at constant pressure V/T is constant (Charles's law) — γ ≈ 1/273 per °C.\n\n**Hole in a plate**: a hole **expands** just as if it were filled with the same material.\n\n**Bimetallic strip**: two metals with different α bonded together bend when heated, with the metal of **higher α on the outside of the curve** — used in thermostats (irons, kettles, fire alarms, flashing indicators)."
+    },
+    {
+      "heading": "Linear, area and volume expansion with examples",
+      "body": "**Linear expansion**: ΔL = **αL₀Δθ**, where α is the **linear expansivity** (per °C or per K).\n- Typical α: invar 1 × 10⁻⁶; glass (ordinary) 9 × 10⁻⁶; Pyrex 3 × 10⁻⁶; steel/iron 12 × 10⁻⁶; copper 17 × 10⁻⁶; brass 19 × 10⁻⁶; aluminium 24 × 10⁻⁶ /°C.\n\n**Example 1 — railway**: a 25 m steel rail is laid at 15°C. On a 45°C day: ΔL = 12 × 10⁻⁶ × 25 × 30 = **9 mm** — so gaps (or special expansion joints) are needed. The Addis Ababa–Djibouti railway uses long welded rails that are pre-stressed so they don't buckle.\n\n**Example 2 — bridge**: a 200 m steel bridge experiences a 40°C range: ΔL = 12 × 10⁻⁶ × 200 × 40 ≈ **9.6 cm** — handled with expansion joints and rollers at one end.\n\n**Area expansion**: ΔA = βA₀Δθ with **β ≈ 2α**. **Volume expansion**: ΔV = γV₀Δθ with **γ ≈ 3α** (for solids).\n- Example: a steel ball of volume 100 cm³ heated by 100°C: ΔV = 36 × 10⁻⁶ × 100 × 100 = **0.36 cm³**.\n- **A hole expands** as if it were made of the material — heating a metal plate makes the hole in it larger. A tight metal lid on a glass jar can be loosened by running hot water over it (metal expands more than glass).\n\n**Liquids** expand much more than solids (water γ ≈ 2 × 10⁻⁴ /°C near room temperature; petrol about 10 × 10⁻⁴ /°C). **Apparent expansion** of a liquid in a container = real expansion − expansion of the container. Petrol tanks should not be filled to the brim on hot days."
+    },
+    {
+      "heading": "Bimetallic strips and the anomalous behaviour of water explained",
+      "body": "**Bimetallic strip**: two metals with different expansivities (e.g. brass and invar, or brass and iron) riveted together. When heated, the metal that expands more (brass) ends up on the **outside of the curve**; when cooled, the strip bends the other way.\n\n**Uses**:\n- **Thermostats** in electric irons, kettles, ovens, water heaters, incubators and fridges: the strip bends away to break the circuit at the set temperature and reconnects when it cools; a screw adjusts the setting.\n- **Fire alarms**: the strip bends to close a circuit and ring a bell.\n- **Flashing indicator lights** in older vehicles.\n- **Dial thermometers** (coiled strips).\n- **Circuit breakers**: a strip heated by an excessive current bends and trips the switch.\n\n**Anomalous expansion of water**: as water cools from room temperature it contracts normally until **4°C**, where it reaches its **maximum density (1 000 kg/m³)**. From 4°C to 0°C it **expands**, and on freezing it expands by about **9%** (ice density ≈ 917 kg/m³).\n\n**Consequences**:\n- **Lakes freeze from the top down**: water at 4°C (densest) sinks to the bottom; colder water and ice float on top. The ice insulates the water below, so fish and other aquatic life survive in the 4°C water at the bottom.\n- **Burst water pipes** in freezing weather, and **weathering of rocks** (frost shattering) as water in cracks freezes and expands — this happens on the cold peaks of the Simien and Bale mountains.\n- Ice floats on drinks and icebergs float in the sea.\n\n**Why?** In ice, hydrogen bonds hold water molecules in an open hexagonal lattice that takes more space than the liquid."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Linear expansion",
+      "formula": "ΔL = α L₀ ΔT",
+      "where": ""
+    },
+    {
+      "name": "Volume expansion",
+      "formula": "ΔV = γ V₀ ΔT, γ ≈ 3α",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "A brass rod is 2.000 m long at 20°C. How long is it at 120°C? (α = 19 × 10⁻⁶ /°C)",
+      "solution": "ΔL = 19 × 10⁻⁶ × 2.000 × 100 = 0.0038 m. New length = 2.0038 m."
+    },
+    {
+      "question": "An aluminium cube of volume 1 000 cm³ is heated by 50°C. Find the increase in volume. (α = 23 × 10⁻⁶ /°C)",
+      "solution": "γ ≈ 3α = 69 × 10⁻⁶. ΔV = 69 × 10⁻⁶ × 1 000 × 50 = 3.45 cm³."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-thermal-expansion-fc1",
+      "front": "Linear expansion formula",
+      "back": "ΔL = αL₀ΔT."
+    },
+    {
+      "id": "physics-thermal-expansion-fc2",
+      "front": "Relation between β, γ and α",
+      "back": "β ≈ 2α, γ ≈ 3α."
+    },
+    {
+      "id": "physics-thermal-expansion-fc3",
+      "front": "Temperature at which water is densest",
+      "back": "4 °C."
+    },
+    {
+      "id": "physics-thermal-expansion-fc4",
+      "front": "Why do lakes freeze from the top?",
+      "back": "Water is densest at 4 °C so it sinks; colder water and ice stay on top."
+    },
+    {
+      "id": "physics-thermal-expansion-fc5",
+      "front": "Bimetallic strip",
+      "back": "Two metals with different expansion bonded together; bends when heated."
+    },
+    {
+      "id": "physics-thermal-expansion-fc6",
+      "front": "Why are gaps left between railway lines?",
+      "back": "To allow for expansion in hot weather."
+    },
+    {
+      "id": "physics-thermal-expansion-fc7",
+      "front": "Order of expansion: solids, liquids, gases",
+      "back": "Gases expand most, then liquids, then solids."
+    },
+    {
+      "id": "physics-thermal-expansion-fc8",
+      "front": "Volume expansion coefficient",
+      "back": "γ ≈ 3α."
+    },
+    {
+      "id": "physics-thermal-expansion-fc9",
+      "front": "Why railway lines have gaps",
+      "back": "To allow expansion on hot days."
+    },
+    {
+      "id": "physics-thermal-expansion-fc10",
+      "front": "Bimetallic strip bends toward",
+      "back": "The metal with the lower expansion (higher α on the outside)."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A 50 m steel bridge (α = 1.2 × 10⁻⁵ /°C) warms by 20 °C. How much does it expand?",
+      "options": {
+        "A": "1.2 mm",
+        "B": "12 mm",
+        "C": "1.2 cm",
+        "D": "12 cm"
+      },
+      "answer": "C",
+      "explanation": "ΔL = 50 × 1.2 × 10⁻⁵ × 20 = 0.012 m = 1.2 cm.",
+      "id": "physics-thermal-expansion-q1"
+    },
+    {
+      "text": "When a bimetallic strip of brass and iron is heated, it bends with:",
+      "options": {
+        "A": "iron on the outside",
+        "B": "no bending",
+        "C": "both metals contracting",
+        "D": "brass on the outside"
+      },
+      "answer": "D",
+      "explanation": "Brass expands more, so it forms the longer, outer side of the curve.",
+      "id": "physics-thermal-expansion-q2"
+    },
+    {
+      "text": "Water has its maximum density at:",
+      "options": {
+        "A": "0 °C",
+        "B": "4 °C",
+        "C": "100 °C",
+        "D": "−4 °C"
+      },
+      "answer": "B",
+      "explanation": "This is the anomalous expansion of water.",
+      "id": "physics-thermal-expansion-q3"
+    },
+    {
+      "text": "Why do water pipes sometimes burst in freezing weather?",
+      "options": {
+        "A": "Water expands on freezing",
+        "B": "Water contracts on freezing",
+        "C": "Pipes expand in cold",
+        "D": "Pressure drops"
+      },
+      "answer": "A",
+      "explanation": "Ice takes up more volume than the water it formed from.",
+      "id": "physics-thermal-expansion-q4"
+    },
+    {
+      "text": "If α for a metal is 2 × 10⁻⁵ /°C, its volume expansion coefficient is about:",
+      "options": {
+        "A": "6 × 10⁻⁵ /°C",
+        "B": "2 × 10⁻⁵ /°C",
+        "C": "4 × 10⁻⁵ /°C",
+        "D": "8 × 10⁻⁵ /°C"
+      },
+      "answer": "A",
+      "explanation": "γ ≈ 3α = 6 × 10⁻⁵ /°C.",
+      "id": "physics-thermal-expansion-q5"
+    },
+    {
+      "text": "A 10 m steel bar (α = 12 × 10⁻⁶ /°C) heated by 50°C expands by:",
+      "options": {
+        "A": "0.6 mm",
+        "B": "6 mm",
+        "C": "60 mm",
+        "D": "6 cm"
+      },
+      "answer": "B",
+      "explanation": "12e-6 × 10 × 50 = 0.006 m.",
+      "id": "physics-thermal-expansion-q6"
+    },
+    {
+      "text": "When a metal plate with a hole is heated, the hole:",
+      "options": {
+        "A": "shrinks",
+        "B": "stays the same",
+        "C": "closes",
+        "D": "gets larger"
+      },
+      "answer": "D",
+      "explanation": "Expands like the material.",
+      "id": "physics-thermal-expansion-q7"
+    },
+    {
+      "text": "If α for a solid is 10 × 10⁻⁶ /°C, its volume coefficient is about:",
+      "options": {
+        "A": "30 × 10⁻⁶",
+        "B": "10 × 10⁻⁶",
+        "C": "20 × 10⁻⁶",
+        "D": "3.3 × 10⁻⁶"
+      },
+      "answer": "A",
+      "explanation": "3α.",
+      "id": "physics-thermal-expansion-q8"
+    },
+    {
+      "text": "A bimetallic strip is used in a:",
+      "options": {
+        "A": "barometer",
+        "B": "hydrometer",
+        "C": "transformer",
+        "D": "thermostat"
+      },
+      "answer": "D",
+      "explanation": "Switch.",
+      "id": "physics-thermal-expansion-q9"
+    },
+    {
+      "text": "Pyrex glassware cracks less on heating because it has:",
+      "options": {
+        "A": "high α",
+        "B": "low α",
+        "C": "high density",
+        "D": "high conductivity"
+      },
+      "answer": "B",
+      "explanation": "Little expansion.",
+      "id": "physics-thermal-expansion-q10"
+    },
+    {
+      "text": "Electric cables are left sagging in summer installation so that in winter they:",
+      "options": {
+        "A": "expand",
+        "B": "conduct better",
+        "C": "contract without snapping",
+        "D": "absorb heat"
+      },
+      "answer": "C",
+      "explanation": "Contraction.",
+      "id": "physics-thermal-expansion-q11"
+    },
+    {
+      "id": "physics-thermal-expansion-q12",
+      "text": "Two metal spheres of the same material and diameter, one solid and one hollow, are heated by the same amount. Then:",
+      "options": {
+        "A": "They stay the same size as each other.",
+        "B": "The solid one becomes heavier and the hollow one lighter.",
+        "C": "The hollow one becomes bigger.",
+        "D": "The solid one becomes bigger."
+      },
+      "answer": "A",
+      "explanation": "A hollow object expands exactly as if it were solid.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-thermal-expansion-q13",
+      "text": "Most solids expand upon heating, which one of the following statements correctly describe the phenomena?",
+      "options": {
+        "A": "Increase in temperature decreases the vibrational kinetic energy and increases the amplitude of the atoms constituting the solid.",
+        "B": "Increase in temperature increases the vibrational kinetic energy and decreases the amplitude of the atoms constituting the solid.",
+        "C": "Increase in temperature increases the vibrational kinetic energy and amplitude of the atoms constituting the solid.",
+        "D": "Increase in temperature decreases the vibrational kinetic energy and amplitude of the atoms constituting the solid."
+      },
+      "answer": "C",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-thermal-expansion-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q25.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

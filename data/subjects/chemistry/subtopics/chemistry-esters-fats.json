@@ -1,0 +1,249 @@
+{
+  "id": "chemistry-esters-fats",
+  "summary": "Esters, fats and oils: formation, naming, hydrolysis, saponification, and soaps and detergents.",
+  "keyPoints": [
+    "Esters (R–COO–R') form from a carboxylic acid and an alcohol; they often smell fruity.",
+    "Naming: alkyl part from the alcohol + -oate from the acid (ethyl ethanoate).",
+    "Hydrolysis of esters: acid-catalysed (reversible) or base-catalysed (saponification, irreversible).",
+    "Fats and oils are triglycerides: esters of glycerol and three fatty acids. Fats are saturated and solid; oils are unsaturated and liquid.",
+    "Soap is the sodium or potassium salt of a fatty acid, made by boiling fat with NaOH."
+  ],
+  "notes": [
+    {
+      "heading": "Esters",
+      "body": "Uses: flavourings, perfumes, solvents. Example: pentyl ethanoate smells of bananas."
+    },
+    {
+      "heading": "Fats and oils",
+      "body": "Saturated fats (butter, animal fat) are solid at room temperature; unsaturated oils (sunflower, niger seed oil) are liquid. Hydrogenation turns oils into margarine. Iodine value measures unsaturation."
+    },
+    {
+      "heading": "Soaps and detergents",
+      "body": "Saponification: fat + 3NaOH → glycerol + 3 sodium salts of fatty acids (soap).\nA soap anion has a hydrophilic (water-loving) ionic head and a hydrophobic (water-hating) hydrocarbon tail. The tails dissolve grease; the heads keep the droplets (micelles) suspended in water.\nIn hard water (Ca²⁺, Mg²⁺) soap forms scum. Synthetic detergents (sulphonates) do not form scum but some are not biodegradable and phosphate builders cause eutrophication."
+    },
+    {
+      "heading": "Naming esters and their uses",
+      "body": "**Esters** (R–COO–R') are formed from a carboxylic acid and an alcohol.\n**Naming**: alcohol part first (as an alkyl group), then the acid part ending in **-oate**.\n- Ethanoic acid + ethanol → **ethyl ethanoate** CH₃COOC₂H₅ (nail varnish remover, glue solvent).\n- Ethanoic acid + methanol → methyl ethanoate.\n- Methanoic acid + propanol → propyl methanoate.\n- Butanoic acid + ethanol → ethyl butanoate (pineapple).\n- Ethanoic acid + pentanol → pentyl ethanoate (banana).\n- Octyl ethanoate (orange).\n\n**Properties**: pleasant, **fruity smells**; volatile; less soluble in water than acids/alcohols (no –OH for H-bonding between molecules).\n\n**Hydrolysis** (reverse of esterification):\n- **Acid hydrolysis**: ester + water ⇌ acid + alcohol (reversible).\n- **Base hydrolysis (saponification)**: ester + NaOH → **carboxylate salt** + alcohol (goes to completion).\n\n**Uses**: flavourings and perfumes, solvents, plasticisers, **polyesters** (Terylene/PET bottles and fabrics), aspirin (an ester)."
+    },
+    {
+      "heading": "Fats, oils and soap making",
+      "body": "**Fats and oils** are **triglycerides** — esters of **glycerol** (propane-1,2,3-triol) with **three fatty acids**.\n- **Saturated fats** (no C=C): solid at room temperature; mostly animal (butter, *kibe*, tallow); linked to heart disease.\n- **Unsaturated oils** (C=C): liquid; plant sources (sunflower, *noug* niger seed, sesame, linseed). Unsaturation test: decolourise bromine water.\n- **Hydrogenation** (H₂, Ni catalyst) converts oils into semi-solid **margarine**; partial hydrogenation can form unhealthy **trans fats**.\n\n**Soap making (saponification)**: fat/oil + NaOH (or KOH for soft soap) → **soap (sodium salt of a fatty acid)** + glycerol. Adding salt (NaCl) makes the soap precipitate ('salting out').\n\n**How soap cleans**: soap ions have a **hydrophilic (water-loving) ionic head** (–COO⁻Na⁺) and a **hydrophobic (water-hating) hydrocarbon tail**. Tails dissolve in grease; heads face the water → **micelles** form, lifting grease off the surface.\n\n**Hard water** (Ca²⁺, Mg²⁺) forms **scum** with soap. **Synthetic detergents** (sulfonates) work in hard water but some are not biodegradable and phosphates in detergents cause eutrophication."
+    },
+    {
+      "heading": "Hydrolysis of esters, saponification and hard water",
+      "body": "**Ester hydrolysis** (breaking an ester with water) — the reverse of esterification:\n- **Acid hydrolysis** (dilute H₂SO₄ or HCl, reflux): **reversible**, incomplete: CH₃COOC₂H₅ + H₂O ⇌ CH₃COOH + C₂H₅OH.\n- **Alkaline hydrolysis** (NaOH, reflux): **goes to completion** (irreversible) because the acid is converted to its salt: CH₃COOC₂H₅ + NaOH → CH₃COONa + C₂H₅OH.\n\n**Saponification (soap making)**: fats and oils are **triglycerides** — esters of **glycerol (propane-1,2,3-triol)** with three long-chain fatty acids. Boiling with NaOH (or KOH) gives **glycerol** + **soap** (sodium salts of fatty acids, e.g. sodium stearate C₁₇H₃₅COONa).\n- **Lab method**: boil vegetable oil with concentrated NaOH; add **brine** (concentrated salt solution) to 'salt out' the soap, which floats and is collected.\n- **Sodium** soaps are hard (bars); **potassium** soaps are soft (liquid soap, shaving cream).\n- Traditionally soap was made from animal fats and wood ash (which contains K₂CO₃).\n- Ethiopian soap factories use palm oil, tallow and NaOH.\n\n**How soap cleans**: each soap ion has a **hydrophilic** (water-loving) ionic head (–COO⁻Na⁺) and a long **hydrophobic** (water-hating) hydrocarbon tail. Tails dissolve in grease; heads face the water; the grease breaks into tiny droplets (**micelles**) — **emulsification** — that are rinsed away.\n\n**Hard water and soap**: Ca²⁺ and Mg²⁺ ions react with soap to form insoluble **scum** (calcium stearate), wasting soap: 2C₁₇H₃₅COO⁻ + Ca²⁺ → (C₁₇H₃₅COO)₂Ca↓.\n\n**Soapless detergents** (e.g. sodium alkylbenzenesulfonates, made from petroleum): their calcium salts are **soluble**, so they work well in **hard water** and acidic water, and are used in washing powders and dishwashing liquids. Problems: some are **non-biodegradable** (foam on rivers), and phosphate builders cause **eutrophication** of lakes.\n\n**Fats vs oils**: fats (butter, *kibe*, tallow) are solid at room temperature — mostly **saturated** fatty acids; oils (sunflower, niger seed (*nug*), sesame, linseed (*telba*)) are liquid — **unsaturated** (C=C bonds kink the chains, so they pack less tightly). **Hydrogenation** with H₂ and a nickel catalyst at about 150°C turns oils into solid **margarine**.\n\n**Rancidity**: fats go off by hydrolysis (releasing smelly butanoic acid) or oxidation of C=C bonds; antioxidants, refrigeration and airtight containers slow this."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-esters-fats-fc1",
+      "front": "Ester formed from ethanoic acid and methanol",
+      "back": "Methyl ethanoate."
+    },
+    {
+      "id": "chemistry-esters-fats-fc2",
+      "front": "Typical smell of esters",
+      "back": "Fruity/sweet."
+    },
+    {
+      "id": "chemistry-esters-fats-fc3",
+      "front": "Saponification",
+      "back": "Alkaline hydrolysis of a fat/ester to make soap and glycerol."
+    },
+    {
+      "id": "chemistry-esters-fats-fc4",
+      "front": "Triglyceride",
+      "back": "Ester of glycerol with three fatty acids."
+    },
+    {
+      "id": "chemistry-esters-fats-fc5",
+      "front": "Fat vs oil",
+      "back": "Fats: saturated, solid. Oils: unsaturated, liquid at room temperature."
+    },
+    {
+      "id": "chemistry-esters-fats-fc6",
+      "front": "How soap removes grease",
+      "back": "Hydrophobic tails dissolve in grease; hydrophilic heads face water, forming micelles."
+    },
+    {
+      "id": "chemistry-esters-fats-fc7",
+      "front": "Why soap forms scum in hard water",
+      "back": "Ca²⁺ and Mg²⁺ form insoluble salts with soap anions."
+    },
+    {
+      "id": "chemistry-esters-fats-fc8",
+      "front": "Ester from ethanoic acid and ethanol",
+      "back": "Ethyl ethanoate."
+    },
+    {
+      "id": "chemistry-esters-fats-fc9",
+      "front": "Soap head and tail",
+      "back": "Hydrophilic ionic head, hydrophobic hydrocarbon tail."
+    },
+    {
+      "id": "chemistry-esters-fats-fc10",
+      "front": "Why soap forms scum",
+      "back": "Reacts with Ca²⁺/Mg²⁺ in hard water."
+    }
+  ],
+  "questions": [
+    {
+      "text": "The ester formed from propanoic acid and ethanol is:",
+      "options": {
+        "A": "propyl ethanoate",
+        "B": "ethyl propanoate",
+        "C": "ethyl ethanoate",
+        "D": "propyl propanoate"
+      },
+      "answer": "B",
+      "explanation": "Alcohol part (ethyl) first, acid part (propanoate) second.",
+      "id": "chemistry-esters-fats-q1"
+    },
+    {
+      "text": "Boiling a fat with sodium hydroxide produces soap and:",
+      "options": {
+        "A": "glycerol",
+        "B": "ethanol",
+        "C": "ethanoic acid",
+        "D": "glucose"
+      },
+      "answer": "A",
+      "explanation": "Saponification releases glycerol.",
+      "id": "chemistry-esters-fats-q2"
+    },
+    {
+      "text": "Vegetable oils are liquid at room temperature mainly because they are:",
+      "options": {
+        "A": "saturated",
+        "B": "ionic",
+        "C": "unsaturated",
+        "D": "polymers"
+      },
+      "answer": "C",
+      "explanation": "C=C bonds put kinks in the chains.",
+      "id": "chemistry-esters-fats-q3"
+    },
+    {
+      "text": "The part of a soap molecule that dissolves in grease is the:",
+      "options": {
+        "A": "ionic head",
+        "B": "sodium ion",
+        "C": "glycerol",
+        "D": "hydrocarbon tail"
+      },
+      "answer": "D",
+      "explanation": "The non-polar tail is hydrophobic.",
+      "id": "chemistry-esters-fats-q4"
+    },
+    {
+      "text": "Which ions cause hard water?",
+      "options": {
+        "A": "Na⁺ and K⁺",
+        "B": "Cl⁻ and NO₃⁻",
+        "C": "Ca²⁺ and Mg²⁺",
+        "D": "H⁺ and OH⁻"
+      },
+      "answer": "C",
+      "explanation": "They form scum with soap.",
+      "id": "chemistry-esters-fats-q5"
+    },
+    {
+      "text": "The ester formed from propanoic acid and methanol is:",
+      "options": {
+        "A": "methyl propanoate",
+        "B": "propyl methanoate",
+        "C": "methyl ethanoate",
+        "D": "ethyl propanoate"
+      },
+      "answer": "A",
+      "explanation": "Alcohol first.",
+      "id": "chemistry-esters-fats-q6"
+    },
+    {
+      "text": "Esters are known for their:",
+      "options": {
+        "A": "sour taste",
+        "B": "fruity smell",
+        "C": "blue colour",
+        "D": "high melting points"
+      },
+      "answer": "B",
+      "explanation": "Fruity.",
+      "id": "chemistry-esters-fats-q7"
+    },
+    {
+      "text": "Soap is made by heating fat with:",
+      "options": {
+        "A": "HCl",
+        "B": "ethanol",
+        "C": "NaOH",
+        "D": "H₂SO₄"
+      },
+      "answer": "C",
+      "explanation": "Saponification.",
+      "id": "chemistry-esters-fats-q8"
+    },
+    {
+      "text": "The by-product of soap making is:",
+      "options": {
+        "A": "ethanol",
+        "B": "methanol",
+        "C": "water only",
+        "D": "glycerol"
+      },
+      "answer": "D",
+      "explanation": "Glycerol.",
+      "id": "chemistry-esters-fats-q9"
+    },
+    {
+      "text": "Vegetable oils are liquid because they are:",
+      "options": {
+        "A": "saturated",
+        "B": "unsaturated",
+        "C": "ionic",
+        "D": "polymers"
+      },
+      "answer": "B",
+      "explanation": "C=C kinks.",
+      "id": "chemistry-esters-fats-q10"
+    },
+    {
+      "text": "The hydrophobic part of a soap molecule:",
+      "options": {
+        "A": "dissolves in water",
+        "B": "is the ionic head",
+        "C": "dissolves in grease",
+        "D": "reacts with Ca²⁺"
+      },
+      "answer": "C",
+      "explanation": "Tail.",
+      "id": "chemistry-esters-fats-q11"
+    },
+    {
+      "id": "chemistry-esters-fats-q12",
+      "text": "The statement accurately describes the chemical composition of fats?",
+      "options": {
+        "A": "Esters of glycerol with three saturated fatty acids",
+        "B": "Esters of glycerol with one saturated fatty acids.",
+        "C": "Esters of glycerol with three unsaturated fatty acids.",
+        "D": "Esters of glycerol with two fatty acids"
+      },
+      "answer": "A",
+      "explanation": "The official answer key gives C, which looks like a mistake; PassMatric worked out this answer. Fats are esters of glycerol with three fatty acids that are mostly SATURATED, which is why they are solid at room temperature. Oils contain mainly unsaturated fatty acids.",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-esters-fats-q13",
+      "text": "Which of the following is the correct difference between soap and detergent?",
+      "options": {
+        "A": "Soap is better than detergent",
+        "B": "Soap is made from synthetic fats or oils, while detergents are natural.",
+        "C": "Soaps do not work well in hard water, but detergents work better in hard water.",
+        "D": "Both soap and detergent are equally dissolve in water"
+      },
+      "answer": "C",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

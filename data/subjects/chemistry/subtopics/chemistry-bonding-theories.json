@@ -1,0 +1,606 @@
+{
+  "id": "chemistry-bonding-theories",
+  "summary": "Valence bond theory, hybridization, sigma and pi bonds, and an introduction to molecular orbital theory.",
+  "keyPoints": [
+    "Valence bond theory: a bond forms when half-filled atomic orbitals overlap.",
+    "Head-on overlap makes a sigma (σ) bond; sideways overlap of p orbitals makes a pi (π) bond.",
+    "A single bond is σ; a double bond is σ + π; a triple bond is σ + 2π.",
+    "Hybridization: sp (linear, 180°), sp² (trigonal planar, 120°), sp³ (tetrahedral, 109.5°).",
+    "Molecular orbital theory: bonding and antibonding orbitals; bond order = ½(bonding − antibonding electrons)."
+  ],
+  "notes": [
+    {
+      "heading": "Hybridization",
+      "body": "Carbon (2s² 2p²) forms four equal bonds in CH₄ by mixing one s and three p orbitals into four sp³ orbitals.\n• CH₄, NH₃, H₂O: sp³.\n• C₂H₄, BF₃: sp² (one unhybridised p orbital forms the π bond in C=C).\n• C₂H₂, CO₂ carbon, BeCl₂: sp."
+    },
+    {
+      "heading": "Sigma and pi bonds",
+      "body": "σ bonds allow rotation; π bonds do not, which is why alkenes have cis–trans isomers. Ethene (C₂H₄) has 5 σ and 1 π bond; ethyne (C₂H₂) has 3 σ and 2 π."
+    },
+    {
+      "heading": "Molecular orbital theory",
+      "body": "Atomic orbitals combine into molecular orbitals spread over the whole molecule. Bond order = ½(bonding e⁻ − antibonding e⁻). H₂: bond order 1. He₂: 0, so it does not exist. O₂ has two unpaired electrons in antibonding π* orbitals, explaining why liquid oxygen is attracted to a magnet (paramagnetic)."
+    },
+    {
+      "heading": "Valence bond theory and hybridisation examples",
+      "body": "**Valence bond theory**: a covalent bond forms when half-filled atomic orbitals **overlap**, and the two electrons pair with opposite spins.\n\n**Hybridisation**: mixing of atomic orbitals on the central atom to form equivalent hybrid orbitals.\n- **sp³** (one s + three p → 4 hybrids, tetrahedral, 109.5°): CH₄, NH₃, H₂O, C₂H₆ (each C).\n- **sp²** (one s + two p → 3 hybrids, trigonal planar, 120°; one unhybridised p left for a π bond): BF₃, C₂H₄ (ethene), benzene, graphite.\n- **sp** (one s + one p → 2 hybrids, linear, 180°; two p left for two π bonds): BeCl₂, C₂H₂ (ethyne), CO₂ (carbon).\n- **sp³d** (5, trigonal bipyramidal): PCl₅. **sp³d²** (6, octahedral): SF₆.\n\n**Quick rule**: count **electron domains** around the central atom (bonds of any order count as one + lone pairs): 2 → sp, 3 → sp², 4 → sp³, 5 → sp³d, 6 → sp³d²."
+    },
+    {
+      "heading": "Sigma/pi bonds and molecular orbital theory applications",
+      "body": "- **Sigma (σ) bond**: head-on overlap along the internuclear axis; every single bond is σ; free rotation possible.\n- **Pi (π) bond**: sideways overlap of parallel p orbitals above and below the axis; weaker; prevents rotation (cis–trans isomerism in alkenes).\n- Double bond = 1σ + 1π; triple bond = 1σ + 2π.\n\nExample: **ethene C₂H₄** has 5σ + 1π; **ethyne C₂H₂** has 3σ + 2π; **CO₂** has 2σ + 2π.\n\n**Molecular orbital (MO) theory**: atomic orbitals combine to form **bonding MOs** (lower energy) and **antibonding MOs** (higher energy, marked *).\n**Bond order** = ½(bonding electrons − antibonding electrons).\n- H₂: (2 − 0)/2 = **1** → stable.\n- He₂: (2 − 2)/2 = **0** → does not exist.\n- O₂: bond order **2**, with **two unpaired electrons** in π* orbitals → O₂ is **paramagnetic** (attracted to a magnet) — something Lewis structures cannot explain.\n- N₂: bond order **3** (very strong, unreactive).\nHigher bond order → shorter, stronger bond."
+    },
+    {
+      "heading": "Hybridisation in carbon compounds: worked examples",
+      "body": "**Steps**: count the **electron domains** (bonded atoms + lone pairs) around the central atom → choose the hybridisation:\n- 2 domains → **sp** (linear, 180°)\n- 3 domains → **sp²** (trigonal planar, 120°)\n- 4 domains → **sp³** (tetrahedral, 109.5°)\n- 5 domains → sp³d (trigonal bipyramidal) — e.g. PCl₅\n- 6 domains → sp³d² (octahedral) — e.g. SF₆\n\n**Carbon examples**:\n- **Methane (CH₄)**: 4 bonds → sp³; four C–H σ bonds at 109.5°.\n- **Ethene (C₂H₄)**: each C has 3 domains → sp²; C=C is one σ bond (sp²–sp² overlap) plus one **π bond** (sideways overlap of the unhybridised p orbitals). Planar; bond angles about 120°. The π bond prevents rotation → *cis–trans* isomers are possible in some alkenes.\n- **Ethyne (C₂H₂)**: each C has 2 domains → sp; C≡C = 1 σ + **2 π**; linear, 180°.\n- **Benzene (C₆H₆)**: each C is sp²; a ring of σ bonds plus six p electrons **delocalised** above and below the ring.\n- **Carbon dioxide (O=C=O)**: C is sp, linear; each C=O has 1 σ + 1 π.\n- **Diamond**: every C is sp³ (tetrahedral network). **Graphite**: every C is sp² (flat layers with delocalised electrons that conduct electricity).\n\n**Non-carbon examples**: NH₃ (3 bonds + 1 lone pair = 4 domains → sp³, trigonal pyramidal, 107°); H₂O (2 + 2 = 4 → sp³, bent, 104.5°); BF₃ (3 → sp², trigonal planar); BeCl₂ (2 → sp, linear).\n\n**Counting σ and π bonds**: every single bond = 1 σ; double = 1 σ + 1 π; triple = 1 σ + 2 π. Example: **ethanoic acid (CH₃COOH)** has 7 σ and 1 π bonds. **Propene (CH₂=CH–CH₃)** has 8 σ and 1 π."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-bonding-theories-fc1",
+      "front": "Sigma bond",
+      "back": "Formed by head-on overlap of orbitals."
+    },
+    {
+      "id": "chemistry-bonding-theories-fc2",
+      "front": "Pi bond",
+      "back": "Formed by sideways overlap of p orbitals."
+    },
+    {
+      "id": "chemistry-bonding-theories-fc3",
+      "front": "Bonds in a triple bond",
+      "back": "One σ and two π."
+    },
+    {
+      "id": "chemistry-bonding-theories-fc4",
+      "front": "Hybridization of carbon in CH₄",
+      "back": "sp³."
+    },
+    {
+      "id": "chemistry-bonding-theories-fc5",
+      "front": "Hybridization of carbon in C₂H₄",
+      "back": "sp²."
+    },
+    {
+      "id": "chemistry-bonding-theories-fc6",
+      "front": "Hybridization of carbon in C₂H₂",
+      "back": "sp."
+    },
+    {
+      "id": "chemistry-bonding-theories-fc7",
+      "front": "Bond order formula",
+      "back": "½(bonding electrons − antibonding electrons)."
+    },
+    {
+      "id": "chemistry-bonding-theories-fc8",
+      "front": "Why is O₂ paramagnetic?",
+      "back": "It has two unpaired electrons in antibonding orbitals."
+    },
+    {
+      "id": "chemistry-bonding-theories-fc9",
+      "front": "Hybridisation of C in ethene",
+      "back": "sp²."
+    },
+    {
+      "id": "chemistry-bonding-theories-fc10",
+      "front": "Hybridisation of C in ethyne",
+      "back": "sp."
+    },
+    {
+      "id": "chemistry-bonding-theories-fc11",
+      "front": "A triple bond contains",
+      "back": "1 σ and 2 π bonds."
+    },
+    {
+      "id": "chemistry-bonding-theories-fc12",
+      "front": "Why O₂ is paramagnetic",
+      "back": "It has two unpaired electrons in π* orbitals."
+    }
+  ],
+  "questions": [
+    {
+      "text": "What is the hybridization of carbon in ethene (C₂H₄)?",
+      "options": {
+        "A": "sp",
+        "B": "sp³",
+        "C": "sp³d",
+        "D": "sp²"
+      },
+      "answer": "D",
+      "explanation": "Three electron domains around each carbon.",
+      "id": "chemistry-bonding-theories-q1"
+    },
+    {
+      "text": "How many σ and π bonds are in ethyne, H–C≡C–H?",
+      "options": {
+        "A": "2 σ, 3 π",
+        "B": "5 σ, 0 π",
+        "C": "3 σ, 2 π",
+        "D": "4 σ, 1 π"
+      },
+      "answer": "C",
+      "explanation": "Two C–H σ, one C–C σ, and two π.",
+      "id": "chemistry-bonding-theories-q2"
+    },
+    {
+      "text": "An sp³ hybridized atom with no lone pairs has bond angles of:",
+      "options": {
+        "A": "109.5°",
+        "B": "90°",
+        "C": "120°",
+        "D": "180°"
+      },
+      "answer": "A",
+      "explanation": "Tetrahedral geometry.",
+      "id": "chemistry-bonding-theories-q3"
+    },
+    {
+      "text": "Using MO theory, the bond order of He₂ is:",
+      "options": {
+        "A": "1",
+        "B": "0",
+        "C": "2",
+        "D": "½"
+      },
+      "answer": "B",
+      "explanation": "2 bonding and 2 antibonding electrons, so it does not form.",
+      "id": "chemistry-bonding-theories-q4"
+    },
+    {
+      "text": "Rotation about a C=C double bond is restricted because of the:",
+      "options": {
+        "A": "σ bond",
+        "B": "lone pairs",
+        "C": "hydrogen bonds",
+        "D": "π bond"
+      },
+      "answer": "D",
+      "explanation": "Rotating would break the sideways p-orbital overlap.",
+      "id": "chemistry-bonding-theories-q5"
+    },
+    {
+      "text": "The hybridisation of N in NH₃ is:",
+      "options": {
+        "A": "sp",
+        "B": "sp²",
+        "C": "sp³",
+        "D": "sp³d"
+      },
+      "answer": "C",
+      "explanation": "4 domains.",
+      "id": "chemistry-bonding-theories-q6"
+    },
+    {
+      "text": "How many σ bonds are in ethene (C₂H₄)?",
+      "options": {
+        "A": "5",
+        "B": "4",
+        "C": "6",
+        "D": "2"
+      },
+      "answer": "A",
+      "explanation": "4 C–H + 1 C–C.",
+      "id": "chemistry-bonding-theories-q7"
+    },
+    {
+      "text": "The bond order of He₂ is:",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "½",
+        "D": "0"
+      },
+      "answer": "D",
+      "explanation": "Equal bonding/antibonding.",
+      "id": "chemistry-bonding-theories-q8"
+    },
+    {
+      "text": "A molecule with sp² hybridisation has a shape that is:",
+      "options": {
+        "A": "linear",
+        "B": "trigonal planar",
+        "C": "tetrahedral",
+        "D": "octahedral"
+      },
+      "answer": "B",
+      "explanation": "120°.",
+      "id": "chemistry-bonding-theories-q9"
+    },
+    {
+      "text": "Pi bonds are formed by:",
+      "options": {
+        "A": "head-on overlap of s orbitals",
+        "B": "transfer of electrons",
+        "C": "hydrogen bonding",
+        "D": "sideways overlap of p orbitals"
+      },
+      "answer": "D",
+      "explanation": "Sideways.",
+      "id": "chemistry-bonding-theories-q10"
+    },
+    {
+      "text": "SF₆ has hybridisation:",
+      "options": {
+        "A": "sp³",
+        "B": "sp³d",
+        "C": "sp³d²",
+        "D": "sp²"
+      },
+      "answer": "C",
+      "explanation": "6 domains.",
+      "id": "chemistry-bonding-theories-q11"
+    },
+    {
+      "id": "chemistry-bonding-theories-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q80.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    },
+    {
+      "id": "chemistry-bonding-theories-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q22.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-bonding-theories-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q36.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-bonding-theories-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q40.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-bonding-theories-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q46.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-bonding-theories-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q56.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-bonding-theories-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q57.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-bonding-theories-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q58.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-bonding-theories-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q59.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-bonding-theories-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q60.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-bonding-theories-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q61.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-bonding-theories-q23",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q62.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-bonding-theories-q24",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q63.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-bonding-theories-q25",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q64.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-bonding-theories-q26",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q65.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-bonding-theories-q27",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q66.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-bonding-theories-q28",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q67.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-bonding-theories-q29",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q68.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-bonding-theories-q30",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q69.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-bonding-theories-q31",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q70.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-bonding-theories-q32",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q71.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-bonding-theories-q33",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q73.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-bonding-theories-q34",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q74.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-bonding-theories-q35",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q75.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-bonding-theories-q36",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q25.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-bonding-theories-q37",
+      "text": "Which of the following is correctly describes the hybridization of the central atom in PCl5?",
+      "options": {
+        "A": "sp3 hybridization",
+        "B": "sp3d hybridization",
+        "C": "sp2 hybridization",
+        "D": "sp hybridization"
+      },
+      "answer": "B",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-bonding-theories-q38",
+      "text": "According to Molecular orbital theory, which of the following species does NOT Exist?",
+      "options": {
+        "A": "O₂²⁻",
+        "B": "He₂",
+        "C": "O₂",
+        "D": "C₂"
+      },
+      "answer": "B",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-bonding-theories-q39",
+      "text": "Which of the following is the WRONG combination of a molecule with its VSEPR designation and hybridization?",
+      "options": {
+        "A": "CH₄ — AX₄ — sp³",
+        "B": "H₂O — AX₂E₂ — sp²",
+        "C": "CO₂ — AX₂ — sp",
+        "D": "BeCl₂ — AX₂ — sp"
+      },
+      "answer": "B",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-bonding-theories-q40",
+      "text": "Which of the following molecule contain a two pi bond and two sigma bonds ONLY?",
+      "options": {
+        "A": "CO",
+        "B": "CH4",
+        "C": "HCN",
+        "D": "H2O"
+      },
+      "answer": "C",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

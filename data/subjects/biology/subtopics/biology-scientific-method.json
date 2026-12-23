@@ -1,0 +1,275 @@
+{
+  "id": "biology-scientific-method",
+  "summary": "How biologists investigate: observation, hypothesis, controlled experiments, data and conclusions.",
+  "keyPoints": [
+    "Steps: observation → question → hypothesis → prediction → experiment → data analysis → conclusion → communication.",
+    "A hypothesis is a testable explanation.",
+    "A controlled experiment changes only one variable (independent) and measures another (dependent).",
+    "The control group is not given the treatment; it is used for comparison.",
+    "Repeating experiments and using large samples make results more reliable."
+  ],
+  "notes": [
+    {
+      "heading": "Variables and controls",
+      "body": "Example: does fertiliser increase maize growth? Independent variable: amount of fertiliser. Dependent: plant height. Controlled variables: water, light, soil, seed type. Control group: plants with no fertiliser."
+    },
+    {
+      "heading": "Data and conclusions",
+      "body": "Quantitative data are numbers (height in cm); qualitative data are descriptions (leaf colour). Data are shown in tables and graphs. A conclusion says whether the results support the hypothesis. A theory is a well-supported explanation tested many times (e.g. cell theory)."
+    },
+    {
+      "heading": "Steps of the scientific method",
+      "body": "1. **Observation** — notice something (e.g. plants near a window grow toward light).\n2. **Question** — 'Does light direction affect plant growth?'\n3. **Hypothesis** — a testable prediction: 'If plants receive light from one side, they will bend toward it.'\n4. **Experiment** — test with controlled conditions.\n5. **Record and analyse data** — tables, graphs.\n6. **Conclusion** — accept or reject the hypothesis.\n7. **Communicate** results (reports, journals) so others can **repeat** them.\n\nA **theory** is a well-tested explanation supported by much evidence (cell theory, theory of evolution). A **law** describes what happens, often mathematically."
+    },
+    {
+      "heading": "Designing a fair test",
+      "body": "- **Independent variable**: what you change (amount of fertilizer).\n- **Dependent variable**: what you measure (plant height).\n- **Controlled variables**: kept the same (water, light, soil, plant type, temperature).\n- **Control group**: receives no treatment, for comparison.\n- **Replication**: repeat the experiment or use several samples to improve **reliability**.\n- **Sample size**: larger samples reduce the effect of chance.\n\n**Accuracy** = closeness to the true value; **precision** = closeness of repeated measurements to each other.\n\nExample: testing whether a new maize variety yields more — plant both varieties in many plots with the same soil, water and fertilizer, then compare average yields."
+    },
+    {
+      "heading": "Hypotheses, predictions and controls in depth",
+      "body": "A **hypothesis** is a testable, possible explanation; a **prediction** states what you expect to observe if the hypothesis is true. Good hypotheses are written 'If…, then…, because…'.\nExample: *If bean seedlings receive more light, then they will grow taller in two weeks, because light drives photosynthesis.*\n\n**Variables**:\n- **Independent**: the one you change (light intensity).\n- **Dependent**: the one you measure (seedling height).\n- **Controlled (constant)**: kept the same (water, soil, temperature, seed type, pot size).\n\n**Control group**: a group that does not receive the treatment and is used for comparison (seedlings grown in normal light, or a set-up without the factor being tested). In a drug trial, the control group receives a **placebo**.\n\n**Reliability and validity**:\n- **Replicate** the experiment (several plants per group) and repeat it to make results **reliable**.\n- A **large sample size** reduces the effect of chance.\n- Experiments are **valid** if they truly test the hypothesis — only one variable changed.\n- **Double-blind** trials (neither patient nor researcher knows who gets the real treatment) remove bias."
+    },
+    {
+      "heading": "Recording, analysing and communicating results",
+      "body": "**Tables**: independent variable in the first column, with units in the headings, not in each cell. Record raw data and calculate means.\n\n**Graphs**:\n- **Line graph** when both variables are continuous (temperature vs rate of enzyme activity).\n- **Bar chart** for categories (number of species in different habitats).\n- Independent variable on the x-axis; label axes with units; use a sensible scale; plot points accurately; draw a line or curve of best fit.\n\n**Analysing**: describe the trend ('as temperature increases from 10°C to 40°C, the rate increases'), quote data, identify anomalies (results that don't fit) and suggest reasons.\n\n**Conclusion**: state whether the results support the hypothesis. A single experiment never 'proves' a hypothesis; it supports or refutes it.\n\n**Errors**: **random errors** (unpredictable variation — reduced by repeats) and **systematic errors** (same bias each time, e.g. a badly calibrated balance).\n\n**Communicating science**: scientists publish in **peer-reviewed** journals so others can check and repeat the work. A **theory** (such as cell theory or evolution) is a well-tested explanation supported by much evidence — far stronger than everyday use of the word 'theory'."
+    },
+    {
+      "heading": "Worked example: designing an investigation",
+      "body": "**Question**: does temperature affect how fast yeast respires?\n- **Hypothesis**: if the temperature rises from 20°C to 40°C, yeast will produce CO₂ faster, because enzyme activity increases.\n- **Independent variable**: temperature (20, 25, 30, 35, 40°C using water baths).\n- **Dependent variable**: volume of CO₂ collected in 10 minutes (or bubbles counted per minute).\n- **Controlled variables**: mass of yeast, volume and concentration of sugar solution, time, type of yeast.\n- **Control**: a tube with sugar solution but no yeast (shows CO₂ comes from the yeast).\n- **Replicates**: three tubes at each temperature; calculate the mean.\n- **Expected result**: CO₂ rises up to about 35–40°C, then falls at higher temperatures as enzymes denature.\nThis structure — question, hypothesis, variables, control, replicates, prediction — is exactly what exam questions on experimental design ask for."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-scientific-method-fc1",
+      "front": "Hypothesis",
+      "back": "A testable explanation or prediction."
+    },
+    {
+      "id": "biology-scientific-method-fc2",
+      "front": "Independent variable",
+      "back": "The factor the scientist changes."
+    },
+    {
+      "id": "biology-scientific-method-fc3",
+      "front": "Dependent variable",
+      "back": "The factor that is measured."
+    },
+    {
+      "id": "biology-scientific-method-fc4",
+      "front": "Control group",
+      "back": "The group that does not receive the treatment, used for comparison."
+    },
+    {
+      "id": "biology-scientific-method-fc5",
+      "front": "Quantitative data",
+      "back": "Numerical measurements."
+    },
+    {
+      "id": "biology-scientific-method-fc6",
+      "front": "Why repeat experiments?",
+      "back": "To make the results reliable."
+    }
+  ],
+  "questions": [
+    {
+      "text": "In an experiment on the effect of light on plant growth, light intensity is the:",
+      "options": {
+        "A": "independent variable",
+        "B": "dependent variable",
+        "C": "control group",
+        "D": "conclusion"
+      },
+      "answer": "A",
+      "explanation": "It is the factor deliberately changed.",
+      "id": "biology-scientific-method-q1"
+    },
+    {
+      "text": "The purpose of a control group is to:",
+      "options": {
+        "A": "change many variables",
+        "B": "prove the hypothesis right",
+        "C": "provide a comparison",
+        "D": "reduce costs"
+      },
+      "answer": "C",
+      "explanation": "It shows what happens without the treatment.",
+      "id": "biology-scientific-method-q2"
+    },
+    {
+      "text": "Which is quantitative data?",
+      "options": {
+        "A": "Leaves are yellow",
+        "B": "The plant grew 12 cm",
+        "C": "The flower smells sweet",
+        "D": "The seed looks wrinkled"
+      },
+      "answer": "B",
+      "explanation": "It is a measured number.",
+      "id": "biology-scientific-method-q3"
+    },
+    {
+      "text": "A hypothesis must be:",
+      "options": {
+        "A": "proven true",
+        "B": "testable",
+        "C": "a law",
+        "D": "a question"
+      },
+      "answer": "B",
+      "explanation": "It must be possible to test it by experiment.",
+      "id": "biology-scientific-method-q4"
+    },
+    {
+      "text": "Which step comes immediately after forming a hypothesis?",
+      "options": {
+        "A": "Testing by experiment",
+        "B": "Communicating results",
+        "C": "Drawing conclusions",
+        "D": "Making observations"
+      },
+      "answer": "A",
+      "explanation": "The hypothesis is tested.",
+      "id": "biology-scientific-method-q5"
+    },
+    {
+      "text": "In an experiment testing fertilizer on plant growth, plant height is the:",
+      "options": {
+        "A": "independent variable",
+        "B": "controlled variable",
+        "C": "hypothesis",
+        "D": "dependent variable"
+      },
+      "answer": "D",
+      "explanation": "Measured.",
+      "id": "biology-scientific-method-q6"
+    },
+    {
+      "text": "Which should be kept constant in a fair test?",
+      "options": {
+        "A": "The independent variable",
+        "B": "The results",
+        "C": "Controlled variables",
+        "D": "The conclusion"
+      },
+      "answer": "C",
+      "explanation": "Controlled.",
+      "id": "biology-scientific-method-q7"
+    },
+    {
+      "text": "A well-tested explanation supported by much evidence is a:",
+      "options": {
+        "A": "theory",
+        "B": "guess",
+        "C": "hypothesis",
+        "D": "variable"
+      },
+      "answer": "A",
+      "explanation": "Theory.",
+      "id": "biology-scientific-method-q8"
+    },
+    {
+      "text": "Repeated measurements that are very close to each other are:",
+      "options": {
+        "A": "accurate",
+        "B": "biased",
+        "C": "invalid",
+        "D": "precise"
+      },
+      "answer": "D",
+      "explanation": "Precision.",
+      "id": "biology-scientific-method-q9"
+    },
+    {
+      "id": "biology-scientific-method-q10",
+      "text": "An inference is",
+      "options": {
+        "A": "The same as observation",
+        "B": "A logical interpretation of an observation",
+        "C": "A statement involving numbers",
+        "D": "A way to avoid bias"
+      },
+      "answer": "B",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-scientific-method-q11",
+      "text": "To be useful in science, a hypothesis must be",
+      "options": {
+        "A": "Measurable",
+        "B": "Testable",
+        "C": "Observable",
+        "D": "Correct"
+      },
+      "answer": "B",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-scientific-method-q12",
+      "text": "Which of the following statement about a controlled experiment is true?",
+      "options": {
+        "A": "All the variables must be kept the same",
+        "B": "Only one variable is tested at a time",
+        "C": "Everything can be studied by setting up a controlled experiment",
+        "D": "Controlled experiments cannot be performed on living things"
+      },
+      "answer": "B",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-scientific-method-q13",
+      "text": "A skeptical attitude in science",
+      "options": {
+        "A": "prevents scientists from accepting new ideas",
+        "B": "Encourages scientists to readily accept new ideas",
+        "C": "Means a new idea will only be accepted if it is backed by evidence",
+        "D": "is unimportant"
+      },
+      "answer": "C",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-scientific-method-q14",
+      "text": "To ensure that a scientific work is free of bias and meet standards set by the scientific community, a research group's work is reviewed by",
+      "options": {
+        "A": "Anonymous scientific experts",
+        "B": "The researchers' friends",
+        "C": "The general public",
+        "D": "Law makers"
+      },
+      "answer": "A",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-scientific-method-q15",
+      "text": "Which of the following statements about a scientific theory is NOT true?",
+      "options": {
+        "A": "It has the same meaning in science as it does in daily life",
+        "B": "It enables scientists to make accurate predictions about new situations",
+        "C": "Scientific theories tie many hypotheses together",
+        "D": "It is based on a large body of evidence"
+      },
+      "answer": "A",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-scientific-method-q16",
+      "text": "A bird-watcher sees unusual bird as a feeder. He takes careful notes on the birds color, shape, and other physical features and then goes to a reference book to see if he can identify the science. What aspect of scientific thinking is most apparent in this situation?",
+      "options": {
+        "A": "Observation",
+        "B": "hypothesis formation",
+        "C": "Inference",
+        "D": "Controlled experimentation"
+      },
+      "answer": "A",
+      "explanation": "Taking careful notes on what the bird looks like is observation.",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    }
+  ]
+}

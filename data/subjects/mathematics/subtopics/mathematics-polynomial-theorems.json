@@ -1,0 +1,375 @@
+{
+  "id": "mathematics-polynomial-theorems",
+  "summary": "The remainder theorem, factor theorem, rational root theorem, and finding zeros of polynomials.",
+  "keyPoints": [
+    "Remainder theorem: when P(x) is divided by (x − c), the remainder is P(c).",
+    "Factor theorem: (x − c) is a factor of P(x) if and only if P(c) = 0.",
+    "Rational root theorem: any rational zero p/q has p dividing the constant term and q dividing the leading coefficient.",
+    "A polynomial of degree n has at most n real zeros.",
+    "The multiplicity of a zero is the number of times its factor appears."
+  ],
+  "notes": [
+    {
+      "heading": "Finding zeros",
+      "body": "P(x) = x³ − 6x² + 11x − 6. Try factors of 6: P(1) = 0, so (x − 1) is a factor. Divide: x² − 5x + 6 = (x − 2)(x − 3). Zeros: 1, 2, 3."
+    },
+    {
+      "heading": "Relations between zeros and coefficients",
+      "body": "For ax³ + bx² + cx + d with zeros r, s, t: r + s + t = −b/a, rs + rt + st = c/a, rst = −d/a."
+    },
+    {
+      "heading": "Remainder and factor theorems",
+      "body": "**Remainder theorem**: when P(x) is divided by (x − c), the remainder is **P(c)**.\n- P(x) = x³ − 2x + 5 divided by x + 1 → remainder P(−1) = −1 + 2 + 5 = **6**.\n- Divided by (ax − b) → remainder P(b/a).\n\n**Factor theorem**: (x − c) is a factor of P(x) ⟺ **P(c) = 0**.\n- Is (x − 2) a factor of x³ − 3x² + 4? P(2) = 8 − 12 + 4 = 0 → **yes**.\n\nUsed to find unknown coefficients: if (x − 1) is a factor of x³ + kx − 4, then 1 + k − 4 = 0 → **k = 3**."
+    },
+    {
+      "heading": "Rational root theorem and the number of zeros",
+      "body": "**Rational root theorem**: possible rational zeros of P(x) with integer coefficients are **±(factors of the constant term)/(factors of the leading coefficient)**.\n\nExample: 2x³ − 3x² − 3x + 2: candidates ±1, ±2, ±1/2. Test: P(2) = 16 − 12 − 6 + 2 = 0 ✓ → factor (x − 2) → quotient 2x² + x − 1 = (2x − 1)(x + 1).\nZeros: **2, 1/2, −1**.\n\n**Fundamental theorem of algebra**: a polynomial of degree n has exactly **n zeros** (counting multiplicity, including complex ones). Complex zeros come in **conjugate pairs**.\n\nFor a cubic ax³ + bx² + cx + d with zeros α, β, γ: α + β + γ = −b/a; αβ + βγ + γα = c/a; αβγ = −d/a."
+    },
+    {
+      "heading": "Using the remainder and factor theorems",
+      "body": "**Remainder theorem**: when P(x) is divided by (x − c), the remainder is **P(c)**. For (ax − b), the remainder is P(b/a).\n- P(x) = x³ − 4x² + 2x + 5 divided by x − 3: P(3) = 27 − 36 + 6 + 5 = **2**.\n- Divided by 2x + 1: P(−½) = −⅛ − 1 − 1 + 5 = **2⅞**.\n\n**Factor theorem**: (x − c) is a factor of P(x) **if and only if** P(c) = 0.\n\n**Finding unknown coefficients**:\n- If x + 2 is a factor of x³ + kx² − x + 6: P(−2) = −8 + 4k + 2 + 6 = 0 → **k = 0**.\n- If 2x³ + ax² + bx − 6 leaves remainder 0 on division by x − 1 and remainder −20 by x + 1: P(1) = 2 + a + b − 6 = 0 → a + b = 4; P(−1) = −2 + a − b − 6 = −20 → a − b = −12 → **a = −4, b = 8**.\n\n**Remainder on division by a quadratic**: if P(x) leaves remainder 5 when divided by x − 1 and 7 when divided by x − 2, find the remainder when divided by (x − 1)(x − 2). Write R = ax + b: a + b = 5, 2a + b = 7 → a = 2, b = 3 → **2x + 3**.\n\n**Fully factorising a cubic**: P(x) = x³ − 6x² + 11x − 6.\n1. Try factors of the constant (±1, ±2, ±3, ±6): P(1) = 0 → (x − 1) is a factor.\n2. Divide: P(x) = (x − 1)(x² − 5x + 6).\n3. Factor the quadratic: (x − 1)(x − 2)(x − 3).\n\n**Quick checks**: x = 1 is a root if the coefficients sum to 0; x = −1 is a root if the sum of coefficients of even powers equals the sum for odd powers."
+    },
+    {
+      "heading": "Zeros, multiplicity and building polynomials",
+      "body": "**Rational root theorem**: any rational zero p/q (in lowest terms) of aₙxⁿ + … + a₀ (integer coefficients) has p dividing a₀ and q dividing aₙ.\n- For 2x³ − 3x² − 11x + 6: possible roots ±1, ±2, ±3, ±6, ±½, ±3/2. Testing: P(3) = 54 − 27 − 33 + 6 = 0 ✓. Divide → 2x² + 3x − 2 = (2x − 1)(x + 2). Zeros: **3, ½, −2**.\n\n**Fundamental theorem of algebra**: a polynomial of degree n has exactly n complex zeros (counting multiplicity), so **at most n real zeros**. A cubic always has at least one real zero.\n\n**Complex/irrational roots come in pairs** (real/rational coefficients): if 2 + √3 is a root, so is 2 − √3; if 1 + 2i is a root, so is 1 − 2i.\n\n**Multiplicity**: in P(x) = (x − 1)²(x + 3), x = 1 has multiplicity 2 (the graph touches and turns), x = −3 multiplicity 1 (the graph crosses).\n\n**Building a polynomial from zeros**: zeros −1, 2, 4 with P(0) = 16.\nP(x) = a(x + 1)(x − 2)(x − 4). P(0) = a(1)(−2)(−4) = 8a = 16 → a = 2 → **P(x) = 2(x + 1)(x − 2)(x − 4)**.\n\n**Vieta's formulas for a cubic** ax³ + bx² + cx + d with roots α, β, γ:\n- α + β + γ = −b/a\n- αβ + βγ + γα = c/a\n- αβγ = −d/a\nFor x³ − 6x² + 11x − 6: sum 6, pairwise 11, product 6 (roots 1, 2, 3 ✓).\n\n**Descartes' rule of signs** (optional): the number of positive real zeros is at most the number of sign changes in P(x)."
+    }
+  ],
+  "examples": [
+    {
+      "question": "Find k if the remainder when x³ + kx² − 3 is divided by (x − 2) is 9.",
+      "solution": "P(2) = 8 + 4k − 3 = 9 → 4k = 4 → k = 1."
+    },
+    {
+      "question": "Factorise x³ − 6x² + 11x − 6 completely.",
+      "solution": "P(1) = 1 − 6 + 11 − 6 = 0, so (x − 1) is a factor. Quotient: x² − 5x + 6 = (x − 2)(x − 3).\nx³ − 6x² + 11x − 6 = (x − 1)(x − 2)(x − 3)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-polynomial-theorems-fc1",
+      "front": "Remainder theorem",
+      "back": "Remainder of P(x) ÷ (x − c) is P(c)."
+    },
+    {
+      "id": "mathematics-polynomial-theorems-fc2",
+      "front": "Factor theorem",
+      "back": "(x − c) is a factor iff P(c) = 0."
+    },
+    {
+      "id": "mathematics-polynomial-theorems-fc3",
+      "front": "Rational root theorem",
+      "back": "Rational zeros p/q: p | constant term, q | leading coefficient."
+    },
+    {
+      "id": "mathematics-polynomial-theorems-fc4",
+      "front": "Maximum number of zeros of a degree-n polynomial",
+      "back": "n."
+    },
+    {
+      "id": "mathematics-polynomial-theorems-fc5",
+      "front": "Multiplicity",
+      "back": "How many times a factor is repeated."
+    },
+    {
+      "id": "mathematics-polynomial-theorems-fc6",
+      "front": "Product of zeros of ax³ + bx² + cx + d",
+      "back": "−d/a."
+    },
+    {
+      "id": "mathematics-polynomial-theorems-fc7",
+      "front": "Rational root candidates",
+      "back": "±(factors of constant)/(factors of leading coefficient)."
+    },
+    {
+      "id": "mathematics-polynomial-theorems-fc8",
+      "front": "Number of zeros of a degree-n polynomial",
+      "back": "n (counting multiplicity)."
+    }
+  ],
+  "questions": [
+    {
+      "text": "The remainder when x³ − 4x + 2 is divided by x − 2 is:",
+      "options": {
+        "A": "2",
+        "B": "0",
+        "C": "−2",
+        "D": "10"
+      },
+      "answer": "A",
+      "explanation": "P(2) = 8 − 8 + 2 = 2.",
+      "id": "mathematics-polynomial-theorems-q1"
+    },
+    {
+      "text": "If (x + 1) is a factor of x³ + kx² − x − 2, then k =",
+      "options": {
+        "A": "−2",
+        "B": "1",
+        "C": "0",
+        "D": "2"
+      },
+      "answer": "D",
+      "explanation": "P(−1) = −1 + k + 1 − 2 = 0 → k = 2.",
+      "id": "mathematics-polynomial-theorems-q2"
+    },
+    {
+      "text": "Which could be a rational zero of 2x³ − 3x + 6?",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "3/2",
+        "D": "1/3"
+      },
+      "answer": "C",
+      "explanation": "p | 6 and q | 2.",
+      "id": "mathematics-polynomial-theorems-q3"
+    },
+    {
+      "text": "The zeros of x³ − x are:",
+      "options": {
+        "A": "0, ±1",
+        "B": "0, 1",
+        "C": "±1",
+        "D": "1 only"
+      },
+      "answer": "A",
+      "explanation": "x(x − 1)(x + 1).",
+      "id": "mathematics-polynomial-theorems-q4"
+    },
+    {
+      "text": "In P(x) = (x − 2)³(x + 1), the zero 2 has multiplicity:",
+      "options": {
+        "A": "1",
+        "B": "3",
+        "C": "2",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": "The factor appears three times.",
+      "id": "mathematics-polynomial-theorems-q5"
+    },
+    {
+      "text": "The remainder when x³ + 2x − 1 is divided by x − 1 is:",
+      "options": {
+        "A": "1",
+        "B": "0",
+        "C": "2",
+        "D": "4"
+      },
+      "answer": "C",
+      "explanation": "1 + 2 − 1.",
+      "id": "mathematics-polynomial-theorems-q6"
+    },
+    {
+      "text": "Which is a factor of x² − 5x + 6?",
+      "options": {
+        "A": "x + 2",
+        "B": "x − 3",
+        "C": "x + 3",
+        "D": "x − 6"
+      },
+      "answer": "B",
+      "explanation": "P(3) = 0.",
+      "id": "mathematics-polynomial-theorems-q7"
+    },
+    {
+      "text": "If (x + 2) is a factor of x² + kx − 6, then k =",
+      "options": {
+        "A": "−1",
+        "B": "1",
+        "C": "5",
+        "D": "−5"
+      },
+      "answer": "A",
+      "explanation": "4 − 2k − 6 = 0.",
+      "id": "mathematics-polynomial-theorems-q8"
+    },
+    {
+      "text": "Possible rational zeros of x³ − 4x + 3 include:",
+      "options": {
+        "A": "±2, ±4",
+        "B": "±1/3",
+        "C": "±1/2",
+        "D": "±1, ±3"
+      },
+      "answer": "D",
+      "explanation": "Factors of 3.",
+      "id": "mathematics-polynomial-theorems-q9"
+    },
+    {
+      "text": "The sum of the zeros of 2x³ − 6x² + x − 5 is:",
+      "options": {
+        "A": "3",
+        "B": "−3",
+        "C": "5/2",
+        "D": "1/2"
+      },
+      "answer": "A",
+      "explanation": "−(−6)/2.",
+      "id": "mathematics-polynomial-theorems-q10"
+    },
+    {
+      "id": "mathematics-polynomial-theorems-q11",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q32.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polynomial-theorems-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q34.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polynomial-theorems-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q44.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polynomial-theorems-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q51.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polynomial-theorems-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q30.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polynomial-theorems-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q54.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "f(1) = 1 − 2 − 1 = −2 < 0 and f(2) = 32 − 16 − 1 = 15 > 0, so a zero lies between 1 and 2.",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-polynomial-theorems-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q55.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "The Remainder Theorem: dividing f(x) by x − c leaves the remainder f(c). (D is the Factor Theorem.)",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-polynomial-theorems-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q56.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "f(−4) = −64 + 80 − 8 − 8 = 0, so x + 4 is a factor.",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-polynomial-theorems-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q4.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polynomial-theorems-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q21.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-polynomial-theorems-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q22.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "From the graph, f(x) > 0 for x < a and also for 0 < x < b, so 'f(x) > 0 only for x ∈ (−∞, a)' is false. f(x) < 0 on (a, 0) ∪ (b, ∞), so B is true. (The worksheet key gives B.)",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-polynomial-theorems-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q50.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    }
+  ]
+}

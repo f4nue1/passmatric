@@ -1,0 +1,113 @@
+{
+  "subject": "mathematics",
+  "grade": 12,
+  "book": "Mathematics Student Textbook, Grade 12 (new curriculum)",
+  "units": [
+    {
+      "number": 1,
+      "title": "Sequences and Series",
+      "sections": [
+        {
+          "number": "1.1",
+          "title": "Sequences"
+        },
+        {
+          "number": "1.2",
+          "title": "Arithmetic and Geometric Sequences"
+        },
+        {
+          "number": "1.3",
+          "title": "The Sigma Notation and Partial Sums"
+        },
+        {
+          "number": "1.4",
+          "title": "Infinite Series"
+        },
+        {
+          "number": "1.5",
+          "title": "Applications of Sequences and Series in Daily Life"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Introduction to Calculus",
+      "sections": [
+        {
+          "number": "2.1",
+          "title": "Introduction to Derivatives"
+        },
+        {
+          "number": "2.2",
+          "title": "Applications of Derivatives"
+        },
+        {
+          "number": "2.3",
+          "title": "Introduction to Integration"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Statistics",
+      "sections": [
+        {
+          "number": "3.1",
+          "title": "Measures of Absolute Dispersion"
+        },
+        {
+          "number": "3.2",
+          "title": "Interpretation of Relative Dispersion"
+        },
+        {
+          "number": "3.3",
+          "title": "Use of Frequency Curves"
+        },
+        {
+          "number": "3.4",
+          "title": "Sampling Techniques"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Introduction to Linear Programming",
+      "sections": [
+        {
+          "number": "4.1",
+          "title": "Graphical Solutions of Systems of Linear Inequalities"
+        },
+        {
+          "number": "4.2",
+          "title": "Maximum and Minimum Values"
+        },
+        {
+          "number": "4.3",
+          "title": "Applications"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Mathematical Applications in Business",
+      "sections": [
+        {
+          "number": "5.1",
+          "title": "Basic Mathematical Concepts in Business"
+        },
+        {
+          "number": "5.2",
+          "title": "Time Value of Money"
+        },
+        {
+          "number": "5.3",
+          "title": "Saving, Investing and Borrowing Money"
+        },
+        {
+          "number": "5.4",
+          "title": "Taxation"
+        }
+      ]
+    }
+  ]
+}

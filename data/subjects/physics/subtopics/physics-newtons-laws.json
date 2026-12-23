@@ -1,0 +1,745 @@
+{
+  "id": "physics-newtons-laws",
+  "summary": "Force, inertia and Newton's three laws of motion, with weight and the normal force.",
+  "keyPoints": [
+    "A force is a push or pull; its SI unit is the newton (N). Force is a vector.",
+    "First law (inertia): a body stays at rest or moves at constant velocity unless a net force acts on it.",
+    "Second law: F_net = ma. 1 N is the force that gives 1 kg an acceleration of 1 m/s².",
+    "Third law: forces come in equal and opposite pairs acting on different bodies.",
+    "Weight W = mg is the gravitational force on a mass; mass is the amount of matter and does not change from place to place."
+  ],
+  "notes": [
+    {
+      "heading": "Force and net force",
+      "body": "Forces can start, stop, speed up, slow down, turn or change the shape of objects. Contact forces (friction, normal force, tension, air resistance) need touching; non-contact forces (gravity, magnetic, electric) act at a distance.\n\nThe net (resultant) force is the vector sum of all forces. If the forces are balanced, the net force is zero."
+    },
+    {
+      "heading": "First law: inertia",
+      "body": "Inertia is the tendency of a body to keep its state of rest or uniform motion. More mass means more inertia.\n\nExamples: passengers jerk forward when a bus brakes suddenly; dust leaves a carpet when it is beaten; a seat belt stops you continuing forward in a crash."
+    },
+    {
+      "heading": "Second law: F = ma",
+      "body": "The acceleration of a body is directly proportional to the net force and inversely proportional to its mass: a = F_net ÷ m.\n\nMomentum form: F = change in momentum ÷ time = Δ(mv) ÷ t.\n\nExample: a 1200 kg car with a net force of 3600 N accelerates at 3 m/s²."
+    },
+    {
+      "heading": "Third law: action and reaction",
+      "body": "If body A pushes on body B, B pushes back on A with an equal and opposite force. The two forces act on different bodies, so they never cancel each other.\n\nExamples: a gun recoils when it fires; a rocket pushes gas backwards and the gas pushes the rocket forwards; you push the ground backwards when walking and it pushes you forwards."
+    },
+    {
+      "heading": "Weight and the normal force",
+      "body": "Weight W = mg (g ≈ 9.8 N/kg on Earth). A 50 kg student weighs about 490 N on Earth but only about 80 N on the Moon, where g ≈ 1.6 N/kg. The mass is 50 kg in both places.\n\nThe normal force is the push of a surface on an object, perpendicular to the surface. For an object resting on a level floor, N = mg."
+    },
+    {
+      "heading": "Solving problems with free-body diagrams",
+      "body": "**Steps**:\n1. Draw a **free-body diagram**: the object as a dot with all forces acting **on** it (weight mg down, normal force N, tension T, friction f, applied force F).\n2. Choose axes (one along the acceleration).\n3. Apply **ΣF = ma** along each axis.\n4. Solve.\n\n**Lift (elevator) problems** — apparent weight = normal force N:\n- At rest or constant velocity: N = mg.\n- Accelerating **up** (or decelerating while going down): **N = m(g + a)** — you feel heavier.\n- Accelerating **down**: **N = m(g − a)** — you feel lighter.\n- Free fall (a = g): N = 0 — weightlessness.\nExample: 60 kg person, lift accelerating up at 2 m/s² (g = 10): N = 60 × 12 = **720 N**.\n\n**Connected bodies (Atwood machine)**: masses m₁ > m₂ over a frictionless pulley:\n- a = (m₁ − m₂)g / (m₁ + m₂); T = 2m₁m₂g / (m₁ + m₂).\n- Example: 3 kg and 2 kg: a = 10/5 = **2 m/s²**; T = 120/5 = **24 N**.\n\n**Inclined plane** (frictionless, angle θ): a = g sin θ down the slope; N = mg cos θ."
+    },
+    {
+      "heading": "Connected bodies, lifts and apparent weight",
+      "body": "**Lift (elevator) problems** — a person of mass m stands on scales in a lift; the scales read the **normal force N** (apparent weight). Take up as positive: N − mg = ma → **N = m(g + a)**.\n- At rest or constant velocity (a = 0): N = mg. For 60 kg: **600 N**.\n- Accelerating upwards at 2 m/s² (or slowing while going down): N = 60 × 12 = **720 N** — you feel heavier.\n- Accelerating downwards at 2 m/s² (or slowing while going up): N = 60 × 8 = **480 N** — you feel lighter.\n- Free fall (cable breaks, a = −g): N = 0 — **weightlessness**, as felt by astronauts orbiting Earth.\n\n**Connected bodies on a smooth table**: block A (4 kg) on a table is pulled by a string over a pulley by hanging block B (1 kg).\n- Whole system: the net force is B's weight, 10 N, acting on a total mass of 5 kg → **a = 2 m/s²**.\n- Tension: for A, T = 4 × 2 = **8 N** (check for B: 10 − T = 1 × 2 → T = 8 N ✓).\n\n**Atwood machine**: masses 3 kg and 2 kg hang over a pulley. a = (3 − 2)g/(3 + 2) = **2 m/s²**; T = 2(10 + 2) = **24 N**.\n\n**Pushing two blocks**: a 30 N force pushes a 4 kg block that pushes a 2 kg block on a smooth floor. a = 30/6 = 5 m/s²; force between blocks = 2 × 5 = **10 N**.\n\n**Method**: draw a free-body diagram for each body, choose a positive direction, write F_net = ma for each, and solve simultaneously."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Newton's second law",
+      "formula": "F = ma",
+      "where": "F in N, m in kg, a in m/s²"
+    },
+    {
+      "name": "Weight",
+      "formula": "W = mg",
+      "where": "g ≈ 9.8 N/kg on Earth"
+    },
+    {
+      "name": "Force and momentum",
+      "formula": "F = Δp ÷ Δt",
+      "where": "p = mv"
+    }
+  ],
+  "examples": [
+    {
+      "question": "A 1000 kg car accelerates from 10 m/s to 25 m/s in 5 s. What net force acts on it?",
+      "solution": "a = (25 − 10) ÷ 5 = 3 m/s².\nF = ma = 1000 × 3 = 3000 N."
+    },
+    {
+      "question": "A 2 kg block on a smooth table is pulled by a string over a pulley attached to a hanging 3 kg mass. Find the acceleration and tension (g = 10).",
+      "solution": "Hanging mass: 30 − T = 3a. Block: T = 2a. Adding: 30 = 5a → a = 6 m/s². T = 12 N."
+    },
+    {
+      "question": "A 1 200 kg car accelerates from rest to 20 m/s in 10 s against a resistive force of 600 N. Find the engine's driving force.",
+      "solution": "a = 2 m/s². F − 600 = 1 200 × 2 → F = 3 000 N."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-newtons-laws-fc1",
+      "front": "SI unit of force",
+      "back": "The newton (N); 1 N = 1 kg·m/s²."
+    },
+    {
+      "id": "physics-newtons-laws-fc2",
+      "front": "Newton's first law",
+      "back": "A body stays at rest or in uniform motion unless a net external force acts on it."
+    },
+    {
+      "id": "physics-newtons-laws-fc3",
+      "front": "Inertia",
+      "back": "The tendency of a body to resist changes in its motion; it depends on mass."
+    },
+    {
+      "id": "physics-newtons-laws-fc4",
+      "front": "Newton's second law",
+      "back": "F_net = ma (net force = rate of change of momentum)."
+    },
+    {
+      "id": "physics-newtons-laws-fc5",
+      "front": "Newton's third law",
+      "back": "For every action there is an equal and opposite reaction, acting on a different body."
+    },
+    {
+      "id": "physics-newtons-laws-fc6",
+      "front": "Why don't action–reaction forces cancel?",
+      "back": "They act on different bodies."
+    },
+    {
+      "id": "physics-newtons-laws-fc7",
+      "front": "Weight formula",
+      "back": "W = mg."
+    },
+    {
+      "id": "physics-newtons-laws-fc8",
+      "front": "Mass vs weight",
+      "back": "Mass: amount of matter (kg), the same everywhere. Weight: gravitational force (N), changes with g."
+    },
+    {
+      "id": "physics-newtons-laws-fc9",
+      "front": "Apparent weight in a lift accelerating upward",
+      "back": "m(g + a)."
+    },
+    {
+      "id": "physics-newtons-laws-fc10",
+      "front": "Free-body diagram",
+      "back": "Shows all forces acting on one object."
+    },
+    {
+      "id": "physics-newtons-laws-fc11",
+      "front": "Acceleration down a smooth incline",
+      "back": "g sin θ."
+    },
+    {
+      "id": "physics-newtons-laws-fc12",
+      "front": "Atwood machine acceleration",
+      "back": "(m₁ − m₂)g/(m₁ + m₂)."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A net force of 20 N acts on a 4 kg block. What is its acceleration?",
+      "options": {
+        "A": "80 m/s²",
+        "B": "0.2 m/s²",
+        "C": "5 m/s²",
+        "D": "24 m/s²"
+      },
+      "answer": "C",
+      "explanation": "a = F ÷ m = 20 ÷ 4 = 5 m/s².",
+      "id": "physics-newtons-laws-q1"
+    },
+    {
+      "text": "Passengers lurch forward when a bus stops suddenly. This is explained by:",
+      "options": {
+        "A": "inertia (Newton's first law)",
+        "B": "Newton's third law",
+        "C": "the law of gravitation",
+        "D": "friction alone"
+      },
+      "answer": "A",
+      "explanation": "Their bodies tend to keep moving forward when the bus stops: inertia.",
+      "id": "physics-newtons-laws-q2"
+    },
+    {
+      "text": "A 60 kg astronaut goes to the Moon. Which statement is correct?",
+      "options": {
+        "A": "Mass and weight both decrease",
+        "B": "Mass stays 60 kg; weight decreases",
+        "C": "Mass decreases; weight stays the same",
+        "D": "Both stay the same"
+      },
+      "answer": "B",
+      "explanation": "Mass does not depend on location. Weight W = mg falls because g on the Moon is smaller.",
+      "id": "physics-newtons-laws-q3"
+    },
+    {
+      "text": "A rocket moves upward because:",
+      "options": {
+        "A": "air pushes it from below",
+        "B": "gravity is switched off",
+        "C": "its mass increases",
+        "D": "it pushes exhaust gases down and the gases push it up"
+      },
+      "answer": "D",
+      "explanation": "Newton's third law: the rocket pushes gas backwards, the gas pushes the rocket forwards.",
+      "id": "physics-newtons-laws-q4"
+    },
+    {
+      "text": "Which pair is an action–reaction pair?",
+      "options": {
+        "A": "The Earth pulling a book and the book pulling the Earth",
+        "B": "The weight of a book and the table's push on it",
+        "C": "Friction and the applied force on a box",
+        "D": "Tension in a rope and the weight of a hanging mass"
+      },
+      "answer": "A",
+      "explanation": "Action–reaction pairs are the same type of force acting on two different bodies. Earth pulls book; book pulls Earth.",
+      "id": "physics-newtons-laws-q5"
+    },
+    {
+      "text": "What is the weight of a 5 kg bag on Earth (g = 10 N/kg)?",
+      "options": {
+        "A": "5 N",
+        "B": "0.5 N",
+        "C": "500 N",
+        "D": "50 N"
+      },
+      "answer": "D",
+      "explanation": "W = mg = 5 × 10 = 50 N.",
+      "id": "physics-newtons-laws-q6"
+    },
+    {
+      "text": "A 50 kg person in a lift accelerating down at 2 m/s² (g = 10) has apparent weight:",
+      "options": {
+        "A": "500 N",
+        "B": "400 N",
+        "C": "600 N",
+        "D": "100 N"
+      },
+      "answer": "B",
+      "explanation": "50 × 8.",
+      "id": "physics-newtons-laws-q7"
+    },
+    {
+      "text": "A net force of 20 N acts on a 4 kg mass. Acceleration:",
+      "options": {
+        "A": "5 m/s²",
+        "B": "80 m/s²",
+        "C": "0.2 m/s²",
+        "D": "16 m/s²"
+      },
+      "answer": "A",
+      "explanation": "F/m.",
+      "id": "physics-newtons-laws-q8"
+    },
+    {
+      "text": "Masses 5 kg and 3 kg hang over a frictionless pulley (g = 10). Acceleration:",
+      "options": {
+        "A": "2 m/s²",
+        "B": "10 m/s²",
+        "C": "1.25 m/s²",
+        "D": "2.5 m/s²"
+      },
+      "answer": "D",
+      "explanation": "20/8.",
+      "id": "physics-newtons-laws-q9"
+    },
+    {
+      "text": "When a gun fires a bullet, the gun recoils. This illustrates:",
+      "options": {
+        "A": "Newton's first law",
+        "B": "Newton's second law",
+        "C": "Newton's third law",
+        "D": "Hooke's law"
+      },
+      "answer": "C",
+      "explanation": "Action–reaction.",
+      "id": "physics-newtons-laws-q10"
+    },
+    {
+      "text": "A passenger lurches forward when a bus brakes suddenly because of:",
+      "options": {
+        "A": "friction",
+        "B": "inertia",
+        "C": "gravity",
+        "D": "the third law"
+      },
+      "answer": "B",
+      "explanation": "First law.",
+      "id": "physics-newtons-laws-q11"
+    },
+    {
+      "text": "A block slides down a smooth 30° incline (g = 10). Acceleration:",
+      "options": {
+        "A": "10 m/s²",
+        "B": "8.7 m/s²",
+        "C": "5 m/s²",
+        "D": "3 m/s²"
+      },
+      "answer": "C",
+      "explanation": "g sin 30°.",
+      "id": "physics-newtons-laws-q12"
+    },
+    {
+      "id": "physics-newtons-laws-q13",
+      "text": "Dynamics is a branch of mechanics concerned with the motion or an object",
+      "options": {
+        "A": "under the action of forces.",
+        "B": "under the action of balanced forces.",
+        "C": "without its causes.",
+        "D": "whose velocity is constant."
+      },
+      "answer": "A",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-newtons-laws-q14",
+      "text": "Which one of the following is NOT a contact force?",
+      "options": {
+        "A": "Normal force",
+        "B": "Frictional force",
+        "C": "Gravitational force",
+        "D": "Spring force"
+      },
+      "answer": "C",
+      "source": "Physics Grade 10 Practice Questions, First Semester 2016 E.C. (Chercher Secondary School)"
+    },
+    {
+      "id": "physics-newtons-laws-q15",
+      "text": "A body of mass 10 kg is moving with a velocity of 2 m/s. A force of 20 N is applied to it in its direction of motion. What is its velocity after 5 s?",
+      "options": {
+        "A": "2 m/s",
+        "B": "10 m/s",
+        "C": "12 m/s",
+        "D": "20 m/s"
+      },
+      "answer": "C",
+      "explanation": "a = F/m = 2 m/s², so v = 2 + 2 × 5 = 12 m/s.",
+      "source": "Physics Grade 10 Practice Questions, First Semester 2016 E.C. (Chercher Secondary School)"
+    },
+    {
+      "id": "physics-newtons-laws-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q26.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-newtons-laws-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q33.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-newtons-laws-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q34.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-newtons-laws-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q36.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-newtons-laws-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q39.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "a = 10/(2 + 3 + 5) = 1 m/s². T₂ only pulls the 5 kg block: T₂ = 5 × 1 = 5 N.",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-newtons-laws-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q40.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "a = m_B g/(m_A + m_B) = 40/10 = 4 m/s².",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-newtons-laws-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q41.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "The component of the weight down the slope is mg sin 30° = 2 × 10 × 0.5 = 10 N.",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-newtons-laws-q23",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q1.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-newtons-laws-q24",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q6.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "a = F/(m₁ + m₂ + m₃); the thread between m₁ and m₂ only pulls m₁: T = m₁F/(m₁ + m₂ + m₃).",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-newtons-laws-q25",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q11.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "Fx = 20 cos 53° = 12 N, Fy = 16 N. N = 20 − 16 = 4 N, friction = 0.4 × 4 = 1.6 N, so a = (12 − 1.6)/2 = 5.2 m/s².",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-newtons-laws-q26",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q18.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "a = v²/(2s) = 900/300 = 3 m/s², so f = 2000 × 3 = 6000 N.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-newtons-laws-q27",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q19.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "Sum = (86.6 − 40, 50 + 69.3) = (46.6, 119.3) N, magnitude ≈ 128 N, so a ≈ 64 m/s².",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-newtons-laws-q28",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q23.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-newtons-laws-q29",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q24.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-newtons-laws-q30",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q27.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "a = (4 − 3)g/7 = 10/7 m/s², rising on the 1 kg side. T = 1 × (10 + 1.43) ≈ 11.43 N.",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-newtons-laws-q31",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q34.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-newtons-laws-q32",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q36.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-newtons-laws-q33",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q41.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-newtons-laws-q34",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q62.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "Same as question 19: about 64 m/s².",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-newtons-laws-q35",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q96.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "a = (m₂g − m₁g sin 30°)/(m₁ + m₂) = (30 − 10)/5 = 4 m/s² (tension T = 3(10 − 4) = 18 N).",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-newtons-laws-q36",
+      "text": "A fireman of mass 80 kg slides down a rope carrying an injured person of mass 40 kg. The rope can hold at most a 100 kg load. What is the least acceleration the fireman must have? (g = 9.8 m/s²)",
+      "options": {
+        "A": "8.17 m/s²",
+        "B": "9.8 m/s²",
+        "C": "1.63 m/s²",
+        "D": "17.97 m/s²"
+      },
+      "answer": "C",
+      "explanation": "Maximum tension = 980 N = 120(9.8 − a), so a = 1.63 m/s².",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-newtons-laws-q37",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q8.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "Net force = 100 − 70 = 30 N, a = 30/20 = 1.5 m/s², d = ½(1.5)(3²) = 6.75 m.",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-newtons-laws-q38",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q16.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "The hanging ball accelerates downward, so m₂g − T = m₂a > 0 and T < m₂g.",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-newtons-laws-q39",
+      "text": "A 4 kg block is pulled by a force of 40 N to the right and a force of 20 N to the left. What is its acceleration?",
+      "options": {
+        "A": "5 m/s²",
+        "B": "15 m/s²",
+        "C": "10 m/s²",
+        "D": "40 m/s²"
+      },
+      "answer": "A",
+      "explanation": "a = (40 − 20)/4 = 5 m/s².",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-newtons-laws-q40",
+      "text": "Which quantity varies from place to place?",
+      "options": {
+        "A": "inertia",
+        "B": "mass",
+        "C": "volume",
+        "D": "weight"
+      },
+      "answer": "D",
+      "explanation": "Weight = mg depends on g, which changes with location; mass and inertia do not. (The original printed 'mass' twice; PassMatric replaced the repeat with 'volume'.)",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-newtons-laws-q41",
+      "text": "Newton's first law of motion is known as the law of:",
+      "options": {
+        "A": "inertia",
+        "B": "acceleration",
+        "C": "action and reaction",
+        "D": "mass"
+      },
+      "answer": "A",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-newtons-laws-q42",
+      "text": "A passenger lurches forward when a bus stops suddenly. This is explained by:",
+      "options": {
+        "A": "Newton's third law",
+        "B": "Newton's first law",
+        "C": "Newton's second law",
+        "D": "Coulomb's law"
+      },
+      "answer": "B",
+      "explanation": "The body tends to keep moving (inertia).",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-newtons-laws-q43",
+      "text": "According to Newton's second law of motion, force:",
+      "options": {
+        "A": "Has the dimensions of momentum multiplied by time",
+        "B": "Is the rate of doing work",
+        "C": "Equals the rate of change of linear momentum",
+        "D": "Is the ability to do work"
+      },
+      "answer": "C",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-newtons-laws-q44",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q11.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "a = g(m₂ sin θ − m₁)/(m₁ + m₂) and T = m₁(g + a) = m₁m₂g(1 + sin θ)/(m₁ + m₂).",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-newtons-laws-q45",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q3.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

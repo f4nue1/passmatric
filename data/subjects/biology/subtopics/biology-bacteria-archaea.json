@@ -1,0 +1,340 @@
+{
+  "id": "biology-bacteria-archaea",
+  "summary": "Bacteria and archaea: structure, shapes, nutrition, reproduction, and how they differ.",
+  "keyPoints": [
+    "Bacteria are prokaryotes: no nucleus, circular DNA, plasmids, 70S ribosomes, peptidoglycan cell wall.",
+    "Shapes: cocci (spheres), bacilli (rods), spirilla (spirals), vibrios (commas).",
+    "They reproduce asexually by binary fission, sometimes every 20 minutes.",
+    "Gram-positive bacteria have thick walls and stain purple; Gram-negative have thin walls and stain pink.",
+    "Archaea are prokaryotes with different membrane lipids and no peptidoglycan; many live in extreme places (hot springs, salt lakes)."
+  ],
+  "notes": [
+    {
+      "heading": "Structure and nutrition",
+      "body": "Some bacteria have a capsule, flagella or pili. Nutrition: autotrophs (photosynthetic cyanobacteria, chemosynthetic), heterotrophs (saprophytes, parasites, mutualists). Aerobic or anaerobic. Some form tough endospores that survive heat and drought."
+    },
+    {
+      "heading": "Archaea",
+      "body": "Thermophiles (very hot water, e.g. Dallol and Afar hot springs), halophiles (very salty lakes), methanogens (make methane in swamps and cattle guts). Archaea are a separate domain, more closely related to eukaryotes in some ways."
+    },
+    {
+      "heading": "Bacterial cell and reproduction",
+      "body": "**Structure of a bacterial cell**:\n- **Cell wall** (peptidoglycan) and sometimes a **capsule** (slime layer, protection).\n- **Cell membrane** and cytoplasm with **70S ribosomes**.\n- **Nucleoid**: a single circular chromosome (no nuclear membrane).\n- **Plasmids**: small rings of DNA (may carry antibiotic resistance genes; used in genetic engineering).\n- **Flagellum** (movement) and **pili** (attachment).\n\n**Shapes**: **cocci** (spherical — *Streptococcus*), **bacilli** (rod — *E. coli*, *Mycobacterium tuberculosis*), **spirilla** (spiral), **vibrio** (comma — *Vibrio cholerae*).\n\n**Reproduction**: **binary fission** — can divide every 20 minutes in ideal conditions. Some form **endospores** to survive harsh conditions.\n\n**Gram stain**: Gram-positive (purple, thick wall) vs Gram-negative (pink, thin wall + outer membrane).",
+      "image": "assets/images/notes/biology/bacterial-cell.svg"
+    },
+    {
+      "heading": "Importance of bacteria",
+      "body": "**Useful**:\n- **Decomposers** — recycle nutrients.\n- **Nitrogen fixation** — *Rhizobium* in legume root nodules (beans, peas, chickpeas).\n- **Food**: yoghurt, cheese, *ergo* (fermented milk) — *Lactobacillus*.\n- **Gut flora**: digestion, vitamin K production.\n- **Biotechnology**: insulin production by genetically modified *E. coli*; sewage treatment.\n\n**Harmful**: diseases — tuberculosis, cholera, typhoid, pneumonia, tetanus, gonorrhoea; food spoilage.\n\n**Archaea**: prokaryotes with different membranes and cell walls (no peptidoglycan); many are **extremophiles** — thermophiles (hot springs like those in **Dallol** and Afar), halophiles (salty lakes), methanogens (produce methane in cow stomachs and swamps)."
+    },
+    {
+      "heading": "Shapes, staining and growth of bacteria",
+      "body": "**Shapes** (used to identify bacteria):\n- **Cocci** (spherical): *Streptococcus* (chains — sore throat, pneumonia), *Staphylococcus* (clusters — boils, food poisoning), diplococci (pairs — *Neisseria* causing gonorrhoea and meningitis).\n- **Bacilli** (rods): *E. coli*, *Salmonella* (typhoid), *Mycobacterium tuberculosis*, *Bacillus anthracis* (anthrax).\n- **Spirilla/spirochaetes** (spiral): *Treponema pallidum* (syphilis), *Borrelia* (relapsing fever).\n- **Vibrios** (comma-shaped): *Vibrio cholerae* (cholera).\n\n**Gram staining**: **Gram-positive** bacteria have a thick peptidoglycan wall and stain **purple**; **Gram-negative** bacteria have a thin wall plus an outer membrane and stain **pink/red**. This helps doctors choose antibiotics.\n\n**Growth**: bacteria reproduce by **binary fission**, as fast as every **20 minutes** in ideal conditions. Starting with 1 bacterium, after 5 hours (15 generations) there could be 2¹⁵ = 32 768. Growth curve phases: **lag** (adjusting), **log/exponential** (rapid division), **stationary** (food runs short, wastes build up), **death**.\n**Conditions needed**: warmth (most pathogens grow best at about 37°C), moisture, food, suitable pH, and oxygen (aerobes) or no oxygen (anaerobes such as *Clostridium tetani*).\n\n**Endospores**: some bacteria (*Clostridium*, *Bacillus*) form tough spores that survive boiling and drought for years — why anthrax spores persist in soil and why autoclaving (121°C under pressure) is used to sterilise."
+    },
+    {
+      "heading": "Archaea and the importance of prokaryotes",
+      "body": "**Archaea** look like bacteria (prokaryotic, no nucleus) but differ in their **cell-wall chemistry** (no peptidoglycan), **membrane lipids** and genes, which are in some ways closer to eukaryotes.\nMany are **extremophiles**:\n- **Thermophiles**: hot springs (e.g. the hot springs at Dallol in the Danakil Depression, Wondo Genet, Sodere and Filwoha in Addis Ababa).\n- **Halophiles**: very salty water (Lake Afdera, Lake Assale/Karum salt flats).\n- **Methanogens**: produce **methane** in swamps, rice paddies, cattle stomachs and **biogas digesters**.\nNo archaea are known to cause disease in humans.\n\n**Importance of bacteria**:\n- **Decomposers**: recycle nutrients from dead matter.\n- **Nitrogen cycle**: nitrogen-fixing *Rhizobium* in legume root nodules; nitrifying bacteria (*Nitrosomonas*, *Nitrobacter*); denitrifying bacteria.\n- **Digestion**: gut bacteria help digest cellulose in cattle (rumen) and make vitamin K and some B vitamins in humans.\n- **Food**: lactic acid bacteria in *ergo* (fermented milk), *ayib* and yoghurt.\n- **Industry and medicine**: antibiotics (streptomycin from *Streptomyces*), genetic engineering (insulin), sewage treatment.\n- **Harmful**: diseases of humans (TB, cholera, typhoid), livestock (anthrax, brucellosis) and crops (bacterial wilt of *enset*); food spoilage."
+    },
+    {
+      "heading": "Exam focus",
+      "body": "Know: prokaryotic features (no nucleus, circular DNA, plasmids, 70S ribosomes, peptidoglycan wall); the four shapes with one disease each; binary fission and exponential growth (doubling: N = 2ⁿ); conditions for growth; endospores; how archaea differ (wall and membrane chemistry, extreme habitats, methanogens in biogas); three useful and three harmful roles of bacteria. A common trick question: archaea are prokaryotes but are *not* bacteria."
+    },
+    {
+      "heading": "Remember",
+      "body": "Bacteria divide by binary fission, not mitosis, because they have no nucleus or spindle."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-bacteria-archaea-fc1",
+      "front": "Bacterial reproduction",
+      "back": "Binary fission."
+    },
+    {
+      "id": "biology-bacteria-archaea-fc2",
+      "front": "Coccus",
+      "back": "A spherical bacterium."
+    },
+    {
+      "id": "biology-bacteria-archaea-fc3",
+      "front": "Bacillus",
+      "back": "A rod-shaped bacterium."
+    },
+    {
+      "id": "biology-bacteria-archaea-fc4",
+      "front": "Bacterial cell wall material",
+      "back": "Peptidoglycan."
+    },
+    {
+      "id": "biology-bacteria-archaea-fc5",
+      "front": "Gram-positive stain colour",
+      "back": "Purple."
+    },
+    {
+      "id": "biology-bacteria-archaea-fc6",
+      "front": "Plasmid",
+      "back": "A small circle of extra DNA in bacteria."
+    },
+    {
+      "id": "biology-bacteria-archaea-fc7",
+      "front": "Where are archaea often found?",
+      "back": "Extreme environments: hot springs, salt lakes."
+    },
+    {
+      "id": "biology-bacteria-archaea-fc8",
+      "front": "Endospore",
+      "back": "A tough resting form that survives harsh conditions."
+    },
+    {
+      "id": "biology-bacteria-archaea-fc9",
+      "front": "Rod-shaped bacteria",
+      "back": "Bacilli."
+    },
+    {
+      "id": "biology-bacteria-archaea-fc10",
+      "front": "Nitrogen-fixing bacterium in legumes",
+      "back": "Rhizobium."
+    },
+    {
+      "id": "biology-bacteria-archaea-fc11",
+      "front": "Extremophile",
+      "back": "Organism living in extreme conditions, e.g. many archaea."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Rod-shaped bacteria are called:",
+      "options": {
+        "A": "cocci",
+        "B": "spirilla",
+        "C": "bacilli",
+        "D": "vibrios"
+      },
+      "answer": "C",
+      "explanation": "Bacillus = rod.",
+      "id": "biology-bacteria-archaea-q1"
+    },
+    {
+      "text": "Bacteria reproduce mainly by:",
+      "options": {
+        "A": "meiosis",
+        "B": "spores only",
+        "C": "budding",
+        "D": "binary fission"
+      },
+      "answer": "D",
+      "explanation": "One cell divides into two.",
+      "id": "biology-bacteria-archaea-q2"
+    },
+    {
+      "text": "Which structure is found in bacteria but NOT in archaea?",
+      "options": {
+        "A": "Peptidoglycan cell wall",
+        "B": "Ribosomes",
+        "C": "DNA",
+        "D": "Cell membrane"
+      },
+      "answer": "A",
+      "explanation": "Archaea lack peptidoglycan.",
+      "id": "biology-bacteria-archaea-q3"
+    },
+    {
+      "text": "Organisms that live in very hot springs are called:",
+      "options": {
+        "A": "halophiles",
+        "B": "thermophiles",
+        "C": "methanogens",
+        "D": "saprophytes"
+      },
+      "answer": "B",
+      "explanation": "Thermo = heat.",
+      "id": "biology-bacteria-archaea-q4"
+    },
+    {
+      "text": "A Gram-negative bacterium stains:",
+      "options": {
+        "A": "purple",
+        "B": "blue-black",
+        "C": "pink/red",
+        "D": "green"
+      },
+      "answer": "C",
+      "explanation": "Its thin wall loses the purple stain.",
+      "id": "biology-bacteria-archaea-q5"
+    },
+    {
+      "text": "Spherical bacteria are called:",
+      "options": {
+        "A": "cocci",
+        "B": "bacilli",
+        "C": "spirilla",
+        "D": "vibrio"
+      },
+      "answer": "A",
+      "explanation": "Cocci.",
+      "id": "biology-bacteria-archaea-q6"
+    },
+    {
+      "text": "Which bacterium fixes nitrogen in legume roots?",
+      "options": {
+        "A": "E. coli",
+        "B": "Rhizobium",
+        "C": "Vibrio",
+        "D": "Lactobacillus"
+      },
+      "answer": "B",
+      "explanation": "Root nodules.",
+      "id": "biology-bacteria-archaea-q7"
+    },
+    {
+      "text": "Archaea that live in very salty environments are:",
+      "options": {
+        "A": "halophiles",
+        "B": "methanogens",
+        "C": "thermophiles",
+        "D": "cocci"
+      },
+      "answer": "A",
+      "explanation": "Salt-loving.",
+      "id": "biology-bacteria-archaea-q8"
+    },
+    {
+      "text": "Plasmids are important in genetic engineering because they:",
+      "options": {
+        "A": "make ATP",
+        "B": "can carry genes into bacteria",
+        "C": "form cell walls",
+        "D": "cause disease"
+      },
+      "answer": "B",
+      "explanation": "Vectors.",
+      "id": "biology-bacteria-archaea-q9"
+    },
+    {
+      "text": "The causative agent of cholera is shaped like a:",
+      "options": {
+        "A": "sphere",
+        "B": "rod chain",
+        "C": "spiral coil",
+        "D": "comma"
+      },
+      "answer": "D",
+      "explanation": "Vibrio.",
+      "id": "biology-bacteria-archaea-q10"
+    },
+    {
+      "id": "biology-bacteria-archaea-q11",
+      "text": "Suppose you are observing a typical bacterial cell under electron microscope, which of the following structure you may found outside to cell membrane?",
+      "options": {
+        "A": "Fimbriae and pili",
+        "B": "Ribosome and flagella",
+        "C": "Endospore and capsule",
+        "D": "Slime layer and Nucleoid"
+      },
+      "answer": "A",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-bacteria-archaea-q12",
+      "text": "Which row of the table contains the correct comparisons of Gram-positive and Gram-Negative bacteria?",
+      "image": "assets/images/questions/biology/biology-model-2017-oeb-q61.png",
+      "options": {
+        "A": "I & IV",
+        "B": "II & III",
+        "C": "I & II",
+        "D": "III & IV"
+      },
+      "answer": "B",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-bacteria-archaea-q13",
+      "text": "Which characteristic feature of Archaea is CORRECT?",
+      "options": {
+        "A": "lack true peptidoglycan in their cell wall",
+        "B": "has true nucleus and organelles",
+        "C": "their cell membrane lipids are unbranched",
+        "D": "all are found in extreme environments"
+      },
+      "answer": "A",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-bacteria-archaea-q14",
+      "text": "If a dairy producer wants to make yogurt, which combination of bacteria is required?",
+      "options": {
+        "A": "Streptococcus thermophiles and Lactobacillus bulgaricus",
+        "B": "Streptococcus cremoris and Lactobacillus acidophilus",
+        "C": "Propionic bacteria and Saccharomyces",
+        "D": "Pediococcus cerevisiae and Penicillium"
+      },
+      "answer": "A",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-bacteria-archaea-q15",
+      "text": "Which bacterial structure is used primarily for attachment to surfaces?",
+      "options": {
+        "A": "Flagella",
+        "B": "Capsule",
+        "C": "Pili (fimbriae)",
+        "D": "Plasmid"
+      },
+      "answer": "C",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-bacteria-archaea-q16",
+      "text": "Which domain consists of organisms that often live in extreme environments like volcanic vents?",
+      "options": {
+        "A": "Eukarya",
+        "B": "Bacteria",
+        "C": "Archaea",
+        "D": "Protozoa"
+      },
+      "answer": "C",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-bacteria-archaea-q17",
+      "text": "How do Gram-positive bacteria differ from Gram-negative bacteria regarding their cell wall?",
+      "options": {
+        "A": "Gram-positive have a thin peptidoglycan layer and an outer membrane.",
+        "B": "Gram-negative have a thick peptidoglycan layer and an outer membrane.",
+        "C": "Gram-positive have a thick peptidoglycan layer and lack an outer membrane.",
+        "D": "Gram-negative have a thin peptidoglycan layer and lack an outer membrane."
+      },
+      "answer": "C",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-bacteria-archaea-q18",
+      "text": "What is the defining characteristic of Obligative anaerobes?",
+      "options": {
+        "A": "They require high levels of oxygen to survive.",
+        "B": "They are killed by the presence of oxygen.",
+        "C": "They can grow with or without the presence of oxygen.",
+        "D": "They only grow in extreme acidic conditions."
+      },
+      "answer": "B",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-bacteria-archaea-q19",
+      "text": "Bacterial conjugation is a process that involves the transfer of genetic material between two cells and is significant because it:",
+      "options": {
+        "A": "Is the primary method of bacterial reproduction.",
+        "B": "Leads to the formation of endospores.",
+        "C": "Increases genetic diversity within a population.",
+        "D": "Always results in the death of the donor cell"
+      },
+      "answer": "C",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

@@ -1,0 +1,759 @@
+{
+  "id": "physics-wave-properties",
+  "summary": "What waves are, transverse and longitudinal waves, the wave equation, and reflection, refraction, diffraction and interference.",
+  "keyPoints": [
+    "A wave transfers energy from place to place without transferring matter.",
+    "Transverse waves vibrate at right angles to the direction of travel (light, water ripples); longitudinal waves vibrate along it (sound).",
+    "Wave equation: v = fλ.",
+    "All waves can be reflected, refracted and diffracted; they also interfere.",
+    "Mechanical waves need a medium; electromagnetic waves do not."
+  ],
+  "notes": [
+    {
+      "heading": "Types of waves",
+      "body": "Mechanical waves (sound, water waves, waves on a string) need a medium. Electromagnetic waves (light, radio, X-rays) travel through a vacuum.\n• Transverse: crests and troughs.\n• Longitudinal: compressions and rarefactions."
+    },
+    {
+      "heading": "Wave terms",
+      "body": "Wavelength λ: distance between two neighbouring crests (or compressions).\nAmplitude: maximum displacement from rest.\nFrequency f: waves per second.\nPeriod T = 1/f.\nWave speed v = fλ.\nExample: a wave of frequency 50 Hz and wavelength 4 m travels at 200 m/s."
+    },
+    {
+      "heading": "Wave behaviour",
+      "body": "• Reflection: bouncing off a surface; angle of incidence = angle of reflection.\n• Refraction: change in speed and direction when entering a new medium; frequency stays the same, wavelength changes.\n• Diffraction: spreading through a gap or round an obstacle; greatest when the gap is about the size of the wavelength.\n• Interference: overlapping waves add (superposition). Constructive interference makes a larger wave; destructive interference cancels.\n• Standing waves form when two identical waves travel in opposite directions; they have nodes and antinodes."
+    },
+    {
+      "heading": "The wave equation and wave behaviour",
+      "body": "**Wave equation**: **v = fλ**; also f = 1/T.\n- Example: a wave with f = 50 Hz and λ = 0.4 m travels at v = **20 m/s**.\n- When a wave enters a new medium, **frequency stays the same**; speed and wavelength change.\n\n**Transverse waves**: vibrations **perpendicular** to the direction of travel — crests and troughs (water waves, light and all EM waves, waves on a string). Can be **polarised**.\n**Longitudinal waves**: vibrations **parallel** to travel — compressions and rarefactions (sound, P-waves in earthquakes, a slinky pushed in and out).\n\n**Wave behaviour**:\n- **Reflection**: angle of incidence = angle of reflection (echoes).\n- **Refraction**: change in direction due to change in speed (water waves slow in shallow water; light entering glass).\n- **Diffraction**: spreading through gaps or around obstacles — most noticeable when the **gap ≈ wavelength** (why you hear people around corners but don't see them).\n- **Interference**: superposition of waves — **constructive** (in phase, path difference = nλ) gives larger amplitude; **destructive** (path difference = (n + ½)λ) cancels.\n- **Stationary (standing) waves**: from two identical waves travelling in opposite directions — **nodes** (no motion) and **antinodes**; distance between nodes = λ/2 (guitar strings, *krar* and *masenqo* strings, organ pipes)."
+    },
+    {
+      "heading": "Seismic waves and energy of waves",
+      "body": "**Earthquake (seismic) waves** — relevant to Ethiopia's active Rift Valley:\n- **P-waves** (primary): longitudinal, fastest, travel through solids and liquids.\n- **S-waves** (secondary): transverse, slower, travel **only through solids** — their absence on the far side of Earth showed the **outer core is liquid**.\n- **Surface waves**: slowest, cause the most damage.\n- Seismometers record them; the time gap between P and S arrival gives the distance to the earthquake.\n\n**Wave energy** is proportional to the **square of the amplitude** (doubling amplitude → 4× energy).\n\n**Intensity** = power per unit area (W/m²); for a point source it falls with the square of distance (I ∝ 1/r²).\n\nWaves transfer **energy**, not matter — a floating leaf bobs up and down as a water wave passes but doesn't travel with it."
+    },
+    {
+      "heading": "Interference, diffraction and polarisation explained",
+      "body": "**Superposition principle**: when two waves meet, the resultant displacement is the **sum** of the individual displacements.\n\n**Interference**:\n- **Constructive**: crests meet crests (waves **in phase**, path difference = nλ) → larger amplitude (loud sound, bright light).\n- **Destructive**: crests meet troughs (waves in antiphase, path difference = (n + ½)λ) → smaller or zero amplitude (quiet spots, dark fringes).\n- Stable interference patterns need **coherent** sources (same frequency, constant phase difference).\n- Examples: two loudspeakers connected to the same signal produce loud and quiet regions as you walk past; ripple-tank patterns; Young's double-slit experiment (proved light is a wave): fringe spacing **x = λD/d**; colours in soap bubbles and oil films; **noise-cancelling headphones** use destructive interference.\n\n**Diffraction**: waves **spread out** after passing through a gap or around an obstacle.\n- Most noticeable when the gap size is **similar to the wavelength**.\n- Sound (λ ≈ 0.3–3 m) diffracts around doorways and buildings — you hear people round a corner. Light (λ ≈ 500 nm) diffracts only through very narrow slits, so you can't see round corners.\n- Long-wave radio diffracts around hills and over the horizon; FM and TV (shorter λ) need line of sight — why transmitter towers are placed on high ground such as Entoto.\n\n**Polarisation** (transverse waves only): restricting vibrations to **one plane**. Light passing through a Polaroid filter is polarised; a second filter at 90° blocks it completely. Proves light is a **transverse** wave (sound, being longitudinal, cannot be polarised). Uses: polarising sunglasses reduce glare from water and roads; LCD screens; 3D cinema glasses; stress analysis in plastics.\n\n**Stationary (standing) waves**: formed when two identical waves travelling in opposite directions superpose (e.g. reflection on a string). They have **nodes** (no motion) and **antinodes** (maximum motion); adjacent nodes are **λ/2** apart. Guitar and *krar* strings vibrate this way."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Wave equation",
+      "formula": "v = fλ",
+      "where": ""
+    },
+    {
+      "name": "Period",
+      "formula": "T = 1 ÷ f",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "A radio station broadcasts at 97.1 MHz. Find the wavelength (c = 3 × 10⁸ m/s).",
+      "solution": "λ = c/f = 3 × 10⁸ / 97.1 × 10⁶ ≈ 3.09 m."
+    },
+    {
+      "question": "Water waves travel at 1.2 m/s in deep water with λ = 0.6 m. In shallow water their speed drops to 0.8 m/s. Find the frequency and new wavelength.",
+      "solution": "f = 1.2/0.6 = 2 Hz (unchanged). New λ = 0.8/2 = 0.4 m."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-wave-properties-fc1",
+      "front": "What does a wave transfer?",
+      "back": "Energy, not matter."
+    },
+    {
+      "id": "physics-wave-properties-fc2",
+      "front": "Transverse wave",
+      "back": "Vibrations perpendicular to the direction of travel."
+    },
+    {
+      "id": "physics-wave-properties-fc3",
+      "front": "Longitudinal wave",
+      "back": "Vibrations parallel to the direction of travel."
+    },
+    {
+      "id": "physics-wave-properties-fc4",
+      "front": "Wave equation",
+      "back": "v = fλ."
+    },
+    {
+      "id": "physics-wave-properties-fc5",
+      "front": "What stays the same when a wave refracts?",
+      "back": "Its frequency."
+    },
+    {
+      "id": "physics-wave-properties-fc6",
+      "front": "When is diffraction greatest?",
+      "back": "When the gap is about the same size as the wavelength."
+    },
+    {
+      "id": "physics-wave-properties-fc7",
+      "front": "Constructive interference",
+      "back": "Waves meet in phase and add to give a larger amplitude."
+    },
+    {
+      "id": "physics-wave-properties-fc8",
+      "front": "Node",
+      "back": "A point of zero displacement in a standing wave."
+    },
+    {
+      "id": "physics-wave-properties-fc9",
+      "front": "What stays constant when a wave enters a new medium",
+      "back": "Frequency."
+    },
+    {
+      "id": "physics-wave-properties-fc10",
+      "front": "Condition for maximum diffraction",
+      "back": "Gap size ≈ wavelength."
+    },
+    {
+      "id": "physics-wave-properties-fc11",
+      "front": "Distance between adjacent nodes",
+      "back": "λ/2."
+    },
+    {
+      "id": "physics-wave-properties-fc12",
+      "front": "Wave that cannot travel through liquids",
+      "back": "S-wave (transverse seismic wave)."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A wave has frequency 20 Hz and wavelength 0.5 m. What is its speed?",
+      "options": {
+        "A": "40 m/s",
+        "B": "20.5 m/s",
+        "C": "0.025 m/s",
+        "D": "10 m/s"
+      },
+      "answer": "D",
+      "explanation": "v = fλ = 20 × 0.5 = 10 m/s.",
+      "id": "physics-wave-properties-q1"
+    },
+    {
+      "text": "Which is a longitudinal wave?",
+      "options": {
+        "A": "Light",
+        "B": "Radio wave",
+        "C": "Sound",
+        "D": "Water ripple"
+      },
+      "answer": "C",
+      "explanation": "In sound, particles vibrate back and forth along the direction of travel.",
+      "id": "physics-wave-properties-q2"
+    },
+    {
+      "text": "When a wave passes from deep to shallow water, which quantity does NOT change?",
+      "options": {
+        "A": "Speed",
+        "B": "Frequency",
+        "C": "Wavelength",
+        "D": "Direction"
+      },
+      "answer": "B",
+      "explanation": "Frequency is set by the source and stays the same.",
+      "id": "physics-wave-properties-q3"
+    },
+    {
+      "text": "Two waves meet crest to trough with equal amplitudes. The result is:",
+      "options": {
+        "A": "constructive interference",
+        "B": "diffraction",
+        "C": "destructive interference",
+        "D": "refraction"
+      },
+      "answer": "C",
+      "explanation": "They cancel each other out.",
+      "id": "physics-wave-properties-q4"
+    },
+    {
+      "text": "Which waves can travel through a vacuum?",
+      "options": {
+        "A": "Sound waves",
+        "B": "Water waves",
+        "C": "Waves on a string",
+        "D": "Electromagnetic waves"
+      },
+      "answer": "D",
+      "explanation": "EM waves need no medium.",
+      "id": "physics-wave-properties-q5"
+    },
+    {
+      "text": "A wave of frequency 5 Hz and wavelength 2 m has speed:",
+      "options": {
+        "A": "10 m/s",
+        "B": "2.5 m/s",
+        "C": "0.4 m/s",
+        "D": "7 m/s"
+      },
+      "answer": "A",
+      "explanation": "fλ.",
+      "id": "physics-wave-properties-q6"
+    },
+    {
+      "text": "Sound waves are:",
+      "options": {
+        "A": "transverse",
+        "B": "longitudinal",
+        "C": "electromagnetic",
+        "D": "stationary only"
+      },
+      "answer": "B",
+      "explanation": "Compressions.",
+      "id": "physics-wave-properties-q7"
+    },
+    {
+      "text": "Destructive interference occurs when the path difference is:",
+      "options": {
+        "A": "nλ",
+        "B": "zero",
+        "C": "(n + ½)λ",
+        "D": "2λ"
+      },
+      "answer": "C",
+      "explanation": "Out of phase.",
+      "id": "physics-wave-properties-q8"
+    },
+    {
+      "text": "Which property of light shows it is a transverse wave?",
+      "options": {
+        "A": "Reflection",
+        "B": "Refraction",
+        "C": "Diffraction",
+        "D": "Polarisation"
+      },
+      "answer": "D",
+      "explanation": "Only transverse.",
+      "id": "physics-wave-properties-q9"
+    },
+    {
+      "text": "Doubling the amplitude of a wave increases its energy by a factor of:",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "8",
+        "D": "1"
+      },
+      "answer": "B",
+      "explanation": "∝ A².",
+      "id": "physics-wave-properties-q10"
+    },
+    {
+      "text": "The time for one complete oscillation is the:",
+      "options": {
+        "A": "frequency",
+        "B": "amplitude",
+        "C": "wavelength",
+        "D": "period"
+      },
+      "answer": "D",
+      "explanation": "T.",
+      "id": "physics-wave-properties-q11"
+    },
+    {
+      "id": "physics-wave-properties-q12",
+      "text": "A 632.8 nm laser lights a pair of slits 0.2 mm apart; the screen is 4 m away. What is the fringe width?",
+      "options": {
+        "A": "6.33 mm",
+        "B": "25.3 mm",
+        "C": "12.7 mm",
+        "D": "15.3 cm"
+      },
+      "answer": "C",
+      "explanation": "Δy = λD/d = 632.8 × 10⁻⁹ × 4/(2 × 10⁻⁴) ≈ 12.7 mm.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-wave-properties-q13",
+      "text": "Why is no interference pattern seen between the beams of a car's two headlights?",
+      "options": {
+        "A": "The sources are not collimated.",
+        "B": "The sources are not coherent.",
+        "C": "Interference happens only in laboratories.",
+        "D": "Light spreads out from the source."
+      },
+      "answer": "B",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-wave-properties-q14",
+      "text": "Why does Young's experiment use two slits rather than one?",
+      "options": {
+        "A": "To increase the intensity",
+        "B": "One slit is for electric fields, the other for magnetic fields",
+        "C": "One slit is for frequency, the other for wavelength",
+        "D": "To create two coherent sources with a path difference"
+      },
+      "answer": "D",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-wave-properties-q15",
+      "text": "Light of wavelength 590 nm falls normally on a grating of spacing 1.67 × 10⁻⁶ m. How many orders of maxima (counting the zero order) can be seen on each side?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "C",
+      "explanation": "n ≤ d/λ = 2.83, so orders 0, 1 and 2: three orders.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-wave-properties-q16",
+      "text": "Which statement is correct?",
+      "options": {
+        "A": "Interference is not superposition of waves.",
+        "B": "Constructive interference lowers the intensity.",
+        "C": "Destructive interference raises the intensity.",
+        "D": "A path difference of a whole number of wavelengths gives constructive interference."
+      },
+      "answer": "D",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-wave-properties-q17",
+      "text": "The colours seen in a thin oil film on water are caused by:",
+      "options": {
+        "A": "Diffraction",
+        "B": "Interference",
+        "C": "Superposition only",
+        "D": "Refraction"
+      },
+      "answer": "B",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-wave-properties-q18",
+      "text": "A soap film shows colours in sunlight. The absence of a particular colour in one region is due to:",
+      "options": {
+        "A": "Double refraction",
+        "B": "Diffraction",
+        "C": "Interference",
+        "D": "Reflection"
+      },
+      "answer": "C",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-wave-properties-q19",
+      "text": "What happens if white light replaces monochromatic light in Young's double-slit experiment?",
+      "options": {
+        "A": "No fringes are seen.",
+        "B": "All bright fringes become white.",
+        "C": "All bright fringes show the colours from violet to red.",
+        "D": "The central fringe is white and the others are coloured."
+      },
+      "answer": "D",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-wave-properties-q20",
+      "text": "A screen is 4.80 m from a double slit with slit separation 0.030 mm. The first dark fringe is 4.50 cm from the centre line. What is the wavelength?",
+      "options": {
+        "A": "1250 nm",
+        "B": "1875 nm",
+        "C": "2500 nm",
+        "D": "562.5 nm"
+      },
+      "answer": "D",
+      "explanation": "First dark fringe: y = λD/(2d), so λ = 2dy/D = 562.5 nm. (The printed option D reads 5625 nm, a misprint.)",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-wave-properties-q21",
+      "text": "Two coherent sources produce waves of wavelength 0.10 m. Which is correct for points 3.2 m from one source?",
+      "options": {
+        "A": "Constructive interference if they are 3.0 m from the other source",
+        "B": "Constructive interference if they are 3.05 m from the other source",
+        "C": "Constructive interference if they are 2.95 m from the other source",
+        "D": "Destructive interference if they are 3.2 m from the other source"
+      },
+      "answer": "A",
+      "explanation": "A path difference of 0.20 m = 2λ.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-wave-properties-q22",
+      "text": "A soap film has refractive index 1.25. What minimum thickness gives constructive interference in reflected light of free-space wavelength 600 nm?",
+      "options": {
+        "A": "120 nm",
+        "B": "150 nm",
+        "C": "300 nm",
+        "D": "450 nm"
+      },
+      "answer": "A",
+      "explanation": "One reflection has a phase change, so 2nt = λ/2: t = 600/(4 × 1.25) = 120 nm.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-wave-properties-q23",
+      "text": "In Young's experiment the slit separation is 1.2 mm, the screen is 4 m away and the bright fringes are 2 mm apart. What is the wavelength?",
+      "options": {
+        "A": "550 nm",
+        "B": "750 nm",
+        "C": "630 nm",
+        "D": "600 nm"
+      },
+      "answer": "D",
+      "explanation": "λ = yd/D = 2 × 10⁻³ × 1.2 × 10⁻³/4 = 600 nm.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-wave-properties-q24",
+      "text": "The colours of soap bubbles and oil slicks come from thin-film interference. What causes the interference?",
+      "options": {
+        "A": "Refraction of light",
+        "B": "Diffraction of light",
+        "C": "Reflection of light from the two surfaces of the film",
+        "D": "Superposition of incident and reflected light"
+      },
+      "answer": "C",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-wave-properties-q25",
+      "text": "Two coherent beams travel different paths to a point P. For maximum constructive interference at P they must:",
+      "options": {
+        "A": "Arrive 180° out of phase",
+        "B": "Arrive 90° out of phase",
+        "C": "Travel paths differing by a whole number of wavelengths",
+        "D": "Travel paths differing by an odd number of half-wavelengths"
+      },
+      "answer": "C",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-wave-properties-q26",
+      "text": "A grating has 4000 lines per cm. The third-order maximum is at 36° from the central maximum. What is the wavelength?",
+      "options": {
+        "A": "240 nm",
+        "B": "490 nm",
+        "C": "570 nm",
+        "D": "620 nm"
+      },
+      "answer": "B",
+      "explanation": "d = 2.5 × 10⁻⁶ m; λ = d sin 36°/3 ≈ 490 nm.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-wave-properties-q27",
+      "text": "A single slit gives its first minimum at 40° with 450 nm light. With another light, the second minimum is at 60°. What is the second wavelength, roughly?",
+      "options": {
+        "A": "375 nm",
+        "B": "357 nm",
+        "C": "303 nm",
+        "D": "321 nm"
+      },
+      "answer": "C",
+      "explanation": "a sin 40° = 450 nm and a sin 60° = 2λ, so λ = 450 × (sin 60°/sin 40°)/2 ≈ 303 nm.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-wave-properties-q28",
+      "text": "Light through a thin slit makes a central bright fringe 1.00 cm wide. What would make this fringe narrower?",
+      "options": {
+        "A": "Make the slit narrower",
+        "B": "It cannot be made narrower",
+        "C": "Use a longer wavelength",
+        "D": "Make the slit wider"
+      },
+      "answer": "D",
+      "explanation": "The width ∝ λ/a.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-wave-properties-q29",
+      "text": "For a single slit of width d, the mth-order minimum is at sin θₘ =",
+      "options": {
+        "A": "dλ/m",
+        "B": "mλ/d",
+        "C": "md/λ",
+        "D": "m/(λd)"
+      },
+      "answer": "B",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Wave Optics and Electrostatics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-wave-properties-q30",
+      "text": "Which describes the wavelength of a travelling wave?",
+      "options": {
+        "A": "The distance between a neighbouring trough and peak",
+        "B": "The amplitude",
+        "C": "The distance between a node and an antinode",
+        "D": "The distance between two neighbouring points in phase"
+      },
+      "answer": "D",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-wave-properties-q31",
+      "text": "A transverse sinusoidal wave travels along a string. Which is correct about a point on the string?",
+      "options": {
+        "A": "It moves in the direction of the wave.",
+        "B": "It moves in SHM at a different frequency from the wave.",
+        "C": "It moves in SHM with the same angular frequency as the wave.",
+        "D": "It moves in uniform circular motion."
+      },
+      "answer": "C",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-wave-properties-q32",
+      "text": "If the amplitude of a sine wave is doubled, its intensity:",
+      "options": {
+        "A": "Stays the same",
+        "B": "Doubles",
+        "C": "Increases by a factor of 4",
+        "D": "Increases by a factor of 16"
+      },
+      "answer": "C",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-wave-properties-q33",
+      "text": "A travelling wave is y = A cos(kx − ωt). How far does it travel in half a period?",
+      "options": {
+        "A": "Half a wavelength",
+        "B": "A full wavelength",
+        "C": "A quarter of a wavelength",
+        "D": "It stays at the origin"
+      },
+      "answer": "A",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-wave-properties-q34",
+      "text": "A transverse wave of frequency 10 Hz and amplitude 0.01 m travels along a string of linear density 0.2 kg/m under 20 N tension. What is its wave number?",
+      "options": {
+        "A": "2π rad/m",
+        "B": "2/π rad/m",
+        "C": "π rad/m",
+        "D": "4π rad/m"
+      },
+      "answer": "A",
+      "explanation": "v = √(20/0.2) = 10 m/s, λ = 1 m, k = 2π/λ = 2π rad/m.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-wave-properties-q35",
+      "text": "The snapshot shows a pulse moving to the right along a rope towards a painted point P. Which graph shows the vertical displacement of P against time?",
+      "image": "assets/images/questions/physics/physics-entrance-2000-2011-thermo-waves-q63.png",
+      "options": {
+        "A": "Graph A",
+        "B": "Graph B",
+        "C": "Graph C",
+        "D": "Graph D"
+      },
+      "answer": "B",
+      "explanation": "The leading (right-hand) edge of the pulse reaches P first: a slow rise, then a steep drop and the small dip last.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-wave-properties-q36",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-esslce-2006-neaea-q13.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "The first wave starts at zero going down and the second starts at zero going up: they are exactly out of phase. With equal amplitudes they cancel, giving a flat line (D).",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-wave-properties-q37",
+      "text": "An interference patterns observed after a monochromatic beam of light passes through a single slit and a double slit. Which one of the following is correct about the width of the central maxima and the first order maxima in single slit and double slit?",
+      "options": {
+        "A": "The width of the central maxima has equal with the width of the first order maxima in a single slit interference while it has twice the width of the first order maxima in double slit interference.",
+        "B": "The width of the central maxima has twice the width of the first order maxima in both cases.",
+        "C": "The width of the central maxima and first order maxima has equal width in both cases.",
+        "D": "The width of the central maxima has twice the width of the first order maxima in a single slit interference while it has equal width in double slit interference."
+      },
+      "answer": "D",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-wave-properties-q38",
+      "text": "A light wave of wavelength 590 nm pass through a narrow double slit of 0.2 mm slit separation. An interference pattern is formed on a screen at a distance of 1.5 m. What is the distance between the consecutive bright fringes on the screen?",
+      "options": {
+        "A": "1.97 mm",
+        "B": "4.43 mm",
+        "C": "0.43 mm",
+        "D": "44.3 mm"
+      },
+      "answer": "B",
+      "explanation": "Δy = λL/d = 590 × 10⁻⁹ × 1.5/(0.2 × 10⁻³) ≈ 4.43 × 10⁻³ m = 4.43 mm.",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-wave-properties-q39",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q13.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "λ = d·Δy/L = (0.8 × 10⁻³)(2 × 10⁻³)/4 = 4 × 10⁻⁷ m = 400 nm.",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-wave-properties-q40",
+      "text": "_______ is the 'bending' of light waves around obstacles in their path.",
+      "options": {
+        "A": "Reflection",
+        "B": "Refraction",
+        "C": "Diffraction",
+        "D": "Interference"
+      },
+      "answer": "C",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-wave-properties-q41",
+      "text": "What path difference gives destructive interference?",
+      "options": {
+        "A": "nλ",
+        "B": "n(λ + 1)",
+        "C": "(2n + 1)λ/2",
+        "D": "(n + 1)λ/2"
+      },
+      "answer": "C",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-wave-properties-q42",
+      "text": "In Young's double-slit experiment, what is seen if white light is used instead of monochromatic light?",
+      "options": {
+        "A": "No pattern is visible.",
+        "B": "The fringes change from hyperbolic to circular.",
+        "C": "Coloured fringes with a white central bright fringe",
+        "D": "The bright and dark fringes swap places."
+      },
+      "answer": "C",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-wave-properties-q43",
+      "text": "A wave has speed 50 m/s and wavelength 25 000 m. What is its frequency?",
+      "options": {
+        "A": "2.0 × 10⁻³ Hz",
+        "B": "6.0 × 10¹ Hz",
+        "C": "5.0 × 10² Hz",
+        "D": "1.8 × 10⁶ Hz"
+      },
+      "answer": "A",
+      "explanation": "f = 50/25 000 = 2 × 10⁻³ Hz.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-wave-properties-q44",
+      "text": "Light of frequency 6 × 10⁵ GHz passes through two narrow slits 0.2 mm apart onto a screen 2.0 m away. What is the fringe spacing? (c = 3 × 10⁸ m/s)",
+      "options": {
+        "A": "3 mm",
+        "B": "5 mm",
+        "C": "4 mm",
+        "D": "3.5 mm"
+      },
+      "answer": "B",
+      "explanation": "λ = 3 × 10⁸/6 × 10¹⁴ = 5 × 10⁻⁷ m; Δy = λD/d = 5 mm.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-wave-properties-q45",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q37.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "The spatial part is sin(πx), so k = π = 2π/λ and λ = 2 m.",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-wave-properties-q46",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q39.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-wave-properties-q47",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q41.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-wave-properties-q48",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q42.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    }
+  ]
+}

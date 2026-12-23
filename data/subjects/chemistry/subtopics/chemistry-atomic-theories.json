@@ -1,0 +1,284 @@
+{
+  "id": "chemistry-atomic-theories",
+  "summary": "Early ideas about atoms, Dalton's atomic theory, and the laws of chemical combination.",
+  "keyPoints": [
+    "Democritus suggested matter is made of indivisible particles called atoms.",
+    "Dalton's theory (1803): elements are made of atoms; atoms of one element are identical; compounds form when atoms combine in whole-number ratios; atoms are not created or destroyed in reactions.",
+    "Law of conservation of mass (Lavoisier): mass is neither created nor destroyed in a chemical reaction.",
+    "Law of definite proportions (Proust): a compound always contains the same elements in the same mass ratio.",
+    "Law of multiple proportions: when two elements form more than one compound, the masses of one that combine with a fixed mass of the other are in a simple whole-number ratio."
+  ],
+  "notes": [
+    {
+      "heading": "Early ideas",
+      "body": "Greek philosopher Democritus (about 400 BC) used the word 'atomos', meaning indivisible. Aristotle disagreed and his four-element idea (earth, air, fire, water) dominated for centuries."
+    },
+    {
+      "heading": "Dalton's atomic theory",
+      "body": "1. All matter is made of tiny particles called atoms.\n2. Atoms of the same element are identical in mass and properties.\n3. Atoms cannot be created, destroyed or divided.\n4. Atoms combine in simple whole-number ratios to form compounds.\n5. In reactions atoms are rearranged.\n\nLater discoveries showed atoms can be divided (electrons, protons, neutrons) and isotopes of one element have different masses."
+    },
+    {
+      "heading": "Laws of chemical combination",
+      "body": "• Conservation of mass: 12 g carbon + 32 g oxygen → 44 g carbon dioxide.\n• Definite proportions: water is always 1 g hydrogen : 8 g oxygen by mass.\n• Multiple proportions: in CO and CO₂, the masses of oxygen combining with 12 g carbon are 16 g and 32 g: a 1 : 2 ratio."
+    },
+    {
+      "heading": "Models of the atom over time",
+      "body": "1. **Democritus** (~400 BC): matter consists of indivisible particles, *atomos*.\n2. **Dalton (1803)**: solid indivisible spheres; atoms of an element are identical.\n3. **J.J. Thomson (1897)**: discovered the **electron** using cathode rays → **plum pudding model**: electrons embedded in a sphere of positive charge.\n4. **Rutherford (1911)**: **gold foil experiment** — alpha particles fired at thin gold foil:\n   - Most passed straight through → atom is mostly **empty space**.\n   - A few deflected; ~1 in 8 000 bounced back → small, dense, **positive nucleus**.\n   → **Nuclear model**: electrons orbit a tiny nucleus.\n5. **Bohr (1913)**: electrons in fixed **energy levels (shells)**; explained hydrogen's line spectrum.\n6. **Chadwick (1932)**: discovered the **neutron**.\n7. **Schrödinger/Heisenberg (1920s)**: **quantum mechanical model** — electrons in **orbitals** (probability clouds)."
+    },
+    {
+      "heading": "Applying the laws of chemical combination",
+      "body": "**Law of conservation of mass** (Lavoisier): mass of reactants = mass of products.\n- Example: 12 g carbon burns completely with 32 g oxygen → **44 g CO₂**.\n\n**Law of definite (constant) proportions** (Proust): a compound always contains the same elements in the same **mass ratio**.\n- Water is always H : O = **1 : 8** by mass. So 36 g water contains 4 g H and 32 g O.\n\n**Law of multiple proportions** (Dalton): when two elements form more than one compound, the masses of one element combining with a fixed mass of the other are in a **small whole-number ratio**.\n- CO and CO₂: for 12 g C, oxygen = 16 g and 32 g → ratio **1 : 2**.\n- N₂O, NO, NO₂: oxygen per 28 g N = 16, 32, 64 → 1 : 2 : 4.\n\n**Gay-Lussac's law of combining volumes**: gases react in simple whole-number volume ratios (at the same T and P) — 2 volumes H₂ + 1 volume O₂ → 2 volumes H₂O(g)."
+    },
+    {
+      "heading": "Testing Dalton's theory: what survived and what changed",
+      "body": "**Dalton's postulates (1803)** and how they stand today:\n1. *All matter is made of tiny indivisible particles called atoms.* — Atoms **are divisible** into protons, neutrons and electrons (Thomson, Rutherford, Chadwick), and can be split in nuclear reactions.\n2. *Atoms of the same element are identical in mass and properties.* — **Isotopes** of an element have different masses (Cl-35 and Cl-37), though the same chemical properties.\n3. *Atoms of different elements have different masses and properties.* — Still essentially true, although **isobars** (e.g. Ar-40 and Ca-40) have the same mass number.\n4. *Atoms combine in simple whole-number ratios to form compounds.* — True for most compounds (H₂O, CO₂), but some **non-stoichiometric** solids (e.g. Fe₀.₉₅O) and large organic molecules (proteins, polymers) don't have simple ratios.\n5. *Atoms are neither created nor destroyed in chemical reactions.* — Still true for **chemical** reactions (the basis of balancing equations), but nuclear reactions change atoms of one element into another.\n\n**Dalton's lasting contributions**: the idea that matter is particulate, that reactions rearrange atoms, the concept of relative atomic masses, and an explanation of the laws of chemical combination."
+    },
+    {
+      "heading": "Laws of combination: worked examples",
+      "body": "**Law of conservation of mass** (Lavoisier): total mass of reactants = total mass of products.\n- 12 g of carbon burns completely in 32 g of oxygen → **44 g** of CO₂.\n- When magnesium burns in an open crucible the mass *increases* (oxygen from the air is added); when calcium carbonate is heated the mass *decreases* (CO₂ escapes) — but in a closed system mass is conserved.\n\n**Law of definite (constant) proportions** (Proust): a pure compound always contains the same elements in the same proportion by mass.\n- Water is always 11.1% hydrogen and 88.9% oxygen by mass (1 : 8), whether from a river, rain or a laboratory.\n- Example: 2.0 g of copper forms 2.5 g of copper oxide in one experiment; 3.2 g of copper forms 4.0 g in another. Ratio Cu : O = 2.0 : 0.5 = 4 : 1 and 3.2 : 0.8 = 4 : 1 → the law is obeyed.\n\n**Law of multiple proportions** (Dalton): when two elements form more than one compound, the masses of one element that combine with a fixed mass of the other are in a **simple whole-number ratio**.\n- Carbon monoxide (12 g C : 16 g O) and carbon dioxide (12 g C : 32 g O) → oxygen ratio **1 : 2**.\n- Nitrogen oxides N₂O, NO, NO₂: with 28 g N, oxygen masses 16, 32, 64 g → **1 : 2 : 4**.\n\n**Gay-Lussac's law of combining volumes**: gases react in simple whole-number volume ratios (at the same temperature and pressure): 2 volumes of H₂ + 1 volume of O₂ → 2 volumes of steam. **Avogadro** explained this: equal volumes of gases contain equal numbers of molecules."
+    }
+  ],
+  "examples": [
+    {
+      "question": "Copper oxide always contains 79.9% copper by mass. What mass of copper is in 25.0 g of copper oxide?",
+      "solution": "Mass of Cu = 0.799 × 25.0 ≈ 20.0 g (law of definite proportions)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-atomic-theories-fc1",
+      "front": "Who first proposed atoms?",
+      "back": "Democritus."
+    },
+    {
+      "id": "chemistry-atomic-theories-fc2",
+      "front": "Law of conservation of mass",
+      "back": "Total mass of reactants = total mass of products."
+    },
+    {
+      "id": "chemistry-atomic-theories-fc3",
+      "front": "Law of definite proportions",
+      "back": "A compound always has the same elements in the same mass ratio."
+    },
+    {
+      "id": "chemistry-atomic-theories-fc4",
+      "front": "Law of multiple proportions",
+      "back": "Masses of one element combining with a fixed mass of another are in simple whole-number ratios."
+    },
+    {
+      "id": "chemistry-atomic-theories-fc5",
+      "front": "Two parts of Dalton's theory later shown wrong",
+      "back": "Atoms are indivisible; all atoms of an element have identical mass (isotopes)."
+    },
+    {
+      "id": "chemistry-atomic-theories-fc6",
+      "front": "Who stated the law of conservation of mass?",
+      "back": "Antoine Lavoisier."
+    },
+    {
+      "id": "chemistry-atomic-theories-fc7",
+      "front": "Thomson's model",
+      "back": "Plum pudding — electrons in a positive sphere."
+    },
+    {
+      "id": "chemistry-atomic-theories-fc8",
+      "front": "Main conclusion of the gold foil experiment",
+      "back": "A small, dense, positive nucleus; atom mostly empty space."
+    },
+    {
+      "id": "chemistry-atomic-theories-fc9",
+      "front": "Discoverer of the neutron",
+      "back": "James Chadwick (1932)."
+    },
+    {
+      "id": "chemistry-atomic-theories-fc10",
+      "front": "Law of multiple proportions example",
+      "back": "CO and CO₂: oxygen ratio 1 : 2."
+    }
+  ],
+  "questions": [
+    {
+      "text": "10 g of calcium carbonate decomposes into 5.6 g of calcium oxide and carbon dioxide. Mass of CO₂?",
+      "options": {
+        "A": "15.6 g",
+        "B": "4.4 g",
+        "C": "5.6 g",
+        "D": "10 g"
+      },
+      "answer": "B",
+      "explanation": "Conservation of mass: 10 − 5.6 = 4.4 g.",
+      "id": "chemistry-atomic-theories-q1"
+    },
+    {
+      "text": "Water from any source contains hydrogen and oxygen in a 1 : 8 mass ratio. This illustrates the law of:",
+      "options": {
+        "A": "conservation of mass",
+        "B": "multiple proportions",
+        "C": "gas volumes",
+        "D": "definite proportions"
+      },
+      "answer": "D",
+      "explanation": "A pure compound always has a fixed composition.",
+      "id": "chemistry-atomic-theories-q2"
+    },
+    {
+      "text": "CO and CO₂ illustrate the law of:",
+      "options": {
+        "A": "multiple proportions",
+        "B": "definite proportions",
+        "C": "conservation of mass",
+        "D": "octaves"
+      },
+      "answer": "A",
+      "explanation": "Oxygen masses per 12 g C are 16 g and 32 g: ratio 1 : 2.",
+      "id": "chemistry-atomic-theories-q3"
+    },
+    {
+      "text": "Which part of Dalton's theory is still accepted?",
+      "options": {
+        "A": "Atoms cannot be divided",
+        "B": "All atoms of an element have the same mass",
+        "C": "Atoms are rearranged in chemical reactions",
+        "D": "Atoms of different elements have the same mass"
+      },
+      "answer": "C",
+      "explanation": "Reactions rearrange atoms; they are neither created nor destroyed.",
+      "id": "chemistry-atomic-theories-q4"
+    },
+    {
+      "text": "The discovery of isotopes contradicted Dalton's idea that:",
+      "options": {
+        "A": "atoms of the same element are identical in mass",
+        "B": "atoms combine in ratios",
+        "C": "matter is made of atoms",
+        "D": "reactions rearrange atoms"
+      },
+      "answer": "A",
+      "explanation": "Isotopes of one element have different masses.",
+      "id": "chemistry-atomic-theories-q5"
+    },
+    {
+      "text": "Most alpha particles passed straight through gold foil, showing that the atom:",
+      "options": {
+        "A": "is mostly empty space",
+        "B": "is solid",
+        "C": "has no nucleus",
+        "D": "is negatively charged"
+      },
+      "answer": "A",
+      "explanation": "Empty space.",
+      "id": "chemistry-atomic-theories-q6"
+    },
+    {
+      "text": "The plum pudding model was proposed by:",
+      "options": {
+        "A": "Dalton",
+        "B": "Rutherford",
+        "C": "Thomson",
+        "D": "Bohr"
+      },
+      "answer": "C",
+      "explanation": "Thomson.",
+      "id": "chemistry-atomic-theories-q7"
+    },
+    {
+      "text": "If 4 g of hydrogen burns completely with 32 g oxygen, the mass of water formed is:",
+      "options": {
+        "A": "28 g",
+        "B": "32 g",
+        "C": "36 g",
+        "D": "40 g"
+      },
+      "answer": "C",
+      "explanation": "Conservation of mass.",
+      "id": "chemistry-atomic-theories-q8"
+    },
+    {
+      "text": "Electrons occupy fixed energy levels according to:",
+      "options": {
+        "A": "Dalton",
+        "B": "Thomson",
+        "C": "Democritus",
+        "D": "Bohr"
+      },
+      "answer": "D",
+      "explanation": "Bohr model.",
+      "id": "chemistry-atomic-theories-q9"
+    },
+    {
+      "text": "The quantum mechanical model describes electrons in:",
+      "options": {
+        "A": "orbitals (probability regions)",
+        "B": "fixed circular orbits",
+        "C": "the nucleus",
+        "D": "plum pudding"
+      },
+      "answer": "A",
+      "explanation": "Orbitals.",
+      "id": "chemistry-atomic-theories-q10"
+    },
+    {
+      "id": "chemistry-atomic-theories-q11",
+      "text": "Who proposed the first scientific atomic theory?",
+      "options": {
+        "A": "J.J. Thomson",
+        "B": "John Dalton",
+        "C": "Ernest Rutherford",
+        "D": "Niels Bohr"
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure (Walgaho Senior Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-atomic-theories-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q5.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-atomic-theories-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q70.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-atomic-theories-q14",
+      "text": "Imagine you are a scientist in the 19th century and want to improve Dalton's Atomic Theory. Which of the following new experiments would best refine his ideas?",
+      "options": {
+        "A": "Designing a cathode ray tube experiment to identify subatomic particles.",
+        "B": "Proposing that all atoms are made of fire, water, air, and earth",
+        "C": "Conducting an experiment to prove that atoms cannot form compounds.",
+        "D": "Showing that atoms of the same element have completely different masses."
+      },
+      "answer": "A",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-atomic-theories-q15",
+      "text": "What does the Law of Conservation of Mass state?",
+      "options": {
+        "A": "Matter can be created and destroyed in a chemical reaction.",
+        "B": "The total mass of reactants and products are equal in balanced chemical reaction.",
+        "C": "The composition of a compound varies depending on how it is prepared.",
+        "D": "The ratio of elements in a compound changes based on reaction conditions."
+      },
+      "answer": "B",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

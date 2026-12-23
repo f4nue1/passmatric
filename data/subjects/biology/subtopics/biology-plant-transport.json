@@ -1,0 +1,261 @@
+{
+  "id": "biology-plant-transport",
+  "summary": "Transport of water, minerals and food in plants (transpiration, translocation), plant responses (tropisms, hormones) and medicinal plants.",
+  "keyPoints": [
+    "Water enters root hairs by osmosis and rises in xylem pulled by transpiration (cohesion–tension).",
+    "Transpiration is the loss of water vapour through stomata; it increases with light, temperature, wind and low humidity.",
+    "Translocation moves sugars in phloem from sources (leaves) to sinks (roots, fruits, growing points).",
+    "Tropisms are growth responses: phototropism (light), geotropism (gravity), hydrotropism (water), thigmotropism (touch).",
+    "Plant hormones: auxin (growth, tropisms), gibberellin (stem growth, germination), cytokinin (cell division), abscisic acid (closes stomata), ethylene (fruit ripening)."
+  ],
+  "notes": [
+    {
+      "heading": "Transpiration",
+      "body": "Measured with a potometer. Reduced by closing stomata, thick cuticles, hairy leaves and leaf rolling. Wilting happens when water loss exceeds uptake. Transpiration cools leaves and pulls water and minerals up."
+    },
+    {
+      "heading": "Tropisms and auxin",
+      "body": "Shoots are positively phototropic: auxin moves to the shaded side and makes those cells grow longer, so the shoot bends towards light. Roots are positively geotropic.\nUses of hormones: rooting powder (auxin), weedkillers (synthetic auxins), seedless fruit, ripening bananas with ethylene."
+    },
+    {
+      "heading": "Medicinal plants",
+      "body": "Many medicines come from plants: quinine (Cinchona) for malaria, aspirin from willow, artemisinin from Artemisia. Ethiopian traditional medicinal plants include tena adam (Ruta), damakasse (Ocimum), kosso (Hagenia, against tapeworm) and endod. Their use must be studied scientifically for safety and dosage."
+    },
+    {
+      "heading": "Water uptake and movement",
+      "body": "1. **Root hairs** absorb water by **osmosis** (soil water has higher water potential than root cell sap) and minerals by **active transport**.\n2. Water moves across the root cortex to the **xylem**.\n3. Water rises up the xylem by:\n   - **Transpiration pull**: water evaporates from leaves, pulling a continuous column of water up (main force).\n   - **Cohesion** (water molecules stick together) and **adhesion** (to xylem walls).\n   - **Root pressure** (minor).\n4. Water leaves through **stomata** as vapour (**transpiration**).\n\n**Functions of transpiration**: cools the plant, brings water and minerals to leaves, keeps cells turgid."
+    },
+    {
+      "heading": "Factors affecting transpiration and translocation",
+      "body": "**Transpiration rate increases with**:\n- **Higher temperature** (more evaporation)\n- **Higher light intensity** (stomata open)\n- **Wind** (removes humid air)\n- **Lower humidity** (steeper concentration gradient)\n\nMeasured with a **potometer** (measures water uptake).\n\n**Xerophytes** (dry-area plants like cacti, acacia in the Afar lowlands) reduce water loss: thick cuticle, fewer/sunken stomata, rolled leaves, spines, hairs, deep roots, water-storage tissue.\n\n**Translocation**: movement of sugars (sucrose) and amino acids in the **phloem** from **sources** (leaves) to **sinks** (roots, fruits, growing tips, storage organs) — in both directions.\n\n**Ringing experiment**: removing a ring of bark (with phloem) causes sugars to collect and the bark to swell above the ring."
+    },
+    {
+      "heading": "Xylem and phloem compared",
+      "body": "**Xylem** carries **water and mineral ions** **upwards** from roots to leaves.\n- Made of **vessels** (long, hollow tubes of **dead** cells joined end to end, with no end walls or cytoplasm) and tracheids.\n- Walls thickened with **lignin** — waterproof and very strong, so xylem also **supports** the plant (wood is xylem).\n- **Pits** in the walls let water move sideways.\n- Movement is **passive**, driven by transpiration (no energy used by xylem cells).\n\n**Phloem** carries **dissolved food (mainly sucrose and amino acids)** in **both directions**, from **sources** (leaves, storage organs being used) to **sinks** (growing tips, roots, fruits, storage organs being filled). This is **translocation**.\n- Made of **living** **sieve tube elements** (cells with little cytoplasm and no nucleus, joined by perforated **sieve plates**) and **companion cells** (with nucleus and many mitochondria, providing energy for loading sugar).\n- Translocation **requires energy** (active loading of sucrose).\n\n**Evidence for translocation**:\n- **Ringing (girdling)** a tree — removing a ring of bark including the phloem — makes the bark above the ring swell with trapped sugars and the roots eventually starve and die.\n- **Aphids** feed by inserting their mouthparts (stylets) into phloem; cut stylets ooze sugary sap.\n- Radioactive ¹⁴CO₂ supplied to a leaf appears in the phloem and then in sinks.\n\n**Vascular bundles**: in roots xylem forms a central star with phloem between the arms; in dicot stems bundles form a ring; in leaves they form the veins (xylem on the upper side)."
+    },
+    {
+      "heading": "Transpiration in detail: mechanism, measurement and adaptations",
+      "body": "**Transpiration** is the **loss of water vapour** from leaves (mostly through **stomata**) by **evaporation** and **diffusion**.\n\n**The transpiration stream**:\n1. Water enters **root hairs** by **osmosis** (soil water has a higher water potential than root hair cell sap); minerals enter by **active transport**.\n2. Water crosses the cortex to the xylem (some pushed by **root pressure**).\n3. Water rises in xylem as a continuous column because of **cohesion** (water molecules attract each other) and **adhesion** to xylem walls; evaporation from leaves creates a **pull (tension)** — the **cohesion–tension theory**.\n4. Water evaporates from mesophyll cell surfaces into air spaces and diffuses out through stomata.\n\n**Importance**: brings water for photosynthesis and keeps cells **turgid** (support); carries minerals upwards; **cools** the leaf.\n\n**Factors increasing the rate**: high **temperature**, high **light intensity** (stomata open), **wind** (removes humid air), low **humidity**; decreasing: the opposite, plus closed stomata during drought.\n\n**Measuring**: a **potometer** measures water **uptake** by a leafy shoot (assumed to equal water loss) by timing an air bubble along a capillary tube. Cut the shoot under water to avoid air locks. Alternatively weigh a potted plant with the soil covered.\n\n**Wilting**: when water loss exceeds uptake, cells lose turgor and the plant droops — guard cells then close stomata to save water.\n\n**Xerophyte adaptations** (Afar and Somali lowlands): thick cuticle, sunken stomata, hairs, rolled leaves, reduced leaves or spines, deep or wide roots, water storage tissue (succulents, *Euphorbia*), and CAM photosynthesis."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-plant-transport-fc1",
+      "front": "Transpiration",
+      "back": "Loss of water vapour from leaves through stomata."
+    },
+    {
+      "id": "biology-plant-transport-fc2",
+      "front": "Instrument to measure transpiration rate",
+      "back": "Potometer."
+    },
+    {
+      "id": "biology-plant-transport-fc3",
+      "front": "Four factors increasing transpiration",
+      "back": "High light, high temperature, wind, low humidity."
+    },
+    {
+      "id": "biology-plant-transport-fc4",
+      "front": "Translocation",
+      "back": "Movement of sugars in the phloem from source to sink."
+    },
+    {
+      "id": "biology-plant-transport-fc5",
+      "front": "Phototropism",
+      "back": "Growth response to light."
+    },
+    {
+      "id": "biology-plant-transport-fc6",
+      "front": "Hormone causing shoots to bend towards light",
+      "back": "Auxin."
+    },
+    {
+      "id": "biology-plant-transport-fc7",
+      "front": "Hormone that ripens fruit",
+      "back": "Ethylene."
+    },
+    {
+      "id": "biology-plant-transport-fc8",
+      "front": "Traditional Ethiopian plant used against tapeworm",
+      "back": "Kosso (Hagenia abyssinica)."
+    },
+    {
+      "id": "biology-plant-transport-fc9",
+      "front": "Main force moving water up the xylem",
+      "back": "Transpiration pull."
+    },
+    {
+      "id": "biology-plant-transport-fc10",
+      "front": "Instrument to measure water uptake",
+      "back": "Potometer."
+    },
+    {
+      "id": "biology-plant-transport-fc11",
+      "front": "Effect of wind on transpiration",
+      "back": "Increases it."
+    },
+    {
+      "id": "biology-plant-transport-fc12",
+      "front": "Xerophyte",
+      "back": "Plant adapted to dry conditions."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which condition increases transpiration?",
+      "options": {
+        "A": "High humidity",
+        "B": "Still air",
+        "C": "Hot, windy, dry weather",
+        "D": "Darkness"
+      },
+      "answer": "C",
+      "explanation": "These increase evaporation from leaves.",
+      "id": "biology-plant-transport-q1"
+    },
+    {
+      "text": "A shoot bends towards light because auxin:",
+      "options": {
+        "A": "is destroyed by light",
+        "B": "collects on the shaded side and increases elongation there",
+        "C": "makes cells shrink",
+        "D": "stops growth"
+      },
+      "answer": "B",
+      "explanation": "Shaded cells grow longer.",
+      "id": "biology-plant-transport-q2"
+    },
+    {
+      "text": "Sugars are transported in plants through the:",
+      "options": {
+        "A": "phloem",
+        "B": "xylem",
+        "C": "stomata",
+        "D": "root hairs"
+      },
+      "answer": "A",
+      "explanation": "Translocation occurs in phloem.",
+      "id": "biology-plant-transport-q3"
+    },
+    {
+      "text": "Roots growing downwards show:",
+      "options": {
+        "A": "positive phototropism",
+        "B": "negative geotropism",
+        "C": "thigmotropism",
+        "D": "positive geotropism"
+      },
+      "answer": "D",
+      "explanation": "They grow towards gravity.",
+      "id": "biology-plant-transport-q4"
+    },
+    {
+      "text": "Which hormone closes stomata during drought?",
+      "options": {
+        "A": "Abscisic acid",
+        "B": "Auxin",
+        "C": "Gibberellin",
+        "D": "Cytokinin"
+      },
+      "answer": "A",
+      "explanation": "ABA reduces water loss.",
+      "id": "biology-plant-transport-q5"
+    },
+    {
+      "text": "Transpiration is highest on a day that is:",
+      "options": {
+        "A": "cold, humid and still",
+        "B": "cold and dark",
+        "C": "humid and dark",
+        "D": "hot, dry and windy"
+      },
+      "answer": "D",
+      "explanation": "All factors increase.",
+      "id": "biology-plant-transport-q6"
+    },
+    {
+      "text": "Water enters root hairs by:",
+      "options": {
+        "A": "active transport",
+        "B": "osmosis",
+        "C": "translocation",
+        "D": "diffusion of sugar"
+      },
+      "answer": "B",
+      "explanation": "Osmosis.",
+      "id": "biology-plant-transport-q7"
+    },
+    {
+      "text": "A potometer measures:",
+      "options": {
+        "A": "photosynthesis",
+        "B": "respiration",
+        "C": "water uptake",
+        "D": "sugar transport"
+      },
+      "answer": "C",
+      "explanation": "Water uptake.",
+      "id": "biology-plant-transport-q8"
+    },
+    {
+      "text": "Removing a ring of bark stops transport in the:",
+      "options": {
+        "A": "phloem",
+        "B": "xylem",
+        "C": "root hairs",
+        "D": "stomata"
+      },
+      "answer": "A",
+      "explanation": "Phloem in bark.",
+      "id": "biology-plant-transport-q9"
+    },
+    {
+      "text": "Which adaptation reduces water loss in desert plants?",
+      "options": {
+        "A": "Large thin leaves",
+        "B": "Sunken stomata",
+        "C": "Many stomata on top",
+        "D": "Shallow roots only"
+      },
+      "answer": "B",
+      "explanation": "Xerophyte.",
+      "id": "biology-plant-transport-q10"
+    },
+    {
+      "text": "Cohesion of water molecules is due to:",
+      "options": {
+        "A": "hydrogen bonds",
+        "B": "ionic bonds",
+        "C": "peptide bonds",
+        "D": "metallic bonds"
+      },
+      "answer": "A",
+      "explanation": "H-bonds.",
+      "id": "biology-plant-transport-q11"
+    },
+    {
+      "id": "biology-plant-transport-q12",
+      "text": "Plants achieve their co-ordination and responsiveness through a system of hormones. Which one of the following plant hormone is CORRECTLY matched with its role?",
+      "options": {
+        "A": "Auxins: Apical dominance",
+        "B": "Gibberellin: General plant growth",
+        "C": "Cytokinin: fruit repining",
+        "D": "Ethylene: cell division"
+      },
+      "answer": "A",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-plant-transport-q13",
+      "text": "Which one of the following is CORRECT regarding the impacts of IAA hormone on the growth of shoot and root in horizontally placed seedlings?",
+      "options": {
+        "A": "The downward growth of the root is resulting from higher accumulation of IAA in the upper side of the root.",
+        "B": "The buildup of IAA on the underside of the shoot promoted more growth and resulted in the stem growing upwards",
+        "C": "The buildup of IAA on the underside of the shoot inhibits growth in the lower side and resulted in the stem growing upwards.",
+        "D": "Accumulation of IAA on the underside of the plant root has no growth effect."
+      },
+      "answer": "B",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "subject": "biology",
+  "grade": 12,
+  "book": "Biology Student Textbook, Grade 12 (new curriculum)",
+  "units": [
+    {
+      "number": 1,
+      "title": "Application of Biology",
+      "sections": [
+        {
+          "number": "1.1",
+          "title": "Applications in Conservation of Natural Resources"
+        },
+        {
+          "number": "1.2",
+          "title": "Food and Nutrition Security"
+        },
+        {
+          "number": "1.3",
+          "title": "Creating Conscious Citizens and Ensuring Sustainable Development"
+        },
+        {
+          "number": "1.4",
+          "title": "Applications in Biotechnology"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Microorganisms",
+      "sections": [
+        {
+          "number": "2.1",
+          "title": "Eubacteria"
+        },
+        {
+          "number": "2.2",
+          "title": "Archaea"
+        },
+        {
+          "number": "2.3",
+          "title": "Fungi"
+        },
+        {
+          "number": "2.4",
+          "title": "Protozoa"
+        },
+        {
+          "number": "2.5",
+          "title": "Viruses"
+        },
+        {
+          "number": "2.6",
+          "title": "Normal Microbiota"
+        },
+        {
+          "number": "2.7",
+          "title": "Modes of Disease Transmission and Ways of Prevention"
+        },
+        {
+          "number": "2.8",
+          "title": "Uses of Microorganisms"
+        },
+        {
+          "number": "2.9",
+          "title": "Controlling Microorganisms"
+        },
+        {
+          "number": "2.11",
+          "title": "Renowned Microbiologists in Ethiopia"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Energy Transformation",
+      "sections": [
+        {
+          "number": "3.1",
+          "title": "Cellular Metabolism"
+        },
+        {
+          "number": "3.2",
+          "title": "Photosynthesis"
+        },
+        {
+          "number": "3.3",
+          "title": "Contributions of Photosynthesis to Life, O2/CO2 Balance and Global Warming"
+        },
+        {
+          "number": "3.4",
+          "title": "Cellular Respiration"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Evolution",
+      "sections": [
+        {
+          "number": "4.1.1",
+          "title": "Definition of Evolution"
+        },
+        {
+          "number": "4.1.2",
+          "title": "Theories of Evolution"
+        },
+        {
+          "number": "4.1.3",
+          "title": "The Evidence for Evolution"
+        },
+        {
+          "number": "4.1.4",
+          "title": "Natural Selection"
+        },
+        {
+          "number": "4.1.5",
+          "title": "Human Evolution"
+        },
+        {
+          "number": "4.1.6",
+          "title": "Mutation"
+        },
+        {
+          "number": "4.1.7",
+          "title": "Genetic Drift"
+        },
+        {
+          "number": "4.1.8",
+          "title": "Gene Flow"
+        },
+        {
+          "number": "4.1.9",
+          "title": "Causes of Species Extinction"
+        },
+        {
+          "number": "4.2",
+          "title": "Renowned Anthropologists in Ethiopia"
+        },
+        {
+          "number": "4.3",
+          "title": "Renowned Evolutionists in Ethiopia"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Human Body System",
+      "sections": [
+        {
+          "number": "5.1",
+          "title": "The Nervous System"
+        },
+        {
+          "number": "5.2.1",
+          "title": "The Skin"
+        },
+        {
+          "number": "5.2.2",
+          "title": "The Tongue"
+        },
+        {
+          "number": "5.2.3",
+          "title": "The Nose"
+        },
+        {
+          "number": "5.2.4",
+          "title": "The Eye"
+        },
+        {
+          "number": "5.2.5",
+          "title": "The Ear"
+        },
+        {
+          "number": "5.2.6",
+          "title": "The Endocrine System"
+        },
+        {
+          "number": "5.3",
+          "title": "Homeostasis in the Human Body"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Climate Change",
+      "sections": [
+        {
+          "number": "6.1",
+          "title": "Climate Change: Causes and Effects"
+        },
+        {
+          "number": "6.2",
+          "title": "Effects of Climate Change"
+        },
+        {
+          "number": "6.3",
+          "title": "International Conventions"
+        }
+      ]
+    }
+  ]
+}

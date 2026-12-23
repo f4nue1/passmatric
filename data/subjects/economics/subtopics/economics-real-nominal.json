@@ -1,0 +1,293 @@
+{
+  "id": "economics-real-nominal",
+  "summary": "Nominal and real GDP, the GDP deflator, the Consumer Price Index (CPI), and measuring inflation.",
+  "keyPoints": [
+    "Nominal GDP is measured at current prices; real GDP is measured at constant (base-year) prices.",
+    "Real GDP removes the effect of price changes and shows changes in actual output.",
+    "GDP deflator = (nominal GDP ÷ real GDP) × 100.",
+    "The CPI measures the cost of a fixed basket of consumer goods relative to a base year: CPI = (cost of basket in current year ÷ cost in base year) × 100.",
+    "Inflation rate = (CPI this year − CPI last year) ÷ CPI last year × 100."
+  ],
+  "notes": [
+    {
+      "heading": "Example",
+      "body": "Nominal GDP = 1200, real GDP = 1000 → deflator = 120 (prices 20% above the base year).\nCPI rises from 150 to 165 → inflation = 15/150 × 100 = 10%."
+    },
+    {
+      "heading": "Real GDP formula",
+      "body": "Real GDP = nominal GDP ÷ deflator × 100."
+    },
+    {
+      "heading": "Why real GDP matters",
+      "body": "Nominal GDP can rise just because **prices** rise, even if output does not.\n\nExample:\n- Year 1: 100 units × 10 birr = 1000 birr\n- Year 2: 100 units × 12 birr = 1200 birr\n\nNominal GDP rose 20%, but **real output** did not change. Real GDP (at year-1 prices) = 100 × 10 = 1000.\n\nAlways use **real GDP** to measure growth and compare years."
+    },
+    {
+      "heading": "Constructing a price index",
+      "body": "Steps for a CPI:\n1. Choose a **base year** (index = 100).\n2. Choose a representative **basket** of goods with **weights** (share of spending — e.g. food has a large weight in Ethiopia).\n3. Record prices each period.\n4. Calculate the cost of the basket and compare with the base year.\n\n**Weighted index** = Σ(price relative × weight) ÷ Σweights.\n\nLimitations: basket may not suit all households, changes in quality, new products, substitution when prices change."
+    },
+    {
+      "heading": "GDP deflator vs CPI",
+      "body": "- **GDP deflator**: covers **all** domestically produced goods and services (including capital goods and government); basket changes every year.\n- **CPI**: covers a fixed basket of **consumer** goods, including **imports**.\n\nBoth measure inflation, but can give different results. CPI is used for adjusting wages and pensions; the deflator converts nominal to real GDP."
+    },
+    {
+      "heading": "Converting nominal to real values: worked examples",
+      "body": "**Nominal (money) GDP**: output valued at **current prices** (prices of the year in which it was produced). It can rise because **output increases** or because **prices increase**.\n\n**Real GDP**: output valued at **constant prices** (prices of a chosen **base year**). It changes only when the **quantity** of goods and services changes — the true measure of economic growth.\n\n**Formula**: **Real GDP = (Nominal GDP ÷ Price index) × 100**\n\n**Example 1**: Ethiopia's nominal GDP rises from 4 000 billion birr (year 1, price index = 100) to 5 000 billion birr (year 2, price index = 120).\n- Real GDP in year 2 = (5 000 / 120) × 100 = **4 167 billion birr** (in year-1 prices).\n- **Nominal growth** = (5 000 – 4 000) / 4 000 = **25%**.\n- **Real growth** = (4 167 – 4 000) / 4 000 ≈ **4.2%**.\n- Most of the 25% nominal rise was due to **inflation** (20%), not more output.\n- Approximate rule: **real growth ≈ nominal growth – inflation** (25% – 20% = 5%, close to the exact 4.2%).\n\n**Example 2 — two goods, base year method**:\n\nYear 1 (base): 100 kg teff at 50 birr; 20 shirts at 200 birr.\nYear 2: 110 kg teff at 60 birr; 25 shirts at 220 birr.\n\n- Nominal GDP year 1 = 100×50 + 20×200 = 5 000 + 4 000 = **9 000**.\n- Nominal GDP year 2 = 110×60 + 25×220 = 6 600 + 5 500 = **12 100**.\n- Real GDP year 2 (year-1 prices) = 110×50 + 25×200 = 5 500 + 5 000 = **10 500**.\n- Real growth = (10 500 – 9 000) / 9 000 ≈ **16.7%**.\n- **GDP deflator** year 2 = (Nominal / Real) × 100 = (12 100 / 10 500) × 100 ≈ **115.2** → prices rose by about 15.2%.\n\n**Real income and real wages**: a worker's nominal wage rises from 5 000 to 6 000 birr (+20%) while the CPI rises from 100 to 130 (+30%). Real wage = 6 000 / 1.30 ≈ **4 615 birr** in base-year terms — the worker's **purchasing power has fallen** by about 7.7%.\n\n**Real interest rate** ≈ nominal interest rate – inflation rate. If a savings account pays 7% and inflation is 20%, the real interest rate ≈ **–13%** — savers lose purchasing power (a negative real interest rate)."
+    },
+    {
+      "heading": "Index numbers and their limitations",
+      "body": "**Index number**: a statistical measure showing the **percentage change** of a variable (prices, quantities) relative to a **base period**, whose value is set at **100**.\n\n**Simple price index** = (Price in current year / Price in base year) × 100.\n- Example: a kilogram of teff costs 60 birr in the base year and 90 birr now → index = 150 → the price has risen by **50%**.\n\n**Weighted price index (like the CPI)**: different goods have different importance in household budgets, so each price change is multiplied by a **weight** (the share of spending on that item).\n- **Example**: a basket with food (weight 0.6), housing (0.2) and transport (0.2). Price indices this year: food 130, housing 110, transport 120.\n- Weighted index = 0.6×130 + 0.2×110 + 0.2×120 = 78 + 22 + 24 = **124** → the average price level rose by **24%**.\n- In Ethiopia's CPI, **food and non-alcoholic beverages** have a large weight (roughly half), so food price changes dominate inflation.\n\n**Laspeyres index**: uses **base-year quantities** as weights: Σ(P₁Q₀) / Σ(P₀Q₀) × 100. **Paasche index**: uses **current-year quantities**: Σ(P₁Q₁) / Σ(P₀Q₁) × 100.\n\n**CPI vs GDP deflator**:\n- **CPI**: covers a fixed basket of **consumer** goods and services (including imported consumer goods); used to measure the cost of living and to adjust wages and pensions.\n- **GDP deflator**: covers **all domestically produced** goods and services (including investment and government goods); its 'basket' changes every year; excludes imports.\n\n**Uses of index numbers**: measuring inflation, deflating nominal values to real values, adjusting wages and pensions, comparing living costs, and tracking production (industrial production index) or share prices.\n\n**Limitations**:\n- **Choice of base year**: an unusual year distorts comparisons.\n- **Fixed basket problem**: consumers change what they buy (substituting cheaper goods), so a fixed-weight index may **overstate** inflation.\n- **New products** and **quality changes** are hard to include (a phone today is far better than one 10 years ago).\n- Differences between **urban and rural** consumers, rich and poor households — one index cannot represent everyone.\n- Data collection errors."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "GDP deflator",
+      "formula": "Deflator = (Nominal GDP / Real GDP) × 100",
+      "where": ""
+    },
+    {
+      "name": "CPI",
+      "formula": "CPI = (Cost of basket now / Cost in base year) × 100",
+      "where": ""
+    },
+    {
+      "name": "Inflation",
+      "formula": "π = (CPI₂ − CPI₁)/CPI₁ × 100",
+      "where": ""
+    },
+    {
+      "name": "Weighted price index",
+      "formula": "Index = Σ(price relative × weight) / Σ weights",
+      "where": ""
+    },
+    {
+      "name": "Real GDP",
+      "formula": "Real GDP = Nominal GDP / Deflator × 100",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "A basket has bread (weight 50) and transport (weight 50). In the current year the price relative of bread is 130 and of transport is 110. Find the weighted price index.",
+      "solution": "Index = (130 × 50 + 110 × 50) ÷ (50 + 50) = (6500 + 5500) ÷ 100 = 120.\nPrices rose 20% compared with the base year."
+    },
+    {
+      "question": "Nominal GDP: 2022 = 4000 (deflator 100), 2023 = 4950 (deflator 110). Find real GDP growth.",
+      "solution": "Real GDP 2022 = 4000. Real GDP 2023 = 4950/110 × 100 = 4500.\nReal growth = (4500 − 4000)/4000 × 100 = 12.5%."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "economics-real-nominal-fc1",
+      "front": "Nominal GDP",
+      "back": "GDP at current prices."
+    },
+    {
+      "id": "economics-real-nominal-fc2",
+      "front": "Real GDP",
+      "back": "GDP at constant base-year prices."
+    },
+    {
+      "id": "economics-real-nominal-fc3",
+      "front": "GDP deflator formula",
+      "back": "(Nominal GDP ÷ real GDP) × 100."
+    },
+    {
+      "id": "economics-real-nominal-fc4",
+      "front": "CPI",
+      "back": "Index of the cost of a fixed basket of consumer goods."
+    },
+    {
+      "id": "economics-real-nominal-fc5",
+      "front": "Base year index value",
+      "back": "100."
+    },
+    {
+      "id": "economics-real-nominal-fc6",
+      "front": "Inflation from CPI",
+      "back": "(CPI₂ − CPI₁) ÷ CPI₁ × 100."
+    },
+    {
+      "id": "economics-real-nominal-fc7",
+      "front": "Why use real GDP?",
+      "back": "It removes the effect of price changes."
+    },
+    {
+      "id": "economics-real-nominal-fc8",
+      "front": "Price relative",
+      "back": "(Current price / base price) × 100."
+    },
+    {
+      "id": "economics-real-nominal-fc9",
+      "front": "CPI includes imports?",
+      "back": "Yes, if consumers buy them."
+    },
+    {
+      "id": "economics-real-nominal-fc10",
+      "front": "Main use of the GDP deflator",
+      "back": "Converting nominal GDP to real GDP."
+    },
+    {
+      "id": "economics-real-nominal-fc11",
+      "front": "Limitation of CPI",
+      "back": "Fixed basket may not reflect quality changes or substitution."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Nominal GDP = 1500 and real GDP = 1200. The GDP deflator is:",
+      "options": {
+        "A": "80",
+        "B": "120",
+        "C": "125",
+        "D": "300"
+      },
+      "answer": "C",
+      "explanation": "1500/1200 × 100.",
+      "id": "economics-real-nominal-q1"
+    },
+    {
+      "text": "CPI rises from 200 to 230. The inflation rate is:",
+      "options": {
+        "A": "15%",
+        "B": "30%",
+        "C": "13%",
+        "D": "23%"
+      },
+      "answer": "A",
+      "explanation": "30/200.",
+      "id": "economics-real-nominal-q2"
+    },
+    {
+      "text": "Real GDP is measured at:",
+      "options": {
+        "A": "current prices",
+        "B": "world prices",
+        "C": "constant base-year prices",
+        "D": "factor cost only"
+      },
+      "answer": "C",
+      "explanation": "Constant prices.",
+      "id": "economics-real-nominal-q3"
+    },
+    {
+      "text": "If the deflator is 150 and nominal GDP is 3000, real GDP is:",
+      "options": {
+        "A": "4500",
+        "B": "2000",
+        "C": "1500",
+        "D": "3150"
+      },
+      "answer": "B",
+      "explanation": "3000/150 × 100.",
+      "id": "economics-real-nominal-q4"
+    },
+    {
+      "text": "The CPI in the base year equals:",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "1000",
+        "D": "100"
+      },
+      "answer": "D",
+      "explanation": "100.",
+      "id": "economics-real-nominal-q5"
+    },
+    {
+      "text": "If nominal GDP rises 15% and prices rise 10%, real GDP rises about:",
+      "options": {
+        "A": "25%",
+        "B": "5%",
+        "C": "15%",
+        "D": "10%"
+      },
+      "answer": "B",
+      "explanation": "≈ 15 − 10.",
+      "id": "economics-real-nominal-q6"
+    },
+    {
+      "text": "Price relatives 140 (weight 60) and 100 (weight 40). Weighted index is:",
+      "options": {
+        "A": "124",
+        "B": "120",
+        "C": "140",
+        "D": "100"
+      },
+      "answer": "A",
+      "explanation": "(8400 + 4000)/100.",
+      "id": "economics-real-nominal-q7"
+    },
+    {
+      "text": "Nominal GDP 6600, deflator 110. Real GDP is:",
+      "options": {
+        "A": "7260",
+        "B": "6000",
+        "C": "6600",
+        "D": "600"
+      },
+      "answer": "B",
+      "explanation": "6600/1.1.",
+      "id": "economics-real-nominal-q8"
+    },
+    {
+      "text": "Which index covers all domestically produced goods?",
+      "options": {
+        "A": "CPI",
+        "B": "Wholesale index",
+        "C": "Stock index",
+        "D": "GDP deflator"
+      },
+      "answer": "D",
+      "explanation": "Deflator.",
+      "id": "economics-real-nominal-q9"
+    },
+    {
+      "text": "Food has a large weight in Ethiopia's CPI because:",
+      "options": {
+        "A": "food is cheap",
+        "B": "food is imported",
+        "C": "households spend a large share of income on food",
+        "D": "government sets it"
+      },
+      "answer": "C",
+      "explanation": "Spending share.",
+      "id": "economics-real-nominal-q10"
+    },
+    {
+      "id": "economics-real-nominal-q11",
+      "text": "Nominal GDP is 1200 and the GDP deflator is 120. Real GDP is",
+      "options": {
+        "A": "100",
+        "B": "1000",
+        "C": "1080",
+        "D": "1440"
+      },
+      "answer": "B",
+      "explanation": "Real GDP = nominal GDP ÷ deflator × 100 = 1200 ÷ 120 × 100 = 1000."
+    },
+    {
+      "id": "economics-real-nominal-q12",
+      "text": "Nominal income rises by 8% while prices rise by 10%. Real income",
+      "options": {
+        "A": "Rises by 18%",
+        "B": "Rises by 2%",
+        "C": "Stays the same",
+        "D": "Falls by about 2%"
+      },
+      "answer": "D",
+      "explanation": "Real income change ≈ 8% − 10% = −2%."
+    },
+    {
+      "id": "economics-real-nominal-q13",
+      "text": "Suppose that the prices of imported consumption goods rose from the base year, which is the most accurate statement about CPI and the GDP deflator",
+      "options": {
+        "A": "The CPI rises but the GDP deflator doesn't change",
+        "B": "The GDP rises but the CPI does not change",
+        "C": "Both the GDP deflator and CPI rise",
+        "D": "Both the GDP deflator and the CPI don't change"
+      },
+      "answer": "A",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

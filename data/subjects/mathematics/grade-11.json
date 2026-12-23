@@ -1,0 +1,251 @@
+{
+  "subject": "mathematics",
+  "grade": 11,
+  "book": "Mathematics Student Textbook, Grade 11 (new curriculum)",
+  "units": [
+    {
+      "number": 1,
+      "title": "Relations and Functions",
+      "sections": [
+        {
+          "number": "1.1",
+          "title": "Relations"
+        },
+        {
+          "number": "1.2",
+          "title": "Inverse of Relations and Their Graphs"
+        },
+        {
+          "number": "1.3",
+          "title": "Types of Functions"
+        },
+        {
+          "number": "1.4",
+          "title": "Composition of Functions"
+        },
+        {
+          "number": "1.5",
+          "title": "Inverse Functions and Their Graphs"
+        },
+        {
+          "number": "1.6",
+          "title": "Applications of Relations and Functions"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Rational Expressions and Rational Functions",
+      "sections": [
+        {
+          "number": "2.1",
+          "title": "Rational Expressions"
+        },
+        {
+          "number": "2.2",
+          "title": "Rational Equations and Rational Inequalities"
+        },
+        {
+          "number": "2.3",
+          "title": "Rational Functions and Their Graphs"
+        },
+        {
+          "number": "2.4",
+          "title": "Applications"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Matrices",
+      "sections": [
+        {
+          "number": "3.1",
+          "title": "The Concept of a Matrix"
+        },
+        {
+          "number": "3.2",
+          "title": "Operations on Matrices"
+        },
+        {
+          "number": "3.3",
+          "title": "Special Types of Matrices"
+        },
+        {
+          "number": "3.4",
+          "title": "Elementary Row Operations of Matrices"
+        },
+        {
+          "number": "3.5",
+          "title": "Systems of Linear Equations with Two or Three Variables"
+        },
+        {
+          "number": "3.6",
+          "title": "Solutions of Systems of Linear Equations"
+        },
+        {
+          "number": "3.7",
+          "title": "Inverse of a Square Matrix"
+        },
+        {
+          "number": "3.8",
+          "title": "Applications"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Determinants and Their Properties",
+      "sections": [
+        {
+          "number": "4.1",
+          "title": "Determinants of Matrices of Order 2"
+        },
+        {
+          "number": "4.2",
+          "title": "Minors and Cofactors of Elements of Matrices"
+        },
+        {
+          "number": "4.3",
+          "title": "Determinants of Matrices of Order 3"
+        },
+        {
+          "number": "4.4",
+          "title": "Properties of Determinants"
+        },
+        {
+          "number": "4.5",
+          "title": "Inverse of a Square Matrix of Order 2 and 3"
+        },
+        {
+          "number": "4.6",
+          "title": "Solutions of Systems of Linear Equations Using Cramer's Rule"
+        },
+        {
+          "number": "4.7",
+          "title": "Applications"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Vectors",
+      "sections": [
+        {
+          "number": "5.1",
+          "title": "Revision of Vectors and Scalars"
+        },
+        {
+          "number": "5.2",
+          "title": "Representation of Vectors"
+        },
+        {
+          "number": "5.3",
+          "title": "Vector Product"
+        },
+        {
+          "number": "5.4",
+          "title": "Application of Scalar and Cross Products"
+        },
+        {
+          "number": "5.5",
+          "title": "Application of Vectors"
+        },
+        {
+          "number": "5.6",
+          "title": "Applications"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Transformations of the Plane",
+      "sections": [
+        {
+          "number": "6.1",
+          "title": "Introduction"
+        },
+        {
+          "number": "6.2",
+          "title": "Translation"
+        },
+        {
+          "number": "6.3",
+          "title": "Reflection"
+        },
+        {
+          "number": "6.4",
+          "title": "Rotation"
+        },
+        {
+          "number": "6.5",
+          "title": "Applications"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Statistics",
+      "sections": [
+        {
+          "number": "7.1",
+          "title": "Types of Data"
+        },
+        {
+          "number": "7.2",
+          "title": "Introduction to Grouped Data"
+        },
+        {
+          "number": "7.3",
+          "title": "Graphical Representation of Grouped Data"
+        },
+        {
+          "number": "7.4",
+          "title": "Measures of Central Tendency and Their Interpretation"
+        },
+        {
+          "number": "7.5",
+          "title": "Real-life Application of Statistics"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Probability",
+      "sections": [
+        {
+          "number": "8.1",
+          "title": "Introduction"
+        },
+        {
+          "number": "8.2",
+          "title": "Fundamental Principle of Counting"
+        },
+        {
+          "number": "8.3",
+          "title": "Permutations and Combinations"
+        },
+        {
+          "number": "8.4",
+          "title": "Binomial Theorem"
+        },
+        {
+          "number": "8.5",
+          "title": "Random Experiments and Their Outcomes"
+        },
+        {
+          "number": "8.6",
+          "title": "Events"
+        },
+        {
+          "number": "8.7",
+          "title": "Probability of an Event"
+        },
+        {
+          "number": "8.8",
+          "title": "Real-life Application of Probability"
+        }
+      ]
+    }
+  ]
+}

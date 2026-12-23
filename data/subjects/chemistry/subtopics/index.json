@@ -1,0 +1,229 @@
+{
+  "note": "Made by tools/check-content.py. Don't edit by hand: run the script after changing content.",
+  "subtopics": {
+    "chemistry-what-is-chemistry": {
+      "flashcards": 9,
+      "questions": 13
+    },
+    "chemistry-chemistry-in-society": {
+      "flashcards": 11,
+      "questions": 12
+    },
+    "chemistry-chem-measurement": {
+      "flashcards": 10,
+      "questions": 13
+    },
+    "chemistry-experimental-science": {
+      "flashcards": 11,
+      "questions": 13
+    },
+    "chemistry-atomic-theories": {
+      "flashcards": 10,
+      "questions": 15
+    },
+    "chemistry-subatomic-particles": {
+      "flashcards": 12,
+      "questions": 38
+    },
+    "chemistry-isotopes": {
+      "flashcards": 9,
+      "questions": 32
+    },
+    "chemistry-atomic-spectra": {
+      "flashcards": 12,
+      "questions": 54
+    },
+    "chemistry-quantum-model": {
+      "flashcards": 10,
+      "questions": 54
+    },
+    "chemistry-periodic-history": {
+      "flashcards": 9,
+      "questions": 12
+    },
+    "chemistry-modern-periodic-table": {
+      "flashcards": 12,
+      "questions": 22
+    },
+    "chemistry-periodic-trends": {
+      "flashcards": 12,
+      "questions": 43
+    },
+    "chemistry-ionic-bonding": {
+      "flashcards": 11,
+      "questions": 29
+    },
+    "chemistry-covalent-bonding": {
+      "flashcards": 10,
+      "questions": 55
+    },
+    "chemistry-metallic-bonding": {
+      "flashcards": 11,
+      "questions": 24
+    },
+    "chemistry-bonding-theories": {
+      "flashcards": 12,
+      "questions": 40
+    },
+    "chemistry-chemical-equations": {
+      "flashcards": 13,
+      "questions": 13
+    },
+    "chemistry-redox": {
+      "flashcards": 9,
+      "questions": 18
+    },
+    "chemistry-mole-concept": {
+      "flashcards": 10,
+      "questions": 18
+    },
+    "chemistry-stoichiometry": {
+      "flashcards": 9,
+      "questions": 20
+    },
+    "chemistry-kinetic-theory": {
+      "flashcards": 12,
+      "questions": 36
+    },
+    "chemistry-gases": {
+      "flashcards": 10,
+      "questions": 46
+    },
+    "chemistry-liquids-solids": {
+      "flashcards": 11,
+      "questions": 44
+    },
+    "chemistry-solution-process": {
+      "flashcards": 11,
+      "questions": 14
+    },
+    "chemistry-concentration": {
+      "flashcards": 8,
+      "questions": 12
+    },
+    "chemistry-solution-stoichiometry": {
+      "flashcards": 11,
+      "questions": 15
+    },
+    "chemistry-oxides": {
+      "flashcards": 11,
+      "questions": 11
+    },
+    "chemistry-acids-bases": {
+      "flashcards": 11,
+      "questions": 11
+    },
+    "chemistry-salts": {
+      "flashcards": 12,
+      "questions": 12
+    },
+    "chemistry-reaction-rate": {
+      "flashcards": 12,
+      "questions": 80
+    },
+    "chemistry-rate-factors": {
+      "flashcards": 10,
+      "questions": 21
+    },
+    "chemistry-chemical-equilibrium": {
+      "flashcards": 10,
+      "questions": 79
+    },
+    "chemistry-acid-base-concepts": {
+      "flashcards": 10,
+      "questions": 20
+    },
+    "chemistry-ph-weak-acids": {
+      "flashcards": 12,
+      "questions": 30
+    },
+    "chemistry-buffers-hydrolysis": {
+      "flashcards": 12,
+      "questions": 34
+    },
+    "chemistry-titrations": {
+      "flashcards": 11,
+      "questions": 21
+    },
+    "chemistry-voltaic-cells": {
+      "flashcards": 11,
+      "questions": 22
+    },
+    "chemistry-electrolysis": {
+      "flashcards": 12,
+      "questions": 23
+    },
+    "chemistry-faraday-laws": {
+      "flashcards": 9,
+      "questions": 20
+    },
+    "chemistry-metals": {
+      "flashcards": 12,
+      "questions": 13
+    },
+    "chemistry-nonmetals": {
+      "flashcards": 10,
+      "questions": 12
+    },
+    "chemistry-alkanes": {
+      "flashcards": 12,
+      "questions": 11
+    },
+    "chemistry-alkenes-alkynes": {
+      "flashcards": 11,
+      "questions": 14
+    },
+    "chemistry-benzene": {
+      "flashcards": 12,
+      "questions": 13
+    },
+    "chemistry-petroleum": {
+      "flashcards": 12,
+      "questions": 11
+    },
+    "chemistry-alcohols-ethers": {
+      "flashcards": 11,
+      "questions": 15
+    },
+    "chemistry-aldehydes-ketones": {
+      "flashcards": 12,
+      "questions": 12
+    },
+    "chemistry-carboxylic-acids": {
+      "flashcards": 10,
+      "questions": 11
+    },
+    "chemistry-esters-fats": {
+      "flashcards": 10,
+      "questions": 13
+    },
+    "chemistry-polymers": {
+      "flashcards": 12,
+      "questions": 9
+    },
+    "chemistry-resources-industry": {
+      "flashcards": 11,
+      "questions": 13
+    },
+    "chemistry-manufacturing": {
+      "flashcards": 11,
+      "questions": 18
+    },
+    "chemistry-ethiopian-industries": {
+      "flashcards": 11,
+      "questions": 12
+    },
+    "chemistry-environment-cycles": {
+      "flashcards": 12,
+      "questions": 13
+    },
+    "chemistry-pollution": {
+      "flashcards": 12,
+      "questions": 13
+    },
+    "chemistry-climate-green": {
+      "flashcards": 11,
+      "questions": 11
+    }
+  }
+}

@@ -1,0 +1,460 @@
+{
+  "id": "mathematics-derivative-applications",
+  "summary": "Applications of derivatives: increasing and decreasing functions, critical points, maxima and minima, optimisation, and rates of change.",
+  "keyPoints": [
+    "f is increasing where f′(x) > 0 and decreasing where f′(x) < 0.",
+    "Critical points occur where f′(x) = 0 or is undefined.",
+    "Second derivative test: f″(c) > 0 → local minimum; f″(c) < 0 → local maximum.",
+    "f″(x) > 0: concave up; f″(x) < 0: concave down; a point where concavity changes is an inflection point.",
+    "Velocity v = ds/dt; acceleration a = dv/dt."
+  ],
+  "notes": [
+    {
+      "heading": "Optimisation steps",
+      "body": "1. Write the quantity to maximise or minimise as a function of one variable. 2. Differentiate and set to zero. 3. Check it is a max or min. 4. Answer the question.\nExample: two numbers sum to 20; maximise their product P = x(20 − x): P′ = 20 − 2x = 0 → x = 10, product 100."
+    },
+    {
+      "heading": "Closed intervals",
+      "body": "The absolute maximum and minimum on [a, b] occur at critical points or endpoints; evaluate f at each."
+    },
+    {
+      "heading": "Increasing, decreasing and stationary points",
+      "body": "- f′(x) > 0 → f **increasing**; f′(x) < 0 → **decreasing**.\n- **Stationary (critical) points**: f′(x) = 0.\n- **Second derivative test**: f″(x) > 0 → **local minimum**; f″(x) < 0 → **local maximum**; f″(x) = 0 → test fails (use sign change).\n- **Point of inflection**: concavity changes (f″ changes sign).\n\nExample: f(x) = x³ − 3x² + 2. f′ = 3x² − 6x = 3x(x − 2) = 0 → x = 0, 2.\nf″ = 6x − 6: f″(0) = −6 → **max** at (0, 2); f″(2) = 6 → **min** at (2, −2). Inflection at x = 1."
+    },
+    {
+      "heading": "Optimisation and rates of change",
+      "body": "**Optimisation steps**:\n1. Draw a diagram; define variables.\n2. Write the quantity to optimise as a function of **one** variable (use the constraint).\n3. Differentiate, set = 0, solve.\n4. Check it is a max/min (second derivative or endpoints).\n5. Answer the question with units.\n\nExample: a farmer has 100 m of fencing for a rectangular field. Area A = x(50 − x) = 50x − x² → A′ = 50 − 2x = 0 → x = 25 → a **25 m × 25 m square**, area 625 m².\n\n**Rates of change**: velocity v = ds/dt; acceleration a = dv/dt.\nIf s = t³ − 6t² + 9t: v = 3t² − 12t + 9; at rest when v = 0 → t = 1 or 3."
+    },
+    {
+      "heading": "Stationary points and the second derivative test",
+      "body": "**Stationary (critical) points** occur where **f′(x) = 0**.\n\n**First derivative test**: look at the sign of f′ on each side.\n- + then − → **local maximum**.\n- − then + → **local minimum**.\n- same sign on both sides → **stationary point of inflection**.\n\n**Second derivative test**: at a stationary point x = a:\n- f″(a) < 0 → local maximum (concave down).\n- f″(a) > 0 → local minimum (concave up).\n- f″(a) = 0 → inconclusive (use the first derivative test).\n\n**Example**: f(x) = x³ − 6x² + 9x + 1.\n- f′(x) = 3x² − 12x + 9 = 3(x − 1)(x − 3) → stationary at x = 1 and x = 3.\n- f″(x) = 6x − 12: f″(1) = −6 → **maximum** (1, 5); f″(3) = 6 → **minimum** (3, 1).\n- Increasing on (−∞, 1) and (3, ∞); decreasing on (1, 3).\n- **Point of inflection** where f″ = 0 and changes sign: x = 2 → (2, 3).\n\n**Example**: f(x) = x⁴ − 4x³. f′ = 4x²(x − 3) → x = 0 (f′ negative both sides → inflection), x = 3 (minimum, f = −27).\n\n**Absolute extrema on a closed interval [a, b]**: evaluate f at the critical points inside the interval **and** at the endpoints; the largest is the absolute maximum, the smallest the absolute minimum.\nFor f(x) = x³ − 3x on [0, 3]: f(0) = 0, f(1) = −2, f(3) = 18 → max 18, min −2.\n\n**Concavity**: f″ > 0 concave up (holds water), f″ < 0 concave down."
+    },
+    {
+      "heading": "Optimisation and rates of change problems",
+      "body": "**Optimisation steps**:\n1. Draw a diagram and define variables.\n2. Write the quantity to optimise as a function.\n3. Use the constraint to reduce it to **one variable**.\n4. Differentiate, set equal to 0, solve.\n5. Check it is a max/min (second derivative or endpoints) and answer in context.\n\n**Example 1 — fencing**: 200 m of fence encloses a rectangle against a wall (3 sides fenced). Let width x: length = 200 − 2x; A = x(200 − 2x) = 200x − 2x². A′ = 200 − 4x = 0 → x = 50 → **50 m × 100 m**, area 5 000 m².\n\n**Example 2 — open box**: squares of side x are cut from the corners of a 30 cm × 30 cm sheet. V = x(30 − 2x)². V′ = (30 − 2x)² − 4x(30 − 2x) = (30 − 2x)(30 − 6x) = 0 → x = 5 (x = 15 gives zero volume) → V = 5 × 400 = **2 000 cm³**.\n\n**Example 3 — profit**: P(x) = −2x² + 120x − 1 000 (birr, x items). P′ = −4x + 120 = 0 → x = 30 → maximum profit P(30) = **800 birr**.\n\n**Example 4 — minimum material**: a closed cylinder holds 1 000 cm³. SA = 2πr² + 2000/r. SA′ = 4πr − 2000/r² = 0 → r³ = 500/π → r ≈ 5.42 cm, h = 2r ≈ 10.8 cm (height equals diameter).\n\n**Rates of change**: dy/dt = (dy/dx)(dx/dt).\n- Motion: s(t) = t³ − 6t² + 9t → velocity v = s′ = 3t² − 12t + 9; acceleration a = v′ = 6t − 12. The particle is at rest when v = 0: t = 1 and t = 3.\n- A circle's radius grows at 2 cm/s. When r = 5, dA/dt = 2πr × dr/dt = 2π(5)(2) = **20π cm²/s**.\n- Marginal cost = C′(x): if C(x) = 500 + 4x + 0.01x², C′(100) = 4 + 2 = 6 birr per extra item."
+    }
+  ],
+  "examples": [
+    {
+      "question": "Find the maximum value of f(x) = −2x² + 8x + 5.",
+      "solution": "f′ = −4x + 8 = 0 → x = 2. f″ = −4 < 0 → maximum. f(2) = −8 + 16 + 5 = 13."
+    },
+    {
+      "question": "An open box is made from a 12 cm × 12 cm sheet by cutting squares of side x from each corner. Find x for maximum volume.",
+      "solution": "V = x(12 − 2x)² = 144x − 48x² + 4x³. V′ = 144 − 96x + 12x² = 12(x² − 8x + 12) = 12(x − 2)(x − 6) = 0.\nx = 6 gives zero volume, so x = 2 cm (V = 2 × 64 = 128 cm³)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-derivative-applications-fc1",
+      "front": "Increasing function",
+      "back": "f′(x) > 0."
+    },
+    {
+      "id": "mathematics-derivative-applications-fc2",
+      "front": "Critical point",
+      "back": "Where f′(x) = 0 or is undefined."
+    },
+    {
+      "id": "mathematics-derivative-applications-fc3",
+      "front": "Local maximum test",
+      "back": "f′(c) = 0 and f″(c) < 0."
+    },
+    {
+      "id": "mathematics-derivative-applications-fc4",
+      "front": "Local minimum test",
+      "back": "f′(c) = 0 and f″(c) > 0."
+    },
+    {
+      "id": "mathematics-derivative-applications-fc5",
+      "front": "Inflection point",
+      "back": "Where concavity changes."
+    },
+    {
+      "id": "mathematics-derivative-applications-fc6",
+      "front": "Velocity from position",
+      "back": "v = ds/dt."
+    },
+    {
+      "id": "mathematics-derivative-applications-fc7",
+      "front": "Acceleration from velocity",
+      "back": "a = dv/dt."
+    },
+    {
+      "id": "mathematics-derivative-applications-fc8",
+      "front": "f′(x) > 0 means",
+      "back": "f is increasing."
+    },
+    {
+      "id": "mathematics-derivative-applications-fc9",
+      "front": "f″ > 0 at a stationary point",
+      "back": "Local minimum."
+    },
+    {
+      "id": "mathematics-derivative-applications-fc10",
+      "front": "Point of inflection",
+      "back": "Where concavity changes."
+    },
+    {
+      "id": "mathematics-derivative-applications-fc11",
+      "front": "Velocity from displacement",
+      "back": "v = ds/dt."
+    }
+  ],
+  "questions": [
+    {
+      "text": "f(x) = x² − 6x + 1 has a minimum at x =",
+      "options": {
+        "A": "−3",
+        "B": "6",
+        "C": "1",
+        "D": "3"
+      },
+      "answer": "D",
+      "explanation": "f′ = 2x − 6 = 0.",
+      "id": "mathematics-derivative-applications-q1"
+    },
+    {
+      "text": "f(x) = x³ − 3x is decreasing on:",
+      "options": {
+        "A": "(−1, 1)",
+        "B": "x > 1",
+        "C": "x < −1",
+        "D": "all x"
+      },
+      "answer": "A",
+      "explanation": "f′ = 3x² − 3 < 0 for |x| < 1.",
+      "id": "mathematics-derivative-applications-q2"
+    },
+    {
+      "text": "s(t) = t³ − 2t². The velocity at t = 2 is:",
+      "options": {
+        "A": "0",
+        "B": "8",
+        "C": "4",
+        "D": "2"
+      },
+      "answer": "C",
+      "explanation": "v = 3t² − 4t = 12 − 8.",
+      "id": "mathematics-derivative-applications-q3"
+    },
+    {
+      "text": "The local maximum value of f(x) = −x² + 4x + 5 is:",
+      "options": {
+        "A": "5",
+        "B": "9",
+        "C": "2",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": "At x = 2: −4 + 8 + 5.",
+      "id": "mathematics-derivative-applications-q4"
+    },
+    {
+      "text": "A rectangle has perimeter 40 m. The maximum area is:",
+      "options": {
+        "A": "80 m²",
+        "B": "100 m²",
+        "C": "120 m²",
+        "D": "400 m²"
+      },
+      "answer": "B",
+      "explanation": "A square of side 10.",
+      "id": "mathematics-derivative-applications-q5"
+    },
+    {
+      "text": "f(x) = x³ has at x = 0:",
+      "options": {
+        "A": "an inflection point",
+        "B": "a maximum",
+        "C": "a minimum",
+        "D": "no tangent"
+      },
+      "answer": "A",
+      "explanation": "f″ changes sign at 0.",
+      "id": "mathematics-derivative-applications-q6"
+    },
+    {
+      "text": "f(x) = x² − 6x has a minimum at x =",
+      "options": {
+        "A": "6",
+        "B": "−3",
+        "C": "0",
+        "D": "3"
+      },
+      "answer": "D",
+      "explanation": "2x − 6 = 0.",
+      "id": "mathematics-derivative-applications-q7"
+    },
+    {
+      "text": "If f′(a) = 0 and f″(a) < 0, f has a:",
+      "options": {
+        "A": "local minimum",
+        "B": "point of inflection",
+        "C": "zero",
+        "D": "local maximum"
+      },
+      "answer": "D",
+      "explanation": "Concave down.",
+      "id": "mathematics-derivative-applications-q8"
+    },
+    {
+      "text": "f(x) = x³ is increasing:",
+      "options": {
+        "A": "for all x (with a stationary inflection at 0)",
+        "B": "only for x > 0",
+        "C": "only for x < 0",
+        "D": "never"
+      },
+      "answer": "A",
+      "explanation": "3x² ≥ 0.",
+      "id": "mathematics-derivative-applications-q9"
+    },
+    {
+      "text": "s = 2t² + 3t. Velocity at t = 2 is:",
+      "options": {
+        "A": "14",
+        "B": "8",
+        "C": "11",
+        "D": "7"
+      },
+      "answer": "C",
+      "explanation": "4t + 3.",
+      "id": "mathematics-derivative-applications-q10"
+    },
+    {
+      "text": "The maximum area of a rectangle with perimeter 40 m is:",
+      "options": {
+        "A": "400 m²",
+        "B": "100 m²",
+        "C": "80 m²",
+        "D": "200 m²"
+      },
+      "answer": "B",
+      "explanation": "10 × 10.",
+      "id": "mathematics-derivative-applications-q11"
+    },
+    {
+      "text": "f(x) = x³ − 12x has stationary points at x =",
+      "options": {
+        "A": "±12",
+        "B": "0 and 12",
+        "C": "±4",
+        "D": "±2"
+      },
+      "answer": "D",
+      "explanation": "3x² = 12.",
+      "id": "mathematics-derivative-applications-q12"
+    },
+    {
+      "id": "mathematics-derivative-applications-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q27.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "mathematics-derivative-applications-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q28.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "mathematics-derivative-applications-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q29.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "mathematics-derivative-applications-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q31.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "mathematics-derivative-applications-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q44.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "mathematics-derivative-applications-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q46.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "mathematics-derivative-applications-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q55.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "mathematics-derivative-applications-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q4.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "A = (√3/4)s², so dA/dt = (√3/2)s·ds/dt = (√3/2)(10)(2) = 10√3 cm²/s. The paper prints the unit as cm³/sec by mistake.",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-derivative-applications-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q5.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "dV/dt = 4πr²·dr/dt → 10 = 4π(15²)·dr/dt → dr/dt = 10/(900π) = 1/(90π) cm/s.",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-derivative-applications-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q10.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "Let the print be x by 24/x. The page area is (x + 2)(24/x + 3) = 30 + 3x + 48/x, which is smallest when 3 = 48/x², so x = 4. The print is 4 by 6 and the page is 6 by 9.",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-derivative-applications-q23",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q21.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "f(1) = 6 gives a + b = 7 and f′(1) = 0 gives 2a + b = −3, so a = −10, b = 17. Then f(−1) = −30 and f′(−1) = 40, so y = 40x + 10, i.e. y − 40x = 10.",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-derivative-applications-q24",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q22.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "f′ changes from + to − at x = 1, so f has a local maximum there, not a minimum.",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-derivative-applications-q25",
+      "text": "Which of the following is the set of all critical numbers of f(x) = 8x√(1 − x²)?",
+      "options": {
+        "A": "{0}",
+        "B": "{1, −1}",
+        "C": "{−1, 0, 1}",
+        "D": "{−1, −1/√2, 1/√2, 1}"
+      },
+      "answer": "D",
+      "explanation": "Option D was left blank in the original paper; PassMatric filled it in with the correct set. The domain is [−1, 1] and f′(x) = 8(1 − 2x²)/√(1 − x²). f′ = 0 at x = ±1/√2, and f′ is undefined at x = ±1, which are in the domain. So the critical numbers are −1, −1/√2, 1/√2 and 1.",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-derivative-applications-q26",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q33.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "f′(x) = 4x²(x − 1). f′ does not change sign at 0, so there is no extremum there. f decreases on (−∞, 1] and has a local minimum at 1.",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-derivative-applications-q27",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-sem1-2018-oeb-q34.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "v = 4t³ − 3 and a = 12t², so a(1) = 12 m/s².",
+      "source": "Mathematics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

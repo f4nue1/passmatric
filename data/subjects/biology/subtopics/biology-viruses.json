@@ -1,0 +1,264 @@
+{
+  "id": "biology-viruses",
+  "summary": "Viruses: structure, how they reproduce (lytic and lysogenic cycles), viral diseases and their control.",
+  "keyPoints": [
+    "Viruses are tiny non-cellular particles: nucleic acid (DNA or RNA) inside a protein coat (capsid), sometimes with an envelope.",
+    "They can reproduce only inside a living host cell (obligate parasites).",
+    "Lytic cycle: the virus multiplies and bursts the host cell; lysogenic cycle: viral DNA joins the host DNA and stays dormant.",
+    "Viral diseases: HIV/AIDS, measles, polio, influenza, COVID-19, rabies, hepatitis B; plant viruses such as tobacco mosaic virus.",
+    "Antibiotics do not work on viruses; vaccines and antiviral drugs are used."
+  ],
+  "notes": [
+    {
+      "heading": "Structure and reproduction",
+      "body": "Bacteriophages infect bacteria. Steps: attachment → injection of nucleic acid → replication using the host's ribosomes and enzymes → assembly → release (lysis).\nRetroviruses like HIV contain RNA and use reverse transcriptase to make DNA."
+    },
+    {
+      "heading": "HIV and prevention",
+      "body": "HIV attacks helper T cells (CD4), weakening the immune system and leading to AIDS. Spread by unprotected sex, infected blood, sharing needles, and mother to child. Prevention: abstinence, faithfulness, condoms, screened blood, sterile needles, and antiretroviral therapy (ART), which also prevents mother-to-child transmission.\nVaccines protect against measles, polio, hepatitis B, rotavirus and COVID-19."
+    },
+    {
+      "heading": "Viral diseases and their spread",
+      "body": "Viruses cause many human, animal and plant diseases:\n- **Airborne**: influenza, common cold, measles, COVID-19, chickenpox.\n- **Body fluids**: HIV, hepatitis B.\n- **Faecal–oral (contaminated food/water)**: polio, hepatitis A, rotavirus (diarrhoea in children).\n- **Animal bites/vectors**: rabies (dogs), yellow fever and dengue (*Aedes* mosquitoes).\n- **Plants**: tobacco mosaic virus, maize streak virus, cassava mosaic.\n\n**Antibiotics do NOT kill viruses** (they have no cell wall or metabolism to target). Treatment uses **antiviral drugs** (e.g. ARVs for HIV) and prevention uses **vaccines** (polio, measles, hepatitis B, HPV, rotavirus in Ethiopia's immunisation programme)."
+    },
+    {
+      "heading": "Lytic and lysogenic cycles",
+      "body": "**Lytic cycle** (e.g. bacteriophage):\n1. **Attachment** to the host cell.\n2. **Penetration** — viral DNA/RNA injected.\n3. **Replication** — host machinery makes viral parts.\n4. **Assembly** of new viruses.\n5. **Release** — host cell bursts (**lysis**), freeing many viruses.\n\n**Lysogenic cycle**: viral DNA is **inserted into the host's chromosome** and copied with it, staying inactive (latent) for a long time; later it can enter the lytic cycle (e.g. HIV latency, herpes cold sores returning).\n\n**HIV** is a **retrovirus**: it uses **reverse transcriptase** to make DNA from its RNA and attacks **CD4 T-helper cells**, weakening immunity → AIDS."
+    },
+    {
+      "heading": "Virus structure and classification",
+      "body": "**Viruses** are tiny (20–300 nm) **acellular** particles visible only with an electron microscope.\n\n**Structure**:\n- **Nucleic acid core**: **either DNA or RNA**, never both (DNA viruses: herpes, hepatitis B, smallpox; RNA viruses: HIV, influenza, measles, polio, rabies, SARS-CoV-2).\n- **Capsid**: a protein coat made of subunits (**capsomeres**); its shape may be helical (tobacco mosaic virus), polyhedral (adenovirus) or complex (bacteriophage).\n- Some have an outer lipid **envelope** with glycoprotein spikes taken from the host membrane (HIV, influenza, coronavirus) — these are destroyed by soap and alcohol, which is why handwashing works.\n\n**Why viruses are considered non-living (outside cells)**: no cells, no metabolism, no ribosomes, cannot grow or reproduce on their own; they can even be **crystallised**. Inside a host they behave as living (reproduce and mutate).\n\n**Host specificity**: viruses infect particular cells — HIV infects **CD4 T-helper cells**; bacteriophages infect bacteria; plant viruses (maize streak virus, cassava mosaic virus) infect plants.\n\n**Antibiotics do not work against viruses**, because viruses lack the bacterial structures antibiotics target. Antiviral drugs (e.g. antiretrovirals for HIV, acyclovir for herpes) target specific viral enzymes, and **vaccines** prevent many viral diseases.",
+      "image": "assets/images/notes/biology/virus-structure.svg"
+    },
+    {
+      "heading": "Replication cycles and major viral diseases",
+      "body": "**Lytic cycle**:\n1. **Attachment** to receptors on the host cell.\n2. **Penetration**: nucleic acid enters.\n3. **Replication**: the host's enzymes and ribosomes make viral nucleic acid and proteins.\n4. **Assembly** of new viruses.\n5. **Release**: the cell bursts (lysis) releasing hundreds of viruses.\n**Lysogenic cycle**: the viral DNA joins the host chromosome and is copied quietly with each cell division until a trigger starts the lytic cycle (e.g. herpes cold sores reappearing).\n\n**HIV** (a **retrovirus**) uses **reverse transcriptase** to make DNA from its RNA, which inserts into the host's DNA. It gradually destroys T-helper cells → **AIDS** (opportunistic infections such as TB, pneumonia, Kaposi's sarcoma). Spread by unprotected sex, infected blood and needles, and mother to child; **not** by touching, sharing food or mosquitoes. Prevention: ABC (abstinence, being faithful, condoms), testing, ART, PMTCT, safe blood.\n\n**Other viral diseases in Ethiopia**:\n- **Measles**: airborne; prevented by vaccine.\n- **Polio**: faecal–oral; paralysis; vaccine (drops).\n- **Hepatitis B**: blood and sex; liver damage; vaccine.\n- **Rabies**: bites from infected dogs; almost always fatal once symptoms appear — post-exposure vaccination is urgent.\n- **COVID-19, influenza**: respiratory droplets.\n- **Yellow fever** (mosquitoes) and HPV (cervical cancer; vaccine for girls aged 14).\n- Livestock: foot-and-mouth disease, lumpy skin disease, Newcastle disease (poultry)."
+    },
+    {
+      "heading": "Exam focus",
+      "body": "Key points: DNA or RNA but not both; protein capsid; obligate intracellular parasites; lytic vs lysogenic cycles; antibiotics are useless against viruses; vaccines and antivirals are used instead."
+    },
+    {
+      "heading": "Remember",
+      "body": "Viruses are measured in nanometres and seen only with an electron microscope."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-viruses-fc1",
+      "front": "Structure of a virus",
+      "back": "Nucleic acid (DNA or RNA) surrounded by a protein coat (capsid)."
+    },
+    {
+      "id": "biology-viruses-fc2",
+      "front": "Why are viruses obligate parasites?",
+      "back": "They can reproduce only inside living host cells."
+    },
+    {
+      "id": "biology-viruses-fc3",
+      "front": "Bacteriophage",
+      "back": "A virus that infects bacteria."
+    },
+    {
+      "id": "biology-viruses-fc4",
+      "front": "Lytic cycle",
+      "back": "Virus multiplies and bursts the host cell."
+    },
+    {
+      "id": "biology-viruses-fc5",
+      "front": "Lysogenic cycle",
+      "back": "Viral DNA integrates into the host's DNA and stays dormant."
+    },
+    {
+      "id": "biology-viruses-fc6",
+      "front": "Cells attacked by HIV",
+      "back": "Helper T cells (CD4 cells)."
+    },
+    {
+      "id": "biology-viruses-fc7",
+      "front": "Do antibiotics kill viruses?",
+      "back": "No."
+    },
+    {
+      "id": "biology-viruses-fc8",
+      "front": "Enzyme used by retroviruses",
+      "back": "Reverse transcriptase."
+    },
+    {
+      "id": "biology-viruses-fc9",
+      "front": "Why antibiotics don't work on viruses",
+      "back": "Viruses lack cell walls and metabolism."
+    },
+    {
+      "id": "biology-viruses-fc10",
+      "front": "Lytic cycle ends with",
+      "back": "Lysis (bursting) of the host cell."
+    },
+    {
+      "id": "biology-viruses-fc11",
+      "front": "Enzyme of retroviruses",
+      "back": "Reverse transcriptase."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which disease is caused by a virus?",
+      "options": {
+        "A": "Tuberculosis",
+        "B": "Malaria",
+        "C": "Measles",
+        "D": "Cholera"
+      },
+      "answer": "C",
+      "explanation": "TB and cholera are bacterial; malaria is protozoan.",
+      "id": "biology-viruses-q1"
+    },
+    {
+      "text": "Antibiotics are not used to treat flu because:",
+      "options": {
+        "A": "flu is caused by a virus",
+        "B": "flu is mild",
+        "C": "flu is a fungus",
+        "D": "antibiotics are expensive"
+      },
+      "answer": "A",
+      "explanation": "Antibiotics act on bacterial structures viruses lack.",
+      "id": "biology-viruses-q2"
+    },
+    {
+      "text": "In the lytic cycle, the host cell finally:",
+      "options": {
+        "A": "divides normally",
+        "B": "becomes a virus",
+        "C": "bursts, releasing new viruses",
+        "D": "absorbs the virus"
+      },
+      "answer": "C",
+      "explanation": "Lysis releases new virus particles.",
+      "id": "biology-viruses-q3"
+    },
+    {
+      "text": "HIV mainly attacks:",
+      "options": {
+        "A": "helper T cells",
+        "B": "red blood cells",
+        "C": "nerve cells",
+        "D": "liver cells"
+      },
+      "answer": "A",
+      "explanation": "CD4 helper T cells.",
+      "id": "biology-viruses-q4"
+    },
+    {
+      "text": "Which is the best way to prevent polio?",
+      "options": {
+        "A": "Antibiotics",
+        "B": "Vaccination",
+        "C": "Mosquito nets",
+        "D": "Boiling water only"
+      },
+      "answer": "B",
+      "explanation": "Polio vaccine provides immunity.",
+      "id": "biology-viruses-q5"
+    },
+    {
+      "text": "In the lytic cycle, new viruses are released when the host cell:",
+      "options": {
+        "A": "divides normally",
+        "B": "photosynthesises",
+        "C": "bursts",
+        "D": "forms a spore"
+      },
+      "answer": "C",
+      "explanation": "Lysis.",
+      "id": "biology-viruses-q6"
+    },
+    {
+      "text": "HIV converts its RNA into DNA using:",
+      "options": {
+        "A": "DNA polymerase",
+        "B": "reverse transcriptase",
+        "C": "amylase",
+        "D": "RNA ligase"
+      },
+      "answer": "B",
+      "explanation": "Retrovirus.",
+      "id": "biology-viruses-q7"
+    },
+    {
+      "text": "Rabies is transmitted mainly by:",
+      "options": {
+        "A": "dog bites",
+        "B": "mosquitoes",
+        "C": "contaminated water",
+        "D": "air"
+      },
+      "answer": "A",
+      "explanation": "Bites.",
+      "id": "biology-viruses-q8"
+    },
+    {
+      "text": "The best way to prevent many viral diseases is:",
+      "options": {
+        "A": "antibiotics",
+        "B": "painkillers",
+        "C": "vitamins only",
+        "D": "vaccination"
+      },
+      "answer": "D",
+      "explanation": "Vaccines.",
+      "id": "biology-viruses-q9"
+    },
+    {
+      "id": "biology-viruses-q10",
+      "text": "What distinguishes enveloped viruses from non-enveloped viruses?",
+      "options": {
+        "A": "Non-enveloped viruses cannot infect human cells",
+        "B": "Enveloped viruses have lipid membrane derived from the host cell.",
+        "C": "Enveloped viruses have a protein coat only",
+        "D": "Enveloped viruses can live independently of host cell."
+      },
+      "answer": "B",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-viruses-q11",
+      "text": "What type of symmetry does the Tobacco Mosaic Virus (TMV) have?",
+      "options": {
+        "A": "Helical",
+        "B": "Icosahedral",
+        "C": "Complex",
+        "D": "Spherical."
+      },
+      "answer": "A",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-viruses-q12",
+      "text": "Why are viruses considered to be on the border between living and non-living?",
+      "options": {
+        "A": "They have a cell wall but no nucleus.",
+        "B": "They are crystallizable and inert outside a host cell.",
+        "C": "They can only reproduce asexually.",
+        "D": "They consist of both DNA and RNA."
+      },
+      "answer": "B",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-viruses-q13",
+      "text": "What is the function of reverse transcriptase enzymes in retrovirus? It converts:",
+      "options": {
+        "A": "RNA to DNA",
+        "B": "DNA to RNA",
+        "C": "DNA to another DNA",
+        "D": "DNA to nucleotides"
+      },
+      "answer": "A",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

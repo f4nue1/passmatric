@@ -1,0 +1,239 @@
+{
+  "id": "chemistry-petroleum",
+  "summary": "Natural sources of hydrocarbons: crude oil, fractional distillation, cracking, natural gas, coal and biogas.",
+  "keyPoints": [
+    "Crude oil (petroleum) is a mixture of hydrocarbons formed from ancient marine organisms over millions of years.",
+    "Fractional distillation separates crude oil into fractions by boiling point: refinery gas, petrol, naphtha, kerosene, diesel, fuel oil, lubricating oil, bitumen.",
+    "Cracking breaks long-chain alkanes into shorter, more useful alkanes and alkenes.",
+    "Octane number measures petrol quality; branched alkanes have higher octane numbers.",
+    "Ethiopia has natural gas reserves in the Ogaden (Calub, Hilala) and coal in several regions; biogas from manure is a renewable source."
+  ],
+  "notes": [
+    {
+      "heading": "Fractional distillation",
+      "body": "Crude oil is heated and its vapour rises up a column that is hot at the bottom and cooler at the top. Small molecules (low bp) reach the top; large ones condense near the bottom.\nFractions: gases (LPG), petrol (cars), naphtha (chemicals), kerosene (jet fuel, lamps), diesel, fuel oil (ships), bitumen (roads)."
+    },
+    {
+      "heading": "Cracking",
+      "body": "Thermal or catalytic (zeolite, ~500 °C): C₁₀H₂₂ → C₈H₁₈ + C₂H₄. This meets the demand for petrol and provides alkenes for plastics."
+    },
+    {
+      "heading": "Other sources and issues",
+      "body": "Coal: destructive distillation gives coke, coal tar, coal gas and ammonia. Natural gas: mostly methane. Biogas: methane from anaerobic digestion of animal and plant waste.\nBurning fossil fuels releases CO₂ (climate change), SO₂ (acid rain) and CO. They are non-renewable."
+    },
+    {
+      "heading": "Fractions of crude oil and their uses",
+      "body": "**Crude oil (petroleum)** is a fossil fuel — a complex mixture of hydrocarbons formed over millions of years from buried marine organisms under heat and pressure.\n\n**Fractional distillation**: crude oil is heated (~350–400°C) and vapour rises up a **fractionating column** that is **hot at the bottom and cooler at the top**. Fractions condense at different heights according to **boiling point** (chain length).\n\n**Fractions** (top → bottom):\n- **Refinery gas** (C₁–C₄): bottled gas, LPG, fuel.\n- **Petrol/gasoline** (C₅–C₁₀): car fuel.\n- **Naphtha** (C₇–C₁₀): feedstock for chemicals and plastics.\n- **Kerosene/paraffin** (C₁₀–C₁₆): jet fuel, lamps, stoves.\n- **Diesel/gas oil** (C₁₄–C₂₀): lorries, buses, generators, tractors.\n- **Fuel oil** (C₂₀–C₃₀): ships, power stations.\n- **Lubricating oil and waxes** (C₂₀–C₅₀): lubricants, candles.\n- **Bitumen** (C₅₀+): road surfacing, roofing.\n\nDown the column: chain length ↑, boiling point ↑, viscosity ↑, colour darker, **flammability ↓**."
+    },
+    {
+      "heading": "Cracking, octane rating and alternative fuels",
+      "body": "**Cracking**: breaking long-chain, less useful hydrocarbons into **shorter, more valuable** alkanes (petrol) and **alkenes** (for plastics).\n- **Thermal cracking**: high temperature (~700–900°C) and pressure.\n- **Catalytic cracking**: ~500°C with **zeolite/aluminosilicate** catalyst.\n- Example: C₁₀H₂₂ → C₈H₁₈ + C₂H₄.\n- Cracking matches **supply to demand** (there's more heavy fraction than needed, and high demand for petrol).\n\n**Octane number**: measures petrol's resistance to **knocking** (premature ignition). Branched alkanes (2,2,4-trimethylpentane = 100) and aromatics have high octane numbers; heptane = 0. **Reforming** and **isomerisation** increase octane. Lead additives (TEL) were banned due to toxicity.\n\n**Ethiopia's energy context**: Ethiopia imports refined petroleum products; natural gas reserves exist in the Ogaden (Calub and Hilala fields) with a pipeline project to Djibouti; ethanol from molasses is blended with petrol (E5–E10).\n\n**Alternatives**: biogas, bioethanol, biodiesel (from *Jatropha* and castor oil), hydrogen, electric vehicles (Ethiopia promotes EVs and has restricted import of fuel-only cars since 2024), and renewable electricity (hydro, wind, geothermal, solar)."
+    },
+    {
+      "heading": "Natural gas, coal, biofuels and Ethiopia's energy picture",
+      "body": "**Crude oil and natural gas** formed over millions of years from the remains of marine plankton buried under sediments, under heat and pressure without oxygen; they collect in porous rock trapped beneath impermeable layers. They are **non-renewable** fossil fuels.\n\n**Natural gas**: mainly **methane** (with ethane, propane, butane). A cleaner fuel than coal or oil (produces less CO₂ and soot per unit of energy). Ethiopia has natural gas in the **Ogaden basin** (Calub and Hilala fields), with plans to use it for fertiliser production and export.\n\n**Coal**: formed from ancient plant remains (peat → lignite → bituminous → anthracite); mostly carbon. Burning releases CO₂, SO₂ (from sulfur impurities) and soot. Small coal deposits exist in Ethiopia; cement factories have used imported and local coal.\n\n**LPG** (liquefied petroleum gas — propane/butane) is sold in cylinders for cooking; **kerosene** for lamps and stoves; **diesel** and **benzene (petrol)** for transport — Ethiopia imports nearly all of its petroleum products, mostly through Djibouti, a major cost for the economy.\n\n**Biofuels and alternatives**:\n- **Bioethanol** from sugar-cane molasses (Ethiopian sugar factories such as Finchaa and Metehara produce ethanol, which has been blended with petrol).\n- **Biodiesel** from oil plants such as *Jatropha* and castor.\n- **Biogas** (methane + CO₂) from anaerobic digestion of dung and food waste — the National Biogas Programme has installed tens of thousands of household digesters; the slurry is a good fertiliser.\n- **Hydrogen** and electric vehicles powered by hydroelectricity.\n\n**Environmental issues of fossil fuels**: CO₂ (global warming), CO (toxic), SO₂ and NOₓ (acid rain), unburnt hydrocarbons and particulates (smog, respiratory disease), oil spills. **Catalytic converters** (Pt, Rh, Pd) change CO → CO₂, NOₓ → N₂ and unburnt hydrocarbons → CO₂ + H₂O.\n\n**Octane number**: measures petrol's resistance to 'knocking' (premature ignition); branched alkanes (2,2,4-trimethylpentane = 100) and aromatic compounds raise it. Leaded additives (tetraethyl lead) were phased out because lead is toxic."
+    }
+  ],
+  "examples": [
+    {
+      "question": "Balance the cracking equation C₁₂H₂₆ → C₈H₁₈ + ? C₂H₄.",
+      "solution": "Carbon: 12 = 8 + 2x → x = 2. Hydrogen: 26 = 18 + 4·2 = 26 ✓. C₁₂H₂₆ → C₈H₁₈ + 2C₂H₄."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-petroleum-fc1",
+      "front": "Origin of crude oil",
+      "back": "Remains of ancient marine organisms heated and compressed over millions of years."
+    },
+    {
+      "id": "chemistry-petroleum-fc2",
+      "front": "Separation method for crude oil",
+      "back": "Fractional distillation."
+    },
+    {
+      "id": "chemistry-petroleum-fc3",
+      "front": "Fraction used for jet fuel",
+      "back": "Kerosene (paraffin)."
+    },
+    {
+      "id": "chemistry-petroleum-fc4",
+      "front": "Fraction used for road surfaces",
+      "back": "Bitumen."
+    },
+    {
+      "id": "chemistry-petroleum-fc5",
+      "front": "Cracking",
+      "back": "Breaking long hydrocarbon chains into shorter alkanes and alkenes."
+    },
+    {
+      "id": "chemistry-petroleum-fc6",
+      "front": "Octane number",
+      "back": "A measure of petrol's resistance to knocking."
+    },
+    {
+      "id": "chemistry-petroleum-fc7",
+      "front": "Biogas",
+      "back": "Mainly methane produced by anaerobic digestion of organic waste."
+    },
+    {
+      "id": "chemistry-petroleum-fc8",
+      "front": "Principle of fractional distillation",
+      "back": "Separation by different boiling points."
+    },
+    {
+      "id": "chemistry-petroleum-fc9",
+      "front": "Fraction used for road surfacing",
+      "back": "Bitumen."
+    },
+    {
+      "id": "chemistry-petroleum-fc10",
+      "front": "Cracking products",
+      "back": "Shorter alkanes and alkenes."
+    },
+    {
+      "id": "chemistry-petroleum-fc11",
+      "front": "Catalytic cracking catalyst",
+      "back": "Zeolite (aluminosilicate)."
+    },
+    {
+      "id": "chemistry-petroleum-fc12",
+      "front": "Octane number measures",
+      "back": "Resistance to engine knocking."
+    }
+  ],
+  "questions": [
+    {
+      "text": "In fractional distillation, which fraction is collected at the top of the column?",
+      "options": {
+        "A": "Bitumen",
+        "B": "Fuel oil",
+        "C": "Diesel",
+        "D": "Refinery gases"
+      },
+      "answer": "D",
+      "explanation": "Smallest molecules, lowest boiling points.",
+      "id": "chemistry-petroleum-q1"
+    },
+    {
+      "text": "Cracking is used to:",
+      "options": {
+        "A": "join small molecules",
+        "B": "remove sulphur",
+        "C": "make more petrol and alkenes from long chains",
+        "D": "make crude oil"
+      },
+      "answer": "C",
+      "explanation": "Breaking large molecules into more useful smaller ones.",
+      "id": "chemistry-petroleum-q2"
+    },
+    {
+      "text": "Biogas is mainly:",
+      "options": {
+        "A": "methane",
+        "B": "propane",
+        "C": "hydrogen",
+        "D": "carbon monoxide"
+      },
+      "answer": "A",
+      "explanation": "Produced by bacteria digesting waste without air.",
+      "id": "chemistry-petroleum-q3"
+    },
+    {
+      "text": "Which is a renewable fuel?",
+      "options": {
+        "A": "Coal",
+        "B": "Biogas",
+        "C": "Natural gas",
+        "D": "Diesel"
+      },
+      "answer": "B",
+      "explanation": "It can be produced continuously from waste.",
+      "id": "chemistry-petroleum-q4"
+    },
+    {
+      "text": "Which product is NOT obtained from the destructive distillation of coal?",
+      "options": {
+        "A": "Coke",
+        "B": "Coal tar",
+        "C": "Coal gas",
+        "D": "Petrol from crude oil"
+      },
+      "answer": "D",
+      "explanation": "Petrol comes from crude oil.",
+      "id": "chemistry-petroleum-q5"
+    },
+    {
+      "text": "In a fractionating column, the fraction collected at the top has:",
+      "options": {
+        "A": "the highest boiling point",
+        "B": "the longest chains",
+        "C": "the highest viscosity",
+        "D": "the lowest boiling point"
+      },
+      "answer": "D",
+      "explanation": "Small molecules.",
+      "id": "chemistry-petroleum-q6"
+    },
+    {
+      "text": "Kerosene is used for:",
+      "options": {
+        "A": "jet fuel and lamps",
+        "B": "road surfacing",
+        "C": "candles",
+        "D": "ship fuel only"
+      },
+      "answer": "A",
+      "explanation": "Paraffin.",
+      "id": "chemistry-petroleum-q7"
+    },
+    {
+      "text": "Cracking is done because:",
+      "options": {
+        "A": "there is too much petrol",
+        "B": "it makes crude oil",
+        "C": "demand for short-chain fractions exceeds supply",
+        "D": "it removes sulfur"
+      },
+      "answer": "C",
+      "explanation": "Demand.",
+      "id": "chemistry-petroleum-q8"
+    },
+    {
+      "text": "C₁₀H₂₂ → C₇H₁₆ + X. X is:",
+      "options": {
+        "A": "C₃H₈",
+        "B": "C₃H₆",
+        "C": "C₂H₄",
+        "D": "CH₄"
+      },
+      "answer": "B",
+      "explanation": "3 C, 6 H.",
+      "id": "chemistry-petroleum-q9"
+    },
+    {
+      "text": "Which has the highest octane number?",
+      "options": {
+        "A": "Heptane",
+        "B": "2,2,4-trimethylpentane",
+        "C": "Hexane",
+        "D": "Methane gas in engines"
+      },
+      "answer": "B",
+      "explanation": "Defined as 100.",
+      "id": "chemistry-petroleum-q10"
+    },
+    {
+      "text": "Going down the fractionating column, flammability:",
+      "options": {
+        "A": "increases",
+        "B": "stays the same",
+        "C": "decreases",
+        "D": "becomes zero"
+      },
+      "answer": "C",
+      "explanation": "Longer chains.",
+      "id": "chemistry-petroleum-q11"
+    }
+  ]
+}

@@ -1,0 +1,315 @@
+{
+  "id": "economics-consumption-saving",
+  "summary": "The consumption function, saving function, APC, MPC, APS, MPS, and determinants of consumption and saving.",
+  "keyPoints": [
+    "Keynesian consumption function: C = a + bY, where a is autonomous consumption and b is the MPC.",
+    "MPC = ΔC/ΔY; MPS = ΔS/ΔY; MPC + MPS = 1.",
+    "APC = C/Y; APS = S/Y; APC + APS = 1.",
+    "Saving S = Y − C, so the saving function is S = −a + (1 − b)Y.",
+    "Determinants: income (main), wealth, interest rates, expectations, taxes, access to credit, culture."
+  ],
+  "notes": [
+    {
+      "heading": "Example",
+      "body": "C = 100 + 0.8Y. If Y = 1000, C = 900, S = 100, APC = 0.9, APS = 0.1, MPC = 0.8, MPS = 0.2."
+    },
+    {
+      "heading": "The multiplier",
+      "body": "The spending multiplier k = 1/(1 − MPC) = 1/MPS. With MPC = 0.8, k = 5: an extra 10 of investment raises income by 50."
+    },
+    {
+      "heading": "Keynes's psychological law of consumption",
+      "body": "As income rises, consumption also rises, but **by less than the increase in income** — so 0 < MPC < 1.\n\nImplications:\n- APC falls as income rises (rich households save a larger share).\n- Saving rises with income.\n- At low incomes, consumption can exceed income (**dissaving**) — APC > 1.\n- **Break-even income**: where C = Y and S = 0.\n\nFor C = a + bY, break-even income Y = a/(1 − b)."
+    },
+    {
+      "heading": "Determinants of consumption and saving",
+      "body": "**Subjective**: habits, culture, desire for security, thrift, social status.\n\n**Objective**:\n- **disposable income** (most important)\n- **wealth** (more wealth → more consumption)\n- **interest rate** (higher rates may encourage saving)\n- **expectations** of future income and prices\n- **credit availability**\n- **income distribution** (poor households have higher MPC)\n- **taxes**\n- **population and age structure**\n\nIn Ethiopia, low incomes mean a high MPC and low domestic saving, which limits investment."
+    },
+    {
+      "heading": "The multiplier process",
+      "body": "An increase in spending creates income for others, who spend part of it, creating more income...\n\nExample: MPC = 0.75 and investment rises by 100.\n- Round 1: income +100\n- Round 2: +75\n- Round 3: +56.25 ...\n- Total ΔY = 100 × 1/(1 − 0.75) = **400**.\n\nThe multiplier is larger when MPC is larger (MPS smaller). With taxes and imports, leakages are bigger, so the real-world multiplier is smaller: k = 1/(MPS + MPT + MPM)."
+    },
+    {
+      "heading": "Consumption and saving functions with APC, MPC, APS, MPS",
+      "body": "**Consumption (C)**: household spending on goods and services. **Saving (S)**: the part of disposable income not consumed: **Y = C + S** (in a simple model with no taxes).\n\n**Keynesian consumption function**: **C = a + bY**\n- **a** = **autonomous consumption** — consumption when income is zero (financed by past savings, borrowing or help from family); it does not depend on income.\n- **b** = **marginal propensity to consume (MPC)** = ΔC / ΔY — the fraction of each **extra** birr of income that is consumed (0 < b < 1).\n- **bY** = induced consumption.\n\n**Saving function**: since S = Y – C = Y – (a + bY): **S = –a + (1 – b)Y**\n- **Marginal propensity to save (MPS)** = ΔS / ΔY = **1 – MPC**.\n- **MPC + MPS = 1**.\n\n**Average propensities**:\n- **APC = C / Y** — the proportion of total income consumed.\n- **APS = S / Y** — the proportion saved.\n- **APC + APS = 1**.\n\n**Worked example**: C = 200 + 0.8Y (billion birr).\n- MPC = **0.8**; MPS = **0.2**.\n- At Y = 1 000: C = 200 + 800 = **1 000**; S = 0 → this is the **break-even income** level (C = Y). APC = 1.\n- At Y = 2 000: C = 200 + 1 600 = **1 800**; S = **200**; APC = 0.9; APS = 0.1.\n- At Y = 500: C = 200 + 400 = **600**; S = **–100** (**dissaving** — consuming more than income by using past savings or borrowing); APC = 1.2.\n- Break-even income: a + bY = Y → Y = a / (1 – b) = 200 / 0.2 = **1 000** ✓.\n\n**Observations**: as income rises, **APC falls** (because autonomous consumption is spread over higher income) while MPC stays constant in this linear model — APC > MPC at all income levels. Poor households tend to have a **high MPC** (they spend most extra income on necessities), while rich households have a higher MPS."
+    },
+    {
+      "heading": "Other consumption theories and the importance of saving",
+      "body": "**Keynes's psychological law of consumption**: as income increases, consumption increases, but **by less than the increase in income** (0 < MPC < 1).\n\n**Alternative theories**:\n- **Relative income hypothesis** (James Duesenberry): consumption depends on income **relative to others** (the 'demonstration effect' — people copy the consumption patterns of richer neighbours) and on the **highest past income** (consumption does not fall easily when income drops — the **ratchet effect**).\n- **Life-cycle hypothesis** (Franco Modigliani): people plan consumption over their **whole lifetime**, borrowing when young, saving during working years, and dissaving in retirement to keep consumption smooth.\n- **Permanent income hypothesis** (Milton Friedman): consumption depends on **permanent (expected long-term average) income**, not on temporary changes. A one-time bonus or windfall is mostly saved; a permanent salary increase raises consumption.\n\n**Determinants of saving**:\n- **Level of income** — the main factor.\n- **Interest rate** — higher real interest rates may encourage saving (substitution effect).\n- **Inflation** — high inflation discourages saving in money form; people buy land, houses, gold or livestock instead.\n- **Availability of financial institutions** — banks, microfinance, mobile money and SACCOs make saving easier.\n- **Social security and pensions** — reduce the need for precautionary saving.\n- **Culture, religion and habits** — thrift; social obligations (weddings, funerals, holidays).\n- **Expectations** of future income and **uncertainty** (precautionary motive).\n- **Age structure** — a young population with many dependants saves less.\n- **Tax policy**.\n\n**Why saving matters for development**:\n- **Savings finance investment**: S = I in equilibrium. Higher domestic saving reduces dependence on **foreign borrowing and aid**.\n- In Ethiopia, the **gross domestic saving rate** has been well below the investment rate (a **saving–investment gap**), which has been filled by foreign loans, aid, FDI and remittances.\n- Government campaigns encourage saving (e.g. buying **GERD bonds**), and traditional institutions like **equb** mobilise savings.\n\n**Paradox of thrift** (Keynes): if **everyone** tries to save more at the same time during a recession, total spending falls, incomes fall, and total saving may **not** increase — what is good for an individual may be harmful for the economy as a whole in the short run."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Consumption function",
+      "formula": "C = a + bY",
+      "where": ""
+    },
+    {
+      "name": "MPC and MPS",
+      "formula": "MPC = ΔC/ΔY, MPS = ΔS/ΔY, MPC + MPS = 1",
+      "where": ""
+    },
+    {
+      "name": "Multiplier",
+      "formula": "k = 1/(1 − MPC)",
+      "where": ""
+    },
+    {
+      "name": "Saving function",
+      "formula": "S = −a + (1 − b)Y",
+      "where": ""
+    },
+    {
+      "name": "Break-even income",
+      "formula": "Y = a / (1 − b)",
+      "where": ""
+    },
+    {
+      "name": "Open-economy multiplier",
+      "formula": "k = 1 / (MPS + MPT + MPM)",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "C = 80 + 0.6Y. Find (a) the saving function, (b) break-even income, (c) APC at Y = 400, (d) the multiplier.",
+      "solution": "(a) S = Y − C = −80 + 0.4Y.\n(b) S = 0 → Y = 80/0.4 = 200.\n(c) C = 80 + 240 = 320 → APC = 320/400 = 0.8.\n(d) k = 1/(1 − 0.6) = 2.5."
+    },
+    {
+      "question": "MPC = 0.8. Government spending rises by 50 million birr. Find the change in national income (simple multiplier).",
+      "solution": "k = 1/(1 − 0.8) = 5. ΔY = 5 × 50 = 250 million birr."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "economics-consumption-saving-fc1",
+      "front": "Consumption function",
+      "back": "C = a + bY."
+    },
+    {
+      "id": "economics-consumption-saving-fc2",
+      "front": "MPC",
+      "back": "ΔC ÷ ΔY."
+    },
+    {
+      "id": "economics-consumption-saving-fc3",
+      "front": "MPC + MPS",
+      "back": "1."
+    },
+    {
+      "id": "economics-consumption-saving-fc4",
+      "front": "APC",
+      "back": "C ÷ Y."
+    },
+    {
+      "id": "economics-consumption-saving-fc5",
+      "front": "Saving",
+      "back": "Y − C."
+    },
+    {
+      "id": "economics-consumption-saving-fc6",
+      "front": "Multiplier",
+      "back": "1 ÷ (1 − MPC) = 1 ÷ MPS."
+    },
+    {
+      "id": "economics-consumption-saving-fc7",
+      "front": "Autonomous consumption",
+      "back": "Consumption when income is zero (a)."
+    },
+    {
+      "id": "economics-consumption-saving-fc8",
+      "front": "Psychological law of consumption",
+      "back": "Consumption rises with income, but by less."
+    },
+    {
+      "id": "economics-consumption-saving-fc9",
+      "front": "Dissaving",
+      "back": "Consumption greater than income (APC > 1)."
+    },
+    {
+      "id": "economics-consumption-saving-fc10",
+      "front": "Break-even income",
+      "back": "Income where C = Y and S = 0."
+    },
+    {
+      "id": "economics-consumption-saving-fc11",
+      "front": "Why poor households have higher MPC",
+      "back": "They spend most of any extra income on needs."
+    },
+    {
+      "id": "economics-consumption-saving-fc12",
+      "front": "Effect of leakages on the multiplier",
+      "back": "They make it smaller."
+    }
+  ],
+  "questions": [
+    {
+      "text": "If MPC = 0.75, MPS is:",
+      "options": {
+        "A": "0.25",
+        "B": "0.75",
+        "C": "1.75",
+        "D": "0.5"
+      },
+      "answer": "A",
+      "explanation": "1 − 0.75.",
+      "id": "economics-consumption-saving-q1"
+    },
+    {
+      "text": "C = 50 + 0.6Y. When Y = 500, consumption is:",
+      "options": {
+        "A": "350",
+        "B": "300",
+        "C": "550",
+        "D": "250"
+      },
+      "answer": "A",
+      "explanation": "50 + 300.",
+      "id": "economics-consumption-saving-q2"
+    },
+    {
+      "text": "If MPC = 0.8, the multiplier is:",
+      "options": {
+        "A": "0.8",
+        "B": "8",
+        "C": "1.25",
+        "D": "5"
+      },
+      "answer": "D",
+      "explanation": "1/0.2.",
+      "id": "economics-consumption-saving-q3"
+    },
+    {
+      "text": "Income rises from 1000 to 1200 and consumption from 800 to 950. MPC is:",
+      "options": {
+        "A": "0.8",
+        "B": "0.95",
+        "C": "0.75",
+        "D": "0.25"
+      },
+      "answer": "C",
+      "explanation": "150/200.",
+      "id": "economics-consumption-saving-q4"
+    },
+    {
+      "text": "The main determinant of consumption according to Keynes is:",
+      "options": {
+        "A": "interest rate",
+        "B": "income",
+        "C": "weather",
+        "D": "population only"
+      },
+      "answer": "B",
+      "explanation": "Disposable income.",
+      "id": "economics-consumption-saving-q5"
+    },
+    {
+      "text": "APC + APS equals:",
+      "options": {
+        "A": "0",
+        "B": "MPC",
+        "C": "the multiplier",
+        "D": "1"
+      },
+      "answer": "D",
+      "explanation": "C/Y + S/Y.",
+      "id": "economics-consumption-saving-q6"
+    },
+    {
+      "text": "C = 60 + 0.75Y. Break-even income is:",
+      "options": {
+        "A": "240",
+        "B": "60",
+        "C": "80",
+        "D": "45"
+      },
+      "answer": "A",
+      "explanation": "60/0.25.",
+      "id": "economics-consumption-saving-q7"
+    },
+    {
+      "text": "If MPS = 0.25, the simple multiplier is:",
+      "options": {
+        "A": "0.25",
+        "B": "2.5",
+        "C": "4",
+        "D": "1.33"
+      },
+      "answer": "C",
+      "explanation": "1/0.25.",
+      "id": "economics-consumption-saving-q8"
+    },
+    {
+      "text": "At very low incomes, APC is usually:",
+      "options": {
+        "A": "less than 0.5",
+        "B": "zero",
+        "C": "equal to MPS",
+        "D": "greater than 1"
+      },
+      "answer": "D",
+      "explanation": "Dissaving.",
+      "id": "economics-consumption-saving-q9"
+    },
+    {
+      "text": "C = 100 + 0.5Y. The saving function is:",
+      "options": {
+        "A": "S = 100 + 0.5Y",
+        "B": "S = −100 + 0.5Y",
+        "C": "S = −100 − 0.5Y",
+        "D": "S = 0.5Y"
+      },
+      "answer": "B",
+      "explanation": "Y − C.",
+      "id": "economics-consumption-saving-q10"
+    },
+    {
+      "text": "Investment rises by 20 and MPC = 0.9. Income rises by:",
+      "options": {
+        "A": "18",
+        "B": "22",
+        "C": "180",
+        "D": "200"
+      },
+      "answer": "D",
+      "explanation": "20 × 10.",
+      "id": "economics-consumption-saving-q11"
+    },
+    {
+      "text": "Which increases consumption?",
+      "options": {
+        "A": "Increase in wealth",
+        "B": "Higher taxes",
+        "C": "Higher interest rates",
+        "D": "Expected income fall"
+      },
+      "answer": "A",
+      "explanation": "Wealth effect.",
+      "id": "economics-consumption-saving-q12"
+    },
+    {
+      "id": "economics-consumption-saving-q13",
+      "text": "If the marginal propensity to consume is 0.8, the marginal propensity to save is",
+      "options": {
+        "A": "0.2",
+        "B": "0.8",
+        "C": "1.8",
+        "D": "5"
+      },
+      "answer": "A",
+      "explanation": "MPC + MPS = 1, so MPS = 0.2."
+    },
+    {
+      "id": "economics-consumption-saving-q14",
+      "text": "With a marginal propensity to consume of 0.75, the simple spending multiplier is",
+      "options": {
+        "A": "0.25",
+        "B": "1.33",
+        "C": "4",
+        "D": "7.5"
+      },
+      "answer": "C",
+      "explanation": "Multiplier = 1 ÷ (1 − MPC) = 1 ÷ 0.25 = 4."
+    }
+  ]
+}

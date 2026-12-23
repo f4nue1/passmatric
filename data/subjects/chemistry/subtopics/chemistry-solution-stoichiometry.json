@@ -1,0 +1,311 @@
+{
+  "id": "chemistry-solution-stoichiometry",
+  "summary": "Using concentrations and volumes in reaction calculations, including precipitation and titration problems, and colligative properties.",
+  "keyPoints": [
+    "Moles in a solution = molarity × volume (L).",
+    "Use the balanced equation's mole ratio to link reactants and products in solution.",
+    "Ionic equations show only the ions that react; spectator ions are left out.",
+    "Colligative properties depend on the number of solute particles: vapour-pressure lowering, boiling-point elevation, freezing-point depression, osmotic pressure.",
+    "ΔT_b = K_b m and ΔT_f = K_f m (multiply by the number of ions for ionic solutes)."
+  ],
+  "notes": [
+    {
+      "heading": "Reactions in solution",
+      "body": "How many mL of 0.5 M HCl neutralise 20 mL of 1 M NaOH?\nn(NaOH) = 0.02 mol → n(HCl) = 0.02 mol → V = 0.02 ÷ 0.5 = 0.04 L = 40 mL."
+    },
+    {
+      "heading": "Net ionic equations",
+      "body": "AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq)\nNet ionic: Ag⁺(aq) + Cl⁻(aq) → AgCl(s). Na⁺ and NO₃⁻ are spectator ions."
+    },
+    {
+      "heading": "Colligative properties",
+      "body": "Salt on icy roads lowers the freezing point; antifreeze in car radiators lowers the freezing point and raises the boiling point; adding salt raises the boiling point of cooking water slightly. A 1 m NaCl solution has about 2 m of particles (Na⁺ and Cl⁻), so twice the effect of 1 m sugar.\nOsmosis: solvent moves through a semi-permeable membrane from dilute to concentrated solution."
+    },
+    {
+      "heading": "Calculations with solutions",
+      "body": "Combine **n = c × V** with mole ratios.\n\n**Example 1 (precipitation)**: what mass of AgCl forms when 50.0 mL of 0.200 M AgNO₃ reacts with excess NaCl? (AgCl = 143.5)\n- n(AgNO₃) = 0.200 × 0.0500 = 0.0100 mol\n- AgNO₃ + NaCl → AgCl + NaNO₃ (1 : 1)\n- m(AgCl) = 0.0100 × 143.5 = **1.435 g**\n\n**Example 2 (gas from solution)**: volume of CO₂ at STP from 100 mL of 2.0 M HCl with excess CaCO₃:\n- CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂\n- n(HCl) = 0.20 mol → n(CO₂) = 0.10 mol → V = **2.24 L**.\n\n**Solubility rules** (for predicting precipitates):\n- **Soluble**: all Na⁺, K⁺, NH₄⁺ salts; all nitrates; most chlorides (except **AgCl, PbCl₂**); most sulfates (except **BaSO₄, PbSO₄**, CaSO₄ slightly).\n- **Insoluble**: most carbonates, hydroxides (except group 1, Ba(OH)₂ partly), phosphates, sulfides."
+    },
+    {
+      "heading": "Colligative properties calculations",
+      "body": "**Colligative properties** depend on the **number of solute particles**, not their identity.\n\n1. **Vapour pressure lowering** (Raoult's law): P = χ_solvent × P°.\n2. **Boiling point elevation**: ΔT_b = **i × K_b × m** (K_b water = 0.512 °C·kg/mol).\n3. **Freezing point depression**: ΔT_f = **i × K_f × m** (K_f water = 1.86 °C·kg/mol).\n4. **Osmotic pressure**: π = i × MRT.\n\n**van 't Hoff factor (i)** = number of particles per formula unit: glucose i = 1, NaCl i = 2, CaCl₂ i = 3.\n\nExample: 1.0 mol NaCl in 1.0 kg water: ΔT_f = 2 × 1.86 × 1.0 = 3.72°C → freezes at **−3.72°C**.\n\n**Applications**: salting icy roads, antifreeze (ethylene glycol) in car radiators, cooking with salted water (slightly higher boiling point), determining molar masses, IV drips must be **isotonic** with blood."
+    },
+    {
+      "heading": "Precipitation and gas-forming reactions in solution",
+      "body": "**Solubility rules** (in water):\n- **Always soluble**: salts of Group 1 metals (Na⁺, K⁺) and NH₄⁺; all **nitrates** and ethanoates.\n- **Chlorides, bromides, iodides**: soluble except those of **Ag⁺, Pb²⁺** (and Hg₂²⁺).\n- **Sulfates**: soluble except **BaSO₄, PbSO₄**, (CaSO₄ slightly soluble).\n- **Carbonates, phosphates, sulfides and hydroxides**: mostly **insoluble**, except those of Group 1 and NH₄⁺ (and Ca(OH)₂ slightly, Ba(OH)₂ soluble).\n\n**Predicting precipitates**: mix BaCl₂(aq) + Na₂SO₄(aq) → BaSO₄(s) (white precipitate) + 2NaCl(aq). Net ionic: **Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)**.\n\n**Precipitation calculation**: 50.0 mL of 0.200 M AgNO₃ is mixed with excess NaCl. n(Ag⁺) = 0.0100 mol → n(AgCl) = 0.0100 mol → mass = 0.0100 × 143.5 = **1.435 g** of precipitate.\n\n**Limiting reagent in solution**: 25.0 mL of 0.100 M Pb(NO₃)₂ + 25.0 mL of 0.100 M KI. Pb²⁺ + 2I⁻ → PbI₂ (yellow). n(Pb²⁺) = 2.50 × 10⁻³; n(I⁻) = 2.50 × 10⁻³ (needs 2 per Pb²⁺) → **I⁻ is limiting** → n(PbI₂) = 1.25 × 10⁻³ mol → mass = 1.25 × 10⁻³ × 461 ≈ **0.576 g**.\n\n**Gas-forming reaction**: what volume of CO₂ (STP) forms when 20.0 mL of 2.00 M HCl reacts with excess Na₂CO₃? 2HCl + Na₂CO₃ → 2NaCl + H₂O + CO₂. n(HCl) = 0.0400 → n(CO₂) = 0.0200 mol → V = **0.448 L (448 mL)**.\n\n**Concentration of ions**: 0.10 M Al₂(SO₄)₃ contains **0.20 M Al³⁺** and **0.30 M SO₄²⁻**.\n\n**Mixing solutions**: 100 mL of 0.20 M NaCl + 100 mL of 0.10 M CaCl₂. Total Cl⁻ = 0.020 + 0.020 = 0.040 mol in 0.200 L → **[Cl⁻] = 0.20 M**.\n\n**Uses of precipitation**: removing phosphate and heavy metals from wastewater, testing for ions (AgNO₃ for halides, BaCl₂ for sulfate), making insoluble pigments and salts, and gravimetric analysis."
+    },
+    {
+      "heading": "Quick check",
+      "body": "Which reagent tests for sulfate ions? Acidified **barium chloride** — a white precipitate of BaSO₄ forms."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Moles",
+      "formula": "n = M × V",
+      "where": ""
+    },
+    {
+      "name": "Boiling point elevation",
+      "formula": "ΔT_b = i K_b m",
+      "where": "i = particles per formula unit"
+    },
+    {
+      "name": "Freezing point depression",
+      "formula": "ΔT_f = i K_f m",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "18 g of glucose (M = 180) is dissolved in 500 g of water. Find the freezing point of the solution.",
+      "solution": "m = 0.10 mol ÷ 0.500 kg = 0.20 mol/kg. ΔT_f = 1 × 1.86 × 0.20 = 0.372°C. Freezing point = −0.372°C."
+    },
+    {
+      "question": "25.0 mL of 0.100 M H₂SO₄ is neutralised by NaOH. How many moles of NaOH are needed?",
+      "solution": "H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O. n(H₂SO₄) = 0.00250 mol → n(NaOH) = 0.00500 mol."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-solution-stoichiometry-fc1",
+      "front": "Moles in solution",
+      "back": "n = M × V(L)."
+    },
+    {
+      "id": "chemistry-solution-stoichiometry-fc2",
+      "front": "Spectator ions",
+      "back": "Ions present but unchanged in the reaction."
+    },
+    {
+      "id": "chemistry-solution-stoichiometry-fc3",
+      "front": "Colligative property",
+      "back": "A property depending on the number of solute particles, not their identity."
+    },
+    {
+      "id": "chemistry-solution-stoichiometry-fc4",
+      "front": "Freezing-point depression formula",
+      "back": "ΔT_f = K_f × m (× number of particles)."
+    },
+    {
+      "id": "chemistry-solution-stoichiometry-fc5",
+      "front": "Why is salt spread on icy roads?",
+      "back": "It lowers the freezing point of water."
+    },
+    {
+      "id": "chemistry-solution-stoichiometry-fc6",
+      "front": "Osmosis",
+      "back": "Movement of solvent through a semi-permeable membrane from dilute to concentrated solution."
+    },
+    {
+      "id": "chemistry-solution-stoichiometry-fc7",
+      "front": "Net ionic equation for AgCl precipitation",
+      "back": "Ag⁺ + Cl⁻ → AgCl(s)."
+    },
+    {
+      "id": "chemistry-solution-stoichiometry-fc8",
+      "front": "Freezing point depression formula",
+      "back": "ΔT_f = i K_f m."
+    },
+    {
+      "id": "chemistry-solution-stoichiometry-fc9",
+      "front": "van 't Hoff factor of CaCl₂",
+      "back": "3."
+    },
+    {
+      "id": "chemistry-solution-stoichiometry-fc10",
+      "front": "Insoluble chlorides",
+      "back": "AgCl and PbCl₂."
+    },
+    {
+      "id": "chemistry-solution-stoichiometry-fc11",
+      "front": "Insoluble sulfates",
+      "back": "BaSO₄ and PbSO₄."
+    }
+  ],
+  "questions": [
+    {
+      "text": "How many moles of H₂SO₄ are in 50 mL of 0.2 M solution?",
+      "options": {
+        "A": "0.1",
+        "B": "10",
+        "C": "0.01",
+        "D": "0.004"
+      },
+      "answer": "C",
+      "explanation": "0.2 × 0.050 = 0.01 mol.",
+      "id": "chemistry-solution-stoichiometry-q1"
+    },
+    {
+      "text": "What volume of 0.1 M HCl neutralises 25 mL of 0.2 M NaOH?",
+      "options": {
+        "A": "50 mL",
+        "B": "12.5 mL",
+        "C": "25 mL",
+        "D": "100 mL"
+      },
+      "answer": "A",
+      "explanation": "n(NaOH) = 0.005 mol; V(HCl) = 0.005 ÷ 0.1 = 0.05 L.",
+      "id": "chemistry-solution-stoichiometry-q2"
+    },
+    {
+      "text": "In the reaction BaCl₂(aq) + Na₂SO₄(aq) → BaSO₄(s) + 2NaCl(aq), the spectator ions are:",
+      "options": {
+        "A": "Ba²⁺ and SO₄²⁻",
+        "B": "Na⁺ and Cl⁻",
+        "C": "Ba²⁺ and Cl⁻",
+        "D": "Na⁺ and SO₄²⁻"
+      },
+      "answer": "B",
+      "explanation": "They stay in solution unchanged.",
+      "id": "chemistry-solution-stoichiometry-q3"
+    },
+    {
+      "text": "Which 1 m solution has the lowest freezing point?",
+      "options": {
+        "A": "Glucose",
+        "B": "Sucrose",
+        "C": "NaCl",
+        "D": "CaCl₂"
+      },
+      "answer": "D",
+      "explanation": "CaCl₂ gives 3 ions per formula unit.",
+      "id": "chemistry-solution-stoichiometry-q4"
+    },
+    {
+      "text": "Which is a colligative property?",
+      "options": {
+        "A": "Colour",
+        "B": "Density of the solute",
+        "C": "Boiling-point elevation",
+        "D": "Smell"
+      },
+      "answer": "C",
+      "explanation": "It depends on the number of particles.",
+      "id": "chemistry-solution-stoichiometry-q5"
+    },
+    {
+      "text": "Which forms a precipitate when mixed with NaCl solution?",
+      "options": {
+        "A": "KNO₃",
+        "B": "AgNO₃",
+        "C": "Na₂SO₄",
+        "D": "NH₄NO₃"
+      },
+      "answer": "B",
+      "explanation": "AgCl.",
+      "id": "chemistry-solution-stoichiometry-q6"
+    },
+    {
+      "text": "Which 0.1 m solution has the lowest freezing point?",
+      "options": {
+        "A": "CaCl₂",
+        "B": "Glucose",
+        "C": "NaCl",
+        "D": "Sucrose"
+      },
+      "answer": "A",
+      "explanation": "i = 3.",
+      "id": "chemistry-solution-stoichiometry-q7"
+    },
+    {
+      "text": "Moles of NaOH in 20 mL of 0.5 M solution:",
+      "options": {
+        "A": "0.1",
+        "B": "10",
+        "C": "0.01",
+        "D": "0.025"
+      },
+      "answer": "C",
+      "explanation": "0.5 × 0.02.",
+      "id": "chemistry-solution-stoichiometry-q8"
+    },
+    {
+      "text": "The van 't Hoff factor for NaCl is ideally:",
+      "options": {
+        "A": "1",
+        "B": "3",
+        "C": "0.5",
+        "D": "2"
+      },
+      "answer": "D",
+      "explanation": "Na⁺ + Cl⁻.",
+      "id": "chemistry-solution-stoichiometry-q9"
+    },
+    {
+      "text": "Salt is spread on icy roads because it:",
+      "options": {
+        "A": "raises the freezing point",
+        "B": "lowers the freezing point",
+        "C": "absorbs light",
+        "D": "reacts with ice"
+      },
+      "answer": "B",
+      "explanation": "Depression.",
+      "id": "chemistry-solution-stoichiometry-q10"
+    },
+    {
+      "text": "Which is insoluble in water?",
+      "options": {
+        "A": "NaNO₃",
+        "B": "KCl",
+        "C": "BaSO₄",
+        "D": "NH₄Cl"
+      },
+      "answer": "C",
+      "explanation": "Solubility rule.",
+      "id": "chemistry-solution-stoichiometry-q11"
+    },
+    {
+      "id": "chemistry-solution-stoichiometry-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q64.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-solution-stoichiometry-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q96.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-solution-stoichiometry-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q97.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-solution-stoichiometry-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q99.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    }
+  ]
+}

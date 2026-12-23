@@ -1,0 +1,228 @@
+{
+  "id": "biology-malnutrition",
+  "summary": "Deficiency diseases and malnutrition: undernutrition (kwashiorkor, marasmus, stunting), micronutrient deficiencies, and overnutrition.",
+  "keyPoints": [
+    "Malnutrition means poor nutrition: undernutrition, micronutrient deficiencies or overnutrition.",
+    "Kwashiorkor: protein deficiency (swollen belly and legs, thin hair, skin changes).",
+    "Marasmus: severe lack of energy and protein (very thin, 'skin and bones').",
+    "Deficiency diseases: scurvy (vitamin C), rickets (vitamin D/calcium), night blindness (vitamin A), anaemia (iron), goitre (iodine), beriberi (vitamin B1).",
+    "Overnutrition leads to obesity, type 2 diabetes, high blood pressure and heart disease."
+  ],
+  "notes": [
+    {
+      "heading": "Undernutrition",
+      "body": "Stunting (low height for age) results from long-term undernutrition and affects brain development; wasting (low weight for height) is acute. In Ethiopia stunting has fallen but remains a major problem. The first 1000 days (pregnancy to age 2) are critical."
+    },
+    {
+      "heading": "Prevention",
+      "body": "Exclusive breast-feeding for six months, good complementary foods after six months, varied diets, vitamin A supplements, iodised salt, deworming, clean water and sanitation, and nutrition education."
+    },
+    {
+      "heading": "Protein-energy malnutrition",
+      "body": "**Malnutrition** = a diet with too little, too much or the wrong balance of nutrients.\n\n**Kwashiorkor** — mainly **protein deficiency** (often when a child is weaned onto a starchy diet):\n- **Oedema** (swollen belly, legs and face due to fluid), skin peeling, thin reddish hair, apathy, enlarged fatty liver.\n\n**Marasmus** — deficiency of **both energy and protein** (starvation):\n- Severe **wasting** ('skin and bones'), no oedema, wrinkled 'old man' face, very low weight.\n\n**Measures of child undernutrition**:\n- **Stunting**: low height for age (chronic) — affects a large share of Ethiopian children under 5.\n- **Wasting**: low weight for height (acute).\n- **Underweight**: low weight for age.\n- **MUAC** (mid-upper arm circumference) tape screens for acute malnutrition."
+    },
+    {
+      "heading": "Overnutrition and micronutrient deficiencies",
+      "body": "**Overnutrition** — eating more energy than needed:\n- **Obesity**, type 2 **diabetes**, high blood pressure, heart disease, some cancers, joint problems.\n- Rising in Ethiopian cities with more processed food, sugar and less physical activity.\n\n**Micronutrient ('hidden hunger') deficiencies**:\n- **Iron** → anaemia (tiredness, pale skin) — common in women and children.\n- **Iodine** → goitre, cretinism.\n- **Vitamin A** → night blindness.\n- **Zinc** → poor growth and immunity.\n\n**Prevention strategies**:\n- Exclusive breastfeeding for the **first 6 months**, then complementary foods.\n- Diverse diets (grains, legumes, vegetables, fruits, animal-source foods).\n- **Food fortification** (iodised salt, fortified flour and oil), supplementation (vitamin A, iron–folic acid).\n- Nutrition education, deworming, clean water and sanitation, the **Productive Safety Net Programme**, and the national **Seqota Declaration** to end stunting."
+    },
+    {
+      "heading": "Measuring nutritional status",
+      "body": "**Malnutrition** means a diet that is unbalanced — too little (**undernutrition**), too much (**overnutrition**) or lacking particular nutrients (**micronutrient deficiencies**).\n\n**Measures used by health workers**:\n- **Stunting**: low **height-for-age** — a sign of long-term (chronic) undernutrition; it affects physical growth and brain development and is largely irreversible after about age 2. In Ethiopia about **37–39%** of children under five were stunted in recent surveys, down from over 50% in 2000.\n- **Wasting**: low **weight-for-height** — acute (recent) undernutrition, e.g. after drought or illness.\n- **Underweight**: low weight-for-age.\n- **MUAC (mid-upper arm circumference)** tape: quick screening of children aged 6–59 months; **red** (< 11.5 cm) = severe acute malnutrition.\n- **Body mass index (BMI)** for adults = mass (kg) ÷ height² (m²). < 18.5 underweight; 18.5–24.9 normal; 25–29.9 overweight; ≥ 30 obese. Example: 70 kg, 1.75 m → BMI = 70/3.06 ≈ **22.9** (normal).\n- **Oedema** in both feet suggests kwashiorkor.\n\n**The first 1 000 days** (pregnancy to a child's second birthday) are the most critical period: good maternal nutrition, **exclusive breastfeeding** for six months, then suitable complementary foods while breastfeeding continues to two years.\n\n**Causes** of undernutrition: poverty, drought and food insecurity, conflict, frequent infections (diarrhoea and worms reduce absorption), poor sanitation, large families, lack of nutrition knowledge and poor feeding practices."
+    },
+    {
+      "heading": "Treatment, prevention and national programmes",
+      "body": "**Treatment of severe acute malnutrition**: **Ready-to-use therapeutic food (RUTF)** such as Plumpy'Nut (peanut paste enriched with milk powder, vitamins and minerals) given at home through community-based programmes; children with complications are treated in **stabilisation centres** with therapeutic milk (F-75, F-100), antibiotics and careful rehydration.\n\n**Micronutrient interventions**:\n- **Vitamin A supplementation** every six months for children 6–59 months (prevents night blindness and reduces child deaths).\n- **Iron–folic acid** tablets for pregnant women (prevents anaemia and neural tube defects).\n- **Iodised salt** (prevents goitre and protects brain development).\n- **Zinc** with ORS for diarrhoea.\n- **Deworming** of school children.\n- **Food fortification** (adding vitamins and minerals to flour and oil) and **biofortification** (breeding crops richer in nutrients, such as orange-fleshed sweet potato rich in vitamin A, and high-zinc wheat).\n\n**Ethiopian programmes**: the **National Nutrition Programme**, the **Seqota Declaration** (commitment to end stunting in children under two by 2030), the **Productive Safety Net Programme (PSNP)**, school feeding programmes, and health extension workers' nutrition counselling.\n\n**Overnutrition**: rising in towns — diets high in sugar, refined flour, oil and processed foods, plus inactivity → obesity, **type 2 diabetes**, high blood pressure, heart disease and some cancers. Prevention: balanced portions, more vegetables and whole grains, less sugar and salt, regular physical activity (walking, sport).\n\n**The double burden** of malnutrition means undernutrition and obesity now exist in the same country, and even the same household."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-malnutrition-fc1",
+      "front": "Kwashiorkor",
+      "back": "Protein deficiency: swollen belly and limbs, thin hair."
+    },
+    {
+      "id": "biology-malnutrition-fc2",
+      "front": "Marasmus",
+      "back": "Severe energy and protein deficiency: extreme thinness."
+    },
+    {
+      "id": "biology-malnutrition-fc3",
+      "front": "Scurvy",
+      "back": "Vitamin C deficiency: bleeding gums."
+    },
+    {
+      "id": "biology-malnutrition-fc4",
+      "front": "Rickets",
+      "back": "Vitamin D or calcium deficiency: soft, bent bones."
+    },
+    {
+      "id": "biology-malnutrition-fc5",
+      "front": "Night blindness",
+      "back": "Vitamin A deficiency."
+    },
+    {
+      "id": "biology-malnutrition-fc6",
+      "front": "Stunting",
+      "back": "Low height for age caused by chronic undernutrition."
+    },
+    {
+      "id": "biology-malnutrition-fc7",
+      "front": "Diseases linked to overnutrition",
+      "back": "Obesity, type 2 diabetes, heart disease."
+    },
+    {
+      "id": "biology-malnutrition-fc8",
+      "front": "Kwashiorkor cause",
+      "back": "Protein deficiency."
+    },
+    {
+      "id": "biology-malnutrition-fc9",
+      "front": "Marasmus cause",
+      "back": "Deficiency of energy and protein."
+    },
+    {
+      "id": "biology-malnutrition-fc10",
+      "front": "Wasting",
+      "back": "Low weight for height (acute)."
+    },
+    {
+      "id": "biology-malnutrition-fc11",
+      "front": "Exclusive breastfeeding duration",
+      "back": "First 6 months."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A child with a swollen belly and thin reddish hair most likely has:",
+      "options": {
+        "A": "marasmus",
+        "B": "scurvy",
+        "C": "rickets",
+        "D": "kwashiorkor"
+      },
+      "answer": "D",
+      "explanation": "Kwashiorkor is due to protein deficiency.",
+      "id": "biology-malnutrition-q1"
+    },
+    {
+      "text": "Bleeding gums are a sign of a lack of:",
+      "options": {
+        "A": "vitamin A",
+        "B": "vitamin C",
+        "C": "vitamin D",
+        "D": "iron"
+      },
+      "answer": "B",
+      "explanation": "Scurvy.",
+      "id": "biology-malnutrition-q2"
+    },
+    {
+      "text": "Rickets is caused by lack of:",
+      "options": {
+        "A": "vitamin D or calcium",
+        "B": "iron",
+        "C": "iodine",
+        "D": "vitamin B1"
+      },
+      "answer": "A",
+      "explanation": "Bones become soft and bend.",
+      "id": "biology-malnutrition-q3"
+    },
+    {
+      "text": "Which is the best way to prevent malnutrition in infants under six months?",
+      "options": {
+        "A": "Exclusive breast-feeding",
+        "B": "Cow's milk only",
+        "C": "Sugar water",
+        "D": "Injera"
+      },
+      "answer": "A",
+      "explanation": "Breast milk provides all nutrients and antibodies.",
+      "id": "biology-malnutrition-q4"
+    },
+    {
+      "text": "Stunting refers to:",
+      "options": {
+        "A": "low weight for height",
+        "B": "high weight for age",
+        "C": "low height for age",
+        "D": "rapid growth"
+      },
+      "answer": "C",
+      "explanation": "It reflects long-term undernutrition.",
+      "id": "biology-malnutrition-q5"
+    },
+    {
+      "text": "A child with a swollen belly and oedema most likely has:",
+      "options": {
+        "A": "kwashiorkor",
+        "B": "marasmus",
+        "C": "obesity",
+        "D": "scurvy"
+      },
+      "answer": "A",
+      "explanation": "Protein deficiency.",
+      "id": "biology-malnutrition-q6"
+    },
+    {
+      "text": "Severe wasting without oedema is typical of:",
+      "options": {
+        "A": "kwashiorkor",
+        "B": "goitre",
+        "C": "rickets",
+        "D": "marasmus"
+      },
+      "answer": "D",
+      "explanation": "Starvation.",
+      "id": "biology-malnutrition-q7"
+    },
+    {
+      "text": "Low height for age is called:",
+      "options": {
+        "A": "wasting",
+        "B": "stunting",
+        "C": "obesity",
+        "D": "underweight"
+      },
+      "answer": "B",
+      "explanation": "Chronic.",
+      "id": "biology-malnutrition-q8"
+    },
+    {
+      "text": "Iodised salt helps prevent:",
+      "options": {
+        "A": "anaemia",
+        "B": "scurvy",
+        "C": "goitre",
+        "D": "night blindness"
+      },
+      "answer": "C",
+      "explanation": "Iodine.",
+      "id": "biology-malnutrition-q9"
+    },
+    {
+      "text": "Which is a disease of overnutrition?",
+      "options": {
+        "A": "Type 2 diabetes",
+        "B": "Kwashiorkor",
+        "C": "Marasmus",
+        "D": "Beriberi"
+      },
+      "answer": "A",
+      "explanation": "Excess energy.",
+      "id": "biology-malnutrition-q10"
+    },
+    {
+      "text": "MUAC tape is used to screen children for:",
+      "options": {
+        "A": "malaria",
+        "B": "acute malnutrition",
+        "C": "TB",
+        "D": "vision problems"
+      },
+      "answer": "B",
+      "explanation": "Arm circumference.",
+      "id": "biology-malnutrition-q11"
+    }
+  ]
+}

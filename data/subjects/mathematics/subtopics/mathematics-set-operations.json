@@ -1,0 +1,416 @@
+{
+  "id": "mathematics-set-operations",
+  "summary": "Union, intersection, complement and difference of sets, Venn diagrams, and counting with n(A ∪ B).",
+  "keyPoints": [
+    "Union A ∪ B: elements in A or B (or both).",
+    "Intersection A ∩ B: elements in both A and B; disjoint sets have A ∩ B = ∅.",
+    "Complement A′: elements of U not in A.",
+    "Difference A − B (A \\ B): elements in A but not in B.",
+    "n(A ∪ B) = n(A) + n(B) − n(A ∩ B)."
+  ],
+  "notes": [
+    {
+      "heading": "Laws",
+      "body": "Commutative: A ∪ B = B ∪ A, A ∩ B = B ∩ A. Associative and distributive laws also hold.\nDe Morgan's laws: (A ∪ B)′ = A′ ∩ B′ and (A ∩ B)′ = A′ ∪ B′."
+    },
+    {
+      "heading": "Venn diagram problems",
+      "body": "Fill the intersection first, then the 'only' regions, then the outside region. For three sets: n(A∪B∪C) = n(A)+n(B)+n(C) − n(A∩B) − n(A∩C) − n(B∩C) + n(A∩B∩C)."
+    },
+    {
+      "heading": "Operations",
+      "body": "- **Union** A ∪ B: elements in A **or** B (or both).\n- **Intersection** A ∩ B: elements in **both**.\n- **Difference** A − B (or A \\ B): in A but **not** in B.\n- **Complement** A′ (or Aᶜ): elements of U not in A.\n- **Symmetric difference** A Δ B = (A − B) ∪ (B − A).\n\nExample: U = {1,...,10}, A = {1, 2, 3, 4, 5}, B = {4, 5, 6, 7}.\nA ∪ B = {1,...,7}; A ∩ B = {4, 5}; A − B = {1, 2, 3}; B′ = {1, 2, 3, 8, 9, 10}."
+    },
+    {
+      "heading": "Counting formulas",
+      "body": "**Two sets**: n(A ∪ B) = n(A) + n(B) − n(A ∩ B).\n\n**Three sets**: n(A ∪ B ∪ C) = n(A) + n(B) + n(C) − n(A ∩ B) − n(A ∩ C) − n(B ∩ C) + n(A ∩ B ∩ C).\n\n- Only A = n(A) − n(A ∩ B).\n- Neither = n(U) − n(A ∪ B).\n\n**De Morgan's laws**: (A ∪ B)′ = A′ ∩ B′; (A ∩ B)′ = A′ ∪ B′."
+    },
+    {
+      "heading": "Each operation explained with examples",
+      "body": "Let U = {1, 2, …, 10}, A = {1, 2, 3, 4, 5}, B = {4, 5, 6, 7}.\n\n- **Union** A ∪ B — elements in A **or** B (or both): {1, 2, 3, 4, 5, 6, 7}.\n- **Intersection** A ∩ B — elements in **both**: {4, 5}.\n- **Difference** A − B (or A \\ B) — in A but **not** in B: {1, 2, 3}. Note B − A = {6, 7}, so difference is not commutative.\n- **Complement** A′ — elements of U not in A: {6, 7, 8, 9, 10}.\n- **Symmetric difference** A Δ B — in exactly one of the sets: (A − B) ∪ (B − A) = {1, 2, 3, 6, 7}.\n- **Disjoint sets**: A ∩ B = ∅ (e.g. even and odd numbers).\n\n**Cartesian product** A × B = {(a, b) | a ∈ A, b ∈ B}, and n(A × B) = n(A) × n(B). If A = {1, 2}, B = {x, y}, A × B = {(1, x), (1, y), (2, x), (2, y)}.\n\n**De Morgan's laws** (very commonly tested):\n- (A ∪ B)′ = A′ ∩ B′\n- (A ∩ B)′ = A′ ∪ B′\nCheck with the sets above: A ∪ B = {1,…,7} so (A ∪ B)′ = {8, 9, 10}; A′ ∩ B′ = {6,…,10} ∩ {1, 2, 3, 8, 9, 10} = {8, 9, 10} ✓.\n\n**Other laws**: commutative (A ∪ B = B ∪ A), associative, distributive A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C), identity A ∪ ∅ = A, A ∩ U = A, complement A ∪ A′ = U, A ∩ A′ = ∅, and (A′)′ = A.\n\n**Shading regions** in Venn diagrams: shade each part separately, then combine — union means 'shade anything shaded', intersection means 'shade only the overlap of both shadings'."
+    },
+    {
+      "heading": "Three-set Venn problems step by step",
+      "body": "**Formula for two sets**: n(A ∪ B) = n(A) + n(B) − n(A ∩ B).\n**Three sets**: n(A ∪ B ∪ C) = n(A) + n(B) + n(C) − n(A ∩ B) − n(A ∩ C) − n(B ∩ C) + n(A ∩ B ∩ C).\n\n**Method — always fill a Venn diagram from the centre outward.**\n\n**Example.** In a class of 50 students: 25 study Physics, 20 Chemistry, 18 Biology; 9 study Physics and Chemistry, 7 Physics and Biology, 6 Chemistry and Biology; 3 study all three. How many study none?\n1. Centre: P ∩ C ∩ B = 3.\n2. Only P and C = 9 − 3 = 6; only P and B = 7 − 3 = 4; only C and B = 6 − 3 = 3.\n3. Only P = 25 − (6 + 4 + 3) = 12; only C = 20 − (6 + 3 + 3) = 8; only B = 18 − (4 + 3 + 3) = 8.\n4. Total in at least one = 12 + 8 + 8 + 6 + 4 + 3 + 3 = 44.\n5. None = 50 − 44 = **6**.\nCheck with the formula: 25 + 20 + 18 − 9 − 7 − 6 + 3 = 44 ✓.\n\n**Useful phrases**:\n- 'Only A' = A − (B ∪ C).\n- 'Exactly one' = only A + only B + only C (here 28).\n- 'Exactly two' = the three 'only two' regions (here 13).\n- 'At least two' = exactly two + all three (here 16).\n\n**Maximum and minimum overlap**: with n(A) = 30, n(B) = 25 in a universe of 40, n(A ∩ B) is at most 25 (B inside A) and at least 30 + 25 − 40 = 15.\n\n**Trap**: 'x students study Physics' includes those who study Physics with other subjects — never put the total number straight into the 'only' region."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Union count",
+      "formula": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B)",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "In a group of 50 students, 30 like football, 25 like basketball and 8 like neither. How many like both?",
+      "solution": "n(F ∪ B) = 50 − 8 = 42. n(F ∩ B) = 30 + 25 − 42 = 13."
+    },
+    {
+      "question": "In a class of 50, 30 study Biology, 25 study Chemistry and 10 study both. How many study neither?",
+      "solution": "n(B ∪ C) = 30 + 25 − 10 = 45. Neither = 50 − 45 = 5."
+    },
+    {
+      "question": "Of 100 students, 45 play football, 40 basketball, 30 volleyball; 15 play F and B, 10 F and V, 12 B and V, and 5 all three. How many play at least one sport?",
+      "solution": "n = 45 + 40 + 30 − 15 − 10 − 12 + 5 = 83 students."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-set-operations-fc1",
+      "front": "A ∪ B",
+      "back": "Elements in A or B or both."
+    },
+    {
+      "id": "mathematics-set-operations-fc2",
+      "front": "A ∩ B",
+      "back": "Elements in both A and B."
+    },
+    {
+      "id": "mathematics-set-operations-fc3",
+      "front": "A′",
+      "back": "Elements in the universal set not in A."
+    },
+    {
+      "id": "mathematics-set-operations-fc4",
+      "front": "A − B",
+      "back": "Elements in A but not in B."
+    },
+    {
+      "id": "mathematics-set-operations-fc5",
+      "front": "Disjoint sets",
+      "back": "Sets with no common elements."
+    },
+    {
+      "id": "mathematics-set-operations-fc6",
+      "front": "De Morgan's law for union",
+      "back": "(A ∪ B)′ = A′ ∩ B′."
+    },
+    {
+      "id": "mathematics-set-operations-fc7",
+      "front": "Formula for n(A ∪ B)",
+      "back": "n(A) + n(B) − n(A ∩ B)."
+    },
+    {
+      "id": "mathematics-set-operations-fc8",
+      "front": "n(A ∪ B)",
+      "back": "n(A) + n(B) − n(A ∩ B)."
+    },
+    {
+      "id": "mathematics-set-operations-fc9",
+      "front": "De Morgan: (A ∪ B)′",
+      "back": "A′ ∩ B′."
+    },
+    {
+      "id": "mathematics-set-operations-fc10",
+      "front": "Symmetric difference",
+      "back": "(A − B) ∪ (B − A)."
+    }
+  ],
+  "questions": [
+    {
+      "text": "If A = {1, 2, 3, 4} and B = {3, 4, 5}, then A ∩ B =",
+      "options": {
+        "A": "{1, 2, 3, 4, 5}",
+        "B": "{3, 4}",
+        "C": "{1, 2}",
+        "D": "{5}"
+      },
+      "answer": "B",
+      "explanation": "Common elements.",
+      "id": "mathematics-set-operations-q1"
+    },
+    {
+      "text": "With A and B as above, A − B =",
+      "options": {
+        "A": "{5}",
+        "B": "{3, 4}",
+        "C": "∅",
+        "D": "{1, 2}"
+      },
+      "answer": "D",
+      "explanation": "In A but not in B.",
+      "id": "mathematics-set-operations-q2"
+    },
+    {
+      "text": "In a class of 40, 25 take Physics, 20 take Chemistry and 10 take both. How many take neither?",
+      "options": {
+        "A": "10",
+        "B": "15",
+        "C": "5",
+        "D": "0"
+      },
+      "answer": "C",
+      "explanation": "n(P∪C) = 25 + 20 − 10 = 35; 40 − 35 = 5.",
+      "id": "mathematics-set-operations-q3"
+    },
+    {
+      "text": "(A ∩ B)′ is equal to:",
+      "options": {
+        "A": "A′ ∩ B′",
+        "B": "A′ ∪ B′",
+        "C": "A ∪ B",
+        "D": "A ∩ B′"
+      },
+      "answer": "B",
+      "explanation": "De Morgan's law.",
+      "id": "mathematics-set-operations-q4"
+    },
+    {
+      "text": "If n(A) = 12, n(B) = 9 and n(A ∪ B) = 17, then n(A ∩ B) =",
+      "options": {
+        "A": "3",
+        "B": "5",
+        "C": "8",
+        "D": "4"
+      },
+      "answer": "D",
+      "explanation": "12 + 9 − 17 = 4.",
+      "id": "mathematics-set-operations-q5"
+    },
+    {
+      "text": "A = {1, 2, 3, 4}, B = {3, 4, 5}. A ∩ B =",
+      "options": {
+        "A": "{3, 4}",
+        "B": "{1, 2}",
+        "C": "{1, 2, 3, 4, 5}",
+        "D": "{5}"
+      },
+      "answer": "A",
+      "explanation": "Common.",
+      "id": "mathematics-set-operations-q6"
+    },
+    {
+      "text": "Using the same sets, A − B =",
+      "options": {
+        "A": "{1, 2}",
+        "B": "{5}",
+        "C": "{3, 4}",
+        "D": "{1, 2, 5}"
+      },
+      "answer": "A",
+      "explanation": "In A not B.",
+      "id": "mathematics-set-operations-q7"
+    },
+    {
+      "text": "n(A) = 20, n(B) = 15, n(A ∪ B) = 28. n(A ∩ B) =",
+      "options": {
+        "A": "8",
+        "B": "13",
+        "C": "35",
+        "D": "7"
+      },
+      "answer": "D",
+      "explanation": "35 − 28.",
+      "id": "mathematics-set-operations-q8"
+    },
+    {
+      "text": "(A ∩ B)′ equals:",
+      "options": {
+        "A": "A′ ∩ B′",
+        "B": "A′ ∪ B′",
+        "C": "A ∪ B",
+        "D": "A − B"
+      },
+      "answer": "B",
+      "explanation": "De Morgan.",
+      "id": "mathematics-set-operations-q9"
+    },
+    {
+      "text": "In a group of 40, 22 like tea, 18 like coffee and 6 like both. How many like neither?",
+      "options": {
+        "A": "4",
+        "B": "0",
+        "C": "6",
+        "D": "2"
+      },
+      "answer": "C",
+      "explanation": "40 − 34.",
+      "id": "mathematics-set-operations-q10"
+    },
+    {
+      "id": "mathematics-set-operations-q11",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q29.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-set-operations-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q48.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-set-operations-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q13.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "A \\ B removes the odd numbers from {1, …, 20}, leaving {2, 4, 6, …, 20}; 20 is included. (The worksheet key gives D, which stops at 18.)",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-set-operations-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q16.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-set-operations-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q23.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-set-operations-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q42.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-set-operations-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q44.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-set-operations-q18",
+      "text": "Question 2 (shown above). Here 'any one of the foreign languages' means exactly one of the two.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q2.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-set-operations-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q3.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-set-operations-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q50.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-set-operations-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q7.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-set-operations-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q27.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-set-operations-q23",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q33.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-set-operations-q24",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q6.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

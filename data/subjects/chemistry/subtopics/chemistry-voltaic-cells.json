@@ -1,0 +1,382 @@
+{
+  "id": "chemistry-voltaic-cells",
+  "summary": "Energy changes in reactions, the electrochemical series, voltaic (galvanic) cells, standard electrode potentials and batteries.",
+  "keyPoints": [
+    "A voltaic cell converts chemical energy into electrical energy using a spontaneous redox reaction.",
+    "Oxidation happens at the anode (negative in a voltaic cell); reduction at the cathode (positive).",
+    "A salt bridge completes the circuit and keeps the solutions neutral.",
+    "Standard electrode potentials E° are measured against the standard hydrogen electrode (0.00 V); E°cell = E°cathode − E°anode.",
+    "A positive E°cell means the reaction is spontaneous."
+  ],
+  "notes": [
+    {
+      "heading": "The Daniell cell",
+      "body": "Zn | Zn²⁺ || Cu²⁺ | Cu. Zinc is oxidized (Zn → Zn²⁺ + 2e⁻) and copper ions are reduced (Cu²⁺ + 2e⁻ → Cu). Electrons flow through the wire from Zn to Cu.\nE°cell = 0.34 − (−0.76) = 1.10 V."
+    },
+    {
+      "heading": "Electrochemical series",
+      "body": "Metals higher in the activity series (K, Na, Ca, Mg, Al, Zn, Fe, Pb, H, Cu, Ag, Au) are stronger reducing agents and have more negative E°. A metal displaces those below it from their salt solutions."
+    },
+    {
+      "heading": "Batteries and corrosion",
+      "body": "Primary (non-rechargeable): dry cell (zinc–carbon), alkaline cell.\nSecondary (rechargeable): lead–acid car battery, lithium-ion phone battery.\nFuel cell: H₂ + O₂ → H₂O producing electricity directly.\nRusting is an electrochemical process; it is prevented by painting, oiling, galvanising (zinc coating) and sacrificial protection with more reactive metals."
+    },
+    {
+      "heading": "Standard electrode potentials and cell EMF",
+      "body": "A **voltaic (galvanic) cell** converts chemical energy into electrical energy from a spontaneous redox reaction.\n- **Anode** (negative): oxidation. **Cathode** (positive): reduction.\n- Electrons flow through the external wire from **anode to cathode**.\n- The **salt bridge** (e.g. KNO₃ or KCl in agar) completes the circuit and keeps solutions electrically neutral.\n\n**Standard electrode potential (E°)**: measured against the **standard hydrogen electrode (SHE, E° = 0.00 V)** at 25°C, 1 M, 1 atm.\n- More **negative** E° → stronger **reducing agent** (more easily oxidised): Li (−3.04), K (−2.93), Zn (−0.76), Fe (−0.44).\n- More **positive** E° → stronger **oxidising agent**: Cu²⁺/Cu (+0.34), Ag⁺/Ag (+0.80), F₂ (+2.87).\n\n**E°cell = E°cathode − E°anode** (both as reduction potentials). E°cell > 0 → **spontaneous**.\nDaniell cell (Zn/Cu): E° = 0.34 − (−0.76) = **1.10 V**.\nCell notation: **Zn(s) | Zn²⁺(aq) || Cu²⁺(aq) | Cu(s)** (anode on the left)."
+    },
+    {
+      "heading": "Practical cells, corrosion and its prevention",
+      "body": "**Primary cells** (not rechargeable): zinc–carbon dry cell (1.5 V), alkaline cells.\n**Secondary cells** (rechargeable): **lead–acid** car battery (6 cells × 2 V = 12 V; Pb anode, PbO₂ cathode, H₂SO₄ electrolyte), **lithium-ion** (phones, laptops, electric cars), nickel–metal hydride.\n**Fuel cells**: H₂ + O₂ → H₂O, producing electricity with only water as waste.\n\n**Corrosion (rusting)**: electrochemical oxidation of iron in the presence of **both water and oxygen** (faster with salt or acid):\n- Anode: Fe → Fe²⁺ + 2e⁻\n- Cathode: O₂ + 2H₂O + 4e⁻ → 4OH⁻\n- Fe²⁺ is further oxidised to hydrated iron(III) oxide, Fe₂O₃·xH₂O (rust).\n\n**Prevention**:\n- **Barrier methods**: paint, oil/grease, plastic coating, tin plating.\n- **Galvanising**: coating with **zinc** — protects even when scratched (zinc corrodes preferentially).\n- **Sacrificial protection**: attaching a more reactive metal (Mg or Zn blocks) to ship hulls and pipelines.\n- **Cathodic protection** using an applied current.\n- **Alloying**: stainless steel (Fe + Cr + Ni)."
+    },
+    {
+      "heading": "Cell diagrams, EMF calculations and spontaneity",
+      "body": "**Cell notation (line diagram)**: anode on the left, cathode on the right: **Zn(s) | Zn²⁺(aq) || Cu²⁺(aq) | Cu(s)**. A single line | is a phase boundary; || is the **salt bridge** (e.g. filter paper soaked in KNO₃), which completes the circuit and keeps the solutions neutral by letting ions move.\n\n**Anode** = oxidation (negative electrode in a voltaic cell); **cathode** = reduction (positive). Electrons flow through the wire from anode to cathode. (Memory aid: **An Ox** and a **Red Cat**.)\n\n**E°cell = E°(cathode) − E°(anode)** using standard reduction potentials (do **not** multiply E° by coefficients).\n\n**Example 1 — Daniell cell**: E°(Cu²⁺/Cu) = +0.34 V; E°(Zn²⁺/Zn) = −0.76 V → E°cell = 0.34 − (−0.76) = **+1.10 V**.\n\n**Example 2 — silver/copper**: Ag⁺ + e⁻ → Ag, E° = +0.80 V; Cu²⁺/Cu = +0.34 V. Silver is reduced (higher E°), copper oxidised: Cu + 2Ag⁺ → Cu²⁺ + 2Ag; E°cell = 0.80 − 0.34 = **+0.46 V**.\n\n**Example 3 — magnesium/iron**: Mg²⁺/Mg = −2.37 V; Fe²⁺/Fe = −0.44 V → E°cell = −0.44 − (−2.37) = **+1.93 V**; Mg is the anode.\n\n**Predicting spontaneity**: a reaction is **spontaneous (feasible)** if **E°cell is positive** (ΔG° = −nFE° is negative).\n- Will Zn displace Cu²⁺ from solution? E° = +1.10 V → **yes** (zinc becomes coated with copper; the blue colour fades).\n- Will Cu react with Zn²⁺? E° = −1.10 V → **no**.\n- Will Cl₂ oxidise Br⁻? E°(Cl₂/Cl⁻) = +1.36 V, E°(Br₂/Br⁻) = +1.07 V → E° = +0.29 V → **yes** (the solution turns orange).\n\n**Standard conditions**: 1 M solutions, 25°C, 1 atm for gases; the **standard hydrogen electrode** (platinum in 1 M H⁺ with H₂ at 1 atm) is defined as **0.00 V**.\n\n**Fuel cells**: hydrogen–oxygen cells convert chemical energy directly into electricity (2H₂ + O₂ → 2H₂O), with only water as waste — used in spacecraft and some vehicles."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Cell potential",
+      "formula": "E°cell = E°cathode − E°anode",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "Calculate E°cell for a cell made from Mg²⁺/Mg (E° = −2.37 V) and Ag⁺/Ag (E° = +0.80 V). Identify the anode.",
+      "solution": "Mg is more negative → anode (oxidised). E°cell = 0.80 − (−2.37) = 3.17 V."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-voltaic-cells-fc1",
+      "front": "Voltaic cell",
+      "back": "Converts chemical energy to electrical energy using a spontaneous redox reaction."
+    },
+    {
+      "id": "chemistry-voltaic-cells-fc2",
+      "front": "Anode",
+      "back": "Electrode where oxidation occurs."
+    },
+    {
+      "id": "chemistry-voltaic-cells-fc3",
+      "front": "Cathode",
+      "back": "Electrode where reduction occurs."
+    },
+    {
+      "id": "chemistry-voltaic-cells-fc4",
+      "front": "Purpose of a salt bridge",
+      "back": "Completes the circuit and keeps solutions electrically neutral."
+    },
+    {
+      "id": "chemistry-voltaic-cells-fc5",
+      "front": "E°cell formula",
+      "back": "E°cathode − E°anode."
+    },
+    {
+      "id": "chemistry-voltaic-cells-fc6",
+      "front": "E° of the standard hydrogen electrode",
+      "back": "0.00 V."
+    },
+    {
+      "id": "chemistry-voltaic-cells-fc7",
+      "front": "Spontaneous cell reaction",
+      "back": "E°cell is positive."
+    },
+    {
+      "id": "chemistry-voltaic-cells-fc8",
+      "front": "Galvanising",
+      "back": "Coating iron with zinc to prevent rusting."
+    },
+    {
+      "id": "chemistry-voltaic-cells-fc9",
+      "front": "Anode in a voltaic cell",
+      "back": "Negative electrode; oxidation."
+    },
+    {
+      "id": "chemistry-voltaic-cells-fc10",
+      "front": "Function of the salt bridge",
+      "back": "Completes the circuit and balances charges."
+    },
+    {
+      "id": "chemistry-voltaic-cells-fc11",
+      "front": "Conditions for rusting",
+      "back": "Water and oxygen."
+    }
+  ],
+  "questions": [
+    {
+      "text": "In a voltaic cell, oxidation occurs at the:",
+      "options": {
+        "A": "cathode",
+        "B": "anode",
+        "C": "salt bridge",
+        "D": "voltmeter"
+      },
+      "answer": "B",
+      "explanation": "An Ox: anode–oxidation.",
+      "id": "chemistry-voltaic-cells-q1"
+    },
+    {
+      "text": "E°(Ag⁺/Ag) = +0.80 V and E°(Cu²⁺/Cu) = +0.34 V. E°cell for a Cu–Ag cell is:",
+      "options": {
+        "A": "1.14 V",
+        "B": "−0.46 V",
+        "C": "0.46 V",
+        "D": "0.80 V"
+      },
+      "answer": "C",
+      "explanation": "Ag is the cathode: 0.80 − 0.34 = 0.46 V.",
+      "id": "chemistry-voltaic-cells-q2"
+    },
+    {
+      "text": "In a Zn–Cu cell, electrons flow through the external wire from:",
+      "options": {
+        "A": "Zn to Cu",
+        "B": "Cu to Zn",
+        "C": "the salt bridge",
+        "D": "neither"
+      },
+      "answer": "A",
+      "explanation": "Zinc is oxidized and releases electrons.",
+      "id": "chemistry-voltaic-cells-q3"
+    },
+    {
+      "text": "Which is a rechargeable battery?",
+      "options": {
+        "A": "Zinc–carbon dry cell",
+        "B": "Alkaline cell",
+        "C": "Mercury button cell",
+        "D": "Lead–acid battery"
+      },
+      "answer": "D",
+      "explanation": "Lead–acid cells are secondary cells.",
+      "id": "chemistry-voltaic-cells-q4"
+    },
+    {
+      "text": "Iron can be protected from rusting by attaching a block of:",
+      "options": {
+        "A": "copper",
+        "B": "magnesium",
+        "C": "silver",
+        "D": "lead"
+      },
+      "answer": "B",
+      "explanation": "Magnesium is more reactive and corrodes instead (sacrificial protection).",
+      "id": "chemistry-voltaic-cells-q5"
+    },
+    {
+      "text": "In a Zn–Cu cell, electrons flow:",
+      "options": {
+        "A": "from Cu to Zn",
+        "B": "through the salt bridge",
+        "C": "in both directions",
+        "D": "from Zn to Cu"
+      },
+      "answer": "D",
+      "explanation": "Anode to cathode.",
+      "id": "chemistry-voltaic-cells-q6"
+    },
+    {
+      "text": "E°cell for Zn (−0.76 V) and Cu (+0.34 V) is:",
+      "options": {
+        "A": "0.42 V",
+        "B": "−1.10 V",
+        "C": "1.10 V",
+        "D": "0.34 V"
+      },
+      "answer": "C",
+      "explanation": "0.34 + 0.76.",
+      "id": "chemistry-voltaic-cells-q7"
+    },
+    {
+      "text": "A positive E°cell means the reaction is:",
+      "options": {
+        "A": "non-spontaneous",
+        "B": "spontaneous",
+        "C": "at equilibrium",
+        "D": "endothermic"
+      },
+      "answer": "B",
+      "explanation": "Spontaneous.",
+      "id": "chemistry-voltaic-cells-q8"
+    },
+    {
+      "text": "Which metal gives sacrificial protection to iron?",
+      "options": {
+        "A": "Copper",
+        "B": "Silver",
+        "C": "Lead",
+        "D": "Zinc"
+      },
+      "answer": "D",
+      "explanation": "More reactive.",
+      "id": "chemistry-voltaic-cells-q9"
+    },
+    {
+      "text": "A car battery is a:",
+      "options": {
+        "A": "lead–acid secondary cell",
+        "B": "primary cell",
+        "C": "fuel cell",
+        "D": "dry cell"
+      },
+      "answer": "A",
+      "explanation": "Rechargeable.",
+      "id": "chemistry-voltaic-cells-q10"
+    },
+    {
+      "text": "Iron does not rust in:",
+      "options": {
+        "A": "moist air",
+        "B": "salt water",
+        "C": "dry air",
+        "D": "rain"
+      },
+      "answer": "C",
+      "explanation": "Needs water.",
+      "id": "chemistry-voltaic-cells-q11"
+    },
+    {
+      "id": "chemistry-voltaic-cells-q12",
+      "text": "Which of the following statements correctly distinguishes between primary and secondary cells?",
+      "options": {
+        "A": "Primary cells can be recharged, while secondary cells cannot",
+        "B": "Secondary cells convert chemical energy into electrical energy only once",
+        "C": "Primary cells are for single-use, while secondary cells can be recharged",
+        "D": "Both types of cells are rechargeable"
+      },
+      "answer": "C",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-voltaic-cells-q13",
+      "text": "In a galvanic cell, why does oxidation occur at the anode?",
+      "options": {
+        "A": "Because the anode is always negatively charged in electrochemical cell",
+        "B": "Because electrons are sources from anode and enter to cathode",
+        "C": "Because reduction can only happen at the cathode",
+        "D": "Because the anode gains electrons"
+      },
+      "answer": "B",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-voltaic-cells-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-model-2017-oeb-q74.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-voltaic-cells-q15",
+      "text": "Which of the following describes the net reaction that occurs in the cell\nCd | Cd²⁺ (1 M) ‖ Cu²⁺ (1 M) | Cu ?",
+      "options": {
+        "A": "Cu + Cd²⁺ → Cu²⁺ + Cd",
+        "B": "Cu²⁺ + Cd²⁺ → Cu + Cd",
+        "C": "Cu²⁺ + Cd → Cu + Cd²⁺",
+        "D": "2Cu + Cd²⁺ → 2Cu⁺ + Cd"
+      },
+      "answer": "C",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-voltaic-cells-q16",
+      "text": "Consider the following standard reduction potentials: • X2+(aq) + 2e- → X(s), E° = -0.50 V • Y2+(aq) + 2e- → Y(s), E° = -0.20 V Which of the following statements is TRUE based on these potentials?",
+      "options": {
+        "A": "Y(s) is a stronger reducing agent than X(s).",
+        "B": "X2+(aq) is a stronger oxidizing agent than Y2+(aq).",
+        "C": "The reaction Y(s) + X2+(aq) → Y2+(aq) + X(s) is spontaneous.",
+        "D": "X(s) can reduce Y2+(aq)."
+      },
+      "answer": "D",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-voltaic-cells-q17",
+      "text": "Which of the following describes an inert electrode in the context of electrolysis?",
+      "options": {
+        "A": "An electrode that actively participates in the redox reactions.",
+        "B": "An electrode that is consumed during the electrolytic process.",
+        "C": "An electrode that serves merely as a surface for electron transfer.",
+        "D": "An electrode made exclusively of platinum."
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-voltaic-cells-q18",
+      "text": "On electrolysis of dilute sulphuric acid using platinum (Pt) electrode, the product obtained at cathode will be:",
+      "options": {
+        "A": "Hydrogen gas",
+        "B": "Oxygen gas",
+        "C": "H2S gas",
+        "D": "SO2 gas"
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-voltaic-cells-q19",
+      "text": "In the external circuit of a functioning voltaic cell, electrons flow from:",
+      "options": {
+        "A": "Cathode to anode",
+        "B": "Salt bridge to electrode",
+        "C": "Positive terminal to negative terminal",
+        "D": "Anode to cathode"
+      },
+      "answer": "D",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-voltaic-cells-q20",
+      "text": "Given standard reduction potentials E°(Zn2+/Zn) = −0.76 V and E°(Cu2+/Cu) = +0.34 V, which statement is correct for a Zinc-Copper cell?",
+      "options": {
+        "A": "Cu will be oxidized and act as anode.",
+        "B": "Zn will be reduced and act as cathode.",
+        "C": "No reaction will occur at all.",
+        "D": "Zn will be oxidized and Cu reduced."
+      },
+      "answer": "D",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-voltaic-cells-q21",
+      "text": "You have two copper electrodes in separate beakers: one with [Cu2+] = 0.01 M and the other with [Cu2+] = 1.0 M. If you connect the electrodes to form a concentration cell, which way will electrons flow spontaneously?",
+      "options": {
+        "A": "From the 1.0 M electrode to the 0.01 M electrode.",
+        "B": "From the 0.01 M electrode to the 1.0 M electrode.",
+        "C": "No electron flow because both electrodes are Cu.",
+        "D": "Electrons will oscillate back and forth with no net flow."
+      },
+      "answer": "B",
+      "explanation": "In a concentration cell the dilute side is the anode (Cu → Cu²⁺ raises its concentration) and the concentrated side is the cathode. Electrons flow from the 0.01 M electrode to the 1.0 M electrode.",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-voltaic-cells-q22",
+      "text": "What is the main difference between a fuel cell and a battery?",
+      "options": {
+        "A": "Fuel cells require a continuous supply of electricity.",
+        "B": "Fuel cells are less efficient than batteries.",
+        "C": "Fuel cells produce less pollution than batteries.",
+        "D": "Fuel cells are galvanic while batteries are electrolytic."
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

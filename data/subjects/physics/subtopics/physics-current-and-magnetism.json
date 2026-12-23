@@ -1,0 +1,332 @@
+{
+  "id": "physics-current-and-magnetism",
+  "summary": "The magnetic field of a current: straight wires, coils and solenoids, electromagnets and their uses.",
+  "keyPoints": [
+    "A current-carrying wire produces a magnetic field (Oersted's discovery).",
+    "Around a straight wire the field lines are circles; their direction is given by the right-hand grip rule.",
+    "Field of a straight wire: B = μ₀I ÷ (2πr); inside a long solenoid: B = μ₀nI.",
+    "A solenoid's field is like a bar magnet's; an iron core makes it much stronger.",
+    "Electromagnets are used in electric bells, relays, cranes, loudspeakers and MRI machines."
+  ],
+  "notes": [
+    {
+      "heading": "Field of a straight wire",
+      "body": "Grip the wire with the right hand, thumb along the current; the fingers curl in the direction of the field. The field gets weaker further from the wire: B = μ₀I/(2πr), μ₀ = 4π × 10⁻⁷ T·m/A."
+    },
+    {
+      "heading": "Solenoids",
+      "body": "A coil of many turns gives a strong, nearly uniform field inside: B = μ₀nI, where n is turns per metre. To find the N pole: curl right-hand fingers in the direction of the current; the thumb points to N.\n\nStrength increases with more turns, more current, and a soft iron core."
+    },
+    {
+      "heading": "Uses of electromagnets",
+      "body": "• Electric bell: the electromagnet pulls the hammer, which breaks the circuit, so it springs back, and repeats.\n• Relay: a small current switches a large one (car starter motors).\n• Scrapyard crane: lifts iron and releases it when switched off.\n• Loudspeakers, MRI scanners and maglev trains."
+    },
+    {
+      "heading": "Field strength formulas and rules",
+      "body": "**Oersted (1820)**: a current-carrying wire deflects a compass → **electric currents produce magnetic fields**.\n\n**Straight wire**: concentric circles around the wire; direction by the **right-hand grip rule** (thumb along current, fingers curl in field direction). Field strength **B = μ₀I/(2πr)** — weaker further away. μ₀ = 4π × 10⁻⁷ T·m/A.\nExample: 10 A at 5 cm → B = 4π × 10⁻⁷ × 10/(2π × 0.05) = **4 × 10⁻⁵ T** (similar to Earth's field).\n\n**Circular coil**: B = μ₀NI/(2r) at the centre.\n\n**Solenoid** (long coil): field like a **bar magnet** — uniform inside, **B = μ₀nI** (n = turns per metre). Find the N-pole with the right-hand grip rule (fingers along current → thumb points to N) or look at the end: current **anticlockwise = N**, clockwise = S.\n\n**Increasing an electromagnet's strength**: more **current**, more **turns**, and a **soft iron core** (multiplies B hundreds of times).\n\n**Parallel wires**: currents in the **same direction attract**; opposite directions repel. This defines the ampere."
+    },
+    {
+      "heading": "Applications of electromagnets",
+      "body": "- **Electric bell**: current magnetises the electromagnet → attracts the armature → hammer strikes the gong → contact breaks → armature springs back → repeat.\n- **Relay**: a small current in one circuit switches a large current in another (car starter motors, automatic switching, protecting control circuits).\n- **Circuit breaker**: excess current makes the electromagnet strong enough to pull open the contacts.\n- **Lifting electromagnets** in scrapyards and steel works (iron can be released by switching off).\n- **Loudspeakers and microphones**.\n- **Magnetic locks**, maglev trains, MRI scanners, particle accelerators.\n- **Recording heads**, hard disk drives.\n- **Reed switches** and security alarms."
+    },
+    {
+      "heading": "Calculating fields of wires, loops and solenoids",
+      "body": "**Long straight wire**: **B = µ₀I/(2πr)**, with **µ₀ = 4π × 10⁻⁷ T·m/A**. Field lines are **concentric circles**; the direction is given by the **right-hand grip rule** (thumb along the current, fingers curl the way of the field).\n- Example: 10 A at 5 cm: B = 4π × 10⁻⁷ × 10/(2π × 0.05) = **4 × 10⁻⁵ T** (comparable to Earth's field — why a compass near a wire deflects).\n- Doubling the distance halves B.\n\n**Centre of a flat circular coil** of N turns, radius R: **B = µ₀NI/(2R)**.\n- Example: 50 turns, radius 0.1 m, 2 A: B = 4π × 10⁻⁷ × 50 × 2/0.2 ≈ **6.3 × 10⁻⁴ T**.\n\n**Long solenoid**: **B = µ₀nI** (n = turns per metre) — uniform inside, like a bar magnet outside.\n- Example: 1 000 turns over 0.5 m (n = 2 000/m), 3 A: B = 4π × 10⁻⁷ × 2 000 × 3 ≈ **7.5 × 10⁻³ T**.\n- With a soft iron core, B is multiplied by the relative permeability (hundreds to thousands of times).\n\n**Increasing an electromagnet's strength**: more turns, more current, a soft iron core, turns closer together.\n\n**Pole rule for solenoids**: looking at an end, if the current flows **anticlockwise** it is a **north** pole; clockwise → south pole.\n\n**Force between parallel wires**: currents in the **same** direction **attract**; opposite directions **repel**. This was used to define the ampere."
+    },
+    {
+      "heading": "Electromagnetic devices: relay, bell and loudspeaker",
+      "body": "**Electric bell**: pressing the switch completes the circuit → the electromagnet attracts the soft-iron armature → the hammer strikes the gong → the armature movement breaks the contact → the electromagnet switches off → a spring pulls the armature back → the contact is remade → the cycle repeats rapidly, ringing the bell.\n\n**Relay**: a small current in one circuit switches a **large current** in another circuit safely. Current in the coil magnetises the core, which attracts an iron armature that closes (or opens) the contacts of the second circuit.\n- Uses: car starter motors (a small ignition-key current switches the hundreds of amps for the starter), automatic street lighting with an LDR, alarm systems, and control of high-voltage machinery by low-voltage circuits.\n\n**Circuit breaker**: excess current makes an electromagnet strong enough to pull an iron catch, releasing a spring that opens the contacts; it can be reset by hand.\n\n**Loudspeaker**: an alternating current from the amplifier flows through a coil attached to a paper or plastic cone, placed in the field of a permanent magnet. The force on the coil (F = BIL) changes direction with the current, so the cone vibrates at the frequency of the signal, producing sound waves.\n\n**Magnetic levitation (maglev) trains** and **MRI scanners** use powerful electromagnets (often superconducting).\n\n**Scrapyard cranes** use large electromagnets to lift steel and iron that can be dropped by switching off the current.\n\n**Magnetic recording**: older tape recorders and computer hard drives store data as patterns of magnetised regions."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Straight wire",
+      "formula": "B = μ₀I ÷ 2πr",
+      "where": "μ₀ = 4π × 10⁻⁷ T·m/A"
+    },
+    {
+      "name": "Solenoid",
+      "formula": "B = μ₀nI",
+      "where": "n = turns per metre"
+    }
+  ],
+  "examples": [
+    {
+      "question": "A solenoid 0.5 m long has 1 000 turns and carries 2 A. Find the magnetic field inside it.",
+      "solution": "n = 1 000/0.5 = 2 000 turns/m. B = μ₀nI = 4π × 10⁻⁷ × 2 000 × 2 ≈ 5.0 × 10⁻³ T."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-current-and-magnetism-fc1",
+      "front": "Who discovered that a current produces a magnetic field?",
+      "back": "Hans Christian Oersted."
+    },
+    {
+      "id": "physics-current-and-magnetism-fc2",
+      "front": "Shape of field around a straight wire",
+      "back": "Concentric circles."
+    },
+    {
+      "id": "physics-current-and-magnetism-fc3",
+      "front": "Right-hand grip rule (wire)",
+      "back": "Thumb along current, fingers show field direction."
+    },
+    {
+      "id": "physics-current-and-magnetism-fc4",
+      "front": "Field of a long straight wire",
+      "back": "B = μ₀I ÷ 2πr."
+    },
+    {
+      "id": "physics-current-and-magnetism-fc5",
+      "front": "Field inside a solenoid",
+      "back": "B = μ₀nI."
+    },
+    {
+      "id": "physics-current-and-magnetism-fc6",
+      "front": "Three ways to strengthen an electromagnet",
+      "back": "More turns, more current, soft iron core."
+    },
+    {
+      "id": "physics-current-and-magnetism-fc7",
+      "front": "What is a relay?",
+      "back": "An electromagnetic switch: a small current controls a larger circuit."
+    },
+    {
+      "id": "physics-current-and-magnetism-fc8",
+      "front": "Who discovered that currents produce magnetic fields",
+      "back": "Hans Christian Oersted (1820)."
+    },
+    {
+      "id": "physics-current-and-magnetism-fc9",
+      "front": "Field around a straight wire",
+      "back": "B = μ₀I/(2πr), circular field lines."
+    },
+    {
+      "id": "physics-current-and-magnetism-fc10",
+      "front": "Ways to strengthen an electromagnet",
+      "back": "More current, more turns, soft iron core."
+    },
+    {
+      "id": "physics-current-and-magnetism-fc11",
+      "front": "Parallel currents in the same direction",
+      "back": "Attract."
+    }
+  ],
+  "questions": [
+    {
+      "text": "What is the shape of the magnetic field around a long straight current-carrying wire?",
+      "options": {
+        "A": "Straight lines along the wire",
+        "B": "Ellipses",
+        "C": "Concentric circles",
+        "D": "Radial lines"
+      },
+      "answer": "C",
+      "explanation": "The field lines are circles centred on the wire.",
+      "id": "physics-current-and-magnetism-q1"
+    },
+    {
+      "text": "The field 2 cm from a wire is B. At 4 cm it is:",
+      "options": {
+        "A": "B/2",
+        "B": "2B",
+        "C": "B/4",
+        "D": "4B"
+      },
+      "answer": "A",
+      "explanation": "B ∝ 1/r.",
+      "id": "physics-current-and-magnetism-q2"
+    },
+    {
+      "text": "Which change does NOT make an electromagnet stronger?",
+      "options": {
+        "A": "More turns",
+        "B": "Using thinner insulation on the wire",
+        "C": "Larger current",
+        "D": "Adding a soft iron core"
+      },
+      "answer": "B",
+      "explanation": "Insulation thickness does not affect the field.",
+      "id": "physics-current-and-magnetism-q3"
+    },
+    {
+      "text": "The field inside a long solenoid depends on:",
+      "options": {
+        "A": "length of the wire only",
+        "B": "the colour of the wire",
+        "C": "the solenoid's mass",
+        "D": "turns per metre and current"
+      },
+      "answer": "D",
+      "explanation": "B = μ₀nI.",
+      "id": "physics-current-and-magnetism-q4"
+    },
+    {
+      "text": "A relay is used to:",
+      "options": {
+        "A": "let a small current switch a large current",
+        "B": "store charge",
+        "C": "measure voltage",
+        "D": "convert AC to DC"
+      },
+      "answer": "A",
+      "explanation": "The small current energises an electromagnet that closes the large circuit's contacts.",
+      "id": "physics-current-and-magnetism-q5"
+    },
+    {
+      "text": "The magnetic field around a straight current-carrying wire is:",
+      "options": {
+        "A": "concentric circles",
+        "B": "straight lines",
+        "C": "zero",
+        "D": "radial"
+      },
+      "answer": "A",
+      "explanation": "Circles.",
+      "id": "physics-current-and-magnetism-q6"
+    },
+    {
+      "text": "If the current in a wire doubles, the field at the same point:",
+      "options": {
+        "A": "halves",
+        "B": "doubles",
+        "C": "quadruples",
+        "D": "is unchanged"
+      },
+      "answer": "B",
+      "explanation": "B ∝ I.",
+      "id": "physics-current-and-magnetism-q7"
+    },
+    {
+      "text": "A soft iron core in a solenoid:",
+      "options": {
+        "A": "weakens the field",
+        "B": "reverses the field",
+        "C": "stops the current",
+        "D": "strengthens the field"
+      },
+      "answer": "D",
+      "explanation": "Magnetic material.",
+      "id": "physics-current-and-magnetism-q8"
+    },
+    {
+      "text": "A relay allows:",
+      "options": {
+        "A": "a small current to switch a large current",
+        "B": "AC to become DC",
+        "C": "voltage to increase",
+        "D": "magnets to lose power"
+      },
+      "answer": "A",
+      "explanation": "Switch.",
+      "id": "physics-current-and-magnetism-q9"
+    },
+    {
+      "text": "Two parallel wires carrying currents in opposite directions:",
+      "options": {
+        "A": "attract",
+        "B": "repel",
+        "C": "have no force",
+        "D": "rotate"
+      },
+      "answer": "B",
+      "explanation": "Opposite repel.",
+      "id": "physics-current-and-magnetism-q10"
+    },
+    {
+      "text": "Looking at the end of a solenoid, the current flows anticlockwise. That end is a:",
+      "options": {
+        "A": "south pole",
+        "B": "neutral point",
+        "C": "north pole",
+        "D": "no pole"
+      },
+      "answer": "C",
+      "explanation": "Anticlockwise = N.",
+      "id": "physics-current-and-magnetism-q11"
+    },
+    {
+      "id": "physics-current-and-magnetism-q12",
+      "text": "Two parallel wires 2.5 cm apart each carry 5 A in the same direction. What is the force per unit length?",
+      "options": {
+        "A": "4 × 10⁻⁶ N/m, repulsive",
+        "B": "8 × 10⁻⁵ N/m, repulsive",
+        "C": "2 × 10⁻⁴ N/m, attractive",
+        "D": "5 × 10⁻⁶ N/m, attractive"
+      },
+      "answer": "C",
+      "explanation": "F/L = μ₀I²/(2πd) = 2 × 10⁻⁷ × 25/0.025.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-current-and-magnetism-q13",
+      "text": "Two parallel copper wires are 1 cm apart and lightning sends 10 000 A along each. What is the force per unit length?",
+      "options": {
+        "A": "1000 N/m",
+        "B": "200 N/m",
+        "C": "20 N/m",
+        "D": "2000 N/m"
+      },
+      "answer": "D",
+      "explanation": "2 × 10⁻⁷ × 10⁸/0.01 = 2000 N/m.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-current-and-magnetism-q14",
+      "text": "Two long wires (10 m) carry 2.0 A and 0.5 A in the same direction, 4.0 cm apart. What force does each exert on the other?",
+      "options": {
+        "A": "5 × 10⁻⁶ N",
+        "B": "5 × 10⁻⁵ N",
+        "C": "4 × 10⁻⁶ N",
+        "D": "5 × 10⁻⁷ N"
+      },
+      "answer": "B",
+      "explanation": "2 × 10⁻⁷ × 2 × 0.5 × 10/0.04 = 5 × 10⁻⁵ N.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-current-and-magnetism-q15",
+      "text": "Two parallel wires 150 mm apart carry 2.0 A and 5.0 A in the same direction. What is the force per unit length?",
+      "options": {
+        "A": "1.87 × 10⁻⁶ N/m",
+        "B": "1.3 × 10⁻⁴ N/m",
+        "C": "2.6 × 10⁻⁵ N/m",
+        "D": "1.3 × 10⁻⁵ N/m"
+      },
+      "answer": "D",
+      "explanation": "2 × 10⁻⁷ × 10/0.15 ≈ 1.3 × 10⁻⁵ N/m.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-current-and-magnetism-q16",
+      "text": "Which one of the following statement is correct about tangent galvanometer?",
+      "options": {
+        "A": "The current through a coil of the wire generates a magnetic field at the center of the coil",
+        "B": "It consists of a coil of insulated copper wire on a circular magnetic frame.",
+        "C": "The current is inversely proportional to the tangent of the angle of the needle's deflection.",
+        "D": "It is a device used to measure the electric current in terms of the electric field it produces."
+      },
+      "answer": "A",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-current-and-magnetism-q17",
+      "text": "A long straight conductor carries a current I upward. Which statement is NOT correct about the magnetic field produced by this current-carrying conductor?",
+      "options": {
+        "A": "Doubling the current through the conductor doubles the field strength.",
+        "B": "Reversing the current direction will reverse the direction of the magnetic field.",
+        "C": "The magnetic field encircles the conductor.",
+        "D": "The field strength is directly proportional to the distance from the conductor."
+      },
+      "answer": "D",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    }
+  ]
+}

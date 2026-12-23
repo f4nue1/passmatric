@@ -1,0 +1,288 @@
+{
+  "id": "mathematics-other-inequalities",
+  "summary": "Absolute-value inequalities and quadratic inequalities solved by factorising, sign charts and graphs.",
+  "keyPoints": [
+    "|x| < a (a > 0) means −a < x < a.",
+    "|x| > a means x < −a or x > a.",
+    "To solve a quadratic inequality, find the roots, then test the sign of the expression on each interval.",
+    "For a > 0, ax² + bx + c < 0 between the roots and > 0 outside the roots.",
+    "If Δ < 0 and a > 0, ax² + bx + c > 0 for all real x."
+  ],
+  "notes": [
+    {
+      "heading": "Sign chart",
+      "body": "x² − x − 6 ≤ 0 → (x − 3)(x + 2) ≤ 0. Roots −2 and 3. Sign: + on (−∞, −2), − on (−2, 3), + on (3, ∞). Solution: [−2, 3]."
+    },
+    {
+      "heading": "Absolute-value examples",
+      "body": ""
+    },
+    {
+      "heading": "Quadratic inequalities",
+      "body": "Steps:\n1. Move everything to one side: ax² + bx + c > 0.\n2. Find the **roots** (critical values).\n3. Use a **sign chart** or the shape of the parabola.\n\nFor a > 0 (U-shaped parabola) with roots r₁ < r₂:\n- (x − r₁)(x − r₂) **> 0** → x < r₁ **or** x > r₂ (outside the roots)\n- (x − r₁)(x − r₂) **< 0** → r₁ < x < r₂ (between the roots)\n\nExample: x² − x − 6 ≤ 0 → (x − 3)(x + 2) ≤ 0 → **−2 ≤ x ≤ 3**."
+    },
+    {
+      "heading": "Rational and absolute value inequalities",
+      "body": "**Rational**: (x − 1)/(x + 2) ≥ 0 → critical values x = 1 and x = −2 (excluded, denominator 0).\nSign chart: x < −2: (−)/(−) = + ✓; −2 < x < 1: − ✗; x > 1: + ✓.\nSolution: **x < −2 or x ≥ 1**. Never multiply both sides by an expression whose sign is unknown.\n\n**Absolute value**:\n- |2x − 1| < 5 → −5 < 2x − 1 < 5 → **−2 < x < 3**.\n- |x + 3| ≥ 4 → x + 3 ≤ −4 or x + 3 ≥ 4 → **x ≤ −7 or x ≥ 1**."
+    },
+    {
+      "heading": "Quadratic inequalities by graph and sign chart",
+      "body": "**Method 1 — graph**: For ax² + bx + c > 0, find the roots and sketch the parabola.\n- If a > 0 (opens up): the expression is **negative between** the roots and **positive outside** them.\n- If a < 0 (opens down): positive between, negative outside.\n\n**Example**: x² − x − 6 < 0 → (x − 3)(x + 2) < 0 → roots −2 and 3; upward parabola is below the axis between the roots → **−2 < x < 3**.\n\n**Example**: x² − 4x ≥ 0 → x(x − 4) ≥ 0 → **x ≤ 0 or x ≥ 4**.\n\n**Method 2 — sign chart**: mark the critical values on a number line, test one value in each interval, and keep the intervals with the correct sign.\n\n**Example**: −x² + 2x + 8 ≤ 0. Multiply by −1 (flip): x² − 2x − 8 ≥ 0 → (x − 4)(x + 2) ≥ 0 → **x ≤ −2 or x ≥ 4**.\n\n**No real roots**: if Δ < 0 and a > 0, the expression is always positive. So x² + 2x + 5 > 0 for **all real x**, and x² + 2x + 5 < 0 has **no solution**.\n\n**Perfect squares**: (x − 3)² > 0 is true for all x except x = 3; (x − 3)² ≤ 0 only at x = 3.\n\n**Application**: a ball's height is h = 20t − 5t². When is it above 15 m? 20t − 5t² > 15 → t² − 4t + 3 < 0 → (t − 1)(t − 3) < 0 → **1 < t < 3** seconds.\n\n**Range of a parameter**: for which k is x² + kx + 4 > 0 for all x? Need Δ < 0: k² − 16 < 0 → **−4 < k < 4**."
+    },
+    {
+      "heading": "Absolute value and rational inequalities in practice",
+      "body": "**Absolute value rules** (a > 0):\n- |x| < a ⟺ −a < x < a (inside — 'and').\n- |x| > a ⟺ x < −a or x > a (outside — 'or').\n\n**Examples**:\n- |2x − 1| ≤ 5 → −5 ≤ 2x − 1 ≤ 5 → −4 ≤ 2x ≤ 6 → **−2 ≤ x ≤ 3**.\n- |x + 3| > 4 → x + 3 < −4 or x + 3 > 4 → **x < −7 or x > 1**.\n- |x − 2| < −1 → **no solution** (absolute value is never negative).\n- |x − 2| > −1 → **all real numbers**.\n\n**Geometric meaning**: |x − a| < r means 'x is within r of a'. |x − 5| < 2 is the interval (3, 7).\n\n**Rational inequalities** — never multiply both sides by an expression whose sign is unknown. Instead:\n1. Move everything to one side so the other side is 0.\n2. Combine into a single fraction.\n3. Find critical values (zeros of numerator **and** denominator).\n4. Make a sign chart. Denominator zeros are **always excluded**.\n\n**Example**: (x + 1)/(x − 2) ≥ 0. Critical values −1 and 2.\n- x < −1: (−)/(−) = + ✓\n- −1 < x < 2: (+)/(−) = − ✗\n- x > 2: (+)/(+) = + ✓\nAnswer: **x ≤ −1 or x > 2** (−1 included as it gives 0; 2 excluded).\n\n**Example**: 3/(x − 1) < 1 → 3/(x − 1) − 1 < 0 → (4 − x)/(x − 1) < 0 → critical 1 and 4 → **x < 1 or x > 4**.\n\n**Trap**: solving 3/(x − 1) < 1 by multiplying to get 3 < x − 1 gives only x > 4 and misses x < 1."
+    }
+  ],
+  "examples": [
+    {
+      "question": "Solve x² > 4x.",
+      "solution": "x² − 4x > 0 → x(x − 4) > 0 → x < 0 or x > 4."
+    },
+    {
+      "question": "Solve (x + 3)/(x − 1) < 0.",
+      "solution": "Critical values −3 and 1. Between them the expression is negative: −3 < x < 1."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-other-inequalities-fc1",
+      "front": "|x| < a means",
+      "back": "−a < x < a."
+    },
+    {
+      "id": "mathematics-other-inequalities-fc2",
+      "front": "|x| > a means",
+      "back": "x < −a or x > a."
+    },
+    {
+      "id": "mathematics-other-inequalities-fc3",
+      "front": "Where is x² − 4 < 0?",
+      "back": "−2 < x < 2."
+    },
+    {
+      "id": "mathematics-other-inequalities-fc4",
+      "front": "Where is (x − 1)(x − 5) > 0?",
+      "back": "x < 1 or x > 5."
+    },
+    {
+      "id": "mathematics-other-inequalities-fc5",
+      "front": "Is x² + 1 > 0 true for all x?",
+      "back": "Yes, Δ < 0 and a > 0."
+    },
+    {
+      "id": "mathematics-other-inequalities-fc6",
+      "front": "Sign chart",
+      "back": "A table showing where an expression is positive or negative."
+    },
+    {
+      "id": "mathematics-other-inequalities-fc7",
+      "front": "(x − a)(x − b) < 0 with a < b",
+      "back": "a < x < b."
+    },
+    {
+      "id": "mathematics-other-inequalities-fc8",
+      "front": "(x − a)(x − b) > 0 with a < b",
+      "back": "x < a or x > b."
+    },
+    {
+      "id": "mathematics-other-inequalities-fc9",
+      "front": "|x| ≥ a",
+      "back": "x ≤ −a or x ≥ a."
+    },
+    {
+      "id": "mathematics-other-inequalities-fc10",
+      "front": "Rational inequality: denominator zero",
+      "back": "Excluded from the solution."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Solve |x − 3| < 4.",
+      "options": {
+        "A": "−1 < x < 7",
+        "B": "x < 7",
+        "C": "x > −1",
+        "D": "x < −1 or x > 7"
+      },
+      "answer": "A",
+      "explanation": "−4 < x − 3 < 4.",
+      "id": "mathematics-other-inequalities-q1"
+    },
+    {
+      "text": "Solve x² − 5x + 4 > 0.",
+      "options": {
+        "A": "1 < x < 4",
+        "B": "x > 4 only",
+        "C": "x < 1 or x > 4",
+        "D": "all real x"
+      },
+      "answer": "C",
+      "explanation": "Outside the roots 1 and 4.",
+      "id": "mathematics-other-inequalities-q2"
+    },
+    {
+      "text": "Solve |3x| ≥ 9.",
+      "options": {
+        "A": "−3 ≤ x ≤ 3",
+        "B": "x ≤ −3 or x ≥ 3",
+        "C": "x ≥ 3 only",
+        "D": "x ≤ 3"
+      },
+      "answer": "B",
+      "explanation": "|x| ≥ 3.",
+      "id": "mathematics-other-inequalities-q3"
+    },
+    {
+      "text": "The solution of x² ≤ 9 is:",
+      "options": {
+        "A": "x ≤ 3",
+        "B": "x ≥ −3",
+        "C": "x ≤ −3 or x ≥ 3",
+        "D": "−3 ≤ x ≤ 3"
+      },
+      "answer": "D",
+      "explanation": "Between the roots.",
+      "id": "mathematics-other-inequalities-q4"
+    },
+    {
+      "text": "For which values of x is x² + 2x + 5 < 0?",
+      "options": {
+        "A": "No real x",
+        "B": "All x",
+        "C": "x > 0",
+        "D": "x < −1"
+      },
+      "answer": "A",
+      "explanation": "Δ = 4 − 20 < 0 and a > 0, so it is always positive.",
+      "id": "mathematics-other-inequalities-q5"
+    },
+    {
+      "text": "Solve x² − 9 < 0.",
+      "options": {
+        "A": "−3 < x < 3",
+        "B": "x < 3",
+        "C": "x < −3 or x > 3",
+        "D": "x > 3"
+      },
+      "answer": "A",
+      "explanation": "Between roots.",
+      "id": "mathematics-other-inequalities-q6"
+    },
+    {
+      "text": "Solve (x − 2)(x + 5) ≥ 0.",
+      "options": {
+        "A": "−5 ≤ x ≤ 2",
+        "B": "x ≥ 2",
+        "C": "x ≤ −5",
+        "D": "x ≤ −5 or x ≥ 2"
+      },
+      "answer": "D",
+      "explanation": "Outside.",
+      "id": "mathematics-other-inequalities-q7"
+    },
+    {
+      "text": "Solve |x − 4| ≤ 2.",
+      "options": {
+        "A": "x ≤ 6",
+        "B": "x ≥ 2",
+        "C": "2 ≤ x ≤ 6",
+        "D": "x ≤ 2 or x ≥ 6"
+      },
+      "answer": "C",
+      "explanation": "−2 ≤ x − 4 ≤ 2.",
+      "id": "mathematics-other-inequalities-q8"
+    },
+    {
+      "text": "Solve x/(x − 3) > 0.",
+      "options": {
+        "A": "x < 0 or x > 3",
+        "B": "0 < x < 3",
+        "C": "x > 3",
+        "D": "x > 0"
+      },
+      "answer": "A",
+      "explanation": "Sign chart.",
+      "id": "mathematics-other-inequalities-q9"
+    },
+    {
+      "text": "Solve x² + 1 > 0.",
+      "options": {
+        "A": "No solution",
+        "B": "All real numbers",
+        "C": "x > 1",
+        "D": "x > −1"
+      },
+      "answer": "B",
+      "explanation": "Always positive.",
+      "id": "mathematics-other-inequalities-q10"
+    },
+    {
+      "id": "mathematics-other-inequalities-q11",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q31.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "−2x² + 3x + 5 ≤ 0 ⇔ 2x² − 3x − 5 ≥ 0 ⇔ (2x − 5)(x + 1) ≥ 0, so x ≤ −1 or x ≥ 5/2. (The worksheet key leaves this answer blank.)",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-other-inequalities-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q42.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-other-inequalities-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q43.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-other-inequalities-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q7.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-other-inequalities-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q5.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

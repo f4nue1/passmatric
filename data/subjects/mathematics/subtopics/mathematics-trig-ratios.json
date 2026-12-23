@@ -1,0 +1,756 @@
+{
+  "id": "mathematics-trig-ratios",
+  "summary": "Right-angled triangles, Pythagoras' theorem, sine, cosine and tangent ratios, special angles, and angles of elevation and depression.",
+  "keyPoints": [
+    "Pythagoras: in a right triangle, a² + b² = c² (c is the hypotenuse).",
+    "SOH CAH TOA: sin θ = opposite/hypotenuse, cos θ = adjacent/hypotenuse, tan θ = opposite/adjacent.",
+    "Special values: sin 30° = ½, cos 30° = √3/2, tan 45° = 1, sin 60° = √3/2, cos 60° = ½.",
+    "sin θ = cos(90° − θ); tan θ = sin θ / cos θ.",
+    "Angle of elevation is measured up from the horizontal; angle of depression down from the horizontal."
+  ],
+  "notes": [
+    {
+      "heading": "Special triangles",
+      "body": "45°-45°-90°: sides 1 : 1 : √2. 30°-60°-90°: sides 1 : √3 : 2 (opposite 30°, 60°, 90°)."
+    },
+    {
+      "heading": "Problem example",
+      "body": "From 50 m from a tower, the angle of elevation to its top is 30°. Height = 50 tan 30° = 50/√3 ≈ 28.9 m."
+    },
+    {
+      "heading": "SOH CAH TOA and special angles",
+      "body": "In a right triangle with angle θ:\n- sin θ = opposite/hypotenuse\n- cos θ = adjacent/hypotenuse\n- tan θ = opposite/adjacent\n\nSpecial values:\n- sin 30° = 1/2, cos 30° = √3/2, tan 30° = 1/√3\n- sin 45° = cos 45° = √2/2, tan 45° = 1\n- sin 60° = √3/2, cos 60° = 1/2, tan 60° = √3\n- sin 0° = 0, cos 0° = 1; sin 90° = 1, cos 90° = 0, tan 90° undefined\n\n**Complementary angles**: sin θ = cos(90° − θ); tan θ = 1/tan(90° − θ)."
+    },
+    {
+      "heading": "Angles of elevation and depression; sine and cosine rules",
+      "body": "- **Angle of elevation**: measured **up** from the horizontal.\n- **Angle of depression**: measured **down** from the horizontal (equal to the angle of elevation from the other point — alternate angles).\n\nExample: from 50 m away, the angle of elevation of a tower top is 30° → height = 50 tan 30° = 50/√3 ≈ **28.9 m**.\n\n**Any triangle**:\n- **Sine rule**: a/sin A = b/sin B = c/sin C.\n- **Cosine rule**: a² = b² + c² − 2bc cos A.\n- **Area** = ½ ab sin C."
+    },
+    {
+      "heading": "Exact values and solving right triangles",
+      "body": "In a right triangle with angle θ: **sin θ = opp/hyp**, **cos θ = adj/hyp**, **tan θ = opp/adj** (SOH CAH TOA). Also tan θ = sin θ/cos θ and sin²θ + cos²θ = 1.\n\n**Exact values** (from the 45-45-90 triangle with sides 1, 1, √2 and the 30-60-90 triangle with sides 1, √3, 2):\n- sin 30° = ½, cos 30° = √3/2, tan 30° = 1/√3 = √3/3.\n- sin 45° = cos 45° = √2/2, tan 45° = 1.\n- sin 60° = √3/2, cos 60° = ½, tan 60° = √3.\n- sin 0° = 0, cos 0° = 1; sin 90° = 1, cos 90° = 0, tan 90° undefined.\n\n**Complementary angles**: sin θ = cos(90° − θ). sin 20° = cos 70°.\n\n**Solving a right triangle** (find all sides and angles):\n- Given angle 35° and hypotenuse 12: opposite = 12 sin 35° ≈ 6.88; adjacent = 12 cos 35° ≈ 9.83; other angle 55°.\n- Given legs 5 and 12: hypotenuse 13 (Pythagoras); angle = tan⁻¹(5/12) ≈ 22.6°.\n\n**Finding other ratios from one**: if sin θ = 3/5 (θ acute), draw a 3-4-5 triangle → cos θ = 4/5, tan θ = 3/4.\n\n**Pythagorean triples to recognise**: 3-4-5, 5-12-13, 8-15-17, 7-24-25 and their multiples (6-8-10, 9-12-15).\n\n**Exam tip**: make sure your calculator is in **degree** mode for degree questions."
+    },
+    {
+      "heading": "Elevation, depression and bearings problems",
+      "body": "**Angle of elevation**: measured **up** from the horizontal to the object. **Angle of depression**: measured **down** from the horizontal. The angle of depression from A to B equals the angle of elevation from B to A (alternate angles).\n\n**Example 1**: from 40 m away, the angle of elevation of the top of a tower is 60°. Height = 40 tan 60° = 40√3 ≈ **69.3 m**.\n\n**Example 2**: from a cliff 100 m high, the angle of depression of a boat is 30°. Distance from the cliff base = 100/tan 30° = 100√3 ≈ **173 m**.\n\n**Example 3 (two angles)**: the angle of elevation of a tower top is 30° from point A and 60° from point B, 20 m closer. Let h be the height and x the distance from B: h = x tan 60° = x√3 and h = (x + 20) tan 30° = (x + 20)/√3. So 3x = x + 20 → x = 10, h = **10√3 ≈ 17.3 m**.\n\n**Bearings**: measured **clockwise from north**, written with three digits (045°, 210°).\n- A ship sails 8 km on bearing 090° then 6 km on bearing 180°. Distance from start = 10 km; bearing of the ship from the start = 90° + tan⁻¹(6/8) ≈ 90° + 36.9° = **126.9°**.\n- Back bearing = bearing ± 180°: the start is on bearing 306.9° from the ship.\n\n**Non-right triangles** (preview):\n- **Sine rule**: a/sin A = b/sin B = c/sin C.\n- **Cosine rule**: a² = b² + c² − 2bc cos A.\n- **Area** = ½ab sin C.\nExample: sides 7 and 10 with included angle 60°: third side² = 49 + 100 − 70 = 79 → ≈ 8.89; area = ½ × 7 × 10 × √3/2 ≈ 30.3."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Pythagoras",
+      "formula": "a² + b² = c²",
+      "where": ""
+    },
+    {
+      "name": "Ratios",
+      "formula": "sin θ = O/H, cos θ = A/H, tan θ = O/A",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "In △ABC, a = 7, b = 8, C = 60°. Find c.",
+      "solution": "c² = 49 + 64 − 2(7)(8)(1/2) = 113 − 56 = 57 → c = √57 ≈ 7.55."
+    },
+    {
+      "question": "A 10 m ladder leans against a wall making 60° with the ground. How high up the wall does it reach?",
+      "solution": "Height = 10 sin 60° = 10 × √3/2 = 5√3 ≈ 8.66 m."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-trig-ratios-fc1",
+      "front": "Pythagoras' theorem",
+      "back": "a² + b² = c²."
+    },
+    {
+      "id": "mathematics-trig-ratios-fc2",
+      "front": "sin θ",
+      "back": "Opposite / hypotenuse."
+    },
+    {
+      "id": "mathematics-trig-ratios-fc3",
+      "front": "cos θ",
+      "back": "Adjacent / hypotenuse."
+    },
+    {
+      "id": "mathematics-trig-ratios-fc4",
+      "front": "tan θ",
+      "back": "Opposite / adjacent."
+    },
+    {
+      "id": "mathematics-trig-ratios-fc5",
+      "front": "sin 30°",
+      "back": "½."
+    },
+    {
+      "id": "mathematics-trig-ratios-fc6",
+      "front": "cos 45°",
+      "back": "√2/2."
+    },
+    {
+      "id": "mathematics-trig-ratios-fc7",
+      "front": "tan 60°",
+      "back": "√3."
+    },
+    {
+      "id": "mathematics-trig-ratios-fc8",
+      "front": "Angle of depression",
+      "back": "Angle below the horizontal from the observer's eye."
+    },
+    {
+      "id": "mathematics-trig-ratios-fc9",
+      "front": "sin θ in terms of cos",
+      "back": "sin θ = cos(90° − θ)."
+    },
+    {
+      "id": "mathematics-trig-ratios-fc10",
+      "front": "Cosine rule",
+      "back": "a² = b² + c² − 2bc cos A."
+    },
+    {
+      "id": "mathematics-trig-ratios-fc11",
+      "front": "Area of a triangle (two sides and included angle)",
+      "back": "½ab sin C."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A right triangle has legs 6 and 8. Its hypotenuse is:",
+      "options": {
+        "A": "14",
+        "B": "12",
+        "C": "√28",
+        "D": "10"
+      },
+      "answer": "D",
+      "explanation": "√(36 + 64) = 10.",
+      "id": "mathematics-trig-ratios-q1"
+    },
+    {
+      "text": "In a right triangle, opposite = 5 and hypotenuse = 13. cos θ =",
+      "options": {
+        "A": "5/13",
+        "B": "5/12",
+        "C": "12/13",
+        "D": "13/12"
+      },
+      "answer": "C",
+      "explanation": "Adjacent = 12.",
+      "id": "mathematics-trig-ratios-q2"
+    },
+    {
+      "text": "sin 60° × cos 30° =",
+      "options": {
+        "A": "1/2",
+        "B": "√3/2",
+        "C": "1",
+        "D": "3/4"
+      },
+      "answer": "D",
+      "explanation": "(√3/2)(√3/2).",
+      "id": "mathematics-trig-ratios-q3"
+    },
+    {
+      "text": "If sin θ = cos 40°, then θ =",
+      "options": {
+        "A": "40°",
+        "B": "60°",
+        "C": "50°",
+        "D": "140°"
+      },
+      "answer": "C",
+      "explanation": "sin θ = cos(90° − θ).",
+      "id": "mathematics-trig-ratios-q4"
+    },
+    {
+      "text": "A 10 m ladder makes 60° with the ground. How high up the wall does it reach?",
+      "options": {
+        "A": "5 m",
+        "B": "5√3 m",
+        "C": "10√3 m",
+        "D": "5√2 m"
+      },
+      "answer": "B",
+      "explanation": "10 sin 60°.",
+      "id": "mathematics-trig-ratios-q5"
+    },
+    {
+      "text": "sin 30° + cos 60° =",
+      "options": {
+        "A": "√3",
+        "B": "1/2",
+        "C": "0",
+        "D": "1"
+      },
+      "answer": "D",
+      "explanation": "1/2 + 1/2.",
+      "id": "mathematics-trig-ratios-q6"
+    },
+    {
+      "text": "In a right triangle, opposite = 5, hypotenuse = 13. cos θ =",
+      "options": {
+        "A": "5/12",
+        "B": "5/13",
+        "C": "12/13",
+        "D": "13/12"
+      },
+      "answer": "C",
+      "explanation": "Adjacent 12.",
+      "id": "mathematics-trig-ratios-q7"
+    },
+    {
+      "text": "From 20 m away, the angle of elevation of a pole's top is 45°. The pole's height is:",
+      "options": {
+        "A": "20 m",
+        "B": "10 m",
+        "C": "20√2 m",
+        "D": "40 m"
+      },
+      "answer": "A",
+      "explanation": "tan 45° = 1.",
+      "id": "mathematics-trig-ratios-q8"
+    },
+    {
+      "text": "Area of a triangle with sides 6 and 8 and included angle 30°:",
+      "options": {
+        "A": "24",
+        "B": "12",
+        "C": "48",
+        "D": "6"
+      },
+      "answer": "B",
+      "explanation": "½ × 48 × ½.",
+      "id": "mathematics-trig-ratios-q9"
+    },
+    {
+      "text": "tan 45° × sin 90° =",
+      "options": {
+        "A": "0",
+        "B": "√2",
+        "C": "1/2",
+        "D": "1"
+      },
+      "answer": "D",
+      "explanation": "1 × 1.",
+      "id": "mathematics-trig-ratios-q10"
+    },
+    {
+      "text": "If sin θ = 3/5 (acute), tan θ =",
+      "options": {
+        "A": "4/3",
+        "B": "4/5",
+        "C": "3/4",
+        "D": "5/3"
+      },
+      "answer": "C",
+      "explanation": "cos = 4/5.",
+      "id": "mathematics-trig-ratios-q11"
+    },
+    {
+      "id": "mathematics-trig-ratios-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q4.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-ratios-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q27.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-ratios-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q38.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-ratios-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q39.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-ratios-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q40.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-ratios-q17",
+      "text": "Question 43 (shown above). The options read: A. 3√3 cm  B. 6 cm  C. 3√2 cm  D. 3√6 cm.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q43.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-ratios-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q53.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-ratios-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q54.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-ratios-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q15.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-ratios-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q16.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-ratios-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q17.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-ratios-q23",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q18.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "495° = 360° + 135°, a second-quadrant angle, so sin 495° > 0 and tan 495° < 0; then sin(−495°) < 0 and tan(−495°) > 0. Only C is correct. (The worksheet key gives D.)",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-trig-ratios-q24",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q19.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-ratios-q25",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q34.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-ratios-q26",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q35.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-ratios-q27",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q56.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-ratios-q28",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q58.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-ratios-q29",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q3.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-ratios-q30",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q4.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "135° is in the second quadrant with reference angle 45°, so cot 135° = −cot 45° = −1. (The worksheet key gives B.)",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-trig-ratios-q31",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q5.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-ratios-q32",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q19.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-ratios-q33",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q20.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-ratios-q34",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q21.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-ratios-q35",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q49.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-ratios-q36",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q8.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-ratios-q37",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q34.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-ratios-q38",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q35.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-ratios-q39",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q37.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-ratios-q40",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q38.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "330° is in the fourth quadrant: sin 330° = −1/2, so csc 330° = −2. (The worksheet key gives C.)",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-trig-ratios-q41",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q39.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-ratios-q42",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q42.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-ratios-q43",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q54.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "The point (−1, 3) lies on y = −3x in the second quadrant, with r = √10, so cos θ = −1/√10.",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-trig-ratios-q44",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q56.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "Let the cliff height be H. From the building's foot (45°) the horizontal distance is H. From the top of the 10 m building (30°): tan 30° = (H − 10)/H, so H = 10/(1 − 1/√3) ≈ 23.7 m.",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-trig-ratios-q45",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q3.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-ratios-q46",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q17.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-ratios-q47",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q18.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-ratios-q48",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q21.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-ratios-q49",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q54.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "The ladder makes 60° with the wall, so it rises 10 cos 60° = 5 m above the 2 m stand: h = 2 + 5 = 7 m.",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    }
+  ]
+}

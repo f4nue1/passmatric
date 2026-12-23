@@ -1,0 +1,466 @@
+{
+  "id": "biology-population-ecology",
+  "summary": "Population size, density, growth curves, carrying capacity, factors limiting populations, and sampling methods.",
+  "keyPoints": [
+    "Population density = number of individuals ÷ area.",
+    "Population size changes by births, deaths, immigration and emigration.",
+    "Exponential (J-shaped) growth occurs with unlimited resources; logistic (S-shaped) growth levels off at the carrying capacity (K).",
+    "Limiting factors: density-dependent (food, disease, competition, predation) and density-independent (drought, floods, fire).",
+    "Sampling: quadrats for plants and slow animals; mark–release–recapture for mobile animals."
+  ],
+  "notes": [
+    {
+      "heading": "Growth curves",
+      "body": "S-curve phases: lag phase (slow start), log (exponential) phase, stationary phase (births = deaths at K), sometimes a decline phase."
+    },
+    {
+      "heading": "Estimating populations",
+      "body": "Quadrats: count individuals in random squares, then scale up to the whole area.\nMark–release–recapture (Lincoln index): N = (n₁ × n₂) ÷ m, where n₁ = number marked first, n₂ = number caught second time, m = number of marked ones recaptured.\nExample: 40 marked; later 50 caught, 10 marked → N = 40 × 50 ÷ 10 = 200."
+    },
+    {
+      "heading": "Human population",
+      "body": "Human population has grown rapidly due to better food, medicine and sanitation. Ethiopia's population is over 120 million and young; growth affects land, water, forests and jobs."
+    },
+    {
+      "heading": "Factors affecting population size",
+      "body": "**Population change** = (births + immigration) − (deaths + emigration).\n\n**Growth curves**:\n- **J-shaped (exponential)**: rapid growth with unlimited resources — then sudden crash (e.g. locust swarms, algal blooms).\n- **S-shaped (sigmoid/logistic)**: lag phase → exponential (log) phase → **stationary phase** at the **carrying capacity (K)** — the maximum population the environment can support.\n\n**Limiting factors**:\n- **Density-dependent** (stronger as population grows): competition for food/space, predation, disease, parasites.\n- **Density-independent**: drought, floods, fire, extreme temperatures — act regardless of population size.\n\nExample: desert locust outbreaks in Ethiopia (2019–2021) grew explosively after unusual rains."
+    },
+    {
+      "heading": "Estimating population size and human population growth",
+      "body": "**Quadrat method** (plants, slow animals): mean number per quadrat × (total area ÷ quadrat area).\nExample: average 6 plants per 1 m² quadrat in a 500 m² field → **3 000 plants**.\n\n**Capture–mark–recapture** (mobile animals) — **Lincoln index**:\nN = (n₁ × n₂) ÷ m, where n₁ = number first captured and marked, n₂ = number in second capture, m = number of marked in second capture.\nExample: 40 fish marked; later 50 caught, 8 marked → N = 40 × 50 ÷ 8 = **250 fish**.\nAssumptions: marks don't harm or fall off, marked animals mix randomly, no migration/births/deaths between samples.\n\n**Human population**: Ethiopia has over **120 million** people (second most populous in Africa) with a young age structure (wide-based **population pyramid**). Rapid growth puts pressure on land, water, forests, schools and jobs. Family planning, girls' education and economic development reduce birth rates (**demographic transition**)."
+    },
+    {
+      "heading": "Growth curves and carrying capacity",
+      "body": "A **population** is all the organisms of one species in an area at one time.\n\n**Population change** = (births + immigration) − (deaths + emigration).\n**Growth rate** (%) = (birth rate − death rate) ÷ 10 (when rates are per 1 000). Birth rate 35 per 1 000 and death rate 7 per 1 000 → natural increase 28 per 1 000 = **2.8%** per year.\n**Doubling time** ≈ 70 ÷ growth rate (%) → at 2.8%, about 25 years.\n\n**Exponential (J-shaped) growth**: with unlimited resources and no predators, a population keeps doubling (bacteria in fresh culture, locust swarms after good rains, invasive species). It cannot continue for long.\n\n**Logistic (S-shaped / sigmoid) growth** — the usual pattern:\n1. **Lag phase**: few individuals, slow growth (adapting, finding mates).\n2. **Exponential (log) phase**: rapid growth — plenty of resources.\n3. **Deceleration**: resources become limited, competition increases.\n4. **Stationary (plateau) phase**: births ≈ deaths; the population fluctuates around the **carrying capacity (K)** — the maximum population the environment can support.\n5. A **death phase** may follow if resources are exhausted or wastes accumulate (e.g. yeast in a closed flask).\n\n**Limiting factors**:\n- **Density-dependent** (stronger as the population grows): competition for food and space, predation, disease and parasites, accumulation of wastes.\n- **Density-independent** (affect populations regardless of size): drought, floods, fires, frost, earthquakes, pollution, human activities.\n\n**Overgrazing example**: when livestock numbers exceed the land's carrying capacity, vegetation and soil degrade, lowering carrying capacity further — a serious issue in Ethiopia's highlands and pastoral lowlands."
+    },
+    {
+      "heading": "Human population of Ethiopia and demographic transition",
+      "body": "**World population** passed **8 billion** in 2022. **Ethiopia**, the second most populous country in Africa, has around **130 million** people (2024 estimates), growing at roughly **2.5% per year**; about 40% are under 15.\n\n**Age–sex pyramids**:\n- **Wide base, narrow top** (Ethiopia, most developing countries): high birth rate, many young dependants, rapid growth.\n- **Straighter sides**: stable population (developed countries).\n- **Narrow base**: declining population, ageing (Japan, much of Europe).\n\n**Demographic transition model**:\n1. **High birth and death rates** — slow growth.\n2. **Death rate falls** (better health care, vaccination, clean water, food supply) while birth rate stays high → **rapid growth** (Ethiopia was here for much of the 20th century).\n3. **Birth rate falls** (education of girls, family planning, urbanisation, lower child mortality) → growth slows. Ethiopia is now in this stage: the fertility rate fell from about **7 children per woman** in the early 1990s to about **4** today.\n4. Low birth and death rates — stable population.\n\n**Effects of rapid growth**: pressure on land (smaller farm plots), deforestation and soil erosion, urban unemployment and slums, demand for schools, health services, water and housing, and food insecurity.\n**Opportunities**: a large young workforce can drive development (the 'demographic dividend') if educated and employed.\n\n**Population policy** (Ethiopia's National Population Policy, 1993) aims to balance population growth with resources by improving women's education and status, family planning access and maternal–child health."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Population density",
+      "formula": "D = N ÷ area",
+      "where": ""
+    },
+    {
+      "name": "Lincoln index",
+      "formula": "N = (n₁ × n₂) ÷ m",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "In a capture–recapture study, 60 beetles are marked and released. Later, 45 are caught, of which 9 are marked. Estimate the population.",
+      "solution": "N = 60 × 45 ÷ 9 = 300 beetles."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-population-ecology-fc1",
+      "front": "Population density",
+      "back": "Number of individuals per unit area."
+    },
+    {
+      "id": "biology-population-ecology-fc2",
+      "front": "Four factors changing population size",
+      "back": "Births, deaths, immigration, emigration."
+    },
+    {
+      "id": "biology-population-ecology-fc3",
+      "front": "Carrying capacity",
+      "back": "Maximum population an environment can support."
+    },
+    {
+      "id": "biology-population-ecology-fc4",
+      "front": "J-shaped curve",
+      "back": "Exponential growth with unlimited resources."
+    },
+    {
+      "id": "biology-population-ecology-fc5",
+      "front": "S-shaped curve",
+      "back": "Logistic growth levelling off at carrying capacity."
+    },
+    {
+      "id": "biology-population-ecology-fc6",
+      "front": "Density-dependent factor example",
+      "back": "Disease or competition for food."
+    },
+    {
+      "id": "biology-population-ecology-fc7",
+      "front": "Lincoln index",
+      "back": "N = (n₁ × n₂) ÷ m."
+    },
+    {
+      "id": "biology-population-ecology-fc8",
+      "front": "Use of quadrats",
+      "back": "Sampling plants and slow-moving organisms."
+    },
+    {
+      "id": "biology-population-ecology-fc9",
+      "front": "S-shaped growth curve phases",
+      "back": "Lag, exponential (log), stationary."
+    },
+    {
+      "id": "biology-population-ecology-fc10",
+      "front": "Wide-based population pyramid indicates",
+      "back": "Many young people; rapid growth."
+    }
+  ],
+  "questions": [
+    {
+      "text": "30 beetles are marked and released. Later 40 are caught, 6 of them marked. Estimated population?",
+      "options": {
+        "A": "76",
+        "B": "120",
+        "C": "240",
+        "D": "200"
+      },
+      "answer": "D",
+      "explanation": "N = 30 × 40 ÷ 6 = 200.",
+      "id": "biology-population-ecology-q1"
+    },
+    {
+      "text": "The level at which a population stabilises is the:",
+      "options": {
+        "A": "lag phase",
+        "B": "carrying capacity",
+        "C": "birth rate",
+        "D": "exponential phase"
+      },
+      "answer": "B",
+      "explanation": "Resources limit further growth.",
+      "id": "biology-population-ecology-q2"
+    },
+    {
+      "text": "Which is a density-independent factor?",
+      "options": {
+        "A": "Disease",
+        "B": "Competition",
+        "C": "Drought",
+        "D": "Predation"
+      },
+      "answer": "C",
+      "explanation": "Its effect does not depend on population size.",
+      "id": "biology-population-ecology-q3"
+    },
+    {
+      "text": "A population with plenty of resources and no predators shows:",
+      "options": {
+        "A": "J-shaped growth",
+        "B": "S-shaped growth",
+        "C": "no growth",
+        "D": "decline"
+      },
+      "answer": "A",
+      "explanation": "Exponential growth.",
+      "id": "biology-population-ecology-q4"
+    },
+    {
+      "text": "Quadrats are best for estimating the population of:",
+      "options": {
+        "A": "birds",
+        "B": "fish",
+        "C": "antelopes",
+        "D": "grass plants"
+      },
+      "answer": "D",
+      "explanation": "They do not move.",
+      "id": "biology-population-ecology-q5"
+    },
+    {
+      "text": "100 lizards marked; later 80 caught including 20 marked. Population ≈",
+      "options": {
+        "A": "200",
+        "B": "400",
+        "C": "160",
+        "D": "1 600"
+      },
+      "answer": "B",
+      "explanation": "100 × 80 ÷ 20.",
+      "id": "biology-population-ecology-q6"
+    },
+    {
+      "text": "The maximum population an environment can sustain is the:",
+      "options": {
+        "A": "growth rate",
+        "B": "birth rate",
+        "C": "carrying capacity",
+        "D": "lag phase"
+      },
+      "answer": "C",
+      "explanation": "K.",
+      "id": "biology-population-ecology-q7"
+    },
+    {
+      "text": "A J-shaped curve represents:",
+      "options": {
+        "A": "stable population",
+        "B": "decline only",
+        "C": "carrying capacity",
+        "D": "exponential growth"
+      },
+      "answer": "D",
+      "explanation": "Unlimited resources.",
+      "id": "biology-population-ecology-q8"
+    },
+    {
+      "text": "Average of 4 plants per 0.5 m² quadrat in a 100 m² field gives:",
+      "options": {
+        "A": "400 plants",
+        "B": "800 plants",
+        "C": "200 plants",
+        "D": "50 plants"
+      },
+      "answer": "B",
+      "explanation": "8 per m² × 100.",
+      "id": "biology-population-ecology-q9"
+    },
+    {
+      "text": "Ethiopia's population pyramid is wide at the base, indicating:",
+      "options": {
+        "A": "an ageing population",
+        "B": "a shrinking population",
+        "C": "a young, growing population",
+        "D": "equal age groups"
+      },
+      "answer": "C",
+      "explanation": "High births.",
+      "id": "biology-population-ecology-q10"
+    },
+    {
+      "id": "biology-population-ecology-q11",
+      "text": "The number of individuals of a single species per unit area is known as",
+      "options": {
+        "A": "Carrying capacity",
+        "B": "Population density",
+        "C": "Logistic growth",
+        "D": "Population growth rate"
+      },
+      "answer": "B",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-population-ecology-q12",
+      "text": "The movement of individuals into an area is called",
+      "options": {
+        "A": "Demography",
+        "B": "Carrying capacity",
+        "C": "Immigration",
+        "D": "Emigration"
+      },
+      "answer": "C",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-population-ecology-q13",
+      "text": "The area inhabited by a population is known as its",
+      "options": {
+        "A": "Growth rate",
+        "B": "Geographic range",
+        "C": "Age structure",
+        "D": "Population density"
+      },
+      "answer": "B",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-population-ecology-q14",
+      "text": "The maximum number of organisms of a particular species that can be supported by an environment is called",
+      "options": {
+        "A": "Logistic growth",
+        "B": "Carrying capacity",
+        "C": "Exponential growth",
+        "D": "Population density"
+      },
+      "answer": "B",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-population-ecology-q15",
+      "text": "A limiting factor that depends on a population size is called",
+      "options": {
+        "A": "Density-dependent limiting factor",
+        "B": "Density-independent limiting factor",
+        "C": "Predator-prey relationship",
+        "D": "Parasitic relationship"
+      },
+      "answer": "A",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-population-ecology-q16",
+      "text": "One example of a density-independent limiting factor is",
+      "options": {
+        "A": "Predation",
+        "B": "Hurricanes",
+        "C": "Competition",
+        "D": "Parasitism"
+      },
+      "answer": "B",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-population-ecology-q17",
+      "text": "The scientific study of human population is called",
+      "options": {
+        "A": "Immigration",
+        "B": "Emigration",
+        "C": "Demographic transition",
+        "D": "Demography"
+      },
+      "answer": "D",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-population-ecology-q18",
+      "text": "The demographic transition is considered complete when",
+      "options": {
+        "A": "Population growth stops",
+        "B": "The death rate begins to fall",
+        "C": "The birth rate is greater than death rate",
+        "D": "The death rate is greater than the birth rate"
+      },
+      "answer": "A",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-population-ecology-q19",
+      "text": "The movement of individuals out of an area is called",
+      "options": {
+        "A": "Immigration",
+        "B": "Emigration",
+        "C": "population growth rate",
+        "D": "Population density"
+      },
+      "answer": "B",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-population-ecology-q20",
+      "text": "All other things being equal, the size of a population will decrease if",
+      "options": {
+        "A": "Birth rate exceeds death rate",
+        "B": "Immigration rate exceeds emigration rate",
+        "C": "Death rate exceeds birth rate",
+        "D": "Birth rate equals death rate"
+      },
+      "answer": "C",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-population-ecology-q21",
+      "text": "Which of the following is NOT an example of a density-dependent limiting factor?",
+      "options": {
+        "A": "Natural disaster",
+        "B": "Predator",
+        "C": "Competition",
+        "D": "Disease"
+      },
+      "answer": "A",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-population-ecology-q22",
+      "text": "Action that can be taken to reduce rapid population growth includes:",
+      "options": {
+        "A": "Reproductive (sex) education",
+        "B": "Improved resources for agriculture",
+        "C": "Access to condoms",
+        "D": "All of the above"
+      },
+      "answer": "D",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-population-ecology-q23",
+      "text": "In the presence of unlimited resources and in the absence of disease and predation, what would probably happen to a bacterial population?",
+      "options": {
+        "A": "Logistic growth",
+        "B": "Exponential growth",
+        "C": "Endangerment",
+        "D": "Extinction"
+      },
+      "answer": "B",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-population-ecology-q24",
+      "text": "Which of the following statements best describes human population growth?",
+      "options": {
+        "A": "The growth rate has remained constant over time",
+        "B": "Growth continues to increase at the same time",
+        "C": "Growth has been exponential in the last few hundred years",
+        "D": "Birth rate equals death rate"
+      },
+      "answer": "C",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-population-ecology-q25",
+      "text": "Which of the following refers when a population's birth rate equals its death rate?",
+      "options": {
+        "A": "Limiting factor",
+        "B": "Exponential growth",
+        "C": "Carrying capacity",
+        "D": "Population density"
+      },
+      "answer": "C",
+      "explanation": "When birth rate equals death rate, growth stops and the population levels off at the carrying capacity.",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-population-ecology-q26",
+      "text": "If a population exhibits a Type I survivorship curve, what can be inferred about its reproductive strategy?",
+      "options": {
+        "A": "It produces many offspring with little parental care.",
+        "B": "It relies heavily on external factors for survival",
+        "C": "It has equal mortality rates throughout its lifespan.",
+        "D": "It invests significant parental care into fewer offspring."
+      },
+      "answer": "D",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-population-ecology-q27",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/biology/biology-model-2017-oeb-q47.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-population-ecology-q28",
+      "text": "Which factor is most likely to lead to exponential growth in a population?",
+      "options": {
+        "A": "Limited resource and high competition",
+        "B": "Abundant resources and optimal conditions",
+        "C": "High predation rates",
+        "D": "Habitat destruction"
+      },
+      "answer": "B",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

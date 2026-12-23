@@ -1,0 +1,224 @@
+{
+  "id": "mathematics-rational-equations",
+  "summary": "Solving rational equations and rational inequalities, including checking for extraneous solutions.",
+  "keyPoints": [
+    "Multiply both sides by the LCD to clear fractions.",
+    "Always check solutions: any value making a denominator zero is extraneous.",
+    "For rational inequalities, do not multiply by an expression whose sign is unknown.",
+    "Instead, move everything to one side, combine into one fraction, find zeros of numerator and denominator, and use a sign chart.",
+    "Values that make the denominator zero are never included in the solution."
+  ],
+  "notes": [
+    {
+      "heading": "Equation example",
+      "body": "x/(x − 2) = 2/(x − 2) + 3. Multiply by (x − 2): x = 2 + 3(x − 2) → x = 3x − 4 → x = 2. But x = 2 is excluded, so there is no solution."
+    },
+    {
+      "heading": "Inequality example",
+      "body": "(x − 1)/(x + 3) ≥ 0. Critical points 1 (numerator) and −3 (denominator). Sign: + for x < −3, − between, + for x > 1. Solution: x < −3 or x ≥ 1."
+    },
+    {
+      "heading": "Solving rational equations",
+      "body": "1. Find restrictions (denominators ≠ 0).\n2. Multiply both sides by the **LCD** to clear fractions.\n3. Solve the resulting equation.\n4. **Reject** any solution that equals a restricted value (**extraneous solution**).\n\nExample: x/(x − 2) = 2/(x − 2) + 3. Restriction x ≠ 2. Multiply by (x − 2): x = 2 + 3(x − 2) → x = 3x − 4 → x = 2 → **rejected**. No solution."
+    },
+    {
+      "heading": "Rational inequalities and applications",
+      "body": "**Rational inequalities**: move everything to one side, combine into a single fraction, find critical values (zeros of numerator and denominator), then use a **sign chart**.\n\nExample: (x + 1)/(x − 3) ≤ 0 → critical values −1, 3 → solution **−1 ≤ x < 3** (3 excluded).\n\n**Work problems**: if A takes a hours and B takes b hours, together: 1/a + 1/b = 1/t.\n*A pipe fills a tank in 6 h and a drain empties it in 9 h. With both open: 1/6 − 1/9 = 1/18 → **18 hours**.*"
+    },
+    {
+      "heading": "Solving rational equations step by step",
+      "body": "A **rational equation** contains at least one rational expression with the variable in a denominator.\n\n**Method**:\n1. Factorise all denominators and **state restrictions**.\n2. Multiply every term by the **LCD** to clear the fractions.\n3. Solve the resulting polynomial equation.\n4. **Reject** any solution that is a restricted value (an *extraneous* solution).\n\n**Example 1**: 3/x + 1/2 = 2 (x ≠ 0). LCD 2x: 6 + x = 4x → x = **2**.\n\n**Example 2**: x/(x − 3) − 2 = 3/(x − 3) (x ≠ 3). Multiply by (x − 3): x − 2(x − 3) = 3 → −x + 6 = 3 → x = 3. But x = 3 is excluded → **no solution**.\n\n**Example 3**: 1/(x − 2) + 1/(x + 2) = 4/(x² − 4). LCD (x − 2)(x + 2), x ≠ ±2: (x + 2) + (x − 2) = 4 → 2x = 4 → x = 2 → excluded → **no solution**.\n\n**Example 4** (leads to a quadratic): x + 6/x = 5 → x² − 5x + 6 = 0 → x = **2 or 3** (both allowed).\n\n**Proportions**: a/b = c/d → ad = bc (cross-multiply). (x + 1)/4 = (2x − 1)/6 → 6x + 6 = 8x − 4 → x = 5.\n\n**Solving formulas for a variable**: 1/f = 1/u + 1/v → solve for v: 1/v = 1/f − 1/u = (u − f)/(uf) → **v = uf/(u − f)**.\n\n**Why extraneous solutions appear**: multiplying by an expression that can be zero may introduce values that make the original denominators zero — always check against the restrictions."
+    },
+    {
+      "heading": "Applications: work, rate and average problems",
+      "body": "**Work problems**: if a job takes t hours, the rate is 1/t of the job per hour. Rates add when working together.\n- Pipe A fills a tank in 6 h, pipe B in 3 h. Together: 1/6 + 1/3 = 1/2 → **2 hours**.\n- Two workers together finish in 4 days; one alone takes 6 days. The other alone: 1/4 − 1/6 = 1/12 → **12 days**.\n- A filling pipe takes 4 h and a drain empties the tank in 12 h. Both open: 1/4 − 1/12 = 1/6 → 6 h to fill.\n\n**Distance-rate-time** (t = d/r):\n- A cyclist rides 30 km at one speed and returns at a speed 5 km/h slower; the total time is 5 h. 30/r + 30/(r − 5) = 5 → 30(r − 5) + 30r = 5r(r − 5) → 5r² − 85r + 150 = 0 → r² − 17r + 30 = 0 → r = 15 or 2. Since r − 5 must be positive, **r = 15 km/h**.\n\n**Average speed** is total distance ÷ total time, **not** the average of the speeds. Going 60 km at 30 km/h and returning at 60 km/h: total 120 km in 2 + 1 = 3 h → **40 km/h**, not 45.\n\n**Concentration**: how much pure water must be added to 10 L of a 40% salt solution to make it 25%? 4/(10 + x) = 0.25 → 10 + x = 16 → **x = 6 L**.\n\n**Number problems**: a number plus its reciprocal is 10/3: x + 1/x = 10/3 → 3x² − 10x + 3 = 0 → x = **3 or 1/3**.\n\n**Rational inequality application**: for what x is the average cost C(x) = (500 + 20x)/x below 25 birr? (500 + 20x)/x < 25 with x > 0 → 500 + 20x < 25x → x > 100 items."
+    }
+  ],
+  "examples": [
+    {
+      "question": "Solve 3/x + 1/2 = 5/(2x).",
+      "solution": "LCD 2x: 6 + x = 5 → x = −1. Check: x ≠ 0 ✓. Solution x = −1."
+    },
+    {
+      "question": "Solve 1/(x − 1) + 2/(x + 1) = 4/(x² − 1).",
+      "solution": "LCD (x − 1)(x + 1): (x + 1) + 2(x − 1) = 4 → 3x − 1 = 4 → x = 5/3. Not restricted, so x = 5/3."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-rational-equations-fc1",
+      "front": "First step for rational equations",
+      "back": "Multiply by the LCD."
+    },
+    {
+      "id": "mathematics-rational-equations-fc2",
+      "front": "Extraneous solution",
+      "back": "A value that makes a denominator zero (or fails the original equation)."
+    },
+    {
+      "id": "mathematics-rational-equations-fc3",
+      "front": "Why not multiply an inequality by (x − 2)?",
+      "back": "Its sign is unknown, which may reverse the inequality."
+    },
+    {
+      "id": "mathematics-rational-equations-fc4",
+      "front": "Critical points of a rational inequality",
+      "back": "Zeros of numerator and denominator."
+    },
+    {
+      "id": "mathematics-rational-equations-fc5",
+      "front": "Are denominator zeros ever included?",
+      "back": "No."
+    },
+    {
+      "id": "mathematics-rational-equations-fc6",
+      "front": "First step in solving rational equations",
+      "back": "State restrictions and multiply by the LCD."
+    },
+    {
+      "id": "mathematics-rational-equations-fc7",
+      "front": "Combined work formula",
+      "back": "1/a + 1/b = 1/t."
+    },
+    {
+      "id": "mathematics-rational-equations-fc8",
+      "front": "Endpoint from a denominator in an inequality",
+      "back": "Always excluded."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Solve 3/x + 1 = 4/x.",
+      "options": {
+        "A": "x = −1",
+        "B": "x = 7",
+        "C": "No solution",
+        "D": "x = 1"
+      },
+      "answer": "D",
+      "explanation": "Multiply by x: 3 + x = 4.",
+      "id": "mathematics-rational-equations-q1"
+    },
+    {
+      "text": "Solve (x + 1)/(x − 2) < 0.",
+      "options": {
+        "A": "x < −1 or x > 2",
+        "B": "x > 2",
+        "C": "−1 < x < 2",
+        "D": "−1 ≤ x < 2"
+      },
+      "answer": "C",
+      "explanation": "Negative between the critical points.",
+      "id": "mathematics-rational-equations-q2"
+    },
+    {
+      "text": "Solve 1/(x − 3) = 2/(x + 1).",
+      "options": {
+        "A": "x = 7",
+        "B": "x = −7",
+        "C": "x = 5",
+        "D": "x = 3"
+      },
+      "answer": "A",
+      "explanation": "x + 1 = 2x − 6 → x = 7.",
+      "id": "mathematics-rational-equations-q3"
+    },
+    {
+      "text": "x = 4 is a solution after clearing fractions in an equation with denominator (x − 4). It is:",
+      "options": {
+        "A": "valid",
+        "B": "extraneous",
+        "C": "a double root",
+        "D": "the only root"
+      },
+      "answer": "B",
+      "explanation": "It makes the denominator zero.",
+      "id": "mathematics-rational-equations-q4"
+    },
+    {
+      "text": "Solve x/(x + 2) ≥ 0.",
+      "options": {
+        "A": "x ≥ 0 only",
+        "B": "x < −2 or x ≥ 0",
+        "C": "−2 < x ≤ 0",
+        "D": "x > −2"
+      },
+      "answer": "B",
+      "explanation": "x = −2 is excluded; x = 0 is included.",
+      "id": "mathematics-rational-equations-q5"
+    },
+    {
+      "text": "Solve 6/x = 3.",
+      "options": {
+        "A": "x = 2",
+        "B": "x = 18",
+        "C": "x = 1/2",
+        "D": "x = 3"
+      },
+      "answer": "A",
+      "explanation": "6 = 3x.",
+      "id": "mathematics-rational-equations-q6"
+    },
+    {
+      "text": "Solve (x + 3)/(x − 1) = 2.",
+      "options": {
+        "A": "x = 1",
+        "B": "x = −5",
+        "C": "x = 5",
+        "D": "x = 3"
+      },
+      "answer": "C",
+      "explanation": "x + 3 = 2x − 2.",
+      "id": "mathematics-rational-equations-q7"
+    },
+    {
+      "text": "Solve x/(x − 4) = 4/(x − 4).",
+      "options": {
+        "A": "x = 4",
+        "B": "x = 0",
+        "C": "x = −4",
+        "D": "no solution"
+      },
+      "answer": "D",
+      "explanation": "x = 4 is restricted.",
+      "id": "mathematics-rational-equations-q8"
+    },
+    {
+      "text": "Solve (x − 2)/(x + 1) > 0.",
+      "options": {
+        "A": "x < −1 or x > 2",
+        "B": "−1 < x < 2",
+        "C": "x > 2",
+        "D": "x < −1"
+      },
+      "answer": "A",
+      "explanation": "Sign chart.",
+      "id": "mathematics-rational-equations-q9"
+    },
+    {
+      "text": "A can paint a room in 4 h, B in 12 h. Together:",
+      "options": {
+        "A": "8 h",
+        "B": "3 h",
+        "C": "16 h",
+        "D": "6 h"
+      },
+      "answer": "B",
+      "explanation": "1/4 + 1/12 = 1/3.",
+      "id": "mathematics-rational-equations-q10"
+    },
+    {
+      "id": "mathematics-rational-equations-q11",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q36.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

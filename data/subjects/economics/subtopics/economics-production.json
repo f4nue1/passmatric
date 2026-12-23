@@ -1,0 +1,279 @@
+{
+  "id": "economics-production",
+  "summary": "Production, inputs and outputs, short run and long run, total, average and marginal product, the law of diminishing returns, and returns to scale.",
+  "keyPoints": [
+    "Production transforms inputs (land, labour, capital, entrepreneurship) into outputs.",
+    "Short run: at least one input is fixed; long run: all inputs are variable.",
+    "Total product (TP); average product AP = TP/L; marginal product MP = ΔTP/ΔL.",
+    "Law of diminishing marginal returns: adding more of a variable input to a fixed input eventually makes MP fall.",
+    "Returns to scale (long run): increasing, constant or decreasing when all inputs increase proportionally."
+  ],
+  "notes": [
+    {
+      "heading": "Stages of production",
+      "body": "Stage I: AP rising (MP > AP). Stage II: AP falling but MP positive — the rational stage. Stage III: MP negative, TP falling. When MP = AP, AP is at its maximum."
+    },
+    {
+      "heading": "Example",
+      "body": "Workers 1, 2, 3, 4 produce TP 10, 24, 33, 36 → MP 10, 14, 9, 3; AP 10, 12, 11, 9."
+    },
+    {
+      "heading": "Worked example: TP, AP and MP",
+      "body": "Fixed land, variable labour:\n\n- L = 0: TP = 0\n- L = 1: TP = 8 → MP = 8, AP = 8\n- L = 2: TP = 20 → MP = 12, AP = 10\n- L = 3: TP = 30 → MP = 10, AP = 10\n- L = 4: TP = 36 → MP = 6, AP = 9\n- L = 5: TP = 38 → MP = 2, AP = 7.6\n- L = 6: TP = 36 → MP = −2, AP = 6\n\nObservations:\n- MP rises at first (specialisation), then falls (**diminishing returns** from the 3rd worker).\n- AP is maximum where **MP = AP** (L = 3).\n- TP is maximum where **MP = 0** (between 5 and 6 workers).\n- Stage II (rational) is from L = 3 to L = 5."
+    },
+    {
+      "heading": "Returns to scale (long run)",
+      "body": "If all inputs increase by the same proportion:\n- **Increasing returns to scale**: output rises by a **larger** proportion (double inputs → more than double output). Causes: specialisation, large machines, bulk buying.\n- **Constant returns**: output rises by the **same** proportion.\n- **Decreasing returns**: output rises by a **smaller** proportion. Causes: management and coordination problems.\n\nDo not confuse: **diminishing returns** (short run, one input varies) vs **decreasing returns to scale** (long run, all inputs vary)."
+    },
+    {
+      "heading": "Production function",
+      "body": "A production function shows the maximum output from given inputs: **Q = f(L, K)**.\n\nA common form is the **Cobb-Douglas** function: Q = A·L^α·K^β.\n- If α + β > 1 → increasing returns to scale\n- α + β = 1 → constant returns\n- α + β < 1 → decreasing returns\n\n'A' represents technology; a rise in A raises output with the same inputs."
+    },
+    {
+      "heading": "Law of variable proportions explained",
+      "body": "**Production** is the process of transforming **inputs** (factors of production) into **outputs** (goods and services). The **production function** shows the maximum output obtainable from given inputs with given technology: **Q = f(L, K)**, where L is labour and K is capital.\n\n**Short run vs long run**:\n- **Short run**: at least one factor is **fixed** (usually capital — buildings, machines, land); output can be changed only by changing the **variable** factor (labour, raw materials).\n- **Long run**: **all factors are variable** — the firm can change the scale of its plant.\n- These periods are defined by the flexibility of inputs, not by a set number of months.\n\n**Key measures (short run)**:\n- **Total product (TP)**: total output from a given amount of labour.\n- **Average product (AP) = TP / L** — output per worker.\n- **Marginal product (MP) = ΔTP / ΔL** — extra output from one more worker.\n\n**The law of diminishing marginal returns (law of variable proportions)**: when more and more units of a variable factor are added to a **fixed** factor, the marginal product of the variable factor **eventually falls**.\n- **Reason**: each additional worker has less of the fixed factor (land, machines) to work with. Example: adding workers to a one-hectare farm — the first few workers greatly increase output through specialisation; eventually the land becomes crowded and extra workers add less and less.\n\n**Relationships among TP, AP and MP**:\n- When **MP > AP**, AP is **rising**.\n- When **MP = AP**, AP is at its **maximum** (MP cuts AP at its highest point).\n- When **MP < AP**, AP is **falling**.\n- When **MP = 0**, TP is at its **maximum**.\n- When **MP < 0**, TP **falls**.\n\n**Three stages of production**:\n- **Stage I** (increasing returns): from zero until AP is at its maximum — the fixed factor is under-used; a rational firm will not stop here.\n- **Stage II** (diminishing returns): from maximum AP until MP = 0 — the **rational stage** where firms operate.\n- **Stage III** (negative returns): MP is negative — too many workers; no rational firm produces here."
+    },
+    {
+      "heading": "Long-run production: isoquants and returns to scale",
+      "body": "**Isoquant**: a curve showing all combinations of two inputs (labour and capital) that produce the **same level of output** — the producer's equivalent of an indifference curve.\n- Isoquants slope **downward**, are **convex to the origin**, do **not intersect**, and higher isoquants represent **more output**.\n- **Marginal rate of technical substitution (MRTS)**: the amount of capital that can be replaced by one more unit of labour while keeping output constant: **MRTS(L,K) = MPL / MPK**; it diminishes along the isoquant.\n\n**Isocost line**: all combinations of labour and capital that cost the same total amount: **wL + rK = C** (w = wage, r = price of capital). Slope = –w/r.\n\n**Producer's equilibrium (least-cost combination)**: where the isocost line is **tangent** to the isoquant:\n\n**MPL / w = MPK / r** (equivalently MRTS = w/r)\n\n— the last birr spent on each input yields the same extra output.\n- **Example**: MPL = 20 units, w = 100 birr → 0.2 units per birr; MPK = 60 units, r = 200 birr → 0.3 units per birr. The firm should use **more capital and less labour** until the ratios are equal.\n- In a labour-abundant country like Ethiopia with low wages, firms tend to choose **labour-intensive** methods (e.g. garment and leather industries).\n\n**Returns to scale** (long run — all inputs change in the same proportion):\n- **Increasing returns to scale (IRS)**: output increases by a **larger** proportion than inputs (double inputs → more than double output) — due to specialisation, division of labour, use of large efficient machines.\n- **Constant returns to scale (CRS)**: output increases in the **same** proportion.\n- **Decreasing returns to scale (DRS)**: output increases by a **smaller** proportion — due to management difficulties, coordination problems.\n\n**Example**: Q = L^0.5 K^0.5 (a Cobb–Douglas function with exponents summing to 1) shows **constant** returns to scale; if the exponents sum to more than 1 → IRS; less than 1 → DRS.\n\n**Do not confuse**: diminishing **marginal returns** (short run, one factor variable) with decreasing **returns to scale** (long run, all factors variable)."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Average product",
+      "formula": "AP = TP / L",
+      "where": ""
+    },
+    {
+      "name": "Marginal product",
+      "formula": "MP = ΔTP / ΔL",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "Q = 2L^0.5·K^0.5. What type of returns to scale? Find Q when L = 16 and K = 4.",
+      "solution": "α + β = 0.5 + 0.5 = 1 → constant returns to scale.\nQ = 2 × √16 × √4 = 2 × 4 × 2 = 16."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "economics-production-fc1",
+      "front": "Short run",
+      "back": "Period in which at least one input is fixed."
+    },
+    {
+      "id": "economics-production-fc2",
+      "front": "Long run",
+      "back": "Period in which all inputs are variable."
+    },
+    {
+      "id": "economics-production-fc3",
+      "front": "Average product",
+      "back": "TP ÷ quantity of labour."
+    },
+    {
+      "id": "economics-production-fc4",
+      "front": "Marginal product",
+      "back": "Change in TP from one more unit of input."
+    },
+    {
+      "id": "economics-production-fc5",
+      "front": "Law of diminishing returns",
+      "back": "MP eventually falls as more variable input is added to fixed input."
+    },
+    {
+      "id": "economics-production-fc6",
+      "front": "Rational stage of production",
+      "back": "Stage II."
+    },
+    {
+      "id": "economics-production-fc7",
+      "front": "When AP is at its maximum",
+      "back": "MP = AP."
+    },
+    {
+      "id": "economics-production-fc8",
+      "front": "Where TP is maximum",
+      "back": "Where MP = 0."
+    },
+    {
+      "id": "economics-production-fc9",
+      "front": "Diminishing returns vs decreasing returns to scale",
+      "back": "Short run with one variable input vs long run with all inputs varied."
+    },
+    {
+      "id": "economics-production-fc10",
+      "front": "Cobb-Douglas function",
+      "back": "Q = A·L^α·K^β."
+    },
+    {
+      "id": "economics-production-fc11",
+      "front": "α + β > 1 means",
+      "back": "Increasing returns to scale."
+    },
+    {
+      "id": "economics-production-fc12",
+      "front": "Why MP rises at first",
+      "back": "Specialisation and better use of fixed input."
+    }
+  ],
+  "questions": [
+    {
+      "text": "If TP rises from 40 to 52 when labour increases from 4 to 5, MP of the 5th worker is:",
+      "options": {
+        "A": "52",
+        "B": "12",
+        "C": "10.4",
+        "D": "8"
+      },
+      "answer": "B",
+      "explanation": "52 − 40.",
+      "id": "economics-production-q1"
+    },
+    {
+      "text": "If 5 workers produce 60 units, AP is:",
+      "options": {
+        "A": "300",
+        "B": "55",
+        "C": "12",
+        "D": "5"
+      },
+      "answer": "C",
+      "explanation": "60/5.",
+      "id": "economics-production-q2"
+    },
+    {
+      "text": "The law of diminishing returns applies in the:",
+      "options": {
+        "A": "short run",
+        "B": "long run only",
+        "C": "very long run",
+        "D": "market period only"
+      },
+      "answer": "A",
+      "explanation": "With a fixed input.",
+      "id": "economics-production-q3"
+    },
+    {
+      "text": "When all inputs double and output more than doubles, there are:",
+      "options": {
+        "A": "constant returns to scale",
+        "B": "decreasing returns to scale",
+        "C": "diminishing returns",
+        "D": "increasing returns to scale"
+      },
+      "answer": "D",
+      "explanation": "Increasing.",
+      "id": "economics-production-q4"
+    },
+    {
+      "text": "A rational producer operates in stage:",
+      "options": {
+        "A": "I",
+        "B": "III",
+        "C": "II",
+        "D": "IV"
+      },
+      "answer": "C",
+      "explanation": "Stage II.",
+      "id": "economics-production-q5"
+    },
+    {
+      "text": "Using TP = 20 at L = 2 and TP = 30 at L = 3, MP of the 3rd worker is:",
+      "options": {
+        "A": "30",
+        "B": "15",
+        "C": "50",
+        "D": "10"
+      },
+      "answer": "D",
+      "explanation": "30 − 20.",
+      "id": "economics-production-q6"
+    },
+    {
+      "text": "If inputs double and output triples, there are:",
+      "options": {
+        "A": "constant returns",
+        "B": "decreasing returns",
+        "C": "increasing returns to scale",
+        "D": "diminishing returns"
+      },
+      "answer": "C",
+      "explanation": "More than double.",
+      "id": "economics-production-q7"
+    },
+    {
+      "text": "In Q = A·L^0.6·K^0.3, returns to scale are:",
+      "options": {
+        "A": "increasing",
+        "B": "decreasing",
+        "C": "constant",
+        "D": "negative"
+      },
+      "answer": "B",
+      "explanation": "0.9 < 1.",
+      "id": "economics-production-q8"
+    },
+    {
+      "text": "Stage III of production begins where:",
+      "options": {
+        "A": "MP becomes negative",
+        "B": "AP is maximum",
+        "C": "MP = AP",
+        "D": "TP is zero"
+      },
+      "answer": "A",
+      "explanation": "TP falls.",
+      "id": "economics-production-q9"
+    },
+    {
+      "text": "Diminishing returns occur because:",
+      "options": {
+        "A": "all inputs vary",
+        "B": "prices rise",
+        "C": "a variable input is added to a fixed input",
+        "D": "technology improves"
+      },
+      "answer": "C",
+      "explanation": "Fixed factor.",
+      "id": "economics-production-q10"
+    },
+    {
+      "id": "economics-production-q11",
+      "text": "The law of diminishing returns applies",
+      "options": {
+        "A": "In the short run, when at least one input is fixed",
+        "B": "Only in the long run",
+        "C": "When all inputs are variable",
+        "D": "Only when no labour is used"
+      },
+      "answer": "A",
+      "explanation": "Adding more of a variable input to a fixed input eventually gives smaller increases in output."
+    },
+    {
+      "id": "economics-production-q12",
+      "text": "When marginal product is above average product, average product is",
+      "options": {
+        "A": "Falling",
+        "B": "At its maximum",
+        "C": "Rising",
+        "D": "Zero"
+      },
+      "answer": "C",
+      "explanation": "A marginal value above the average pulls the average up."
+    },
+    {
+      "id": "economics-production-q13",
+      "text": "Four workers produce 40 units and five workers produce 48 units. The marginal product of the fifth worker is",
+      "options": {
+        "A": "8 units",
+        "B": "9.6 units",
+        "C": "10 units",
+        "D": "48 units"
+      },
+      "answer": "A",
+      "explanation": "MP = 48 − 40 = 8 units."
+    }
+  ]
+}

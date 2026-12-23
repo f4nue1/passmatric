@@ -1,0 +1,246 @@
+{
+  "id": "economics-resources-markets",
+  "summary": "Economic resources (factors of production) and their rewards, markets, economic agents, and the circular flow of income.",
+  "keyPoints": [
+    "Factors of production: land (natural resources), labour (human effort), capital (man-made tools), and entrepreneurship (organising and risk-taking).",
+    "Factor rewards: land → rent, labour → wages, capital → interest, entrepreneurship → profit.",
+    "A market is any arrangement where buyers and sellers exchange goods, services or factors.",
+    "Economic agents: households, firms, government and the foreign sector.",
+    "The circular flow: households supply factors to firms and receive income; firms supply goods and services to households and receive spending."
+  ],
+  "notes": [
+    {
+      "heading": "Circular flow models",
+      "body": "Two-sector: households and firms. Three-sector: adds government (taxes as leakage, government spending as injection). Four-sector: adds foreign sector (imports as leakage, exports as injection). Savings are a leakage; investment is an injection."
+    },
+    {
+      "heading": "Types of markets",
+      "body": "Goods (product) markets and factor markets; local, national and international markets; physical and online markets."
+    },
+    {
+      "heading": "Factors of production in detail",
+      "body": "- **Land**: all natural resources — soil, minerals, forests, water, rivers. Supply is fixed in total. Reward: **rent**.\n- **Labour**: human physical and mental effort. Quality depends on education, health, skills (human capital). Reward: **wages/salaries**.\n- **Capital**: man-made goods used to produce other goods — machines, buildings, roads, tools. **Not** money itself. Reward: **interest**.\n- **Entrepreneurship**: organising the other factors, innovating and bearing **risk**. Reward: **profit** (can be negative — a loss).\n\nCapital formation requires **saving** (giving up current consumption)."
+    },
+    {
+      "heading": "Worked example: circular flow",
+      "body": "In a two-sector economy households receive 500 in factor income and spend 420 on goods.\n- Saving = 500 − 420 = **80** (a leakage).\n- For the flow to stay the same size, firms must invest **80** (an injection).\n- If investment were only 60, leakages (80) > injections (60), so national income would **fall**.\n\nRule: income is in equilibrium when **leakages = injections** (S + T + M = I + G + X)."
+    },
+    {
+      "heading": "Factor incomes and the role of markets",
+      "body": "**Factors of production and their rewards (factor incomes)**:\n- **Land** — all natural resources: soil, water, minerals, forests, fish. Reward: **rent**. Ethiopia has fertile highlands, large rivers (huge hydropower potential), minerals such as gold, potash and natural gas.\n- **Labour** — human physical and mental effort used in production. Reward: **wages and salaries**. Quality depends on education, health and skills (**human capital**).\n- **Capital** — man-made goods used to produce other goods: machines, tools, buildings, roads, computers. Reward: **interest**. (Money itself is *financial* capital; economists mean *real* capital.)\n- **Entrepreneurship** — the ability to organise the other factors, take risks and innovate. Reward: **profit**.\n\n**Markets**: a market is any arrangement that brings **buyers and sellers** together to exchange goods, services or factors — it need not be a physical place (it may be by phone or online).\n- **Product (goods) market**: households buy goods and services from firms.\n- **Factor (resource) market**: firms buy or hire the services of land, labour, capital and entrepreneurship from households.\n- **Financial market**: where savings are channelled to borrowers (banks, the new **Ethiopian Securities Exchange**).\n\n**Classifying markets**:\n- By **area**: local (village market), regional, national, international (coffee on world markets).\n- By **time**: very short period, short run, long run.\n- By **competition**: perfect competition, monopolistic competition, oligopoly, monopoly.\n- By **type of good**: commodity markets, labour markets, foreign exchange markets.\n\nThe **Merkato** in Addis Ababa — often described as one of Africa's largest open-air markets — is a famous example of a physical market where thousands of traders sell almost every kind of good."
+    },
+    {
+      "heading": "Circular flow with government and foreign sectors",
+      "body": "**Two-sector model** (households and firms): households supply factors and receive factor incomes (rent, wages, interest, profit); they spend this income on goods and services from firms. **Real flow** (factors and goods) moves in one direction; **money flow** (incomes and spending) moves in the opposite direction. In this simple model, total income = total spending = total output.\n\n**Leakages (withdrawals)** — income that leaves the circular flow and is not spent on domestic goods:\n- **Saving (S)** by households.\n- **Taxes (T)** paid to the government.\n- **Imports (M)** — spending on foreign goods.\n\n**Injections** — spending that enters the flow from outside the household–firm cycle:\n- **Investment (I)** by firms (financed through the financial sector).\n- **Government spending (G)** on goods, services and wages.\n- **Exports (X)** — foreign spending on domestic goods.\n\n**Three-sector model** adds the **government**: it collects taxes from households and firms and spends on goods, services and **transfer payments** (pensions, safety-net payments).\n\n**Four-sector model** (open economy) adds the **foreign sector** — exports and imports.\n\n**Equilibrium condition**: national income is stable when **total injections = total leakages**:\n- **I + G + X = S + T + M**\n- If injections > leakages → national income **rises**.\n- If leakages > injections → national income **falls**.\n\n**Example**: if Ethiopian coffee exports rise strongly (X increases), money flows into the economy, firms expand and incomes rise — until higher income produces enough extra saving, taxes and imports to restore equality.\n\n**Uses of the model**: it shows the **interdependence** of sectors, explains how national income is measured (output = income = expenditure), and how changes in spending affect the whole economy (the basis of the **multiplier**)."
+    }
+  ],
+  "examples": [
+    {
+      "question": "Households earn 1000, spend 750 on consumption, pay 100 in taxes and spend 50 on imports. Firms invest 120, government spends 110, exports are 60. Will income rise or fall?",
+      "solution": "Leakages = S + T + M. Saving = 1000 − 750 − 100 = 150 (if imports are part of consumption, savings stay 150).\nLeakages = 150 + 100 + 50 = 300.\nInjections = I + G + X = 120 + 110 + 60 = 290.\nLeakages > injections, so national income will fall."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "economics-resources-markets-fc1",
+      "front": "Four factors of production",
+      "back": "Land, labour, capital, entrepreneurship."
+    },
+    {
+      "id": "economics-resources-markets-fc2",
+      "front": "Reward for capital",
+      "back": "Interest."
+    },
+    {
+      "id": "economics-resources-markets-fc3",
+      "front": "Reward for land",
+      "back": "Rent."
+    },
+    {
+      "id": "economics-resources-markets-fc4",
+      "front": "Reward for entrepreneurship",
+      "back": "Profit."
+    },
+    {
+      "id": "economics-resources-markets-fc5",
+      "front": "Leakages from the circular flow",
+      "back": "Savings, taxes, imports."
+    },
+    {
+      "id": "economics-resources-markets-fc6",
+      "front": "Injections into the circular flow",
+      "back": "Investment, government spending, exports."
+    },
+    {
+      "id": "economics-resources-markets-fc7",
+      "front": "Is money capital in economics?",
+      "back": "No — capital means man-made means of production."
+    },
+    {
+      "id": "economics-resources-markets-fc8",
+      "front": "Human capital",
+      "back": "Skills, knowledge and health of workers."
+    },
+    {
+      "id": "economics-resources-markets-fc9",
+      "front": "Equilibrium condition in the circular flow",
+      "back": "Leakages = injections (S + T + M = I + G + X)."
+    },
+    {
+      "id": "economics-resources-markets-fc10",
+      "front": "Factor market",
+      "back": "Market where land, labour and capital are bought and sold."
+    },
+    {
+      "id": "economics-resources-markets-fc11",
+      "front": "Product market",
+      "back": "Market for final goods and services."
+    }
+  ],
+  "questions": [
+    {
+      "text": "The reward for labour is:",
+      "options": {
+        "A": "rent",
+        "B": "interest",
+        "C": "wages",
+        "D": "profit"
+      },
+      "answer": "C",
+      "explanation": "Wages.",
+      "id": "economics-resources-markets-q1"
+    },
+    {
+      "text": "A tractor is an example of:",
+      "options": {
+        "A": "land",
+        "B": "labour",
+        "C": "entrepreneurship",
+        "D": "capital"
+      },
+      "answer": "D",
+      "explanation": "Man-made tool.",
+      "id": "economics-resources-markets-q2"
+    },
+    {
+      "text": "Which is a leakage from the circular flow?",
+      "options": {
+        "A": "Savings",
+        "B": "Investment",
+        "C": "Exports",
+        "D": "Government spending"
+      },
+      "answer": "A",
+      "explanation": "Savings.",
+      "id": "economics-resources-markets-q3"
+    },
+    {
+      "text": "In the circular flow, households supply ___ to firms.",
+      "options": {
+        "A": "goods",
+        "B": "factors of production",
+        "C": "taxes",
+        "D": "exports"
+      },
+      "answer": "B",
+      "explanation": "Land, labour, capital.",
+      "id": "economics-resources-markets-q4"
+    },
+    {
+      "text": "The factor that organises other factors and bears risk is:",
+      "options": {
+        "A": "land",
+        "B": "labour",
+        "C": "entrepreneurship",
+        "D": "capital"
+      },
+      "answer": "C",
+      "explanation": "Entrepreneur.",
+      "id": "economics-resources-markets-q5"
+    },
+    {
+      "text": "Which is a factor market?",
+      "options": {
+        "A": "Market for bread",
+        "B": "Labour market",
+        "C": "Clothing shop",
+        "D": "Mobile phone market"
+      },
+      "answer": "B",
+      "explanation": "Factors.",
+      "id": "economics-resources-markets-q6"
+    },
+    {
+      "text": "If leakages exceed injections, national income will:",
+      "options": {
+        "A": "rise",
+        "B": "fall",
+        "C": "stay constant",
+        "D": "double"
+      },
+      "answer": "B",
+      "explanation": "Contraction.",
+      "id": "economics-resources-markets-q7"
+    },
+    {
+      "text": "Which is an injection into the circular flow?",
+      "options": {
+        "A": "Taxes",
+        "B": "Imports",
+        "C": "Exports",
+        "D": "Savings"
+      },
+      "answer": "C",
+      "explanation": "Exports.",
+      "id": "economics-resources-markets-q8"
+    },
+    {
+      "text": "Profit is the reward for:",
+      "options": {
+        "A": "land",
+        "B": "labour",
+        "C": "capital",
+        "D": "entrepreneurship"
+      },
+      "answer": "D",
+      "explanation": "Risk-taking.",
+      "id": "economics-resources-markets-q9"
+    },
+    {
+      "text": "Capital formation requires:",
+      "options": {
+        "A": "saving",
+        "B": "spending all income",
+        "C": "printing money",
+        "D": "importing only"
+      },
+      "answer": "A",
+      "explanation": "Saving funds investment.",
+      "id": "economics-resources-markets-q10"
+    },
+    {
+      "id": "economics-resources-markets-q11",
+      "text": "The reward for the factor of production land is",
+      "options": {
+        "A": "Wages",
+        "B": "Interest",
+        "C": "Rent",
+        "D": "Profit"
+      },
+      "answer": "C",
+      "explanation": "Land earns rent, labour wages, capital interest and entrepreneurship profit."
+    },
+    {
+      "id": "economics-resources-markets-q12",
+      "text": "The reward for entrepreneurship is",
+      "options": {
+        "A": "Profit",
+        "B": "Rent",
+        "C": "Wages",
+        "D": "Interest"
+      },
+      "answer": "A",
+      "explanation": "Entrepreneurs bear risk and receive profit (or loss)."
+    }
+  ]
+}

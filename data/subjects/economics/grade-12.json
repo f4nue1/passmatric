@@ -1,0 +1,191 @@
+{
+  "subject": "economics",
+  "grade": 12,
+  "book": "Economics Student Textbook, Grade 12 (new curriculum)",
+  "units": [
+    {
+      "number": 1,
+      "title": "The Fundamental Concepts of Macroeconomics",
+      "sections": [
+        {
+          "number": "1.1",
+          "title": "Definition and Focus Areas of Macroeconomics"
+        },
+        {
+          "number": "1.2",
+          "title": "Key Challenges in Macroeconomics"
+        },
+        {
+          "number": "1.3",
+          "title": "Schools of Thought in Macroeconomic Analysis"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Aggregate Demand and Aggregate Supply Analysis",
+      "sections": [
+        {
+          "number": "2.1",
+          "title": "Aggregate Demand"
+        },
+        {
+          "number": "2.2",
+          "title": "Aggregate Supply"
+        },
+        {
+          "number": "2.3",
+          "title": "Equilibrium of Aggregate Demand and Aggregate Supply"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Market Failure and Consumer Protection",
+      "sections": [
+        {
+          "number": "3.1",
+          "title": "Market Failure"
+        },
+        {
+          "number": "3.2",
+          "title": "Public Goods"
+        },
+        {
+          "number": "3.3",
+          "title": "Externalities"
+        },
+        {
+          "number": "3.4",
+          "title": "Asymmetric Information"
+        },
+        {
+          "number": "3.5",
+          "title": "Consumer Protection"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Macroeconomic Policy Instruments",
+      "sections": [
+        {
+          "number": "4.1",
+          "title": "Definition and Types of Macroeconomic Policies"
+        },
+        {
+          "number": "4.2",
+          "title": "Fiscal Policy"
+        },
+        {
+          "number": "4.3",
+          "title": "Monetary Policy"
+        },
+        {
+          "number": "4.4",
+          "title": "Income Policy and Wages"
+        },
+        {
+          "number": "4.5",
+          "title": "Foreign Exchange Policies"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Tax Theory and Practice",
+      "sections": [
+        {
+          "number": "5.1",
+          "title": "Taxes: Definition, Principles, Objectives and Classifications"
+        },
+        {
+          "number": "5.2",
+          "title": "Approaches to Tax Equity"
+        },
+        {
+          "number": "5.3",
+          "title": "Tax System and Structure in Ethiopia"
+        },
+        {
+          "number": "5.4",
+          "title": "Types of Tax and Tax Accounting in Ethiopia"
+        },
+        {
+          "number": "5.5",
+          "title": "Problems of Taxation in Ethiopia"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Poverty and Inequality",
+      "sections": [
+        {
+          "number": "6.1",
+          "title": "Concept of Poverty and Its Measurement"
+        },
+        {
+          "number": "6.2",
+          "title": "Concept of Inequality and Its Measurement"
+        },
+        {
+          "number": "6.3",
+          "title": "Global and Regional Poverty"
+        },
+        {
+          "number": "6.4",
+          "title": "Women and Poverty"
+        },
+        {
+          "number": "6.5",
+          "title": "Poverty and Inequality in Ethiopia"
+        },
+        {
+          "number": "6.6",
+          "title": "Role of Indigenous Knowledge in Reducing Poverty"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Macroeconomic Reforms in Ethiopia",
+      "sections": [
+        {
+          "number": "7.1",
+          "title": "National Development Objectives and Strategies: A Historical Review"
+        },
+        {
+          "number": "7.2",
+          "title": "Home-grown Economic Reforms in Ethiopia"
+        },
+        {
+          "number": "7.3",
+          "title": "Fiscal Decentralization"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Economy, Environment and Climate Change",
+      "sections": [
+        {
+          "number": "8.1",
+          "title": "Economy and the Environment"
+        },
+        {
+          "number": "8.2",
+          "title": "Global Warming and Climate Change"
+        },
+        {
+          "number": "8.3",
+          "title": "Green Economy and Green Growth"
+        },
+        {
+          "number": "8.4",
+          "title": "Environment and Climate Change in Ethiopia"
+        }
+      ]
+    }
+  ]
+}

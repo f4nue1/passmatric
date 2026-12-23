@@ -1,0 +1,527 @@
+{
+  "id": "physics-equations-of-motion",
+  "summary": "The four equations for motion with constant acceleration and how to choose the right one.",
+  "keyPoints": [
+    "The equations apply only when the acceleration is constant.",
+    "v = u + at; s = ut + ½at²; v² = u² + 2as; s = ½(u + v)t.",
+    "Each equation leaves out one of the five quantities s, u, v, a, t.",
+    "Pick the equation that contains the three known quantities and the one you want.",
+    "Choose a positive direction and keep signs consistent."
+  ],
+  "notes": [
+    {
+      "heading": "The five quantities",
+      "body": "s = displacement, u = initial velocity, v = final velocity, a = acceleration, t = time.\n\nIf you know any three, the equations give the other two."
+    },
+    {
+      "heading": "The equations",
+      "body": "1. v = u + at (no s)\n2. s = ut + ½at² (no v)\n3. v² = u² + 2as (no t)\n4. s = ½(u + v)t (no a)\n\n'Starts from rest' means u = 0. 'Comes to rest' means v = 0."
+    },
+    {
+      "heading": "Stopping distance",
+      "body": "From v² = u² + 2as with v = 0: s = u² ÷ (2|a|). Doubling the speed makes the braking distance four times longer, which is why speed limits matter so much for road safety."
+    },
+    {
+      "heading": "Choosing the right equation",
+      "body": "For **uniform acceleration** in a straight line, list the five quantities (**s, u, v, a, t**), mark the three you know and the one you want, and pick the equation that **leaves out** the fifth:\n- Missing **s**: v = u + at\n- Missing **v**: s = ut + ½at²\n- Missing **t**: v² = u² + 2as\n- Missing **a**: s = ½(u + v)t\n- Missing **u**: s = vt − ½at²\n\n**Worked examples**:\n1. A motorbike starts from rest with a = 4 m/s². Distance in 5 s? s = 0 + ½(4)(25) = **50 m**.\n2. A car at 30 m/s brakes at 6 m/s². Stopping distance? 0 = 900 − 12s → **s = 75 m**.\n3. A plane needs 80 m/s to take off and accelerates at 4 m/s². Minimum runway? s = 6 400/8 = **800 m**.\n\n**Distance in the nth second**: sₙ = u + ½a(2n − 1). For a body from rest with a = 2 m/s², distance in the 3rd second = 0 + 1 × 5 = **5 m**."
+    },
+    {
+      "heading": "Deriving the equations from a velocity–time graph",
+      "body": "For **uniform acceleration** from initial velocity u to final velocity v in time t:\n\n1. **Gradient** of the v–t graph = a = (v − u)/t → **v = u + at**.\n2. **Area** under the graph (a trapezium) = displacement: **s = ½(u + v)t**.\n3. Substitute v = u + at into (2): s = ½(u + u + at)t → **s = ut + ½at²** (rectangle ut plus triangle ½at²).\n4. Eliminate t: t = (v − u)/a → s = ½(u + v)(v − u)/a → **v² = u² + 2as**.\n5. Also **s = vt − ½at²** (no u).\n\n**Each equation leaves out one quantity**:\n- v = u + at → no s\n- s = ut + ½at² → no v\n- v² = u² + 2as → no t\n- s = ½(u + v)t → no a\n- s = vt − ½at² → no u\n**Strategy**: list the three quantities you know (from s, u, v, a, t) and the one you want; choose the equation without the fifth.\n\n**Conditions**: the equations work only for **constant acceleration** along a straight line. Choose a positive direction and give every vector a sign.\n\n**Key phrases**: 'starts from rest' → u = 0; 'comes to rest/stops' → v = 0; 'dropped' → u = 0, a = g; 'at maximum height' → v = 0; 'constant velocity' → a = 0."
+    },
+    {
+      "heading": "Multi-stage problems and stopping distance worked out",
+      "body": "**Example 1 — two stages**: a car accelerates from rest at 2 m/s² for 10 s, then travels at constant speed for 20 s, then brakes uniformly to rest in 5 s.\n- Stage 1: v = 0 + 2 × 10 = 20 m/s; s₁ = ½ × 2 × 100 = 100 m.\n- Stage 2: s₂ = 20 × 20 = 400 m.\n- Stage 3: a = (0 − 20)/5 = −4 m/s²; s₃ = ½(20 + 0) × 5 = 50 m.\n- Total = **550 m** in 35 s → average speed ≈ 15.7 m/s.\n\n**Example 2 — finding acceleration**: a minibus increases speed from 10 m/s to 30 m/s over 200 m. v² = u² + 2as → 900 = 100 + 400a → **a = 2 m/s²**; time = (30 − 10)/2 = **10 s**.\n\n**Example 3 — catch-up problem**: a car at rest starts with a = 3 m/s² just as a motorbike passes at constant 15 m/s. They meet when ½(3)t² = 15t → t = **10 s**, distance 150 m; the car's speed then is 30 m/s.\n\n**Stopping distance** = **thinking distance** + **braking distance**.\n- Thinking distance = speed × reaction time (typically 0.5–1 s; longer when tired, distracted by a phone, or after alcohol or khat).\n- Braking distance = v²/(2a) — proportional to **v²**: doubling speed **quadruples** braking distance.\n- At 20 m/s (72 km/h) with reaction time 0.7 s and deceleration 7 m/s²: thinking 14 m + braking 400/14 ≈ 28.6 m → **≈ 43 m**.\n- At 30 m/s: 21 m + 64.3 m ≈ **85 m**.\n- Wet or icy roads, worn tyres and poor brakes reduce the deceleration and increase braking distance. This physics is why speed limits and safe following distances save lives on Ethiopia's roads."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "First equation",
+      "formula": "v = u + at",
+      "where": "no displacement"
+    },
+    {
+      "name": "Second equation",
+      "formula": "s = ut + ½at²",
+      "where": "no final velocity"
+    },
+    {
+      "name": "Third equation",
+      "formula": "v² = u² + 2as",
+      "where": "no time"
+    },
+    {
+      "name": "Fourth equation",
+      "formula": "s = ½(u + v)t",
+      "where": "no acceleration"
+    }
+  ],
+  "examples": [
+    {
+      "question": "A minibus travelling at 15 m/s accelerates uniformly at 2 m/s² for 5 s. Find its final velocity and the distance covered.",
+      "solution": "v = u + at = 15 + 2 × 5 = 25 m/s.\ns = ut + ½at² = 15 × 5 + ½ × 2 × 25 = 75 + 25 = 100 m."
+    },
+    {
+      "question": "A car travelling at 20 m/s sees an obstacle 50 m ahead. The driver's reaction time is 0.5 s and the brakes decelerate the car at 5 m/s². Does the car stop in time?",
+      "solution": "Thinking distance = 20 × 0.5 = 10 m. Braking distance = 20²/(2 × 5) = 40 m. Total = 50 m → it stops just at the obstacle."
+    },
+    {
+      "question": "A body accelerates uniformly from 5 m/s to 15 m/s over 40 m. Find the acceleration and the time taken.",
+      "solution": "a = (15² − 5²)/(2 × 40) = 200/80 = 2.5 m/s². t = (15 − 5)/2.5 = 4 s."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-equations-of-motion-fc1",
+      "front": "v = u + at leaves out which quantity?",
+      "back": "Displacement (s)."
+    },
+    {
+      "id": "physics-equations-of-motion-fc2",
+      "front": "Which equation has no time in it?",
+      "back": "v² = u² + 2as."
+    },
+    {
+      "id": "physics-equations-of-motion-fc3",
+      "front": "s = ut + ½at² leaves out which quantity?",
+      "back": "Final velocity (v)."
+    },
+    {
+      "id": "physics-equations-of-motion-fc4",
+      "front": "s = ½(u + v)t leaves out which quantity?",
+      "back": "Acceleration (a)."
+    },
+    {
+      "id": "physics-equations-of-motion-fc5",
+      "front": "'Starts from rest' means…",
+      "back": "Initial velocity u = 0."
+    },
+    {
+      "id": "physics-equations-of-motion-fc6",
+      "front": "When can the equations of motion be used?",
+      "back": "Only when the acceleration is constant."
+    },
+    {
+      "id": "physics-equations-of-motion-fc7",
+      "front": "Effect of doubling speed on braking distance",
+      "back": "Braking distance becomes four times as long (s ∝ u²)."
+    },
+    {
+      "id": "physics-equations-of-motion-fc8",
+      "front": "Equation without displacement",
+      "back": "v = u + at."
+    },
+    {
+      "id": "physics-equations-of-motion-fc9",
+      "front": "Equation without time",
+      "back": "v² = u² + 2as."
+    },
+    {
+      "id": "physics-equations-of-motion-fc10",
+      "front": "Distance in the nth second",
+      "back": "u + ½a(2n − 1)."
+    },
+    {
+      "id": "physics-equations-of-motion-fc11",
+      "front": "Braking distance depends on",
+      "back": "Square of speed (doubling speed → 4× distance)."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A car starts from rest and accelerates at 3 m/s² for 4 s. What is its final velocity?",
+      "options": {
+        "A": "12 m/s",
+        "B": "7 m/s",
+        "C": "24 m/s",
+        "D": "0.75 m/s"
+      },
+      "answer": "A",
+      "explanation": "v = u + at = 0 + 3 × 4 = 12 m/s.",
+      "id": "physics-equations-of-motion-q1"
+    },
+    {
+      "text": "How far does the car in the previous situation (from rest, 3 m/s², 4 s) travel?",
+      "options": {
+        "A": "24 m",
+        "B": "12 m",
+        "C": "48 m",
+        "D": "6 m"
+      },
+      "answer": "A",
+      "explanation": "s = ut + ½at² = 0 + ½ × 3 × 16 = 24 m.",
+      "id": "physics-equations-of-motion-q2"
+    },
+    {
+      "text": "A car moving at 20 m/s brakes with a deceleration of 5 m/s². How far does it travel before stopping?",
+      "options": {
+        "A": "20 m",
+        "B": "40 m",
+        "C": "80 m",
+        "D": "4 m"
+      },
+      "answer": "B",
+      "explanation": "v² = u² + 2as → 0 = 400 − 10s → s = 40 m.",
+      "id": "physics-equations-of-motion-q3"
+    },
+    {
+      "text": "Which equation would you use to find the time if you know u, v and s?",
+      "options": {
+        "A": "v² = u² + 2as",
+        "B": "s = ut + ½at²",
+        "C": "s = ½(u + v)t",
+        "D": "a = v/t"
+      },
+      "answer": "C",
+      "explanation": "s = ½(u + v)t links s, u, v and t without needing a.",
+      "id": "physics-equations-of-motion-q4"
+    },
+    {
+      "text": "A train slows uniformly from 30 m/s to 10 m/s in 10 s. What distance does it cover?",
+      "options": {
+        "A": "100 m",
+        "B": "300 m",
+        "C": "400 m",
+        "D": "200 m"
+      },
+      "answer": "D",
+      "explanation": "s = ½(u + v)t = ½(30 + 10) × 10 = 200 m.",
+      "id": "physics-equations-of-motion-q5"
+    },
+    {
+      "text": "If a vehicle's speed is tripled, its braking distance (same deceleration) becomes:",
+      "options": {
+        "A": "3 times as long",
+        "B": "9 times as long",
+        "C": "6 times as long",
+        "D": "unchanged"
+      },
+      "answer": "B",
+      "explanation": "Braking distance s = u² ÷ 2a, so it is proportional to u². 3² = 9.",
+      "id": "physics-equations-of-motion-q6"
+    },
+    {
+      "text": "Starting from rest with a = 3 m/s², the distance after 4 s is:",
+      "options": {
+        "A": "12 m",
+        "B": "48 m",
+        "C": "6 m",
+        "D": "24 m"
+      },
+      "answer": "D",
+      "explanation": "½ × 3 × 16.",
+      "id": "physics-equations-of-motion-q7"
+    },
+    {
+      "text": "A car at 25 m/s brakes at 5 m/s². Time to stop:",
+      "options": {
+        "A": "5 s",
+        "B": "125 s",
+        "C": "20 s",
+        "D": "2.5 s"
+      },
+      "answer": "A",
+      "explanation": "25/5.",
+      "id": "physics-equations-of-motion-q8"
+    },
+    {
+      "text": "Using v² = u² + 2as, the speed after falling from rest through 20 m (g = 10) is:",
+      "options": {
+        "A": "200 m/s",
+        "B": "20 m/s",
+        "C": "10 m/s",
+        "D": "40 m/s"
+      },
+      "answer": "B",
+      "explanation": "√400.",
+      "id": "physics-equations-of-motion-q9"
+    },
+    {
+      "text": "If speed doubles, braking distance (same deceleration):",
+      "options": {
+        "A": "doubles",
+        "B": "halves",
+        "C": "quadruples",
+        "D": "is unchanged"
+      },
+      "answer": "C",
+      "explanation": "∝ v².",
+      "id": "physics-equations-of-motion-q10"
+    },
+    {
+      "text": "u = 2 m/s, v = 8 m/s, t = 3 s. Distance:",
+      "options": {
+        "A": "30 m",
+        "B": "15 m",
+        "C": "18 m",
+        "D": "10 m"
+      },
+      "answer": "B",
+      "explanation": "½(10)(3).",
+      "id": "physics-equations-of-motion-q11"
+    },
+    {
+      "text": "From rest with a = 4 m/s², distance travelled in the 2nd second:",
+      "options": {
+        "A": "8 m",
+        "B": "4 m",
+        "C": "6 m",
+        "D": "2 m"
+      },
+      "answer": "C",
+      "explanation": "½ × 4 × 3.",
+      "id": "physics-equations-of-motion-q12"
+    },
+    {
+      "id": "physics-equations-of-motion-q13",
+      "text": "A car travelling at 20 m/s starts to speedup. After 5 minutes its speed is 144 m/s. What is the acceleration of the car?",
+      "options": {
+        "A": "28.8 m/s²",
+        "B": "0.41 m/s²",
+        "C": "24.8 m/s²",
+        "D": "0.55 m/s²"
+      },
+      "answer": "B",
+      "explanation": "a = (144 − 20)/(5 × 60) ≈ 0.41 m/s². (The paper prints the unit as m/s.)",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equations-of-motion-q14",
+      "text": "A car starts from rest and uniformly accelerates to a final speed of 20 m/s in a time of 15 s. How far does the car travel during this time?",
+      "options": {
+        "A": "150 m",
+        "B": "300 m",
+        "C": "450 m",
+        "D": "600 m"
+      },
+      "answer": "A",
+      "explanation": "s = ½(u + v)t = ½(0 + 20)(15) = 150 m.",
+      "source": "Physics Grade 10 Practice Questions, First Semester 2016 E.C. (Chercher Secondary School)"
+    },
+    {
+      "id": "physics-equations-of-motion-q15",
+      "text": "A car at rest accelerates uniformly to a speed of 144 km/h in 2 s. What distance does it cover?",
+      "options": {
+        "A": "288 m",
+        "B": "144 m",
+        "C": "40 m",
+        "D": "20 m"
+      },
+      "answer": "C",
+      "explanation": "144 km/h = 40 m/s. s = ½(0 + 40)(2) = 40 m. The printed key gives D (20 m), but 40 m is correct.",
+      "source": "Physics Grade 10 Practice Questions, First Semester 2016 E.C. (Chercher Secondary School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equations-of-motion-q16",
+      "text": "A car moving with an initial velocity of 32 m/s north has a constant acceleration of 6 m/s² north. After 6 seconds its velocity will be:",
+      "options": {
+        "A": "32 m/s north",
+        "B": "74 m/s south",
+        "C": "43 m/s north",
+        "D": "68 m/s north"
+      },
+      "answer": "D",
+      "explanation": "The printed paper says the acceleration is south, which gives 32 − 36 = −4 m/s (4 m/s south), and that is not an option. PassMatric has changed the direction to north: v = 32 + 6 × 6 = 68 m/s north.",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equations-of-motion-q17",
+      "text": "A block starts from rest and slides without friction down a plane inclined at 30° above the horizontal. How long does it take the block to reach a speed of 20 m/s? (sin 30° = 0.5, g = 10 m/s², a = g sin θ)",
+      "options": {
+        "A": "12 s",
+        "B": "8 s",
+        "C": "6 s",
+        "D": "4 s"
+      },
+      "answer": "D",
+      "explanation": "a = 10 × 0.5 = 5 m/s², so t = 20/5 = 4 s.",
+      "source": "Physics Grade 11 Unit 3 Worksheet: Motion (Kush Academy)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equations-of-motion-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q26.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "Using the final speed: s = vt − ½at² → 60 = 75 − 12.5a, so a = 1.2 m/s².",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equations-of-motion-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q52.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equations-of-motion-q20",
+      "text": "A car initially moving at 5 m/s covers 50 m in 5 s with uniform acceleration. What are its acceleration and the distance it covers during the 5th second?",
+      "options": {
+        "A": "2 m/s² and 14 m",
+        "B": "2.4 m/s² and 20.8 m",
+        "C": "3.2 m/s² and 19.4 m",
+        "D": "2 m/s² and 20.8 m"
+      },
+      "answer": "A",
+      "explanation": "50 = 5 × 5 + ½a × 25 gives a = 2 m/s². Distance in the 5th second = u + a(5 − ½) = 5 + 9 = 14 m.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equations-of-motion-q21",
+      "text": "A car accelerates steadily from rest to 30 m/s in a distance d and time t. Another car takes time 3t to accelerate steadily from rest to the same speed. What distance does the second car cover?",
+      "options": {
+        "A": "3d",
+        "B": "d/3",
+        "C": "d",
+        "D": "d/9"
+      },
+      "answer": "A",
+      "explanation": "Distance = average speed × time = 15 × 3t = 3d.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equations-of-motion-q22",
+      "text": "A racecar moves at a constant 35 m/s. A security car moving at 5 m/s as the racecar passes it accelerates at a constant 5 m/s². What is the security car's speed when it catches up with the racecar?",
+      "options": {
+        "A": "35 m/s",
+        "B": "65 m/s",
+        "C": "60 m/s",
+        "D": "5 m/s"
+      },
+      "answer": "B",
+      "explanation": "35t = 5t + 2.5t² gives t = 12 s, so v = 5 + 5 × 12 = 65 m/s.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equations-of-motion-q23",
+      "text": "An object moves in a straight line with constant acceleration. It is going 16 m/s and, three seconds later, 10 m/s. How far does it move in that time?",
+      "options": {
+        "A": "30 m",
+        "B": "39 m",
+        "C": "48 m",
+        "D": "57 m"
+      },
+      "answer": "B",
+      "explanation": "s = ½(16 + 10) × 3 = 39 m.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equations-of-motion-q24",
+      "text": "A sports car accelerates uniformly from rest to 100 km/h in 8.00 s. What is its speed after the first 5.00 s?",
+      "options": {
+        "A": "34.7 m/s",
+        "B": "44.4 m/s",
+        "C": "28.7 m/s",
+        "D": "17.4 m/s"
+      },
+      "answer": "D",
+      "explanation": "100 km/h = 27.8 m/s, a = 3.47 m/s², v(5 s) = 17.4 m/s.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equations-of-motion-q25",
+      "text": "A car moving north at 25 m/s has a constant acceleration of 3 m/s² south. What is its velocity after 6 s?",
+      "options": {
+        "A": "7 m/s north",
+        "B": "7 m/s south",
+        "C": "20 m/s north",
+        "D": "20 m/s south"
+      },
+      "answer": "A",
+      "explanation": "25 − 3 × 6 = 7 m/s north.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equations-of-motion-q26",
+      "text": "A car decelerates at 0.25 m/s². After 4 s its velocity has dropped to 120 m/s. What was its initial velocity?",
+      "options": {
+        "A": "119 m/s",
+        "B": "121 m/s",
+        "C": "124 m/s",
+        "D": "57 m/s"
+      },
+      "answer": "B",
+      "explanation": "u = v + at = 120 + 0.25 × 4 = 121 m/s.",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-equations-of-motion-q27",
+      "text": "A particle starts from rest and moves in a straight line with uniform acceleration. What is the ratio of the distance covered in the 4th second to that in the 3rd second?",
+      "options": {
+        "A": "4/3",
+        "B": "7/5",
+        "C": "26/9",
+        "D": "2"
+      },
+      "answer": "B",
+      "explanation": "Distance in the nth second ∝ (2n − 1): 7/5.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equations-of-motion-q28",
+      "text": "A driver moving at 20 m/s sees an accident ahead and brakes, decelerating at 5 m/s². How far does the car go before stopping?",
+      "options": {
+        "A": "20 m",
+        "B": "100 m",
+        "C": "120 m",
+        "D": "40 m"
+      },
+      "answer": "D",
+      "explanation": "s = v²/(2a) = 400/10 = 40 m.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equations-of-motion-q29",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q9.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "s = ½at² = ½ × 8 × 9 = 36 m.",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-equations-of-motion-q30",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q15.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

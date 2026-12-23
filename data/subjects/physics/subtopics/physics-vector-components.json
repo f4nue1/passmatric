@@ -1,0 +1,325 @@
+{
+  "id": "physics-vector-components",
+  "summary": "Splitting a vector into perpendicular components, and adding vectors by adding components.",
+  "keyPoints": [
+    "Any vector can be split into two perpendicular components, usually along x and y.",
+    "For a vector A at angle θ from the +x axis: Ax = A cos θ and Ay = A sin θ.",
+    "Rebuild the vector: A = √(Ax² + Ay²) and tan θ = Ay / Ax.",
+    "To add vectors algebraically: add all x-components, add all y-components, then combine.",
+    "Watch the signs: components pointing left or down are negative."
+  ],
+  "notes": [
+    {
+      "heading": "Resolving a vector",
+      "body": "Resolving means replacing a vector with two perpendicular vectors (components) that together have the same effect.\n\nIf A makes an angle θ with the positive x-axis:\n• Horizontal component: Ax = A cos θ\n• Vertical component: Ay = A sin θ\n\nRemember: the component next to the angle uses cos; the one opposite the angle uses sin.\n\nExample: a rope pulls a box with 50 N at 37° above the horizontal. Horizontal pull = 50 cos 37° ≈ 40 N (moves the box); vertical pull = 50 sin 37° ≈ 30 N (partly lifts it)."
+    },
+    {
+      "heading": "Signs and quadrants",
+      "body": "x is positive to the right (east) and negative to the left (west). y is positive up (north) and negative down (south).\n• 1st quadrant (0°–90°): Ax +, Ay +\n• 2nd quadrant (90°–180°): Ax −, Ay +\n• 3rd quadrant (180°–270°): Ax −, Ay −\n• 4th quadrant (270°–360°): Ax +, Ay −\n\nWhen finding the direction from tan θ = Ay/Ax, check the signs to put the angle in the right quadrant."
+    },
+    {
+      "heading": "Adding vectors with components",
+      "body": "1. Resolve each vector into x and y components.\n2. Add the x-components: Rx = Ax + Bx + …\n3. Add the y-components: Ry = Ay + By + …\n4. Magnitude: R = √(Rx² + Ry²)\n5. Direction: tan θ = Ry / Rx (check the quadrant).\n\nIn unit-vector form: if A = 3î + 4ĵ and B = 2î − 6ĵ, then A + B = 5î − 2ĵ, and |A + B| = √(25 + 4) = √29 ≈ 5.4.\n\nThis method is more accurate than drawing and works for any number of vectors."
+    },
+    {
+      "heading": "Resolving forces on slopes and in tension problems",
+      "body": "**Inclined plane** (angle θ to the horizontal), object of weight mg:\n- Component **down the slope** = **mg sin θ**.\n- Component **perpendicular to the slope** (into it) = **mg cos θ**; the normal reaction N = mg cos θ (if no other perpendicular forces).\n- **Example**: a 20 kg box on a frictionless 30° slope (g = 10): force down the slope = 200 × 0.5 = **100 N** → acceleration = g sin θ = **5 m/s²**; normal force = 200 × cos 30° ≈ **173 N**.\n- With friction (μ = 0.2): friction = μN ≈ 34.6 N → net force = 100 − 34.6 = 65.4 N → a ≈ 3.27 m/s².\n- The box stays at rest if mg sin θ ≤ μₛ mg cos θ, i.e. **tan θ ≤ μₛ** — measuring the angle at which an object just starts to slide gives μₛ.\n\n**Pulling at an angle**: a 50 N force at 37° above the horizontal pulls a sledge. Horizontal component = 50 cos 37° ≈ **40 N** (moves the sledge); vertical component = 50 sin 37° ≈ **30 N** (lifts it slightly, reducing the normal force and friction).\n\n**Hanging objects**: a 100 N picture hangs from two strings, each at 30° to the horizontal. Vertical balance: 2T sin 30° = 100 → **T = 100 N**. If the strings were at 10°, T = 100/(2 sin 10°) ≈ 288 N — shallow strings need large tensions (why washing lines sag)."
+    },
+    {
+      "heading": "Finding a resultant from components: full method",
+      "body": "**Steps**:\n1. Choose axes (usually x horizontal/east, y vertical/north).\n2. Resolve every vector: Fₓ = F cos θ, Fᵧ = F sin θ (θ measured from the +x axis), with signs from the quadrant.\n3. Add all x components (ΣFₓ) and all y components (ΣFᵧ).\n4. Magnitude R = √(ΣFₓ² + ΣFᵧ²).\n5. Direction α = tan⁻¹(|ΣFᵧ|/|ΣFₓ|), then place it in the correct quadrant.\n\n**Example**: three forces act on a point: 10 N at 0°, 20 N at 90°, 15 N at 210°.\n- x: 10 + 0 + 15 cos 210° = 10 − 12.99 = −2.99 N.\n- y: 0 + 20 + 15 sin 210° = 20 − 7.5 = 12.5 N.\n- R = √(8.94 + 156.25) ≈ **12.9 N**.\n- α = tan⁻¹(12.5/2.99) ≈ 76.5°, and since x < 0 and y > 0 (quadrant II), the direction is 180° − 76.5° = **103.5°** from the +x axis.\n\n**Equilibrium check**: if ΣFₓ = 0 and ΣFᵧ = 0, the resultant is zero and the object is in equilibrium (at rest or moving with constant velocity).\n\n**Unit-vector form**: a vector with components (3, −4) is written 3**i** − 4**j**; magnitude 5. Adding (3**i** − 4**j**) + (2**i** + 6**j**) = 5**i** + 2**j**.\n\n**Why components are powerful**: they turn a hard geometry problem into simple addition, and they let us treat horizontal and vertical motion separately — the key to projectile motion."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Components",
+      "formula": "Ax = A cos θ,  Ay = A sin θ",
+      "where": "θ = angle from the positive x-axis"
+    },
+    {
+      "name": "Magnitude and direction",
+      "formula": "A = √(Ax² + Ay²),  tan θ = Ay / Ax",
+      "where": "Check the signs of Ax and Ay for the quadrant"
+    },
+    {
+      "name": "Adding by components",
+      "formula": "Rx = ΣAx,  Ry = ΣAy",
+      "where": "Then R = √(Rx² + Ry²)"
+    }
+  ],
+  "examples": [
+    {
+      "question": "A plane flies 100 km at 30° north of east, then 50 km due north. Find its displacement.",
+      "solution": "First leg: x = 100 cos 30° = 86.6 km, y = 100 sin 30° = 50 km.\nSecond leg: x = 0, y = 50 km.\nRx = 86.6 km, Ry = 100 km.\nR = √(86.6² + 100²) = √(7500 + 10 000) ≈ 132 km.\ntan θ = 100 / 86.6 ≈ 1.155, so θ ≈ 49° north of east."
+    },
+    {
+      "question": "Find the resultant of A = 3î + 4ĵ and B = −7î + 2ĵ.",
+      "solution": "Rx = 3 + (−7) = −4; Ry = 4 + 2 = 6.\nR = √(16 + 36) = √52 ≈ 7.2.\ntan θ = 6 / (−4): x is negative and y positive, so R is in the 2nd quadrant. The reference angle is tan⁻¹(1.5) ≈ 56°, so θ ≈ 180° − 56° = 124° from the +x axis."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-vector-components-fc1",
+      "front": "Resolving a vector",
+      "back": "Splitting it into two perpendicular components with the same combined effect."
+    },
+    {
+      "id": "physics-vector-components-fc2",
+      "front": "x-component of A at θ from +x axis",
+      "back": "Ax = A cos θ"
+    },
+    {
+      "id": "physics-vector-components-fc3",
+      "front": "y-component of A at θ from +x axis",
+      "back": "Ay = A sin θ"
+    },
+    {
+      "id": "physics-vector-components-fc4",
+      "front": "Magnitude from components",
+      "back": "A = √(Ax² + Ay²)"
+    },
+    {
+      "id": "physics-vector-components-fc5",
+      "front": "Direction from components",
+      "back": "tan θ = Ay / Ax (check the quadrant)"
+    },
+    {
+      "id": "physics-vector-components-fc6",
+      "front": "Signs in the 2nd quadrant",
+      "back": "Ax negative, Ay positive."
+    },
+    {
+      "id": "physics-vector-components-fc7",
+      "front": "Magnitude of 6î − 8ĵ",
+      "back": "√(36 + 64) = 10"
+    },
+    {
+      "id": "physics-vector-components-fc8",
+      "front": "Horizontal component of F at angle θ to horizontal",
+      "back": "F cos θ."
+    },
+    {
+      "id": "physics-vector-components-fc9",
+      "front": "Vertical component of F at angle θ to horizontal",
+      "back": "F sin θ."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A force of 20 N acts at 30° above the horizontal. Its horizontal component is:",
+      "options": {
+        "A": "17.3 N",
+        "B": "10 N",
+        "C": "20 N",
+        "D": "11.5 N"
+      },
+      "answer": "A",
+      "explanation": "Fx = 20 cos 30° = 20 × 0.866 ≈ 17.3 N.",
+      "id": "physics-vector-components-q1"
+    },
+    {
+      "text": "The vertical component of a 40 m/s velocity directed at 30° above the horizontal is:",
+      "options": {
+        "A": "20 m/s",
+        "B": "34.6 m/s",
+        "C": "40 m/s",
+        "D": "10 m/s"
+      },
+      "answer": "A",
+      "explanation": "vy = 40 sin 30° = 40 × 0.5 = 20 m/s.",
+      "id": "physics-vector-components-q2"
+    },
+    {
+      "text": "A vector has components Ax = −3 and Ay = 4. Its magnitude is:",
+      "options": {
+        "A": "1",
+        "B": "5",
+        "C": "7",
+        "D": "25"
+      },
+      "answer": "B",
+      "explanation": "A = √((−3)² + 4²) = √25 = 5. Signs do not affect the magnitude.",
+      "id": "physics-vector-components-q3"
+    },
+    {
+      "text": "A vector with Ax negative and Ay negative lies in which quadrant?",
+      "options": {
+        "A": "First",
+        "B": "Second",
+        "C": "Third",
+        "D": "Fourth"
+      },
+      "answer": "C",
+      "explanation": "Both components are negative in the third quadrant (180°–270°).",
+      "id": "physics-vector-components-q4"
+    },
+    {
+      "text": "If A = 2î + 3ĵ and B = 4î − ĵ, then A + B is:",
+      "options": {
+        "A": "6î + 4ĵ",
+        "B": "−2î + 4ĵ",
+        "C": "8î − 3ĵ",
+        "D": "6î + 2ĵ"
+      },
+      "answer": "D",
+      "explanation": "Add components: (2 + 4)î + (3 − 1)ĵ = 6î + 2ĵ.",
+      "id": "physics-vector-components-q5"
+    },
+    {
+      "text": "A vector of magnitude 10 makes 90° with the +x axis. Its x-component is:",
+      "options": {
+        "A": "0",
+        "B": "10",
+        "C": "−10",
+        "D": "5"
+      },
+      "answer": "A",
+      "explanation": "Ax = 10 cos 90° = 0. The vector points straight along y.",
+      "id": "physics-vector-components-q6"
+    },
+    {
+      "text": "Which angle does the vector 5î + 5ĵ make with the +x axis?",
+      "options": {
+        "A": "30°",
+        "B": "45°",
+        "C": "60°",
+        "D": "90°"
+      },
+      "answer": "B",
+      "explanation": "tan θ = 5/5 = 1, so θ = 45°.",
+      "id": "physics-vector-components-q7"
+    },
+    {
+      "text": "A 20 N force at 30° above the horizontal has a horizontal component of:",
+      "options": {
+        "A": "10 N",
+        "B": "17.3 N",
+        "C": "20 N",
+        "D": "11.5 N"
+      },
+      "answer": "B",
+      "explanation": "20 cos 30°.",
+      "id": "physics-vector-components-q8"
+    },
+    {
+      "text": "Its vertical component is:",
+      "options": {
+        "A": "10 N",
+        "B": "17.3 N",
+        "C": "20 N",
+        "D": "5 N"
+      },
+      "answer": "A",
+      "explanation": "20 sin 30°.",
+      "id": "physics-vector-components-q9"
+    },
+    {
+      "text": "A vector has components (−3, 4). Its magnitude is:",
+      "options": {
+        "A": "7",
+        "B": "1",
+        "C": "25",
+        "D": "5"
+      },
+      "answer": "D",
+      "explanation": "√25.",
+      "id": "physics-vector-components-q10"
+    },
+    {
+      "text": "A vector with components (−3, −3) lies in quadrant:",
+      "options": {
+        "A": "I",
+        "B": "II",
+        "C": "III",
+        "D": "IV"
+      },
+      "answer": "C",
+      "explanation": "Both negative.",
+      "id": "physics-vector-components-q11"
+    },
+    {
+      "text": "Weight component along a smooth 30° incline for a 10 N object:",
+      "options": {
+        "A": "8.7 N",
+        "B": "5 N",
+        "C": "10 N",
+        "D": "0"
+      },
+      "answer": "B",
+      "explanation": "mg sin θ.",
+      "id": "physics-vector-components-q12"
+    },
+    {
+      "id": "physics-vector-components-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q12.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "A + B + C = (4 − 3)î + (−1 + 2)ĵ − k̂ = î + ĵ − k̂, magnitude √3, so the unit vector is (î + ĵ − k̂)/√3.",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-vector-components-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q14.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "A = 7ĵ, B = 20(0.7î + 0.7ĵ) = 14î + 14ĵ, C = 10(0.7î − 0.7ĵ) = 7î − 7ĵ. Sum = 21î + 14ĵ.",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-vector-components-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q3.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "Aₓ = 10 cos 53° = 6, A_y = 10 sin 53° = 8.",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-vector-components-q16",
+      "text": "An aeroplane flies at 720 km/h in a direction 37° north of west. How far west does it travel in one hour? (sin 37° = 0.6, cos 37° = 0.8)",
+      "options": {
+        "A": "432 km",
+        "B": "504 km",
+        "C": "576 km",
+        "D": "720 km"
+      },
+      "answer": "C",
+      "explanation": "720 × cos 37° = 576 km.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-vector-components-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q13.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

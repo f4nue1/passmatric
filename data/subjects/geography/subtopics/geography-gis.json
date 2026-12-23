@@ -1,0 +1,232 @@
+{
+  "id": "geography-gis",
+  "summary": "Geospatial data, GIS components and functions, remote sensing, GPS, data models (raster and vector), and applications of GIS.",
+  "keyPoints": [
+    "A Geographic Information System (GIS) captures, stores, analyses and displays spatial (location-based) data.",
+    "Components: hardware, software, data, people and methods (procedures).",
+    "Data models: vector (points, lines, polygons) and raster (grid of cells/pixels, e.g. satellite images).",
+    "Data sources: GPS (satellite positioning), remote sensing (satellite and aerial images), surveys, census and existing maps.",
+    "Applications: urban planning, agriculture, disaster management, environmental monitoring, health, transport and elections."
+  ],
+  "notes": [
+    {
+      "heading": "GIS functions",
+      "body": "Data input, storage, querying, overlay analysis (combining layers), buffering (zones around features), network analysis (best routes), and map output."
+    },
+    {
+      "heading": "Remote sensing",
+      "body": "Sensors on satellites or drones record reflected or emitted energy. Passive sensors use sunlight; active sensors (radar) send their own signal. Resolution affects detail. Ethiopia launched its first satellite (ETRSS-1) in 2019 for earth observation."
+    },
+    {
+      "heading": "Components of GIS",
+      "body": "1. **Hardware**: computers, GPS receivers, scanners, printers.\n2. **Software**: e.g. ArcGIS, QGIS (free), Google Earth.\n3. **Data**: spatial (location) and attribute (descriptive) data.\n4. **People**: trained users and analysts.\n5. **Methods/procedures**.\n\nData models:\n- **Vector**: points (wells, towns), lines (roads, rivers), polygons (lakes, regions).\n- **Raster**: grid of cells (pixels) — satellite images, elevation models."
+    },
+    {
+      "heading": "GPS and remote sensing",
+      "body": "**GPS (Global Positioning System)**: satellites send signals; a receiver uses signals from at least **4 satellites** to calculate latitude, longitude and altitude. Uses: navigation, mapping, surveying, ride-hailing apps.\n\n**Remote sensing**: collecting information about the Earth without contact — from satellites (Landsat, Sentinel), aircraft, drones.\n- **Passive** sensors record reflected sunlight; **active** sensors (radar) send their own signal and work through clouds.\n- Ethiopia launched its first satellite, **ETRSS-1**, in **2019** (Ethiopian Space Science and Technology Institute)."
+    },
+    {
+      "heading": "Applications of GIS in Ethiopia",
+      "body": "- **Agriculture**: crop monitoring, soil mapping, early warning for drought and locusts.\n- **Urban planning**: land use, roads, utilities, property registration.\n- **Health**: mapping malaria cases, locating health posts.\n- **Disaster management**: flood mapping, drought monitoring.\n- **Natural resources**: forest cover change, watershed management, mining.\n- **Elections and census**: mapping enumeration areas.\n- **Transport**: route planning and logistics."
+    },
+    {
+      "heading": "GIS data models, layers and analysis",
+      "body": "**A Geographic Information System (GIS)** is a computer-based system for **capturing, storing, managing, analysing and displaying spatial (geographic) data** — information linked to locations on the Earth's surface. GIS answers questions such as *Where is it? What is near it? What has changed? What patterns exist? What if …?*\n\n**Components of a GIS**:\n1. **Hardware**: computers, servers, GPS receivers, scanners, printers, drones.\n2. **Software**: GIS programs such as **ArcGIS** (commercial) and **QGIS** (free and open-source), Google Earth.\n3. **Data**: spatial data (location) + attribute data (characteristics).\n4. **People**: trained users and analysts.\n5. **Methods/procedures**: rules and techniques for analysis.\n\n**Types of data**:\n- **Spatial data** — *where* things are: coordinates (latitude/longitude or grid references).\n- **Attribute data** — *what* things are: descriptive information in tables (e.g. a school's name, number of students, teachers).\n\n**Data models**:\n- **Vector model**: represents features as **points** (wells, schools, towns), **lines** (roads, rivers, power lines) and **polygons** (areas — regions, lakes, farms, land parcels). Precise boundaries; good for discrete features.\n- **Raster model**: represents the world as a **grid of cells (pixels)**, each with a value — e.g. satellite images, elevation (digital elevation models, DEMs), rainfall, temperature, land cover. Good for continuous data.\n\n**Layers**: GIS stores different themes as separate **layers** (e.g. roads, rivers, settlements, soils, land use, population) that can be **overlaid** to show relationships.\n\n**Main GIS functions (analysis)**:\n- **Data capture**: digitising maps, GPS field data, importing satellite images, census tables.\n- **Query**: selecting features by attributes or location (e.g. 'show all health posts more than 10 km from a road').\n- **Buffering**: creating zones of a set distance around features (e.g. a 500 m buffer along rivers to protect riparian vegetation).\n- **Overlay analysis**: combining layers to find suitable or risky areas (e.g. land suitable for coffee = right altitude + rainfall + soil).\n- **Network analysis**: shortest or fastest routes (ambulances, delivery).\n- **Terrain analysis**: slope, aspect, watersheds, viewsheds from DEMs.\n- **Change detection**: comparing images from different dates (e.g. deforestation, urban growth, lake shrinkage).\n- **Map production and visualisation**: printed maps, web maps, 3D views, dashboards."
+    },
+    {
+      "heading": "GPS, remote sensing and GIS applications in Ethiopia",
+      "body": "**Global Positioning System (GPS)**: a satellite navigation system operated by the USA, with about **30 satellites** orbiting the Earth. A receiver calculates its position (latitude, longitude, altitude) by measuring signals from at least **four** satellites (**trilateration**). Other systems: Russia's **GLONASS**, the EU's **Galileo**, China's **BeiDou** — together called **GNSS**. Uses: navigation (phones, vehicles, aircraft), surveying and mapping, field data collection, tracking livestock and wildlife, precision agriculture.\n\n**Remote sensing**: collecting information about the Earth's surface **from a distance**, mainly by **satellites** and aircraft/drones, by recording reflected or emitted **electromagnetic radiation**.\n- **Passive sensors** record reflected sunlight or emitted heat (e.g. **Landsat** — imagery since **1972**, free to use; **Sentinel-2** of the EU's Copernicus programme; **MODIS**).\n- **Active sensors** send their own signal and record the return — **radar** (works through clouds and at night) and **LiDAR**.\n- **Resolution**: spatial (pixel size — from about 30 m for Landsat to under 1 m for commercial satellites), temporal (how often an area is revisited), spectral (number of wavelength bands).\n- **Applications**: monitoring vegetation health (**NDVI** — the Normalised Difference Vegetation Index), drought, floods, deforestation, crop yields, urban growth, glaciers, weather forecasting.\n- **Ethiopia in space**: Ethiopia launched its first satellite, **ETRSS-1** (Ethiopian Remote Sensing Satellite), in **December 2019** (with Chinese support), to monitor agriculture, climate and the environment, and a second satellite (**ET-SMART-RSS**) in **December 2020**. The **Space Science and Geospatial Institute** (formed from the Ethiopian Space Science and Technology Institute and the Geospatial Information Institute) leads this work, including the **Entoto Observatory**.\n\n**GIS applications in Ethiopia**:\n- **Agriculture**: soil fertility mapping (**EthioSIS** — the Ethiopian Soil Information System), crop suitability analysis, locust monitoring, drought early warning.\n- **Land administration**: **second-level land certification** using GIS and aerial/satellite images to map millions of farm plots; urban cadastre.\n- **Census and elections**: mapping enumeration areas and polling stations.\n- **Health**: mapping malaria risk, planning health post locations, vaccination campaigns.\n- **Natural resources**: forest cover monitoring for REDD+ and Green Legacy, watershed planning, water point mapping.\n- **Urban planning and infrastructure**: master plans, road networks, utilities, addressing systems.\n- **Disaster risk management**: flood mapping (Awash, Wabe Shebelle), landslide risk, earthquake hazard maps along the Rift.\n- **Conservation**: tracking wildlife (Ethiopian wolf), mapping national park boundaries and encroachment.\n- **Business and services**: delivery apps, ride-hailing (e.g. RIDE, Feres), mobile network planning."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "geography-gis-fc1",
+      "front": "GIS",
+      "back": "A system for capturing, storing, analysing and displaying spatial data."
+    },
+    {
+      "id": "geography-gis-fc2",
+      "front": "Five GIS components",
+      "back": "Hardware, software, data, people, methods."
+    },
+    {
+      "id": "geography-gis-fc3",
+      "front": "Vector data",
+      "back": "Points, lines and polygons."
+    },
+    {
+      "id": "geography-gis-fc4",
+      "front": "Raster data",
+      "back": "Grid of cells (pixels)."
+    },
+    {
+      "id": "geography-gis-fc5",
+      "front": "GPS",
+      "back": "Global Positioning System: satellite-based positioning."
+    },
+    {
+      "id": "geography-gis-fc6",
+      "front": "Remote sensing",
+      "back": "Gathering information about the Earth from a distance."
+    },
+    {
+      "id": "geography-gis-fc7",
+      "front": "Ethiopia's first satellite",
+      "back": "ETRSS-1 (2019)."
+    },
+    {
+      "id": "geography-gis-fc8",
+      "front": "Vector data types",
+      "back": "Points, lines and polygons."
+    },
+    {
+      "id": "geography-gis-fc9",
+      "front": "Minimum satellites for a 3D GPS fix",
+      "back": "Four."
+    },
+    {
+      "id": "geography-gis-fc10",
+      "front": "Free GIS software",
+      "back": "QGIS."
+    },
+    {
+      "id": "geography-gis-fc11",
+      "front": "Active remote sensing",
+      "back": "Sensor sends its own signal (e.g. radar)."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A satellite image is an example of ___ data.",
+      "options": {
+        "A": "vector",
+        "B": "tabular",
+        "C": "raster",
+        "D": "audio"
+      },
+      "answer": "C",
+      "explanation": "Pixel grid.",
+      "id": "geography-gis-q1"
+    },
+    {
+      "text": "A river on a GIS map is usually stored as a:",
+      "options": {
+        "A": "line",
+        "B": "point",
+        "C": "polygon",
+        "D": "pixel only"
+      },
+      "answer": "A",
+      "explanation": "Line feature.",
+      "id": "geography-gis-q2"
+    },
+    {
+      "text": "Which is NOT a component of GIS?",
+      "options": {
+        "A": "Weather",
+        "B": "Hardware",
+        "C": "Software",
+        "D": "Data"
+      },
+      "answer": "A",
+      "explanation": "Not a component.",
+      "id": "geography-gis-q3"
+    },
+    {
+      "text": "Creating a zone 1 km around a school in GIS is called:",
+      "options": {
+        "A": "overlay",
+        "B": "buffering",
+        "C": "geocoding",
+        "D": "digitising"
+      },
+      "answer": "B",
+      "explanation": "Buffer analysis.",
+      "id": "geography-gis-q4"
+    },
+    {
+      "text": "Ethiopia launched its first earth observation satellite in:",
+      "options": {
+        "A": "2009",
+        "B": "2023",
+        "C": "2015",
+        "D": "2019"
+      },
+      "answer": "D",
+      "explanation": "ETRSS-1.",
+      "id": "geography-gis-q5"
+    },
+    {
+      "text": "GPS determines location using:",
+      "options": {
+        "A": "radio towers only",
+        "B": "compasses",
+        "C": "satellites",
+        "D": "maps only"
+      },
+      "answer": "C",
+      "explanation": "Satellite signals.",
+      "id": "geography-gis-q6"
+    },
+    {
+      "text": "A road in a GIS is usually stored as a:",
+      "options": {
+        "A": "point",
+        "B": "line",
+        "C": "polygon",
+        "D": "pixel"
+      },
+      "answer": "B",
+      "explanation": "Line.",
+      "id": "geography-gis-q7"
+    },
+    {
+      "text": "Satellite images are stored as:",
+      "options": {
+        "A": "vector data",
+        "B": "attribute tables only",
+        "C": "raster data",
+        "D": "text"
+      },
+      "answer": "C",
+      "explanation": "Raster.",
+      "id": "geography-gis-q8"
+    },
+    {
+      "text": "Radar can produce images through clouds because it is:",
+      "options": {
+        "A": "passive",
+        "B": "optical",
+        "C": "manual",
+        "D": "active"
+      },
+      "answer": "D",
+      "explanation": "Own signal.",
+      "id": "geography-gis-q9"
+    },
+    {
+      "text": "Ethiopia launched its first satellite in:",
+      "options": {
+        "A": "2019",
+        "B": "2009",
+        "C": "2015",
+        "D": "2023"
+      },
+      "answer": "A",
+      "explanation": "ETRSS-1.",
+      "id": "geography-gis-q10"
+    },
+    {
+      "text": "Which is a GIS application in health?",
+      "options": {
+        "A": "Counting votes manually",
+        "B": "Printing money",
+        "C": "Brewing coffee",
+        "D": "Mapping malaria cases"
+      },
+      "answer": "D",
+      "explanation": "Spatial analysis.",
+      "id": "geography-gis-q11"
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "id": "physics-scalars-and-vectors",
+  "summary": "The difference between scalar and vector quantities, how vectors are drawn and written, and the types of vectors.",
+  "keyPoints": [
+    "Scalar: magnitude only. Vector: magnitude and direction.",
+    "A vector is drawn as an arrow: its length shows magnitude (to scale) and the arrowhead shows direction.",
+    "Directions can be given as compass bearings (30° north of east) or as an angle from the +x axis.",
+    "Equal vectors have the same magnitude and direction; a negative vector has the same magnitude but opposite direction.",
+    "A unit vector has magnitude 1 and only shows direction: î along x, ĵ along y."
+  ],
+  "notes": [
+    {
+      "heading": "Scalars and vectors",
+      "body": "Scalars are fully described by a number and a unit: mass 5 kg, time 10 s, distance 3 km, speed 20 m/s, energy 50 J.\n\nVectors also need a direction: displacement 3 km north, velocity 20 m/s west, force 10 N downward, acceleration 9.8 m/s² downward.\n\nScalars add by ordinary arithmetic (2 kg + 3 kg = 5 kg). Vectors add by vector rules: 3 N east + 4 N north is 5 N, not 7 N."
+    },
+    {
+      "heading": "Representing vectors",
+      "body": "In writing: a bold letter (A) or a letter with an arrow over it. The magnitude is written |A| or simply A.\n\nIn drawings: an arrow. Choose a scale (for example 1 cm = 10 N). The arrow's length gives the magnitude and the arrowhead gives the direction. The start is the tail; the end is the head.\n\nGiving directions:\n• Compass: 'N 30° E' means start facing north, then turn 30° towards east.\n• Angle from the positive x-axis, measured anticlockwise (standard position).\n\nIn component form: A = Ax î + Ay ĵ, where î and ĵ are unit vectors along x and y."
+    },
+    {
+      "heading": "Types of vectors",
+      "body": "• Equal vectors: same magnitude and same direction (they can be in different places).\n• Negative (opposite) vector: −A has the same magnitude as A but points the opposite way.\n• Zero (null) vector: magnitude zero, e.g. the displacement after returning to your starting point.\n• Unit vector: magnitude 1, used to show direction only (Â = A/|A|).\n• Collinear vectors: along the same line (parallel or antiparallel).\n• Coplanar vectors: lie in the same plane.\n• Position vector: points from the origin to a position.\n• Resultant: a single vector with the same effect as several vectors together."
+    },
+    {
+      "heading": "Working with vectors in everyday problems",
+      "body": "**Why direction matters**: a pilot flying to Mekelle must account for wind; two people pulling a cart in different directions don't simply add their forces.\n\n**Examples of vector quantities**: displacement, velocity, acceleration, force, weight, momentum, impulse, electric field, magnetic field.\n**Scalars**: distance, speed, mass, time, temperature, energy, work, power, density, volume, charge, potential.\n\n**Specifying direction**:\n- Angle from a reference axis (30° above the horizontal).\n- **Compass bearings**: N30°E (30° east of north); bearings measured clockwise from north (060°).\n\n**Resultant**: the single vector with the same effect as two or more vectors.\n- Two forces 3 N and 4 N: resultant can be anywhere from **1 N** (opposite) to **7 N** (same direction); at right angles it is **5 N**.\n- General rule: |A − B| ≤ |R| ≤ A + B.\n\n**Equilibrant**: equal in size and opposite to the resultant — the force that would balance the others."
+    },
+    {
+      "heading": "Vector notation and multiplying by scalars",
+      "body": "**Notation**: a vector is printed in **bold** (**F**), written with an arrow above (F→) or underlined; its magnitude is written |F| or simply F (italic, not bold).\n\n**Drawing vectors**: choose a scale (e.g. 1 cm = 10 N); the length of the arrow shows magnitude and the arrowhead shows direction. A 35 N force at 30° above the horizontal is drawn as a 3.5 cm arrow at 30°.\n\n**Multiplying a vector by a scalar**:\n- A positive scalar changes the **magnitude** but not the direction: 3**v** is three times as long as **v**.\n- A negative scalar **reverses** the direction: −2**v** is twice as long and points the opposite way.\n- Physics examples: **F = ma** (mass is a scalar, so force and acceleration point the same way); **p = mv** (momentum is in the direction of velocity); **W = mg** (weight points in the direction of g, downwards).\n\n**Equal vectors** have the same magnitude **and** direction, wherever they are drawn. **Negative vector**: same magnitude, opposite direction. **Zero (null) vector**: zero magnitude, no defined direction (the displacement after returning to the start).\n\n**Collinear vectors** act along the same line; **coplanar** vectors lie in the same plane; **concurrent** forces act through the same point.\n\n**Scalar quantities can still be negative** (temperature −5°C, charge −2 C, work done by friction), but this sign does not mean a direction in space."
+    },
+    {
+      "heading": "Exam focus: classify the quantity",
+      "body": "- **Scalars**: mass, time, distance, speed, energy, work, power, temperature, density, charge, volume, pressure.\n- **Vectors**: displacement, velocity, acceleration, force, weight, momentum, impulse, electric field, magnetic field.\n- Vectors add by geometry (triangle or parallelogram), not ordinary arithmetic."
+    },
+    {
+      "heading": "Quick check",
+      "body": "Is temperature a vector? No — it has magnitude only, even when negative. Is weight a vector? Yes — it always points towards the centre of the Earth."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-scalars-and-vectors-fc1",
+      "front": "Scalar",
+      "back": "A quantity with magnitude only (e.g. mass, time, speed, energy)."
+    },
+    {
+      "id": "physics-scalars-and-vectors-fc2",
+      "front": "Vector",
+      "back": "A quantity with magnitude and direction (e.g. displacement, velocity, force)."
+    },
+    {
+      "id": "physics-scalars-and-vectors-fc3",
+      "front": "How is a vector drawn?",
+      "back": "As an arrow: length (to scale) = magnitude, arrowhead = direction."
+    },
+    {
+      "id": "physics-scalars-and-vectors-fc4",
+      "front": "Equal vectors",
+      "back": "Same magnitude and same direction."
+    },
+    {
+      "id": "physics-scalars-and-vectors-fc5",
+      "front": "Negative of a vector A",
+      "back": "Same magnitude as A, opposite direction."
+    },
+    {
+      "id": "physics-scalars-and-vectors-fc6",
+      "front": "Unit vector",
+      "back": "A vector of magnitude 1 that shows direction only; î along x, ĵ along y."
+    },
+    {
+      "id": "physics-scalars-and-vectors-fc7",
+      "front": "Null vector",
+      "back": "A vector with zero magnitude."
+    },
+    {
+      "id": "physics-scalars-and-vectors-fc8",
+      "front": "What does N 30° E mean?",
+      "back": "Start facing north and turn 30° towards east."
+    },
+    {
+      "id": "physics-scalars-and-vectors-fc9",
+      "front": "Range of resultant of 3 N and 4 N",
+      "back": "1 N to 7 N."
+    },
+    {
+      "id": "physics-scalars-and-vectors-fc10",
+      "front": "Equilibrant",
+      "back": "Equal and opposite to the resultant."
+    },
+    {
+      "id": "physics-scalars-and-vectors-fc11",
+      "front": "Bearing N30°E",
+      "back": "30° east of north."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which of the following is a vector quantity?",
+      "options": {
+        "A": "Mass",
+        "B": "Acceleration",
+        "C": "Speed",
+        "D": "Energy"
+      },
+      "answer": "B",
+      "explanation": "Acceleration has a direction. Mass, speed and energy are scalars.",
+      "id": "physics-scalars-and-vectors-q1"
+    },
+    {
+      "text": "Two vectors are equal if they have:",
+      "options": {
+        "A": "the same magnitude only",
+        "B": "the same direction only",
+        "C": "the same starting point",
+        "D": "the same magnitude and direction"
+      },
+      "answer": "D",
+      "explanation": "Equal vectors match in both size and direction; their position does not matter.",
+      "id": "physics-scalars-and-vectors-q2"
+    },
+    {
+      "text": "On a scale of 1 cm = 5 N, how long is the arrow for a 35 N force?",
+      "options": {
+        "A": "5 cm",
+        "B": "35 cm",
+        "C": "7 cm",
+        "D": "3.5 cm"
+      },
+      "answer": "C",
+      "explanation": "35 N ÷ 5 N per cm = 7 cm.",
+      "id": "physics-scalars-and-vectors-q3"
+    },
+    {
+      "text": "The magnitude of a unit vector is:",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "equal to the vector it represents",
+        "D": "always 10"
+      },
+      "answer": "B",
+      "explanation": "A unit vector has magnitude exactly 1.",
+      "id": "physics-scalars-and-vectors-q4"
+    },
+    {
+      "text": "A person walks 50 m around a track and returns to the starting point. The displacement is:",
+      "options": {
+        "A": "zero",
+        "B": "50 m",
+        "C": "100 m",
+        "D": "25 m"
+      },
+      "answer": "A",
+      "explanation": "Displacement depends only on start and end positions; they are the same, so it is a null vector.",
+      "id": "physics-scalars-and-vectors-q5"
+    },
+    {
+      "text": "If A = 6 N east, then −A is:",
+      "options": {
+        "A": "−6 N east only as a number",
+        "B": "6 N north",
+        "C": "0 N",
+        "D": "6 N west"
+      },
+      "answer": "D",
+      "explanation": "The negative vector has the same size but the opposite direction.",
+      "id": "physics-scalars-and-vectors-q6"
+    },
+    {
+      "text": "Which is a vector?",
+      "options": {
+        "A": "Energy",
+        "B": "Momentum",
+        "C": "Power",
+        "D": "Temperature"
+      },
+      "answer": "B",
+      "explanation": "Has direction.",
+      "id": "physics-scalars-and-vectors-q7"
+    },
+    {
+      "text": "Two forces of 6 N and 8 N act. Which cannot be the resultant?",
+      "options": {
+        "A": "2 N",
+        "B": "10 N",
+        "C": "14 N",
+        "D": "16 N"
+      },
+      "answer": "D",
+      "explanation": "Max 14 N.",
+      "id": "physics-scalars-and-vectors-q8"
+    },
+    {
+      "text": "The equilibrant of a 10 N force acting east is:",
+      "options": {
+        "A": "10 N east",
+        "B": "0 N",
+        "C": "10 N west",
+        "D": "20 N west"
+      },
+      "answer": "C",
+      "explanation": "Opposite.",
+      "id": "physics-scalars-and-vectors-q9"
+    },
+    {
+      "text": "Which is a scalar?",
+      "options": {
+        "A": "Weight",
+        "B": "Work",
+        "C": "Displacement",
+        "D": "Acceleration"
+      },
+      "answer": "B",
+      "explanation": "No direction.",
+      "id": "physics-scalars-and-vectors-q10"
+    },
+    {
+      "text": "A bearing of 090° points:",
+      "options": {
+        "A": "east",
+        "B": "north",
+        "C": "south",
+        "D": "west"
+      },
+      "answer": "A",
+      "explanation": "Clockwise from N.",
+      "id": "physics-scalars-and-vectors-q11"
+    },
+    {
+      "id": "physics-scalars-and-vectors-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-esslce-2006-neaea-q24.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-scalars-and-vectors-q13",
+      "text": "Which of the following pair of vectors are collinear?",
+      "options": {
+        "A": "(4, 2) and (−4, −2)",
+        "B": "(4, 2) and (−4, 2)",
+        "C": "(4, 2) and (4, −2)",
+        "D": "(−4, −2) and (4, −2)"
+      },
+      "answer": "A",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-scalars-and-vectors-q14",
+      "text": "Which of the following is NOT a vector quantity?",
+      "options": {
+        "A": "Displacement",
+        "B": "Electric field",
+        "C": "Work",
+        "D": "Acceleration"
+      },
+      "answer": "C",
+      "source": "Physics Grade 10 Practice Questions, First Semester 2016 E.C. (Chercher Secondary School)"
+    },
+    {
+      "id": "physics-scalars-and-vectors-q15",
+      "text": "Which group contains only vector quantities?",
+      "options": {
+        "A": "Force, speed, distance and momentum",
+        "B": "Work, time, velocity and electric current",
+        "C": "Energy, pressure, volume and acceleration",
+        "D": "Momentum, force, acceleration and displacement"
+      },
+      "answer": "D",
+      "source": "Physics Grade 10 Practice Questions, First Semester 2016 E.C. (Chercher Secondary School)"
+    },
+    {
+      "id": "physics-scalars-and-vectors-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q7.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-scalars-and-vectors-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q10.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-scalars-and-vectors-q18",
+      "text": "Which group contains only scalar quantities?",
+      "options": {
+        "A": "mass, distance, velocity",
+        "B": "mass, distance, speed",
+        "C": "displacement, mass, acceleration",
+        "D": "mass, momentum, force"
+      },
+      "answer": "B",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-scalars-and-vectors-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q5.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "B = 4i − 2j = 2(2i − j) = 2A, so A and B are collinear.",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-scalars-and-vectors-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q12.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

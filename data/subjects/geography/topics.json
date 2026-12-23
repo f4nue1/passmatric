@@ -1,0 +1,859 @@
+{
+  "subject": "geography",
+  "topics": [
+    {
+      "id": "geography-landforms",
+      "title": "Geography, Location and Landforms",
+      "summary": "What geography is, the location of Ethiopia and Africa, geological history, plate tectonics and landforms.",
+      "subtopics": [
+        {
+          "id": "geography-what-is-geography",
+          "title": "Geography: meaning, scope and branches",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 1,
+              "sections": [
+                "1.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geography-location",
+          "title": "Location, size and shape of Ethiopia and Africa",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 1,
+              "sections": [
+                "1.2"
+              ]
+            },
+            {
+              "grade": 10,
+              "unit": 1,
+              "sections": [
+                "1.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geography-geological-history",
+          "title": "Geological history and the geological timescale",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 1,
+              "sections": [
+                "1.3"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 1,
+              "sections": [
+                "1.1",
+                "1.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geography-continents",
+          "title": "Distribution and movement of continents and oceans",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 1,
+              "sections": [
+                "1.3",
+                "1.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geography-plate-tectonics",
+          "title": "Continental drift and plate tectonics",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 1,
+              "sections": [
+                "1.1",
+                "1.2",
+                "1.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geography-landforms",
+          "title": "Major landforms and geological processes",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 1,
+              "sections": [
+                "1.1",
+                "1.3"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 1,
+              "sections": [
+                "1.4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geography-climate",
+      "title": "Weather and Climate",
+      "summary": "Elements and controls of climate, climate of Ethiopia and Africa, and world climate classification.",
+      "subtopics": [
+        {
+          "id": "geography-weather-climate",
+          "title": "Weather, climate and their elements and measurement",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 2,
+              "sections": [
+                "2.1",
+                "2.2",
+                "2.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geography-ethiopia-climate",
+          "title": "Climate of Ethiopia",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 2,
+              "sections": [
+                "2.3",
+                "2.4"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 2,
+              "sections": [
+                "2.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geography-world-climate",
+          "title": "Climate regions of Africa and the world",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 2,
+              "sections": [
+                "2.1",
+                "2.2",
+                "2.3"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 2,
+              "sections": [
+                "2.1",
+                "2.2",
+                "2.3",
+                "2.4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geography-climate-change",
+      "title": "Climate Change",
+      "summary": "Causes and trends of climate change, its consequences, adaptation, mitigation and agreements.",
+      "subtopics": [
+        {
+          "id": "geography-climate-change-basics",
+          "title": "Concepts, causes and trends of climate change",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 2,
+              "sections": [
+                "2.4"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 2,
+              "sections": [
+                "2.1",
+                "2.2",
+                "2.3"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 7,
+              "sections": [
+                "7.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geography-climate-responses",
+          "title": "Consequences, adaptation, mitigation and the green economy",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 2,
+              "sections": [
+                "2.4",
+                "2.5",
+                "2.6",
+                "2.7"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geography-resources",
+      "title": "Natural Resources",
+      "summary": "Water and drainage, soils, minerals, vegetation, land, transboundary rivers and resource conflicts.",
+      "subtopics": [
+        {
+          "id": "geography-water-resources",
+          "title": "Natural resources, drainage and water",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 3,
+              "sections": [
+                "3.1",
+                "3.2",
+                "3.3"
+              ]
+            },
+            {
+              "grade": 10,
+              "unit": 3,
+              "sections": [
+                "3.1",
+                "3.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geography-soils-minerals",
+          "title": "Soils and minerals",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 3,
+              "sections": [
+                "3.4",
+                "3.5"
+              ]
+            },
+            {
+              "grade": 10,
+              "unit": 3,
+              "sections": [
+                "3.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geography-vegetation-wildlife",
+          "title": "Vegetation and wildlife",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 3,
+              "sections": [
+                "3.6"
+              ]
+            },
+            {
+              "grade": 10,
+              "unit": 3,
+              "sections": [
+                "3.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geography-land-resources",
+          "title": "Land, resources under pressure and land degradation",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 3,
+              "sections": [
+                "3.1",
+                "3.2",
+                "3.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geography-transboundary-rivers",
+          "title": "Transboundary rivers and the Nile",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 3,
+              "sections": [
+                "3.4",
+                "3.5",
+                "3.6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geography-resource-conflicts",
+          "title": "Resource conflicts and their management",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 3,
+              "sections": [
+                "3.7"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 3,
+              "sections": [
+                "3.2",
+                "3.3",
+                "3.4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geography-population",
+      "title": "Population",
+      "summary": "Growth, structure, distribution, settlement, migration, policies and population and development.",
+      "subtopics": [
+        {
+          "id": "geography-population-growth",
+          "title": "Population concepts and growth",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 4,
+              "sections": [
+                "4.1",
+                "4.2"
+              ]
+            },
+            {
+              "grade": 10,
+              "unit": 4,
+              "sections": [
+                "4.1",
+                "4.2"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 4,
+              "sections": [
+                "4.1",
+                "4.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geography-population-structure",
+          "title": "Population structure, distribution and diversity",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 4,
+              "sections": [
+                "4.3",
+                "4.4",
+                "4.8"
+              ]
+            },
+            {
+              "grade": 10,
+              "unit": 4,
+              "sections": [
+                "4.3",
+                "4.4"
+              ]
+            },
+            {
+              "grade": 10,
+              "unit": 5,
+              "sections": [
+                "5.6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geography-settlement",
+          "title": "Settlement patterns and urbanization",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 4,
+              "sections": [
+                "4.5"
+              ]
+            },
+            {
+              "grade": 10,
+              "unit": 4,
+              "sections": [
+                "4.5"
+              ]
+            },
+            {
+              "grade": 10,
+              "unit": 7,
+              "sections": [
+                "7.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geography-migration",
+          "title": "Migration",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 7,
+              "sections": [
+                "7.2"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 4,
+              "sections": [
+                "4.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geography-population-policies",
+          "title": "Population theories and policies",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 4,
+              "sections": [
+                "4.4"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 4,
+              "sections": [
+                "4.1",
+                "4.2",
+                "4.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geography-population-development",
+          "title": "Population, health, environment and development",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 4,
+              "sections": [
+                "4.6",
+                "4.7"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 7,
+              "sections": [
+                "7.1"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 4,
+              "sections": [
+                "4.4",
+                "4.5"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geography-economy",
+      "title": "Economic Activities and Development",
+      "summary": "Farming, trade, transport and tourism in Ethiopia; Africa's economy, Agenda 2063 and development challenges.",
+      "subtopics": [
+        {
+          "id": "geography-ethiopia-agriculture",
+          "title": "Economic activities and agriculture in Ethiopia",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 5,
+              "sections": [
+                "5.1",
+                "5.2",
+                "5.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geography-trade-tourism",
+          "title": "Trade, transport, road safety and tourism",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 5,
+              "sections": [
+                "5.4",
+                "5.5",
+                "5.7"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geography-africa-economy",
+          "title": "Employment and economic activities in Africa",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 5,
+              "sections": [
+                "5.1",
+                "5.2",
+                "5.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geography-agenda-2063",
+          "title": "Agenda 2063 and the SDGs",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 5,
+              "sections": [
+                "5.4",
+                "5.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geography-geography-development",
+          "title": "Location, climate extremes, landlocked countries and trade",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 5,
+              "sections": [
+                "5.1",
+                "5.2",
+                "5.3",
+                "5.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geography-development-challenges",
+          "title": "Poverty, globalization, inequality, corruption and health crises",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 5,
+              "sections": [
+                "5.1",
+                "5.2",
+                "5.3",
+                "5.4",
+                "5.5"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geography-environment",
+      "title": "Human–Environment Interaction",
+      "summary": "Population and resources, environmental degradation, desertification, drought and sustainability.",
+      "subtopics": [
+        {
+          "id": "geography-human-environment",
+          "title": "Population, resources and the environment",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 6,
+              "sections": [
+                "6.1",
+                "6.2",
+                "6.3",
+                "6.4",
+                "6.5"
+              ]
+            },
+            {
+              "grade": 10,
+              "unit": 6,
+              "sections": [
+                "6.1",
+                "6.2",
+                "6.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geography-degradation",
+          "title": "Resource degradation, Green Legacy and environmental change",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 7,
+              "sections": [
+                "7.1",
+                "7.2"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 6,
+              "sections": [
+                "6.1",
+                "6.2",
+                "6.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geography-desertification-drought",
+          "title": "Desertification, drought, famine and deforestation",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 7,
+              "sections": [
+                "7.2",
+                "7.3",
+                "7.4"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 7,
+              "sections": [
+                "7.2",
+                "7.3",
+                "7.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geography-pollution-digital-divide",
+          "title": "Coastal pollution and the digital divide",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 7,
+              "sections": [
+                "7.3"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 7,
+              "sections": [
+                "7.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geography-sustainable-development",
+          "title": "Sustainable development and sustainability challenges",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 3,
+              "sections": [
+                "3.1"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 6,
+              "sections": [
+                "6.1",
+                "6.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geography-environmental-solutions",
+          "title": "Environmental education, movements and indigenous practices",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 6,
+              "sections": [
+                "6.3",
+                "6.4",
+                "6.5"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geography-maps-gis",
+      "title": "Maps, GIS and Geographic Inquiry",
+      "summary": "Map components, scale, position, map reading, graphs, topographic maps, GIS and research.",
+      "subtopics": [
+        {
+          "id": "geography-maps-scale",
+          "title": "Maps, scale and position",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 8,
+              "sections": [
+                "8.1",
+                "8.2",
+                "8.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geography-map-interpretation",
+          "title": "Sketching and interpreting maps, graphs and charts",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 8,
+              "sections": [
+                "8.4",
+                "8.5"
+              ]
+            },
+            {
+              "grade": 10,
+              "unit": 8,
+              "sections": [
+                "8.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geography-topographic-maps",
+          "title": "Relief on topographic maps",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 8,
+              "sections": [
+                "8.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geography-gis",
+          "title": "Geospatial data and GIS",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 8,
+              "sections": [
+                "8.1",
+                "8.2",
+                "8.3",
+                "8.4"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 8,
+              "sections": [
+                "8.2",
+                "8.3"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 8,
+              "sections": [
+                "8.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geography-geographic-research",
+          "title": "Research in geography",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 8,
+              "sections": [
+                "8.1"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "note": "Made by tools/check-content.py. Don't edit by hand: run the script after changing content.",
+  "subtopics": {
+    "geography-what-is-geography": {
+      "flashcards": 11,
+      "questions": 12
+    },
+    "geography-location": {
+      "flashcards": 12,
+      "questions": 10
+    },
+    "geography-geological-history": {
+      "flashcards": 11,
+      "questions": 14
+    },
+    "geography-continents": {
+      "flashcards": 10,
+      "questions": 13
+    },
+    "geography-plate-tectonics": {
+      "flashcards": 14,
+      "questions": 29
+    },
+    "geography-landforms": {
+      "flashcards": 13,
+      "questions": 19
+    },
+    "geography-weather-climate": {
+      "flashcards": 11,
+      "questions": 15
+    },
+    "geography-ethiopia-climate": {
+      "flashcards": 13,
+      "questions": 15
+    },
+    "geography-world-climate": {
+      "flashcards": 12,
+      "questions": 18
+    },
+    "geography-climate-change-basics": {
+      "flashcards": 12,
+      "questions": 29
+    },
+    "geography-climate-responses": {
+      "flashcards": 9,
+      "questions": 20
+    },
+    "geography-water-resources": {
+      "flashcards": 12,
+      "questions": 13
+    },
+    "geography-soils-minerals": {
+      "flashcards": 11,
+      "questions": 12
+    },
+    "geography-vegetation-wildlife": {
+      "flashcards": 12,
+      "questions": 12
+    },
+    "geography-land-resources": {
+      "flashcards": 12,
+      "questions": 11
+    },
+    "geography-transboundary-rivers": {
+      "flashcards": 12,
+      "questions": 16
+    },
+    "geography-resource-conflicts": {
+      "flashcards": 11,
+      "questions": 30
+    },
+    "geography-population-growth": {
+      "flashcards": 13,
+      "questions": 17
+    },
+    "geography-population-structure": {
+      "flashcards": 11,
+      "questions": 15
+    },
+    "geography-settlement": {
+      "flashcards": 9,
+      "questions": 10
+    },
+    "geography-migration": {
+      "flashcards": 11,
+      "questions": 8
+    },
+    "geography-population-policies": {
+      "flashcards": 10,
+      "questions": 16
+    },
+    "geography-population-development": {
+      "flashcards": 11,
+      "questions": 22
+    },
+    "geography-ethiopia-agriculture": {
+      "flashcards": 11,
+      "questions": 12
+    },
+    "geography-trade-tourism": {
+      "flashcards": 12,
+      "questions": 11
+    },
+    "geography-africa-economy": {
+      "flashcards": 11,
+      "questions": 11
+    },
+    "geography-agenda-2063": {
+      "flashcards": 11,
+      "questions": 11
+    },
+    "geography-geography-development": {
+      "flashcards": 10,
+      "questions": 13
+    },
+    "geography-development-challenges": {
+      "flashcards": 11,
+      "questions": 12
+    },
+    "geography-human-environment": {
+      "flashcards": 10,
+      "questions": 14
+    },
+    "geography-degradation": {
+      "flashcards": 12,
+      "questions": 12
+    },
+    "geography-desertification-drought": {
+      "flashcards": 11,
+      "questions": 12
+    },
+    "geography-pollution-digital-divide": {
+      "flashcards": 9,
+      "questions": 11
+    },
+    "geography-sustainable-development": {
+      "flashcards": 10,
+      "questions": 18
+    },
+    "geography-environmental-solutions": {
+      "flashcards": 12,
+      "questions": 11
+    },
+    "geography-maps-scale": {
+      "flashcards": 12,
+      "questions": 12
+    },
+    "geography-map-interpretation": {
+      "flashcards": 12,
+      "questions": 13
+    },
+    "geography-topographic-maps": {
+      "flashcards": 11,
+      "questions": 15
+    },
+    "geography-gis": {
+      "flashcards": 11,
+      "questions": 11
+    },
+    "geography-geographic-research": {
+      "flashcards": 11,
+      "questions": 11
+    }
+  }
+}

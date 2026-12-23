@@ -1,0 +1,556 @@
+{
+  "id": "physics-oscillations",
+  "summary": "Periodic motion and simple harmonic motion: pendulums, springs, amplitude, period, frequency, damping and resonance.",
+  "keyPoints": [
+    "Oscillation is repeated back-and-forth motion about an equilibrium position.",
+    "In simple harmonic motion (SHM) the restoring force is proportional to displacement: F = −kx, a = −ω²x.",
+    "Simple pendulum: T = 2π√(L ÷ g), independent of mass and (for small swings) amplitude.",
+    "Mass on a spring: T = 2π√(m ÷ k).",
+    "Damping reduces amplitude over time; resonance is a large response when the driving frequency matches the natural frequency."
+  ],
+  "notes": [
+    {
+      "heading": "Describing oscillations",
+      "body": "• Amplitude A: maximum displacement from equilibrium.\n• Period T: time for one complete oscillation.\n• Frequency f = 1/T, unit hertz (Hz).\n• Angular frequency ω = 2πf."
+    },
+    {
+      "heading": "Simple harmonic motion",
+      "body": "x = A sin(ωt). Speed is greatest at the equilibrium position (v_max = ωA) and zero at the extremes; acceleration is greatest at the extremes (a_max = ω²A) and zero at the centre. Energy changes between KE and PE but the total stays constant (without damping)."
+    },
+    {
+      "heading": "Pendulum and spring",
+      "body": "Pendulum: T = 2π√(L/g). A longer string gives a longer period; a heavier bob makes no difference. A pendulum can be used to measure g.\nSpring: T = 2π√(m/k). A heavier mass or a softer spring gives a longer period."
+    },
+    {
+      "heading": "Damping and resonance",
+      "body": "Damping: friction and air resistance remove energy, so the amplitude falls (car shock absorbers are designed for this).\nForced oscillation: a periodic force drives the system. Resonance happens when the driving frequency equals the natural frequency, giving a very large amplitude. Uses: tuning radios, musical instruments. Dangers: bridges swaying, soldiers break step crossing bridges."
+    },
+    {
+      "heading": "SHM equations and energy",
+      "body": "**Simple harmonic motion (SHM)**: acceleration is **proportional to displacement** and directed **towards the equilibrium position**: **a = −ω²x**.\n\n**Equations** (starting at maximum displacement A):\n- x = A cos ωt\n- v = ±ω√(A² − x²) → **v_max = ωA** (at equilibrium)\n- **a_max = ω²A** (at the extremes)\n- ω = 2πf = 2π/T\n\n**Energy in SHM**: KE + PE = constant = ½kA² (= ½mω²A²).\n- At equilibrium: all **kinetic**.\n- At the extremes: all **potential**, v = 0.\n\n**Periods**:\n- **Mass–spring**: **T = 2π√(m/k)** — independent of g (same on the Moon).\n- **Simple pendulum** (small angles < 10°): **T = 2π√(L/g)** — independent of mass and amplitude.\n- A 'seconds pendulum' (T = 2 s) has L ≈ **0.99 m** (g = 9.8).\n- Measuring g: time 20 oscillations for several lengths, plot T² against L: gradient = 4π²/g.\n\nExample: a 0.5 kg mass on a spring with k = 50 N/m: T = 2π√(0.01) = 2π × 0.1 = **0.63 s**."
+    },
+    {
+      "heading": "SHM worked examples: pendulum and spring",
+      "body": "**Simple harmonic motion (SHM)**: acceleration is proportional to displacement from equilibrium and directed towards it: **a = −ω²x**, with ω = 2πf = 2π/T.\n\n**Simple pendulum**: **T = 2π√(L/g)** — depends only on length and g (not on mass or amplitude, for small swings < about 10°).\n- Example: L = 1.0 m, g = 9.8 → T = 2π√(0.102) ≈ **2.0 s** (a 'seconds pendulum' has a half-period of 1 s).\n- To double the period, **quadruple** the length.\n- **Measuring g**: time 20 swings for several lengths; plot T² against L — a straight line with gradient 4π²/g. If the gradient is 4.03 s²/m, g = 4π²/4.03 ≈ **9.8 m/s²**.\n- On the Moon (g = 1.6 m/s²) a 1 m pendulum has T ≈ 5 s.\n\n**Mass on a spring**: **T = 2π√(m/k)** — independent of g (works the same on the Moon).\n- Example: m = 0.5 kg, k = 50 N/m → T = 2π√0.01 = **0.63 s**; f ≈ 1.6 Hz.\n- Quadrupling the mass doubles the period.\n\n**Displacement, velocity and acceleration**:\n- x = A cos ωt (starting at maximum displacement).\n- Maximum speed v_max = **Aω** (at the centre); maximum acceleration a_max = **Aω²** (at the extremes).\n- Example: A = 0.05 m, f = 2 Hz → ω = 4π ≈ 12.6 rad/s → v_max ≈ **0.63 m/s**; a_max ≈ **7.9 m/s²**.\n\n**Energy in SHM**: total E = ½kA² = ½mω²A² stays constant (no damping); KE is maximum at the centre and PE is maximum at the extremes."
+    },
+    {
+      "heading": "Free, damped and forced oscillations with examples",
+      "body": "**Free oscillation**: an object oscillates at its own **natural frequency** f₀ after being displaced and released, with no external driving force (a plucked guitar string, a pendulum given one push).\n\n**Damping**: energy is gradually lost (usually as heat) by friction or air resistance, so the **amplitude decreases** over time (the frequency stays almost the same).\n- **Light damping**: many oscillations of slowly decreasing amplitude (pendulum in air).\n- **Critical damping**: returns to equilibrium in the **shortest time without oscillating** — used in **car shock absorbers** and meter needles, and in automatic door closers.\n- **Heavy (over) damping**: returns very slowly without oscillating (pendulum in thick oil).\n\n**Forced oscillation**: a periodic external force drives the system at the **driving frequency**.\n\n**Resonance**: when the driving frequency **equals the natural frequency**, the amplitude becomes **maximum** — energy is transferred most efficiently.\n- **Useful**: pushing a swing at the right moments; tuning a radio (the circuit resonates with the station's frequency); musical instruments (air columns and strings resonate — the *krar*, *masenqo*, *washint* flute and *kebero* drum all rely on resonance); microwave ovens (water molecules absorb energy); MRI scanners.\n- **Harmful**: bridges can sway dangerously when wind or marching soldiers match their natural frequency (the Tacoma Narrows bridge collapsed in 1940; soldiers break step on bridges); buildings in earthquakes; vibrating parts in vehicles and machines; a singer shattering a glass.\n- **Reducing harmful resonance**: damping (shock absorbers, rubber mounts), changing the natural frequency (stiffening), avoiding matching frequencies.\n\n**Resonance curve**: amplitude against driving frequency peaks at f₀; **more damping → lower and broader peak**, with the peak shifting slightly below f₀."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Frequency",
+      "formula": "f = 1 ÷ T",
+      "where": "Hz"
+    },
+    {
+      "name": "Pendulum",
+      "formula": "T = 2π√(L ÷ g)",
+      "where": ""
+    },
+    {
+      "name": "Spring",
+      "formula": "T = 2π√(m ÷ k)",
+      "where": ""
+    },
+    {
+      "name": "SHM acceleration",
+      "formula": "a = −ω² x",
+      "where": "ω = 2πf"
+    }
+  ],
+  "examples": [
+    {
+      "question": "A pendulum of length 2.5 m swings on Earth (g = 10). Find its period. What would it be on the Moon (g = 1.6)?",
+      "solution": "Earth: T = 2π√(2.5/10) = 2π × 0.5 = π ≈ 3.14 s. Moon: T = 2π√(2.5/1.6) = 2π × 1.25 ≈ 7.85 s."
+    },
+    {
+      "question": "An object in SHM has amplitude 0.1 m and frequency 2 Hz. Find its maximum speed and maximum acceleration.",
+      "solution": "ω = 4π ≈ 12.6 rad/s. v_max = ωA ≈ 1.26 m/s. a_max = ω²A ≈ 158 × 0.1 ≈ 15.8 m/s²."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-oscillations-fc1",
+      "front": "Period",
+      "back": "Time for one complete oscillation."
+    },
+    {
+      "id": "physics-oscillations-fc2",
+      "front": "Frequency",
+      "back": "Number of oscillations per second, f = 1/T, in hertz."
+    },
+    {
+      "id": "physics-oscillations-fc3",
+      "front": "Condition for SHM",
+      "back": "Restoring force/acceleration proportional to displacement and directed towards equilibrium."
+    },
+    {
+      "id": "physics-oscillations-fc4",
+      "front": "Period of a simple pendulum",
+      "back": "T = 2π√(L/g)."
+    },
+    {
+      "id": "physics-oscillations-fc5",
+      "front": "Period of a mass on a spring",
+      "back": "T = 2π√(m/k)."
+    },
+    {
+      "id": "physics-oscillations-fc6",
+      "front": "Does a pendulum's period depend on the bob's mass?",
+      "back": "No."
+    },
+    {
+      "id": "physics-oscillations-fc7",
+      "front": "Where is speed greatest in SHM?",
+      "back": "At the equilibrium position."
+    },
+    {
+      "id": "physics-oscillations-fc8",
+      "front": "Resonance",
+      "back": "Large amplitude when the driving frequency equals the natural frequency."
+    },
+    {
+      "id": "physics-oscillations-fc9",
+      "front": "Defining equation of SHM",
+      "back": "a = −ω²x."
+    },
+    {
+      "id": "physics-oscillations-fc10",
+      "front": "Period of a mass–spring system",
+      "back": "T = 2π√(m/k)."
+    },
+    {
+      "id": "physics-oscillations-fc11",
+      "front": "Where speed is maximum in SHM",
+      "back": "At the equilibrium position."
+    },
+    {
+      "id": "physics-oscillations-fc12",
+      "front": "Effect of quadrupling pendulum length on period",
+      "back": "Period doubles."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A pendulum makes 20 complete swings in 40 s. Its frequency is:",
+      "options": {
+        "A": "2 Hz",
+        "B": "20 Hz",
+        "C": "800 Hz",
+        "D": "0.5 Hz"
+      },
+      "answer": "D",
+      "explanation": "T = 40 ÷ 20 = 2 s, f = 1/T = 0.5 Hz.",
+      "id": "physics-oscillations-q1"
+    },
+    {
+      "text": "To double the period of a simple pendulum, its length must be:",
+      "options": {
+        "A": "doubled",
+        "B": "made four times longer",
+        "C": "halved",
+        "D": "unchanged"
+      },
+      "answer": "B",
+      "explanation": "T ∝ √L, so 4 times the length doubles T.",
+      "id": "physics-oscillations-q2"
+    },
+    {
+      "text": "In SHM, the acceleration is greatest:",
+      "options": {
+        "A": "at the equilibrium position",
+        "B": "half-way",
+        "C": "at maximum displacement",
+        "D": "it is constant"
+      },
+      "answer": "C",
+      "explanation": "a = −ω²x is largest where x is largest.",
+      "id": "physics-oscillations-q3"
+    },
+    {
+      "text": "Soldiers break step when crossing a bridge to avoid:",
+      "options": {
+        "A": "resonance",
+        "B": "damping",
+        "C": "friction",
+        "D": "refraction"
+      },
+      "answer": "A",
+      "explanation": "Marching in step could match the bridge's natural frequency.",
+      "id": "physics-oscillations-q4"
+    },
+    {
+      "text": "A 0.4 kg mass on a spring of k = 40 N/m. Period? (π ≈ 3.14)",
+      "options": {
+        "A": "0.63 s",
+        "B": "6.3 s",
+        "C": "0.1 s",
+        "D": "1 s"
+      },
+      "answer": "A",
+      "explanation": "T = 2π√(0.4/40) = 2π × 0.1 = 0.63 s.",
+      "id": "physics-oscillations-q5"
+    },
+    {
+      "text": "The period of a simple pendulum depends on:",
+      "options": {
+        "A": "its mass",
+        "B": "its amplitude (large)",
+        "C": "its length and g",
+        "D": "colour"
+      },
+      "answer": "C",
+      "explanation": "T = 2π√(L/g).",
+      "id": "physics-oscillations-q6"
+    },
+    {
+      "text": "If a pendulum's length is increased 4 times, its period:",
+      "options": {
+        "A": "quadruples",
+        "B": "halves",
+        "C": "is unchanged",
+        "D": "doubles"
+      },
+      "answer": "D",
+      "explanation": "√4.",
+      "id": "physics-oscillations-q7"
+    },
+    {
+      "text": "In SHM, acceleration is maximum at:",
+      "options": {
+        "A": "the equilibrium position",
+        "B": "the extreme positions",
+        "C": "half amplitude",
+        "D": "everywhere equal"
+      },
+      "answer": "B",
+      "explanation": "a ∝ x.",
+      "id": "physics-oscillations-q8"
+    },
+    {
+      "text": "A mass–spring system's period if mass is quadrupled:",
+      "options": {
+        "A": "doubles",
+        "B": "halves",
+        "C": "quadruples",
+        "D": "unchanged"
+      },
+      "answer": "A",
+      "explanation": "√m.",
+      "id": "physics-oscillations-q9"
+    },
+    {
+      "text": "At the equilibrium position, the energy of an oscillating mass is all:",
+      "options": {
+        "A": "potential",
+        "B": "kinetic",
+        "C": "thermal",
+        "D": "zero"
+      },
+      "answer": "B",
+      "explanation": "v max.",
+      "id": "physics-oscillations-q10"
+    },
+    {
+      "text": "An oscillator completes 50 cycles in 10 s. Its frequency:",
+      "options": {
+        "A": "0.2 Hz",
+        "B": "500 Hz",
+        "C": "5 Hz",
+        "D": "50 Hz"
+      },
+      "answer": "C",
+      "explanation": "50/10.",
+      "id": "physics-oscillations-q11"
+    },
+    {
+      "id": "physics-oscillations-q12",
+      "text": "What makes an oscillation simple harmonic?",
+      "options": {
+        "A": "Acceleration is proportional to velocity.",
+        "B": "Velocity is proportional to displacement.",
+        "C": "Acceleration is proportional to displacement and opposite in direction.",
+        "D": "Velocity is inversely proportional to displacement."
+      },
+      "answer": "C",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-oscillations-q13",
+      "text": "Which is NOT correct about a simple harmonic oscillator?",
+      "options": {
+        "A": "Total mechanical energy is conserved.",
+        "B": "Acceleration is proportional and opposite to displacement.",
+        "C": "A pendulum of length l has period 2π√(l/g) for small swings.",
+        "D": "The frequency of a mass on a spring does not depend on the spring constant."
+      },
+      "answer": "D",
+      "explanation": "f = (1/2π)√(k/m).",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-oscillations-q14",
+      "text": "The total energy of a particle in simple harmonic motion is:",
+      "options": {
+        "A": "Zero",
+        "B": "Proportional to the amplitude",
+        "C": "Proportional to the square of the amplitude",
+        "D": "Inversely proportional to the square of the amplitude"
+      },
+      "answer": "C",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-oscillations-q15",
+      "text": "A mass M on a spring oscillates at frequency f. If it is replaced by a mass 2M, the frequency becomes:",
+      "options": {
+        "A": "f/√2",
+        "B": "f",
+        "C": "√2 f",
+        "D": "2f"
+      },
+      "answer": "A",
+      "explanation": "f ∝ 1/√m.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-oscillations-q16",
+      "text": "The period of a particle in simple harmonic motion is:",
+      "options": {
+        "A": "Independent of the amplitude",
+        "B": "Proportional to the frequency",
+        "C": "Independent of the frequency",
+        "D": "Proportional to the mass"
+      },
+      "answer": "A",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-oscillations-q17",
+      "text": "A mass on a spring makes 24 vibrations in 36 s. What are the frequency and period?",
+      "options": {
+        "A": "1.5 Hz, 0.67 s",
+        "B": "0.67 Hz, 1.5 s",
+        "C": "0.0012 Hz, 864 s",
+        "D": "864 Hz, 0.0012 s"
+      },
+      "answer": "B",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-oscillations-q18",
+      "text": "Which is NOT an example of simple harmonic motion?",
+      "options": {
+        "A": "A mass on a spring oscillating horizontally",
+        "B": "The rotation of the second hand of a watch",
+        "C": "A simple pendulum swinging",
+        "D": "A mass on a spring oscillating vertically"
+      },
+      "answer": "B",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-oscillations-q19",
+      "text": "Damping forces in an oscillator are NOT:",
+      "options": {
+        "A": "Resistive",
+        "B": "Energy-conserving",
+        "C": "Energy-dissipating",
+        "D": "Opposite in direction to the velocity"
+      },
+      "answer": "B",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-oscillations-q20",
+      "text": "A pendulum bob is pulled aside and released. Which graph correctly shows its potential energy (PE), kinetic energy (KE) and mechanical energy (ME) against time as it swings down?",
+      "image": "assets/images/questions/physics/physics-entrance-2000-2011-thermo-waves-q60.png",
+      "options": {
+        "A": "Graph A",
+        "B": "Graph B",
+        "C": "Graph C",
+        "D": "Graph D"
+      },
+      "answer": "D",
+      "explanation": "PE falls and KE rises as smooth curves while ME stays constant.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-oscillations-q21",
+      "text": "A body in simple harmonic motion is acted on by a force that is:",
+      "options": {
+        "A": "Constant",
+        "B": "A sine or cosine function of the displacement",
+        "C": "Directly proportional to the displacement",
+        "D": "Proportional to the square of the displacement"
+      },
+      "answer": "C",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-oscillations-q22",
+      "text": "For a mass vibrating on a spring, the total mechanical energy:",
+      "options": {
+        "A": "Varies as a sine or cosine function",
+        "B": "Is constant only at maximum displacement",
+        "C": "Is greatest only at equilibrium",
+        "D": "Is constant whatever the displacement"
+      },
+      "answer": "D",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-oscillations-q23",
+      "text": "Equal masses M and N hang from springs of constants K₁ and K₂ and oscillate vertically with equal maximum speeds. What is the ratio of M's amplitude to N's?",
+      "options": {
+        "A": "√(K₂/K₁)",
+        "B": "K₁/K₂",
+        "C": "√(K₁/K₂)",
+        "D": "K₂/K₁"
+      },
+      "answer": "A",
+      "explanation": "v_max = A√(k/m) is the same for both.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-oscillations-q24",
+      "text": "The maximum speed of an object in SHM is:",
+      "options": {
+        "A": "ω√(A² − x²)",
+        "B": "ω√(x² − A²)",
+        "C": "ωA",
+        "D": "ω²A"
+      },
+      "answer": "C",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-oscillations-q25",
+      "text": "A simple pendulum hangs on a long thin metal wire. What happens to its period when the temperature drops?",
+      "options": {
+        "A": "It increases.",
+        "B": "It decreases.",
+        "C": "It changes randomly.",
+        "D": "It stays the same."
+      },
+      "answer": "B",
+      "explanation": "The wire contracts, so the length and the period both decrease.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-oscillations-q26",
+      "text": "A mass-spring system set to oscillate in a simple harmonic motion over friction less horizontal surface. The amplitude of this oscillation is 20 cm. A second mass-spring system with the same spring constant is set to oscillate in the same way but with amplitude of 10 cm. The energy of the",
+      "options": {
+        "A": "first mass-spring system has four times the second one.",
+        "B": "second mass-spring system has the square of the first one.",
+        "C": "first mass-spring system has twice the second one.",
+        "D": "second mass-spring system has half of the first one."
+      },
+      "answer": "A",
+      "explanation": "E = ½kA². Doubling the amplitude gives four times the energy.",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-oscillations-q27",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q10.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-oscillations-q28",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q12.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "ωt = 2 × 7T/4 = 7π/2, so x = 4cos(7π/2 − 3π/2) = 4cos 2π = 4 m (an extreme). There v = 0, and a = −ω²x = −16 m/s², which is negative, so C is not correct. Note that D (KE = 8 kJ) is also wrong, since KE = 0 at an extreme; C is the clearly intended answer.",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-oscillations-q29",
+      "text": "A 20 kg block on a vertical spring oscillates with a period of π s. What is the spring constant?",
+      "options": {
+        "A": "4.7 N/m",
+        "B": "50 N/m",
+        "C": "80 N/m",
+        "D": "200 N/m"
+      },
+      "answer": "C",
+      "explanation": "T = 2π√(m/k) = π gives k = 4m = 80 N/m.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-oscillations-q30",
+      "text": "A body moves in SHM with amplitude 3 cm. At what distance from equilibrium is its speed four-fifths of the maximum?",
+      "options": {
+        "A": "1.8 cm",
+        "B": "2.4 cm",
+        "C": "1.2 cm",
+        "D": "0.9 cm"
+      },
+      "answer": "A",
+      "explanation": "v = ω√(A² − x²) = 0.8ωA gives x = 0.6A = 1.8 cm.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-oscillations-q31",
+      "text": "The acceleration of a simple harmonic oscillator:",
+      "options": {
+        "A": "Stays constant",
+        "B": "Is never zero",
+        "C": "Is greatest when the displacement is zero",
+        "D": "Is least (zero) when the speed is greatest"
+      },
+      "answer": "D",
+      "explanation": "a = −ω²x is zero at the centre, where the speed is greatest.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-oscillations-q32",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q36.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    }
+  ]
+}

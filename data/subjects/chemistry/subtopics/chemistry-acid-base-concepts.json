@@ -1,0 +1,344 @@
+{
+  "id": "chemistry-acid-base-concepts",
+  "summary": "Three definitions of acids and bases: Arrhenius, Brønsted–Lowry and Lewis, and conjugate acid–base pairs.",
+  "keyPoints": [
+    "Arrhenius: acids give H⁺ in water; bases give OH⁻ in water.",
+    "Brønsted–Lowry: an acid is a proton (H⁺) donor; a base is a proton acceptor.",
+    "Conjugate pairs differ by one H⁺: HCl/Cl⁻, NH₄⁺/NH₃, H₂O/OH⁻.",
+    "Lewis: an acid is an electron-pair acceptor; a base is an electron-pair donor.",
+    "Amphiprotic substances (H₂O, HCO₃⁻) can act as either acid or base."
+  ],
+  "notes": [
+    {
+      "heading": "Brønsted–Lowry",
+      "body": "NH₃ + H₂O ⇌ NH₄⁺ + OH⁻: H₂O donates H⁺ (acid), NH₃ accepts it (base). NH₄⁺ is the conjugate acid of NH₃; OH⁻ is the conjugate base of H₂O.\nThe stronger the acid, the weaker its conjugate base."
+    },
+    {
+      "heading": "Lewis",
+      "body": "BF₃ + NH₃ → F₃B–NH₃: BF₃ accepts a lone pair (Lewis acid), NH₃ donates it (Lewis base). Metal ions like Al³⁺ and Fe³⁺ are Lewis acids. Every Brønsted base is also a Lewis base."
+    },
+    {
+      "heading": "Comparing definitions",
+      "body": "Arrhenius works only in water. Brønsted–Lowry covers reactions without OH⁻ (like NH₃). Lewis is the broadest, including reactions with no protons at all."
+    },
+    {
+      "heading": "Conjugate acid–base pairs",
+      "body": "**Brønsted–Lowry**: an **acid is a proton (H⁺) donor**; a **base is a proton acceptor**. Reactions need not occur in water.\n\nEvery acid–base reaction produces a **conjugate pair**, differing by one H⁺:\n- HCl + H₂O → **Cl⁻** + **H₃O⁺**\n  - HCl (acid) / Cl⁻ (conjugate base)\n  - H₂O (base) / H₃O⁺ (conjugate acid)\n- NH₃ + H₂O ⇌ NH₄⁺ + OH⁻\n  - NH₃ (base) / NH₄⁺ (conjugate acid)\n  - H₂O (acid) / OH⁻ (conjugate base)\n\n**Amphoteric (amphiprotic)** species can act as acid or base: **H₂O**, HCO₃⁻, HSO₄⁻, H₂PO₄⁻, amino acids.\n\n**Strength relationship**: the **stronger the acid, the weaker its conjugate base** (Cl⁻ is a very weak base; CH₃COO⁻ is a moderate base).\n\n**Autoionisation of water**: 2H₂O ⇌ H₃O⁺ + OH⁻; **Kw = [H⁺][OH⁻] = 1.0 × 10⁻¹⁴** at 25°C."
+    },
+    {
+      "heading": "Lewis acids and bases",
+      "body": "**Lewis**: an **acid is an electron-pair acceptor**; a **base is an electron-pair donor**. This is the broadest definition and includes reactions with no protons.\n\nExamples:\n- BF₃ + :NH₃ → F₃B–NH₃ (BF₃ has an incomplete octet → Lewis acid; NH₃ has a lone pair → Lewis base). A **coordinate bond** forms.\n- H⁺ + :OH⁻ → H₂O.\n- **Metal ions** as Lewis acids in **complex ions**: Cu²⁺ + 4NH₃ → [Cu(NH₃)₄]²⁺ (deep blue); Fe³⁺ + 6H₂O → [Fe(H₂O)₆]³⁺. The molecules donating lone pairs are **ligands**.\n- AlCl₃ (catalyst in Friedel–Crafts reactions) and CO₂ (accepts OH⁻ to form HCO₃⁻) are Lewis acids.\n\n**Comparison**:\n- Arrhenius: H⁺/OH⁻ in water only (narrowest).\n- Brønsted–Lowry: proton transfer.\n- Lewis: electron-pair transfer (broadest — every Brønsted base is a Lewis base)."
+    },
+    {
+      "heading": "Brønsted–Lowry practice: identifying pairs",
+      "body": "**Brønsted–Lowry**: an **acid donates a proton (H⁺)**; a **base accepts a proton**. Each acid forms a **conjugate base** (acid minus H⁺); each base forms a **conjugate acid** (base plus H⁺). Conjugate pairs differ by exactly **one H⁺**.\n\n**Worked identifications**:\n1. HCl + H₂O → H₃O⁺ + Cl⁻\n   Acid HCl / conjugate base Cl⁻; base H₂O / conjugate acid H₃O⁺.\n2. NH₃ + H₂O ⇌ NH₄⁺ + OH⁻\n   Base NH₃ / conjugate acid NH₄⁺; acid H₂O / conjugate base OH⁻.\n3. CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺\n4. HCO₃⁻ + H₂O ⇌ CO₃²⁻ + H₃O⁺ (HCO₃⁻ acts as an acid) and HCO₃⁻ + H₂O ⇌ H₂CO₃ + OH⁻ (as a base).\n5. NH₄⁺ + OH⁻ → NH₃ + H₂O.\n6. HSO₄⁻ + CO₃²⁻ ⇌ SO₄²⁻ + HCO₃⁻.\n\n**Amphiprotic (amphoteric) species** can both donate and accept protons: **H₂O**, **HCO₃⁻**, **HSO₄⁻**, **H₂PO₄⁻**, **HPO₄²⁻**, amino acids.\n\n**Writing conjugates**:\n- Conjugate base of H₂SO₄ → HSO₄⁻; of HSO₄⁻ → SO₄²⁻; of H₂O → OH⁻; of NH₃ → NH₂⁻.\n- Conjugate acid of OH⁻ → H₂O; of H₂O → H₃O⁺; of CO₃²⁻ → HCO₃⁻; of NH₃ → NH₄⁺.\n\n**Strength relationship**: the **stronger the acid, the weaker its conjugate base**. HCl (very strong) → Cl⁻ (negligible base strength); CH₃COOH (weak) → CH₃COO⁻ (weak base — why sodium ethanoate solution is slightly alkaline). Equilibrium favours formation of the **weaker** acid and base."
+    },
+    {
+      "heading": "Comparing the three acid–base theories",
+      "body": "**Arrhenius (1884)**: acids produce **H⁺ (H₃O⁺)** in water; bases produce **OH⁻** in water.\n- Strengths: simple; explains neutralisation in water as H⁺ + OH⁻ → H₂O.\n- Limits: only for **aqueous** solutions; can't explain why NH₃ (no OH⁻ in its formula) is basic, or acid–base reactions in gases (NH₃(g) + HCl(g) → NH₄Cl(s)) or other solvents.\n\n**Brønsted–Lowry (1923)**: acids are **proton donors**, bases are **proton acceptors**.\n- Works in any solvent and in the gas phase; explains NH₃ as a base; introduces conjugate pairs and amphiprotic species.\n- Limit: requires a proton (H⁺) to be transferred.\n\n**Lewis (1923)**: acids are **electron-pair acceptors**; bases are **electron-pair donors**. The product is a coordinate-bonded **adduct**.\n- The broadest definition: every Brønsted base is a Lewis base (it donates a lone pair to H⁺), and H⁺ is a Lewis acid.\n- Explains reactions with no protons at all:\n  - BF₃ + NH₃ → F₃B←NH₃ (BF₃ has an empty orbital — Lewis acid).\n  - AlCl₃ (catalyst in benzene reactions) accepts electron pairs.\n  - Metal ions with ligands: Cu²⁺ + 4NH₃ → [Cu(NH₃)₄]²⁺ (Cu²⁺ is the Lewis acid).\n  - CO₂ + OH⁻ → HCO₃⁻ (CO₂ is the Lewis acid).\n- **Lewis acids**: H⁺, metal cations (Fe³⁺, Al³⁺, Cu²⁺), electron-deficient molecules (BF₃, AlCl₃), molecules with polar multiple bonds (CO₂, SO₃).\n- **Lewis bases**: anything with a lone pair — NH₃, H₂O, OH⁻, Cl⁻, CN⁻, amines.\n\n**Summary**: Arrhenius ⊂ Brønsted–Lowry ⊂ Lewis — each later theory includes the earlier one as a special case."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-acid-base-concepts-fc1",
+      "front": "Brønsted–Lowry acid",
+      "back": "A proton (H⁺) donor."
+    },
+    {
+      "id": "chemistry-acid-base-concepts-fc2",
+      "front": "Brønsted–Lowry base",
+      "back": "A proton acceptor."
+    },
+    {
+      "id": "chemistry-acid-base-concepts-fc3",
+      "front": "Lewis acid",
+      "back": "An electron-pair acceptor."
+    },
+    {
+      "id": "chemistry-acid-base-concepts-fc4",
+      "front": "Lewis base",
+      "back": "An electron-pair donor."
+    },
+    {
+      "id": "chemistry-acid-base-concepts-fc5",
+      "front": "Conjugate base of H₂SO₄",
+      "back": "HSO₄⁻."
+    },
+    {
+      "id": "chemistry-acid-base-concepts-fc6",
+      "front": "Conjugate acid of NH₃",
+      "back": "NH₄⁺."
+    },
+    {
+      "id": "chemistry-acid-base-concepts-fc7",
+      "front": "Amphiprotic substance",
+      "back": "Can donate or accept a proton, e.g. H₂O, HCO₃⁻."
+    },
+    {
+      "id": "chemistry-acid-base-concepts-fc8",
+      "front": "Strong acid → its conjugate base is",
+      "back": "Very weak."
+    },
+    {
+      "id": "chemistry-acid-base-concepts-fc9",
+      "front": "Amphiprotic example",
+      "back": "Water or HCO₃⁻."
+    },
+    {
+      "id": "chemistry-acid-base-concepts-fc10",
+      "front": "Kw at 25°C",
+      "back": "1.0 × 10⁻¹⁴."
+    }
+  ],
+  "questions": [
+    {
+      "text": "In HCl + H₂O → H₃O⁺ + Cl⁻, the Brønsted–Lowry base is:",
+      "options": {
+        "A": "HCl",
+        "B": "H₃O⁺",
+        "C": "H₂O",
+        "D": "Cl⁻ only"
+      },
+      "answer": "C",
+      "explanation": "Water accepts the proton.",
+      "id": "chemistry-acid-base-concepts-q1"
+    },
+    {
+      "text": "The conjugate base of HCO₃⁻ is:",
+      "options": {
+        "A": "H₂CO₃",
+        "B": "CO₃²⁻",
+        "C": "CO₂",
+        "D": "OH⁻"
+      },
+      "answer": "B",
+      "explanation": "Remove one H⁺.",
+      "id": "chemistry-acid-base-concepts-q2"
+    },
+    {
+      "text": "BF₃ is a Lewis acid because it:",
+      "options": {
+        "A": "accepts an electron pair",
+        "B": "donates a proton",
+        "C": "donates an electron pair",
+        "D": "produces OH⁻"
+      },
+      "answer": "A",
+      "explanation": "Boron has an empty orbital.",
+      "id": "chemistry-acid-base-concepts-q3"
+    },
+    {
+      "text": "Which species is amphiprotic?",
+      "options": {
+        "A": "Cl⁻",
+        "B": "Na⁺",
+        "C": "CH₄",
+        "D": "H₂O"
+      },
+      "answer": "D",
+      "explanation": "Water can gain or lose a proton.",
+      "id": "chemistry-acid-base-concepts-q4"
+    },
+    {
+      "text": "The Arrhenius definition is limited because it:",
+      "options": {
+        "A": "includes Lewis acids",
+        "B": "uses electron pairs",
+        "C": "applies only to gases",
+        "D": "applies only to aqueous solutions"
+      },
+      "answer": "D",
+      "explanation": "It requires ions in water.",
+      "id": "chemistry-acid-base-concepts-q5"
+    },
+    {
+      "text": "The conjugate acid of NH₃ is:",
+      "options": {
+        "A": "NH₂⁻",
+        "B": "N₂",
+        "C": "NH₄⁺",
+        "D": "H₂O"
+      },
+      "answer": "C",
+      "explanation": "Add H⁺.",
+      "id": "chemistry-acid-base-concepts-q6"
+    },
+    {
+      "text": "In HNO₃ + H₂O → H₃O⁺ + NO₃⁻, water acts as a:",
+      "options": {
+        "A": "Brønsted base",
+        "B": "Brønsted acid",
+        "C": "Lewis acid",
+        "D": "salt"
+      },
+      "answer": "A",
+      "explanation": "Accepts H⁺.",
+      "id": "chemistry-acid-base-concepts-q7"
+    },
+    {
+      "text": "The conjugate base of a strong acid is:",
+      "options": {
+        "A": "strong",
+        "B": "amphoteric",
+        "C": "very weak",
+        "D": "a Lewis acid"
+      },
+      "answer": "C",
+      "explanation": "Inverse relationship.",
+      "id": "chemistry-acid-base-concepts-q8"
+    },
+    {
+      "text": "Ligands in complex ions act as:",
+      "options": {
+        "A": "Lewis bases",
+        "B": "Lewis acids",
+        "C": "Arrhenius acids",
+        "D": "oxidising agents"
+      },
+      "answer": "A",
+      "explanation": "Donate lone pairs.",
+      "id": "chemistry-acid-base-concepts-q9"
+    },
+    {
+      "id": "chemistry-acid-base-concepts-q10",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q76.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-acid-base-concepts-q11",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q77.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-acid-base-concepts-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q86.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-acid-base-concepts-q13",
+      "text": "What is meant by an amphiprotic species?",
+      "options": {
+        "A": "A species that can donate a proton (acid) or accept a proton (base).",
+        "B": "A species that can only donate a proton",
+        "C": "A species that can only accept a proton",
+        "D": "A species that cannot donate or accept a proton."
+      },
+      "answer": "A",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-acid-base-concepts-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-model-2017-oeb-q49.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-acid-base-concepts-q15",
+      "text": "In the reaction: CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺, what is the acid-base conjugate pair involving in the reaction?",
+      "options": {
+        "A": "HCOOH and CH₃COO⁻",
+        "B": "CH₃COOH and H₃O⁺",
+        "C": "CH₃COO⁻ and H₂O",
+        "D": "H₂O and H₃O⁺"
+      },
+      "answer": "D",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-acid-base-concepts-q16",
+      "text": "Which of the following describes an acid according to the Brønsted-Lowry definition?",
+      "options": {
+        "A": "A substance that furnishes H3O+ ions in aqueous solution.",
+        "B": "A substance that donates an electron pair.",
+        "C": "A substance that accepts a proton (H+).",
+        "D": "A substance that donates a proton (H+)."
+      },
+      "answer": "D",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-acid-base-concepts-q17",
+      "text": "In the reaction H2S(aq) + H2O(l) ⇌ HS-(aq) + H3O+(aq), how is H2S classified based on its role?",
+      "options": {
+        "A": "It is a Lewis base because it donates an electron pair.",
+        "B": "It is a Brønsted-Lowry acid because it donates a proton to H2O.",
+        "C": "It is an Arrhenius base because it increases OH- concentration.",
+        "D": "It is an amphoteric substance, acting as both acid and base simultaneously."
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-acid-base-concepts-q18",
+      "text": "The general reaction of an acid dissolving in water may be shown as HA + HOH ⇋ H3O+ + A− One of the two conjugate acid base pair for this reaction is",
+      "options": {
+        "A": "HA and H3O+",
+        "B": "HA and A−",
+        "C": "HOH and A−",
+        "D": "H3O+ and A−"
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-acid-base-concepts-q19",
+      "text": "The relationship between the acid dissociation constant (Ka) of a weak acid and the base dissociation constant (Kb) of its conjugate base in aqueous solution is given by:",
+      "options": {
+        "A": "Ka + Kb = Kw",
+        "B": "Ka / Kb = Kw",
+        "C": "Ka × Kb = Kw",
+        "D": "Ka - Kb = Kw"
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-acid-base-concepts-q20",
+      "text": "A 0.050 M solution of a weak base (B) has a pH of 11.0. Why is the pH not 12.7, as it would be for a 0.050M strong base solution?",
+      "options": {
+        "A": "Weak bases only partially accept protons from water, resulting in a lower [OH-].",
+        "B": "Weak bases react with water to form a strong acid, lowering the pH.",
+        "C": "The Ka of the conjugate acid is very high, overriding the basic properties.",
+        "D": "The weak base undergoes significant autoionization, consuming OH- ions."
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

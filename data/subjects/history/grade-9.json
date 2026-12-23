@@ -1,0 +1,277 @@
+{
+  "subject": "history",
+  "grade": 9,
+  "book": "History Student Textbook, Grade 9 (new curriculum)",
+  "units": [
+    {
+      "number": 1,
+      "title": "The Discipline of History and Human Evolution",
+      "sections": [
+        {
+          "number": "1.1",
+          "title": "Meaning of Prehistory and History"
+        },
+        {
+          "number": "1.2",
+          "title": "The Discipline of History"
+        },
+        {
+          "number": "1.3",
+          "title": "The Evolution of Human Beings"
+        },
+        {
+          "number": "1.4",
+          "title": "The Stone Age"
+        },
+        {
+          "number": "1.5",
+          "title": "The Emergence of States"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Ancient World Civilizations up to c. 500 AD",
+      "sections": [
+        {
+          "number": "2.1",
+          "title": "Ancient Civilizations of Africa"
+        },
+        {
+          "number": "2.2",
+          "title": "Civilizations in Asia"
+        },
+        {
+          "number": "2.3",
+          "title": "Ancient Civilizations of Latin America"
+        },
+        {
+          "number": "2.4",
+          "title": "Civilizations in Europe"
+        },
+        {
+          "number": "2.5",
+          "title": "Rise and Spread of Christianity"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Peoples and States in Ethiopia and the Horn to the End of the 13th Century",
+      "sections": [
+        {
+          "number": "3.1",
+          "title": "Languages, Religions and Peoples of Ethiopia and the Horn"
+        },
+        {
+          "number": "3.2",
+          "title": "Pre-Aksumite States and Their Geographical Setting"
+        },
+        {
+          "number": "3.3",
+          "title": "The Aksumite Kingdom"
+        },
+        {
+          "number": "3.4",
+          "title": "The Zagwe Dynasty"
+        },
+        {
+          "number": "3.5",
+          "title": "The Sultanate of Shewa"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "The Middle Ages and the Early Modern World",
+      "sections": [
+        {
+          "number": "4.1",
+          "title": "The Middle Ages in Europe"
+        },
+        {
+          "number": "4.2",
+          "title": "The Middle Ages in Asia"
+        },
+        {
+          "number": "4.3",
+          "title": "Development of Early Capitalism"
+        },
+        {
+          "number": "4.4",
+          "title": "The Age of Explorations and Discoveries"
+        },
+        {
+          "number": "4.5",
+          "title": "The Renaissance"
+        },
+        {
+          "number": "4.6",
+          "title": "The Reformation"
+        },
+        {
+          "number": "4.7",
+          "title": "The Industrial Revolution"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Peoples and States of Africa to 1500",
+      "sections": [
+        {
+          "number": "5.1",
+          "title": "Languages and Peoples of Africa"
+        },
+        {
+          "number": "5.2",
+          "title": "States in North Africa"
+        },
+        {
+          "number": "5.3",
+          "title": "Spread of Islam and Its Impact in West Africa"
+        },
+        {
+          "number": "5.4",
+          "title": "States in Western Africa"
+        },
+        {
+          "number": "5.5",
+          "title": "Equatorial, Central and Eastern Africa"
+        },
+        {
+          "number": "5.6",
+          "title": "Southern Africa"
+        },
+        {
+          "number": "5.7",
+          "title": "Africa's Intra- and Inter-continental Relations"
+        },
+        {
+          "number": "5.8",
+          "title": "Trans-Saharan Trade"
+        },
+        {
+          "number": "5.9",
+          "title": "Early Contacts with the Outside World"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Africa and the Outside World, 1500–1880s",
+      "sections": [
+        {
+          "number": "6.1",
+          "title": "Contact with the Outside World"
+        },
+        {
+          "number": "6.2",
+          "title": "Slavery"
+        },
+        {
+          "number": "6.3",
+          "title": "The \"Legitimate\" Trade"
+        },
+        {
+          "number": "6.4",
+          "title": "White Settlement in South Africa"
+        },
+        {
+          "number": "6.5",
+          "title": "European Explorers and Missionaries"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "States, Principalities, Population Movements and Interactions in Ethiopia, 13th to Mid-16th Century",
+      "sections": [
+        {
+          "number": "7.1",
+          "title": "The \"Solomonic\" Dynasty and the Christian Kingdom"
+        },
+        {
+          "number": "7.2",
+          "title": "The Muslim Principalities"
+        },
+        {
+          "number": "7.3",
+          "title": "Relations between the Christian Kingdom and the Sultanate of Adal, 1520s–1559"
+        },
+        {
+          "number": "7.4",
+          "title": "Southern and Central States of Ethiopia"
+        },
+        {
+          "number": "7.5",
+          "title": "Population Movements, Expansion and Integration in Ethiopia"
+        },
+        {
+          "number": "7.6",
+          "title": "The Gadaa System of the Oromo"
+        },
+        {
+          "number": "7.7",
+          "title": "Moggasa and Guddifacha"
+        },
+        {
+          "number": "7.8",
+          "title": "Egalitarian Systems of Governance"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Political, Social and Economic Processes in Ethiopia, Mid-16th to Mid-19th Century",
+      "sections": [
+        {
+          "number": "8.1",
+          "title": "Peoples and States of the Eastern, Central, Southern and Western Regions"
+        },
+        {
+          "number": "8.2",
+          "title": "The Gondarine Period"
+        },
+        {
+          "number": "8.3",
+          "title": "Zemene Mesafint (The Era of Princes)"
+        },
+        {
+          "number": "8.4",
+          "title": "The Yejju Dynasty"
+        },
+        {
+          "number": "8.5",
+          "title": "The Kingdom of Shewa"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "The Age of Revolutions, 1750s–1815",
+      "sections": [
+        {
+          "number": "9.1",
+          "title": "Industrial Capitalism in Europe"
+        },
+        {
+          "number": "9.2",
+          "title": "The French Revolution"
+        },
+        {
+          "number": "9.3",
+          "title": "The Napoleonic Era"
+        },
+        {
+          "number": "9.4",
+          "title": "The American War of Independence"
+        },
+        {
+          "number": "9.5",
+          "title": "The Congress of Vienna"
+        }
+      ]
+    }
+  ]
+}

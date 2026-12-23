@@ -1,0 +1,292 @@
+{
+  "id": "economics-information-protection",
+  "summary": "Asymmetric information (adverse selection and moral hazard) and consumer protection, including in Ethiopia.",
+  "keyPoints": [
+    "Asymmetric information exists when one party in a transaction knows more than the other.",
+    "Adverse selection occurs before a transaction (e.g. sellers of poor-quality used cars — the 'lemons' problem; high-risk people buying insurance).",
+    "Moral hazard occurs after a transaction (e.g. insured people taking more risks).",
+    "Solutions: warranties, certification, licensing, reputation, disclosure laws and regulation.",
+    "Consumer protection laws protect consumers from fraud, unsafe goods, unfair prices and misleading advertising."
+  ],
+  "notes": [
+    {
+      "heading": "Consumer rights",
+      "body": "Right to safety, information, choice, to be heard, to redress, and to consumer education."
+    },
+    {
+      "heading": "Ethiopia",
+      "body": "The Trade Competition and Consumers Protection Proclamation (No. 813/2013) and the Ethiopian Trade Competition and Consumer Protection Authority enforce fair trade and consumer rights."
+    },
+    {
+      "heading": "Examples of asymmetric information",
+      "body": "- **Used cars**: sellers know the car's condition; buyers do not.\n- **Insurance**: buyers know their risk better than insurers.\n- **Credit markets**: borrowers know their ability to repay better than banks.\n- **Labour market**: workers know their effort and ability better than employers.\n- **Health care**: doctors know more than patients.\n\nResult: markets may shrink or disappear, prices may not reflect quality, and resources are misallocated."
+    },
+    {
+      "heading": "Solutions",
+      "body": "- **Signalling**: the informed party shows quality — warranties, certificates, brands, education degrees.\n- **Screening**: the uninformed party gathers information — credit checks, medical exams, interviews.\n- **Regulation and standards**: quality standards (Ethiopian Standards Agency), licensing of professionals, labelling laws.\n- **Collateral** and group lending in credit markets.\n- **Deductibles and co-payments** in insurance to reduce moral hazard."
+    },
+    {
+      "heading": "Consumer protection in Ethiopia",
+      "body": "**Proclamation No. 813/2013** (Trade Competition and Consumers Protection) gives consumers rights to:\n- accurate **information** about goods and services (price, quality, expiry date)\n- **choose** freely\n- **safe** goods\n- **replace or refund** defective goods\n- **compensation** for damage\n\nIt prohibits: misleading advertising, hoarding, unjustified price increases, selling expired or adulterated goods, anti-competitive agreements.\n\nConsumers' responsibilities: keep receipts, check quality and dates, report violations, use goods properly."
+    },
+    {
+      "heading": "Asymmetric information: adverse selection and moral hazard",
+      "body": "**Asymmetric information** exists when **one party** to a transaction has **more or better information** than the other — a cause of market failure.\n\n**Adverse selection** (hidden information **before** a transaction):\n- **The 'market for lemons'** (George Akerlof, 1970): sellers of used cars know whether their car is good or a 'lemon' (bad), but buyers cannot tell. Buyers are only willing to pay an **average price**, so owners of good cars withdraw from the market, leaving mostly bad cars — the market may shrink or collapse.\n- **Insurance**: people with **higher risks** (poor health) are more likely to buy health insurance; if insurers cannot distinguish them, premiums rise, driving away low-risk people.\n- **Credit markets**: banks cannot easily judge which borrowers are reliable; high interest rates may attract riskier borrowers — so banks ration credit and demand **collateral**, which excludes many poor people and small businesses.\n- **Labour market**: employers cannot easily judge workers' true abilities.\n\n**Moral hazard** (hidden action **after** a transaction):\n- Once insured, people may take **less care** (e.g. careless driving with full car insurance).\n- Borrowers may use loans for riskier purposes than they claimed.\n- Banks that expect government bailouts may take excessive risks ('too big to fail').\n- Workers may shirk when not monitored (**principal–agent problem** — managers vs shareholders, employees vs employers, politicians vs voters).\n\n**Solutions**:\n- **Signalling**: the informed party shows quality — **education certificates** signal ability; warranties and guarantees signal product quality; brand reputation.\n- **Screening**: the uninformed party gathers information — medical examinations for insurance, credit history checks (Ethiopia's NBE operates a **credit reference bureau**), job interviews and tests.\n- **Deductibles and co-payments** in insurance reduce moral hazard.\n- **Collateral and group lending** (microfinance group guarantees) in credit markets.\n- **Government regulation**: compulsory insurance, product standards, licensing of professionals (doctors, pharmacists), mandatory disclosure (labels on food and medicine, financial reports).\n- **Monitoring and incentive contracts** (performance-related pay)."
+    },
+    {
+      "heading": "Consumer rights and consumer protection in Ethiopia",
+      "body": "**Why consumers need protection**: sellers usually know more about a product than buyers; consumers may face **misleading advertising**, **unsafe or adulterated products**, **false weights and measures**, overcharging, hoarding and unfair contract terms — especially where competition is weak and information is poor.\n\n**The eight internationally recognised consumer rights** (based on the UN Guidelines for Consumer Protection and Consumers International):\n1. **Right to satisfaction of basic needs** (food, shelter, health care, education, water, sanitation).\n2. **Right to safety** — protection from hazardous products and services.\n3. **Right to be informed** — accurate information on price, quality, ingredients, expiry date and use.\n4. **Right to choose** — access to a variety of products at competitive prices.\n5. **Right to be heard (representation)** — consumer interests considered in policy-making.\n6. **Right to redress** — fair settlement of genuine complaints, including compensation for faulty goods or poor services.\n7. **Right to consumer education**.\n8. **Right to a healthy environment**.\n\n**Consumer responsibilities**: check products and receipts, read labels, report unfair practices, use products properly, and consider the environment.\n\n**Consumer protection in Ethiopia**:\n- The **Trade Competition and Consumer Protection Proclamation (No. 813/2013)** — protects consumers' rights to information, quality, choice and compensation; prohibits misleading advertising, hoarding, refusing to sell, selling expired or substandard goods, and anti-competitive practices.\n- The **Ethiopian Trade Competition and Consumers Protection Authority** — investigates complaints, enforces competition rules, and educates consumers.\n- **Ethiopian Food and Drug Authority (EFDA)** — regulates food, medicines, medical devices and cosmetics; removes unsafe or counterfeit products.\n- **Ethiopian Standards Institute** and the **Ethiopian Conformity Assessment Enterprise** — set and test product standards.\n- **National Metrology Institute** — ensures accuracy of weights and measures.\n- Requirement that sellers **display prices** and **issue receipts**.\n\n**Common problems**: adulteration of food (e.g. mixing teff with sawdust or other substances, adulterated butter and honey), counterfeit medicines and electronics, expired products, short weights, and illegal price increases. Enforcement is still limited, and many consumers are unaware of their rights."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "economics-information-protection-fc1",
+      "front": "Asymmetric information",
+      "back": "One party knows more than the other."
+    },
+    {
+      "id": "economics-information-protection-fc2",
+      "front": "Adverse selection",
+      "back": "Hidden information before a deal (e.g. 'lemons')."
+    },
+    {
+      "id": "economics-information-protection-fc3",
+      "front": "Moral hazard",
+      "back": "Riskier behaviour after a deal (e.g. after insurance)."
+    },
+    {
+      "id": "economics-information-protection-fc4",
+      "front": "Solutions to asymmetric information",
+      "back": "Warranties, certification, regulation."
+    },
+    {
+      "id": "economics-information-protection-fc5",
+      "front": "Consumer rights",
+      "back": "Safety, information, choice, redress, to be heard."
+    },
+    {
+      "id": "economics-information-protection-fc6",
+      "front": "Ethiopian consumer protection law",
+      "back": "Proclamation No. 813/2013."
+    },
+    {
+      "id": "economics-information-protection-fc7",
+      "front": "Signalling",
+      "back": "Informed party reveals quality (e.g. warranties, degrees)."
+    },
+    {
+      "id": "economics-information-protection-fc8",
+      "front": "Screening",
+      "back": "Uninformed party gathers information (e.g. credit checks)."
+    },
+    {
+      "id": "economics-information-protection-fc9",
+      "front": "Insurance deductible",
+      "back": "Amount the insured pays first, reducing moral hazard."
+    },
+    {
+      "id": "economics-information-protection-fc10",
+      "front": "Ethiopian body setting quality standards",
+      "back": "Ethiopian Standards Agency."
+    },
+    {
+      "id": "economics-information-protection-fc11",
+      "front": "Consumer responsibility",
+      "back": "Keep receipts and check expiry dates."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A driver becoming careless after buying insurance is an example of:",
+      "options": {
+        "A": "moral hazard",
+        "B": "adverse selection",
+        "C": "public good",
+        "D": "externality"
+      },
+      "answer": "A",
+      "explanation": "After the deal.",
+      "id": "economics-information-protection-q1"
+    },
+    {
+      "text": "The 'lemons' problem in used cars is an example of:",
+      "options": {
+        "A": "moral hazard",
+        "B": "monopoly",
+        "C": "adverse selection",
+        "D": "deflation"
+      },
+      "answer": "C",
+      "explanation": "Hidden quality.",
+      "id": "economics-information-protection-q2"
+    },
+    {
+      "text": "Which helps reduce asymmetric information?",
+      "options": {
+        "A": "Hiding defects",
+        "B": "Warranties",
+        "C": "Higher taxes",
+        "D": "Price ceilings"
+      },
+      "answer": "B",
+      "explanation": "Signals quality.",
+      "id": "economics-information-protection-q3"
+    },
+    {
+      "text": "Consumer protection laws mainly aim to:",
+      "options": {
+        "A": "raise firm profits",
+        "B": "increase imports",
+        "C": "protect consumers from unfair practices",
+        "D": "fix exchange rates"
+      },
+      "answer": "C",
+      "explanation": "Consumer rights.",
+      "id": "economics-information-protection-q4"
+    },
+    {
+      "text": "Asymmetric information means:",
+      "options": {
+        "A": "one party has more information",
+        "B": "both parties know everything",
+        "C": "prices are fixed",
+        "D": "markets are perfect"
+      },
+      "answer": "A",
+      "explanation": "Unequal information.",
+      "id": "economics-information-protection-q5"
+    },
+    {
+      "text": "A university degree used to show ability to employers is an example of:",
+      "options": {
+        "A": "signalling",
+        "B": "screening",
+        "C": "moral hazard",
+        "D": "adverse selection"
+      },
+      "answer": "A",
+      "explanation": "Signal.",
+      "id": "economics-information-protection-q6"
+    },
+    {
+      "text": "A bank checking a borrower's credit history is:",
+      "options": {
+        "A": "signalling",
+        "B": "screening",
+        "C": "dumping",
+        "D": "collusion"
+      },
+      "answer": "B",
+      "explanation": "Screening.",
+      "id": "economics-information-protection-q7"
+    },
+    {
+      "text": "Deductibles in insurance help reduce:",
+      "options": {
+        "A": "adverse selection",
+        "B": "inflation",
+        "C": "unemployment",
+        "D": "moral hazard"
+      },
+      "answer": "D",
+      "explanation": "Share of loss.",
+      "id": "economics-information-protection-q8"
+    },
+    {
+      "text": "Under Proclamation 813/2013, selling expired goods is:",
+      "options": {
+        "A": "allowed",
+        "B": "encouraged",
+        "C": "prohibited",
+        "D": "taxed only"
+      },
+      "answer": "C",
+      "explanation": "Consumer protection.",
+      "id": "economics-information-protection-q9"
+    },
+    {
+      "text": "Hoarding goods to raise prices is:",
+      "options": {
+        "A": "an unfair trade practice",
+        "B": "a consumer right",
+        "C": "signalling",
+        "D": "a public good"
+      },
+      "answer": "A",
+      "explanation": "Prohibited.",
+      "id": "economics-information-protection-q10"
+    },
+    {
+      "id": "economics-information-protection-q11",
+      "text": "A situation where one side of a transaction knows more than the other is called",
+      "options": {
+        "A": "An externality",
+        "B": "Perfect information",
+        "C": "Asymmetric information",
+        "D": "Monopoly power"
+      },
+      "answer": "C",
+      "explanation": "Examples are a seller who knows more than a buyer about a used car, and a borrower who knows more about their own risk."
+    },
+    {
+      "id": "economics-information-protection-q12",
+      "text": "Which of the following is NOT a consumer right under the Ethiopian Consumer Protection Act?",
+      "options": {
+        "A": "Right to sufficient information about goods",
+        "B": "Right to buy based on personal choice",
+        "C": "Right to demand an unreasonable price",
+        "D": "Right to claim compensation for damages"
+      },
+      "answer": "C",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-information-protection-q13",
+      "text": "Which of the following is an argument for consumer protection?",
+      "options": {
+        "A": "To protect businesses from competition",
+        "B": "To ensure consumers are not exploited by unethical practices",
+        "C": "To increase the price of goods",
+        "D": "To eliminate consumer choice"
+      },
+      "answer": "B",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-information-protection-q14",
+      "text": "If a consumer is insured and takes more risks, this is valued as an example of:",
+      "options": {
+        "A": "Adverse selection",
+        "B": "Moral hazard",
+        "C": "Price discrimination",
+        "D": "Positive externality"
+      },
+      "answer": "B",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-information-protection-q15",
+      "text": "Which of the following is a type of business malpractice that falls under consumer protection?",
+      "options": {
+        "A": "Charging more than the maximum retail price",
+        "B": "Selling goods below market price",
+        "C": "Providing excess information about a product",
+        "D": "Giving consumer discounts on multiple products"
+      },
+      "answer": "A",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-information-protection-q16",
+      "text": "The main objective of consumer protection laws is appreciable:",
+      "options": {
+        "A": "To increase consumer spending",
+        "B": "To safeguard the interests of consumers from unethical business practices",
+        "C": "To ensure businesses make higher profits",
+        "D": "To eliminate competition in the market"
+      },
+      "answer": "B",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

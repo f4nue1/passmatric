@@ -1,0 +1,113 @@
+{
+  "subject": "chemistry",
+  "grade": 9,
+  "book": "Chemistry Student Textbook, Grade 9 (new curriculum)",
+  "units": [
+    {
+      "number": 1,
+      "title": "Chemistry and Its Importance",
+      "sections": [
+        {
+          "number": "1.1",
+          "title": "Definition and Scope of Chemistry"
+        },
+        {
+          "number": "1.2",
+          "title": "Relationship between Chemistry and Other Natural Sciences"
+        },
+        {
+          "number": "1.3",
+          "title": "The Role Chemistry Plays in Production and in Society"
+        },
+        {
+          "number": "1.4",
+          "title": "Some Common Chemical Industries in Ethiopia"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Measurements and Scientific Methods",
+      "sections": [
+        {
+          "number": "2.1",
+          "title": "Measurements and Units in Chemistry"
+        },
+        {
+          "number": "2.2",
+          "title": "Chemistry as an Experimental Science"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Structure of the Atom",
+      "sections": [
+        {
+          "number": "3.1",
+          "title": "Historical Development of the Atomic Theories of Matter"
+        },
+        {
+          "number": "3.2",
+          "title": "Fundamental Laws of Chemical Reactions"
+        },
+        {
+          "number": "3.3",
+          "title": "Atomic Theory"
+        },
+        {
+          "number": "3.4",
+          "title": "Discoveries of Fundamental Subatomic Particles and the Atomic Nucleus"
+        },
+        {
+          "number": "3.5",
+          "title": "Composition of an Atom and the Isotopes"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Periodic Classification of Elements",
+      "sections": [
+        {
+          "number": "4.1",
+          "title": "Historical Development of Periodic Classification of the Elements"
+        },
+        {
+          "number": "4.2",
+          "title": "Mendeleev's Classification of the Elements"
+        },
+        {
+          "number": "4.3",
+          "title": "The Modern Periodic Table"
+        },
+        {
+          "number": "4.4",
+          "title": "The Major Trends in the Periodic Table"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Chemical Bonding",
+      "sections": [
+        {
+          "number": "5.1",
+          "title": "Chemical Bonding"
+        },
+        {
+          "number": "5.2",
+          "title": "Ionic Bonding"
+        },
+        {
+          "number": "5.3",
+          "title": "Covalent Bonding"
+        },
+        {
+          "number": "5.4",
+          "title": "Metallic Bonding"
+        }
+      ]
+    }
+  ]
+}

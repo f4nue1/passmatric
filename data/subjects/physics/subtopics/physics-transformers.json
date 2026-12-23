@@ -1,0 +1,392 @@
+{
+  "id": "physics-transformers",
+  "summary": "How transformers change AC voltages, the transformer equations, efficiency, and why power is transmitted at high voltage.",
+  "keyPoints": [
+    "A transformer has primary and secondary coils on a soft iron core; it works only with AC.",
+    "Turns ratio: Vs ÷ Vp = Ns ÷ Np.",
+    "Step-up transformers increase voltage (Ns > Np); step-down decrease it (Ns < Np).",
+    "For an ideal transformer, power in = power out: VpIp = VsIs.",
+    "Power lines use very high voltage so the current is small and less energy is wasted as heat (P_loss = I²R)."
+  ],
+  "notes": [
+    {
+      "heading": "How it works",
+      "body": "Alternating current in the primary makes a changing flux in the iron core. This changing flux passes through the secondary and induces an alternating emf there. DC would give a constant flux and no output (except at switch-on)."
+    },
+    {
+      "heading": "Equations",
+      "body": "Vs/Vp = Ns/Np = Ip/Is (ideal).\nExample: 220 V to 11 V for a phone charger: Np/Ns = 20. If the secondary gives 2 A, the primary draws 0.1 A."
+    },
+    {
+      "heading": "Energy losses",
+      "body": "Real transformers are about 95–99% efficient. Losses: resistance of the coils (use thick copper wire), eddy currents in the core (use a laminated core), hysteresis (use soft iron), and flux leakage."
+    },
+    {
+      "heading": "Power transmission",
+      "body": "Power stations (e.g. GERD) step up to hundreds of kilovolts. For the same power P = VI, a higher V means a lower I, and the heat lost in the cables I²R is much smaller. Step-down transformers near towns reduce it to 220 V for homes."
+    },
+    {
+      "heading": "Transformer equations and efficiency",
+      "body": "A **transformer** changes AC voltage using **mutual induction** — it works **only with AC** (a changing current produces a changing flux in the soft iron core, inducing emf in the secondary).\n\n**Turns ratio**: **Vs/Vp = Ns/Np**.\n- **Step-up**: Ns > Np → voltage increases (current decreases).\n- **Step-down**: Ns < Np → voltage decreases (phone chargers, doorbells).\n\n**Ideal transformer** (100% efficient): **VpIp = VsIs** → Is/Ip = Np/Ns.\n**Efficiency** = (VsIs)/(VpIp) × 100%.\n\nExample: 230 V mains to 12 V with 1 150 primary turns → Ns = 1 150 × 12/230 = **60 turns**. If the secondary delivers 2 A (ideal), Ip = 24/230 ≈ **0.104 A**.\n\n**Energy losses and remedies**:\n- **Copper (resistance) losses** in windings → thick copper wire.\n- **Eddy currents** in the core → **laminated** core (thin insulated sheets).\n- **Hysteresis** (magnetising/demagnetising) → **soft iron** core.\n- **Flux leakage** → wind coils on top of each other / well-designed core.\nLarge transformers reach ~99% efficiency; oil cooling removes heat."
+    },
+    {
+      "heading": "Power transmission over long distances",
+      "body": "Electricity from power stations (e.g. GERD, Gibe III, Koka) must travel hundreds of kilometres.\n- Power lost in cables: **P_loss = I²R**.\n- For the same power (P = VI), transmitting at **high voltage** means **low current** → much smaller I²R losses.\n- Doubling the voltage halves the current and cuts losses to **one quarter**.\n\n**The grid**: generator (~15 kV) → **step-up** transformer (to 132, 230, 400 or 500 kV — Ethiopia's GERD–Addis lines are 500 kV) → transmission lines → **step-down** substations (to 33 kV, 15 kV) → local transformers on poles (to 400/230 V) → homes.\n\nExample: 10 MW transmitted through cables of total resistance 5 Ω:\n- At 10 kV: I = 1 000 A → loss = 1 000² × 5 = **5 MW** (50%!).\n- At 200 kV: I = 50 A → loss = 2 500 × 5 = **12.5 kW** (0.125%).\n\n**HVDC** (high-voltage DC) lines, like the **Ethiopia–Kenya** interconnector (±500 kV), are efficient for very long distances."
+    },
+    {
+      "heading": "Transformer problems with full working",
+      "body": "**Ideal transformer equations**: **Vₛ/Vₚ = Nₛ/Nₚ** and (100% efficiency) **VₚIₚ = VₛIₛ**, so **Iₛ/Iₚ = Nₚ/Nₛ**.\n\n**Example 1 — phone charger**: steps 230 V down to 5 V. Turns ratio Nₚ/Nₛ = 230/5 = **46**. With 920 turns on the primary, the secondary needs **20 turns**. If the phone draws 2 A, the primary current (ideal) = 5 × 2/230 ≈ **0.043 A**.\n\n**Example 2 — step-up at a power station**: a generator produces 15 kV; a transformer with turns ratio 1 : 26 steps it up to **390 kV**, a common long-distance transmission voltage, and the current is reduced 26 times.\n\n**Example 3 — efficiency**: a transformer takes 2.0 A from 230 V mains and delivers 18 A at 24 V. Input = 460 W; output = 432 W → efficiency = **≈ 94%**; 28 W wasted as heat.\n\n**Example 4 — transmission losses**: 100 kW is sent through cables of total resistance 5 Ω.\n- At 1 000 V: I = 100 A → loss = I²R = 50 000 W — **half** the power wasted!\n- At 100 000 V: I = 1 A → loss = **5 W** — negligible.\nRaising the voltage 100 times cuts losses 10 000 times (losses ∝ I²) — why the national grid uses high voltages (Ethiopia uses 132 kV, 230 kV, 400 kV, and a 500 kV DC link to Kenya; GERD connects at 500 kV).\n\n**Transformers need AC**: a steady DC current produces a constant flux, so no emf is induced in the secondary. (Long-distance HVDC links use electronic converters instead.)\n\n**Reducing losses**: low-resistance thick copper windings (less I²R heating), **laminated** soft-iron cores (reduce eddy currents), soft iron (low hysteresis loss), and a core design that links all the flux; large transformers are cooled with oil and fans."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Turns ratio",
+      "formula": "Vs ÷ Vp = Ns ÷ Np",
+      "where": ""
+    },
+    {
+      "name": "Ideal transformer",
+      "formula": "Vp Ip = Vs Is",
+      "where": ""
+    },
+    {
+      "name": "Cable loss",
+      "formula": "P = I²R",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "A transformer has 500 primary turns and 25 secondary turns, and its primary is connected to 220 V AC. Find the secondary voltage. If the transformer is 90% efficient and the secondary supplies 4 A, find the primary current.",
+      "solution": "Vs = 220 × 25/500 = 11 V. Output power = 11 × 4 = 44 W. Input = 44/0.9 ≈ 48.9 W → Ip = 48.9/220 ≈ 0.22 A."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-transformers-fc1",
+      "front": "Transformer equation",
+      "back": "Vs ÷ Vp = Ns ÷ Np."
+    },
+    {
+      "id": "physics-transformers-fc2",
+      "front": "Step-up transformer",
+      "back": "More turns on the secondary; increases voltage."
+    },
+    {
+      "id": "physics-transformers-fc3",
+      "front": "Ideal transformer power",
+      "back": "VpIp = VsIs."
+    },
+    {
+      "id": "physics-transformers-fc4",
+      "front": "Why don't transformers work with DC?",
+      "back": "DC gives a constant flux, so no emf is induced in the secondary."
+    },
+    {
+      "id": "physics-transformers-fc5",
+      "front": "Why is the core laminated?",
+      "back": "To reduce eddy-current losses."
+    },
+    {
+      "id": "physics-transformers-fc6",
+      "front": "Why transmit power at high voltage?",
+      "back": "Lower current means less I²R heating loss in the cables."
+    },
+    {
+      "id": "physics-transformers-fc7",
+      "front": "Efficiency of a transformer",
+      "back": "Power out ÷ power in × 100%."
+    },
+    {
+      "id": "physics-transformers-fc8",
+      "front": "Transformer turns-ratio equation",
+      "back": "Vs/Vp = Ns/Np."
+    },
+    {
+      "id": "physics-transformers-fc9",
+      "front": "Why transformers need AC",
+      "back": "Only a changing current produces a changing flux to induce emf."
+    },
+    {
+      "id": "physics-transformers-fc10",
+      "front": "Why transmit at high voltage",
+      "back": "Lower current → smaller I²R losses."
+    },
+    {
+      "id": "physics-transformers-fc11",
+      "front": "Why cores are laminated",
+      "back": "To reduce eddy currents."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A transformer has 100 primary turns and 2000 secondary turns. With 12 V in, the output is:",
+      "options": {
+        "A": "0.6 V",
+        "B": "24 V",
+        "C": "240 V",
+        "D": "2400 V"
+      },
+      "answer": "C",
+      "explanation": "Vs = 12 × 2000/100 = 240 V.",
+      "id": "physics-transformers-q1"
+    },
+    {
+      "text": "A step-down transformer reduces 220 V to 11 V. The secondary current is 4 A. Primary current (ideal)?",
+      "options": {
+        "A": "80 A",
+        "B": "0.2 A",
+        "C": "4 A",
+        "D": "20 A"
+      },
+      "answer": "B",
+      "explanation": "VpIp = VsIs → Ip = 11 × 4 ÷ 220 = 0.2 A.",
+      "id": "physics-transformers-q2"
+    },
+    {
+      "text": "Transformer cores are laminated to reduce:",
+      "options": {
+        "A": "eddy currents",
+        "B": "resistance of the coils",
+        "C": "the turns ratio",
+        "D": "voltage"
+      },
+      "answer": "A",
+      "explanation": "Thin insulated sheets break up eddy currents.",
+      "id": "physics-transformers-q3"
+    },
+    {
+      "text": "Electricity is transmitted at high voltage mainly to:",
+      "options": {
+        "A": "increase the current",
+        "B": "make it safer for homes",
+        "C": "increase resistance",
+        "D": "reduce energy lost as heat in cables"
+      },
+      "answer": "D",
+      "explanation": "Higher voltage → lower current → smaller I²R loss.",
+      "id": "physics-transformers-q4"
+    },
+    {
+      "text": "A transformer takes in 500 W and gives out 450 W. Its efficiency is:",
+      "options": {
+        "A": "111%",
+        "B": "50%",
+        "C": "10%",
+        "D": "90%"
+      },
+      "answer": "D",
+      "explanation": "η = 450 ÷ 500 × 100% = 90%.",
+      "id": "physics-transformers-q5"
+    },
+    {
+      "text": "A transformer has Np = 100 and Ns = 2 000. With 12 V input, output:",
+      "options": {
+        "A": "0.6 V",
+        "B": "24 V",
+        "C": "240 V",
+        "D": "2 400 V"
+      },
+      "answer": "C",
+      "explanation": "× 20.",
+      "id": "physics-transformers-q6"
+    },
+    {
+      "text": "A step-down transformer has:",
+      "options": {
+        "A": "Ns < Np",
+        "B": "Ns > Np",
+        "C": "Ns = Np",
+        "D": "no secondary"
+      },
+      "answer": "A",
+      "explanation": "Fewer secondary turns.",
+      "id": "physics-transformers-q7"
+    },
+    {
+      "text": "Transformers do not work with DC because:",
+      "options": {
+        "A": "DC is too strong",
+        "B": "DC heats the core",
+        "C": "DC has no voltage",
+        "D": "DC produces no changing flux"
+      },
+      "answer": "D",
+      "explanation": "Constant flux.",
+      "id": "physics-transformers-q8"
+    },
+    {
+      "text": "If transmission voltage is doubled for the same power, cable losses become:",
+      "options": {
+        "A": "double",
+        "B": "one quarter",
+        "C": "half",
+        "D": "four times"
+      },
+      "answer": "B",
+      "explanation": "I halves, I² quarters.",
+      "id": "physics-transformers-q9"
+    },
+    {
+      "text": "An ideal transformer steps 240 V down to 12 V; secondary current 5 A. Primary current:",
+      "options": {
+        "A": "100 A",
+        "B": "5 A",
+        "C": "2.5 A",
+        "D": "0.25 A"
+      },
+      "answer": "D",
+      "explanation": "60/240.",
+      "id": "physics-transformers-q10"
+    },
+    {
+      "text": "Copper losses in transformers are reduced by:",
+      "options": {
+        "A": "using thick windings",
+        "B": "laminating the core",
+        "C": "using steel cores",
+        "D": "using DC"
+      },
+      "answer": "A",
+      "explanation": "Lower resistance.",
+      "id": "physics-transformers-q11"
+    },
+    {
+      "id": "physics-transformers-q12",
+      "text": "A transformer's primary is connected to a battery, a resistor and a switch; its secondary to an ammeter. What does the ammeter show when the switch is closed?",
+      "options": {
+        "A": "Zero, because a transformer does not work on d.c.",
+        "B": "A current for a short instant",
+        "C": "A steady current",
+        "D": "An emf but no current"
+      },
+      "answer": "B",
+      "explanation": "The flux changes only while the current is growing.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-transformers-q13",
+      "text": "What is the main reason a.c. is used to transmit electricity?",
+      "options": {
+        "A": "To minimise power gain",
+        "B": "To minimise energy loss (voltages can be stepped up easily)",
+        "C": "To maximise voltage gain",
+        "D": "To maximise current"
+      },
+      "answer": "B",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-transformers-q14",
+      "text": "A 6.00 V a.c. supply is connected across a transformer primary of 50 turns. The secondary has 100 turns. What voltage appears across the secondary?",
+      "options": {
+        "A": "24.0 V",
+        "B": "12.0 V",
+        "C": "6.00 V",
+        "D": "3.00 V"
+      },
+      "answer": "B",
+      "explanation": "V_s = 6 × 100/50 = 12 V. (The printed paper uses a 6 V battery; a transformer gives nothing steady from d.c., so PassMatric has made the supply a.c.)",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-transformers-q15",
+      "text": "Which device works by mutual induction?",
+      "options": {
+        "A": "Electromagnet",
+        "B": "Transformer",
+        "C": "Electric motor",
+        "D": "Transistor"
+      },
+      "answer": "B",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-transformers-q16",
+      "text": "Why is a transformer's core laminated?",
+      "options": {
+        "A": "To increase the current in the primary",
+        "B": "To increase the current in the secondary",
+        "C": "To stop heat passing between the coils",
+        "D": "To reduce power lost to eddy currents"
+      },
+      "answer": "D",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-transformers-q17",
+      "text": "What is the advantage of using alternating current in transmission of electric energy?",
+      "options": {
+        "A": "It enables to reach the consumers at very high voltage.",
+        "B": "It enables a transformer to increase or decrease the voltage as required.",
+        "C": "It completely avoids energy loss due to heating.",
+        "D": "It uses very high current in the transmission line."
+      },
+      "answer": "B",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-transformers-q18",
+      "text": "Capacitive reactance is defined as",
+      "options": {
+        "A": "the equivalent quantity to resistance when we are talking about capacitors.",
+        "B": "the equivalent quantity to impedance of in RLC circuit.",
+        "C": "the equivalent quantity to resistance when we are talking about inductors.",
+        "D": "the equivalent quantity to resistance when we are talking about resistors."
+      },
+      "answer": "A",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-transformers-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q45.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "f = 1/(2π√(LC)) → L = 1/((2πf)²C) = 1/((754)² × 8 × 10⁻⁶) ≈ 0.22 H.",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-transformers-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q46.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-transformers-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q47.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "X = √(Z² − R²) = 60 Ω = X_L − X_C, so X_L = 100 Ω (inductive): L = 0.5 H and C = 1/(200 × 40) = 125 μF. I = 210/75 = 2.8 A, not 2 A. Power factor = 45/75 = 0.6 and P = I²R ≈ 353 W.",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    }
+  ]
+}

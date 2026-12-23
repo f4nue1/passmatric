@@ -1,0 +1,199 @@
+{
+  "subject": "geography",
+  "grade": 12,
+  "book": "Geography Student Textbook, Grade 12 (new curriculum)",
+  "units": [
+    {
+      "number": 1,
+      "title": "Major Geological Processes Associated with Plate Tectonics",
+      "sections": [
+        {
+          "number": "1.1",
+          "title": "Continental Drift Theory"
+        },
+        {
+          "number": "1.2",
+          "title": "Plate Tectonics Theory"
+        },
+        {
+          "number": "1.3",
+          "title": "Plate Movements and Plate Boundaries"
+        },
+        {
+          "number": "1.4",
+          "title": "Major Geological Processes"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Climate Change",
+      "sections": [
+        {
+          "number": "2.1",
+          "title": "Basic Concepts of Climate Change"
+        },
+        {
+          "number": "2.2",
+          "title": "Trends in Global Climate Change"
+        },
+        {
+          "number": "2.3",
+          "title": "Natural and Human-induced Climate Change"
+        },
+        {
+          "number": "2.4",
+          "title": "Consequences of Climate Change"
+        },
+        {
+          "number": "2.5",
+          "title": "Adaptation and Mitigation Strategies"
+        },
+        {
+          "number": "2.6",
+          "title": "International Conventions and Agreements on Climate"
+        },
+        {
+          "number": "2.7",
+          "title": "Pillars of Ethiopia's Climate Resilient Green Economy"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Management of Conflict over Resources",
+      "sections": [
+        {
+          "number": "3.1",
+          "title": "The Concept of Sustainable Development"
+        },
+        {
+          "number": "3.2",
+          "title": "Resource Use Policies and Related Conflicts"
+        },
+        {
+          "number": "3.3",
+          "title": "Governance of Natural Resources"
+        },
+        {
+          "number": "3.4",
+          "title": "Indigenous Conflict Resolution Practices"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Population Policies, Programmes and the Environment",
+      "sections": [
+        {
+          "number": "4.1",
+          "title": "Theories on Population Growth and Development"
+        },
+        {
+          "number": "4.2",
+          "title": "Population Policies"
+        },
+        {
+          "number": "4.3",
+          "title": "Measures Taken to Curb Population Growth"
+        },
+        {
+          "number": "4.4",
+          "title": "Relationship between Population and Socio-economic Development"
+        },
+        {
+          "number": "4.5",
+          "title": "Relationship between Population and Environmental Health"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Challenges of Economic Development",
+      "sections": [
+        {
+          "number": "5.1",
+          "title": "Multiple Faces of Poverty and Implications for Development"
+        },
+        {
+          "number": "5.2",
+          "title": "Advantages and Disadvantages of Globalization"
+        },
+        {
+          "number": "5.3",
+          "title": "The Growing Imbalance between Regions and Countries"
+        },
+        {
+          "number": "5.4",
+          "title": "Corruption"
+        },
+        {
+          "number": "5.5",
+          "title": "Global Health Crises"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Solutions to Environmental and Sustainability Problems",
+      "sections": [
+        {
+          "number": "6.1",
+          "title": "Environmental Problems"
+        },
+        {
+          "number": "6.2",
+          "title": "Sustainability Challenge"
+        },
+        {
+          "number": "6.3",
+          "title": "Environmental Education"
+        },
+        {
+          "number": "6.4",
+          "title": "Environmental Movements"
+        },
+        {
+          "number": "6.5",
+          "title": "Environmentally Friendly Indigenous Practices"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Contemporary Global Geographic Issues and Public Concerns",
+      "sections": [
+        {
+          "number": "7.1",
+          "title": "Climate Change"
+        },
+        {
+          "number": "7.2",
+          "title": "Desertification"
+        },
+        {
+          "number": "7.3",
+          "title": "Drought"
+        },
+        {
+          "number": "7.4",
+          "title": "Famine"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Geographical Enquiry and Map Making",
+      "sections": [
+        {
+          "number": "8.1",
+          "title": "Fundamentals of Research in Geography"
+        },
+        {
+          "number": "8.2",
+          "title": "GIS Data and Map Making Using GIS"
+        }
+      ]
+    }
+  ]
+}

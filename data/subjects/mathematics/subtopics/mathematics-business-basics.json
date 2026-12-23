@@ -1,0 +1,267 @@
+{
+  "id": "mathematics-business-basics",
+  "summary": "Basic business mathematics: ratios, percentages, profit and loss, discounts, mark-up, simple and compound interest, and the time value of money.",
+  "keyPoints": [
+    "Percentage change = (change / original) × 100%.",
+    "Profit = selling price − cost price; profit % = profit / cost × 100%.",
+    "Simple interest I = Prt; amount A = P(1 + rt).",
+    "Compound interest A = P(1 + r/n)^(nt); present value PV = A/(1 + r)ᵗ.",
+    "Time value of money: a birr today is worth more than a birr in the future because it can earn interest."
+  ],
+  "notes": [
+    {
+      "heading": "Examples",
+      "body": "A phone bought for 8000 birr and sold for 9200 birr: profit 1200, profit % = 15%.\nA 20% discount on 1500 birr: price 1200 birr.\nSimple interest on 10 000 birr at 8% for 3 years: 2400 birr.\nPresent value of 11 025 birr due in 2 years at 5%: 11 025/1.05² = 10 000 birr."
+    },
+    {
+      "heading": "Successive percentages",
+      "body": "An increase of 10% followed by a decrease of 10% gives 1.1 × 0.9 = 0.99, a net 1% decrease."
+    },
+    {
+      "heading": "Percentages in business",
+      "body": "- **Profit** = selling price (SP) − cost price (CP). **Profit %** = profit/CP × 100.\n- **Loss %** = loss/CP × 100.\n- **Mark-up**: SP = CP × (1 + mark-up%).\n- **Discount**: sale price = marked price × (1 − discount%).\n- **Commission**: % of sales paid to a salesperson.\n- **VAT** (15% in Ethiopia): price with VAT = price × 1.15. Price before VAT = total ÷ 1.15.\n\nExample: a shop buys a phone for 8 000 birr, marks it up 25% (10 000 birr), then gives a 10% discount → sells at 9 000 → profit 1 000 = **12.5%**."
+    },
+    {
+      "heading": "Ratios, rates and exchange",
+      "body": "- **Unit price** comparison: 2 kg for 110 birr (55/kg) vs 5 kg for 260 birr (52/kg) → the 5 kg pack is cheaper per kg.\n- **Currency conversion**: if 1 USD = 120 birr, then 50 USD = 6 000 birr; 3 000 birr = 25 USD. Banks use a **buying** rate (lower) and **selling** rate (higher).\n- **Partnership profit sharing**: profits shared in the ratio of capital × time invested.\n\nExample: A invests 40 000 birr for 12 months, B invests 60 000 for 6 months → ratio 480 000 : 360 000 = **4 : 3**. A profit of 14 000 → A gets 8 000, B gets 6 000."
+    },
+    {
+      "heading": "Profit, loss, discount and VAT",
+      "body": "**Cost price (CP)**: what the seller paid. **Selling price (SP)**: what the customer pays.\n- Profit = SP − CP; **profit % = profit/CP × 100**.\n- Loss = CP − SP; loss % = loss/CP × 100.\n- **Markup** % is on cost; **margin** % is on selling price. A 25% markup equals a 20% margin.\n\n**Examples**:\n1. A shopkeeper buys a phone for 8 000 birr and sells it for 9 200: profit 1 200 → **15%**.\n2. To make 20% profit on a 2 500 birr item: SP = 2 500 × 1.2 = **3 000 birr**.\n3. An item sold for 1 800 birr gives a 10% loss: CP = 1 800/0.9 = **2 000 birr**.\n\n**Discount**: reduction from the marked (list) price. SP = marked price × (1 − discount rate).\n- A 4 000 birr dress with 15% off: 4 000 × 0.85 = **3 400 birr**.\n- Successive discounts of 20% and 10% are **not** 30%: 0.8 × 0.9 = 0.72 → a total of **28%** off.\n\n**Value Added Tax (VAT)**: in Ethiopia the standard VAT rate is **15%**.\n- Price before VAT 2 000 birr → VAT = 300 → price paid 2 300 birr.\n- Finding the pre-VAT price from a VAT-inclusive price: 4 600/1.15 = **4 000 birr** (VAT = 600). Don't just subtract 15% of 4 600.\n\n**Commission**: a salesperson earning 3% commission on 250 000 birr of sales gets 7 500 birr.\n\n**Percentage change** = (new − old)/old × 100. A price rising from 40 to 50 birr is a 25% increase; falling back from 50 to 40 is a 20% decrease."
+    },
+    {
+      "heading": "Ratios, rates, currency and the time value of money",
+      "body": "**Ratio and proportion**: share 12 000 birr in the ratio 2 : 3 : 5 → total parts 10 → **2 400, 3 600, 6 000**.\n- Direct proportion: 5 kg of teff costs 650 birr → 8 kg costs 650/5 × 8 = 1 040 birr.\n- Inverse proportion: 6 workers take 10 days → 15 workers take 6 × 10/15 = 4 days.\n\n**Rates and unit prices**: compare value by unit price. 2 L of oil for 380 birr (190/L) vs 5 L for 900 birr (180/L) → the 5 L tin is cheaper per litre.\n\n**Currency exchange**: if 1 USD = 130 birr (rates change daily; banks buy low and sell high), 500 USD = 65 000 birr, and 26 000 birr = 200 USD. With a buying rate of 128 and a selling rate of 132, a traveller exchanging 200 USD into birr gets 25 600 birr.\n\n**Time value of money**: 1 000 birr today is worth more than 1 000 birr next year because it can earn interest (and inflation reduces purchasing power).\n- **Future value**: FV = PV(1 + r)ⁿ. 10 000 birr at 7% for 3 years → 10 000 × 1.07³ ≈ **12 250 birr**.\n- **Present value**: PV = FV/(1 + r)ⁿ. To have 50 000 birr in 4 years at 8%: PV = 50 000/1.08⁴ ≈ **36 751 birr** needed today.\n\n**Inflation**: if prices rise 20% a year, an item costing 1 000 birr now costs 1 000 × 1.2² = 1 440 birr in 2 years. **Real interest rate** ≈ nominal rate − inflation rate.\n\n**Break-even analysis**: fixed costs 30 000 birr, variable cost 50 birr per item, selling price 80 birr → break-even quantity = 30 000/(80 − 50) = **1 000 items**. Selling more than that gives a profit."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Simple interest",
+      "formula": "I = Prt",
+      "where": ""
+    },
+    {
+      "name": "Compound amount",
+      "formula": "A = P(1 + r/n)^(nt)",
+      "where": ""
+    },
+    {
+      "name": "Present value",
+      "formula": "PV = A/(1 + r)ᵗ",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "A trader sells an item for 2 300 birr including 15% VAT. Find the price before VAT and the VAT amount.",
+      "solution": "Price before VAT = 2300 ÷ 1.15 = 2000 birr. VAT = 300 birr."
+    },
+    {
+      "question": "A salesperson earns 3 000 birr basic pay plus 5% commission on sales above 20 000 birr. Sales are 50 000 birr. Find total earnings.",
+      "solution": "Commission = 5% × 30 000 = 1500. Total = 4500 birr."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-business-basics-fc1",
+      "front": "Percentage change",
+      "back": "(change / original) × 100%."
+    },
+    {
+      "id": "mathematics-business-basics-fc2",
+      "front": "Profit percentage",
+      "back": "(profit / cost price) × 100%."
+    },
+    {
+      "id": "mathematics-business-basics-fc3",
+      "front": "Simple interest",
+      "back": "I = Prt."
+    },
+    {
+      "id": "mathematics-business-basics-fc4",
+      "front": "Compound interest amount",
+      "back": "A = P(1 + r/n)^(nt)."
+    },
+    {
+      "id": "mathematics-business-basics-fc5",
+      "front": "Present value",
+      "back": "PV = A/(1 + r)ᵗ."
+    },
+    {
+      "id": "mathematics-business-basics-fc6",
+      "front": "Time value of money",
+      "back": "Money now is worth more than the same amount later."
+    },
+    {
+      "id": "mathematics-business-basics-fc7",
+      "front": "Profit %",
+      "back": "Profit/CP × 100."
+    },
+    {
+      "id": "mathematics-business-basics-fc8",
+      "front": "Price before 15% VAT",
+      "back": "Total ÷ 1.15."
+    },
+    {
+      "id": "mathematics-business-basics-fc9",
+      "front": "Successive mark-up and discount",
+      "back": "Multiply factors (e.g. 1.25 × 0.9)."
+    },
+    {
+      "id": "mathematics-business-basics-fc10",
+      "front": "Partnership sharing",
+      "back": "Ratio of capital × time."
+    },
+    {
+      "id": "mathematics-business-basics-fc11",
+      "front": "Unit price",
+      "back": "Price ÷ quantity."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A shirt costing 400 birr is sold for 500 birr. Profit % =",
+      "options": {
+        "A": "20%",
+        "B": "100%",
+        "C": "25%",
+        "D": "50%"
+      },
+      "answer": "C",
+      "explanation": "100/400.",
+      "id": "mathematics-business-basics-q1"
+    },
+    {
+      "text": "Simple interest on 5000 birr at 6% for 4 years:",
+      "options": {
+        "A": "1200",
+        "B": "300",
+        "C": "1500",
+        "D": "6200"
+      },
+      "answer": "A",
+      "explanation": "5000 × 0.06 × 4.",
+      "id": "mathematics-business-basics-q2"
+    },
+    {
+      "text": "A price rises from 80 to 100 birr. Percentage increase:",
+      "options": {
+        "A": "20%",
+        "B": "80%",
+        "C": "125%",
+        "D": "25%"
+      },
+      "answer": "D",
+      "explanation": "20/80.",
+      "id": "mathematics-business-basics-q3"
+    },
+    {
+      "text": "After a 15% discount an item costs 850 birr. Original price:",
+      "options": {
+        "A": "977.50",
+        "B": "1000",
+        "C": "1015",
+        "D": "722.50"
+      },
+      "answer": "B",
+      "explanation": "850/0.85.",
+      "id": "mathematics-business-basics-q4"
+    },
+    {
+      "text": "2000 birr at 10% compound interest yearly for 3 years:",
+      "options": {
+        "A": "2600",
+        "B": "2620",
+        "C": "2662",
+        "D": "2420"
+      },
+      "answer": "C",
+      "explanation": "2000 × 1.331.",
+      "id": "mathematics-business-basics-q5"
+    },
+    {
+      "text": "The present value of 1210 birr due in 2 years at 10% per year is:",
+      "options": {
+        "A": "1000",
+        "B": "1100",
+        "C": "1010",
+        "D": "990"
+      },
+      "answer": "A",
+      "explanation": "1210/1.21.",
+      "id": "mathematics-business-basics-q6"
+    },
+    {
+      "text": "CP = 500, SP = 600. Profit % =",
+      "options": {
+        "A": "16.7%",
+        "B": "100%",
+        "C": "20%",
+        "D": "10%"
+      },
+      "answer": "C",
+      "explanation": "100/500.",
+      "id": "mathematics-business-basics-q7"
+    },
+    {
+      "text": "A 2 000 birr item has a 15% discount. Sale price:",
+      "options": {
+        "A": "1 850",
+        "B": "1 700",
+        "C": "1 500",
+        "D": "2 300"
+      },
+      "answer": "B",
+      "explanation": "2000 × 0.85.",
+      "id": "mathematics-business-basics-q8"
+    },
+    {
+      "text": "Price before VAT if the total with 15% VAT is 1 150:",
+      "options": {
+        "A": "1 000",
+        "B": "977.5",
+        "C": "1 135",
+        "D": "850"
+      },
+      "answer": "A",
+      "explanation": "1150/1.15.",
+      "id": "mathematics-business-basics-q9"
+    },
+    {
+      "text": "If 1 USD = 125 birr, 4 000 birr =",
+      "options": {
+        "A": "500 000 USD",
+        "B": "40 USD",
+        "C": "320 USD",
+        "D": "32 USD"
+      },
+      "answer": "D",
+      "explanation": "4000/125.",
+      "id": "mathematics-business-basics-q10"
+    },
+    {
+      "text": "Which is the better buy: 3 kg for 150 or 5 kg for 240?",
+      "options": {
+        "A": "3 kg for 150",
+        "B": "both equal",
+        "C": "cannot tell",
+        "D": "5 kg for 240"
+      },
+      "answer": "D",
+      "explanation": "48 vs 50 per kg.",
+      "id": "mathematics-business-basics-q11"
+    },
+    {
+      "text": "CP 800, sold at 15% loss. SP =",
+      "options": {
+        "A": "920",
+        "B": "785",
+        "C": "680",
+        "D": "120"
+      },
+      "answer": "C",
+      "explanation": "800 × 0.85.",
+      "id": "mathematics-business-basics-q12"
+    }
+  ]
+}

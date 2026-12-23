@@ -1,0 +1,217 @@
+{
+  "id": "mathematics-grouped-data",
+  "summary": "Frequency distributions, grouped data (class limits, boundaries, width, midpoints), cumulative frequency, histograms, frequency polygons and ogives.",
+  "keyPoints": [
+    "A frequency distribution table shows how often each value or class occurs.",
+    "Class boundaries remove gaps between classes (e.g. 10–19 has boundaries 9.5–19.5).",
+    "Class width = upper boundary − lower boundary; class mark (midpoint) = (lower + upper)/2.",
+    "Cumulative frequency is the running total; its graph is an ogive.",
+    "A histogram has adjacent bars with area proportional to frequency; a frequency polygon joins the midpoints of the bar tops."
+  ],
+  "notes": [
+    {
+      "heading": "Building a table",
+      "body": "Choose about 5–10 classes of equal width, tally the data, and add frequency, midpoint and cumulative frequency columns."
+    },
+    {
+      "heading": "Using an ogive",
+      "body": "Plot cumulative frequency against upper class boundaries. The median is read at n/2; quartiles at n/4 and 3n/4."
+    },
+    {
+      "heading": "Building a grouped frequency table",
+      "body": "1. Find the **range**.\n2. Choose the number of classes (usually 5–10) and **class width** h ≈ range/number of classes (round up).\n3. Write class intervals (e.g. 10–19, 20–29, ...).\n4. Tally and count frequencies.\n\nTerms:\n- **Class limits**: 10 and 19.\n- **Class boundaries**: 9.5 and 19.5 (halfway between classes).\n- **Class width** = upper boundary − lower boundary = 10.\n- **Midpoint (class mark)** = (lower + upper limit)/2 = 14.5.\n- **Cumulative frequency (CF)**: running total."
+    },
+    {
+      "heading": "Worked example: mean, median and mode",
+      "body": "Marks of 40 students:\n- 0–9: 3\n- 10–19: 7\n- 20–29: 12\n- 30–39: 10\n- 40–49: 8\n\n**Mean**: midpoints 4.5, 14.5, 24.5, 34.5, 44.5 → Σfx = 13.5 + 101.5 + 294 + 345 + 356 = 1110 → x̄ = 1110/40 = **27.75**.\n\n**Median**: n/2 = 20; CF: 3, 10, 22, ... → median class 20–29 (L = 19.5, CF before = 10, f = 12, h = 10): Median = 19.5 + (20 − 10)/12 × 10 = **27.83**.\n\n**Mode**: modal class 20–29; d₁ = 12 − 7 = 5, d₂ = 12 − 10 = 2: Mode = 19.5 + 5/7 × 10 ≈ **26.64**."
+    },
+    {
+      "heading": "Class intervals, boundaries and cumulative frequency",
+      "body": "When there are many different values, data are grouped into **classes** (class intervals) such as 10–19, 20–29, ….\n\n**Terms**:\n- **Class limits**: the stated end values (10 and 19).\n- **Class boundaries**: halfway between adjacent classes (9.5 and 19.5) — used for continuous data and histograms so the bars touch.\n- **Class width (size)** = upper boundary − lower boundary = 10.\n- **Class mark (midpoint)** = (lower limit + upper limit)/2 = 14.5. It represents the class in calculations.\n- **Frequency** f, **relative frequency** = f/n, **percentage frequency** = (f/n) × 100.\n- **Cumulative frequency** (cf): running total — the number of values **less than** each upper boundary.\n\n**Guidelines for grouping**: usually 5–15 classes, equal widths, no gaps or overlaps, every value in exactly one class. Number of classes ≈ √n or by Sturges' rule 1 + 3.3 log n.\n\n**Example table** (marks of 40 students):\n- 30–39: 4 (cf 4)\n- 40–49: 6 (cf 10)\n- 50–59: 12 (cf 22)\n- 60–69: 10 (cf 32)\n- 70–79: 5 (cf 37)\n- 80–89: 3 (cf 40)\n**Modal class** = 50–59 (highest frequency). The median is the 20th value, which lies in the 50–59 class (cf passes 20 there).\n\n**Relative frequency** of 60–69 = 10/40 = 0.25 = 25%. Students scoring 70 or more: 5 + 3 = 8, i.e. 20%."
+    },
+    {
+      "heading": "Histograms, frequency polygons and ogives",
+      "body": "**Histogram**: plot class **boundaries** on the x-axis and frequency (or frequency density for unequal widths) on the y-axis; bars touch.\n- Unequal widths: class 0–10 with f = 20 → density 2; class 10–30 with f = 30 → density 1.5. Bar heights 2 and 1.5, but their **areas** (20 and 30) show the frequencies.\n\n**Frequency polygon**: plot (class mark, frequency) and join with straight lines; extend to zero at the class marks just before the first and after the last class. Good for comparing two distributions on the same axes.\n\n**Ogive (cumulative frequency curve)**: plot (**upper boundary**, cumulative frequency), start at (lowest lower boundary, 0), and join with a smooth curve. It always rises.\n- **Median** = value at cf = n/2.\n- **Lower quartile Q₁** at n/4; **upper quartile Q₃** at 3n/4; **interquartile range** = Q₃ − Q₁.\n- **Percentiles**: the 90th percentile is at 0.9n.\n- 'How many scored less than 65?' — read up from 65 to the curve and across.\n- 'How many scored more than 72?' — n minus the cf at 72.\n\n**Grouped median formula** (instead of reading a graph):\n**Median = L + [(n/2 − cf_before)/f] × w**, where L is the lower boundary of the median class.\nFor the marks table: n/2 = 20, median class 50–59 (L = 49.5, cf_before = 10, f = 12, w = 10) → median = 49.5 + (10/12) × 10 ≈ **57.8**.\n\n**Grouped mode formula**: Mode = L + [d₁/(d₁ + d₂)] × w, with d₁ = f_modal − f_before and d₂ = f_modal − f_after. Here d₁ = 6, d₂ = 2 → 49.5 + (6/8) × 10 = **57**."
+    }
+  ],
+  "examples": [
+    {
+      "question": "Find the class boundaries, width and midpoint of the class 35–44.",
+      "solution": "Boundaries 34.5 and 44.5; width 10; midpoint 39.5."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-grouped-data-fc1",
+      "front": "Class boundaries for 20–29",
+      "back": "19.5 and 29.5."
+    },
+    {
+      "id": "mathematics-grouped-data-fc2",
+      "front": "Class width",
+      "back": "Upper boundary − lower boundary."
+    },
+    {
+      "id": "mathematics-grouped-data-fc3",
+      "front": "Class mark",
+      "back": "Midpoint of the class."
+    },
+    {
+      "id": "mathematics-grouped-data-fc4",
+      "front": "Cumulative frequency",
+      "back": "Running total of frequencies."
+    },
+    {
+      "id": "mathematics-grouped-data-fc5",
+      "front": "Ogive",
+      "back": "Graph of cumulative frequency."
+    },
+    {
+      "id": "mathematics-grouped-data-fc6",
+      "front": "Histogram",
+      "back": "Bar graph with no gaps for grouped continuous data."
+    },
+    {
+      "id": "mathematics-grouped-data-fc7",
+      "front": "Class boundaries of 10–19",
+      "back": "9.5 and 19.5."
+    },
+    {
+      "id": "mathematics-grouped-data-fc8",
+      "front": "Class midpoint",
+      "back": "(lower limit + upper limit)/2."
+    },
+    {
+      "id": "mathematics-grouped-data-fc9",
+      "front": "Median of grouped data",
+      "back": "L + [(n/2 − CF)/f] × h."
+    },
+    {
+      "id": "mathematics-grouped-data-fc10",
+      "front": "Mode of grouped data",
+      "back": "L + [d₁/(d₁ + d₂)] × h."
+    }
+  ],
+  "questions": [
+    {
+      "text": "The midpoint of the class 40–49 is:",
+      "options": {
+        "A": "45",
+        "B": "44",
+        "C": "44.5",
+        "D": "49.5"
+      },
+      "answer": "C",
+      "explanation": "(40 + 49)/2.",
+      "id": "mathematics-grouped-data-q1"
+    },
+    {
+      "text": "The class width of 10–19, 20–29, … is:",
+      "options": {
+        "A": "9",
+        "B": "10",
+        "C": "19",
+        "D": "20"
+      },
+      "answer": "B",
+      "explanation": "29.5 − 19.5.",
+      "id": "mathematics-grouped-data-q2"
+    },
+    {
+      "text": "Frequencies 4, 7, 9, 5 give a cumulative frequency for the third class of:",
+      "options": {
+        "A": "20",
+        "B": "9",
+        "C": "16",
+        "D": "25"
+      },
+      "answer": "A",
+      "explanation": "4 + 7 + 9.",
+      "id": "mathematics-grouped-data-q3"
+    },
+    {
+      "text": "An ogive is used to estimate:",
+      "options": {
+        "A": "the mode",
+        "B": "the median and quartiles",
+        "C": "the range only",
+        "D": "the mean only"
+      },
+      "answer": "B",
+      "explanation": "Read at n/2 etc.",
+      "id": "mathematics-grouped-data-q4"
+    },
+    {
+      "text": "The lower boundary of the class 15–24 is:",
+      "options": {
+        "A": "15",
+        "B": "15.5",
+        "C": "14.5",
+        "D": "14"
+      },
+      "answer": "C",
+      "explanation": "Half a unit below.",
+      "id": "mathematics-grouped-data-q5"
+    },
+    {
+      "text": "The midpoint of the class 20–29 is:",
+      "options": {
+        "A": "25",
+        "B": "24",
+        "C": "24.5",
+        "D": "20"
+      },
+      "answer": "C",
+      "explanation": "49/2.",
+      "id": "mathematics-grouped-data-q6"
+    },
+    {
+      "text": "The class width of 15–24 is:",
+      "options": {
+        "A": "9",
+        "B": "9.5",
+        "C": "24",
+        "D": "10"
+      },
+      "answer": "D",
+      "explanation": "24.5 − 14.5.",
+      "id": "mathematics-grouped-data-q7"
+    },
+    {
+      "text": "Frequencies 4, 6, 10, 5: the cumulative frequency of the 3rd class is:",
+      "options": {
+        "A": "10",
+        "B": "16",
+        "C": "20",
+        "D": "25"
+      },
+      "answer": "C",
+      "explanation": "4 + 6 + 10.",
+      "id": "mathematics-grouped-data-q8"
+    },
+    {
+      "text": "For grouped data, the mean is estimated using:",
+      "options": {
+        "A": "upper limits",
+        "B": "class midpoints",
+        "C": "lower limits",
+        "D": "boundaries only"
+      },
+      "answer": "B",
+      "explanation": "Midpoints.",
+      "id": "mathematics-grouped-data-q9"
+    },
+    {
+      "text": "With n = 40, the median class is the one containing the:",
+      "options": {
+        "A": "40th value",
+        "B": "10th value",
+        "C": "4th value",
+        "D": "20th value"
+      },
+      "answer": "D",
+      "explanation": "n/2.",
+      "id": "mathematics-grouped-data-q10"
+    }
+  ]
+}

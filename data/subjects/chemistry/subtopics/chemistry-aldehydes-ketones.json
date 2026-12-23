@@ -1,0 +1,251 @@
+{
+  "id": "chemistry-aldehydes-ketones",
+  "summary": "Carbonyl compounds: aldehydes (–CHO) and ketones (R–CO–R'), naming, preparation, reactions and tests.",
+  "keyPoints": [
+    "Both contain the carbonyl group C=O; in aldehydes it is at the end of the chain (–CHO), in ketones it is inside.",
+    "Names: aldehydes end in -al (methanal, ethanal); ketones end in -one (propanone).",
+    "Aldehydes come from oxidizing primary alcohols; ketones from oxidizing secondary alcohols.",
+    "Aldehydes are easily oxidized to carboxylic acids; ketones are not.",
+    "Tests: Tollens' reagent (silver mirror) and Fehling's solution (brick-red precipitate) are positive for aldehydes only."
+  ],
+  "notes": [
+    {
+      "heading": "Examples",
+      "body": "Methanal (formaldehyde): HCHO; its solution (formalin) preserves specimens. Ethanal: CH₃CHO. Propanone (acetone): CH₃COCH₃, a solvent used in nail-polish remover."
+    },
+    {
+      "heading": "Reactions",
+      "body": "• Reduction (NaBH₄ or LiAlH₄): aldehyde → primary alcohol; ketone → secondary alcohol.\n• Nucleophilic addition: HCN adds across C=O to give cyanohydrins.\n• Oxidation: aldehyde → carboxylic acid (ketones resist)."
+    },
+    {
+      "heading": "Distinguishing tests",
+      "body": "Tollens' (ammoniacal AgNO₃): aldehyde gives a silver mirror.\nFehling's or Benedict's: aldehyde gives a brick-red Cu₂O precipitate (used to test for reducing sugars like glucose).\n2,4-DNPH gives an orange precipitate with both, showing a carbonyl group.\nIodoform test: yellow CHI₃ with methyl ketones and ethanal."
+    },
+    {
+      "heading": "Structure and naming of carbonyl compounds",
+      "body": "Both contain the **carbonyl group C=O**.\n- **Aldehydes**: C=O at the **end** of the chain (–CHO); names end in **-al**. Methanal HCHO (formaldehyde — preservative, resins), ethanal CH₃CHO, propanal, benzaldehyde (almond smell).\n- **Ketones**: C=O **within** the chain (R–CO–R'); names end in **-one**. Propanone CH₃COCH₃ (**acetone** — nail-polish remover, solvent), butanone.\n\nAldehydes and ketones with the same carbon number are **functional group isomers** (propanal and propanone: C₃H₆O).\n\n**Preparation**: oxidation of 1° alcohols (aldehydes, distilled off as they form) and 2° alcohols (ketones).\n\n**Properties**: polar C=O → dipole–dipole forces → boiling points **higher than alkanes** but **lower than alcohols** (no H-bonding between molecules); small members are water-soluble (they H-bond with water)."
+    },
+    {
+      "heading": "Reactions and distinguishing tests",
+      "body": "**Nucleophilic addition** (the C=O carbon is δ+):\n- Addition of **HCN** → hydroxynitriles (cyanohydrins).\n- **Reduction** with NaBH₄ or LiAlH₄ (or H₂/Ni): aldehyde → 1° alcohol; ketone → 2° alcohol.\n\n**Test for any carbonyl (C=O)**: **2,4-dinitrophenylhydrazine (Brady's reagent)** → **orange/yellow precipitate**.\n\n**Distinguishing aldehydes from ketones** (aldehydes are easily oxidised to acids; ketones are not):\n- **Tollens' reagent** (ammoniacal silver nitrate): aldehyde → **silver mirror** on the test tube; ketone → no change.\n- **Fehling's or Benedict's solution** (Cu²⁺, blue): aldehyde → **brick-red precipitate** of Cu₂O; ketone → stays blue.\n- **Acidified K₂Cr₂O₇**: aldehyde turns it orange → green; ketone no change.\n\n**Iodoform test** (I₂ + NaOH): **yellow precipitate** of CHI₃ (antiseptic smell) — positive for methyl ketones (CH₃CO–), ethanal and alcohols with CH₃CH(OH)– (e.g. ethanol, propan-2-ol).\n\n**Uses**: formaldehyde — preserving biological specimens, making plastics (Bakelite); acetone — solvent; aldehydes/ketones — flavours and perfumes (vanillin, cinnamaldehyde); glucose is an aldehyde sugar, fructose a ketone sugar."
+    },
+    {
+      "heading": "Naming, preparation and properties of carbonyl compounds",
+      "body": "**Carbonyl group** C=O: in **aldehydes** it is at the end of the chain (–CHO); in **ketones** it is in the middle (R–CO–R').\n\n**Naming**:\n- Aldehydes: methanal (HCHO), ethanal (CH₃CHO), propanal (CH₃CH₂CHO), butanal. The CHO carbon is always C-1.\n- Ketones: propanone (CH₃COCH₃, acetone), butanone (CH₃COCH₂CH₃), pentan-2-one and pentan-3-one (position isomers).\n- An aldehyde and a ketone with the same number of carbons are **functional group isomers** (propanal and propanone, both C₃H₆O).\n\n**Preparation** by oxidising alcohols with acidified K₂Cr₂O₇:\n- Primary alcohol → aldehyde (distil it off as it forms, to stop further oxidation): CH₃CH₂OH + [O] → CH₃CHO + H₂O.\n- Secondary alcohol → ketone: CH₃CH(OH)CH₃ + [O] → CH₃COCH₃ + H₂O.\n\n**Physical properties**:\n- The C=O bond is **polar**, giving dipole–dipole forces: boiling points are higher than alkanes but lower than alcohols (no O–H for hydrogen bonding between molecules). Propanone boils at 56°C; propan-2-ol at 82°C.\n- Small aldehydes and ketones dissolve in water (water's H can hydrogen-bond to the carbonyl oxygen).\n- Many have distinctive smells: benzaldehyde (almonds), cinnamaldehyde (cinnamon), vanillin (vanilla), citral (lemon grass), carvone (spearmint).\n\n**Uses**:\n- **Methanal** (formaldehyde): 40% solution (**formalin**) preserves biological specimens; making resins and plastics.\n- **Propanone (acetone)**: nail-varnish remover, solvent for paints and glues, cleaning lab glassware.\n- **Glucose** is an aldehyde sugar (an aldose); **fructose** is a ketone sugar (a ketose)."
+    },
+    {
+      "heading": "Distinguishing tests and addition reactions",
+      "body": "**Tests to tell aldehydes from ketones** (aldehydes are easily oxidised; ketones are not):\n- **Tollens' reagent** (ammoniacal silver nitrate), warmed: aldehydes form a **silver mirror** on the inside of the test tube (Ag⁺ reduced to Ag); ketones — no change.\n- **Fehling's or Benedict's solution** (blue, Cu²⁺), heated: aldehydes give a **brick-red precipitate** of Cu₂O; ketones stay blue. (Benedict's test is used for **reducing sugars** such as glucose — for example, testing urine for diabetes.)\n- **Acidified dichromate**: aldehydes turn it from orange to green (oxidised to carboxylic acids); ketones don't.\n\n**Test for any carbonyl group**: **2,4-dinitrophenylhydrazine (Brady's reagent)** gives a **yellow-orange precipitate** with both aldehydes and ketones; the melting point of the purified crystals identifies the exact compound.\n\n**Iodoform (triiodomethane) test**: warm with iodine in alkali → **yellow precipitate of CHI₃** (antiseptic smell) — positive for compounds with a CH₃CO– group (ethanal, methyl ketones like propanone) and for alcohols that oxidise to them (ethanol, propan-2-ol).\n\n**Reduction**: aldehydes are reduced back to primary alcohols, ketones to secondary alcohols, with NaBH₄ or LiAlH₄ (or H₂ with a Ni catalyst).\n\n**Nucleophilic addition**: the δ+ carbonyl carbon is attacked by nucleophiles.\n- **HCN** adds to give **hydroxynitriles** (cyanohydrins), lengthening the carbon chain: CH₃CHO + HCN → CH₃CH(OH)CN.\n- **Sodium hydrogensulfite** forms crystalline addition compounds (used to purify aldehydes and some ketones).\n\n**Summary table in words**: Tollens' — aldehyde positive, ketone negative; Fehling's — aldehyde positive, ketone negative; 2,4-DNPH — both positive; iodoform — positive only for CH₃CO– compounds."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-aldehydes-ketones-fc1",
+      "front": "Carbonyl group",
+      "back": "C=O."
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-fc2",
+      "front": "Aldehyde functional group",
+      "back": "–CHO at the end of a chain."
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-fc3",
+      "front": "Name ending for ketones",
+      "back": "-one."
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-fc4",
+      "front": "Simplest ketone",
+      "back": "Propanone (acetone)."
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-fc5",
+      "front": "Tollens' test result for an aldehyde",
+      "back": "Silver mirror."
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-fc6",
+      "front": "Fehling's test result for an aldehyde",
+      "back": "Brick-red precipitate."
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-fc7",
+      "front": "Reduction of a ketone gives",
+      "back": "A secondary alcohol."
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-fc8",
+      "front": "Reagent that shows any carbonyl group",
+      "back": "2,4-DNPH (orange precipitate)."
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-fc9",
+      "front": "Common name for propanone",
+      "back": "Acetone."
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-fc10",
+      "front": "Test for any C=O group",
+      "back": "2,4-DNPH → orange precipitate."
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-fc11",
+      "front": "Tollens' test positive result",
+      "back": "Silver mirror (aldehyde)."
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-fc12",
+      "front": "Iodoform test positive result",
+      "back": "Yellow precipitate of CHI₃."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which compound gives a silver mirror with Tollens' reagent?",
+      "options": {
+        "A": "Propanone",
+        "B": "Ethanal",
+        "C": "Ethanol",
+        "D": "Ethanoic acid"
+      },
+      "answer": "B",
+      "explanation": "Aldehydes reduce Tollens' reagent.",
+      "id": "chemistry-aldehydes-ketones-q1"
+    },
+    {
+      "text": "Oxidation of propan-2-ol gives:",
+      "options": {
+        "A": "propanal",
+        "B": "propanoic acid",
+        "C": "propanone",
+        "D": "propene"
+      },
+      "answer": "C",
+      "explanation": "Secondary alcohol → ketone.",
+      "id": "chemistry-aldehydes-ketones-q2"
+    },
+    {
+      "text": "Formalin, used to preserve specimens, is a solution of:",
+      "options": {
+        "A": "methanol",
+        "B": "ethanal",
+        "C": "methanal",
+        "D": "propanone"
+      },
+      "answer": "C",
+      "explanation": "Methanal (formaldehyde).",
+      "id": "chemistry-aldehydes-ketones-q3"
+    },
+    {
+      "text": "Reduction of ethanal gives:",
+      "options": {
+        "A": "ethanoic acid",
+        "B": "ethanol",
+        "C": "ethene",
+        "D": "ethane"
+      },
+      "answer": "B",
+      "explanation": "Aldehyde + H₂ → primary alcohol.",
+      "id": "chemistry-aldehydes-ketones-q4"
+    },
+    {
+      "text": "Fehling's solution gives a brick-red precipitate with:",
+      "options": {
+        "A": "aldehydes",
+        "B": "ketones",
+        "C": "alkanes",
+        "D": "alcohols"
+      },
+      "answer": "A",
+      "explanation": "Aldehydes are oxidized; Cu²⁺ is reduced to Cu₂O.",
+      "id": "chemistry-aldehydes-ketones-q5"
+    },
+    {
+      "text": "Which gives a silver mirror with Tollens' reagent?",
+      "options": {
+        "A": "Propanone",
+        "B": "Ethanol",
+        "C": "Propanal",
+        "D": "Butanone"
+      },
+      "answer": "C",
+      "explanation": "Aldehyde.",
+      "id": "chemistry-aldehydes-ketones-q6"
+    },
+    {
+      "text": "Reduction of a ketone gives a:",
+      "options": {
+        "A": "primary alcohol",
+        "B": "carboxylic acid",
+        "C": "aldehyde",
+        "D": "secondary alcohol"
+      },
+      "answer": "D",
+      "explanation": "Ketone → 2°.",
+      "id": "chemistry-aldehydes-ketones-q7"
+    },
+    {
+      "text": "Propanal and propanone are:",
+      "options": {
+        "A": "functional group isomers",
+        "B": "chain isomers",
+        "C": "identical",
+        "D": "homologues"
+      },
+      "answer": "A",
+      "explanation": "C₃H₆O.",
+      "id": "chemistry-aldehydes-ketones-q8"
+    },
+    {
+      "text": "A yellow precipitate with I₂/NaOH indicates:",
+      "options": {
+        "A": "a CH₃CO– group (or CH₃CH(OH)–)",
+        "B": "a C=C bond",
+        "C": "an ester",
+        "D": "benzene"
+      },
+      "answer": "A",
+      "explanation": "Iodoform.",
+      "id": "chemistry-aldehydes-ketones-q9"
+    },
+    {
+      "text": "Formaldehyde (methanal) is used to:",
+      "options": {
+        "A": "make soap",
+        "B": "ripen fruit",
+        "C": "preserve biological specimens",
+        "D": "sweeten drinks"
+      },
+      "answer": "C",
+      "explanation": "Preservative.",
+      "id": "chemistry-aldehydes-ketones-q10"
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-q11",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q53.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q69.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    }
+  ]
+}

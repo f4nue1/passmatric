@@ -1,0 +1,236 @@
+{
+  "id": "biology-asexual-reproduction",
+  "summary": "Asexual reproduction: types, examples, and its advantages and disadvantages compared with sexual reproduction.",
+  "keyPoints": [
+    "Asexual reproduction needs one parent and produces genetically identical offspring (clones) by mitosis.",
+    "Types: binary fission (bacteria, Amoeba), budding (yeast, Hydra), fragmentation (flatworms), spore formation (fungi, ferns), vegetative propagation (plants).",
+    "Advantages: fast, needs no partner, good traits are kept in a stable environment.",
+    "Disadvantages: no variation, so a whole population can be wiped out by a disease or environmental change.",
+    "Sexual reproduction involves gametes and fertilisation, giving variation."
+  ],
+  "notes": [
+    {
+      "heading": "Comparing reproduction",
+      "body": "Sexual reproduction: two parents (usually), meiosis makes gametes, fertilisation, offspring vary, slower. Variation helps species adapt and survive change."
+    },
+    {
+      "heading": "Uses in agriculture",
+      "body": "Farmers propagate enset, sugar cane, potatoes, coffee and fruit trees vegetatively so that good varieties are kept. Tissue culture produces many disease-free plantlets quickly."
+    },
+    {
+      "heading": "Types of asexual reproduction",
+      "body": "Asexual reproduction involves **one parent** and produces genetically **identical offspring (clones)** by mitosis.\n- **Binary fission**: bacteria, *Amoeba*, *Paramecium*.\n- **Budding**: yeast, *Hydra*.\n- **Fragmentation**: *Spirogyra*, flatworms (planaria regenerate from pieces).\n- **Spore formation**: fungi (*Mucor*), ferns, mosses.\n- **Vegetative propagation** (plants):\n  - **Tubers**: potato (stem), sweet potato and cassava (root tubers)\n  - **Bulbs**: onion, garlic\n  - **Runners/stolons**: strawberry, grasses\n  - **Rhizomes**: ginger, couch grass\n  - **Corms**: *taro*\n  - **Suckers**: banana, **enset** (also propagated from corm pieces)"
+    },
+    {
+      "heading": "Artificial propagation and cloning",
+      "body": "Farmers and scientists use asexual methods to copy plants with desirable traits:\n- **Cuttings**: stems planted to grow roots (sugar cane, cassava, rosemary); rooting hormones help.\n- **Grafting**: a **scion** (shoot of a good variety) is joined onto a **rootstock** (strong roots) — mango, avocado, citrus, apple.\n- **Layering**: a branch is bent into soil to root while attached.\n- **Tissue culture (micropropagation)**: small pieces of plant tissue grown on sterile nutrient agar with hormones → thousands of identical, disease-free plantlets (used for bananas, potatoes, enset, flowers in Ethiopia).\n\n**Advantages**: fast, one parent needed, good traits preserved, no pollinators needed.\n**Disadvantages**: no genetic variation → all clones may be wiped out by the same disease or environmental change; overcrowding."
+    },
+    {
+      "heading": "Types of asexual reproduction with examples",
+      "body": "**Asexual reproduction** involves **one parent**, no gametes and no fertilisation; offspring are produced by **mitosis** and are **genetically identical** to the parent and to each other (**clones**).\n\n**Types**:\n- **Binary fission**: the cell divides into two equal halves — bacteria, *Amoeba*, *Paramecium*. Bacteria can do this every 20 minutes.\n- **Budding**: a small outgrowth develops into a new individual and breaks off — **yeast**, ***Hydra***.\n- **Fragmentation and regeneration**: the body breaks into pieces and each grows into a new organism — *Spirogyra*, flatworms (planarians), starfish.\n- **Spore formation**: many tiny spores are released, each able to grow into a new organism — fungi (*Rhizopus*, mushrooms), mosses, ferns.\n- **Parthenogenesis**: development from an unfertilised egg — aphids, some lizards, male (drone) honeybees.\n- **Vegetative propagation** in plants (new plants from roots, stems or leaves):\n  - **Tubers** — potato (stem tuber; each 'eye' is a bud), sweet potato (root tuber).\n  - **Bulbs** — onion, garlic.\n  - **Rhizomes** — ginger, bamboo, couch grass.\n  - **Runners (stolons)** — strawberry, star grass.\n  - **Corms** — taro (*godere*).\n  - **Suckers** — banana and **enset** (new shoots from the base).\n  - **Leaves** — *Bryophyllum* forms plantlets along leaf edges.\n\n**Why it suits some situations**: stable environments where the parent is already well adapted; colonising new areas quickly; when mates are scarce."
+    },
+    {
+      "heading": "Artificial propagation methods, cloning and evaluation",
+      "body": "**Artificial vegetative propagation** used by farmers and gardeners:\n- **Cuttings**: a piece of stem with buds is planted (often dipped in **rooting hormone** — auxin); used for cassava, sugarcane, roses, *Moringa*, coffee and eucalyptus.\n- **Grafting**: a shoot (**scion**) from a desirable variety is joined onto a rooted stem (**rootstock**) of a hardy variety — used for mango, avocado, citrus and apple orchards; fruits come true to the scion.\n- **Budding**: a single bud is inserted into the rootstock (citrus, roses).\n- **Layering**: a branch is bent down and covered with soil until it roots, then cut from the parent.\n- **Tissue culture (micropropagation)**: tiny pieces of tissue (often the shoot tip) are grown on sterile nutrient jelly containing hormones, producing thousands of identical, **disease-free** plantlets — used in Ethiopia for banana, potato, *enset*, pineapple, sugarcane, and to save rare plants.\n\n**Animal cloning**:\n- **Embryo splitting**: an early embryo is divided and implanted into surrogate mothers (identical twins occur naturally this way).\n- **Somatic cell nuclear transfer**: the nucleus of a body cell is put into an egg cell whose nucleus was removed; the cell is stimulated to divide and implanted (Dolly the sheep).\n\n**Advantages of asexual reproduction**: only one parent needed; fast; many offspring; good traits are preserved exactly (uniform crops that ripen together); no energy spent finding mates; plants from vegetative parts mature faster than from seed.\n\n**Disadvantages**: **no genetic variation**, so a single disease or environmental change can wipe out the entire population (e.g. the risk from *enset* bacterial wilt or banana diseases spreading through clones); overcrowding and competition with the parent; harmful mutations are passed to all offspring.\n\n**Sexual reproduction** produces variation (adaptation, evolution) but is slower and needs two parents."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-asexual-reproduction-fc1",
+      "front": "Asexual reproduction",
+      "back": "Reproduction from one parent producing identical offspring."
+    },
+    {
+      "id": "biology-asexual-reproduction-fc2",
+      "front": "Binary fission",
+      "back": "One cell splits into two (bacteria, Amoeba)."
+    },
+    {
+      "id": "biology-asexual-reproduction-fc3",
+      "front": "Budding",
+      "back": "A new organism grows as an outgrowth of the parent (yeast, Hydra)."
+    },
+    {
+      "id": "biology-asexual-reproduction-fc4",
+      "front": "Main advantage of asexual reproduction",
+      "back": "It is fast and needs no partner."
+    },
+    {
+      "id": "biology-asexual-reproduction-fc5",
+      "front": "Main disadvantage of asexual reproduction",
+      "back": "No genetic variation."
+    },
+    {
+      "id": "biology-asexual-reproduction-fc6",
+      "front": "Clone",
+      "back": "Genetically identical offspring."
+    },
+    {
+      "id": "biology-asexual-reproduction-fc7",
+      "front": "Offspring of asexual reproduction",
+      "back": "Genetically identical clones."
+    },
+    {
+      "id": "biology-asexual-reproduction-fc8",
+      "front": "Budding occurs in",
+      "back": "Yeast and Hydra."
+    },
+    {
+      "id": "biology-asexual-reproduction-fc9",
+      "front": "Grafting",
+      "back": "Joining a scion onto a rootstock."
+    },
+    {
+      "id": "biology-asexual-reproduction-fc10",
+      "front": "Tissue culture",
+      "back": "Growing plantlets from small tissue pieces on sterile nutrient medium."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Hydra reproduces asexually by:",
+      "options": {
+        "A": "binary fission",
+        "B": "spores",
+        "C": "budding",
+        "D": "fragmentation"
+      },
+      "answer": "C",
+      "explanation": "A bud grows and detaches.",
+      "id": "biology-asexual-reproduction-q1"
+    },
+    {
+      "text": "Offspring from asexual reproduction are:",
+      "options": {
+        "A": "genetically identical to the parent",
+        "B": "genetically varied",
+        "C": "always sterile",
+        "D": "haploid"
+      },
+      "answer": "A",
+      "explanation": "They are produced by mitosis.",
+      "id": "biology-asexual-reproduction-q2"
+    },
+    {
+      "text": "Which is a disadvantage of asexual reproduction?",
+      "options": {
+        "A": "It is slow",
+        "B": "It needs two parents",
+        "C": "It needs gametes",
+        "D": "It produces no variation"
+      },
+      "answer": "D",
+      "explanation": "All offspring are equally vulnerable to disease.",
+      "id": "biology-asexual-reproduction-q3"
+    },
+    {
+      "text": "Enset is usually propagated by:",
+      "options": {
+        "A": "seeds",
+        "B": "vegetative propagation",
+        "C": "spores",
+        "D": "binary fission"
+      },
+      "answer": "B",
+      "explanation": "Farmers use corm pieces.",
+      "id": "biology-asexual-reproduction-q4"
+    },
+    {
+      "text": "Ferns and mushrooms reproduce asexually by:",
+      "options": {
+        "A": "spores",
+        "B": "budding",
+        "C": "cuttings",
+        "D": "binary fission"
+      },
+      "answer": "A",
+      "explanation": "Spores are released in large numbers.",
+      "id": "biology-asexual-reproduction-q5"
+    },
+    {
+      "text": "Potatoes reproduce asexually by:",
+      "options": {
+        "A": "bulbs",
+        "B": "stem tubers",
+        "C": "runners",
+        "D": "spores"
+      },
+      "answer": "B",
+      "explanation": "Tuber.",
+      "id": "biology-asexual-reproduction-q6"
+    },
+    {
+      "text": "Yeast reproduces asexually by:",
+      "options": {
+        "A": "binary fission",
+        "B": "fragmentation",
+        "C": "spores only",
+        "D": "budding"
+      },
+      "answer": "D",
+      "explanation": "Budding.",
+      "id": "biology-asexual-reproduction-q7"
+    },
+    {
+      "text": "Joining a shoot of a good mango variety onto a strong root is:",
+      "options": {
+        "A": "layering",
+        "B": "cutting",
+        "C": "grafting",
+        "D": "budding"
+      },
+      "answer": "C",
+      "explanation": "Grafting.",
+      "id": "biology-asexual-reproduction-q8"
+    },
+    {
+      "text": "A disadvantage of asexual reproduction is:",
+      "options": {
+        "A": "lack of variation",
+        "B": "it is slow",
+        "C": "two parents are needed",
+        "D": "pollinators are needed"
+      },
+      "answer": "A",
+      "explanation": "Clones.",
+      "id": "biology-asexual-reproduction-q9"
+    },
+    {
+      "text": "Strawberries spread using:",
+      "options": {
+        "A": "bulbs",
+        "B": "runners",
+        "C": "corms",
+        "D": "seeds only"
+      },
+      "answer": "B",
+      "explanation": "Stolons.",
+      "id": "biology-asexual-reproduction-q10"
+    },
+    {
+      "text": "Disease-free banana plantlets are mass-produced by:",
+      "options": {
+        "A": "tissue culture",
+        "B": "cross-pollination",
+        "C": "seed sowing",
+        "D": "fragmentation"
+      },
+      "answer": "A",
+      "explanation": "Micropropagation.",
+      "id": "biology-asexual-reproduction-q11"
+    },
+    {
+      "id": "biology-asexual-reproduction-q12",
+      "text": "Unlike sexual reproduction, asexual reproduction involves",
+      "options": {
+        "A": "Two cells",
+        "B": "Two parents",
+        "C": "One parent",
+        "D": "One nonliving thing"
+      },
+      "answer": "C",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    }
+  ]
+}

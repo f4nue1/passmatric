@@ -1,0 +1,252 @@
+{
+  "id": "biology-mendelian-inheritance",
+  "summary": "Mendel's experiments, monohybrid and dihybrid crosses, genetic terms, test crosses, and sex determination.",
+  "keyPoints": [
+    "Mendel worked with pea plants and found that traits are controlled by factors (genes) passed in pairs.",
+    "Law of segregation: each parent passes on only one allele of each gene to a gamete.",
+    "Law of independent assortment: alleles of different genes are sorted into gametes independently.",
+    "Monohybrid cross Tt × Tt gives a 3 : 1 phenotype ratio; dihybrid AaBb × AaBb gives 9 : 3 : 3 : 1.",
+    "Sex in humans: XX female, XY male; the father's sperm decides the sex, with a 50% chance of each."
+  ],
+  "notes": [
+    {
+      "heading": "Terms",
+      "body": "Gene: unit of inheritance. Allele: alternative form of a gene (T or t). Dominant: shown when present (T). Recessive: shown only when two copies (tt). Genotype: the alleles (Tt). Phenotype: the visible trait (tall). Homozygous: same alleles (TT, tt). Heterozygous: different (Tt)."
+    },
+    {
+      "heading": "Crosses",
+      "body": "Tall TT × short tt → F1 all Tt (tall). F1 × F1 → 1 TT : 2 Tt : 1 tt, phenotype 3 tall : 1 short.\nTest cross: cross an unknown dominant individual with a homozygous recessive. All dominant offspring → TT; half and half → Tt.",
+      "image": "assets/images/notes/biology/punnett-square.svg"
+    },
+    {
+      "heading": "Sex determination",
+      "body": "Mother XX gives X eggs; father XY gives X or Y sperm. Punnett square: XX, XX, XY, XY → 50% girls, 50% boys."
+    },
+    {
+      "heading": "Mendel's experiments and laws",
+      "body": "**Gregor Mendel** (1822–1884) crossed **pea plants** with contrasting traits (tall/short, round/wrinkled seeds, etc.). Peas were ideal: easy to grow, short generation time, many offspring, clear contrasting traits, can be self- or cross-pollinated.\n\n**Mendel's laws**:\n1. **Law of segregation**: each organism has two alleles for a trait; they **separate** during gamete formation so each gamete carries only one.\n2. **Law of independent assortment**: alleles of different genes are inherited **independently** (for genes on different chromosomes).\n3. **Law of dominance**: in a heterozygote, the **dominant** allele masks the **recessive** one.\n\n**Monohybrid cross** Tt × Tt → genotypes **1 TT : 2 Tt : 1 tt**; phenotypes **3 tall : 1 short**."
+    },
+    {
+      "heading": "Test cross and dihybrid crosses",
+      "body": "**Test cross**: cross an organism showing the dominant phenotype (TT or Tt?) with a **homozygous recessive** (tt).\n- All offspring dominant → parent was **TT**.\n- 1 : 1 dominant : recessive → parent was **Tt**.\n\n**Dihybrid cross** (two genes): RrYy × RrYy (R = round, Y = yellow).\n- Each parent makes 4 gamete types: RY, Ry, rY, ry.\n- 16 combinations → phenotype ratio **9 : 3 : 3 : 1** (round yellow : round green : wrinkled yellow : wrinkled green).\n\n**Probability**: the chance of two independent events both happening = product. P(rr and yy) from RrYy × RrYy = 1/4 × 1/4 = **1/16**.\n\n**Human examples** of simple Mendelian traits: albinism (recessive), tongue rolling, free vs attached earlobes, cystic fibrosis (recessive), Huntington's disease (dominant)."
+    },
+    {
+      "heading": "Solving monohybrid problems step by step",
+      "body": "**Method**:\n1. Choose a letter: capital for the dominant allele, lowercase for the recessive (T = tall, t = short).\n2. Write the parents' **genotypes**.\n3. Write the possible **gametes** (each gamete has one allele of each gene).\n4. Draw a **Punnett square**.\n5. Give the offspring genotype and phenotype **ratios**.\n\n**Example 1**: Tt × Tt. Gametes T, t and T, t → offspring TT, Tt, Tt, tt → genotype ratio **1 TT : 2 Tt : 1 tt**; phenotype ratio **3 tall : 1 short**.\n**Example 2**: Tt × tt → Tt, Tt, tt, tt → **1 tall : 1 short** (this is a test cross result showing the tall parent was heterozygous).\n**Example 3**: TT × tt → all Tt (all tall) — the F₁ generation is uniform.\n\n**Working backwards**: if two brown-eyed parents have a blue-eyed child (blue recessive, b), both parents must be **Bb**. The chance their next child has blue eyes is **¼**, and each birth is independent.\n\n**Probability rules**: 'and' → multiply; 'or' → add. The probability that two children are both tt from Tt × Tt parents = ¼ × ¼ = 1/16.\n\n**Expected vs observed**: in real crosses (e.g. 787 tall : 277 short in Mendel's peas, ratio 2.84 : 1), results are close to, but not exactly, 3 : 1 because fertilisation is random — larger samples come closer."
+    },
+    {
+      "heading": "Key terms with examples and Mendel's success",
+      "body": "- **Gene**: a section of DNA controlling a characteristic (e.g. seed colour).\n- **Allele**: an alternative form of a gene (yellow Y or green y).\n- **Locus**: the position of a gene on a chromosome.\n- **Genotype**: the alleles an organism has (YY, Yy, yy); **phenotype**: the observable trait (yellow), the result of genotype + environment.\n- **Homozygous**: two identical alleles (YY or yy) — 'pure-breeding'; **heterozygous**: two different alleles (Yy) — a 'carrier' if the recessive allele causes a disorder.\n- **Dominant**: shows in the heterozygote; **recessive**: shows only when homozygous.\n- **P, F₁, F₂**: parental, first and second filial generations.\n\n**Mendel's laws**:\n1. **Law of segregation**: the two alleles of a gene separate during gamete formation, so each gamete carries only one.\n2. **Law of independent assortment**: alleles of different genes (on different chromosomes) are inherited independently — giving the **9 : 3 : 3 : 1** ratio in dihybrid crosses of two heterozygotes (YyRr × YyRr).\n\n**Why Mendel succeeded**: he used pea plants (many contrasting traits, easy to grow, self- and cross-pollinate, short generation time); studied one trait at a time; started with pure-breeding lines; counted large numbers and used mathematics.\n\n**Human examples of simple dominance**: free vs attached earlobes, tongue rolling (simplified), albinism (recessive), polydactyly (dominant)."
+    }
+  ],
+  "examples": [
+    {
+      "question": "In humans, albinism is recessive (a). Two normally pigmented parents have an albino child. What are the parents' genotypes and the chance their next child is albino?",
+      "solution": "Both parents must be Aa. Aa × Aa → 1/4 aa. Probability = 1/4 (25%)."
+    },
+    {
+      "question": "A tall pea plant crossed with a short one gives 52 tall and 49 short offspring. What is the tall parent's genotype?",
+      "solution": "About 1 : 1 → the tall parent is heterozygous Tt (test cross)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-mendelian-inheritance-fc1",
+      "front": "Allele",
+      "back": "An alternative form of a gene."
+    },
+    {
+      "id": "biology-mendelian-inheritance-fc2",
+      "front": "Genotype",
+      "back": "The genetic make-up (alleles) of an organism."
+    },
+    {
+      "id": "biology-mendelian-inheritance-fc3",
+      "front": "Phenotype",
+      "back": "The observable characteristics."
+    },
+    {
+      "id": "biology-mendelian-inheritance-fc4",
+      "front": "Heterozygous",
+      "back": "Two different alleles (e.g. Tt)."
+    },
+    {
+      "id": "biology-mendelian-inheritance-fc5",
+      "front": "Monohybrid F2 phenotype ratio",
+      "back": "3 : 1."
+    },
+    {
+      "id": "biology-mendelian-inheritance-fc6",
+      "front": "Dihybrid F2 phenotype ratio",
+      "back": "9 : 3 : 3 : 1."
+    },
+    {
+      "id": "biology-mendelian-inheritance-fc7",
+      "front": "Test cross",
+      "back": "Crossing with a homozygous recessive to find an unknown genotype."
+    },
+    {
+      "id": "biology-mendelian-inheritance-fc8",
+      "front": "Which parent determines a baby's sex?",
+      "back": "The father (X or Y sperm)."
+    },
+    {
+      "id": "biology-mendelian-inheritance-fc9",
+      "front": "Law of segregation",
+      "back": "Two alleles separate into different gametes."
+    },
+    {
+      "id": "biology-mendelian-inheritance-fc10",
+      "front": "Why Mendel used peas",
+      "back": "Clear traits, many offspring, short generation, controlled pollination."
+    }
+  ],
+  "questions": [
+    {
+      "text": "In peas, tall (T) is dominant to short (t). Tt × tt gives offspring:",
+      "options": {
+        "A": "all tall",
+        "B": "1 tall : 1 short",
+        "C": "3 tall : 1 short",
+        "D": "all short"
+      },
+      "answer": "B",
+      "explanation": "Half Tt (tall), half tt (short).",
+      "id": "biology-mendelian-inheritance-q1"
+    },
+    {
+      "text": "What fraction of the offspring of Aa × Aa are homozygous recessive?",
+      "options": {
+        "A": "1/2",
+        "B": "3/4",
+        "C": "1/4",
+        "D": "0"
+      },
+      "answer": "C",
+      "explanation": "AA : Aa : aa = 1 : 2 : 1.",
+      "id": "biology-mendelian-inheritance-q2"
+    },
+    {
+      "text": "A tall plant crossed with a short plant gives all tall offspring. The tall parent was:",
+      "options": {
+        "A": "Tt",
+        "B": "tt",
+        "C": "unknown",
+        "D": "TT"
+      },
+      "answer": "D",
+      "explanation": "A heterozygote would give some short offspring.",
+      "id": "biology-mendelian-inheritance-q3"
+    },
+    {
+      "text": "The probability that a couple's next child is a girl is:",
+      "options": {
+        "A": "25%",
+        "B": "75%",
+        "C": "100%",
+        "D": "50%"
+      },
+      "answer": "D",
+      "explanation": "Each birth is independent.",
+      "id": "biology-mendelian-inheritance-q4"
+    },
+    {
+      "text": "In a dihybrid cross of two heterozygotes, the fraction showing both recessive traits is:",
+      "options": {
+        "A": "3/16",
+        "B": "9/16",
+        "C": "1/16",
+        "D": "1/4"
+      },
+      "answer": "C",
+      "explanation": "aabb = 1/4 × 1/4.",
+      "id": "biology-mendelian-inheritance-q5"
+    },
+    {
+      "text": "The law of segregation states that:",
+      "options": {
+        "A": "each gamete receives one allele of each gene",
+        "B": "alleles blend",
+        "C": "dominant alleles disappear",
+        "D": "genes are on the same chromosome"
+      },
+      "answer": "A",
+      "explanation": "Allele pairs separate during gamete formation.",
+      "id": "biology-mendelian-inheritance-q6"
+    },
+    {
+      "text": "Tt × tt produces offspring in the ratio:",
+      "options": {
+        "A": "1 : 1",
+        "B": "3 : 1",
+        "C": "1 : 2 : 1",
+        "D": "all tall"
+      },
+      "answer": "A",
+      "explanation": "Half Tt, half tt.",
+      "id": "biology-mendelian-inheritance-q7"
+    },
+    {
+      "text": "A heterozygous genotype is:",
+      "options": {
+        "A": "TT",
+        "B": "tt",
+        "C": "Tt",
+        "D": "T"
+      },
+      "answer": "C",
+      "explanation": "Two different alleles.",
+      "id": "biology-mendelian-inheritance-q8"
+    },
+    {
+      "text": "Mendel's law of independent assortment applies to:",
+      "options": {
+        "A": "one gene",
+        "B": "genes on different chromosomes",
+        "C": "sex-linked genes only",
+        "D": "mitochondrial DNA"
+      },
+      "answer": "B",
+      "explanation": "Unlinked genes.",
+      "id": "biology-mendelian-inheritance-q9"
+    },
+    {
+      "text": "Two carriers of a recessive disorder (Aa × Aa) — probability a child is a carrier:",
+      "options": {
+        "A": "1/4",
+        "B": "1/2",
+        "C": "3/4",
+        "D": "0"
+      },
+      "answer": "B",
+      "explanation": "2/4 Aa.",
+      "id": "biology-mendelian-inheritance-q10"
+    },
+    {
+      "text": "Tt × Tt gives what proportion of homozygous offspring?",
+      "options": {
+        "A": "1/2",
+        "B": "1/4",
+        "C": "3/4",
+        "D": "all"
+      },
+      "answer": "A",
+      "explanation": "TT + tt = 2/4.",
+      "id": "biology-mendelian-inheritance-q11"
+    },
+    {
+      "id": "biology-mendelian-inheritance-q12",
+      "text": "Mendel's Law of Independent Assortment states that:",
+      "options": {
+        "A": "Alleles for different genes segregate independently during gamete formation.",
+        "B": "Alleles for the same gene segregate independently during gamete formation.",
+        "C": "Alleles for the same gene segregate together during gamete formation.",
+        "D": "Alleles for different genes segregate together during gamete formation."
+      },
+      "answer": "A",
+      "explanation": "The official answer key gives B, which looks like a mistake; PassMatric worked out this answer. Mendel's law of independent assortment says that alleles of DIFFERENT genes separate into gametes independently of each other. Alleles of the same gene separating from each other is the law of segregation.",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)",
+      "answerSource": "worked"
+    }
+  ]
+}

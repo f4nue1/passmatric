@@ -1,0 +1,297 @@
+{
+  "id": "economics-market-equilibrium",
+  "summary": "Market equilibrium, surpluses and shortages, effects of shifts in demand and supply, and government price controls.",
+  "keyPoints": [
+    "Equilibrium occurs where quantity demanded equals quantity supplied; this sets the equilibrium price and quantity.",
+    "Above equilibrium price: surplus (excess supply) pushes price down; below: shortage (excess demand) pushes price up.",
+    "An increase in demand raises both equilibrium price and quantity; an increase in supply lowers price and raises quantity.",
+    "Price ceiling (maximum price) below equilibrium causes shortages; price floor (minimum price) above equilibrium causes surpluses.",
+    "To find equilibrium algebraically, set Qd = Qs and solve."
+  ],
+  "notes": [
+    {
+      "heading": "Example",
+      "body": "Qd = 100 − 2P, Qs = 20 + 2P. 100 − 2P = 20 + 2P → P = 20, Q = 60.\nIf P = 25: Qd = 50, Qs = 70 → surplus of 20."
+    },
+    {
+      "heading": "Simultaneous shifts",
+      "body": "If demand and supply both increase, quantity rises but the price effect is uncertain. If demand rises and supply falls, price rises but quantity is uncertain."
+    },
+    {
+      "heading": "How the market reaches equilibrium",
+      "body": "- If price is **above** equilibrium → **surplus** → sellers cut prices → quantity demanded rises, quantity supplied falls → back to equilibrium.\n- If price is **below** equilibrium → **shortage** → buyers compete, prices rise → back to equilibrium.\n\nThis self-correcting process is the **price mechanism**. Prices act as **signals** (show scarcity), **incentives** (encourage production) and **rationing devices** (allocate goods)."
+    },
+    {
+      "heading": "Four cases of shifts",
+      "body": "1. **Demand increases** → P ↑, Q ↑\n2. **Demand decreases** → P ↓, Q ↓\n3. **Supply increases** → P ↓, Q ↑\n4. **Supply decreases** → P ↑, Q ↓\n\nBoth shift:\n- D ↑ and S ↑ → Q ↑, P uncertain\n- D ↓ and S ↓ → Q ↓, P uncertain\n- D ↑ and S ↓ → P ↑, Q uncertain\n- D ↓ and S ↑ → P ↓, Q uncertain"
+    },
+    {
+      "heading": "Price controls in practice",
+      "body": "**Price ceiling** (maximum price) — e.g. on bread or fuel:\n- below equilibrium → shortage\n- leads to queues, rationing, **black markets**, lower quality\n\n**Price floor** (minimum price) — e.g. minimum wage or guaranteed crop prices:\n- above equilibrium → surplus\n- government may buy the surplus (stockpiles) or it is wasted; unemployment for minimum wages\n\nEthiopia has used price controls and subsidies on fuel and some basic goods at various times."
+    },
+    {
+      "heading": "Solving equilibrium algebraically",
+      "body": "**Market equilibrium** occurs where **quantity demanded equals quantity supplied** (Qd = Qs). The price at this point is the **equilibrium (market-clearing) price**, and the quantity is the **equilibrium quantity**. At equilibrium there is no tendency for price to change.\n\n**Example 1**: Qd = 100 – 5P and Qs = –20 + 10P.\n- Set Qd = Qs: 100 – 5P = –20 + 10P → 120 = 15P → **P = 8 birr**.\n- Q = 100 – 5(8) = **60 units** (check: –20 + 10(8) = 60 ✓).\n\n**Surplus and shortage**:\n- At **P = 10**: Qd = 50, Qs = 80 → **surplus (excess supply) of 30**. Sellers cannot sell all their goods, stocks build up, and they **cut prices** until equilibrium is reached.\n- At **P = 6**: Qd = 70, Qs = 40 → **shortage (excess demand) of 30**. Buyers compete for scarce goods, queues form, and **prices rise** toward equilibrium.\n\n**Example 2 — effect of a shift**: income rises and the demand becomes Qd = 130 – 5P (supply unchanged).\n- 130 – 5P = –20 + 10P → 150 = 15P → **P = 10**, Q = 130 – 50 = **80**.\n- An increase in demand raises **both** equilibrium price and quantity.\n\n**Example 3 — effect of a per-unit tax**: a tax of 3 birr per unit on sellers shifts supply upward. If sellers receive (P – 3), the new supply is Qs = –20 + 10(P – 3) = –50 + 10P.\n- 100 – 5P = –50 + 10P → 150 = 15P → **P = 10** (price paid by consumers); sellers receive 10 – 3 = **7**; Q = **50**.\n- Consumers pay 2 birr more (10 vs 8) and producers receive 1 birr less (7 vs 8): the **tax burden (incidence)** is shared — consumers bear 2/3 and producers 1/3, because demand here is less responsive to price than supply. Government revenue = 3 × 50 = **150 birr**.\n\n**Consumer surplus**: the difference between what consumers are willing to pay and what they actually pay (area below the demand curve and above the price). **Producer surplus**: the difference between the price received and the minimum price producers would accept (area above supply and below price). At equilibrium, total surplus is maximised."
+    },
+    {
+      "heading": "Price ceilings, floors and black markets",
+      "body": "Governments sometimes **intervene** to prevent prices from reaching their market equilibrium.\n\n**Price ceiling (maximum price)**: a legal maximum set **below** the equilibrium price to protect consumers (e.g. on staple foods, fuel, rent).\n- **Effect**: quantity demanded exceeds quantity supplied → **shortage**.\n- **Consequences**: queues and waiting time; **rationing** (coupons, quotas — e.g. sugar and edible oil distributed through *kebele* consumer cooperatives in Ethiopia); **black markets** where goods are resold illegally at higher prices; reduced quality; less incentive for producers to supply; favouritism and corruption.\n- **Example**: Ethiopia has at times controlled **fuel prices** (below world prices with subsidies) — shortages and long queues at petrol stations occurred, and fuel was sometimes smuggled to neighbouring countries.\n\n**Price floor (minimum price)**: a legal minimum set **above** the equilibrium price to protect producers or workers.\n- **Effect**: quantity supplied exceeds quantity demanded → **surplus**.\n- **Examples**: **minimum wage** laws (a surplus of labour = unemployment, according to the basic model); agricultural **support prices** — the government may need to **buy the surplus** and store it, export it, or destroy it (as in the EU's former 'butter mountains').\n- **Consequences**: wasted resources, storage costs, possible illegal selling below the minimum.\n\n**Other interventions**:\n- **Indirect taxes**: raise prices and reduce quantity.\n- **Subsidies**: lower prices and increase quantity (e.g. fertiliser subsidies).\n- **Buffer stocks**: the government buys when prices are low and sells when prices are high to stabilise prices (Ethiopia's **Emergency Food Security Reserve**).\n\n**Simultaneous shifts — remember**:\n- Demand ↑ and supply ↑ → quantity rises; price **indeterminate** (depends on which shift is larger).\n- Demand ↓ and supply ↓ → quantity falls; price indeterminate.\n- Demand ↑ and supply ↓ → price rises; quantity indeterminate.\n- Demand ↓ and supply ↑ → price falls; quantity indeterminate."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Equilibrium",
+      "formula": "Qd = Qs",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "Qd = 200 − 4P and Qs = −40 + 2P. (a) Find equilibrium price and quantity. (b) The government sets a ceiling of P = 30. What happens?",
+      "solution": "(a) 200 − 4P = −40 + 2P → 240 = 6P → P = 40. Q = 200 − 160 = 40.\n(b) At P = 30: Qd = 200 − 120 = 80, Qs = −40 + 60 = 20. Shortage = 80 − 20 = 60 units."
+    },
+    {
+      "question": "Using the same market, a price floor of P = 50 is set. Find the surplus.",
+      "solution": "Qd = 200 − 200 = 0; Qs = −40 + 100 = 60. Surplus = 60 − 0 = 60 units."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "economics-market-equilibrium-fc1",
+      "front": "Market equilibrium",
+      "back": "Quantity demanded equals quantity supplied."
+    },
+    {
+      "id": "economics-market-equilibrium-fc2",
+      "front": "Surplus",
+      "back": "Quantity supplied exceeds quantity demanded."
+    },
+    {
+      "id": "economics-market-equilibrium-fc3",
+      "front": "Shortage",
+      "back": "Quantity demanded exceeds quantity supplied."
+    },
+    {
+      "id": "economics-market-equilibrium-fc4",
+      "front": "Price ceiling",
+      "back": "Legal maximum price; causes shortages if below equilibrium."
+    },
+    {
+      "id": "economics-market-equilibrium-fc5",
+      "front": "Price floor",
+      "back": "Legal minimum price; causes surpluses if above equilibrium."
+    },
+    {
+      "id": "economics-market-equilibrium-fc6",
+      "front": "Effect of increased demand",
+      "back": "Higher price and quantity."
+    },
+    {
+      "id": "economics-market-equilibrium-fc7",
+      "front": "Three functions of price",
+      "back": "Signal, incentive, rationing."
+    },
+    {
+      "id": "economics-market-equilibrium-fc8",
+      "front": "Demand up and supply down",
+      "back": "Price rises; quantity uncertain."
+    },
+    {
+      "id": "economics-market-equilibrium-fc9",
+      "front": "Black market",
+      "back": "Illegal trade above the legal maximum price."
+    },
+    {
+      "id": "economics-market-equilibrium-fc10",
+      "front": "Effect of a minimum wage above equilibrium",
+      "back": "Unemployment (labour surplus)."
+    },
+    {
+      "id": "economics-market-equilibrium-fc11",
+      "front": "Price mechanism",
+      "back": "Self-correcting movement of prices to equilibrium."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Qd = 50 − P and Qs = 10 + P. The equilibrium price is:",
+      "options": {
+        "A": "30",
+        "B": "40",
+        "C": "10",
+        "D": "20"
+      },
+      "answer": "D",
+      "explanation": "50 − P = 10 + P → P = 20.",
+      "id": "economics-market-equilibrium-q1"
+    },
+    {
+      "text": "At a price above equilibrium there is a:",
+      "options": {
+        "A": "surplus",
+        "B": "shortage",
+        "C": "equilibrium",
+        "D": "price ceiling"
+      },
+      "answer": "A",
+      "explanation": "Excess supply.",
+      "id": "economics-market-equilibrium-q2"
+    },
+    {
+      "text": "An increase in supply (demand unchanged) causes:",
+      "options": {
+        "A": "higher price, lower quantity",
+        "B": "higher price and quantity",
+        "C": "lower price, higher quantity",
+        "D": "no change"
+      },
+      "answer": "C",
+      "explanation": "Shift right.",
+      "id": "economics-market-equilibrium-q3"
+    },
+    {
+      "text": "A price ceiling set below equilibrium leads to:",
+      "options": {
+        "A": "surplus",
+        "B": "equilibrium",
+        "C": "higher prices",
+        "D": "shortage"
+      },
+      "answer": "D",
+      "explanation": "Excess demand.",
+      "id": "economics-market-equilibrium-q4"
+    },
+    {
+      "text": "With Qd = 100 − 2P and Qs = 20 + 2P, the equilibrium quantity is:",
+      "options": {
+        "A": "60",
+        "B": "40",
+        "C": "20",
+        "D": "80"
+      },
+      "answer": "A",
+      "explanation": "P = 20, Q = 60.",
+      "id": "economics-market-equilibrium-q5"
+    },
+    {
+      "text": "A minimum wage above the equilibrium wage may cause:",
+      "options": {
+        "A": "labour shortage",
+        "B": "lower wages",
+        "C": "unemployment (labour surplus)",
+        "D": "no effect"
+      },
+      "answer": "C",
+      "explanation": "Price floor.",
+      "id": "economics-market-equilibrium-q6"
+    },
+    {
+      "text": "Qd = 100 − 5P and Qs = 20 + 3P. Equilibrium price is:",
+      "options": {
+        "A": "12",
+        "B": "10",
+        "C": "15",
+        "D": "20"
+      },
+      "answer": "B",
+      "explanation": "80 = 8P.",
+      "id": "economics-market-equilibrium-q7"
+    },
+    {
+      "text": "Using Qd = 100 − 5P and Qs = 20 + 3P, equilibrium quantity is:",
+      "options": {
+        "A": "50",
+        "B": "45",
+        "C": "60",
+        "D": "40"
+      },
+      "answer": "A",
+      "explanation": "100 − 50.",
+      "id": "economics-market-equilibrium-q8"
+    },
+    {
+      "text": "If demand decreases and supply increases, price will:",
+      "options": {
+        "A": "rise",
+        "B": "be uncertain",
+        "C": "fall",
+        "D": "stay the same"
+      },
+      "answer": "C",
+      "explanation": "Both push price down.",
+      "id": "economics-market-equilibrium-q9"
+    },
+    {
+      "text": "A price ceiling often leads to:",
+      "options": {
+        "A": "black markets",
+        "B": "surpluses",
+        "C": "higher quality",
+        "D": "lower demand"
+      },
+      "answer": "A",
+      "explanation": "Shortages.",
+      "id": "economics-market-equilibrium-q10"
+    },
+    {
+      "text": "When there is a shortage, the price tends to:",
+      "options": {
+        "A": "fall",
+        "B": "stay fixed",
+        "C": "become zero",
+        "D": "rise"
+      },
+      "answer": "D",
+      "explanation": "Competition among buyers.",
+      "id": "economics-market-equilibrium-q11"
+    },
+    {
+      "text": "Prices act as signals because they show:",
+      "options": {
+        "A": "government plans",
+        "B": "relative scarcity",
+        "C": "tax rates",
+        "D": "exchange rates only"
+      },
+      "answer": "B",
+      "explanation": "Signal.",
+      "id": "economics-market-equilibrium-q12"
+    },
+    {
+      "id": "economics-market-equilibrium-q13",
+      "text": "Demand is Qd = 100 − 2P and supply is Qs = 20 + 2P. The equilibrium price is",
+      "options": {
+        "A": "20",
+        "B": "30",
+        "C": "40",
+        "D": "60"
+      },
+      "answer": "A",
+      "explanation": "100 − 2P = 20 + 2P gives 4P = 80, so P = 20."
+    },
+    {
+      "id": "economics-market-equilibrium-q14",
+      "text": "Demand is Qd = 100 − 2P and supply is Qs = 20 + 2P. The equilibrium quantity is",
+      "options": {
+        "A": "20",
+        "B": "40",
+        "C": "60",
+        "D": "80"
+      },
+      "answer": "C",
+      "explanation": "At P = 20, Q = 100 − 40 = 60."
+    },
+    {
+      "id": "economics-market-equilibrium-q15",
+      "text": "When the government sets a price ceiling below the equilibrium price, the result is",
+      "options": {
+        "A": "A surplus",
+        "B": "No change",
+        "C": "A shortage",
+        "D": "A rise in supply"
+      },
+      "answer": "C",
+      "explanation": "At the low price, quantity demanded is greater than quantity supplied."
+    }
+  ]
+}

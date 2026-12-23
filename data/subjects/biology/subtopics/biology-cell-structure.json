@@ -1,0 +1,407 @@
+{
+  "id": "biology-cell-structure",
+  "summary": "Organelles and their functions, plant and animal cells, prokaryotic and eukaryotic cells, and specialised cells.",
+  "keyPoints": [
+    "Nucleus: contains DNA and controls the cell. Cell membrane: controls what enters and leaves.",
+    "Mitochondria: aerobic respiration (energy). Ribosomes: protein synthesis. Endoplasmic reticulum and Golgi body: make, modify and transport substances.",
+    "Plant cells also have a cellulose cell wall, chloroplasts and a large permanent vacuole.",
+    "Prokaryotic cells (bacteria) have no nucleus or membrane-bound organelles; eukaryotic cells do.",
+    "Lysosomes contain digestive enzymes; centrioles help in animal cell division."
+  ],
+  "notes": [
+    {
+      "heading": "Organelles",
+      "body": "• Nucleus: genetic control, contains chromosomes and the nucleolus.\n• Cytoplasm: jelly where many reactions happen.\n• Cell membrane: partially permeable.\n• Mitochondria: 'powerhouse', make ATP.\n• Ribosomes: make proteins (on rough ER or free).\n• Rough ER: transports proteins; smooth ER: makes lipids.\n• Golgi apparatus: packages and secretes products.\n• Lysosomes: break down worn-out parts and microbes.\n• Chloroplasts: photosynthesis (contain chlorophyll).\n• Vacuole: stores cell sap, keeps the cell firm.\n• Cell wall: cellulose, gives shape and support."
+    },
+    {
+      "heading": "Plant vs animal cells",
+      "body": "Only plants: cell wall, chloroplasts, large central vacuole. Only animals: centrioles, small temporary vacuoles. Both: nucleus, membrane, cytoplasm, mitochondria, ribosomes, ER, Golgi.",
+      "image": "assets/images/notes/biology/plant-animal-cell.svg"
+    },
+    {
+      "heading": "Prokaryotes vs eukaryotes",
+      "body": "Prokaryotes: smaller, circular DNA free in the cytoplasm, plasmids, small ribosomes, cell wall of peptidoglycan, may have flagella. Eukaryotes: larger, nucleus, membrane-bound organelles, linear chromosomes."
+    },
+    {
+      "heading": "Organelle functions in detail",
+      "body": "- **Nucleus**: contains DNA (chromatin); controls cell activities; surrounded by a double **nuclear envelope** with pores; the **nucleolus** makes ribosomes.\n- **Mitochondria**: aerobic respiration (ATP production); double membrane with inner folds (**cristae**); have their own DNA.\n- **Ribosomes**: protein synthesis (80S in eukaryotes, 70S in prokaryotes).\n- **Rough ER**: has ribosomes; makes and transports proteins.\n- **Smooth ER**: makes lipids and steroids; detoxifies drugs (liver cells).\n- **Golgi apparatus**: modifies, packages and secretes proteins (forms vesicles).\n- **Lysosomes**: contain digestive enzymes; break down worn-out organelles.\n- **Chloroplasts** (plants): photosynthesis; contain **chlorophyll** in thylakoids (grana).\n- **Vacuole**: large permanent vacuole in plants stores cell sap and keeps cells **turgid**.\n- **Cell wall** (plants: cellulose; fungi: chitin; bacteria: peptidoglycan): support.\n- **Centrioles** (animals): help form spindle fibres in cell division."
+    },
+    {
+      "heading": "Specialised cells",
+      "body": "Cells **differentiate** to perform specific jobs:\n- **Red blood cell**: biconcave, no nucleus, contains **haemoglobin** → carries oxygen.\n- **Sperm cell**: tail (flagellum) for swimming, many mitochondria, acrosome with enzymes.\n- **Nerve cell (neurone)**: long axon to carry impulses.\n- **Root hair cell**: long extension increases surface area for water and mineral absorption.\n- **Palisade mesophyll cell**: many chloroplasts for photosynthesis.\n- **Guard cells**: control stomata opening.\n- **Ciliated cells** (airways): cilia sweep mucus away.\n- **Muscle cells**: contract; many mitochondria.\n\n**Stem cells** are unspecialised cells that can divide and become different cell types."
+    },
+    {
+      "heading": "Membrane-bound organelles and their teamwork",
+      "body": "Organelles work together like departments in a factory:\n- The **nucleus** holds DNA and sends instructions (mRNA) out through **nuclear pores**; the **nucleolus** makes ribosomes.\n- **Ribosomes** (on rough ER or free in the cytoplasm) build proteins.\n- The **rough endoplasmic reticulum** folds and transports proteins; the **smooth ER** makes lipids and steroids and detoxifies drugs (abundant in liver cells).\n- The **Golgi apparatus** modifies, packages and labels proteins into **vesicles** for secretion (abundant in gland cells making enzymes or hormones).\n- **Lysosomes** contain digestive enzymes that break down worn-out organelles and engulfed bacteria (important in white blood cells).\n- **Mitochondria** release energy by aerobic respiration, making ATP (many in muscle and sperm cells).\n- **Chloroplasts** carry out photosynthesis (palisade cells).\n- The **cytoskeleton** (protein fibres) supports the cell and moves organelles; **centrioles** organise spindle fibres in animal cell division.\n\n**Pathway of a secreted protein**: nucleus (DNA → mRNA) → ribosome on rough ER → ER channels → vesicle → Golgi → secretory vesicle → cell membrane (exocytosis)."
+    },
+    {
+      "heading": "Exam comparisons and identification",
+      "body": "**Plant cell only**: cellulose **cell wall** (support, prevents bursting), **chloroplasts**, large permanent **central vacuole** with cell sap (keeps the cell turgid), plasmodesmata. Shape usually regular (rectangular). Stores **starch**.\n**Animal cell only**: **centrioles**, small temporary vacuoles, often **cilia** or **flagella**, irregular shape. Stores **glycogen**.\n**Both**: nucleus, cell membrane, cytoplasm, mitochondria, ribosomes, ER, Golgi.\n\n**Prokaryotic vs eukaryotic**:\n- Prokaryotes (bacteria): no nucleus (DNA in a **nucleoid**), no membrane-bound organelles, smaller 70S ribosomes, cell wall of peptidoglycan, often plasmids, capsule, pili and flagella; size 1–5 µm.\n- Eukaryotes: true nucleus, membrane-bound organelles, 80S ribosomes, size 10–100 µm.\n\n**Identifying cells in micrographs**: a large central vacuole and wall → plant; many mitochondria → active cell (muscle, sperm, root hair for active transport); lots of rough ER and Golgi → secretory cell (pancreas).\n\n**Light vs electron microscope**: with a light microscope you can see the nucleus, cell wall, chloroplasts and vacuole; ribosomes, ER, Golgi detail and mitochondrial structure need an electron microscope."
+    },
+    {
+      "heading": "Exam focus",
+      "body": "Be ready to label a diagram, state each organelle's function, and explain why a given cell has many of one organelle (e.g. sperm → mitochondria; pancreas → rough ER and Golgi; palisade → chloroplasts)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-cell-structure-fc1",
+      "front": "Function of mitochondria",
+      "back": "Aerobic respiration, releasing energy (ATP)."
+    },
+    {
+      "id": "biology-cell-structure-fc2",
+      "front": "Function of ribosomes",
+      "back": "Protein synthesis."
+    },
+    {
+      "id": "biology-cell-structure-fc3",
+      "front": "Function of chloroplasts",
+      "back": "Photosynthesis."
+    },
+    {
+      "id": "biology-cell-structure-fc4",
+      "front": "Three structures only in plant cells",
+      "back": "Cell wall, chloroplasts, large permanent vacuole."
+    },
+    {
+      "id": "biology-cell-structure-fc5",
+      "front": "Prokaryotic cell",
+      "back": "A cell without a nucleus or membrane-bound organelles (bacteria)."
+    },
+    {
+      "id": "biology-cell-structure-fc6",
+      "front": "Function of the Golgi apparatus",
+      "back": "Modifies, packages and secretes substances."
+    },
+    {
+      "id": "biology-cell-structure-fc7",
+      "front": "Function of lysosomes",
+      "back": "Contain enzymes that digest waste and microbes."
+    },
+    {
+      "id": "biology-cell-structure-fc8",
+      "front": "Function of the cell membrane",
+      "back": "Controls what enters and leaves the cell."
+    },
+    {
+      "id": "biology-cell-structure-fc9",
+      "front": "Smooth ER function",
+      "back": "Makes lipids; detoxification."
+    },
+    {
+      "id": "biology-cell-structure-fc10",
+      "front": "Why red blood cells lack a nucleus",
+      "back": "More space for haemoglobin."
+    },
+    {
+      "id": "biology-cell-structure-fc11",
+      "front": "Stem cells",
+      "back": "Unspecialised cells that can become different cell types."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which organelle is the site of aerobic respiration?",
+      "options": {
+        "A": "Nucleus",
+        "B": "Ribosome",
+        "C": "Mitochondrion",
+        "D": "Golgi body"
+      },
+      "answer": "C",
+      "explanation": "Mitochondria release energy from glucose.",
+      "id": "biology-cell-structure-q1"
+    },
+    {
+      "text": "Which structure is found in plant cells but NOT animal cells?",
+      "options": {
+        "A": "Chloroplast",
+        "B": "Cell membrane",
+        "C": "Mitochondrion",
+        "D": "Ribosome"
+      },
+      "answer": "A",
+      "explanation": "Only plant cells photosynthesise.",
+      "id": "biology-cell-structure-q2"
+    },
+    {
+      "text": "Proteins are made on the:",
+      "options": {
+        "A": "lysosomes",
+        "B": "ribosomes",
+        "C": "vacuole",
+        "D": "cell wall"
+      },
+      "answer": "B",
+      "explanation": "Ribosomes translate mRNA into protein.",
+      "id": "biology-cell-structure-q3"
+    },
+    {
+      "text": "Bacteria differ from plant cells because bacteria have no:",
+      "options": {
+        "A": "cell wall",
+        "B": "ribosomes",
+        "C": "cytoplasm",
+        "D": "true nucleus"
+      },
+      "answer": "D",
+      "explanation": "Bacteria are prokaryotes.",
+      "id": "biology-cell-structure-q4"
+    },
+    {
+      "text": "Cells that secrete many enzymes would have a lot of:",
+      "options": {
+        "A": "chloroplasts",
+        "B": "vacuoles",
+        "C": "rough ER and Golgi",
+        "D": "cell wall"
+      },
+      "answer": "C",
+      "explanation": "These make and package proteins for export.",
+      "id": "biology-cell-structure-q5"
+    },
+    {
+      "text": "The organelle that controls cell activities is the:",
+      "options": {
+        "A": "nucleus",
+        "B": "vacuole",
+        "C": "cell wall",
+        "D": "mitochondrion"
+      },
+      "answer": "A",
+      "explanation": "It contains the DNA.",
+      "id": "biology-cell-structure-q6"
+    },
+    {
+      "text": "Which organelle packages proteins for secretion?",
+      "options": {
+        "A": "Lysosome",
+        "B": "Mitochondrion",
+        "C": "Golgi apparatus",
+        "D": "Nucleolus"
+      },
+      "answer": "C",
+      "explanation": "Golgi.",
+      "id": "biology-cell-structure-q7"
+    },
+    {
+      "text": "Which organelle is found in plant cells but not animal cells?",
+      "options": {
+        "A": "Mitochondrion",
+        "B": "Ribosome",
+        "C": "Nucleus",
+        "D": "Chloroplast"
+      },
+      "answer": "D",
+      "explanation": "Photosynthesis.",
+      "id": "biology-cell-structure-q8"
+    },
+    {
+      "text": "The site of aerobic respiration is the:",
+      "options": {
+        "A": "chloroplast",
+        "B": "mitochondrion",
+        "C": "ribosome",
+        "D": "vacuole"
+      },
+      "answer": "B",
+      "explanation": "ATP.",
+      "id": "biology-cell-structure-q9"
+    },
+    {
+      "text": "Root hair cells are adapted by having:",
+      "options": {
+        "A": "a large surface area",
+        "B": "chloroplasts",
+        "C": "a tail",
+        "D": "haemoglobin"
+      },
+      "answer": "A",
+      "explanation": "Absorption.",
+      "id": "biology-cell-structure-q10"
+    },
+    {
+      "text": "The plant cell wall is made of:",
+      "options": {
+        "A": "chitin",
+        "B": "protein",
+        "C": "cellulose",
+        "D": "peptidoglycan"
+      },
+      "answer": "C",
+      "explanation": "Cellulose.",
+      "id": "biology-cell-structure-q11"
+    },
+    {
+      "text": "Ribosomes are the site of:",
+      "options": {
+        "A": "respiration",
+        "B": "photosynthesis",
+        "C": "lipid storage",
+        "D": "protein synthesis"
+      },
+      "answer": "D",
+      "explanation": "Translation.",
+      "id": "biology-cell-structure-q12"
+    },
+    {
+      "id": "biology-cell-structure-q13",
+      "text": "In many cells, the structure that controls the cells activities is the",
+      "options": {
+        "A": "cell membrane",
+        "B": "Organelle",
+        "C": "Nucleolus",
+        "D": "Nucleus"
+      },
+      "answer": "D",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-cell-structure-q14",
+      "text": "Despite differences in size and shape, at some point all cells have DNA and a",
+      "options": {
+        "A": "Cell wall",
+        "B": "Cell membrane",
+        "C": "Mitochondria",
+        "D": "Nucleus"
+      },
+      "answer": "B",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-cell-structure-q15",
+      "text": "In eukaryotic cells, chromosomes carrying genetic information are found in the",
+      "options": {
+        "A": "Ribosomes",
+        "B": "Lysosomes",
+        "C": "Nucleus",
+        "D": "Microfilaments"
+      },
+      "answer": "C",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-cell-structure-q16",
+      "text": "The organelles that break down lipids, carbohydrates, and proteins into small molecules that can be used by the cell are called:",
+      "options": {
+        "A": "Vacuole",
+        "B": "lysosomes",
+        "C": "ribosomes",
+        "D": "microfilaments"
+      },
+      "answer": "B",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-cell-structure-q17",
+      "text": "Cell membranes consists mainly of",
+      "options": {
+        "A": "Lipid bilayer",
+        "B": "Protein pumps",
+        "C": "Carbohydrates",
+        "D": "Proteins"
+      },
+      "answer": "A",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-cell-structure-q18",
+      "text": "A tissue is composed of a group of",
+      "options": {
+        "A": "Similar cells",
+        "B": "Related organelles",
+        "C": "Organ systems",
+        "D": "Related organs"
+      },
+      "answer": "A",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-cell-structure-q19",
+      "text": "Animal cells have all of the following EXCEPT",
+      "options": {
+        "A": "Mitochondria",
+        "B": "Chloroplasts",
+        "C": "A nucleus",
+        "D": "a cell membrane"
+      },
+      "answer": "B",
+      "explanation": "Chloroplasts are found in plant and algal cells, not animal cells.",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-cell-structure-q20",
+      "text": "The nucleus includes all of the following structures EXCEPT",
+      "options": {
+        "A": "Cytoplasm",
+        "B": "A nuclear membrane",
+        "C": "DNA",
+        "D": "A nucleolus"
+      },
+      "answer": "A",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-cell-structure-q21",
+      "text": "The human brain is an example of a (an)",
+      "options": {
+        "A": "Cell",
+        "B": "Tissue",
+        "C": "Organ",
+        "D": "Organ system"
+      },
+      "answer": "C",
+      "explanation": "The brain is made of several tissues working together, so it is an organ.",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-cell-structure-q22",
+      "text": "Which cell structures are sometimes found attached to the endoplasmic reticulum?",
+      "options": {
+        "A": "Chloroplasts",
+        "B": "Nuclei",
+        "C": "Mitochondria",
+        "D": "Ribosomes"
+      },
+      "answer": "D",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-cell-structure-q23",
+      "text": "The difference between prokaryotic and eukaryotic cells involves the presence of",
+      "options": {
+        "A": "A nucleus",
+        "B": "Chloroplasts",
+        "C": "Genetic material in the form of DNA",
+        "D": "A cell membrane"
+      },
+      "answer": "A",
+      "explanation": "Prokaryotes have no nucleus. Both kinds of cell have DNA and a cell membrane.",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-cell-structure-q24",
+      "text": "If a cell is observed under a microscope and has a large permanent central vacuole, which type of cell is it most likely to be?",
+      "options": {
+        "A": "Animal Cell",
+        "B": "Bacterial cell",
+        "C": "Plant cell",
+        "D": "Fungal cell"
+      },
+      "answer": "C",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

@@ -1,0 +1,962 @@
+{
+  "subject": "economics",
+  "topics": [
+    {
+      "id": "economics-basics",
+      "title": "Introducing Economics",
+      "summary": "What economics is, scarcity and choice, economic systems, resources and the circular flow.",
+      "subtopics": [
+        {
+          "id": "economics-what-is-economics",
+          "title": "Meaning, branches and methods of economics",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 1,
+              "sections": [
+                "1.1",
+                "1.2",
+                "1.3",
+                "1.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "economics-scarcity-choice",
+          "title": "Scarcity, choice, opportunity cost and the basic economic problems",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 2,
+              "sections": [
+                "2.1",
+                "2.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "economics-economic-systems",
+          "title": "Economic systems",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 2,
+              "sections": [
+                "2.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "economics-resources-markets",
+          "title": "Economic resources, markets and the circular flow",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 3,
+              "sections": [
+                "3.1",
+                "3.2",
+                "3.3",
+                "3.4",
+                "3.5"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economics-consumer",
+      "title": "Consumer Behaviour",
+      "summary": "Utility, the cardinal and ordinal approaches, indifference curves, the budget line and consumer equilibrium.",
+      "subtopics": [
+        {
+          "id": "economics-cardinal-utility",
+          "title": "Utility and the cardinal approach",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 1,
+              "sections": [
+                "1.1",
+                "1.2",
+                "1.3"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 1,
+              "sections": [
+                "1.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "economics-ordinal-utility",
+          "title": "Indifference curves and the budget line",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 1,
+              "sections": [
+                "1.4"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 1,
+              "sections": [
+                "1.2",
+                "1.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "economics-consumer-equilibrium",
+          "title": "Consumer equilibrium and deriving demand",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 1,
+              "sections": [
+                "1.4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economics-demand-supply",
+      "title": "Demand, Supply and Elasticity",
+      "summary": "The laws of demand and supply, their determinants, market equilibrium and elasticity.",
+      "subtopics": [
+        {
+          "id": "economics-demand",
+          "title": "Demand",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 4,
+              "sections": [
+                "4.1"
+              ]
+            },
+            {
+              "grade": 10,
+              "unit": 2,
+              "sections": [
+                "2.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "economics-supply",
+          "title": "Supply",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 4,
+              "sections": [
+                "4.2"
+              ]
+            },
+            {
+              "grade": 10,
+              "unit": 2,
+              "sections": [
+                "2.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "economics-market-equilibrium",
+          "title": "Market equilibrium",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 4,
+              "sections": [
+                "4.3"
+              ]
+            },
+            {
+              "grade": 10,
+              "unit": 2,
+              "sections": [
+                "2.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "economics-elasticity",
+          "title": "Elasticity of demand and supply",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 2,
+              "sections": [
+                "2.4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economics-production-cost",
+      "title": "Production and Cost",
+      "summary": "Inputs and outputs, short and long run, product curves and cost concepts.",
+      "subtopics": [
+        {
+          "id": "economics-production",
+          "title": "Production, inputs and the theory of production",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 5,
+              "sections": [
+                "5.1",
+                "5.2"
+              ]
+            },
+            {
+              "grade": 10,
+              "unit": 3,
+              "sections": [
+                "3.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "economics-cost",
+          "title": "Costs of production",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 5,
+              "sections": [
+                "5.3"
+              ]
+            },
+            {
+              "grade": 10,
+              "unit": 3,
+              "sections": [
+                "3.2"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economics-market-structure",
+      "title": "Market Structure",
+      "summary": "Perfect competition, monopoly, monopolistic competition and oligopoly.",
+      "subtopics": [
+        {
+          "id": "economics-perfect-competition",
+          "title": "Perfect competition",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 4,
+              "sections": [
+                "4.1"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 2,
+              "sections": [
+                "2.1",
+                "2.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "economics-monopoly",
+          "title": "Pure monopoly",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 4,
+              "sections": [
+                "4.2"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 2,
+              "sections": [
+                "2.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "economics-monopolistic-oligopoly",
+          "title": "Monopolistic competition and oligopoly",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 4,
+              "sections": [
+                "4.3",
+                "4.4"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 2,
+              "sections": [
+                "2.4",
+                "2.5"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economics-money-banking",
+      "title": "Money, Banking and Finance",
+      "summary": "Money and its functions, financial markets and institutions, banking in Ethiopia and e-banking.",
+      "subtopics": [
+        {
+          "id": "economics-money",
+          "title": "Money: evolution, functions, demand and supply",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 6,
+              "sections": [
+                "6.1",
+                "6.2",
+                "6.3",
+                "6.4",
+                "6.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "economics-financial-system",
+          "title": "Financial intermediaries, markets and institutions",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 5,
+              "sections": [
+                "5.1",
+                "5.2",
+                "5.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "economics-banking-ethiopia",
+          "title": "Banks, microfinance, e-banking and indigenous institutions in Ethiopia",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 5,
+              "sections": [
+                "5.4",
+                "5.5",
+                "5.6",
+                "5.7"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economics-macro-basics",
+      "title": "Macroeconomic Concepts",
+      "summary": "Macroeconomic variables, goals and problems; inflation, unemployment and the schools of thought.",
+      "subtopics": [
+        {
+          "id": "economics-macro-variables",
+          "title": "Macroeconomic variables, goals and problems",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 7,
+              "sections": [
+                "7.1",
+                "7.2",
+                "7.3"
+              ]
+            },
+            {
+              "grade": 10,
+              "unit": 6,
+              "sections": [
+                "6.1"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 1,
+              "sections": [
+                "1.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "economics-macro-challenges",
+          "title": "Growth, inflation, unemployment and the business cycle",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 6,
+              "sections": [
+                "6.5"
+              ]
+            },
+            {
+              "grade": 12,
+              "unit": 1,
+              "sections": [
+                "1.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "economics-schools-of-thought",
+          "title": "Schools of thought in macroeconomics",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 1,
+              "sections": [
+                "1.3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economics-national-income",
+      "title": "National Income Accounting",
+      "summary": "GDP and GNP, ways of measuring national income, real and nominal GDP, and price indices.",
+      "subtopics": [
+        {
+          "id": "economics-gdp-gnp",
+          "title": "GDP, GNP and the components of GDP",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 7,
+              "sections": [
+                "7.1"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 3,
+              "sections": [
+                "3.1",
+                "3.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "economics-measuring-income",
+          "title": "Approaches to measuring national income and their problems",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 3,
+              "sections": [
+                "3.3",
+                "3.4",
+                "3.6",
+                "3.7"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "economics-real-nominal",
+          "title": "Real and nominal GDP, the GDP deflator and the CPI",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 7,
+              "sections": [
+                "7.2"
+              ]
+            },
+            {
+              "grade": 11,
+              "unit": 3,
+              "sections": [
+                "3.5"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economics-consumption-investment",
+      "title": "Consumption, Saving and Investment",
+      "summary": "APC, MPC, APS, MPS, determinants of saving and investment.",
+      "subtopics": [
+        {
+          "id": "economics-consumption-saving",
+          "title": "Consumption and saving",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 4,
+              "sections": [
+                "4.1",
+                "4.2",
+                "4.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "economics-investment",
+          "title": "Investment",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 4,
+              "sections": [
+                "4.4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economics-ad-as",
+      "title": "Aggregate Demand and Aggregate Supply",
+      "summary": "AD and AS curves, equilibrium and shocks.",
+      "subtopics": [
+        {
+          "id": "economics-aggregate-demand",
+          "title": "Aggregate demand",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 2,
+              "sections": [
+                "2.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "economics-aggregate-supply",
+          "title": "Aggregate supply and macroeconomic equilibrium",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 2,
+              "sections": [
+                "2.2",
+                "2.3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economics-policy",
+      "title": "Macroeconomic Policy and Taxation",
+      "summary": "Fiscal, monetary, income and exchange-rate policies; tax principles and taxation in Ethiopia.",
+      "subtopics": [
+        {
+          "id": "economics-fiscal-monetary",
+          "title": "Fiscal and monetary policy",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 4,
+              "sections": [
+                "4.1",
+                "4.2",
+                "4.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "economics-income-forex-policy",
+          "title": "Income policy and foreign exchange policy",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 4,
+              "sections": [
+                "4.4",
+                "4.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "economics-tax-principles",
+          "title": "Taxes: principles, classification and equity",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 5,
+              "sections": [
+                "5.1",
+                "5.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "economics-ethiopian-tax",
+          "title": "Taxation in Ethiopia",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 5,
+              "sections": [
+                "5.3",
+                "5.4",
+                "5.5"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economics-market-failure",
+      "title": "Market Failure and Consumer Protection",
+      "summary": "Public goods, externalities, asymmetric information and consumer protection.",
+      "subtopics": [
+        {
+          "id": "economics-market-failure",
+          "title": "Market failure, public goods and externalities",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 3,
+              "sections": [
+                "3.1",
+                "3.2",
+                "3.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "economics-information-protection",
+          "title": "Asymmetric information and consumer protection",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 3,
+              "sections": [
+                "3.4",
+                "3.5"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economics-trade",
+      "title": "Trade and Exchange Rates",
+      "summary": "Domestic and international trade, trade theories, the balance of payments, trade policy and exchange rates.",
+      "subtopics": [
+        {
+          "id": "economics-trade-theories",
+          "title": "Domestic trade and theories of international trade",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 5,
+              "sections": [
+                "5.1",
+                "5.2",
+                "5.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "economics-balance-of-payments",
+          "title": "Balance of payments and trade policies",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 5,
+              "sections": [
+                "5.4",
+                "5.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "economics-exchange-rates",
+          "title": "Exchange rates, regional integration and globalization",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 5,
+              "sections": [
+                "5.6",
+                "5.7"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economics-growth-development",
+      "title": "Economic Growth and Development",
+      "summary": "Measuring growth, sources of growth, development indicators, HDI, sustainable development, MDGs and SDGs.",
+      "subtopics": [
+        {
+          "id": "economics-economic-growth",
+          "title": "Economic growth: measurement, sources and limits of GDP",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 6,
+              "sections": [
+                "6.2",
+                "6.3",
+                "6.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "economics-development",
+          "title": "Economic development, productivity, HDI and capabilities",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 6,
+              "sections": [
+                "6.1",
+                "6.2",
+                "6.3",
+                "6.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "economics-sustainable-goals",
+          "title": "Sustainable development, the MDGs and the SDGs",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 6,
+              "sections": [
+                "6.5",
+                "6.6",
+                "6.7"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economics-poverty",
+      "title": "Poverty and Inequality",
+      "summary": "Measuring poverty and inequality, global and Ethiopian poverty, women and poverty, indigenous knowledge.",
+      "subtopics": [
+        {
+          "id": "economics-poverty-measures",
+          "title": "Poverty and inequality and how they are measured",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 6,
+              "sections": [
+                "6.1",
+                "6.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "economics-poverty-ethiopia",
+          "title": "Global, regional and Ethiopian poverty",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 6,
+              "sections": [
+                "6.3",
+                "6.4",
+                "6.5",
+                "6.6"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economics-ethiopian-economy",
+      "title": "The Ethiopian Economy and Its Policies",
+      "summary": "Agriculture, industry and services, sectoral policies, development plans and reforms.",
+      "subtopics": [
+        {
+          "id": "economics-economic-sectors",
+          "title": "Agriculture, industry and services in Ethiopia",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 7,
+              "sections": [
+                "7.3",
+                "7.4",
+                "7.5",
+                "7.6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "economics-sector-policies",
+          "title": "Agricultural, industrial and service-sector policies",
+          "sources": [
+            {
+              "grade": 11,
+              "unit": 7,
+              "sections": [
+                "7.1",
+                "7.2",
+                "7.3",
+                "7.4",
+                "7.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "economics-development-plans",
+          "title": "Development plans, home-grown reform and fiscal decentralization",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 7,
+              "sections": [
+                "7.1",
+                "7.2",
+                "7.3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economics-environment",
+      "title": "Economy, Environment and Climate Change",
+      "summary": "Rural and urban development and the environment, climate change, and the green economy.",
+      "subtopics": [
+        {
+          "id": "economics-economy-environment",
+          "title": "The economy and the environment",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 8,
+              "sections": [
+                "8.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "economics-climate-green-economy",
+          "title": "Climate change and the green economy",
+          "sources": [
+            {
+              "grade": 12,
+              "unit": 8,
+              "sections": [
+                "8.2",
+                "8.3",
+                "8.4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economics-entrepreneurship",
+      "title": "Entrepreneurship and Business",
+      "summary": "Entrepreneurship, creativity, opportunities, start-ups, types of business and feasibility.",
+      "subtopics": [
+        {
+          "id": "economics-entrepreneurship",
+          "title": "Entrepreneurs and entrepreneurship",
+          "sources": [
+            {
+              "grade": 9,
+              "unit": 8,
+              "sections": [
+                "8.1",
+                "8.2",
+                "8.3",
+                "8.4",
+                "8.5",
+                "8.6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "economics-business-startups",
+          "title": "Innovation, start-ups, business organizations and feasibility",
+          "sources": [
+            {
+              "grade": 10,
+              "unit": 8,
+              "sections": [
+                "8.1",
+                "8.2",
+                "8.3",
+                "8.4"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

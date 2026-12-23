@@ -1,0 +1,796 @@
+{
+  "id": "chemistry-covalent-bonding",
+  "summary": "Sharing electrons: single, double, triple and coordinate bonds, polarity, VSEPR shapes and intermolecular forces.",
+  "keyPoints": [
+    "A covalent bond is a shared pair of electrons, usually between non-metals.",
+    "Single, double and triple bonds share 1, 2 and 3 pairs; more pairs mean shorter, stronger bonds.",
+    "A coordinate (dative) bond forms when one atom provides both electrons (NH₄⁺, H₃O⁺).",
+    "VSEPR: electron pairs repel and spread out, giving shapes such as linear (180°), trigonal planar (120°), tetrahedral (109.5°), pyramidal (107°) and bent (104.5°).",
+    "Intermolecular forces: London dispersion < dipole–dipole < hydrogen bonding."
+  ],
+  "notes": [
+    {
+      "heading": "Lewis structures and multiple bonds",
+      "body": "H₂: H–H. O₂: O=O. N₂: N≡N (very strong, so N₂ is unreactive). CO₂: O=C=O.\nLone pairs are non-bonding pairs; water has two lone pairs on oxygen."
+    },
+    {
+      "heading": "Polarity",
+      "body": "If atoms have different electronegativities, the shared electrons are pulled towards the more electronegative atom, making a polar bond (δ+ and δ−). A molecule is polar if its bond dipoles do not cancel: H₂O and NH₃ are polar; CO₂ and CH₄ are non-polar because they are symmetrical."
+    },
+    {
+      "heading": "Shapes (VSEPR)",
+      "body": "BeCl₂ linear; BF₃ trigonal planar; CH₄ tetrahedral; NH₃ trigonal pyramidal (1 lone pair); H₂O bent (2 lone pairs); PCl₅ trigonal bipyramidal; SF₆ octahedral. Lone pairs repel more than bonding pairs, squeezing bond angles."
+    },
+    {
+      "heading": "Intermolecular forces",
+      "body": "• London (dispersion) forces: in all molecules; larger molecules have stronger forces.\n• Dipole–dipole: between polar molecules.\n• Hydrogen bonding: H bonded to N, O or F attracted to a lone pair on another N, O or F. It explains water's high boiling point and ice floating.\nSimple molecular substances have low melting points and do not conduct."
+    },
+    {
+      "heading": "Drawing Lewis structures step by step",
+      "body": "1. Count total **valence electrons** (add for negative charge, subtract for positive).\n2. Put the **least electronegative** atom in the centre (never H).\n3. Connect atoms with single bonds (2 electrons each).\n4. Complete octets on outer atoms with lone pairs.\n5. Put leftover electrons on the central atom.\n6. If the central atom lacks an octet, form **double or triple bonds**.\n\nExamples:\n- **CO₂**: 4 + 2×6 = 16 e⁻ → O=C=O (two double bonds, 2 lone pairs on each O).\n- **N₂**: 10 e⁻ → N≡N (triple bond).\n- **NH₃**: 8 e⁻ → 3 N–H bonds + 1 lone pair on N.\n- **H₂O**: 8 e⁻ → 2 O–H bonds + 2 lone pairs.\n\n**Coordinate (dative) bond**: both shared electrons come from one atom: NH₃ + H⁺ → NH₄⁺; H₂O + H⁺ → H₃O⁺.\n\n**Bond strength/length**: triple > double > single in strength; triple bonds are **shortest**."
+    },
+    {
+      "heading": "VSEPR shapes and polarity in practice",
+      "body": "**VSEPR**: electron pairs (bonding and lone) around the central atom repel and get as far apart as possible. Lone pairs repel more than bonding pairs.\n\n- 2 bonding pairs, 0 lone: **linear**, 180° (CO₂, BeCl₂)\n- 3 bonding, 0 lone: **trigonal planar**, 120° (BF₃)\n- 4 bonding, 0 lone: **tetrahedral**, 109.5° (CH₄)\n- 3 bonding, 1 lone: **trigonal pyramidal**, ~107° (NH₃)\n- 2 bonding, 2 lone: **bent (V-shaped)**, ~104.5° (H₂O)\n- 5 bonding: **trigonal bipyramidal** (PCl₅); 6 bonding: **octahedral**, 90° (SF₆)\n\n**Polarity**:\n- A bond is polar if the atoms differ in electronegativity (δ+ and δ−): H–Cl, O–H.\n- A molecule is polar if it has polar bonds **and** an asymmetric shape (dipoles don't cancel): H₂O, NH₃, HCl are polar; **CO₂, CH₄, BF₃, CCl₄ are non-polar** (symmetrical).\n\n**Intermolecular forces** (weakest → strongest): London dispersion < dipole–dipole < **hydrogen bonding** (H bonded to N, O or F). H-bonding explains water's high boiling point (100°C vs H₂S −60°C). Simple molecular substances have low melting/boiling points and don't conduct electricity."
+    },
+    {
+      "heading": "Coordinate bonds, resonance and properties of covalent substances",
+      "body": "**Coordinate (dative) covalent bond**: both shared electrons come from the **same atom** (which has a lone pair) — shown by an arrow from donor to acceptor.\n- **Ammonium ion**: NH₃ donates its lone pair to H⁺ → NH₄⁺ (all four N–H bonds then become identical).\n- **Hydronium ion**: H₂O + H⁺ → H₃O⁺.\n- **Carbon monoxide**: C≡O includes one dative bond from O to C.\n- **Ammonia–boron trifluoride**: NH₃ → BF₃ (boron has an empty orbital).\n- **Complex ions**: water or ammonia ligands donate lone pairs to metal ions — [Cu(H₂O)₆]²⁺.\n\n**Resonance**: when one Lewis structure can't describe the bonding, the real structure is a **hybrid** of several. In the **nitrate ion (NO₃⁻)**, **carbonate ion (CO₃²⁻)**, **ozone (O₃)** and **benzene**, all the equivalent bonds have the same length, between a single and a double bond — the electrons are **delocalised**.\n\n**Simple molecular substances** (H₂O, CO₂, CH₄, I₂, sugar):\n- **Low melting and boiling points** — only weak **intermolecular forces** must be overcome (the strong covalent bonds inside molecules don't break when they melt or boil).\n- **Don't conduct electricity** (no free ions or electrons).\n- Often soluble in non-polar solvents; polar ones (sugar, ethanol) dissolve in water.\n\n**Giant covalent (macromolecular) substances** (diamond, graphite, silicon, SiO₂ — sand and quartz):\n- **Very high melting points** — many strong covalent bonds must break.\n- Hard (diamond) and insoluble; generally non-conductors (graphite is the exception).\n\n**Bond length and strength**: triple > double > single in strength; triple bonds are shortest. C–C 347 kJ/mol (154 pm), C=C 614 kJ/mol (134 pm), C≡C 839 kJ/mol (120 pm). N≡N (945 kJ/mol) is so strong that nitrogen gas is very unreactive — why making ammonia needs the Haber process."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-covalent-bonding-fc1",
+      "front": "Covalent bond",
+      "back": "A shared pair of electrons between two atoms."
+    },
+    {
+      "id": "chemistry-covalent-bonding-fc2",
+      "front": "Coordinate bond",
+      "back": "A covalent bond where one atom supplies both electrons."
+    },
+    {
+      "id": "chemistry-covalent-bonding-fc3",
+      "front": "Shape and angle of CH₄",
+      "back": "Tetrahedral, 109.5°."
+    },
+    {
+      "id": "chemistry-covalent-bonding-fc4",
+      "front": "Shape of NH₃",
+      "back": "Trigonal pyramidal (≈107°)."
+    },
+    {
+      "id": "chemistry-covalent-bonding-fc5",
+      "front": "Shape of H₂O",
+      "back": "Bent (≈104.5°)."
+    },
+    {
+      "id": "chemistry-covalent-bonding-fc6",
+      "front": "Why is CO₂ non-polar?",
+      "back": "It is linear, so the two bond dipoles cancel."
+    },
+    {
+      "id": "chemistry-covalent-bonding-fc7",
+      "front": "Hydrogen bond",
+      "back": "Attraction between H on N/O/F and a lone pair on another N/O/F."
+    },
+    {
+      "id": "chemistry-covalent-bonding-fc8",
+      "front": "Why does water have a high boiling point?",
+      "back": "Hydrogen bonding between molecules."
+    },
+    {
+      "id": "chemistry-covalent-bonding-fc9",
+      "front": "Why CO₂ is non-polar",
+      "back": "Linear and symmetrical; dipoles cancel."
+    },
+    {
+      "id": "chemistry-covalent-bonding-fc10",
+      "front": "Hydrogen bonding requires",
+      "back": "H bonded to N, O or F."
+    }
+  ],
+  "questions": [
+    {
+      "text": "How many shared electron pairs are in a nitrogen molecule N₂?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "C",
+      "explanation": "N≡N is a triple bond.",
+      "id": "chemistry-covalent-bonding-q1"
+    },
+    {
+      "text": "What is the shape of a water molecule?",
+      "options": {
+        "A": "Linear",
+        "B": "Tetrahedral",
+        "C": "Trigonal planar",
+        "D": "Bent"
+      },
+      "answer": "D",
+      "explanation": "Two bonding pairs and two lone pairs give a bent shape.",
+      "id": "chemistry-covalent-bonding-q2"
+    },
+    {
+      "text": "Which molecule is polar?",
+      "options": {
+        "A": "CO₂",
+        "B": "NH₃",
+        "C": "CH₄",
+        "D": "BF₃"
+      },
+      "answer": "B",
+      "explanation": "NH₃ is pyramidal, so its dipoles do not cancel.",
+      "id": "chemistry-covalent-bonding-q3"
+    },
+    {
+      "text": "In NH₄⁺, the fourth N–H bond is a:",
+      "options": {
+        "A": "ionic bond",
+        "B": "metallic bond",
+        "C": "coordinate bond",
+        "D": "hydrogen bond"
+      },
+      "answer": "C",
+      "explanation": "N's lone pair is donated to H⁺.",
+      "id": "chemistry-covalent-bonding-q4"
+    },
+    {
+      "text": "Which compound has hydrogen bonding between its molecules?",
+      "options": {
+        "A": "CH₄",
+        "B": "HF",
+        "C": "HCl",
+        "D": "H₂S"
+      },
+      "answer": "B",
+      "explanation": "H is bonded to F.",
+      "id": "chemistry-covalent-bonding-q5"
+    },
+    {
+      "text": "The bond angle in BF₃ is:",
+      "options": {
+        "A": "90°",
+        "B": "109.5°",
+        "C": "180°",
+        "D": "120°"
+      },
+      "answer": "D",
+      "explanation": "Three bonding pairs, no lone pairs: trigonal planar.",
+      "id": "chemistry-covalent-bonding-q6"
+    },
+    {
+      "text": "The shape of methane (CH₄) is:",
+      "options": {
+        "A": "linear",
+        "B": "trigonal planar",
+        "C": "tetrahedral",
+        "D": "bent"
+      },
+      "answer": "C",
+      "explanation": "4 bonding pairs.",
+      "id": "chemistry-covalent-bonding-q7"
+    },
+    {
+      "text": "The bond in N₂ is a:",
+      "options": {
+        "A": "single bond",
+        "B": "double bond",
+        "C": "ionic bond",
+        "D": "triple bond"
+      },
+      "answer": "D",
+      "explanation": "N≡N.",
+      "id": "chemistry-covalent-bonding-q8"
+    },
+    {
+      "text": "NH₄⁺ contains a:",
+      "options": {
+        "A": "metallic bond",
+        "B": "ionic bond only",
+        "C": "coordinate bond",
+        "D": "hydrogen bond"
+      },
+      "answer": "C",
+      "explanation": "Dative.",
+      "id": "chemistry-covalent-bonding-q9"
+    },
+    {
+      "text": "Water has a much higher boiling point than H₂S because of:",
+      "options": {
+        "A": "London forces",
+        "B": "ionic bonding",
+        "C": "metallic bonding",
+        "D": "hydrogen bonding"
+      },
+      "answer": "D",
+      "explanation": "H-bonds.",
+      "id": "chemistry-covalent-bonding-q10"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q11",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q2.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q13.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q16.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q17.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q19.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q20.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q21.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q25.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q26.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q27.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q28.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q31.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q23",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q32.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q24",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q33.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q25",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q35.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q26",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q37.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q27",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q38.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q28",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q39.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q29",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q41.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q30",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q42.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q31",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q43.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q32",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q44.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q33",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q45.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q34",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q47.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q35",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q48.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q36",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q49.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q37",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q50.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q38",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q51.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q39",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q52.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q40",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q54.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q41",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q55.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q42",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q76.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q43",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q77.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q44",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q80.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q45",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q82.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q46",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q93.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q47",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q95.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q48",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit2-worksheet-q97.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 2 Worksheet: Chemical Bonding & Structure (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q49",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q90.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q50",
+      "text": "Which of the following molecules is correctly matched with its geometry?",
+      "options": {
+        "A": "IF₅ – trigonal pyramidal",
+        "B": "PCl₃ – trigonal bipyramidal",
+        "C": "BrF₃ – T-shape",
+        "D": "SF₄ – square pyramidal"
+      },
+      "answer": "C",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q51",
+      "text": "The electron set geometries of NH3 and H2O molecules are distorted tetrahedral but bond angle in water is less than that of ammonia. Why?",
+      "options": {
+        "A": "LP-LP of H2O repeal strongly than LP-BP of NH3 does",
+        "B": "LP-BP of H2O repeal strongly than LP-BP of NH3 does",
+        "C": "Generally lone pair-lone pair repulsion is weaker than lone pair-bond pair repulsion",
+        "D": "H2O is polar and NH3 is non-polar"
+      },
+      "answer": "A",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q52",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-model-2017-oeb-q17.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q53",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-model-2017-oeb-q19.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q54",
+      "text": "Which of the following statements is true about nonpolar covalent molecules?",
+      "options": {
+        "A": "They share electrons unequally",
+        "B": "They are always asymmetrical",
+        "C": "They dissolve easily in water",
+        "D": "They share electrons equally"
+      },
+      "answer": "D",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-covalent-bonding-q55",
+      "text": "A student needs to determine which compound has the highest boiling point from the given compounds: H₂S, CO₂, NH₃, or CH₄. Based on your understanding of intermolecular force, which option would you recommend and why?",
+      "options": {
+        "A": "H₂S, because it has the weakest London dispersion forces.",
+        "B": "CO₂, because it has dipole-dipole interactions.",
+        "C": "NH₃, because it forms strong hydrogen bonds.",
+        "D": "CH₄, because it has stronger dipole-dipole forces."
+      },
+      "answer": "C",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

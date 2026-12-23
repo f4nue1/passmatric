@@ -1,0 +1,239 @@
+{
+  "id": "mathematics-vector-basics",
+  "summary": "Scalars and vectors, representing vectors (arrows, components, column form), magnitude and direction, unit vectors and equal vectors.",
+  "keyPoints": [
+    "A scalar has magnitude only; a vector has magnitude and direction.",
+    "A vector can be written as an arrow AB, in component form (a, b) or ai + bj.",
+    "Magnitude |v| = √(a² + b²); direction angle θ with tan θ = b/a.",
+    "A unit vector has magnitude 1: û = v/|v|; i = (1, 0), j = (0, 1).",
+    "Equal vectors have the same magnitude and direction; the zero vector has magnitude 0."
+  ],
+  "notes": [
+    {
+      "heading": "From points",
+      "body": "Vector AB from A(x₁, y₁) to B(x₂, y₂) is (x₂ − x₁, y₂ − y₁). AB = −BA."
+    },
+    {
+      "heading": "Examples",
+      "body": "v = (3, −4): |v| = 5, unit vector (3/5, −4/5).\nVector with magnitude 10 and direction 30°: (10 cos 30°, 10 sin 30°) = (5√3, 5)."
+    },
+    {
+      "heading": "Vectors and scalars",
+      "body": "- **Scalar**: magnitude only (mass, temperature, speed, distance).\n- **Vector**: magnitude **and** direction (displacement, velocity, force, acceleration).\n\nNotation: **a**, a⃗, AB⃗, or column/component form (3, 4) = 3**i** + 4**j**.\n- **Magnitude**: |(x, y)| = √(x² + y²); in 3D |(x, y, z)| = √(x² + y² + z²).\n- **Unit vector** in the direction of **a**: **a**/|**a**|. Standard unit vectors: **i** = (1, 0), **j** = (0, 1) (and **k** in 3D).\n- **Direction angle**: tan θ = y/x.\n\n**Position vector** of point P(x, y) is OP⃗ = (x, y)."
+    },
+    {
+      "heading": "Vectors from points",
+      "body": "AB⃗ = OB⃗ − OA⃗ = (x_B − x_A, y_B − y_A).\n\nExample: A(1, 2), B(4, 6): AB⃗ = (3, 4), |AB⃗| = **5**, unit vector (3/5, 4/5).\n\n- **Equal vectors**: same magnitude and direction.\n- **Negative vector**: −**a** has the same magnitude, opposite direction. BA⃗ = −AB⃗.\n- **Zero vector**: magnitude 0.\n- **Midpoint** M of AB: OM⃗ = ½(OA⃗ + OB⃗)."
+    },
+    {
+      "heading": "Representing vectors and magnitude",
+      "body": "A **vector** has both **magnitude** (size) and **direction**; a **scalar** has magnitude only. Vectors in physics include displacement, velocity, force; scalars include mass, time, temperature.\n\n**Notation**: AB→ (from A to B), bold **a**, or underlined a. As a column vector (x over y), or in component form xi + yj, or as an ordered pair ⟨x, y⟩.\n\n**From two points**: AB→ = B − A. A(1, 3), B(5, 6) → AB→ = (4, 3). Note BA→ = −AB→ = (−4, −3).\n\n**Magnitude**: |(x, y)| = √(x² + y²). |(4, 3)| = **5**. In 3D: |(x, y, z)| = √(x² + y² + z²); |(2, −1, 2)| = 3.\n\n**Direction** (2D): the angle θ with the positive x-axis, where tan θ = y/x (check the quadrant). For (−3, 3): tan θ = −1 and the vector is in quadrant II → θ = **135°**.\n\n**From magnitude and direction**: a vector of length 10 at 30°: (10 cos 30°, 10 sin 30°) = (5√3, 5).\n\n**Unit vectors**: length 1. The unit vector in the direction of v is **v/|v|**. For (3, −4): (3/5, −4/5). Standard unit vectors: i = (1, 0), j = (0, 1), and k = (0, 0, 1) in 3D.\n\n**Special vectors**: zero vector 0 (no direction); equal vectors (same magnitude and direction, regardless of position); negative vector (same magnitude, opposite direction); position vector OP→ (from the origin to P)."
+    },
+    {
+      "heading": "Equality, parallel vectors and applications",
+      "body": "**Equal vectors**: (a, b) = (c, d) ⟺ a = c and b = d. If (2x − 1, 3) = (5, y + 1) then x = 3, y = 2.\n\n**Parallel vectors**: u ∥ v if u = kv for some scalar k (k > 0 same direction; k < 0 opposite).\n- (6, −9) = 3(2, −3), so they are parallel.\n- Find t if (t, 4) ∥ (3, 6): t/3 = 4/6 → t = 2.\n\n**Vector along a direction with given length**: a vector of length 15 in the direction of (3, 4) is 15 × (3/5, 4/5) = **(9, 12)**.\n\n**Geometry with vectors**: ABCD is a parallelogram ⟺ AB→ = DC→. With A(1, 1), B(4, 2), C(6, 5), D = C − AB→ = (6, 5) − (3, 1) = **(3, 4)**.\n\n**Resultant displacement**: walking 3 km east then 4 km north is (3, 0) + (0, 4) = (3, 4) → 5 km at bearing 036.9° (tan⁻¹(3/4) east of north).\n\n**Forces**: two forces (3, 4) N and (5, −10) N acting on a point give a resultant (8, −6) N of magnitude **10 N**. The force needed to balance them (equilibrant) is (−8, 6) N.\n\n**Velocity**: a plane heading north at 200 km/h with a wind blowing east at 50 km/h has ground velocity (50, 200) → speed √(2 500 + 40 000) ≈ **206 km/h**, direction ≈ 14° east of north.\n\n**Exam tips**: always subtract **end − start** for AB→; a vector's magnitude is never negative; when asked for direction, give the angle and its reference (from the x-axis or as a bearing)."
+    }
+  ],
+  "examples": [
+    {
+      "question": "Find the magnitude and unit vector of v = −6i + 8j.",
+      "solution": "|v| = √(36 + 64) = 10. Unit vector = (−0.6, 0.8)."
+    },
+    {
+      "question": "P(2, −1, 3) and Q(5, 3, 3). Find PQ⃗ and |PQ⃗|.",
+      "solution": "PQ⃗ = (3, 4, 0). |PQ⃗| = √(9 + 16 + 0) = 5."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-vector-basics-fc1",
+      "front": "Scalar",
+      "back": "Quantity with magnitude only."
+    },
+    {
+      "id": "mathematics-vector-basics-fc2",
+      "front": "Vector",
+      "back": "Quantity with magnitude and direction."
+    },
+    {
+      "id": "mathematics-vector-basics-fc3",
+      "front": "Magnitude of (a, b)",
+      "back": "√(a² + b²)."
+    },
+    {
+      "id": "mathematics-vector-basics-fc4",
+      "front": "Unit vector",
+      "back": "A vector of magnitude 1."
+    },
+    {
+      "id": "mathematics-vector-basics-fc5",
+      "front": "Unit vector in direction v",
+      "back": "v/|v|."
+    },
+    {
+      "id": "mathematics-vector-basics-fc6",
+      "front": "Vector AB from coordinates",
+      "back": "(x₂ − x₁, y₂ − y₁)."
+    },
+    {
+      "id": "mathematics-vector-basics-fc7",
+      "front": "i and j",
+      "back": "Unit vectors along the x- and y-axes."
+    },
+    {
+      "id": "mathematics-vector-basics-fc8",
+      "front": "Vector vs scalar",
+      "back": "Vector has magnitude and direction."
+    },
+    {
+      "id": "mathematics-vector-basics-fc9",
+      "front": "|(x, y)|",
+      "back": "√(x² + y²)."
+    },
+    {
+      "id": "mathematics-vector-basics-fc10",
+      "front": "Unit vector of a",
+      "back": "a/|a|."
+    },
+    {
+      "id": "mathematics-vector-basics-fc11",
+      "front": "AB⃗ from position vectors",
+      "back": "OB⃗ − OA⃗."
+    }
+  ],
+  "questions": [
+    {
+      "text": "The magnitude of (−5, 12) is:",
+      "options": {
+        "A": "17",
+        "B": "7",
+        "C": "13",
+        "D": "√119"
+      },
+      "answer": "C",
+      "explanation": "√(25 + 144).",
+      "id": "mathematics-vector-basics-q1"
+    },
+    {
+      "text": "A(1, 2), B(4, 6). Vector AB =",
+      "options": {
+        "A": "(5, 8)",
+        "B": "(−3, −4)",
+        "C": "(4, 6)",
+        "D": "(3, 4)"
+      },
+      "answer": "D",
+      "explanation": "(4 − 1, 6 − 2).",
+      "id": "mathematics-vector-basics-q2"
+    },
+    {
+      "text": "The unit vector in the direction of (6, 8) is:",
+      "options": {
+        "A": "(6, 8)",
+        "B": "(0.6, 0.8)",
+        "C": "(3, 4)",
+        "D": "(0.8, 0.6)"
+      },
+      "answer": "B",
+      "explanation": "Divide by 10.",
+      "id": "mathematics-vector-basics-q3"
+    },
+    {
+      "text": "Which is a vector quantity?",
+      "options": {
+        "A": "Velocity",
+        "B": "Mass",
+        "C": "Temperature",
+        "D": "Time"
+      },
+      "answer": "A",
+      "explanation": "It has direction.",
+      "id": "mathematics-vector-basics-q4"
+    },
+    {
+      "text": "If (2x, 3) = (8, y + 1), then x + y =",
+      "options": {
+        "A": "4",
+        "B": "2",
+        "C": "6",
+        "D": "7"
+      },
+      "answer": "C",
+      "explanation": "x = 4, y = 2.",
+      "id": "mathematics-vector-basics-q5"
+    },
+    {
+      "text": "Which is a vector?",
+      "options": {
+        "A": "Speed",
+        "B": "Mass",
+        "C": "Velocity",
+        "D": "Temperature"
+      },
+      "answer": "C",
+      "explanation": "Has direction.",
+      "id": "mathematics-vector-basics-q6"
+    },
+    {
+      "text": "|(5, 12)| =",
+      "options": {
+        "A": "17",
+        "B": "13",
+        "C": "7",
+        "D": "169"
+      },
+      "answer": "B",
+      "explanation": "√169.",
+      "id": "mathematics-vector-basics-q7"
+    },
+    {
+      "text": "A(2, 3), B(5, 7). AB⃗ =",
+      "options": {
+        "A": "(7, 10)",
+        "B": "(−3, −4)",
+        "C": "(3, 10)",
+        "D": "(3, 4)"
+      },
+      "answer": "D",
+      "explanation": "B − A.",
+      "id": "mathematics-vector-basics-q8"
+    },
+    {
+      "text": "The unit vector of (0, −4) is:",
+      "options": {
+        "A": "(0, 1)",
+        "B": "(0, −4)",
+        "C": "(0, −1)",
+        "D": "(−1, 0)"
+      },
+      "answer": "C",
+      "explanation": "Divide by 4.",
+      "id": "mathematics-vector-basics-q9"
+    },
+    {
+      "text": "|(1, 2, 2)| =",
+      "options": {
+        "A": "3",
+        "B": "5",
+        "C": "√5",
+        "D": "9"
+      },
+      "answer": "A",
+      "explanation": "√9.",
+      "id": "mathematics-vector-basics-q10"
+    },
+    {
+      "id": "mathematics-vector-basics-q11",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q36.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    }
+  ]
+}

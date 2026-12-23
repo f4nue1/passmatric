@@ -1,0 +1,253 @@
+{
+  "note": "Made by tools/check-content.py. Don't edit by hand: run the script after changing content.",
+  "subtopics": {
+    "mathematics-set-notation": {
+      "flashcards": 9,
+      "questions": 22
+    },
+    "mathematics-set-operations": {
+      "flashcards": 10,
+      "questions": 24
+    },
+    "mathematics-rational-numbers": {
+      "flashcards": 11,
+      "questions": 19
+    },
+    "mathematics-real-numbers": {
+      "flashcards": 10,
+      "questions": 17
+    },
+    "mathematics-linear-equations": {
+      "flashcards": 10,
+      "questions": 11
+    },
+    "mathematics-nonlinear-equations": {
+      "flashcards": 8,
+      "questions": 16
+    },
+    "mathematics-linear-inequalities": {
+      "flashcards": 9,
+      "questions": 14
+    },
+    "mathematics-other-inequalities": {
+      "flashcards": 10,
+      "questions": 15
+    },
+    "mathematics-relations": {
+      "flashcards": 9,
+      "questions": 17
+    },
+    "mathematics-functions": {
+      "flashcards": 9,
+      "questions": 23
+    },
+    "mathematics-composition-inverse": {
+      "flashcards": 9,
+      "questions": 12
+    },
+    "mathematics-polynomial-operations": {
+      "flashcards": 9,
+      "questions": 19
+    },
+    "mathematics-polynomial-theorems": {
+      "flashcards": 8,
+      "questions": 22
+    },
+    "mathematics-polynomial-graphs": {
+      "flashcards": 9,
+      "questions": 18
+    },
+    "mathematics-rational-expressions": {
+      "flashcards": 8,
+      "questions": 10
+    },
+    "mathematics-rational-equations": {
+      "flashcards": 8,
+      "questions": 11
+    },
+    "mathematics-rational-graphs": {
+      "flashcards": 10,
+      "questions": 11
+    },
+    "mathematics-exponents-logs": {
+      "flashcards": 9,
+      "questions": 29
+    },
+    "mathematics-exp-log-graphs": {
+      "flashcards": 11,
+      "questions": 16
+    },
+    "mathematics-exp-log-equations": {
+      "flashcards": 9,
+      "questions": 19
+    },
+    "mathematics-trig-ratios": {
+      "flashcards": 11,
+      "questions": 49
+    },
+    "mathematics-radians": {
+      "flashcards": 11,
+      "questions": 12
+    },
+    "mathematics-trig-functions": {
+      "flashcards": 10,
+      "questions": 23
+    },
+    "mathematics-trig-identities": {
+      "flashcards": 9,
+      "questions": 17
+    },
+    "mathematics-polygons": {
+      "flashcards": 8,
+      "questions": 31
+    },
+    "mathematics-similarity": {
+      "flashcards": 8,
+      "questions": 19
+    },
+    "mathematics-similar-areas": {
+      "flashcards": 9,
+      "questions": 11
+    },
+    "mathematics-circle-properties": {
+      "flashcards": 9,
+      "questions": 13
+    },
+    "mathematics-arcs-sectors": {
+      "flashcards": 8,
+      "questions": 12
+    },
+    "mathematics-circle-theorems": {
+      "flashcards": 9,
+      "questions": 13
+    },
+    "mathematics-prisms-pyramids": {
+      "flashcards": 8,
+      "questions": 23
+    },
+    "mathematics-frustums-composite": {
+      "flashcards": 7,
+      "questions": 19
+    },
+    "mathematics-distance-division": {
+      "flashcards": 7,
+      "questions": 17
+    },
+    "mathematics-lines": {
+      "flashcards": 9,
+      "questions": 20
+    },
+    "mathematics-circle-equations": {
+      "flashcards": 9,
+      "questions": 10
+    },
+    "mathematics-vector-basics": {
+      "flashcards": 11,
+      "questions": 11
+    },
+    "mathematics-vector-operations": {
+      "flashcards": 9,
+      "questions": 15
+    },
+    "mathematics-vector-products": {
+      "flashcards": 9,
+      "questions": 13
+    },
+    "mathematics-translation-reflection": {
+      "flashcards": 7,
+      "questions": 14
+    },
+    "mathematics-rotation": {
+      "flashcards": 6,
+      "questions": 10
+    },
+    "mathematics-matrix-basics": {
+      "flashcards": 10,
+      "questions": 10
+    },
+    "mathematics-matrix-systems": {
+      "flashcards": 10,
+      "questions": 12
+    },
+    "mathematics-matrix-inverse": {
+      "flashcards": 9,
+      "questions": 11
+    },
+    "mathematics-determinants": {
+      "flashcards": 10,
+      "questions": 11
+    },
+    "mathematics-cramers-rule": {
+      "flashcards": 9,
+      "questions": 10
+    },
+    "mathematics-sequences": {
+      "flashcards": 11,
+      "questions": 47
+    },
+    "mathematics-series": {
+      "flashcards": 10,
+      "questions": 51
+    },
+    "mathematics-sequence-applications": {
+      "flashcards": 5,
+      "questions": 17
+    },
+    "mathematics-derivatives": {
+      "flashcards": 9,
+      "questions": 20
+    },
+    "mathematics-derivative-applications": {
+      "flashcards": 11,
+      "questions": 27
+    },
+    "mathematics-integration": {
+      "flashcards": 9,
+      "questions": 24
+    },
+    "mathematics-statistical-data": {
+      "flashcards": 9,
+      "questions": 14
+    },
+    "mathematics-grouped-data": {
+      "flashcards": 10,
+      "questions": 10
+    },
+    "mathematics-central-tendency": {
+      "flashcards": 10,
+      "questions": 23
+    },
+    "mathematics-dispersion": {
+      "flashcards": 10,
+      "questions": 34
+    },
+    "mathematics-frequency-curves-sampling": {
+      "flashcards": 12,
+      "questions": 18
+    },
+    "mathematics-counting": {
+      "flashcards": 11,
+      "questions": 15
+    },
+    "mathematics-binomial-theorem": {
+      "flashcards": 6,
+      "questions": 12
+    },
+    "mathematics-probability": {
+      "flashcards": 9,
+      "questions": 21
+    },
+    "mathematics-linear-programming": {
+      "flashcards": 7,
+      "questions": 11
+    },
+    "mathematics-business-basics": {
+      "flashcards": 11,
+      "questions": 12
+    },
+    "mathematics-saving-tax": {
+      "flashcards": 10,
+      "questions": 12
+    }
+  }
+}

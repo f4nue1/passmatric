@@ -1,0 +1,279 @@
+{
+  "id": "economics-development",
+  "summary": "Economic development: meaning, difference from growth, productivity, indicators, the Human Development Index (HDI), and the capability approach.",
+  "keyPoints": [
+    "Economic development is a broad improvement in living standards: income, health, education, freedom and reduced poverty.",
+    "Growth is quantitative (more output); development is qualitative and structural.",
+    "Productivity (output per worker) is key to raising living standards.",
+    "The HDI (UNDP) combines health (life expectancy), education (mean and expected years of schooling) and income (GNI per capita, PPP); it ranges from 0 to 1.",
+    "Amartya Sen's capability approach sees development as expanding people's freedoms and capabilities."
+  ],
+  "notes": [
+    {
+      "heading": "Characteristics of developing countries",
+      "body": "Low income, high population growth, dependence on agriculture, low productivity, poor infrastructure, high unemployment, dependence on primary exports."
+    },
+    {
+      "heading": "Ethiopia's HDI",
+      "body": "Ethiopia is in the 'low human development' category, though its HDI has improved strongly since 2000 thanks to gains in health and education."
+    },
+    {
+      "heading": "Indicators of development",
+      "body": "**Economic**: GDP/GNI per capita (PPP), share of agriculture vs industry, productivity, poverty rate.\n**Social**: life expectancy, infant and maternal mortality, literacy, school enrolment, access to clean water and electricity, doctors per 1000 people.\n**Composite**: HDI, Multidimensional Poverty Index, Gender Inequality Index.\n\n**PPP (purchasing power parity)** adjusts incomes for differences in the cost of living, so comparisons between countries are fairer."
+    },
+    {
+      "heading": "HDI calculation (simplified)",
+      "body": "Each dimension index = (actual − minimum) ÷ (maximum − minimum).\n- Health: life expectancy (min 20, max 85 years).\n- Education: mean years of schooling (max 15) and expected years (max 18).\n- Income: log of GNI per capita (min 100, max 75 000 USD PPP).\n\nHDI = geometric mean of the three indices.\n\nCategories: very high (≥ 0.800), high (0.700–0.799), medium (0.550–0.699), **low (< 0.550)**. Ethiopia's HDI is around **0.49** (low), up from about 0.29 in 2000."
+    },
+    {
+      "heading": "Obstacles to development and strategies",
+      "body": "Obstacles:\n- low saving and investment, vicious circle of poverty\n- rapid population growth\n- poor infrastructure and limited electricity\n- low human capital (education, health)\n- dependence on primary exports and fluctuating prices\n- debt burden, conflict and weak institutions\n- climate shocks\n\nStrategies: agricultural transformation, industrialisation (import substitution or export-led), investment in human capital, infrastructure, good governance, regional integration, attracting FDI, diversification."
+    },
+    {
+      "heading": "Meaning of development and theories of development",
+      "body": "**Economic development** is a **multidimensional** process that improves people's **living standards and well-being** — not only higher income, but also better **health, education, nutrition, housing, employment, equality, freedom, and environmental quality**, together with **structural change** (moving labour from low-productivity agriculture to industry and services).\n- **Amartya Sen** (Nobel 1998) defined development as **expanding people's freedoms and capabilities** — the real opportunities people have to live the lives they value.\n- **Dudley Seers** asked three questions: what has happened to **poverty**, **unemployment** and **inequality**? If all three have declined, there has been development.\n- **Michael Todaro**: development has three core values — **sustenance** (meeting basic needs), **self-esteem** (dignity) and **freedom** (from servitude and with more choices).\n\n**Theories of development**:\n- **Rostow's stages of economic growth** (1960): (1) traditional society, (2) preconditions for take-off, (3) **take-off** (rapid industrialisation with investment above about 10% of national income), (4) drive to maturity, (5) age of high mass consumption. *Criticism*: assumes all countries follow the Western path; ignores external constraints.\n- **Lewis dual-sector model** (Arthur Lewis, Nobel 1979): developing economies have a traditional **subsistence agricultural sector** with surplus labour and a modern **industrial sector**; development occurs as labour moves to industry, where profits are reinvested. Relevant to Ethiopia's strategy of moving labour into manufacturing.\n- **Harrod–Domar model**: growth rate = **saving rate ÷ capital–output ratio** — more saving and investment produce faster growth; explains why poor countries seek foreign capital.\n- **Dependency theory** (Prebisch, Frank): underdevelopment results from the unequal relationship between rich 'core' countries and poor 'periphery' countries that export primary goods — recommended import substitution and self-reliance.\n- **Neoclassical / market-friendly approaches** (Washington Consensus, 1980s–1990s): liberalisation, privatisation, macroeconomic stability.\n- **Developmental state** (East Asian model): a strong, capable state guides investment and industrialisation while working with the private sector — adopted by Ethiopia from the 2000s.\n- **Sustainable development**: meeting present needs without compromising future generations."
+    },
+    {
+      "heading": "Development gaps and Ethiopia's development profile",
+      "body": "**Classification of countries** (World Bank, by **GNI per capita**): **low-income**, **lower-middle-income**, **upper-middle-income** and **high-income** countries (thresholds are revised every year). Ethiopia has long been classified as a **low-income** country and aims to reach **lower-middle-income** status. The UN also lists **Least Developed Countries (LDCs)** — Ethiopia is one.\n\n**Human Development Index (HDI)** — published by the **UNDP** since 1990 (designed by Mahbub ul Haq and Amartya Sen). It combines:\n1. **Health** — life expectancy at birth.\n2. **Education** — mean years of schooling (adults) and expected years of schooling (children).\n3. **Standard of living** — GNI per capita (PPP, using a logarithm).\n- HDI ranges from 0 to 1; categories: very high, high, medium, low. Ethiopia's HDI is in the **low** category (roughly **0.49** in recent reports), though it has risen substantially since 2000 thanks to gains in life expectancy and schooling.\n\n**Other development indicators**: infant and child mortality, maternal mortality, literacy rates, access to clean water and sanitation, electricity access, calorie intake, doctors per population, gender inequality (GII), the **Multidimensional Poverty Index (MPI)**, and the share of the labour force in agriculture.\n\n**Ethiopia's progress (2000s–2020s)**:\n- **Life expectancy** rose from about 52 years (2000) to about 65–67 years.\n- **Under-five mortality** fell by more than half; Ethiopia achieved the **MDG target on child mortality** early.\n- **Primary school enrolment** increased dramatically; the number of universities grew from 2 to about 50.\n- **Electricity and road access** expanded; poverty declined.\n\n**Remaining challenges**:\n- **Low productivity agriculture** still employs most of the labour force.\n- **Rapid population growth** and youth unemployment.\n- **Low levels of industrialisation**; dependence on a few exports.\n- **Infrastructure gaps**, especially in rural areas; limited electricity access for many rural households.\n- **Conflict and displacement**, **climate shocks**, **macroeconomic instability** (inflation, debt, foreign exchange shortages).\n- **Gender inequality** and regional disparities."
+    }
+  ],
+  "examples": [
+    {
+      "question": "A country has life expectancy 65 years. Using min 20 and max 85, find the health index.",
+      "solution": "Health index = (65 − 20)/(85 − 20) = 45/65 ≈ 0.69."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "economics-development-fc1",
+      "front": "Economic development",
+      "back": "Broad improvement in welfare and structure."
+    },
+    {
+      "id": "economics-development-fc2",
+      "front": "Difference between growth and development",
+      "back": "Growth is quantitative; development is qualitative."
+    },
+    {
+      "id": "economics-development-fc3",
+      "front": "HDI components",
+      "back": "Health, education, income."
+    },
+    {
+      "id": "economics-development-fc4",
+      "front": "Who publishes the HDI?",
+      "back": "UNDP."
+    },
+    {
+      "id": "economics-development-fc5",
+      "front": "HDI range",
+      "back": "0 to 1."
+    },
+    {
+      "id": "economics-development-fc6",
+      "front": "Capability approach",
+      "back": "Amartya Sen: development as freedom."
+    },
+    {
+      "id": "economics-development-fc7",
+      "front": "Productivity",
+      "back": "Output per unit of input (e.g. per worker)."
+    },
+    {
+      "id": "economics-development-fc8",
+      "front": "PPP",
+      "back": "Purchasing power parity — adjusts for cost-of-living differences."
+    },
+    {
+      "id": "economics-development-fc9",
+      "front": "Low HDI threshold",
+      "back": "Below 0.550."
+    },
+    {
+      "id": "economics-development-fc10",
+      "front": "Ethiopia's HDI (approximately)",
+      "back": "About 0.49 — low human development."
+    },
+    {
+      "id": "economics-development-fc11",
+      "front": "Export-led industrialisation",
+      "back": "Growth strategy based on manufacturing for export."
+    },
+    {
+      "id": "economics-development-fc12",
+      "front": "Import substitution",
+      "back": "Producing at home goods that were previously imported."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which is NOT an HDI component?",
+      "options": {
+        "A": "Life expectancy",
+        "B": "Military spending",
+        "C": "Education",
+        "D": "GNI per capita"
+      },
+      "answer": "B",
+      "explanation": "Not in HDI.",
+      "id": "economics-development-q1"
+    },
+    {
+      "text": "The HDI is published by:",
+      "options": {
+        "A": "the IMF",
+        "B": "the World Bank",
+        "C": "UNDP",
+        "D": "WTO"
+      },
+      "answer": "C",
+      "explanation": "UNDP.",
+      "id": "economics-development-q2"
+    },
+    {
+      "text": "The capability approach was developed by:",
+      "options": {
+        "A": "Amartya Sen",
+        "B": "Adam Smith",
+        "C": "Keynes",
+        "D": "Ricardo"
+      },
+      "answer": "A",
+      "explanation": "Sen.",
+      "id": "economics-development-q3"
+    },
+    {
+      "text": "Development differs from growth because it:",
+      "options": {
+        "A": "only measures output",
+        "B": "ignores health",
+        "C": "is always faster",
+        "D": "includes improvements in welfare and structure"
+      },
+      "answer": "D",
+      "explanation": "Broader.",
+      "id": "economics-development-q4"
+    },
+    {
+      "text": "A characteristic of developing countries is:",
+      "options": {
+        "A": "dependence on agriculture",
+        "B": "high productivity",
+        "C": "low population growth",
+        "D": "advanced industry"
+      },
+      "answer": "A",
+      "explanation": "Agriculture.",
+      "id": "economics-development-q5"
+    },
+    {
+      "text": "Life expectancy 72 (min 20, max 85). The health index is:",
+      "options": {
+        "A": "0.85",
+        "B": "0.80",
+        "C": "0.72",
+        "D": "0.52"
+      },
+      "answer": "B",
+      "explanation": "52/65.",
+      "id": "economics-development-q6"
+    },
+    {
+      "text": "An HDI of 0.49 is classified as:",
+      "options": {
+        "A": "low",
+        "B": "very high",
+        "C": "high",
+        "D": "medium"
+      },
+      "answer": "A",
+      "explanation": "<0.55.",
+      "id": "economics-development-q7"
+    },
+    {
+      "text": "Which is a social indicator of development?",
+      "options": {
+        "A": "GDP",
+        "B": "Exchange rate",
+        "C": "Interest rate",
+        "D": "Infant mortality rate"
+      },
+      "answer": "D",
+      "explanation": "Social.",
+      "id": "economics-development-q8"
+    },
+    {
+      "text": "Producing locally goods that used to be imported is:",
+      "options": {
+        "A": "export promotion",
+        "B": "dumping",
+        "C": "import substitution",
+        "D": "devaluation"
+      },
+      "answer": "C",
+      "explanation": "ISI.",
+      "id": "economics-development-q9"
+    },
+    {
+      "text": "PPP is used to:",
+      "options": {
+        "A": "measure inflation",
+        "B": "set tariffs",
+        "C": "compare incomes adjusting for cost of living",
+        "D": "calculate taxes"
+      },
+      "answer": "C",
+      "explanation": "Fair comparison.",
+      "id": "economics-development-q10"
+    },
+    {
+      "id": "economics-development-q11",
+      "text": "Which of the following are the components of the Human Development Index (HDI)?",
+      "options": {
+        "A": "Life expectancy, education and income",
+        "B": "Military spending and exports",
+        "C": "Stock market size and inflation",
+        "D": "Population and land area"
+      },
+      "answer": "A",
+      "explanation": "The HDI combines health, education and living standards."
+    },
+    {
+      "id": "economics-development-q12",
+      "text": "Which of the following is a common feature of developing countries?",
+      "options": {
+        "A": "High income per person",
+        "B": "Very low population growth",
+        "C": "A high share of employment in agriculture",
+        "D": "Exports mostly of advanced services"
+      },
+      "answer": "C",
+      "explanation": "Developing economies usually have most people working in agriculture."
+    },
+    {
+      "id": "economics-development-q13",
+      "text": "''Economic Development'' is different from ''Economic growth'', because development takes into account:",
+      "options": {
+        "A": "Inter-temporal shifts in production possibility curves.",
+        "B": "Output per unit of capital",
+        "C": "Income distribution",
+        "D": "Efficiency gains resulting from the use of new capital"
+      },
+      "answer": "C",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-development-q14",
+      "text": "In Sen's capability approach, what matters for determining poverty?",
+      "options": {
+        "A": "Only the amount of income a person has.",
+        "B": "The amount of resources available in society.",
+        "C": "The number of commodities a person consumes.",
+        "D": "The person's ability to achieve a set of functioning's."
+      },
+      "answer": "D",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

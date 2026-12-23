@@ -1,0 +1,393 @@
+{
+  "id": "physics-calorimetry",
+  "summary": "Specific heat capacity, latent heat and heat exchange: measuring how much heat it takes to warm or melt things.",
+  "keyPoints": [
+    "Heat to change temperature: Q = mcΔT, where c is the specific heat capacity (J/kg·K).",
+    "Water has a very high specific heat capacity, about 4200 J/kg·K.",
+    "Latent heat is absorbed or released during a change of state at constant temperature: Q = mL.",
+    "In a mixture with no heat loss: heat lost by hot bodies = heat gained by cold bodies.",
+    "Evaporation causes cooling; it is faster with higher temperature, larger surface area, wind and dry air."
+  ],
+  "notes": [
+    {
+      "heading": "Specific heat capacity",
+      "body": "c is the energy needed to raise 1 kg of a substance by 1 K. Heat capacity C = mc is for the whole object.\nExample: heating 2 kg of water from 20 °C to 70 °C needs Q = 2 × 4200 × 50 = 420 000 J.\n\nBecause water has a high c, the sea warms and cools slowly, giving coastal places a mild climate, and water is used in car radiators."
+    },
+    {
+      "heading": "Latent heat",
+      "body": "During melting or boiling the temperature stays constant; the energy breaks the bonds between particles.\n• Specific latent heat of fusion of ice ≈ 3.34 × 10⁵ J/kg.\n• Specific latent heat of vaporisation of water ≈ 2.26 × 10⁶ J/kg.\nSteam burns are worse than boiling-water burns because steam releases its latent heat as it condenses on the skin."
+    },
+    {
+      "heading": "Method of mixtures",
+      "body": "Heat lost = heat gained: m₁c₁(T₁ − T) = m₂c₂(T − T₂), where T is the final temperature.\nExample: 1 kg of water at 80 °C mixed with 1 kg at 20 °C gives 50 °C."
+    },
+    {
+      "heading": "Evaporation and boiling",
+      "body": "Evaporation happens at the surface at any temperature and cools the liquid (the fastest molecules escape). Boiling happens throughout the liquid at a fixed temperature that depends on pressure. Sweating, clay water pots (insira) and refrigerators all use evaporative cooling."
+    },
+    {
+      "heading": "Heat calculations step by step",
+      "body": "**Sensible heat** (temperature change): **Q = mcΔT**. Specific heat capacity c: water **4 200 J/kg·°C**; ice 2 100; aluminium 900; iron 450; copper 390; lead 130.\n- Water's high c means it heats and cools slowly — used in car radiators and hot-water bottles, and it moderates climates near lakes and seas.\n\n**Heat capacity** C = mc (J/°C) for a whole object.\n\n**Latent heat** (change of state at constant temperature): **Q = mL**.\n- Fusion of ice: L_f = **336 000 J/kg** (3.36 × 10⁵).\n- Vaporisation of water: L_v = **2.26 × 10⁶ J/kg**.\n- Steam at 100°C burns more than water at 100°C because it releases L_v on condensing.\n\n**Heating ice to steam** (1 kg, from −10°C to 100°C steam):\n1. Ice −10 → 0°C: 1 × 2 100 × 10 = 21 000 J\n2. Melt: 336 000 J\n3. Water 0 → 100°C: 1 × 4 200 × 100 = 420 000 J\n4. Boil: 2 260 000 J\nTotal ≈ **3.04 × 10⁶ J** — boiling takes by far the most energy.\n\n**Method of mixtures**: heat lost by hot bodies = heat gained by cold bodies (no losses to surroundings)."
+    },
+    {
+      "heading": "Mixtures, phase changes and heating curves worked out",
+      "body": "**Principle of calorimetry**: in an insulated system, **heat lost by hot bodies = heat gained by cold bodies** (conservation of energy).\n\n**Example 1 — mixing water**: 0.2 kg of water at 80°C is mixed with 0.3 kg at 20°C (ignore the container). Let final temperature = T.\n0.2 × 4 200 × (80 − T) = 0.3 × 4 200 × (T − 20) → 16 − 0.2T = 0.3T − 6 → **T = 44°C**.\n\n**Example 2 — finding specific heat capacity**: a 0.5 kg metal block at 100°C is dropped into 0.4 kg of water at 20°C; the final temperature is 30°C. Heat gained by water = 0.4 × 4 200 × 10 = 16 800 J = heat lost by metal = 0.5 × c × 70 → **c = 480 J/(kg·°C)** (close to iron).\n\n**Example 3 — melting ice**: how much heat turns 0.1 kg of ice at −10°C into water at 30°C? (c_ice = 2 100, L_f = 3.34 × 10⁵ J/kg, c_water = 4 200)\n- Warm the ice to 0°C: 0.1 × 2 100 × 10 = 2 100 J.\n- Melt it: 0.1 × 334 000 = 33 400 J.\n- Warm the water to 30°C: 0.1 × 4 200 × 30 = 12 600 J.\n- Total = **48 100 J** — notice that melting takes the most energy.\n\n**Example 4 — electrical method**: a 50 W heater raises 1 kg of aluminium by 10°C in 3 min. c = Pt/(mΔT) = 50 × 180/10 = **900 J/(kg·°C)**. Insulating the block reduces heat loss (which would make c appear too large).\n\n**Heating curve** (temperature against time for ice heated steadily): rising line (ice warms), **flat** section at 0°C (melting — energy breaks bonds, temperature constant), rising line (water warms — less steep, since water's c is larger), **long flat** section at 100°C (boiling — L_v = 2.26 × 10⁶ J/kg is about 7 times L_f), then rising (steam).\n\n**Why water is useful**: its high specific heat capacity makes it an excellent coolant (car radiators) and keeps coastal climates mild; the high latent heat of vaporisation makes **sweating** an effective way to cool the body; **steam burns** are worse than boiling-water burns because steam releases its latent heat when it condenses on the skin."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Sensible heat",
+      "formula": "Q = mcΔT",
+      "where": "c in J/kg·K"
+    },
+    {
+      "name": "Latent heat",
+      "formula": "Q = mL",
+      "where": "L in J/kg"
+    },
+    {
+      "name": "Method of mixtures",
+      "formula": "heat lost = heat gained",
+      "where": "no losses to surroundings"
+    }
+  ],
+  "examples": [
+    {
+      "question": "200 g of water at 80°C is mixed with 300 g of water at 20°C. Find the final temperature (no heat loss).",
+      "solution": "0.2 × 4 200 × (80 − T) = 0.3 × 4 200 × (T − 20) → 16 − 0.2T = 0.3T − 6 → 0.5T = 22 → T = 44°C."
+    },
+    {
+      "question": "How much heat is needed to melt 50 g of ice at 0°C and warm the water to 20°C? (L_f = 3.36 × 10⁵ J/kg, c = 4 200 J/kg°C)",
+      "solution": "Melting: 0.05 × 336 000 = 16 800 J. Warming: 0.05 × 4 200 × 20 = 4 200 J. Total = 21 000 J."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-calorimetry-fc1",
+      "front": "Heat to raise temperature",
+      "back": "Q = mcΔT."
+    },
+    {
+      "id": "physics-calorimetry-fc2",
+      "front": "Specific heat capacity of water",
+      "back": "About 4200 J/kg·K."
+    },
+    {
+      "id": "physics-calorimetry-fc3",
+      "front": "Latent heat equation",
+      "back": "Q = mL."
+    },
+    {
+      "id": "physics-calorimetry-fc4",
+      "front": "What happens to temperature during melting?",
+      "back": "It stays constant."
+    },
+    {
+      "id": "physics-calorimetry-fc5",
+      "front": "Why do steam burns hurt more than boiling-water burns?",
+      "back": "Steam releases its large latent heat when it condenses."
+    },
+    {
+      "id": "physics-calorimetry-fc6",
+      "front": "Principle of mixtures",
+      "back": "Heat lost by hot bodies = heat gained by cold bodies."
+    },
+    {
+      "id": "physics-calorimetry-fc7",
+      "front": "Why does evaporation cool?",
+      "back": "The fastest (most energetic) molecules escape, lowering the average energy left."
+    },
+    {
+      "id": "physics-calorimetry-fc8",
+      "front": "Evaporation vs boiling",
+      "back": "Evaporation: surface only, any temperature. Boiling: throughout, at a fixed temperature."
+    },
+    {
+      "id": "physics-calorimetry-fc9",
+      "front": "Latent heat of fusion of ice",
+      "back": "3.36 × 10⁵ J/kg."
+    },
+    {
+      "id": "physics-calorimetry-fc10",
+      "front": "Heat for a change of state",
+      "back": "Q = mL."
+    },
+    {
+      "id": "physics-calorimetry-fc11",
+      "front": "Why steam burns are worse",
+      "back": "Steam releases latent heat when it condenses."
+    },
+    {
+      "id": "physics-calorimetry-fc12",
+      "front": "Method of mixtures principle",
+      "back": "Heat lost = heat gained."
+    }
+  ],
+  "questions": [
+    {
+      "text": "How much heat raises 0.5 kg of water by 10 °C? (c = 4200 J/kg·K)",
+      "options": {
+        "A": "2100 J",
+        "B": "21 000 J",
+        "C": "42 000 J",
+        "D": "210 J"
+      },
+      "answer": "B",
+      "explanation": "Q = mcΔT = 0.5 × 4200 × 10 = 21 000 J.",
+      "id": "physics-calorimetry-q1"
+    },
+    {
+      "text": "How much heat is needed to melt 2 kg of ice at 0 °C? (L = 3.34 × 10⁵ J/kg)",
+      "options": {
+        "A": "1.67 × 10⁵ J",
+        "B": "3.34 × 10⁵ J",
+        "C": "6.68 × 10⁴ J",
+        "D": "6.68 × 10⁵ J"
+      },
+      "answer": "D",
+      "explanation": "Q = mL = 2 × 3.34 × 10⁵ = 6.68 × 10⁵ J.",
+      "id": "physics-calorimetry-q2"
+    },
+    {
+      "text": "2 kg of water at 90 °C is mixed with 2 kg of water at 30 °C. Final temperature (no losses)?",
+      "options": {
+        "A": "40 °C",
+        "B": "120 °C",
+        "C": "60 °C",
+        "D": "50 °C"
+      },
+      "answer": "C",
+      "explanation": "Equal masses of the same liquid: final temperature is the average, (90 + 30)/2 = 60 °C.",
+      "id": "physics-calorimetry-q3"
+    },
+    {
+      "text": "While ice is melting, its temperature:",
+      "options": {
+        "A": "rises steadily",
+        "B": "falls",
+        "C": "stays at 0 °C",
+        "D": "rises then falls"
+      },
+      "answer": "C",
+      "explanation": "The energy goes into breaking bonds (latent heat), not raising temperature.",
+      "id": "physics-calorimetry-q4"
+    },
+    {
+      "text": "Which would make wet clothes dry fastest?",
+      "options": {
+        "A": "Cold, still, humid air",
+        "B": "Folded clothes in the shade",
+        "C": "Keeping them in a closed room",
+        "D": "Spreading them out in warm, windy, dry air"
+      },
+      "answer": "D",
+      "explanation": "Higher temperature, larger area, wind and dry air all increase evaporation.",
+      "id": "physics-calorimetry-q5"
+    },
+    {
+      "text": "Coastal towns have milder climates than inland towns mainly because water has:",
+      "options": {
+        "A": "a high specific heat capacity",
+        "B": "a low density",
+        "C": "a low boiling point",
+        "D": "high conductivity"
+      },
+      "answer": "A",
+      "explanation": "The sea warms and cools slowly, moderating nearby temperatures.",
+      "id": "physics-calorimetry-q6"
+    },
+    {
+      "text": "Heat to raise 2 kg of water by 10°C:",
+      "options": {
+        "A": "8 400 J",
+        "B": "42 000 J",
+        "C": "84 000 J",
+        "D": "840 J"
+      },
+      "answer": "C",
+      "explanation": "2 × 4200 × 10.",
+      "id": "physics-calorimetry-q7"
+    },
+    {
+      "text": "During boiling, the temperature of water:",
+      "options": {
+        "A": "stays constant",
+        "B": "rises",
+        "C": "falls",
+        "D": "doubles"
+      },
+      "answer": "A",
+      "explanation": "Latent heat.",
+      "id": "physics-calorimetry-q8"
+    },
+    {
+      "text": "Heat to melt 0.5 kg of ice at 0°C (L_f = 3.36 × 10⁵ J/kg):",
+      "options": {
+        "A": "336 000 J",
+        "B": "672 000 J",
+        "C": "16 800 J",
+        "D": "168 000 J"
+      },
+      "answer": "D",
+      "explanation": "0.5 × 336 000.",
+      "id": "physics-calorimetry-q9"
+    },
+    {
+      "text": "1 kg of water at 60°C is mixed with 1 kg at 20°C. Final temperature:",
+      "options": {
+        "A": "30°C",
+        "B": "50°C",
+        "C": "40°C",
+        "D": "80°C"
+      },
+      "answer": "C",
+      "explanation": "Equal masses.",
+      "id": "physics-calorimetry-q10"
+    },
+    {
+      "text": "Which heats up fastest with the same heat input and mass?",
+      "options": {
+        "A": "Water",
+        "B": "Copper",
+        "C": "Aluminium",
+        "D": "Ice"
+      },
+      "answer": "B",
+      "explanation": "Lowest c.",
+      "id": "physics-calorimetry-q11"
+    },
+    {
+      "text": "Water is used in car radiators because it has:",
+      "options": {
+        "A": "high specific heat capacity",
+        "B": "low specific heat capacity",
+        "C": "low boiling point",
+        "D": "high density"
+      },
+      "answer": "A",
+      "explanation": "Absorbs a lot of heat.",
+      "id": "physics-calorimetry-q12"
+    },
+    {
+      "id": "physics-calorimetry-q13",
+      "text": "The heat needed to raise the temperature of a body by 1 K is its:",
+      "options": {
+        "A": "Heat capacity",
+        "B": "Specific heat capacity",
+        "C": "Expansion coefficient",
+        "D": "Calorific value"
+      },
+      "answer": "A",
+      "explanation": "Specific heat capacity is per kilogram; heat capacity is for the whole body.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Thermodynamics, Oscillations and Waves",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-calorimetry-q14",
+      "text": "The particular temperature and pressure at which the solid, liquid, and gaseous phases of a given substance are all at equilibrium with another is known as:",
+      "options": {
+        "A": "Heat capacity",
+        "B": "Triple point",
+        "C": "Critical point",
+        "D": "Phase change"
+      },
+      "answer": "B",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-calorimetry-q15",
+      "text": "The heat needed to raise the temperature of 1 kg of a substance by 1 K is called its:",
+      "options": {
+        "A": "Specific latent heat",
+        "B": "Specific heat capacity",
+        "C": "Specific latent heat of fusion",
+        "D": "Specific latent heat of vaporisation"
+      },
+      "answer": "B",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-calorimetry-q16",
+      "text": "In which case does internal energy increase while the temperature stays constant (when heat is supplied)?",
+      "options": {
+        "A": "Ice at −10 °C",
+        "B": "Water at 60 °C",
+        "C": "Water at 0 °C",
+        "D": "Water at 100 °C"
+      },
+      "answer": "D",
+      "explanation": "Boiling water takes in latent heat at 100 °C without a rise in temperature.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-calorimetry-q17",
+      "text": "100 g of metal at 100 °C is put into 150 g of water (1 cal/g °C) at 4 °C. Both end at 20 °C. Assuming no heat loss, what is the specific heat of the metal in cal/g °C?",
+      "options": {
+        "A": "0.3",
+        "B": "0.2",
+        "C": "0.15",
+        "D": "0.25"
+      },
+      "answer": "A",
+      "explanation": "100c × 80 = 150 × 16, so c = 0.3. (The printed paper lists 0.2 twice; PassMatric changed the repeat to 0.25.)",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-calorimetry-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q29.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-calorimetry-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q24.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "physics-calorimetry-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q26.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "physics-calorimetry-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q28.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

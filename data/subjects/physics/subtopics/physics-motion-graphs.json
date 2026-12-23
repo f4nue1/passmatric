@@ -1,0 +1,449 @@
+{
+  "id": "physics-motion-graphs",
+  "summary": "Reading position–time and velocity–time graphs: slopes give velocity and acceleration, areas give displacement.",
+  "keyPoints": [
+    "On a position–time (x–t) graph, the slope is the velocity.",
+    "A straight sloping x–t line means constant velocity; a horizontal line means the object is at rest; a curve means changing velocity.",
+    "On a velocity–time (v–t) graph, the slope is the acceleration.",
+    "The area under a v–t graph is the displacement.",
+    "A horizontal v–t line means constant velocity (zero acceleration)."
+  ],
+  "notes": [
+    {
+      "heading": "Position–time graphs",
+      "body": "• Horizontal line: the object is stationary.\n• Straight line sloping up: constant velocity away from the start.\n• Straight line sloping down: constant velocity back towards the start.\n• Steeper line: faster.\n• Curve getting steeper: speeding up.\n\nVelocity = slope = change in position ÷ change in time."
+    },
+    {
+      "heading": "Velocity–time graphs",
+      "body": "• Horizontal line: constant velocity.\n• Straight line sloping up: constant acceleration.\n• Straight line sloping down: constant deceleration.\n• Line on the time axis: at rest.\n\nAcceleration = slope. Displacement = area between the graph and the time axis (split it into rectangles and triangles)."
+    },
+    {
+      "heading": "Acceleration–time graphs",
+      "body": "For uniformly accelerated motion the a–t graph is a horizontal line. The area under an a–t graph gives the change in velocity."
+    },
+    {
+      "heading": "Reading and using motion graphs",
+      "body": "**Position (displacement)–time graph**:\n- **Gradient = velocity**. Straight line → constant velocity; curve → changing velocity; horizontal → at rest; negative slope → moving back.\n\n**Velocity–time graph**:\n- **Gradient = acceleration** (positive slope speeding up, negative slope slowing down).\n- **Area under the graph = displacement** (area below the time axis counts as negative displacement).\n- Horizontal line → constant velocity (a = 0).\n\n**Acceleration–time graph**:\n- **Area = change in velocity**.\n\n**Distance–time vs displacement–time**: a distance–time graph never slopes downward.\n\n**Interpreting a journey**: a minibus starts from rest, speeds up uniformly to 20 m/s in 10 s, travels at 20 m/s for 30 s, then stops uniformly in 5 s.\n- Accelerations: 2 m/s², 0, −4 m/s².\n- Distance = area = ½(10)(20) + 30(20) + ½(5)(20) = 100 + 600 + 50 = **750 m**.\n- Average speed = 750/45 ≈ **16.7 m/s**."
+    },
+    {
+      "heading": "Sketching graphs for common motions",
+      "body": "1. **At rest**: x–t horizontal line; v–t on the zero line.\n2. **Constant velocity**: x–t straight sloping line; v–t horizontal line; a–t zero.\n3. **Uniform acceleration from rest**: x–t upward-curving parabola (x = ½at²); v–t straight line through the origin; a–t horizontal line above zero.\n4. **Uniform deceleration to rest**: x–t curve that flattens; v–t straight line sloping down to zero.\n5. **Ball thrown up and caught** (up positive): v–t is a straight line from +u down through zero (top) to −u, gradient −g throughout; x–t is an upside-down parabola; a–t constant at −g.\n6. **Bouncing ball**: v–t sawtooth with sudden reversal of velocity at each bounce.\n\n**Tip**: the gradient of a curve at a point is found by drawing a **tangent** and calculating rise/run."
+    },
+    {
+      "heading": "Converting between graph types: worked example",
+      "body": "**Example**: a cyclist's velocity–time graph shows: 0 → 8 m/s in the first 4 s (straight line), constant 8 m/s from 4 s to 10 s, then uniform braking to rest at 14 s.\n\n**Acceleration–time graph**: 2 m/s² from 0–4 s; 0 from 4–10 s; −2 m/s² from 10–14 s (horizontal lines at these values).\n\n**Displacement**: area under the v–t graph.\n- 0–4 s: ½ × 4 × 8 = 16 m.\n- 4–10 s: 6 × 8 = 48 m.\n- 10–14 s: ½ × 4 × 8 = 16 m.\n- Total = **80 m**; average velocity = 80/14 ≈ **5.7 m/s**.\n\n**Displacement–time graph**: a curve getting steeper (0–4 s, reaching 16 m), then a straight line (4–10 s, from 16 m to 64 m), then a curve flattening out (10–14 s, reaching 80 m) with zero gradient at the end (at rest).\n\n**Key links**:\n- s–t gradient → velocity; v–t gradient → acceleration; v–t area → displacement; a–t area → change in velocity.\n- A **curved** s–t graph means changing velocity (acceleration).\n- On an s–t graph, a line **going down** means moving back towards the start (negative velocity).\n- On a v–t graph, the part **below** the time axis means moving in the negative direction; areas below the axis count as negative displacement (but positive distance).\n\n**Ball thrown upwards (taking up as positive)**: v–t is a straight line with gradient −10 m/s², crossing zero at the top; s–t is a parabola (an upside-down U); a–t is a horizontal line at −10 m/s² throughout — **even at the top**, where v = 0, the acceleration is still g."
+    },
+    {
+      "heading": "Exam focus: graph checklist",
+      "body": "- Check the axis labels first: s–t or v–t?\n- s–t gradient = velocity; horizontal line = at rest.\n- v–t gradient = acceleration; area = displacement.\n- a–t area = change in velocity.\n- A curved line means the gradient (rate) is changing; use a tangent.\n- Area below the time axis on a v–t graph is negative displacement."
+    }
+  ],
+  "examples": [
+    {
+      "question": "A v–t graph shows a car slowing uniformly from 25 m/s to 5 m/s in 8 s. Find the deceleration and the distance travelled.",
+      "solution": "a = (5 − 25)/8 = −2.5 m/s². Distance = area of trapezium = ½(25 + 5)(8) = 120 m."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-motion-graphs-fc1",
+      "front": "Slope of a position–time graph",
+      "back": "Velocity."
+    },
+    {
+      "id": "physics-motion-graphs-fc2",
+      "front": "Slope of a velocity–time graph",
+      "back": "Acceleration."
+    },
+    {
+      "id": "physics-motion-graphs-fc3",
+      "front": "Area under a velocity–time graph",
+      "back": "Displacement."
+    },
+    {
+      "id": "physics-motion-graphs-fc4",
+      "front": "Horizontal line on an x–t graph",
+      "back": "The object is at rest."
+    },
+    {
+      "id": "physics-motion-graphs-fc5",
+      "front": "Horizontal line on a v–t graph",
+      "back": "Constant velocity (zero acceleration)."
+    },
+    {
+      "id": "physics-motion-graphs-fc6",
+      "front": "Straight sloping line on a v–t graph",
+      "back": "Uniform acceleration."
+    },
+    {
+      "id": "physics-motion-graphs-fc7",
+      "front": "Area under an acceleration–time graph",
+      "back": "Change in velocity."
+    },
+    {
+      "id": "physics-motion-graphs-fc8",
+      "front": "Gradient of a velocity–time graph",
+      "back": "Acceleration."
+    },
+    {
+      "id": "physics-motion-graphs-fc9",
+      "front": "Shape of x–t graph for uniform acceleration from rest",
+      "back": "Upward-curving parabola."
+    }
+  ],
+  "questions": [
+    {
+      "text": "On a velocity–time graph, what does the area under the line represent?",
+      "options": {
+        "A": "Displacement",
+        "B": "Acceleration",
+        "C": "Speed",
+        "D": "Force"
+      },
+      "answer": "A",
+      "explanation": "Area = velocity × time = displacement.",
+      "id": "physics-motion-graphs-q1"
+    },
+    {
+      "text": "A position–time graph is a horizontal straight line. The object is:",
+      "options": {
+        "A": "moving at constant speed",
+        "B": "accelerating",
+        "C": "at rest",
+        "D": "decelerating"
+      },
+      "answer": "C",
+      "explanation": "Position does not change with time, so the object is not moving.",
+      "id": "physics-motion-graphs-q2"
+    },
+    {
+      "text": "A v–t graph rises in a straight line from 0 to 20 m/s in 4 s. What is the acceleration?",
+      "options": {
+        "A": "80 m/s²",
+        "B": "4 m/s²",
+        "C": "20 m/s²",
+        "D": "5 m/s²"
+      },
+      "answer": "D",
+      "explanation": "Slope = 20 ÷ 4 = 5 m/s².",
+      "id": "physics-motion-graphs-q3"
+    },
+    {
+      "text": "For the same graph (0 to 20 m/s in 4 s), what distance is covered?",
+      "options": {
+        "A": "40 m",
+        "B": "80 m",
+        "C": "20 m",
+        "D": "5 m"
+      },
+      "answer": "A",
+      "explanation": "Area of the triangle = ½ × 4 × 20 = 40 m.",
+      "id": "physics-motion-graphs-q4"
+    },
+    {
+      "text": "Which graph shape shows an object moving at constant velocity?",
+      "options": {
+        "A": "A horizontal line on a position–time graph",
+        "B": "A straight sloping line on a position–time graph",
+        "C": "A straight sloping line on a velocity–time graph",
+        "D": "A curve on a velocity–time graph"
+      },
+      "answer": "B",
+      "explanation": "Constant velocity gives a constant slope on an x–t graph, i.e. a straight sloping line.",
+      "id": "physics-motion-graphs-q5"
+    },
+    {
+      "text": "A horizontal line on a velocity–time graph means:",
+      "options": {
+        "A": "the object is at rest",
+        "B": "constant velocity",
+        "C": "constant acceleration",
+        "D": "deceleration"
+      },
+      "answer": "B",
+      "explanation": "a = 0.",
+      "id": "physics-motion-graphs-q6"
+    },
+    {
+      "text": "Area under a v–t graph from 0 to 4 s for constant velocity 6 m/s:",
+      "options": {
+        "A": "1.5 m",
+        "B": "10 m",
+        "C": "6 m",
+        "D": "24 m"
+      },
+      "answer": "D",
+      "explanation": "6 × 4.",
+      "id": "physics-motion-graphs-q7"
+    },
+    {
+      "text": "A straight line through the origin on a v–t graph shows:",
+      "options": {
+        "A": "constant velocity",
+        "B": "rest",
+        "C": "uniform acceleration from rest",
+        "D": "deceleration"
+      },
+      "answer": "C",
+      "explanation": "v ∝ t.",
+      "id": "physics-motion-graphs-q8"
+    },
+    {
+      "text": "Velocity rises from 0 to 12 m/s in 4 s. Distance covered:",
+      "options": {
+        "A": "48 m",
+        "B": "24 m",
+        "C": "12 m",
+        "D": "3 m"
+      },
+      "answer": "B",
+      "explanation": "½ × 4 × 12.",
+      "id": "physics-motion-graphs-q9"
+    },
+    {
+      "text": "The slope of a position–time graph gives:",
+      "options": {
+        "A": "acceleration",
+        "B": "displacement",
+        "C": "velocity",
+        "D": "force"
+      },
+      "answer": "C",
+      "explanation": "Rate of change of position.",
+      "id": "physics-motion-graphs-q10"
+    },
+    {
+      "text": "For a ball thrown upward, the v–t graph is:",
+      "options": {
+        "A": "a horizontal line",
+        "B": "a parabola",
+        "C": "a vertical line",
+        "D": "a straight line with negative slope"
+      },
+      "answer": "D",
+      "explanation": "Constant −g.",
+      "id": "physics-motion-graphs-q11"
+    },
+    {
+      "id": "physics-motion-graphs-q12",
+      "text": "A car is traveling at constant velocity along a straight line. Which, statement is correct?",
+      "options": {
+        "A": "The displacement of the car increase linearly with time.",
+        "B": "The displacement of the car is in opposite direction.",
+        "C": "The net force on the car is different from zero.",
+        "D": "The acceleration of the car is in opposite direction."
+      },
+      "answer": "A",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-motion-graphs-q13",
+      "text": "The slope of a velocity–time graph represents:",
+      "options": {
+        "A": "Displacement",
+        "B": "Acceleration",
+        "C": "Speed",
+        "D": "Distance"
+      },
+      "answer": "B",
+      "source": "Physics Grade 10 Practice Questions, First Semester 2016 E.C. (Chercher Secondary School)"
+    },
+    {
+      "id": "physics-motion-graphs-q14",
+      "text": "The graph describes the motion of a toy car across the floor for 10 seconds. What is the acceleration of the toy car at t = 4 s?",
+      "image": "assets/images/questions/physics/physics-g10-practice-2016-chercher-q8.png",
+      "options": {
+        "A": "−1 m/s²",
+        "B": "0",
+        "C": "1 m/s²",
+        "D": "2 m/s²"
+      },
+      "answer": "C",
+      "explanation": "The graph rises from (3 s, −1 m/s) to (6 s, 2 m/s), so the slope at t = 4 s is 3/3 = 1 m/s².",
+      "source": "Physics Grade 10 Practice Questions, First Semester 2016 E.C. (Chercher Secondary School)"
+    },
+    {
+      "id": "physics-motion-graphs-q15",
+      "text": "For the toy car in question 8, what was the total displacement of the car over the whole 10-second interval?",
+      "image": "assets/images/questions/physics/physics-g10-practice-2016-chercher-q8.png",
+      "options": {
+        "A": "0",
+        "B": "6.5 m",
+        "C": "9 m",
+        "D": "10 m"
+      },
+      "answer": "B",
+      "explanation": "Area under the graph: −1 (0–2 s) − 1 (2–3 s) − 0.5 (3–4 s) + 2 (4–6 s) + 6 (6–9 s) + 1 (9–10 s) = 6.5 m.",
+      "source": "Physics Grade 10 Practice Questions, First Semester 2016 E.C. (Chercher Secondary School)"
+    },
+    {
+      "id": "physics-motion-graphs-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q20.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "Slope = (15 − 3)/(4 − 1) = 4 m/s.",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-motion-graphs-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q22.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-motion-graphs-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q25.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "Displacement from 0 to 4 s is the triangle ½ × 4 × 20 = 40 m, so the average velocity is 40/4 = 10 m/s.",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-motion-graphs-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q28.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "Slope over the first 2 s = 12/2 = 6 m/s².",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-motion-graphs-q20",
+      "text": "What does the area under a velocity–time graph represent?",
+      "options": {
+        "A": "Distance",
+        "B": "Acceleration",
+        "C": "Displacement",
+        "D": "Speed"
+      },
+      "answer": "C",
+      "explanation": "Area under v–t (with sign) is displacement.",
+      "source": "Physics Grade 11 Unit 3 Worksheet: Motion (Kush Academy)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-motion-graphs-q21",
+      "text": "For uniformly accelerated motion, the slope of the tangent line to a position–time graph gives the:",
+      "options": {
+        "A": "Instantaneous velocity",
+        "B": "Acceleration",
+        "C": "Change of velocity",
+        "D": "Displacement"
+      },
+      "answer": "A",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-motion-graphs-q22",
+      "text": "For uniformly accelerated motion, the area under an acceleration–time graph gives the:",
+      "options": {
+        "A": "Instantaneous velocity",
+        "B": "Acceleration",
+        "C": "Change of velocity",
+        "D": "Displacement"
+      },
+      "answer": "C",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-motion-graphs-q23",
+      "text": "The v–t graph shows the motion of an airplane. What is its acceleration at t = 1.0 s and at t = 2.0 s?",
+      "image": "assets/images/questions/physics/physics-g9-12-self-practice-2017-q53.png",
+      "options": {
+        "A": "3 m/s²",
+        "B": "5 m/s²",
+        "C": "2 m/s²",
+        "D": "4 m/s²"
+      },
+      "answer": "B",
+      "explanation": "The graph is a straight line through the origin rising 5 m/s every second, so a = 5 m/s² at both times.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-motion-graphs-q24",
+      "text": "A car starts from rest and moves along a straight line as shown in the v–t graph. What is its average velocity over the first 6 s?",
+      "image": "assets/images/questions/physics/physics-g9-12-self-practice-2017-q57.png",
+      "options": {
+        "A": "1.67 m/s",
+        "B": "5 m/s",
+        "C": "5.67 m/s",
+        "D": "6 m/s"
+      },
+      "answer": "C",
+      "explanation": "Area: ½ × 2 × 6 + 2 × 6 + ½(6 + 10) × 2 = 6 + 12 + 16 = 34 m, so 34/6 ≈ 5.67 m/s.",
+      "source": "Physics Grades 9–12 Self-Practice Questions for the First Model Exam (2017 E.C.)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-motion-graphs-q25",
+      "text": "The slope (gradient) of a distance–time graph is:",
+      "options": {
+        "A": "speed",
+        "B": "velocity",
+        "C": "acceleration",
+        "D": "mass"
+      },
+      "answer": "A",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-motion-graphs-q26",
+      "text": "The acceleration of a moving body can be found from:",
+      "options": {
+        "A": "The area under the velocity–time graph",
+        "B": "The area under the distance–time graph",
+        "C": "The slope of the velocity–time graph",
+        "D": "The slope of the distance–time graph"
+      },
+      "answer": "C",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-motion-graphs-q27",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q16.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "Displacement = area under the v–t graph. 0–2 s: ½ × 2 × 10 = 10 m; 2–4 s: 2 × 10 = 20 m; 4–4.6 s: ½ × 0.6 × 10 = 3 m; 4.6–6 s: −½ × 1.4 × 20 = −14 m; 6–8 s: −½ × 2 × 20 = −20 m. Total = −1 m.",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

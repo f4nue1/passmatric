@@ -1,0 +1,267 @@
+{
+  "id": "chemistry-solution-process",
+  "summary": "Mixtures and solutions, how substances dissolve, factors affecting solubility, and types of solutions.",
+  "keyPoints": [
+    "A solution is a homogeneous mixture of a solute dissolved in a solvent.",
+    "Suspensions have large particles that settle; colloids have intermediate particles that scatter light (Tyndall effect).",
+    "'Like dissolves like': polar solvents dissolve polar and ionic solutes; non-polar solvents dissolve non-polar solutes.",
+    "Solubility of most solids increases with temperature; gas solubility decreases with temperature and increases with pressure (Henry's law).",
+    "Saturated solutions hold the maximum solute; unsaturated hold less; supersaturated hold more than the normal maximum."
+  ],
+  "notes": [
+    {
+      "heading": "Types of mixtures",
+      "body": "Solution (salt water, air, brass): particles < 1 nm, does not settle, passes through filter paper.\nColloid (milk, fog, gelatin): 1–1000 nm, scatters light.\nSuspension (muddy water): > 1000 nm, settles out, can be filtered."
+    },
+    {
+      "heading": "How dissolving happens",
+      "body": "Solute–solute and solvent–solvent attractions are broken (needs energy) and solute–solvent attractions form (releases energy). When water dissolves NaCl, polar water molecules surround the ions (hydration). Overall dissolving can be exothermic or endothermic."
+    },
+    {
+      "heading": "Factors affecting solubility and rate",
+      "body": "Solubility: nature of solute and solvent, temperature, pressure (for gases). A fizzy drink loses CO₂ when opened (pressure drops) and goes flat faster when warm.\nRate of dissolving: stirring, heating, and powdering the solute make it dissolve faster but do not change solubility.\nSolubility curves show how many grams dissolve in 100 g water at each temperature."
+    },
+    {
+      "heading": "Energy changes in dissolving",
+      "body": "Dissolving involves three steps:\n1. **Separating solute particles** (breaking lattice or intermolecular forces) — **endothermic**.\n2. **Separating solvent particles** to make space — **endothermic**.\n3. **Solvation (hydration in water)**: solvent molecules surround solute particles — **exothermic**.\n\n**ΔH_solution = ΔH₁ + ΔH₂ + ΔH₃**.\n- If step 3 releases more energy → **exothermic** dissolving (temperature rises): NaOH, concentrated H₂SO₄, CaCl₂ (used in hot packs).\n- If steps 1–2 need more energy → **endothermic** (temperature falls): NH₄NO₃, KNO₃ (used in cold packs).\n\n**'Like dissolves like'**:\n- **Polar/ionic** solutes dissolve in polar solvents (salt, sugar in water).\n- **Non-polar** solutes dissolve in non-polar solvents (fat, grease, iodine in hexane or kerosene).\n- Ethanol dissolves in both (has polar –OH and non-polar part)."
+    },
+    {
+      "heading": "Solubility curves and saturation",
+      "body": "- **Solubility**: maximum mass of solute that dissolves in **100 g of water** at a given temperature.\n- **Unsaturated**: can dissolve more solute.\n- **Saturated**: contains the maximum amount at that temperature (excess solid remains).\n- **Supersaturated**: holds more than the saturated amount (unstable; crystallises when disturbed — e.g. sodium thiosulfate, honey).\n\n**Effect of temperature**:\n- Most **solids** are more soluble at higher temperature (KNO₃ rises steeply; NaCl changes little; Ce₂(SO₄)₃ decreases).\n- **Gases** are **less soluble** at higher temperature (warm soda goes flat; thermal pollution lowers dissolved O₂ for fish).\n\n**Effect of pressure** (gases only) — **Henry's law**: solubility ∝ partial pressure (S = kP). Carbonated drinks are bottled under high CO₂ pressure.\n\n**Crystallisation from a solubility curve**: if a saturated KNO₃ solution with 110 g per 100 g water at 60°C is cooled to 20°C (solubility 32 g), mass of crystals = 110 − 32 = **78 g**.\n\n**Rate of dissolving** increases with: stirring, smaller particles (larger surface area), higher temperature."
+    },
+    {
+      "heading": "Solubility of gases, 'like dissolves like' and real examples",
+      "body": "**'Like dissolves like'**:\n- **Polar and ionic** solutes dissolve in **polar** solvents (salt, sugar, ethanol in water).\n- **Non-polar** solutes dissolve in **non-polar** solvents (grease and oil in petrol, kerosene or hexane; iodine in tetrachloromethane).\n- Oil and water don't mix — water molecules attract each other strongly (hydrogen bonds) and exclude non-polar oil molecules.\n- **Soaps and detergents** have a polar (water-loving) head and a non-polar (oil-loving) tail, letting grease be washed away in water.\n- **Dry cleaning** uses non-polar solvents for fabrics damaged by water.\n- **Vitamins**: A, D, E, K are fat-soluble (stored in body fat); B and C are water-soluble (excess excreted — need regular intake).\n\n**Solubility of gases in liquids**:\n- **Decreases as temperature rises** (opposite to most solids): warm soda goes flat faster; warm water holds less dissolved oxygen, so fish suffer in hot weather or near hot-water discharge from factories (thermal pollution).\n- **Increases with pressure** (**Henry's law**: solubility ∝ partial pressure): fizzy drinks are bottled under CO₂ pressure; opening releases pressure and bubbles form. Divers who surface too quickly get 'the bends' as dissolved nitrogen forms bubbles in their blood.\n- At high altitude, lower air pressure means less dissolved oxygen in water.\n\n**Solubility of solids** usually increases with temperature (more sugar dissolves in hot tea), though some salts (e.g. calcium hydroxide, cerium sulfate) are less soluble when hot, and NaCl's solubility barely changes.\n\n**Saturated, unsaturated and supersaturated solutions**:\n- **Saturated**: holds the maximum solute at that temperature (excess solid stays undissolved).\n- **Supersaturated**: more than the normal maximum, made by slowly cooling a hot saturated solution; unstable — a seed crystal triggers rapid crystallisation (used in reusable hand warmers with sodium ethanoate).\n\n**Rate of dissolving** (not the same as solubility) increases with stirring, heating, and smaller particles (crushing sugar)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-solution-process-fc1",
+      "front": "Solution",
+      "back": "A homogeneous mixture of solute and solvent."
+    },
+    {
+      "id": "chemistry-solution-process-fc2",
+      "front": "Tyndall effect",
+      "back": "Scattering of light by colloid particles."
+    },
+    {
+      "id": "chemistry-solution-process-fc3",
+      "front": "'Like dissolves like'",
+      "back": "Polar dissolves polar/ionic; non-polar dissolves non-polar."
+    },
+    {
+      "id": "chemistry-solution-process-fc4",
+      "front": "Effect of temperature on gas solubility",
+      "back": "Gas solubility decreases as temperature rises."
+    },
+    {
+      "id": "chemistry-solution-process-fc5",
+      "front": "Henry's law",
+      "back": "Gas solubility is proportional to its pressure above the liquid."
+    },
+    {
+      "id": "chemistry-solution-process-fc6",
+      "front": "Saturated solution",
+      "back": "Contains the maximum amount of solute at that temperature."
+    },
+    {
+      "id": "chemistry-solution-process-fc7",
+      "front": "Supersaturated solution",
+      "back": "Contains more solute than normally possible; unstable."
+    },
+    {
+      "id": "chemistry-solution-process-fc8",
+      "front": "Three ways to dissolve sugar faster",
+      "back": "Stir, heat, use smaller crystals."
+    },
+    {
+      "id": "chemistry-solution-process-fc9",
+      "front": "Solvation step energy",
+      "back": "Exothermic."
+    },
+    {
+      "id": "chemistry-solution-process-fc10",
+      "front": "Cold pack chemical",
+      "back": "Ammonium nitrate (endothermic dissolving)."
+    },
+    {
+      "id": "chemistry-solution-process-fc11",
+      "front": "Like dissolves like",
+      "back": "Polar in polar; non-polar in non-polar."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which is a colloid?",
+      "options": {
+        "A": "Milk",
+        "B": "Salt water",
+        "C": "Muddy water",
+        "D": "Air"
+      },
+      "answer": "A",
+      "explanation": "Milk's fat droplets are colloidal and scatter light.",
+      "id": "chemistry-solution-process-q1"
+    },
+    {
+      "text": "Which solvent best dissolves iodine (non-polar)?",
+      "options": {
+        "A": "Water",
+        "B": "Salt solution",
+        "C": "Vinegar",
+        "D": "Hexane"
+      },
+      "answer": "D",
+      "explanation": "Like dissolves like.",
+      "id": "chemistry-solution-process-q2"
+    },
+    {
+      "text": "Why does an opened soda go flat faster in a warm room?",
+      "options": {
+        "A": "Gas solubility increases with temperature",
+        "B": "Gas solubility decreases with temperature",
+        "C": "Sugar evaporates",
+        "D": "Pressure increases"
+      },
+      "answer": "B",
+      "explanation": "Warm liquids hold less dissolved CO₂.",
+      "id": "chemistry-solution-process-q3"
+    },
+    {
+      "text": "Adding more solute to a solution and it dissolves. The solution was:",
+      "options": {
+        "A": "saturated",
+        "B": "unsaturated",
+        "C": "supersaturated",
+        "D": "a suspension"
+      },
+      "answer": "B",
+      "explanation": "It could still hold more solute.",
+      "id": "chemistry-solution-process-q4"
+    },
+    {
+      "text": "Which increases the rate of dissolving but NOT the solubility of a solid?",
+      "options": {
+        "A": "Changing the solvent",
+        "B": "Changing the solute",
+        "C": "None of these",
+        "D": "Stirring"
+      },
+      "answer": "D",
+      "explanation": "Stirring speeds up dissolving but not the maximum amount.",
+      "id": "chemistry-solution-process-q5"
+    },
+    {
+      "text": "Which dissolves best in water?",
+      "options": {
+        "A": "Grease",
+        "B": "Iodine",
+        "C": "Wax",
+        "D": "Sugar"
+      },
+      "answer": "D",
+      "explanation": "Polar.",
+      "id": "chemistry-solution-process-q6"
+    },
+    {
+      "text": "When NH₄NO₃ dissolves in water, the temperature:",
+      "options": {
+        "A": "rises",
+        "B": "stays constant",
+        "C": "falls",
+        "D": "doubles"
+      },
+      "answer": "C",
+      "explanation": "Endothermic.",
+      "id": "chemistry-solution-process-q7"
+    },
+    {
+      "text": "Carbonated drinks go flat faster when warm because:",
+      "options": {
+        "A": "sugar evaporates",
+        "B": "gas solubility decreases with temperature",
+        "C": "pressure increases",
+        "D": "CO₂ becomes more soluble"
+      },
+      "answer": "B",
+      "explanation": "Gas solubility.",
+      "id": "chemistry-solution-process-q8"
+    },
+    {
+      "text": "A solution that can dissolve more solute at the same temperature is:",
+      "options": {
+        "A": "saturated",
+        "B": "supersaturated",
+        "C": "concentrated",
+        "D": "unsaturated"
+      },
+      "answer": "D",
+      "explanation": "Unsaturated.",
+      "id": "chemistry-solution-process-q9"
+    },
+    {
+      "text": "Solubility of KNO₃ is 64 g at 40°C and 32 g at 20°C. Cooling a saturated solution (in 100 g water) from 40°C to 20°C deposits:",
+      "options": {
+        "A": "64 g",
+        "B": "96 g",
+        "C": "32 g",
+        "D": "16 g"
+      },
+      "answer": "C",
+      "explanation": "64 − 32.",
+      "id": "chemistry-solution-process-q10"
+    },
+    {
+      "text": "Which increases the rate of dissolving sugar?",
+      "options": {
+        "A": "Stirring",
+        "B": "Using large lumps",
+        "C": "Cooling",
+        "D": "Reducing water"
+      },
+      "answer": "A",
+      "explanation": "Stirring.",
+      "id": "chemistry-solution-process-q11"
+    },
+    {
+      "id": "chemistry-solution-process-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q18.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-solution-process-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q75.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    },
+    {
+      "id": "chemistry-solution-process-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q95.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    }
+  ]
+}

@@ -1,0 +1,566 @@
+{
+  "id": "physics-resistor-circuits",
+  "summary": "Series and parallel circuits: combining resistors and finding currents and voltages.",
+  "keyPoints": [
+    "Series: the same current flows through each resistor; R = R₁ + R₂ + …; voltages add up to the supply voltage.",
+    "Parallel: the same voltage is across each branch; 1/R = 1/R₁ + 1/R₂ + …; branch currents add up to the total.",
+    "Two resistors in parallel: R = R₁R₂ ÷ (R₁ + R₂). The total is smaller than the smallest resistor.",
+    "Kirchhoff's current law: current into a junction = current out. Voltage law: sum of emfs = sum of IR drops round a loop.",
+    "Household appliances are wired in parallel so each gets full voltage and can be switched separately."
+  ],
+  "notes": [
+    {
+      "heading": "Series circuits",
+      "body": "R_total = R₁ + R₂. Example: 4 Ω and 6 Ω in series with 20 V: R = 10 Ω, I = 2 A; V₁ = 8 V, V₂ = 12 V.\nIf one bulb breaks, all go out."
+    },
+    {
+      "heading": "Parallel circuits",
+      "body": "1/R = 1/R₁ + 1/R₂. Example: 6 Ω and 3 Ω in parallel: R = 18/9 = 2 Ω. With 12 V: I₁ = 2 A, I₂ = 4 A, total 6 A.\nIf one branch breaks, the others still work."
+    },
+    {
+      "heading": "Kirchhoff's laws",
+      "body": "Junction rule (conservation of charge): ΣI_in = ΣI_out.\nLoop rule (conservation of energy): around any closed loop, Σε = ΣIR."
+    },
+    {
+      "heading": "Potential divider",
+      "body": "Two resistors in series share the supply voltage in proportion to their resistances: V_out = V_in × R₂/(R₁ + R₂). With an LDR or thermistor this makes light or temperature sensors."
+    },
+    {
+      "heading": "Solving combined series–parallel circuits",
+      "body": "**Series**: R = R₁ + R₂ + …; **same current** everywhere; voltages add (V = V₁ + V₂); one break stops everything (old festival lights).\n**Parallel**: 1/R = 1/R₁ + 1/R₂ + …; **same voltage** across each branch; currents add; total R is **less than the smallest** branch; each branch works independently (house wiring).\n- Two resistors in parallel: R = R₁R₂/(R₁ + R₂). Two equal resistors: R/2.\n\n**Method for combined circuits**:\n1. Combine parallel groups into single equivalents.\n2. Add series resistances → total R.\n3. I_total = V/R_total.\n4. Work back to find each voltage and current.\n\nExample: 12 V supply; 4 Ω in series with a parallel pair (6 Ω and 3 Ω).\n- Parallel: 6 × 3/9 = 2 Ω. Total = 6 Ω. I = **2 A**.\n- V across 4 Ω = 8 V; across the pair = 4 V.\n- I(6 Ω) = 4/6 = 0.67 A; I(3 Ω) = 4/3 = 1.33 A (sum 2 A ✓).\n\n**Ammeters** connected in **series** (very low resistance); **voltmeters** in **parallel** (very high resistance)."
+    },
+    {
+      "heading": "Kirchhoff's laws and the potential divider",
+      "body": "**Kirchhoff's first (current) law**: the sum of currents entering a junction = sum leaving (conservation of **charge**).\n**Kirchhoff's second (voltage) law**: around any closed loop, the sum of emfs = sum of potential drops (IR) (conservation of **energy**).\n\nExample with two batteries: a 12 V and a 6 V cell connected so they **oppose** each other in a loop with total resistance 3 Ω → net emf 6 V → I = **2 A**.\n\n**Potential divider**: two resistors in series across V_in:\n**V_out = V_in × R₂/(R₁ + R₂)**.\n- Example: 9 V across 2 kΩ and 1 kΩ → V across 1 kΩ = 9 × 1/3 = **3 V**.\n- With an **LDR** or **thermistor** as one resistor, V_out changes with light or temperature → automatic street lights, fire alarms, thermostats.\n- A **potentiometer** (variable resistor with a sliding contact) gives a variable output — volume controls.\n\n**Wheatstone bridge**: balanced when R₁/R₂ = R₃/R₄ (no current through the galvanometer) — used to measure unknown resistance precisely."
+    },
+    {
+      "heading": "Circuit problems with meters and power",
+      "body": "**Example 1 — series circuit**: a 12 V battery (negligible internal resistance) is connected to resistors of 2 Ω, 4 Ω and 6 Ω in series.\n- Total R = **12 Ω**; I = 12/12 = **1 A** (same everywhere).\n- Voltages: V₁ = 2 V, V₂ = 4 V, V₃ = 6 V (they add up to 12 V; the largest resistor gets the largest share).\n- Power in the 6 Ω resistor: P = I²R = **6 W**; total power 12 W.\n\n**Example 2 — parallel circuit**: the same three resistors in parallel across 12 V.\n- 1/R = 1/2 + 1/4 + 1/6 = 11/12 → R ≈ **1.09 Ω** (smaller than the smallest resistor).\n- Currents: 6 A, 3 A, 2 A → total **11 A**.\n- Each resistor has the full **12 V** across it; the smallest resistor takes the most current and power (72 W in the 2 Ω).\n\n**Example 3 — combination**: a 6 Ω resistor in series with a parallel pair of 4 Ω and 12 Ω, across 18 V.\n- Parallel pair: (4 × 12)/(4 + 12) = 3 Ω → total 9 Ω → I = **2 A**.\n- Voltage across the 6 Ω = 12 V; across the pair = 6 V → currents 1.5 A (4 Ω) and 0.5 A (12 Ω) ✓ (sum 2 A).\n\n**Example 4 — internal resistance**: a cell (ε = 6 V, r = 1 Ω) drives a 5 Ω resistor. I = 6/(5 + 1) = **1 A**; terminal pd = 5 V; 'lost volts' = 1 V.\n\n**Meters**:\n- An **ammeter** goes in **series** and should have **very low resistance** (so it doesn't reduce the current).\n- A **voltmeter** goes in **parallel** and should have **very high resistance** (so it draws almost no current).\n\n**Household wiring is parallel** so that every appliance gets the full mains voltage (220–230 V in Ethiopia), appliances can be switched independently, and one failing doesn't switch off the others. **Old decorative lights in series** all go out if one bulb fails.\n\n**Potential divider with sensors**: an LDR in series with a fixed resistor gives an output voltage that changes with light level — the basis of automatic lights; a thermistor gives a temperature sensor."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Series",
+      "formula": "R = R₁ + R₂ + …",
+      "where": ""
+    },
+    {
+      "name": "Parallel",
+      "formula": "1/R = 1/R₁ + 1/R₂ + …",
+      "where": ""
+    },
+    {
+      "name": "Potential divider",
+      "formula": "V_out = V_in R₂ ÷ (R₁ + R₂)",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "Three resistors of 2 Ω, 3 Ω and 6 Ω are connected in parallel to a 6 V battery. Find the total resistance and total current.",
+      "solution": "1/R = 1/2 + 1/3 + 1/6 = 1 → R = 1 Ω. I = 6/1 = 6 A (3 A, 2 A and 1 A in the branches)."
+    },
+    {
+      "question": "In a potential divider, V_in = 12 V, R₁ = 10 kΩ and R₂ is a thermistor of 5 kΩ. Find V_out across the thermistor.",
+      "solution": "V_out = 12 × 5/(10 + 5) = 4 V."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-resistor-circuits-fc1",
+      "front": "Series resistors",
+      "back": "R = R₁ + R₂ + …"
+    },
+    {
+      "id": "physics-resistor-circuits-fc2",
+      "front": "Parallel resistors",
+      "back": "1/R = 1/R₁ + 1/R₂ + …"
+    },
+    {
+      "id": "physics-resistor-circuits-fc3",
+      "front": "Two resistors in parallel (shortcut)",
+      "back": "R = R₁R₂ ÷ (R₁ + R₂)."
+    },
+    {
+      "id": "physics-resistor-circuits-fc4",
+      "front": "What is the same for all resistors in series?",
+      "back": "The current."
+    },
+    {
+      "id": "physics-resistor-circuits-fc5",
+      "front": "What is the same for all branches in parallel?",
+      "back": "The voltage."
+    },
+    {
+      "id": "physics-resistor-circuits-fc6",
+      "front": "Kirchhoff's junction rule",
+      "back": "Current in = current out (charge conservation)."
+    },
+    {
+      "id": "physics-resistor-circuits-fc7",
+      "front": "Why are homes wired in parallel?",
+      "back": "Each appliance gets full voltage and can be switched independently."
+    },
+    {
+      "id": "physics-resistor-circuits-fc8",
+      "front": "Potential divider output",
+      "back": "V_out = V_in × R₂ ÷ (R₁ + R₂)."
+    },
+    {
+      "id": "physics-resistor-circuits-fc9",
+      "front": "Total resistance in series",
+      "back": "R₁ + R₂ + …"
+    },
+    {
+      "id": "physics-resistor-circuits-fc10",
+      "front": "Two resistors in parallel",
+      "back": "R₁R₂/(R₁ + R₂)."
+    },
+    {
+      "id": "physics-resistor-circuits-fc11",
+      "front": "Kirchhoff's current law expresses",
+      "back": "Conservation of charge."
+    },
+    {
+      "id": "physics-resistor-circuits-fc12",
+      "front": "Kirchhoff's voltage law expresses",
+      "back": "Conservation of energy."
+    }
+  ],
+  "questions": [
+    {
+      "text": "What is the total resistance of 2 Ω, 3 Ω and 5 Ω in series?",
+      "options": {
+        "A": "0.97 Ω",
+        "B": "10 Ω",
+        "C": "30 Ω",
+        "D": "1 Ω"
+      },
+      "answer": "B",
+      "explanation": "Series: 2 + 3 + 5 = 10 Ω.",
+      "id": "physics-resistor-circuits-q1"
+    },
+    {
+      "text": "What is the total resistance of 4 Ω and 4 Ω in parallel?",
+      "options": {
+        "A": "2 Ω",
+        "B": "8 Ω",
+        "C": "4 Ω",
+        "D": "16 Ω"
+      },
+      "answer": "A",
+      "explanation": "R = 4 × 4 ÷ 8 = 2 Ω.",
+      "id": "physics-resistor-circuits-q2"
+    },
+    {
+      "text": "A 12 V supply is connected to 3 Ω and 6 Ω in parallel. Total current?",
+      "options": {
+        "A": "1.33 A",
+        "B": "2 A",
+        "C": "6 A",
+        "D": "4 A"
+      },
+      "answer": "C",
+      "explanation": "R = 18/9 = 2 Ω; I = 12/2 = 6 A.",
+      "id": "physics-resistor-circuits-q3"
+    },
+    {
+      "text": "Three identical lamps are in series. One breaks. What happens?",
+      "options": {
+        "A": "All go out",
+        "B": "The others get brighter",
+        "C": "Only that lamp goes out",
+        "D": "The current increases"
+      },
+      "answer": "A",
+      "explanation": "The series circuit is broken, so no current flows.",
+      "id": "physics-resistor-circuits-q4"
+    },
+    {
+      "text": "Currents of 2 A and 3 A flow into a junction. One wire leaves. Its current is:",
+      "options": {
+        "A": "1 A",
+        "B": "5 A",
+        "C": "6 A",
+        "D": "1.5 A"
+      },
+      "answer": "B",
+      "explanation": "Kirchhoff's junction rule: 2 + 3 = 5 A.",
+      "id": "physics-resistor-circuits-q5"
+    },
+    {
+      "text": "A 10 V supply across 2 kΩ and 3 kΩ in series. The voltage across the 3 kΩ resistor is:",
+      "options": {
+        "A": "4 V",
+        "B": "10 V",
+        "C": "5 V",
+        "D": "6 V"
+      },
+      "answer": "D",
+      "explanation": "V = 10 × 3 ÷ 5 = 6 V.",
+      "id": "physics-resistor-circuits-q6"
+    },
+    {
+      "text": "Resistors of 4 Ω and 6 Ω in series give:",
+      "options": {
+        "A": "10 Ω",
+        "B": "2.4 Ω",
+        "C": "24 Ω",
+        "D": "1.5 Ω"
+      },
+      "answer": "A",
+      "explanation": "Add.",
+      "id": "physics-resistor-circuits-q7"
+    },
+    {
+      "text": "Resistors of 4 Ω and 12 Ω in parallel give:",
+      "options": {
+        "A": "16 Ω",
+        "B": "3 Ω",
+        "C": "8 Ω",
+        "D": "48 Ω"
+      },
+      "answer": "B",
+      "explanation": "48/16.",
+      "id": "physics-resistor-circuits-q8"
+    },
+    {
+      "text": "Household appliances are connected in parallel so that:",
+      "options": {
+        "A": "they share current equally",
+        "B": "resistance increases",
+        "C": "fuses are not needed",
+        "D": "each gets full voltage and works independently"
+      },
+      "answer": "D",
+      "explanation": "Independent.",
+      "id": "physics-resistor-circuits-q9"
+    },
+    {
+      "text": "A voltmeter should have:",
+      "options": {
+        "A": "very low resistance",
+        "B": "zero resistance",
+        "C": "very high resistance",
+        "D": "the same resistance as the circuit"
+      },
+      "answer": "C",
+      "explanation": "Draws little current.",
+      "id": "physics-resistor-circuits-q10"
+    },
+    {
+      "text": "Currents of 3 A and 2 A enter a junction. Current leaving:",
+      "options": {
+        "A": "1 A",
+        "B": "6 A",
+        "C": "1.5 A",
+        "D": "5 A"
+      },
+      "answer": "D",
+      "explanation": "KCL.",
+      "id": "physics-resistor-circuits-q11"
+    },
+    {
+      "text": "A potential divider with R₁ = R₂ across 10 V gives V_out =",
+      "options": {
+        "A": "5 V",
+        "B": "10 V",
+        "C": "20 V",
+        "D": "2.5 V"
+      },
+      "answer": "A",
+      "explanation": "Half.",
+      "id": "physics-resistor-circuits-q12"
+    },
+    {
+      "id": "physics-resistor-circuits-q13",
+      "text": "Which statement is correct?",
+      "options": {
+        "A": "A galvanometer becomes a voltmeter by adding a low resistance in parallel.",
+        "B": "A low internal resistance makes a voltmeter more accurate.",
+        "C": "A galvanometer becomes an ammeter of different ranges by adding suitable low shunt resistances in parallel.",
+        "D": "A high internal resistance makes an ammeter more accurate."
+      },
+      "answer": "C",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-resistor-circuits-q14",
+      "text": "A galvanometer (full scale 10 mA, coil 100 Ω) is to become a 0–10 A ammeter. What shunt is needed?",
+      "options": {
+        "A": "0.1 Ω",
+        "B": "10 Ω",
+        "C": "9.99 Ω",
+        "D": "0.999 Ω"
+      },
+      "answer": "A",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-resistor-circuits-q15",
+      "text": "A 40 W bulb and a 60 W bulb (both rated for the same mains voltage) are connected in series. Which is brighter?",
+      "options": {
+        "A": "The 60 W bulb",
+        "B": "The 40 W bulb",
+        "C": "They are equally bright",
+        "D": "Neither lights in series"
+      },
+      "answer": "B",
+      "explanation": "The 40 W bulb has the larger resistance, and with the same current P = I²R is larger for it.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-resistor-circuits-q16",
+      "text": "Points A and B are joined by three parallel branches. Top: an 8 V cell (internal resistance 1 Ω) and a 10 Ω resistor. Middle: a 5 V cell (1 Ω) and a 5 Ω resistor. Bottom: a 12 V cell (1 Ω) and an 8 Ω resistor. Each cell has its positive terminal towards A. What is the current in the 5 Ω resistor?",
+      "options": {
+        "A": "7.85 A",
+        "B": "1.09 A",
+        "C": "0.48 A",
+        "D": "0.18 A"
+      },
+      "answer": "C",
+      "explanation": "Let V = V_A − V_B: (V − 8)/11 + (V − 5)/6 + (V − 12)/9 = 0 gives V ≈ 7.85 V, so I = (7.85 − 5)/6 ≈ 0.48 A.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-resistor-circuits-q17",
+      "text": "A galvanometer is used as an ammeter by:",
+      "options": {
+        "A": "Shunting it with a high resistance",
+        "B": "Connecting a low resistance in parallel with it",
+        "C": "Connecting a high resistance in series",
+        "D": "Connecting a low resistance in series"
+      },
+      "answer": "B",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-resistor-circuits-q18",
+      "text": "A battery with no internal resistance delivers 8 W to two identical resistors in series. How much power does it deliver to them in parallel?",
+      "options": {
+        "A": "2 W",
+        "B": "4 W",
+        "C": "16 W",
+        "D": "32 W"
+      },
+      "answer": "D",
+      "explanation": "The resistance falls by a factor of 4, so P rises by 4.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-resistor-circuits-q19",
+      "text": "Two resistors give 7 Ω in series and 10/7 Ω in parallel. What are they?",
+      "options": {
+        "A": "5.5 Ω and 1.5 Ω",
+        "B": "5 Ω and 2 Ω",
+        "C": "6 Ω and 1 Ω",
+        "D": "4 Ω and 3 Ω"
+      },
+      "answer": "B",
+      "explanation": "Sum 7, product 10. (The printed paper gives 10/5 Ω; that has no solution among the options.)",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-resistor-circuits-q20",
+      "text": "Kirchhoff's junction (point) rule follows from:",
+      "options": {
+        "A": "How resistance depends on temperature",
+        "B": "Conservation of energy",
+        "C": "Ohm's law",
+        "D": "Conservation of charge"
+      },
+      "answer": "D",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-resistor-circuits-q21",
+      "text": "A 5 V cell (internal 2 Ω) and a 2 V cell (internal 1 Ω) are connected in parallel with a 10 Ω resistor between points P₂ (top) and P₁ (bottom). The 5 V cell's positive terminal faces P₂; the 2 V cell's positive terminal faces P₁. What current flows in the 10 Ω resistor?",
+      "options": {
+        "A": "0.27 A, P₁ to P₂",
+        "B": "0.27 A, P₂ to P₁",
+        "C": "0.03 A, P₁ to P₂",
+        "D": "0.03 A, P₂ to P₁"
+      },
+      "answer": "D",
+      "explanation": "With V = V(P₂) − V(P₁): (5 − V)/2 + (−2 − V)/1 = V/10 gives V ≈ 0.31 V, so I ≈ 0.03 A from P₂ to P₁.",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Current Electricity and Magnetism",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-resistor-circuits-q22",
+      "text": "Kirchhoff's junction rule state that",
+      "options": {
+        "A": "current traversing any closed loop at particular time is zero.",
+        "B": "the potential drop at a given junction equals the electromotive force at that particular point",
+        "C": "charge entering the junction equals the charge leaving that junction at a particular time.",
+        "D": "the sum of the voltage drop across any closed loop equals the sum of electromotive force."
+      },
+      "answer": "C",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-resistor-circuits-q23",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q28.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "The 2 A splits equally between two equal parallel resistors: 1 A each, so V = IR = 1 × 100 = 100 V.",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-resistor-circuits-q24",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q33.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "R₁ + R₂ = 7 and R₁R₂/(R₁ + R₂) = 12/7 give R₁R₂ = 12, so the resistors are 4 Ω and 3 Ω.",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-resistor-circuits-q25",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q34.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-resistor-circuits-q26",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q35.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "Balanced bridge: R₁/R₂ = R₃/Rₓ → 3/5 = 6/Rₓ → Rₓ = 10 Ω.",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-resistor-circuits-q27",
+      "text": "Three 4 Ω resistors are connected in series to a 12 V battery. Find the current.",
+      "options": {
+        "A": "1 A",
+        "B": "2 A",
+        "C": "3 A",
+        "D": "4 A"
+      },
+      "answer": "A",
+      "explanation": "R = 12 Ω, so I = 12/12 = 1 A.",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-resistor-circuits-q28",
+      "text": "A battery has an emf of 10 V and an internal resistance of 2 Ω. Find the current it supplies to a 12 Ω resistor.",
+      "options": {
+        "A": "7 A",
+        "B": "0.7 A",
+        "C": "8 A",
+        "D": "0.8 A"
+      },
+      "answer": "B",
+      "explanation": "I = ε/(R + r) = 10/14 ≈ 0.7 A.",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-resistor-circuits-q29",
+      "text": "A galvanometer with full-scale deflection 10 mA and coil resistance 100 Ω is to become a 0–10.0 A ammeter. What shunt resistance is needed?",
+      "options": {
+        "A": "0.1 Ω",
+        "B": "10 Ω",
+        "C": "9.99 Ω",
+        "D": "0.999 Ω"
+      },
+      "answer": "A",
+      "explanation": "S = IgG/(I − Ig) = 0.01 × 100/9.99 ≈ 0.1 Ω.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-resistor-circuits-q30",
+      "text": "Which statement is correct?",
+      "options": {
+        "A": "A galvanometer becomes a voltmeter by connecting a low resistance in parallel.",
+        "B": "A low internal resistance makes a voltmeter more accurate.",
+        "C": "A galvanometer becomes an ammeter of different ranges by connecting suitable low shunt resistances in parallel.",
+        "D": "A high internal resistance makes an ammeter more accurate."
+      },
+      "answer": "C",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-resistor-circuits-q31",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q49.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "I = 16/(6 + 2) = 2 A; terminal voltage = IR = 2 × 6 = 12 V.",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-resistor-circuits-q32",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q50.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-resistor-circuits-q33",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q29.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "explanation": "Total resistance needed = 50 V ÷ 0.005 A = 10,000 Ω. Series resistor = 10,000 − 30 = 9,970 Ω.",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

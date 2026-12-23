@@ -1,0 +1,256 @@
+{
+  "id": "economics-perfect-competition",
+  "summary": "Perfect competition: assumptions, the firm as a price taker, short-run and long-run equilibrium, and shutdown conditions.",
+  "keyPoints": [
+    "Assumptions: many buyers and sellers, homogeneous products, free entry and exit, perfect information, perfect mobility.",
+    "Each firm is a price taker: its demand curve is horizontal at the market price (P = AR = MR).",
+    "Profit maximisation rule for all firms: produce where MR = MC (with MC rising).",
+    "Short run: firms can make supernormal profits, normal profits or losses; shut down if P < minimum AVC.",
+    "Long run: entry and exit drive economic profit to zero; P = MC = minimum ATC (efficient)."
+  ],
+  "notes": [
+    {
+      "heading": "Efficiency",
+      "body": "Allocative efficiency (P = MC) and productive efficiency (production at minimum ATC) occur in long-run equilibrium."
+    },
+    {
+      "heading": "Example",
+      "body": "Agricultural markets for crops like teff, where many farmers sell similar products, are close to perfect competition."
+    },
+    {
+      "heading": "Worked example: profit maximisation",
+      "body": "Market price = 20 birr (P = MR = AR).\n\n- Q = 4: TC 70, MC 12\n- Q = 5: TC 84, MC 14\n- Q = 6: TC 102, MC 18\n- Q = 7: TC 122, MC 20\n- Q = 8: TC 146, MC 24\n\nProfit is maximised at **Q = 7**, where MR = MC = 20.\nTR = 20 × 7 = 140; TC = 122 → profit = **18 birr**.\nAt Q = 8, MC (24) > MR (20), so profit falls."
+    },
+    {
+      "heading": "Short-run cases",
+      "body": "Compare P with ATC and AVC at the profit-maximising output:\n1. **P > ATC** → supernormal (economic) profit.\n2. **P = ATC** → normal profit (break-even point).\n3. **AVC < P < ATC** → loss, but **continue** producing (covers variable cost and some fixed cost).\n4. **P < AVC** → **shut down** (loss = TFC is smaller than the loss from operating).\n\nThe firm's short-run **supply curve** is its MC curve above minimum AVC."
+    },
+    {
+      "heading": "Long-run adjustment",
+      "body": "- If firms earn supernormal profits → **new firms enter** → market supply rises → price falls → profit returns to normal.\n- If firms make losses → **firms exit** → supply falls → price rises → normal profit.\n\nLong-run equilibrium: **P = MR = MC = minimum ATC = minimum LRAC**.\n\nEfficiency:\n- **Allocative efficiency**: P = MC (resources produce what society values most).\n- **Productive efficiency**: produced at lowest possible average cost."
+    },
+    {
+      "heading": "Assumptions and the firm as a price taker",
+      "body": "**Perfect competition** is a market structure with the following **assumptions**:\n1. **Very many buyers and sellers** — each too small to affect the market price.\n2. **Homogeneous (identical) products** — buyers see no difference between sellers' goods.\n3. **Free entry and exit** — no barriers in the long run.\n4. **Perfect knowledge (information)** — buyers and sellers know all prices and conditions.\n5. **Perfect mobility of factors** of production.\n6. **No government intervention** and no transport costs (in the pure model).\n\n**Price taker**: the market price is determined by **industry** demand and supply; each firm must accept that price. If a firm charged more, it would sell nothing; it has no reason to charge less because it can sell all it wants at the market price.\n- The **firm's demand curve is perfectly elastic (horizontal)** at the market price.\n- Therefore **Price = Average Revenue (AR) = Marginal Revenue (MR)**.\n- **Total revenue (TR) = P × Q**, a straight line from the origin.\n\n**Profit maximisation rule** (for all market structures): produce where **MR = MC**, with MC **rising** (cutting MR from below).\n- If MR > MC, producing one more unit adds more to revenue than to cost — expand output.\n- If MR < MC, the last unit adds more to cost than revenue — reduce output.\n- In perfect competition this becomes **P = MC**.\n\n**Real-world examples** close to perfect competition: markets for **agricultural products** (teff, maize, wheat sold by many small farmers in a local market), foreign exchange markets, and some stock markets — though no market fully satisfies all the assumptions. The model is mainly a **benchmark** for judging the efficiency of other market structures.\n\n**Short-run supply curve**: the firm's **MC curve above minimum AVC** is its short-run supply curve, because at each price it produces where P = MC. The **industry supply** curve is the horizontal sum of the firms' supply curves."
+    },
+    {
+      "heading": "Profit, loss and shutdown: worked analysis",
+      "body": "**Short-run outcomes** (the firm produces where P = MC; compare P with ATC and AVC at that output):\n\n1. **Supernormal profit**: P > ATC. Profit = (P – ATC) × Q.\n2. **Normal profit (break-even)**: P = ATC — economic profit is zero.\n3. **Loss but continue producing**: AVC < P < ATC. The firm covers all variable costs and part of its fixed costs; shutting down would mean losing **all** fixed costs, which is worse.\n4. **Shutdown point**: P = minimum AVC. Below this price, the firm should **shut down** in the short run because it cannot even cover its variable costs — its loss would equal TFC if it shuts down, which is smaller.\n\n**Worked example**: a firm faces market price P = 50 birr. At the profit-maximising output where MC = 50, Q = 100 units, ATC = 40 birr and AVC = 30 birr.\n- TR = 50 × 100 = 5 000 birr; TC = 40 × 100 = 4 000 birr.\n- **Profit = 1 000 birr** (supernormal).\n\nIf the price falls to 35 birr and the new output is Q = 80 with ATC = 42 and AVC = 31:\n- TR = 2 800; TC = 3 360 → loss = 560 birr.\n- Since P (35) > AVC (31), the firm **continues producing** in the short run: if it shut down it would lose its fixed cost = (42 – 31) × 80 = 880 birr, which is more than 560.\n\nIf the price falls to 28 birr, below minimum AVC (say 30), the firm should **shut down**.\n\n**Long-run equilibrium**:\n- **Supernormal profits attract new firms** (free entry) → industry supply increases → market price **falls** until profits are normal.\n- **Losses cause firms to leave** → supply falls → price **rises** until remaining firms earn normal profit.\n- In long-run equilibrium: **P = MR = AR = MC = minimum ATC** (also minimum LRAC).\n\n**Efficiency of perfect competition**:\n- **Allocative efficiency**: P = MC — resources produce what consumers value most.\n- **Productive efficiency**: production at minimum ATC — lowest possible cost.\n- Only normal profits in the long run; consumers get the lowest possible price.\n- **Criticisms**: unrealistic assumptions; no supernormal profits for research and innovation; no product variety; may not achieve economies of scale."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "economics-perfect-competition-fc1",
+      "front": "Firm's demand curve under perfect competition",
+      "back": "Horizontal (perfectly elastic)."
+    },
+    {
+      "id": "economics-perfect-competition-fc2",
+      "front": "Profit maximisation rule",
+      "back": "MR = MC."
+    },
+    {
+      "id": "economics-perfect-competition-fc3",
+      "front": "Shutdown point",
+      "back": "Price below minimum AVC."
+    },
+    {
+      "id": "economics-perfect-competition-fc4",
+      "front": "Long-run profit in perfect competition",
+      "back": "Zero economic (normal) profit."
+    },
+    {
+      "id": "economics-perfect-competition-fc5",
+      "front": "Price taker",
+      "back": "A firm that cannot influence market price."
+    },
+    {
+      "id": "economics-perfect-competition-fc6",
+      "front": "Long-run equilibrium condition",
+      "back": "P = MC = minimum ATC."
+    },
+    {
+      "id": "economics-perfect-competition-fc7",
+      "front": "Break-even point (perfect competition)",
+      "back": "P = minimum ATC."
+    },
+    {
+      "id": "economics-perfect-competition-fc8",
+      "front": "Short-run supply curve of a competitive firm",
+      "back": "MC curve above minimum AVC."
+    },
+    {
+      "id": "economics-perfect-competition-fc9",
+      "front": "Why firms enter in the long run",
+      "back": "Attracted by supernormal profits."
+    },
+    {
+      "id": "economics-perfect-competition-fc10",
+      "front": "Allocative efficiency",
+      "back": "P = MC."
+    },
+    {
+      "id": "economics-perfect-competition-fc11",
+      "front": "Productive efficiency",
+      "back": "Production at minimum average cost."
+    }
+  ],
+  "questions": [
+    {
+      "text": "In perfect competition, the firm's MR equals:",
+      "options": {
+        "A": "zero",
+        "B": "price",
+        "C": "TC",
+        "D": "AVC"
+      },
+      "answer": "B",
+      "explanation": "P = AR = MR.",
+      "id": "economics-perfect-competition-q1"
+    },
+    {
+      "text": "Which is NOT an assumption of perfect competition?",
+      "options": {
+        "A": "Barriers to entry",
+        "B": "Many sellers",
+        "C": "Homogeneous product",
+        "D": "Perfect information"
+      },
+      "answer": "A",
+      "explanation": "Free entry.",
+      "id": "economics-perfect-competition-q2"
+    },
+    {
+      "text": "A perfectly competitive firm should shut down in the short run if:",
+      "options": {
+        "A": "P < ATC",
+        "B": "P = MC",
+        "C": "P > AVC",
+        "D": "P < minimum AVC"
+      },
+      "answer": "D",
+      "explanation": "Cannot cover variable costs.",
+      "id": "economics-perfect-competition-q3"
+    },
+    {
+      "text": "In long-run equilibrium, a perfectly competitive firm earns:",
+      "options": {
+        "A": "supernormal profit",
+        "B": "losses",
+        "C": "normal profit",
+        "D": "monopoly profit"
+      },
+      "answer": "C",
+      "explanation": "Entry removes profit.",
+      "id": "economics-perfect-competition-q4"
+    },
+    {
+      "text": "All firms maximise profit where:",
+      "options": {
+        "A": "TR is maximum",
+        "B": "MR = MC",
+        "C": "AR = AC",
+        "D": "MC is minimum"
+      },
+      "answer": "B",
+      "explanation": "MR = MC.",
+      "id": "economics-perfect-competition-q5"
+    },
+    {
+      "text": "A competitive firm sells at P = 15. At its best output ATC = 12. The firm earns:",
+      "options": {
+        "A": "a loss",
+        "B": "supernormal profit",
+        "C": "normal profit",
+        "D": "zero revenue"
+      },
+      "answer": "B",
+      "explanation": "P > ATC.",
+      "id": "economics-perfect-competition-q6"
+    },
+    {
+      "text": "P = 10, AVC = 8, ATC = 12. In the short run the firm should:",
+      "options": {
+        "A": "shut down",
+        "B": "double output",
+        "C": "continue producing at a loss",
+        "D": "exit immediately"
+      },
+      "answer": "C",
+      "explanation": "Covers AVC.",
+      "id": "economics-perfect-competition-q7"
+    },
+    {
+      "text": "P = 6, minimum AVC = 7. The firm should:",
+      "options": {
+        "A": "continue",
+        "B": "shut down",
+        "C": "expand",
+        "D": "raise its price"
+      },
+      "answer": "B",
+      "explanation": "P < AVC.",
+      "id": "economics-perfect-competition-q8"
+    },
+    {
+      "text": "In the long run, entry of new firms causes price to:",
+      "options": {
+        "A": "fall to minimum ATC",
+        "B": "rise",
+        "C": "stay above ATC",
+        "D": "become zero"
+      },
+      "answer": "A",
+      "explanation": "Normal profit.",
+      "id": "economics-perfect-competition-q9"
+    },
+    {
+      "text": "At Q = 10, P = 8 and ATC = 6. Total profit is:",
+      "options": {
+        "A": "80",
+        "B": "60",
+        "C": "2",
+        "D": "20"
+      },
+      "answer": "D",
+      "explanation": "(8 − 6) × 10.",
+      "id": "economics-perfect-competition-q10"
+    },
+    {
+      "id": "economics-perfect-competition-q11",
+      "text": "A firm in perfect competition is a",
+      "options": {
+        "A": "Price taker",
+        "B": "Price maker",
+        "C": "Monopoly",
+        "D": "Cartel member"
+      },
+      "answer": "A",
+      "explanation": "Each firm is too small to affect the market price."
+    },
+    {
+      "id": "economics-perfect-competition-q12",
+      "text": "A profit-maximizing firm produces the output where",
+      "options": {
+        "A": "P = AFC",
+        "B": "TR = TC",
+        "C": "AR = AC",
+        "D": "MR = MC"
+      },
+      "answer": "D",
+      "explanation": "Profit is greatest where the extra revenue from one more unit equals its extra cost."
+    },
+    {
+      "id": "economics-perfect-competition-q13",
+      "text": "In the short run, a perfectly competitive firm shuts down if the price falls below",
+      "options": {
+        "A": "Average total cost",
+        "B": "Average variable cost",
+        "C": "Marginal revenue",
+        "D": "Average fixed cost"
+      },
+      "answer": "B",
+      "explanation": "Below AVC the firm cannot even cover its variable costs."
+    }
+  ]
+}

@@ -1,0 +1,384 @@
+{
+  "id": "scholastic-aptitude-fractions-percentages",
+  "summary": "Working with fractions, decimals and percentages: converting, comparing, percentage of an amount, percentage change and successive changes.",
+  "keyPoints": [
+    "Convert: fraction → decimal by dividing; decimal → percentage by ×100.",
+    "Key equivalents: ½ = 50%, ¼ = 25%, ⅕ = 20%, ⅛ = 12.5%, ⅓ ≈ 33.3%, ¾ = 75%.",
+    "x% of y = y% of x (8% of 50 = 50% of 8 = 4).",
+    "Percentage change = change/original × 100%.",
+    "Successive changes multiply: +20% then −20% gives 1.2 × 0.8 = 0.96, a 4% decrease."
+  ],
+  "notes": [
+    {
+      "heading": "Comparing fractions",
+      "body": "Cross-multiply or convert to decimals: 3/5 = 0.6, 5/8 = 0.625, so 5/8 is larger."
+    },
+    {
+      "heading": "Reverse percentages",
+      "body": "After a 25% increase a price is 500. Original = 500/1.25 = 400."
+    },
+    {
+      "heading": "Fraction–decimal–percentage equivalents",
+      "body": "Memorise:\n- 1/2 = 0.5 = 50%\n- 1/3 ≈ 0.333 = 33⅓%\n- 1/4 = 0.25 = 25%; 3/4 = 75%\n- 1/5 = 0.2 = 20%\n- 1/6 ≈ 16⅔%\n- 1/8 = 0.125 = 12.5%; 3/8 = 37.5%; 5/8 = 62.5%\n- 1/10 = 10%; 1/20 = 5%; 1/25 = 4%; 1/50 = 2%\n\nConversions: fraction → % multiply by 100; % → decimal divide by 100.\n\n**Comparing fractions**: convert to decimals or cross-multiply (*3/7 vs 4/9: 3×9 = 27 < 4×7 = 28 → 3/7 < 4/9*)."
+    },
+    {
+      "heading": "Percentage change and successive changes",
+      "body": "- **Percentage change** = (change ÷ original) × 100.\n- **Increase by x%**: multiply by (1 + x/100). **Decrease by x%**: multiply by (1 − x/100).\n- **Successive changes** multiply: +20% then −20% → 1.2 × 0.8 = 0.96 → **4% decrease** overall (not 0%).\n- **Successive percentage formula**: a% then b% → a + b + ab/100.\n- **Percentage points** vs **percent**: from 10% to 15% is a rise of 5 percentage points but 50%.\n\nExample: a shirt costs 400 birr, rises 25%, then is discounted 20%: 400 × 1.25 × 0.8 = **400 birr** (back to the start)."
+    },
+    {
+      "heading": "Reverse percentages and profit/loss",
+      "body": "**Reverse percentage**: find the original after a change — **divide** by the multiplier.\n- After a 15% increase, the price is 690 birr → original = 690 ÷ 1.15 = **600 birr**.\n- After a 20% discount, the price is 480 → original = 480 ÷ 0.8 = **600**.\n\n**Profit and loss**:\n- Profit = SP − CP; Profit % = profit ÷ CP × 100.\n- Loss % = loss ÷ CP × 100 (always on **cost price**).\n- SP = CP × (1 + profit%/100).\n\n**Simple interest**: I = P × R × T ÷ 100. **Compound**: A = P(1 + r/100)ⁿ."
+    },
+    {
+      "heading": "Practice set: fractions and percentages",
+      "body": "**Solve each problem** (answers below):\n\n1. What is 35% of 240?\n2. 18 is what percentage of 72?\n3. A shirt costs 400 birr. Its price is increased by 15%. What is the new price?\n4. After a 20% discount, a bag costs 640 birr. What was the original price?\n5. Arrange in ascending order: 3/5, 0.55, 62%, 7/12.\n6. A price rises by 10% and then falls by 10%. What is the overall percentage change?\n7. A trader buys an item for 800 birr and sells it for 1 000 birr. What is the profit percentage?\n8. In a class, 3/8 of the students are boys. If there are 15 girls, how many students are in the class?\n9. What is 2/3 of 3/4 of 120?\n10. A population of 50 000 grows by 4% per year. What will it be after 2 years?\n\n**Answers**:\n1. 0.35 × 240 = **84**.\n2. 18 ÷ 72 × 100 = **25%**.\n3. 400 × 1.15 = **460 birr**.\n4. 640 = 80% of original → original = 640 ÷ 0.80 = **800 birr**. (✗ Don't add 20% to 640 — that gives 768, which is wrong.)\n5. Convert to decimals: 3/5 = 0.60; 0.55; 62% = 0.62; 7/12 ≈ 0.583. → **0.55, 7/12, 3/5, 62%**.\n6. 1.10 × 0.90 = 0.99 → **1% decrease**. (Not zero — the 10% fall is taken from a larger amount.)\n7. Profit = 200; profit % = 200 ÷ 800 × 100 = **25%** (always on the **cost price**).\n8. Girls = 5/8 of the class = 15 → class = 15 × 8/5 = **24 students**.\n9. 3/4 × 120 = 90; 2/3 × 90 = **60**. (Or 2/3 × 3/4 = 1/2; 1/2 × 120 = 60.)\n10. 50 000 × 1.04 × 1.04 = 50 000 × 1.0816 = **54 080**.\n\n**Successive percentage change formula**: for changes of *a*% and *b*%, the overall change = ***a* + *b* + *ab*/100** (use negative values for decreases). Example: +10% and −10% → 10 − 10 + (10 × −10)/100 = **−1%**.\n\n**Multiplier method**: increase by *x*% → multiply by (1 + *x*/100); decrease by *x*% → multiply by (1 − *x*/100). This is the fastest way to handle repeated changes and reverse percentages."
+    },
+    {
+      "heading": "Useful fraction–percentage equivalents and shortcuts",
+      "body": "**Memorise these equivalents** — they save time in calculations:\n- 1/2 = 50% | 1/3 ≈ 33⅓% | 2/3 ≈ 66⅔% | 1/4 = 25% | 3/4 = 75%\n- 1/5 = 20% | 2/5 = 40% | 3/5 = 60% | 4/5 = 80%\n- 1/6 ≈ 16⅔% | 5/6 ≈ 83⅓% | 1/7 ≈ 14.29% | 1/8 = 12.5% | 3/8 = 37.5% | 5/8 = 62.5% | 7/8 = 87.5%\n- 1/9 ≈ 11.1% | 1/10 = 10% | 1/11 ≈ 9.09% | 1/12 ≈ 8⅓% | 1/16 = 6.25% | 1/20 = 5% | 1/25 = 4% | 1/40 = 2.5% | 1/50 = 2%\n\n**Mental shortcuts**:\n- **10%** — move the decimal point one place left: 10% of 350 = 35.\n- **5%** = half of 10%: 5% of 350 = 17.5.\n- **1%** — move two places: 1% of 350 = 3.5.\n- **Build others**: 15% = 10% + 5%; 25% = ¼; 35% = 30% + 5%; 12.5% = ⅛.\n- ***x*% of *y* = *y*% of *x***: 8% of 50 = 50% of 8 = **4**.\n- 75% of a number = the number − ¼ of it.\n\n**Comparing fractions quickly**:\n- **Cross-multiply**: compare 5/7 and 7/10 → 5 × 10 = 50 vs 7 × 7 = 49 → **5/7 is larger**.\n- **Compare to ½**: 4/9 < ½ < 5/9.\n- When numerators are equal, the fraction with the **smaller denominator** is larger (3/7 > 3/8).\n- Fractions with numerator one less than denominator (1/2, 2/3, 3/4, 4/5 …) **increase** as the numbers get larger.\n\n**Percentage point vs percent**: if an interest rate rises from 10% to 12%, it has risen by **2 percentage points** but by **20%** (2 ÷ 10 × 100).\n\n**Profit and loss summary**:\n- Profit = selling price (SP) − cost price (CP); loss = CP − SP.\n- Profit % = profit ÷ CP × 100; loss % = loss ÷ CP × 100.\n- SP = CP × (1 + profit%/100); CP = SP ÷ (1 + profit%/100).\n- **Discount** is calculated on the **marked (list) price**: SP = marked price × (1 − discount%/100).\n\n**Simple interest**: I = P × R × T ÷ 100 (P = principal, R = rate per year, T = years). Example: 5 000 birr at 8% for 3 years → I = 5 000 × 8 × 3 ÷ 100 = **1 200 birr**."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Percentage change",
+      "formula": "(change / original) × 100",
+      "where": ""
+    },
+    {
+      "name": "Successive change",
+      "formula": "a + b + ab/100",
+      "where": "a, b in %, negative for decreases"
+    },
+    {
+      "name": "Simple interest",
+      "formula": "I = PRT / 100",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "A trader buys a radio for 1 200 birr and sells it for 1 500 birr. Find the profit percentage.",
+      "solution": "Profit = 1500 − 1200 = 300. Profit % = 300/1200 × 100 = 25%."
+    },
+    {
+      "question": "A school's enrolment fell by 10% to 1 350 students. What was the original enrolment?",
+      "solution": "Original = 1350 ÷ 0.9 = 1500 students."
+    },
+    {
+      "question": "Find the simple interest on 5 000 birr at 8% per year for 3 years.",
+      "solution": "I = 5000 × 8 × 3 ÷ 100 = 1200 birr."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "scholastic-aptitude-fractions-percentages-fc1",
+      "front": "⅛ as a percentage",
+      "back": "12.5%."
+    },
+    {
+      "id": "scholastic-aptitude-fractions-percentages-fc2",
+      "front": "x% of y equals",
+      "back": "y% of x."
+    },
+    {
+      "id": "scholastic-aptitude-fractions-percentages-fc3",
+      "front": "+10% then −10%",
+      "back": "Net −1%."
+    },
+    {
+      "id": "scholastic-aptitude-fractions-percentages-fc4",
+      "front": "Reverse percentage method",
+      "back": "Divide by the multiplier."
+    },
+    {
+      "id": "scholastic-aptitude-fractions-percentages-fc5",
+      "front": "0.35 as a fraction",
+      "back": "7/20."
+    },
+    {
+      "id": "scholastic-aptitude-fractions-percentages-fc6",
+      "front": "3/8 as a percentage",
+      "back": "37.5%."
+    },
+    {
+      "id": "scholastic-aptitude-fractions-percentages-fc7",
+      "front": "+20% then −20%",
+      "back": "4% decrease overall."
+    },
+    {
+      "id": "scholastic-aptitude-fractions-percentages-fc8",
+      "front": "Profit % is calculated on",
+      "back": "Cost price."
+    },
+    {
+      "id": "scholastic-aptitude-fractions-percentages-fc9",
+      "front": "Percentage points vs percent",
+      "back": "10% → 15% is +5 points but +50%."
+    },
+    {
+      "id": "scholastic-aptitude-fractions-percentages-fc10",
+      "front": "Simple interest formula",
+      "back": "I = PRT/100."
+    }
+  ],
+  "questions": [
+    {
+      "text": "What is 15% of 240?",
+      "options": {
+        "A": "24",
+        "B": "32",
+        "C": "40",
+        "D": "36"
+      },
+      "answer": "D",
+      "explanation": "0.15 × 240.",
+      "id": "scholastic-aptitude-fractions-percentages-q1"
+    },
+    {
+      "text": "Which is largest?",
+      "options": {
+        "A": "2/3",
+        "B": "0.6",
+        "C": "65%",
+        "D": "5/8"
+      },
+      "answer": "A",
+      "explanation": "0.667 is largest.",
+      "id": "scholastic-aptitude-fractions-percentages-q2"
+    },
+    {
+      "text": "A price rises from 50 to 60. The percentage increase is:",
+      "options": {
+        "A": "10%",
+        "B": "16.7%",
+        "C": "20%",
+        "D": "25%"
+      },
+      "answer": "C",
+      "explanation": "10/50.",
+      "id": "scholastic-aptitude-fractions-percentages-q3"
+    },
+    {
+      "text": "After a 20% discount a book costs 160 birr. The original price was:",
+      "options": {
+        "A": "192",
+        "B": "180",
+        "C": "128",
+        "D": "200"
+      },
+      "answer": "D",
+      "explanation": "160/0.8.",
+      "id": "scholastic-aptitude-fractions-percentages-q4"
+    },
+    {
+      "text": "A number is increased by 50% and then decreased by 50%. The net change is:",
+      "options": {
+        "A": "0%",
+        "B": "−25%",
+        "C": "+25%",
+        "D": "−50%"
+      },
+      "answer": "B",
+      "explanation": "1.5 × 0.5 = 0.75.",
+      "id": "scholastic-aptitude-fractions-percentages-q5"
+    },
+    {
+      "text": "4% of 25 is the same as:",
+      "options": {
+        "A": "4% of 4",
+        "B": "25% of 25",
+        "C": "25% of 4",
+        "D": "40% of 2.5"
+      },
+      "answer": "C",
+      "explanation": "x% of y = y% of x.",
+      "id": "scholastic-aptitude-fractions-percentages-q6"
+    },
+    {
+      "text": "A price rises from 80 to 100 birr. The percentage increase is:",
+      "options": {
+        "A": "20%",
+        "B": "80%",
+        "C": "125%",
+        "D": "25%"
+      },
+      "answer": "D",
+      "explanation": "20/80.",
+      "id": "scholastic-aptitude-fractions-percentages-q7"
+    },
+    {
+      "text": "After a 25% increase, a price is 500 birr. The original price was:",
+      "options": {
+        "A": "375",
+        "B": "400",
+        "C": "625",
+        "D": "475"
+      },
+      "answer": "B",
+      "explanation": "500/1.25.",
+      "id": "scholastic-aptitude-fractions-percentages-q8"
+    },
+    {
+      "text": "A 10% increase followed by a 10% decrease gives an overall:",
+      "options": {
+        "A": "no change",
+        "B": "1% increase",
+        "C": "1% decrease",
+        "D": "20% change"
+      },
+      "answer": "C",
+      "explanation": "1.1 × 0.9.",
+      "id": "scholastic-aptitude-fractions-percentages-q9"
+    },
+    {
+      "text": "An item bought for 800 is sold at a 15% loss. The selling price is:",
+      "options": {
+        "A": "920",
+        "B": "680",
+        "C": "120",
+        "D": "785"
+      },
+      "answer": "B",
+      "explanation": "800 × 0.85.",
+      "id": "scholastic-aptitude-fractions-percentages-q10"
+    },
+    {
+      "text": "Simple interest on 2 000 at 5% for 4 years is:",
+      "options": {
+        "A": "400",
+        "B": "200",
+        "C": "100",
+        "D": "800"
+      },
+      "answer": "A",
+      "explanation": "2000×5×4/100.",
+      "id": "scholastic-aptitude-fractions-percentages-q11"
+    },
+    {
+      "id": "scholastic-aptitude-fractions-percentages-q12",
+      "text": "What is 25% of 480?",
+      "options": {
+        "A": "96",
+        "B": "120",
+        "C": "160",
+        "D": "240"
+      },
+      "answer": "B",
+      "explanation": "25% = 1/4, and 480 ÷ 4 = 120."
+    },
+    {
+      "id": "scholastic-aptitude-fractions-percentages-q13",
+      "text": "A shirt costs 400 Birr. Its price rises by 15%. What is the new price?",
+      "options": {
+        "A": "415 Birr",
+        "B": "440 Birr",
+        "C": "460 Birr",
+        "D": "600 Birr"
+      },
+      "answer": "C",
+      "explanation": "15% of 400 = 60, so the new price is 460 Birr."
+    },
+    {
+      "id": "scholastic-aptitude-fractions-percentages-q14",
+      "text": "A price falls from 250 Birr to 200 Birr. What is the percentage decrease?",
+      "options": {
+        "A": "20%",
+        "B": "25%",
+        "C": "50%",
+        "D": "80%"
+      },
+      "answer": "A",
+      "explanation": "Decrease = 50 ÷ 250 × 100 = 20%."
+    },
+    {
+      "id": "scholastic-aptitude-fractions-percentages-q15",
+      "text": "Three quarters of a number is 36. What is the number?",
+      "options": {
+        "A": "27",
+        "B": "45",
+        "C": "48",
+        "D": "108"
+      },
+      "answer": "C",
+      "explanation": "Number = 36 ÷ 3/4 = 48."
+    },
+    {
+      "id": "scholastic-aptitude-fractions-percentages-q16",
+      "text": "A price is increased by 10% and then decreased by 10%. Overall, the price",
+      "options": {
+        "A": "Does not change",
+        "B": "Decreases by 1%",
+        "C": "Increases by 1%",
+        "D": "Decreases by 10%"
+      },
+      "answer": "B",
+      "explanation": "1.10 × 0.90 = 0.99, a 1% decrease."
+    },
+    {
+      "id": "scholastic-aptitude-fractions-percentages-q17",
+      "text": "2/5 + 1/4 =",
+      "options": {
+        "A": "1/2",
+        "B": "3/9",
+        "C": "3/20",
+        "D": "13/20"
+      },
+      "answer": "D",
+      "explanation": "8/20 + 5/20 = 13/20."
+    },
+    {
+      "id": "scholastic-aptitude-fractions-percentages-q18",
+      "text": "A student scores 42 out of 60. What is the percentage score?",
+      "options": {
+        "A": "60%",
+        "B": "65%",
+        "C": "70%",
+        "D": "72%"
+      },
+      "answer": "C",
+      "explanation": "42 ÷ 60 × 100 = 70%."
+    },
+    {
+      "id": "scholastic-aptitude-fractions-percentages-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/scholastic-aptitude/scholastic-aptitude-model-2017-oeb-q49.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "C(4,2) ÷ C(10,2) = 6 ÷ 45 = 2/15.",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-fractions-percentages-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/scholastic-aptitude/scholastic-aptitude-model-2017-oeb-q52.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "100,000 × 0.75⁴ = 31,640.625.",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "scholastic-aptitude-fractions-percentages-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/scholastic-aptitude/scholastic-aptitude-model-2017-oeb-q55.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "explanation": "A: (85 − 75)/75 ≈ 13.3%. B: (220 − 200)/200 = 10%. A is greater.",
+      "source": "Scholastic Aptitude Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

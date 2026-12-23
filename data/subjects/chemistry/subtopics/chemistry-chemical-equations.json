@@ -1,0 +1,279 @@
+{
+  "id": "chemistry-chemical-equations",
+  "summary": "Writing and balancing chemical equations, state symbols, energy changes, and the main types of chemical reaction.",
+  "keyPoints": [
+    "A chemical equation shows reactants → products using formulas; it must be balanced (same number of each atom on both sides).",
+    "Balance by changing coefficients, never subscripts.",
+    "State symbols: (s) solid, (l) liquid, (g) gas, (aq) dissolved in water.",
+    "Types: combination (synthesis), decomposition, single displacement, double displacement, combustion.",
+    "Exothermic reactions release heat (ΔH negative); endothermic reactions absorb heat (ΔH positive)."
+  ],
+  "notes": [
+    {
+      "heading": "Balancing",
+      "body": "Unbalanced: H₂ + O₂ → H₂O. Balanced: 2H₂ + O₂ → 2H₂O.\nTip: balance elements that appear in only one compound on each side first, leave H and O (or free elements) until last.\nCH₄ + 2O₂ → CO₂ + 2H₂O."
+    },
+    {
+      "heading": "Types of reaction",
+      "body": "• Combination: A + B → AB (2Mg + O₂ → 2MgO).\n• Decomposition: AB → A + B (CaCO₃ → CaO + CO₂ on heating).\n• Single displacement: A + BC → AC + B (Zn + CuSO₄ → ZnSO₄ + Cu); a more reactive metal displaces a less reactive one.\n• Double displacement: AB + CD → AD + CB, often forming a precipitate or water (AgNO₃ + NaCl → AgCl↓ + NaNO₃).\n• Combustion: fuel + O₂ → CO₂ + H₂O."
+    },
+    {
+      "heading": "Energy changes",
+      "body": "Exothermic: burning, neutralisation, respiration (surroundings get hotter). Endothermic: photosynthesis, thermal decomposition, dissolving ammonium nitrate (surroundings get colder). Activation energy is the minimum energy needed to start a reaction."
+    },
+    {
+      "heading": "Writing and balancing equations step by step",
+      "body": "1. Write a **word equation**: methane + oxygen → carbon dioxide + water.\n2. Write correct **formulas**: CH₄ + O₂ → CO₂ + H₂O.\n3. **Balance** atoms by changing **coefficients** only (never subscripts):\n   - C: 1 = 1 ✓\n   - H: 4 on left → put 2 in front of H₂O.\n   - O: right has 2 + 2 = 4 → put 2 in front of O₂.\n   - **CH₄ + 2O₂ → CO₂ + 2H₂O**\n4. Add **state symbols**: (s), (l), (g), (aq).\n\nTips: balance metals first, then non-metals, then H, and **O last**; treat polyatomic ions (SO₄²⁻) as units if unchanged.\n\nExample: Al + O₂ → Al₂O₃ → **4Al + 3O₂ → 2Al₂O₃**.\nExample: Fe₂O₃ + CO → Fe + CO₂ → **Fe₂O₃ + 3CO → 2Fe + 3CO₂**."
+    },
+    {
+      "heading": "Classifying reactions",
+      "body": "- **Combination (synthesis)**: A + B → AB: 2Mg + O₂ → 2MgO.\n- **Decomposition**: AB → A + B: CaCO₃ → CaO + CO₂ (thermal); 2H₂O → 2H₂ + O₂ (electrolysis); 2H₂O₂ → 2H₂O + O₂.\n- **Single displacement**: A + BC → AC + B (A more reactive): Zn + CuSO₄ → ZnSO₄ + Cu.\n- **Double displacement (metathesis)**: AB + CD → AD + CB — includes **precipitation** (AgNO₃ + NaCl → AgCl↓ + NaNO₃) and **neutralisation** (HCl + NaOH → NaCl + H₂O).\n- **Combustion**: fuel + O₂ → CO₂ + H₂O (+ energy).\n- **Redox**: involves electron transfer (many of the above).\n\n**Energy changes**:\n- **Exothermic** (ΔH negative): releases heat — combustion, neutralisation, respiration.\n- **Endothermic** (ΔH positive): absorbs heat — thermal decomposition, photosynthesis, dissolving NH₄NO₃ (cold packs).\n\n**Ionic equations** show only the particles that change: Ag⁺(aq) + Cl⁻(aq) → AgCl(s). Na⁺ and NO₃⁻ are **spectator ions**."
+    },
+    {
+      "heading": "State symbols, ionic equations and reading equations quantitatively",
+      "body": "**State symbols**: (s) solid, (l) liquid, (g) gas, (aq) aqueous — dissolved in water.\n- Zn(s) + 2HCl(aq) → ZnCl₂(aq) + H₂(g)\n- CaCO₃(s) → CaO(s) + CO₂(g)\n\n**What a balanced equation tells you**:\n- 2H₂(g) + O₂(g) → 2H₂O(l) means 2 **molecules** (or **moles**) of hydrogen react with 1 of oxygen to give 2 of water.\n- In masses: 4 g H₂ + 32 g O₂ → 36 g H₂O (mass conserved).\n- For gases, the mole ratio is also the **volume ratio** (at the same T and P): 2 volumes H₂ + 1 volume O₂.\n- It does **not** tell you the rate, whether the reaction actually happens, or the conditions (unless written over the arrow: heat Δ, catalyst, pressure).\n\n**Ionic equations** show only the particles that change:\n1. Write the balanced full equation with state symbols.\n2. Split strong electrolytes in (aq) into ions.\n3. Cancel **spectator ions** (appear unchanged on both sides).\n- Neutralisation: H⁺(aq) + OH⁻(aq) → H₂O(l).\n- Precipitation of silver chloride: Ag⁺(aq) + Cl⁻(aq) → AgCl(s).\n- Metal displacement: Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s).\n- Acid + carbonate: 2H⁺(aq) + CO₃²⁻(aq) → H₂O(l) + CO₂(g).\n\n**Check an ionic equation**: atoms **and charges** must balance on both sides."
+    },
+    {
+      "heading": "Word equations to balanced equations: practice set",
+      "body": "**Method**: (1) write the word equation, (2) write correct formulas (never change a formula to balance), (3) balance one element at a time — leave H and O (or free elements) until last, (4) check every atom.\n\n1. Methane burns in oxygen: CH₄ + **2**O₂ → CO₂ + **2**H₂O.\n2. Propane burns: C₃H₈ + **5**O₂ → **3**CO₂ + **4**H₂O.\n3. Iron + oxygen → iron(III) oxide: **4**Fe + **3**O₂ → **2**Fe₂O₃.\n4. Aluminium + hydrochloric acid: **2**Al + **6**HCl → **2**AlCl₃ + **3**H₂.\n5. Sodium + water: **2**Na + **2**H₂O → **2**NaOH + H₂.\n6. Ammonia synthesis: N₂ + **3**H₂ ⇌ **2**NH₃.\n7. Photosynthesis: **6**CO₂ + **6**H₂O → C₆H₁₂O₆ + **6**O₂.\n8. Fermentation: C₆H₁₂O₆ → **2**C₂H₅OH + **2**CO₂.\n9. Calcium hydroxide + phosphoric acid: **3**Ca(OH)₂ + **2**H₃PO₄ → Ca₃(PO₄)₂ + **6**H₂O.\n10. Ethane burns: **2**C₂H₆ + **7**O₂ → **4**CO₂ + **6**H₂O (fractions trick: C₂H₆ + 3½O₂ → ..., then double).\n11. Thermal decomposition of potassium chlorate: **2**KClO₃ → **2**KCl + **3**O₂.\n12. Iron(III) oxide reduced in the blast furnace: Fe₂O₃ + **3**CO → **2**Fe + **3**CO₂.\n\n**Tip for polyatomic ions** that stay intact (SO₄, NO₃, PO₄): balance them as a single unit.\n\n**Incomplete combustion** (limited oxygen): 2CH₄ + 3O₂ → 2CO + 4H₂O — produces poisonous **carbon monoxide**; why charcoal stoves must never be used in closed rooms."
+    }
+  ],
+  "examples": [
+    {
+      "question": "Balance: C₃H₈ + O₂ → CO₂ + H₂O.",
+      "solution": "C: 3CO₂. H: 8 → 4H₂O. O on right: 6 + 4 = 10 → 5O₂.\nC₃H₈ + 5O₂ → 3CO₂ + 4H₂O."
+    },
+    {
+      "question": "Balance: NH₃ + O₂ → NO + H₂O.",
+      "solution": "N: NH₃ and NO 1:1. H: 2NH₃ → 3H₂O. To make integers: 4NH₃ → 4NO + 6H₂O. O: 4 + 6 = 10 → 5O₂.\n4NH₃ + 5O₂ → 4NO + 6H₂O."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-chemical-equations-fc1",
+      "front": "Balanced equation",
+      "back": "An equation with the same number of each type of atom on both sides."
+    },
+    {
+      "id": "chemistry-chemical-equations-fc2",
+      "front": "What may you change to balance an equation?",
+      "back": "Coefficients only, never subscripts."
+    },
+    {
+      "id": "chemistry-chemical-equations-fc3",
+      "front": "State symbol (aq)",
+      "back": "Dissolved in water (aqueous)."
+    },
+    {
+      "id": "chemistry-chemical-equations-fc4",
+      "front": "Single displacement reaction",
+      "back": "A more reactive element replaces a less reactive one in a compound."
+    },
+    {
+      "id": "chemistry-chemical-equations-fc5",
+      "front": "Double displacement reaction",
+      "back": "Two compounds exchange ions, often forming a precipitate."
+    },
+    {
+      "id": "chemistry-chemical-equations-fc6",
+      "front": "Exothermic reaction",
+      "back": "Releases heat to the surroundings; ΔH negative."
+    },
+    {
+      "id": "chemistry-chemical-equations-fc7",
+      "front": "Endothermic reaction",
+      "back": "Absorbs heat; ΔH positive."
+    },
+    {
+      "id": "chemistry-chemical-equations-fc8",
+      "front": "Balanced combustion of methane",
+      "back": "CH₄ + 2O₂ → CO₂ + 2H₂O."
+    },
+    {
+      "id": "chemistry-chemical-equations-fc9",
+      "front": "Balancing rule",
+      "back": "Change coefficients, never subscripts."
+    },
+    {
+      "id": "chemistry-chemical-equations-fc10",
+      "front": "Single displacement condition",
+      "back": "The free element must be more reactive."
+    },
+    {
+      "id": "chemistry-chemical-equations-fc11",
+      "front": "Exothermic ΔH sign",
+      "back": "Negative."
+    },
+    {
+      "id": "chemistry-chemical-equations-fc12",
+      "front": "Spectator ions",
+      "back": "Ions unchanged during the reaction."
+    },
+    {
+      "id": "chemistry-chemical-equations-fc13",
+      "front": "Thermal decomposition of CaCO₃",
+      "back": "CaCO₃ → CaO + CO₂."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Balance: __Al + __O₂ → __Al₂O₃",
+      "options": {
+        "A": "4, 3, 2",
+        "B": "2, 3, 1",
+        "C": "1, 3, 2",
+        "D": "4, 2, 3"
+      },
+      "answer": "A",
+      "explanation": "4Al + 3O₂ → 2Al₂O₃ gives 4 Al and 6 O on each side.",
+      "id": "chemistry-chemical-equations-q1"
+    },
+    {
+      "text": "Zn + CuSO₄ → ZnSO₄ + Cu is a:",
+      "options": {
+        "A": "combination reaction",
+        "B": "single displacement",
+        "C": "decomposition",
+        "D": "combustion"
+      },
+      "answer": "B",
+      "explanation": "Zinc displaces copper from its salt.",
+      "id": "chemistry-chemical-equations-q2"
+    },
+    {
+      "text": "CaCO₃ → CaO + CO₂ on heating is a:",
+      "options": {
+        "A": "combination reaction",
+        "B": "neutralisation",
+        "C": "decomposition reaction",
+        "D": "displacement"
+      },
+      "answer": "C",
+      "explanation": "One compound breaks into simpler substances.",
+      "id": "chemistry-chemical-equations-q3"
+    },
+    {
+      "text": "Which process is endothermic?",
+      "options": {
+        "A": "Burning charcoal",
+        "B": "Neutralisation",
+        "C": "Respiration",
+        "D": "Photosynthesis"
+      },
+      "answer": "D",
+      "explanation": "Plants absorb light energy.",
+      "id": "chemistry-chemical-equations-q4"
+    },
+    {
+      "text": "In AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq), the precipitate is:",
+      "options": {
+        "A": "AgNO₃",
+        "B": "NaCl",
+        "C": "NaNO₃",
+        "D": "AgCl"
+      },
+      "answer": "D",
+      "explanation": "(s) shows the insoluble solid.",
+      "id": "chemistry-chemical-equations-q5"
+    },
+    {
+      "text": "The balanced equation for H₂ + O₂ → H₂O is:",
+      "options": {
+        "A": "2H₂ + O₂ → 2H₂O",
+        "B": "H₂ + O₂ → H₂O₂",
+        "C": "H₂ + 2O₂ → 2H₂O",
+        "D": "2H₂ + 2O₂ → 2H₂O"
+      },
+      "answer": "A",
+      "explanation": "Balance O.",
+      "id": "chemistry-chemical-equations-q6"
+    },
+    {
+      "text": "Which reaction is endothermic?",
+      "options": {
+        "A": "Thermal decomposition of limestone",
+        "B": "Combustion of methane",
+        "C": "Neutralisation",
+        "D": "Respiration"
+      },
+      "answer": "A",
+      "explanation": "Absorbs heat.",
+      "id": "chemistry-chemical-equations-q7"
+    },
+    {
+      "text": "In AgNO₃ + NaCl → AgCl + NaNO₃, the spectator ions are:",
+      "options": {
+        "A": "Ag⁺ and Cl⁻",
+        "B": "Ag⁺ and Na⁺",
+        "C": "Na⁺ and NO₃⁻",
+        "D": "all ions"
+      },
+      "answer": "C",
+      "explanation": "Unchanged.",
+      "id": "chemistry-chemical-equations-q8"
+    },
+    {
+      "text": "In the balanced equation 2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O, the coefficient of O₂ is:",
+      "options": {
+        "A": "3.5",
+        "B": "5",
+        "C": "6",
+        "D": "7"
+      },
+      "answer": "D",
+      "explanation": "8 + 6 = 14 O.",
+      "id": "chemistry-chemical-equations-q9"
+    },
+    {
+      "text": "CaO + H₂O → Ca(OH)₂ is a:",
+      "options": {
+        "A": "decomposition",
+        "B": "combination",
+        "C": "displacement",
+        "D": "combustion"
+      },
+      "answer": "B",
+      "explanation": "Synthesis.",
+      "id": "chemistry-chemical-equations-q10"
+    },
+    {
+      "id": "chemistry-chemical-equations-q11",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q78.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equations-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q83.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-chemical-equations-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q28.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    }
+  ]
+}

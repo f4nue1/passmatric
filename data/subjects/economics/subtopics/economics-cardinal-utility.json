@@ -1,0 +1,262 @@
+{
+  "id": "economics-cardinal-utility",
+  "summary": "Utility, the cardinal approach (total and marginal utility), the law of diminishing marginal utility, and consumer equilibrium under cardinal utility.",
+  "keyPoints": [
+    "Utility is the satisfaction a consumer gets from consuming a good or service.",
+    "Cardinal approach: utility can be measured in numbers (utils).",
+    "Total utility (TU) is the total satisfaction; marginal utility (MU) is the extra satisfaction from one more unit: MU = ΔTU/ΔQ.",
+    "Law of diminishing marginal utility: as more units are consumed, MU eventually falls.",
+    "Consumer equilibrium (one good): MU = P; (two goods): MUx/Px = MUy/Py, subject to the budget."
+  ],
+  "notes": [
+    {
+      "heading": "TU and MU",
+      "body": "When MU is positive, TU rises; when MU = 0, TU is at its maximum; when MU is negative, TU falls."
+    },
+    {
+      "heading": "Example",
+      "body": "Units: 1, 2, 3, 4 with TU 10, 18, 24, 26 → MU 10, 8, 6, 2 (diminishing)."
+    },
+    {
+      "heading": "Assumptions of the cardinal approach",
+      "body": "1. **Rationality**: the consumer aims to maximise satisfaction.\n2. **Utility is measurable** in utils (or money).\n3. **Constant marginal utility of money**.\n4. **Diminishing marginal utility** of goods.\n5. **Independent utilities**: utility from one good does not depend on others.\n\nCriticism: utility cannot really be measured in numbers, and the marginal utility of money is not constant — this led to the **ordinal approach**."
+    },
+    {
+      "heading": "Worked example: TU and MU table",
+      "body": "- 1 unit: TU 20, MU 20\n- 2 units: TU 36, MU 16\n- 3 units: TU 48, MU 12\n- 4 units: TU 56, MU 8\n- 5 units: TU 60, MU 4\n- 6 units: TU 60, MU 0 ← **saturation point** (TU max)\n- 7 units: TU 56, MU −4\n\nIf the price is 8 birr and 1 util = 1 birr, the consumer buys **4 units**, where MU = P."
+    },
+    {
+      "heading": "Consumer surplus",
+      "body": "**Consumer surplus** = what a consumer is willing to pay − what they actually pay.\n\nExample: you would pay up to 30 birr for a book but it costs 20 birr → consumer surplus = **10 birr**.\n\nOn a demand graph, consumer surplus is the area **below the demand curve and above the price**.\n\nThe **paradox of value** (water vs diamonds): water has high total utility but low marginal utility because it is plentiful; diamonds are scarce, so their marginal utility and price are high."
+    },
+    {
+      "heading": "The law of diminishing marginal utility explained",
+      "body": "**Utility** is the satisfaction a consumer gets from consuming a good or service. In the **cardinal approach** (developed by economists such as **Jevons, Menger, Walras** and **Alfred Marshall**), utility is assumed to be **measurable in numbers** — units called **utils**.\n\n**Total utility (TU)**: the total satisfaction from consuming a given quantity of a good.\n**Marginal utility (MU)**: the **extra** satisfaction from consuming **one more unit**: **MU = ΔTU / ΔQ**.\n\n**The law of diminishing marginal utility**: as a consumer consumes more and more units of a good in a given period, *ceteris paribus*, the **marginal utility of each additional unit eventually declines**.\n- Example: a thirsty student drinks glasses of water. The first glass gives great satisfaction (say 20 utils), the second less (14), the third even less (8), the fourth very little (2), and a fifth might cause discomfort (MU = –3).\n\n**Relationship between TU and MU**:\n- When **MU is positive**, TU **increases**.\n- When **MU = 0**, TU is at its **maximum** (the **saturation point**).\n- When **MU is negative**, TU **decreases**.\n- TU is the sum of all MUs.\n\n**Conditions (assumptions) for the law to hold**:\n- Units are **homogeneous** (identical) and of a reasonable size (not tiny sips).\n- Consumption is **continuous** — without long time gaps.\n- The consumer's **tastes, income and the price of the good stay constant**.\n- The consumer is **rational**.\n\n**Exceptions or apparent exceptions**: hobbies and collections (stamps, coins), addictive goods, money (some argue MU of money diminishes only slowly), and goods whose value increases with use by others (network goods). Most economists see these as special cases rather than true exceptions.\n\n**Why it matters**: it helps explain why the **demand curve slopes downward** — consumers will buy more units only at a lower price, because each extra unit gives less satisfaction."
+    },
+    {
+      "heading": "Consumer equilibrium under the cardinal approach",
+      "body": "**One good**: a consumer maximises satisfaction where the **marginal utility of the good equals its price** (when utility is measured in money terms): **MUx = Px**. If MU > P, buying more adds more satisfaction than it costs; if MU < P, the consumer should buy less.\n\n**Two or more goods — the law of equi-marginal utility**: a consumer with limited income maximises total utility when the **marginal utility per birr spent** is equal for all goods:\n\n**MUx / Px = MUy / Py = … = MU of money**\n\nand all income is spent: **Px·X + Py·Y = M** (income).\n\n**Worked example**: Abebe has **12 birr** to spend on bread (price 2 birr) and tea (price 1 birr). His marginal utilities are:\n\n- Bread: 1st = 20, 2nd = 16, 3rd = 12, 4th = 8, 5th = 4\n- Tea: 1st = 10, 2nd = 8, 3rd = 6, 4th = 4, 5th = 2\n\nMU per birr — bread (÷2): 10, 8, 6, 4, 2; tea (÷1): 10, 8, 6, 4, 2.\n\nAllocate birr to the highest MU per birr until the money is used: combination **4 bread and 4 tea** gives MU/P = 4 for both goods and costs 4×2 + 4×1 = **12 birr** ✓. Total utility = (20+16+12+8) + (10+8+6+4) = 56 + 28 = **84 utils** — no other affordable combination gives more.\n\n**Deriving the demand curve**: if the price of bread falls, MU/P for bread rises above that of tea, so the consumer buys **more bread** until equality is restored — showing the inverse relationship between price and quantity demanded.\n\n**Criticisms of the cardinal approach**:\n- Utility is **subjective** and cannot really be measured in numbers.\n- It assumes the **marginal utility of money is constant**, which is unrealistic, especially for large purchases.\n- It ignores the **interdependence** of goods (substitutes and complements).\n- It cannot separate the **income and substitution effects** of a price change — leading to the development of the **ordinal (indifference curve) approach**."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Marginal utility",
+      "formula": "MU = ΔTU / ΔQ",
+      "where": ""
+    },
+    {
+      "name": "Equimarginal principle",
+      "formula": "MUx/Px = MUy/Py",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "A consumer has MU of good X = 40, 30, 20, 10 for units 1–4 and MU of good Y = 24, 18, 12, 6. Px = 10, Py = 6. Income = 48. What combination maximises utility?",
+      "solution": "MU per birr: X → 40/10 = 4, 30/10 = 3, 20/10 = 2, 10/10 = 1. Y → 24/6 = 4, 18/6 = 3, 12/6 = 2, 6/6 = 1.\nBuy units in order of highest MU per birr: X1 and Y1 (4), then X2 and Y2 (3), then X3 and Y3 (2).\nCost = 3 × 10 + 3 × 6 = 30 + 18 = 48 = income.\nEquilibrium: 3 units of X and 3 units of Y, where MUx/Px = MUy/Py = 2 and all income is spent."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "economics-cardinal-utility-fc1",
+      "front": "Utility",
+      "back": "Satisfaction from consumption."
+    },
+    {
+      "id": "economics-cardinal-utility-fc2",
+      "front": "Marginal utility",
+      "back": "Extra satisfaction from one more unit."
+    },
+    {
+      "id": "economics-cardinal-utility-fc3",
+      "front": "Law of diminishing marginal utility",
+      "back": "MU falls as consumption increases."
+    },
+    {
+      "id": "economics-cardinal-utility-fc4",
+      "front": "When is TU maximum?",
+      "back": "When MU = 0."
+    },
+    {
+      "id": "economics-cardinal-utility-fc5",
+      "front": "Equilibrium with two goods (cardinal)",
+      "back": "MUx/Px = MUy/Py."
+    },
+    {
+      "id": "economics-cardinal-utility-fc6",
+      "front": "Unit of cardinal utility",
+      "back": "Utils."
+    },
+    {
+      "id": "economics-cardinal-utility-fc7",
+      "front": "Saturation point",
+      "back": "Where TU is maximum and MU = 0."
+    },
+    {
+      "id": "economics-cardinal-utility-fc8",
+      "front": "Consumer surplus",
+      "back": "Willingness to pay minus actual price."
+    },
+    {
+      "id": "economics-cardinal-utility-fc9",
+      "front": "Paradox of value",
+      "back": "Water has high total utility but low price; diamonds the opposite."
+    },
+    {
+      "id": "economics-cardinal-utility-fc10",
+      "front": "Assumption about the marginal utility of money (cardinal)",
+      "back": "It is constant."
+    },
+    {
+      "id": "economics-cardinal-utility-fc11",
+      "front": "Equilibrium for one good (cardinal)",
+      "back": "MU = P."
+    }
+  ],
+  "questions": [
+    {
+      "text": "If TU rises from 20 to 26 when consumption increases from 3 to 4 units, MU of the 4th unit is:",
+      "options": {
+        "A": "26",
+        "B": "6",
+        "C": "20",
+        "D": "46"
+      },
+      "answer": "B",
+      "explanation": "26 − 20.",
+      "id": "economics-cardinal-utility-q1"
+    },
+    {
+      "text": "Total utility is maximum when marginal utility is:",
+      "options": {
+        "A": "maximum",
+        "B": "negative",
+        "C": "zero",
+        "D": "equal to TU"
+      },
+      "answer": "C",
+      "explanation": "MU = 0.",
+      "id": "economics-cardinal-utility-q2"
+    },
+    {
+      "text": "The law of diminishing marginal utility states that:",
+      "options": {
+        "A": "MU falls as more units are consumed",
+        "B": "TU always falls",
+        "C": "MU rises with consumption",
+        "D": "prices fall"
+      },
+      "answer": "A",
+      "explanation": "Diminishing MU.",
+      "id": "economics-cardinal-utility-q3"
+    },
+    {
+      "text": "A consumer is in equilibrium with two goods when:",
+      "options": {
+        "A": "MUx = MUy",
+        "B": "Px = Py",
+        "C": "TUx = TUy",
+        "D": "MUx/Px = MUy/Py"
+      },
+      "answer": "D",
+      "explanation": "Equal marginal utility per birr.",
+      "id": "economics-cardinal-utility-q4"
+    },
+    {
+      "text": "If MUx/Px = 4 and MUy/Py = 2, the consumer should:",
+      "options": {
+        "A": "buy more X and less Y",
+        "B": "buy more Y",
+        "C": "stop buying X",
+        "D": "do nothing"
+      },
+      "answer": "A",
+      "explanation": "X gives more utility per birr.",
+      "id": "economics-cardinal-utility-q5"
+    },
+    {
+      "text": "A consumer would pay 50 birr for a shirt priced at 35 birr. Consumer surplus is:",
+      "options": {
+        "A": "15",
+        "B": "85",
+        "C": "35",
+        "D": "50"
+      },
+      "answer": "A",
+      "explanation": "50 − 35.",
+      "id": "economics-cardinal-utility-q6"
+    },
+    {
+      "text": "If MU becomes negative, total utility:",
+      "options": {
+        "A": "rises",
+        "B": "falls",
+        "C": "is maximum",
+        "D": "is zero"
+      },
+      "answer": "B",
+      "explanation": "Declines.",
+      "id": "economics-cardinal-utility-q7"
+    },
+    {
+      "text": "The paradox of value is explained by:",
+      "options": {
+        "A": "total utility",
+        "B": "income effect",
+        "C": "price controls",
+        "D": "marginal utility and scarcity"
+      },
+      "answer": "D",
+      "explanation": "Marginal utility.",
+      "id": "economics-cardinal-utility-q8"
+    },
+    {
+      "text": "TU for 1, 2, 3 units is 15, 27, 36. MU of the 3rd unit is:",
+      "options": {
+        "A": "36",
+        "B": "12",
+        "C": "9",
+        "D": "27"
+      },
+      "answer": "C",
+      "explanation": "36 − 27.",
+      "id": "economics-cardinal-utility-q9"
+    },
+    {
+      "text": "A main criticism of the cardinal approach is that:",
+      "options": {
+        "A": "utility can be measured exactly",
+        "B": "utility cannot really be measured in numbers",
+        "C": "prices never change",
+        "D": "goods are complements"
+      },
+      "answer": "B",
+      "explanation": "Led to ordinal approach.",
+      "id": "economics-cardinal-utility-q10"
+    },
+    {
+      "id": "economics-cardinal-utility-q11",
+      "text": "According to the law of diminishing marginal utility, as a consumer takes more units of a good,",
+      "options": {
+        "A": "Total utility always falls",
+        "B": "Its price rises",
+        "C": "Marginal utility keeps rising",
+        "D": "Marginal utility eventually falls"
+      },
+      "answer": "D",
+      "explanation": "Each extra unit adds less satisfaction than the one before."
+    },
+    {
+      "id": "economics-cardinal-utility-q12",
+      "text": "Total utility from 1, 2 and 3 cups of tea is 10, 18 and 24 units. The marginal utility of the third cup is",
+      "options": {
+        "A": "6 units",
+        "B": "8 units",
+        "C": "14 units",
+        "D": "24 units"
+      },
+      "answer": "A",
+      "explanation": "MU of the third cup = 24 − 18 = 6 units."
+    }
+  ]
+}

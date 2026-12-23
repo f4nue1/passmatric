@@ -1,0 +1,205 @@
+{
+  "note": "Made by tools/check-content.py. Don't edit by hand: run the script after changing content.",
+  "subtopics": {
+    "economics-what-is-economics": {
+      "flashcards": 12,
+      "questions": 15
+    },
+    "economics-scarcity-choice": {
+      "flashcards": 12,
+      "questions": 13
+    },
+    "economics-economic-systems": {
+      "flashcards": 11,
+      "questions": 12
+    },
+    "economics-resources-markets": {
+      "flashcards": 11,
+      "questions": 12
+    },
+    "economics-cardinal-utility": {
+      "flashcards": 11,
+      "questions": 12
+    },
+    "economics-ordinal-utility": {
+      "flashcards": 12,
+      "questions": 12
+    },
+    "economics-consumer-equilibrium": {
+      "flashcards": 12,
+      "questions": 12
+    },
+    "economics-demand": {
+      "flashcards": 12,
+      "questions": 13
+    },
+    "economics-supply": {
+      "flashcards": 11,
+      "questions": 11
+    },
+    "economics-market-equilibrium": {
+      "flashcards": 11,
+      "questions": 15
+    },
+    "economics-elasticity": {
+      "flashcards": 12,
+      "questions": 15
+    },
+    "economics-production": {
+      "flashcards": 12,
+      "questions": 13
+    },
+    "economics-cost": {
+      "flashcards": 12,
+      "questions": 14
+    },
+    "economics-perfect-competition": {
+      "flashcards": 11,
+      "questions": 13
+    },
+    "economics-monopoly": {
+      "flashcards": 11,
+      "questions": 12
+    },
+    "economics-monopolistic-oligopoly": {
+      "flashcards": 11,
+      "questions": 12
+    },
+    "economics-money": {
+      "flashcards": 12,
+      "questions": 13
+    },
+    "economics-financial-system": {
+      "flashcards": 11,
+      "questions": 12
+    },
+    "economics-banking-ethiopia": {
+      "flashcards": 12,
+      "questions": 12
+    },
+    "economics-macro-variables": {
+      "flashcards": 10,
+      "questions": 15
+    },
+    "economics-macro-challenges": {
+      "flashcards": 12,
+      "questions": 24
+    },
+    "economics-schools-of-thought": {
+      "flashcards": 12,
+      "questions": 14
+    },
+    "economics-gdp-gnp": {
+      "flashcards": 12,
+      "questions": 12
+    },
+    "economics-measuring-income": {
+      "flashcards": 10,
+      "questions": 18
+    },
+    "economics-real-nominal": {
+      "flashcards": 11,
+      "questions": 13
+    },
+    "economics-consumption-saving": {
+      "flashcards": 12,
+      "questions": 14
+    },
+    "economics-investment": {
+      "flashcards": 11,
+      "questions": 11
+    },
+    "economics-aggregate-demand": {
+      "flashcards": 11,
+      "questions": 14
+    },
+    "economics-aggregate-supply": {
+      "flashcards": 12,
+      "questions": 17
+    },
+    "economics-fiscal-monetary": {
+      "flashcards": 12,
+      "questions": 22
+    },
+    "economics-income-forex-policy": {
+      "flashcards": 11,
+      "questions": 12
+    },
+    "economics-tax-principles": {
+      "flashcards": 13,
+      "questions": 20
+    },
+    "economics-ethiopian-tax": {
+      "flashcards": 12,
+      "questions": 16
+    },
+    "economics-market-failure": {
+      "flashcards": 13,
+      "questions": 16
+    },
+    "economics-information-protection": {
+      "flashcards": 11,
+      "questions": 16
+    },
+    "economics-trade-theories": {
+      "flashcards": 12,
+      "questions": 13
+    },
+    "economics-balance-of-payments": {
+      "flashcards": 13,
+      "questions": 11
+    },
+    "economics-exchange-rates": {
+      "flashcards": 12,
+      "questions": 15
+    },
+    "economics-economic-growth": {
+      "flashcards": 11,
+      "questions": 13
+    },
+    "economics-development": {
+      "flashcards": 12,
+      "questions": 14
+    },
+    "economics-sustainable-goals": {
+      "flashcards": 12,
+      "questions": 12
+    },
+    "economics-poverty-measures": {
+      "flashcards": 12,
+      "questions": 21
+    },
+    "economics-poverty-ethiopia": {
+      "flashcards": 12,
+      "questions": 14
+    },
+    "economics-economic-sectors": {
+      "flashcards": 12,
+      "questions": 11
+    },
+    "economics-sector-policies": {
+      "flashcards": 12,
+      "questions": 12
+    },
+    "economics-development-plans": {
+      "flashcards": 12,
+      "questions": 22
+    },
+    "economics-economy-environment": {
+      "flashcards": 12,
+      "questions": 17
+    },
+    "economics-climate-green-economy": {
+      "flashcards": 12,
+      "questions": 15
+    },
+    "economics-entrepreneurship": {
+      "flashcards": 12,
+      "questions": 12
+    },
+    "economics-business-startups": {
+      "flashcards": 12,
+      "questions": 13
+    }
+  }
+}

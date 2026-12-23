@@ -1,0 +1,363 @@
+{
+  "id": "economics-poverty-measures",
+  "summary": "Poverty (absolute, relative) and inequality, and how they are measured: poverty lines, headcount, the Lorenz curve and the Gini coefficient.",
+  "keyPoints": [
+    "Absolute poverty: lacking the income to meet basic needs (food, shelter, clothing).",
+    "Relative poverty: being poor compared with others in the same society.",
+    "The headcount ratio is the percentage of the population below the poverty line; the poverty gap measures how far below the line the poor are.",
+    "The World Bank's international poverty line was $2.15 a day (2017 PPP) and was revised to $3.00 a day (2021 PPP) in 2025.",
+    "Inequality is measured with the Lorenz curve and the Gini coefficient (0 = perfect equality, 1 = perfect inequality)."
+  ],
+  "notes": [
+    {
+      "heading": "Lorenz curve",
+      "body": "It plots the cumulative share of income against the cumulative share of population. The further the curve is from the line of equality, the greater the inequality. Gini = area between line of equality and Lorenz curve ÷ total area under the line of equality."
+    },
+    {
+      "heading": "Multidimensional poverty",
+      "body": "The Multidimensional Poverty Index (MPI) considers health, education and living standards, not just income."
+    },
+    {
+      "heading": "Measuring poverty",
+      "body": "- **Poverty line**: minimum income needed for basic needs. **National** lines are based on the cost of a basic food basket (about 2200 kcal/day) plus essential non-food items. **International** line set by the World Bank.\n- **Headcount ratio (P0)**: % of people below the line.\n- **Poverty gap (P1)**: average shortfall of the poor below the line, as a % of the line — shows depth.\n- **Squared poverty gap (P2)**: gives more weight to the poorest — shows severity.\n\n**Food poverty** uses only the food basket."
+    },
+    {
+      "heading": "Lorenz curve and Gini coefficient",
+      "body": "**Lorenz curve**: x-axis = cumulative % of population (poorest first); y-axis = cumulative % of income.\n- The 45° line = **perfect equality**.\n- The more the curve sags, the more **inequality**.\n\n**Gini coefficient** = A ÷ (A + B), where A = area between the equality line and the Lorenz curve, B = area under the Lorenz curve.\n- 0 = perfect equality; 1 = perfect inequality.\n- Typical values: 0.25–0.35 (fairly equal), 0.5–0.6 (very unequal, e.g. South Africa ~0.63).\n- Ethiopia's Gini is about **0.35**.\n\nAnother measure: share of income of the **top 10%** vs **bottom 40%** (Palma ratio)."
+    },
+    {
+      "heading": "Causes of inequality",
+      "body": "- unequal ownership of land and capital\n- differences in education and skills\n- discrimination (gender, ethnic)\n- urban–rural gaps\n- inheritance\n- unequal access to credit and public services\n- corruption\n\nReducing inequality: progressive taxes, social transfers, public education and health, land reform, job creation."
+    },
+    {
+      "heading": "Poverty lines, headcount, gap and severity",
+      "body": "**Poverty** is a state in which people lack the income or resources to meet **basic needs** (food, shelter, clothing, health, education) and to participate fully in society.\n\n**Absolute vs relative poverty**:\n- **Absolute poverty**: income below a fixed **poverty line** needed for minimum survival. The World Bank's **international extreme poverty line** is **US$2.15 per person per day** (2017 PPP prices; it was $1.90 before 2022, and has since been updated to about $3.00 in 2021 PPP).\n- **Relative poverty**: being poor compared with others in the same society — e.g. income below 50% or 60% of the **median** income. It reflects inequality and social exclusion.\n\n**National poverty line**: Ethiopia sets its own line based on the cost of a minimum food basket (providing about **2 200 kilocalories** per adult per day) plus essential non-food items, using data from the **Household Consumption and Expenditure Survey (HCES)**.\n\n**Measures of poverty — the Foster–Greer–Thorbecke (FGT) family**:\n1. **Headcount ratio (P0)**: the **percentage of the population** below the poverty line. Simple but does not show **how poor** the poor are.\n2. **Poverty gap index (P1)**: the average shortfall of the poor's income below the poverty line, expressed as a percentage of the poverty line (counting the non-poor as zero) — measures the **depth** of poverty and indicates the minimum resources needed to eliminate poverty with perfect targeting.\n3. **Squared poverty gap (P2) / poverty severity index**: gives more weight to the **poorest** — measures the **severity** of poverty and inequality among the poor.\n\n**Worked example**: poverty line = 100 birr; five people have incomes 50, 80, 120, 150, 200.\n- Poor: 50 and 80 → **P0 = 2/5 = 40%**.\n- Gaps (as a share of the line): (100–50)/100 = 0.5; (100–80)/100 = 0.2; others 0 → **P1 = (0.5 + 0.2 + 0 + 0 + 0) / 5 = 0.14 (14%)**.\n- Squared gaps: 0.25 + 0.04 = 0.29 → **P2 = 0.29 / 5 = 0.058**.\n\n**Ethiopia's poverty**: the national poverty headcount fell from about **45.5% (1995/96)** to **38.7% (2004/05)**, **29.6% (2010/11)** and **23.5% (2015/16)**, according to official surveys — though progress was later threatened by conflict, drought and inflation."
+    },
+    {
+      "heading": "Inequality measures: Lorenz curve, Gini and MPI",
+      "body": "**Lorenz curve**: a graph showing the **cumulative percentage of income** received by the **cumulative percentage of the population**, ranked from poorest to richest.\n- The **45° line** is the **line of perfect equality** (e.g. the poorest 20% receive 20% of income).\n- The further the Lorenz curve bows away from the 45° line, the **greater the inequality**.\n\n**Gini coefficient** = Area between the line of equality and the Lorenz curve (A) ÷ total area under the line of equality (A + B):\n- **Gini = A / (A + B)**, ranging from **0** (perfect equality) to **1** (perfect inequality — one person has all income). Often expressed as 0–100.\n- **Examples**: South Africa has one of the world's highest Gini coefficients (about **0.63**); Nordic countries have low values (about 0.25–0.28); Ethiopia's Gini is moderate — around **0.35** — with higher inequality in urban areas than rural areas.\n\n**Worked example (quintile shares)**: the poorest 20% receive 6% of income, the next 20% receive 10%, the middle 20% 15%, the next 20% 22%, and the richest 20% 47%. The **richest 20% receive about 7.8 times** the income of the poorest 20% (47 ÷ 6) — a simple **quintile ratio** measure of inequality. The cumulative points for the Lorenz curve are (20, 6), (40, 16), (60, 31), (80, 53), (100, 100).\n\n**Other inequality measures**: **Palma ratio** (income share of the richest 10% ÷ poorest 40%), **Kuznets ratio**, and wealth distributions.\n\n**Kuznets curve hypothesis** (Simon Kuznets): as a country develops, inequality first **rises** (as some people move into higher-paid industrial jobs) and later **falls** — an inverted-U shape. Evidence is mixed.\n\n**Multidimensional Poverty Index (MPI)** (UNDP and Oxford's OPHI, from 2010): measures overlapping deprivations in **health** (nutrition, child mortality), **education** (years of schooling, school attendance) and **living standards** (cooking fuel, sanitation, drinking water, electricity, housing, assets). A person deprived in at least one-third of the weighted indicators is considered **multidimensionally poor**. Ethiopia has one of the **highest MPI poverty rates** in the world (over two-thirds of the population in some estimates), showing that income poverty alone understates deprivation.\n\n**Causes of inequality**: unequal ownership of land and assets, differences in education and skills, discrimination (gender, ethnicity), urban–rural gaps, regional disparities, inheritance, and access to credit and political connections."
+    }
+  ],
+  "examples": [
+    {
+      "question": "A village has 10 people with daily incomes (birr): 20, 30, 40, 50, 60, 80, 100, 150, 200, 270. The poverty line is 55 birr. Find the headcount ratio and the poverty gap index.",
+      "solution": "Poor: 20, 30, 40, 50 → 4 people. Headcount = 4/10 = 40%.\nShortfalls: 35, 25, 15, 5 → as share of line: 0.636, 0.455, 0.273, 0.091 → sum = 1.455.\nPoverty gap index = 1.455/10 ≈ 0.145 (14.5%)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "economics-poverty-measures-fc1",
+      "front": "Absolute poverty",
+      "back": "Inability to meet basic needs."
+    },
+    {
+      "id": "economics-poverty-measures-fc2",
+      "front": "Relative poverty",
+      "back": "Being poor relative to others in society."
+    },
+    {
+      "id": "economics-poverty-measures-fc3",
+      "front": "Headcount ratio",
+      "back": "Share of population below the poverty line."
+    },
+    {
+      "id": "economics-poverty-measures-fc4",
+      "front": "Gini coefficient range",
+      "back": "0 (equality) to 1 (inequality)."
+    },
+    {
+      "id": "economics-poverty-measures-fc5",
+      "front": "Lorenz curve",
+      "back": "Graph of cumulative income vs cumulative population."
+    },
+    {
+      "id": "economics-poverty-measures-fc6",
+      "front": "MPI dimensions",
+      "back": "Health, education, living standards."
+    },
+    {
+      "id": "economics-poverty-measures-fc7",
+      "front": "Poverty gap",
+      "back": "Average shortfall of the poor below the line (depth)."
+    },
+    {
+      "id": "economics-poverty-measures-fc8",
+      "front": "Squared poverty gap",
+      "back": "Measures severity, weighting the poorest more."
+    },
+    {
+      "id": "economics-poverty-measures-fc9",
+      "front": "Line of perfect equality",
+      "back": "The 45° line on a Lorenz diagram."
+    },
+    {
+      "id": "economics-poverty-measures-fc10",
+      "front": "Gini formula",
+      "back": "A / (A + B)."
+    },
+    {
+      "id": "economics-poverty-measures-fc11",
+      "front": "Ethiopia's Gini (approximately)",
+      "back": "About 0.35."
+    },
+    {
+      "id": "economics-poverty-measures-fc12",
+      "front": "Palma ratio",
+      "back": "Income share of the top 10% ÷ bottom 40%."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A Gini coefficient of 0 means:",
+      "options": {
+        "A": "perfect inequality",
+        "B": "perfect equality",
+        "C": "high poverty",
+        "D": "no income"
+      },
+      "answer": "B",
+      "explanation": "Equality.",
+      "id": "economics-poverty-measures-q1"
+    },
+    {
+      "text": "The Lorenz curve is used to measure:",
+      "options": {
+        "A": "income inequality",
+        "B": "inflation",
+        "C": "unemployment",
+        "D": "GDP growth"
+      },
+      "answer": "A",
+      "explanation": "Inequality.",
+      "id": "economics-poverty-measures-q2"
+    },
+    {
+      "text": "Lacking money for basic food and shelter is:",
+      "options": {
+        "A": "relative poverty",
+        "B": "inequality",
+        "C": "absolute poverty",
+        "D": "unemployment"
+      },
+      "answer": "C",
+      "explanation": "Absolute.",
+      "id": "economics-poverty-measures-q3"
+    },
+    {
+      "text": "If 20 million of 100 million people are below the poverty line, the headcount ratio is:",
+      "options": {
+        "A": "80%",
+        "B": "2%",
+        "C": "5%",
+        "D": "20%"
+      },
+      "answer": "D",
+      "explanation": "20/100.",
+      "id": "economics-poverty-measures-q4"
+    },
+    {
+      "text": "The further the Lorenz curve is from the line of equality, the:",
+      "options": {
+        "A": "greater the inequality",
+        "B": "lower the inequality",
+        "C": "lower the GDP",
+        "D": "higher the HDI"
+      },
+      "answer": "A",
+      "explanation": "More unequal.",
+      "id": "economics-poverty-measures-q5"
+    },
+    {
+      "text": "Which measure shows the depth of poverty?",
+      "options": {
+        "A": "Headcount ratio",
+        "B": "Gini coefficient",
+        "C": "Poverty gap",
+        "D": "HDI"
+      },
+      "answer": "C",
+      "explanation": "Depth.",
+      "id": "economics-poverty-measures-q6"
+    },
+    {
+      "text": "If area A = 0.2 and area B = 0.3 on a Lorenz diagram, the Gini is:",
+      "options": {
+        "A": "0.4",
+        "B": "0.2",
+        "C": "0.5",
+        "D": "0.67"
+      },
+      "answer": "A",
+      "explanation": "0.2/0.5.",
+      "id": "economics-poverty-measures-q7"
+    },
+    {
+      "text": "A country with Gini 0.6 has:",
+      "options": {
+        "A": "high inequality",
+        "B": "high equality",
+        "C": "no poverty",
+        "D": "no income"
+      },
+      "answer": "A",
+      "explanation": "Unequal.",
+      "id": "economics-poverty-measures-q8"
+    },
+    {
+      "text": "National poverty lines are often based on the cost of:",
+      "options": {
+        "A": "a car",
+        "B": "a basic food basket plus essentials",
+        "C": "luxury goods",
+        "D": "foreign travel"
+      },
+      "answer": "B",
+      "explanation": "Basic needs.",
+      "id": "economics-poverty-measures-q9"
+    },
+    {
+      "text": "Which policy reduces inequality?",
+      "options": {
+        "A": "Regressive taxes",
+        "B": "Cutting education",
+        "C": "Removing all public services",
+        "D": "Progressive taxes and social transfers"
+      },
+      "answer": "D",
+      "explanation": "Redistribution.",
+      "id": "economics-poverty-measures-q10"
+    },
+    {
+      "id": "economics-poverty-measures-q11",
+      "text": "The Lorenz curve and the Gini coefficient are used to measure",
+      "options": {
+        "A": "Inflation",
+        "B": "Income inequality",
+        "C": "Unemployment",
+        "D": "Economic growth"
+      },
+      "answer": "B",
+      "explanation": "The further the Lorenz curve is from the line of equality, the greater the inequality."
+    },
+    {
+      "id": "economics-poverty-measures-q12",
+      "text": "A Gini coefficient of 0 means",
+      "options": {
+        "A": "Very high poverty",
+        "B": "Perfect inequality",
+        "C": "Perfect equality",
+        "D": "Zero income"
+      },
+      "answer": "C",
+      "explanation": "The Gini runs from 0 (everyone has the same income) to 1 (one person has all the income)."
+    },
+    {
+      "id": "economics-poverty-measures-q13",
+      "text": "Absolute poverty means",
+      "options": {
+        "A": "Being unable to meet basic needs such as food and shelter",
+        "B": "Earning less than the average income",
+        "C": "Owning no land",
+        "D": "Having no paid job"
+      },
+      "answer": "A",
+      "explanation": "Relative poverty compares a person with others. Absolute poverty is falling below a fixed minimum standard."
+    },
+    {
+      "id": "economics-poverty-measures-q14",
+      "text": "Which of the following statements best contrasts relative poverty with absolute poverty?",
+      "options": {
+        "A": "Absolute poverty is concerned with deprivation of basic needs, while relative poverty focuses on inequality within a society or region",
+        "B": "Relative poverty is more severe than absolute poverty",
+        "C": "Absolute poverty affects people living in cities, while relative poverty affects rural populations",
+        "D": "Both types of poverty refer only to economic deprivation"
+      },
+      "answer": "A",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-poverty-measures-q15",
+      "text": "Why do we need to measure poverty?",
+      "options": {
+        "A": "To eliminate all economic disparities",
+        "B": "To keep poor people on the agenda, identify them, and evaluate interventions",
+        "C": "To increase economic inequality",
+        "D": "To reduce government spending on social services"
+      },
+      "answer": "B",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-poverty-measures-q16",
+      "text": "What is the Foster-Greer-Thorbecke (FGT) index used for?",
+      "options": {
+        "A": "To evaluate income inequality across a population",
+        "B": "To calculate GDP growth",
+        "C": "To understand the degree of income inequality among the poor",
+        "D": "To measure the unemployment rate"
+      },
+      "answer": "C",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-poverty-measures-q17",
+      "text": "If a country's poverty rate is measured using the headcount index, which of the following factors is most likely to influence the result?",
+      "options": {
+        "A": "The total population size",
+        "B": "The exact amount of income of all individuals",
+        "C": "The percentage of the population living below the poverty line",
+        "D": "The wealth distribution across the population"
+      },
+      "answer": "C",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-poverty-measures-q18",
+      "text": "In a poverty measurement survey, if a person is found to have insufficient electricity and inadequate sanitation, under which dimension would these deprivations be categorized?",
+      "options": {
+        "A": "Health",
+        "B": "Education",
+        "C": "Standard of living",
+        "D": "Employment"
+      },
+      "answer": "C",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-poverty-measures-q19",
+      "text": "What does the Lorenz curve represent?",
+      "options": {
+        "A": "The population's income growth over time",
+        "B": "The share of income received by different income groups",
+        "C": "The number of households in poverty",
+        "D": "The relationship between wealth and health"
+      },
+      "answer": "B",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-poverty-measures-q20",
+      "text": "What is the role of quintiles or deciles in measuring income inequality?",
+      "options": {
+        "A": "To determine the share of income received by each income group",
+        "B": "To break the population into equal income groups",
+        "C": "To show the percentage of wealth held by the government",
+        "D": "To track the poverty rate over time"
+      },
+      "answer": "A",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "economics-poverty-measures-q21",
+      "text": "What does a Gini coefficient of 0 represent?",
+      "options": {
+        "A": "Perfect inequality",
+        "B": "The top 10% controls 90% of the income",
+        "C": "Perfect equality",
+        "D": "Complete poverty"
+      },
+      "answer": "C",
+      "source": "Economics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

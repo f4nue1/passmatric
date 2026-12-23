@@ -1,0 +1,227 @@
+{
+  "id": "biology-biology-technology",
+  "summary": "Biology and technology: biotechnology, its uses in medicine, agriculture and industry, and the ethics of biological research.",
+  "keyPoints": [
+    "Biotechnology uses living organisms or their parts to make useful products or processes.",
+    "Traditional biotechnology: fermentation for injera, tella, tej, cheese, yoghurt and bread.",
+    "Modern biotechnology: genetic engineering, tissue culture, cloning, vaccines, DNA testing.",
+    "Applications: medicines and insulin, disease-resistant crops, biofuels, waste treatment, forensics.",
+    "Bioethics considers the right and wrong of biological research: consent, animal welfare, GMOs, cloning and privacy of genetic data."
+  ],
+  "notes": [
+    {
+      "heading": "Uses",
+      "body": "Medicine: insulin made by genetically modified bacteria, vaccines, diagnostic tests.\nAgriculture: tissue culture of bananas and enset, improved seed, biofertilisers, artificial insemination of cattle.\nIndustry: enzymes in detergents, ethanol fuel.\nEnvironment: bioremediation (microbes cleaning oil spills)."
+    },
+    {
+      "heading": "Ethics",
+      "body": "Questions include: Is it right to modify genes? How should experimental animals be treated? Who owns genetic information? Should human cloning be allowed? Research must follow ethical guidelines, obtain informed consent, and consider risks and benefits for society."
+    },
+    {
+      "heading": "Biotechnology in health and agriculture",
+      "body": "**Biotechnology** = using living organisms or their products to make useful goods or services.\n\n**Health**:\n- Mass production of **vaccines**, **insulin**, **antibiotics** and **monoclonal antibodies** (pregnancy tests, cancer treatment).\n- **Diagnostics**: rapid diagnostic tests (malaria RDTs, HIV tests), PCR tests (COVID-19, TB GeneXpert).\n- **Stem cell research** and **gene therapy**.\n- **IVF (in vitro fertilisation)**: eggs fertilised outside the body for infertile couples.\n\n**Agriculture**:\n- Tissue culture for disease-free planting material (bananas, potatoes, enset, coffee).\n- Biofertilisers (*Rhizobium* inoculants) and biopesticides.\n- Improved livestock through artificial insemination (AI) and embryo transfer.\n- Marker-assisted breeding for drought/disease resistance.\n\n**Environment and industry**: biogas, bioethanol, bioremediation, wastewater treatment, enzymes for leather and textile industries."
+    },
+    {
+      "heading": "Bioethics and biosafety",
+      "body": "New technologies raise **ethical questions**:\n- **GMOs**: safety for health and environment; labelling; benefits mainly for large companies?\n- **Cloning humans**: widely considered unethical and banned in many countries.\n- **Genetic testing**: privacy of genetic information, discrimination by employers or insurers.\n- **Stem cells**: use of embryos.\n- **Organ transplants**: fair allocation, organ trafficking.\n- **Biopiracy**: foreign companies patenting traditional knowledge or genetic resources (e.g. the controversy over a teff patent in Europe).\n\n**Biosafety**: rules to protect people and the environment from risks of modern biotechnology — the **Cartagena Protocol on Biosafety** (2000) and the **Nagoya Protocol** on access and benefit-sharing. Ethiopia's **Biosafety Proclamation** (2009, amended 2015) and the Ethiopian Biodiversity Institute regulate these."
+    },
+    {
+      "heading": "Tools of modern biotechnology",
+      "body": "**Biotechnology** uses living organisms, cells or their molecules to make useful products or solve problems.\n\n**Traditional biotechnology**: fermentation of *injera*, *tella*, *tej* (honey wine), cheese (*ayib*) and yoghurt; selective breeding of crops and livestock.\n\n**Modern techniques**:\n- **Genetic engineering (recombinant DNA)**: a gene is cut out with **restriction enzymes**, inserted into a **vector** (often a bacterial **plasmid**) using **DNA ligase**, and transferred into a host that then makes the gene's product. Human **insulin** is made this way by bacteria and yeast.\n- **PCR (polymerase chain reaction)**: copies tiny amounts of DNA millions of times — used in COVID-19 and HIV testing, forensics and paternity tests.\n- **Gel electrophoresis**: separates DNA fragments by size to produce a **DNA fingerprint**.\n- **Tissue culture (micropropagation)**: grows many identical plants from small pieces of tissue — used for disease-free banana, potato, *enset* and coffee seedlings.\n- **Cloning**: making genetically identical copies of organisms or cells.\n- **CRISPR-Cas9**: precise gene editing.\n- **Monoclonal antibodies**: identical antibodies for pregnancy tests and some cancer treatments."
+    },
+    {
+      "heading": "Applications in Ethiopia",
+      "body": "- **Health**: rapid diagnostic tests for malaria and HIV; PCR laboratories at the Ethiopian Public Health Institute; local vaccine production for livestock at the **National Veterinary Institute** in Bishoftu (Debre Zeit), which makes vaccines against diseases such as anthrax, sheep pox and Newcastle disease.\n- **Agriculture**: tissue-cultured seedlings; artificial insemination and embryo transfer to improve dairy cattle; biofertilisers containing *Rhizobium* for legumes like faba bean and chickpea; biological pest control.\n- **Industry**: enzymes for brewing and textiles; production of bioethanol from sugarcane molasses at Fincha and Metehara sugar factories.\n- **Environment**: **bioremediation** — microbes that break down oil spills and wastes; biogas digesters converting animal dung into cooking fuel and fertiliser.\n- **Conservation**: seed and gene banks at the Ethiopian Biodiversity Institute.\n- **Bt cotton**: Ethiopia approved genetically modified insect-resistant cotton for commercial cultivation in 2018."
+    },
+    {
+      "heading": "Benefits, risks and regulation",
+      "body": "**Benefits**: higher crop yields and nutrition, cheaper medicines, faster diagnosis, reduced pesticide use, cleaner environment.\n\n**Concerns**:\n- Possible spread of modified genes to wild relatives (gene flow), especially in a centre of crop diversity like Ethiopia.\n- Loss of traditional varieties if farmers depend on a few commercial seeds.\n- Allergies or unknown long-term effects of new foods (tested before approval).\n- Ethical questions about cloning and editing human genes.\n- Ownership: companies patenting genes and seeds; fair sharing of benefits from local genetic resources (**biopiracy** — e.g. disputes over teff patents abroad).\n\n**Regulation**: Ethiopia's **Biosafety Proclamation** (2009, amended 2015) controls the import, research and release of GMOs; the **Nagoya Protocol** and the **Cartagena Protocol on Biosafety** set international rules. Decisions should balance scientific evidence, safety and the needs of farmers and consumers."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-biology-technology-fc1",
+      "front": "Biotechnology",
+      "back": "Using living organisms or their parts to make products or solve problems."
+    },
+    {
+      "id": "biology-biology-technology-fc2",
+      "front": "Example of traditional biotechnology",
+      "back": "Fermentation to make injera, tella or yoghurt."
+    },
+    {
+      "id": "biology-biology-technology-fc3",
+      "front": "Genetic engineering",
+      "back": "Changing an organism's DNA, often by inserting a gene from another organism."
+    },
+    {
+      "id": "biology-biology-technology-fc4",
+      "front": "Tissue culture",
+      "back": "Growing new plants from small pieces of tissue in sterile nutrient medium."
+    },
+    {
+      "id": "biology-biology-technology-fc5",
+      "front": "Bioremediation",
+      "back": "Using microbes to clean up pollution."
+    },
+    {
+      "id": "biology-biology-technology-fc6",
+      "front": "Bioethics",
+      "back": "The study of moral issues in biology and medicine."
+    },
+    {
+      "id": "biology-biology-technology-fc7",
+      "front": "IVF",
+      "back": "Fertilising eggs outside the body."
+    },
+    {
+      "id": "biology-biology-technology-fc8",
+      "front": "Biopiracy",
+      "back": "Unfairly patenting traditional knowledge or genetic resources."
+    },
+    {
+      "id": "biology-biology-technology-fc9",
+      "front": "Cartagena Protocol",
+      "back": "International agreement on biosafety of GMOs."
+    },
+    {
+      "id": "biology-biology-technology-fc10",
+      "front": "Monoclonal antibodies use",
+      "back": "Pregnancy tests and some treatments."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which is an example of traditional biotechnology?",
+      "options": {
+        "A": "Gene therapy",
+        "B": "Cloning sheep",
+        "C": "DNA fingerprinting",
+        "D": "Making yoghurt by fermentation"
+      },
+      "answer": "D",
+      "explanation": "Fermentation has been used for thousands of years.",
+      "id": "biology-biology-technology-q1"
+    },
+    {
+      "text": "Human insulin is now produced mainly by:",
+      "options": {
+        "A": "genetically modified bacteria",
+        "B": "extraction from cows",
+        "C": "chemical synthesis from oil",
+        "D": "plant extracts"
+      },
+      "answer": "A",
+      "explanation": "The human insulin gene is inserted into bacteria.",
+      "id": "biology-biology-technology-q2"
+    },
+    {
+      "text": "Using microbes to clean up an oil spill is called:",
+      "options": {
+        "A": "fermentation",
+        "B": "cloning",
+        "C": "bioremediation",
+        "D": "pasteurisation"
+      },
+      "answer": "C",
+      "explanation": "Microbes break down pollutants.",
+      "id": "biology-biology-technology-q3"
+    },
+    {
+      "text": "Which is an ethical issue in biology?",
+      "options": {
+        "A": "Measuring leaf area",
+        "B": "Using animals in experiments",
+        "C": "Counting cells",
+        "D": "Drawing diagrams"
+      },
+      "answer": "B",
+      "explanation": "Animal welfare raises moral questions.",
+      "id": "biology-biology-technology-q4"
+    },
+    {
+      "text": "Tissue culture is useful because it:",
+      "options": {
+        "A": "produces many identical plants quickly",
+        "B": "creates new species",
+        "C": "kills pathogens in animals",
+        "D": "makes vaccines"
+      },
+      "answer": "A",
+      "explanation": "Clones of desirable plants can be mass-produced.",
+      "id": "biology-biology-technology-q5"
+    },
+    {
+      "text": "Malaria rapid diagnostic tests are an application of:",
+      "options": {
+        "A": "geology",
+        "B": "astronomy",
+        "C": "biotechnology",
+        "D": "chemistry of metals"
+      },
+      "answer": "C",
+      "explanation": "Antibody-based.",
+      "id": "biology-biology-technology-q6"
+    },
+    {
+      "text": "The international agreement on GMO biosafety is the:",
+      "options": {
+        "A": "Cartagena Protocol",
+        "B": "Kyoto Protocol",
+        "C": "Montreal Protocol",
+        "D": "Paris Agreement"
+      },
+      "answer": "A",
+      "explanation": "2000.",
+      "id": "biology-biology-technology-q7"
+    },
+    {
+      "text": "Which raises concerns about privacy?",
+      "options": {
+        "A": "Composting",
+        "B": "Genetic testing",
+        "C": "Bread making",
+        "D": "Biogas"
+      },
+      "answer": "B",
+      "explanation": "Genetic data.",
+      "id": "biology-biology-technology-q8"
+    },
+    {
+      "text": "Disease-free enset planting material can be produced by:",
+      "options": {
+        "A": "tissue culture",
+        "B": "irrigation",
+        "C": "crop rotation",
+        "D": "terracing"
+      },
+      "answer": "A",
+      "explanation": "Micropropagation.",
+      "id": "biology-biology-technology-q9"
+    },
+    {
+      "text": "Patenting traditional crops without benefit-sharing is called:",
+      "options": {
+        "A": "bioremediation",
+        "B": "biosafety",
+        "C": "biopiracy",
+        "D": "biogas"
+      },
+      "answer": "C",
+      "explanation": "Biopiracy.",
+      "id": "biology-biology-technology-q10"
+    },
+    {
+      "id": "biology-biology-technology-q11",
+      "text": "In what way biology benefits technology?",
+      "options": {
+        "A": "Help to investigate information on biomolecules",
+        "B": "Providing material that used to adapt and develop modern technologies",
+        "C": "Providing detailed information on chemical component of medicinal plants.",
+        "D": "Providing physical devices to gather biological information at all scales of biological organization."
+      },
+      "answer": "B",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

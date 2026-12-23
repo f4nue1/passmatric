@@ -1,0 +1,406 @@
+{
+  "id": "physics-physics-applications",
+  "summary": "How physics supports other sciences, engineering, medicine, defence and communication.",
+  "keyPoints": [
+    "Chemistry rests on atomic physics; spectroscopy is a shared tool of physics and chemistry.",
+    "Biology uses physics: balance and centre of mass, blood flow, hearing and speech, nerve signals, vision.",
+    "Engineering applies physics to structures, machines, electricity and materials.",
+    "Medical imaging and therapy (X-ray, CT, MRI, ultrasound, radiotherapy, lasers) are physics.",
+    "Communication uses electromagnetic waves: radio, microwaves, satellites and optical fibres."
+  ],
+  "notes": [
+    {
+      "heading": "Physics and other sciences",
+      "body": "• Chemistry: atomic structure, bonding, the periodic table and X-ray diffraction all come from atomic physics. Spectroscopy (studying how matter absorbs and emits radiation of different wavelengths) is used by both.\n• Biology: a body is stable when its centre of mass is above its base of support. A wider base and a lower centre of mass make it more stable, which is why lying down is more stable than standing on one foot. Blood flow follows the rules of fluid flow; the vocal cords make sound by vibrating; nerves carry electrical pulses; the eye is an optical instrument; plants use light (wavelengths of about 400–700 nm) for photosynthesis.\n• Geology: seismic waves reveal the Earth's interior; radioactive dating gives the ages of rocks.\n• Astronomy: Newton's law of gravitation explains orbits of planets, moons and satellites."
+    },
+    {
+      "heading": "Physics and engineering",
+      "body": "Engineers turn physics into useful things:\n• Civil: forces, stress and the stability of buildings, bridges and dams.\n• Mechanical: engines, machines, heat transfer.\n• Electrical and electronic: power generation and transmission, circuits, devices.\n• Materials: choosing materials by strength, elasticity and conductivity."
+    },
+    {
+      "heading": "Medical physics",
+      "body": "• X-rays: pass through soft tissue but are absorbed by bone, giving images of the skeleton. A CT scan combines many X-ray images into slices.\n• Ultrasound: high-frequency sound that reflects from tissue; safe for checking a baby before birth.\n• MRI: strong magnetic fields and radio waves give detailed images of soft tissue.\n• Radiotherapy: radiation is used to destroy cancer cells.\n• Lasers: used in eye surgery and to cut tissue precisely.\n• Nuclear medicine: radioactive tracers show how organs work."
+    },
+    {
+      "heading": "Defence and communication",
+      "body": "Defence: radar (reflected radio waves locate aircraft and ships), night vision (infrared), GPS and satellites, sonar (reflected sound under water).\n\nCommunication: information is carried by electromagnetic waves.\n• Radio and TV use radio waves.\n• Mobile phones and satellites use microwaves.\n• Optical fibres carry light by total internal reflection; they carry much more data than copper wire.\n• Electronics (transistors, integrated circuits) process the signals."
+    },
+    {
+      "heading": "Physics in medicine and communication in detail",
+      "body": "**Medical physics**:\n- **X-rays**: high-energy EM waves absorbed more by dense bone → shadow images; CT combines many X-ray images into cross-sections. Exposure is limited (ionising).\n- **Ultrasound** (> 20 kHz): echoes from tissue boundaries form images — safe for pregnancy scans.\n- **MRI**: strong magnetic fields and radio waves image soft tissue without ionising radiation.\n- **Radiotherapy**: gamma rays or X-rays destroy cancer cells; **radioactive tracers** (technetium-99m) for diagnosis.\n- **Lasers**: eye surgery, cutting and sealing tissue.\n- **Endoscopes**: optical fibres let doctors see inside the body.\n\n**Communication**:\n- **Radio waves** for radio/TV broadcasting; **microwaves** for mobile phones, Wi-Fi and satellite links.\n- **Optical fibres** carry internet data as light pulses via total internal reflection.\n- **Satellites** (geostationary for TV, low-orbit for imaging; GPS uses timing signals from several satellites).\n- **Semiconductors** (transistors, diodes) make computers and phones possible."
+    },
+    {
+      "heading": "Physics in agriculture, industry and transport",
+      "body": "**Agriculture**:\n- **Irrigation**: pumps and pipes rely on pressure and fluid flow; drip irrigation saves water.\n- **Solar dryers** use the greenhouse effect to dry grain, coffee and fruit, reducing spoilage.\n- **Remote sensing** satellites measure soil moisture and crop health (using infrared reflectance).\n- **Radioisotopes** trace how plants take up fertiliser; gamma irradiation can extend shelf life of food.\n- **Weather instruments** (thermometer, barometer, rain gauge, anemometer) support forecasting.\n\n**Industry**:\n- **Electric motors** run factories (textiles, sugar, cement, leather).\n- **Heat engines and boilers** in sugar factories.\n- **Lasers** for cutting and measuring; **X-rays and gamma rays** inspect welds for cracks.\n- **Thermocouples** monitor furnace temperatures.\n\n**Transport**:\n- **Aerodynamics** (Bernoulli's principle) gives lift to aircraft — Ethiopian Airlines operates one of Africa's largest fleets.\n- **GPS** navigation uses satellite timing signals (even relativity corrections are needed).\n- **Braking, tyres and road design** use friction and circular-motion physics (banked curves).\n- **Electric vehicles** use batteries and motors; Ethiopia restricted the import of petrol-only private cars in 2024 to encourage electric vehicles.\n\n**Construction**:\n- **Statics** (moments and equilibrium) ensures buildings and bridges stand.\n- **Thermal expansion gaps** in bridges and railways.\n- **Earthquake-resistant design** in the seismically active Rift Valley."
+    },
+    {
+      "heading": "Exam focus: matching physics to applications",
+      "body": "- Radio, microwaves, fibre optics → communication.\n- X-rays, ultrasound, MRI, radiotherapy → medicine.\n- Turbines and generators → electricity.\n- Lasers and radiography → industry.\n- Satellites and GPS → navigation and monitoring."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-physics-applications-fc1",
+      "front": "When is a standing body stable?",
+      "back": "When its centre of mass is directly above its base of support. Wider base + lower centre of mass = more stable."
+    },
+    {
+      "id": "physics-physics-applications-fc2",
+      "front": "What is spectroscopy?",
+      "back": "The study of how matter absorbs and emits electromagnetic radiation at different wavelengths."
+    },
+    {
+      "id": "physics-physics-applications-fc3",
+      "front": "Why is ultrasound used to check unborn babies?",
+      "back": "It is high-frequency sound, not ionising radiation, so it is safe; echoes from tissues form the image."
+    },
+    {
+      "id": "physics-physics-applications-fc4",
+      "front": "What does an MRI use?",
+      "back": "Strong magnetic fields and radio waves."
+    },
+    {
+      "id": "physics-physics-applications-fc5",
+      "front": "How does an optical fibre carry light?",
+      "back": "By total internal reflection."
+    },
+    {
+      "id": "physics-physics-applications-fc6",
+      "front": "What is radar?",
+      "back": "Radio waves sent out and reflected back from objects to locate them."
+    },
+    {
+      "id": "physics-physics-applications-fc7",
+      "front": "Sonar uses which kind of wave?",
+      "back": "Sound waves (in water)."
+    },
+    {
+      "id": "physics-physics-applications-fc8",
+      "front": "Why ultrasound is used for pregnancy scans",
+      "back": "It is non-ionising and safe."
+    },
+    {
+      "id": "physics-physics-applications-fc9",
+      "front": "How optical fibres carry signals",
+      "back": "Total internal reflection of light."
+    },
+    {
+      "id": "physics-physics-applications-fc10",
+      "front": "Radiation used in radiotherapy",
+      "back": "Gamma rays or high-energy X-rays."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Why is it easier to fall when standing on one foot than on two?",
+      "options": {
+        "A": "Your mass increases",
+        "B": "Gravity is stronger on one foot",
+        "C": "The centre of mass moves lower",
+        "D": "The base of support is smaller"
+      },
+      "answer": "D",
+      "explanation": "A smaller base makes it easier for the centre of mass to move outside the base, which causes toppling.",
+      "id": "physics-physics-applications-q1"
+    },
+    {
+      "text": "Which medical technique uses high-frequency sound waves?",
+      "options": {
+        "A": "Ultrasound",
+        "B": "X-ray imaging",
+        "C": "MRI",
+        "D": "Radiotherapy"
+      },
+      "answer": "A",
+      "explanation": "Ultrasound uses sound above the range of human hearing.",
+      "id": "physics-physics-applications-q2"
+    },
+    {
+      "text": "Optical fibres transmit signals using:",
+      "options": {
+        "A": "sound waves",
+        "B": "total internal reflection of light",
+        "C": "magnetic induction",
+        "D": "radioactive decay"
+      },
+      "answer": "B",
+      "explanation": "Light is trapped inside the fibre by repeated total internal reflection.",
+      "id": "physics-physics-applications-q3"
+    },
+    {
+      "text": "A system that locates aircraft by sending out radio waves and detecting their echoes is:",
+      "options": {
+        "A": "sonar",
+        "B": "an X-ray machine",
+        "C": "a transformer",
+        "D": "radar"
+      },
+      "answer": "D",
+      "explanation": "Radar uses reflected radio waves; sonar uses reflected sound.",
+      "id": "physics-physics-applications-q4"
+    },
+    {
+      "text": "X-ray images show bones clearly because bones:",
+      "options": {
+        "A": "emit X-rays",
+        "B": "reflect sound",
+        "C": "absorb X-rays more than soft tissue does",
+        "D": "are magnetic"
+      },
+      "answer": "C",
+      "explanation": "Dense bone absorbs more X-rays, so it shows up light on the image.",
+      "id": "physics-physics-applications-q5"
+    },
+    {
+      "text": "Which wave type do mobile phones and communication satellites mainly use?",
+      "options": {
+        "A": "Sound waves",
+        "B": "Gamma rays",
+        "C": "Seismic waves",
+        "D": "Microwaves"
+      },
+      "answer": "D",
+      "explanation": "Microwaves pass easily through the atmosphere and carry lots of data.",
+      "id": "physics-physics-applications-q6"
+    },
+    {
+      "text": "Which imaging method does NOT use ionising radiation?",
+      "options": {
+        "A": "X-ray",
+        "B": "CT scan",
+        "C": "MRI",
+        "D": "Gamma camera"
+      },
+      "answer": "C",
+      "explanation": "Magnetic and radio.",
+      "id": "physics-physics-applications-q7"
+    },
+    {
+      "text": "Mobile phones communicate using:",
+      "options": {
+        "A": "microwaves",
+        "B": "gamma rays",
+        "C": "ultrasound",
+        "D": "X-rays"
+      },
+      "answer": "A",
+      "explanation": "Microwaves.",
+      "id": "physics-physics-applications-q8"
+    },
+    {
+      "text": "An endoscope works on the principle of:",
+      "options": {
+        "A": "total internal reflection",
+        "B": "refraction only",
+        "C": "diffraction",
+        "D": "interference"
+      },
+      "answer": "A",
+      "explanation": "Optical fibres.",
+      "id": "physics-physics-applications-q9"
+    },
+    {
+      "text": "Ultrasound has frequencies:",
+      "options": {
+        "A": "below 20 Hz",
+        "B": "between 20 Hz and 20 kHz",
+        "C": "above 20 kHz",
+        "D": "of visible light"
+      },
+      "answer": "C",
+      "explanation": "Above audible.",
+      "id": "physics-physics-applications-q10"
+    },
+    {
+      "text": "GPS determines position using signals from:",
+      "options": {
+        "A": "one satellite",
+        "B": "radio towers only",
+        "C": "the Moon",
+        "D": "several satellites"
+      },
+      "answer": "D",
+      "explanation": "Trilateration.",
+      "id": "physics-physics-applications-q11"
+    },
+    {
+      "id": "physics-physics-applications-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-sem1-2016-oeb-q5.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Grade 11 First Semester Final Exam 2016 E.C. (Oromia Education Bureau)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-physics-applications-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-g11-unit4-worksheet-astu-q48.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Grade 11 Unit 4 Worksheet: Dynamics (ASTU Special School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-physics-applications-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q34.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "physics-physics-applications-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q35.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "physics-physics-applications-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2017-oeb-q36.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "physics-physics-applications-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q1.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-physics-applications-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q2.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-physics-applications-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q3.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-physics-applications-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q4.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-physics-applications-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q5.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-physics-applications-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q6.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-physics-applications-q23",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q7.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-physics-applications-q24",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-sem1-2018-oeb-q8.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

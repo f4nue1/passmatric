@@ -1,0 +1,289 @@
+{
+  "id": "biology-enzymes",
+  "summary": "What enzymes are, their properties, structure, how they work (lock-and-key and induced fit), and how they are named and classified.",
+  "keyPoints": [
+    "Enzymes are biological catalysts, usually proteins, that speed up reactions without being used up.",
+    "They lower the activation energy of reactions.",
+    "Each enzyme is specific: its active site fits a particular substrate.",
+    "Lock-and-key model: the substrate fits the active site exactly; induced-fit model: the active site changes shape slightly to fit.",
+    "Many enzymes are named by adding -ase to the substrate (lipase, protease, amylase, sucrase)."
+  ],
+  "notes": [
+    {
+      "heading": "Properties",
+      "body": "Specific; work in small amounts; reusable; affected by temperature and pH; can be reversible; some need cofactors (metal ions) or coenzymes (vitamins)."
+    },
+    {
+      "heading": "Mechanism",
+      "body": "Enzyme + substrate → enzyme–substrate complex → enzyme + products.\nIntracellular enzymes work inside cells (respiration enzymes); extracellular enzymes work outside (digestive enzymes)."
+    },
+    {
+      "heading": "Classes",
+      "body": "Hydrolases (digestive enzymes), oxidoreductases (respiration), transferases, lyases, isomerases, ligases. Common digestive enzymes: amylase (starch → maltose), protease (protein → amino acids), lipase (fat → fatty acids + glycerol)."
+    },
+    {
+      "heading": "How enzymes work",
+      "body": "**Enzymes** are biological **catalysts** — usually proteins — that speed up reactions **without being used up**.\n\n- Each enzyme has an **active site** with a specific shape.\n- The **substrate** fits into the active site → **enzyme–substrate complex** → products released.\n- **Lock and key model**: substrate fits exactly like a key in a lock (explains **specificity**).\n- **Induced fit model**: the active site changes shape slightly to fit the substrate closely (more accurate).\n- Enzymes **lower the activation energy** needed for the reaction.\n\nEnzymes are **reusable** and only small amounts are needed."
+    },
+    {
+      "heading": "Types and examples of enzymes",
+      "body": "**By site of action**:\n- **Intracellular**: work inside cells (respiration enzymes, DNA polymerase).\n- **Extracellular**: secreted to work outside cells (digestive enzymes).\n\n**Digestive enzymes**:\n- **Amylase** (saliva, pancreas): starch → maltose\n- **Protease** (pepsin in stomach, trypsin from pancreas): proteins → polypeptides/amino acids\n- **Lipase** (pancreas): fats → fatty acids + glycerol\n- **Maltase**: maltose → glucose\n\n**Other enzymes**:\n- **Catalase**: hydrogen peroxide → water + oxygen (in liver, potato).\n- **Rubisco**: fixes CO₂ in photosynthesis (the most abundant protein on Earth).\n\nEnzyme names usually end in **-ase**. **Cofactors** (metal ions) and **coenzymes** (vitamins) help some enzymes work."
+    },
+    {
+      "heading": "Lock-and-key and induced fit",
+      "body": "**Enzymes** are **biological catalysts** — proteins that speed up chemical reactions without being used up. They lower the **activation energy** (the energy needed to start a reaction), so reactions happen quickly at body temperature.\n\n**Active site**: a small region of the enzyme with a specific 3D shape that binds the **substrate**, forming an **enzyme–substrate complex**; the reaction occurs and the **products** are released. The enzyme is free to work again — one enzyme molecule can process thousands of substrate molecules per second.\n\n**Lock-and-key model** (Emil Fischer): the substrate fits the active site exactly, like a key in a lock — this explains **specificity** (each enzyme catalyses one reaction or one type of reaction).\n**Induced-fit model** (Daniel Koshland): the active site is flexible and changes shape slightly to mould around the substrate, putting strain on bonds and making the reaction easier. This is the more accurate modern view.\n\n**Properties of enzymes**:\n- Specific to their substrate.\n- Not changed at the end of the reaction; needed in small amounts.\n- Many reactions are **reversible**.\n- Sensitive to temperature and pH (they are proteins).\n- Can be inhibited.\n- Names usually end in **-ase** and often show the substrate: maltase acts on maltose, lipase on lipids, protease on proteins.",
+      "image": "assets/images/notes/biology/enzyme-lock-and-key.svg"
+    },
+    {
+      "heading": "Intracellular and extracellular enzymes; cofactors",
+      "body": "**Intracellular enzymes** work inside cells: respiration enzymes in mitochondria, DNA polymerase in the nucleus, **catalase** (breaks down toxic hydrogen peroxide into water and oxygen — very active in liver and potato).\n**Extracellular enzymes** are secreted and work outside cells: digestive enzymes in the gut; fungi and bacteria secrete enzymes onto their food.\n\n**Digestive enzymes**:\n- **Amylase** (saliva, pancreas): starch → maltose.\n- **Protease** — **pepsin** (stomach, works in acid), **trypsin** (pancreas): proteins → peptides → amino acids.\n- **Lipase** (pancreas): fats → fatty acids + glycerol (helped by **bile**, which emulsifies fats but is not an enzyme).\n- **Maltase, sucrase, lactase** (small intestine wall). People with low lactase are **lactose intolerant**.\n\n**Anabolic enzymes** build molecules (DNA polymerase, starch synthase); **catabolic** enzymes break them down.\n\n**Cofactors and coenzymes**: some enzymes need a non-protein helper to work.\n- Inorganic ions (cofactors): Mg²⁺, Zn²⁺, Fe²⁺, Cl⁻ (activates salivary amylase).\n- Organic coenzymes, often made from **vitamins**: NAD (from niacin, vitamin B3), FAD (from riboflavin, B2), coenzyme A (from B5). This is one reason vitamins are essential in the diet."
+    },
+    {
+      "heading": "Investigating enzyme activity",
+      "body": "**Measuring rate**: rate = amount of product formed (or substrate used) ÷ time, or 1/time taken for the reaction to finish.\n\n**Classic experiments**:\n- **Amylase and starch**: mix amylase with starch solution; take drops at intervals onto a spotting tile with **iodine**. Blue-black means starch is still present; when the iodine stays **orange-brown**, the starch has all been digested. Record the time.\n- **Catalase and hydrogen peroxide**: add potato or liver pieces to H₂O₂ and collect the oxygen in an inverted measuring cylinder or gas syringe; measure the volume every 30 seconds, or measure the height of the foam.\n- **Protease and milk/egg white**: cloudy milk protein (casein) solution goes clear as it is digested.\n\n**Fair test**: keep enzyme and substrate volumes, concentrations, pH and temperature constant, changing only the factor being studied; use a water bath; include a **control** with boiled (denatured) enzyme to show the enzyme causes the change.\n\n**Graph of product vs time**: steep at first (many free substrate molecules), then levels off when all the substrate has been used — the initial rate is found from the gradient at the start."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-enzymes-fc1",
+      "front": "Enzyme",
+      "back": "A biological catalyst, usually a protein."
+    },
+    {
+      "id": "biology-enzymes-fc2",
+      "front": "Active site",
+      "back": "The part of the enzyme where the substrate binds."
+    },
+    {
+      "id": "biology-enzymes-fc3",
+      "front": "Substrate",
+      "back": "The molecule an enzyme acts on."
+    },
+    {
+      "id": "biology-enzymes-fc4",
+      "front": "Lock-and-key model",
+      "back": "The substrate fits the active site like a key in a lock."
+    },
+    {
+      "id": "biology-enzymes-fc5",
+      "front": "Induced-fit model",
+      "back": "The active site changes shape slightly to fit the substrate."
+    },
+    {
+      "id": "biology-enzymes-fc6",
+      "front": "How do enzymes speed up reactions?",
+      "back": "They lower the activation energy."
+    },
+    {
+      "id": "biology-enzymes-fc7",
+      "front": "Amylase breaks down",
+      "back": "Starch into maltose."
+    },
+    {
+      "id": "biology-enzymes-fc8",
+      "front": "Cofactor",
+      "back": "A non-protein helper (e.g. a metal ion) needed by some enzymes."
+    },
+    {
+      "id": "biology-enzymes-fc9",
+      "front": "Induced fit model",
+      "back": "Active site changes shape slightly to fit the substrate."
+    },
+    {
+      "id": "biology-enzymes-fc10",
+      "front": "Catalase reaction",
+      "back": "H₂O₂ → water + oxygen."
+    },
+    {
+      "id": "biology-enzymes-fc11",
+      "front": "How enzymes speed reactions",
+      "back": "Lower the activation energy."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Enzymes speed up reactions by:",
+      "options": {
+        "A": "raising temperature",
+        "B": "adding more substrate",
+        "C": "being used up",
+        "D": "lowering activation energy"
+      },
+      "answer": "D",
+      "explanation": "They provide an easier reaction pathway.",
+      "id": "biology-enzymes-q1"
+    },
+    {
+      "text": "Lipase acts on:",
+      "options": {
+        "A": "fats",
+        "B": "starch",
+        "C": "proteins",
+        "D": "DNA"
+      },
+      "answer": "A",
+      "explanation": "It breaks fats into fatty acids and glycerol.",
+      "id": "biology-enzymes-q2"
+    },
+    {
+      "text": "An enzyme only acts on one substrate because:",
+      "options": {
+        "A": "it is a protein",
+        "B": "it is large",
+        "C": "it is used up",
+        "D": "of the shape of its active site"
+      },
+      "answer": "D",
+      "explanation": "Specificity comes from the active site shape.",
+      "id": "biology-enzymes-q3"
+    },
+    {
+      "text": "Which statement about enzymes is false?",
+      "options": {
+        "A": "They are reusable",
+        "B": "They are mostly proteins",
+        "C": "They are consumed in the reaction",
+        "D": "They are specific"
+      },
+      "answer": "C",
+      "explanation": "Catalysts are not used up.",
+      "id": "biology-enzymes-q4"
+    },
+    {
+      "text": "In the induced-fit model, the active site:",
+      "options": {
+        "A": "is rigid",
+        "B": "changes shape slightly when the substrate binds",
+        "C": "is destroyed",
+        "D": "binds any molecule"
+      },
+      "answer": "B",
+      "explanation": "The enzyme moulds around the substrate.",
+      "id": "biology-enzymes-q5"
+    },
+    {
+      "text": "The enzyme that digests starch is:",
+      "options": {
+        "A": "lipase",
+        "B": "pepsin",
+        "C": "catalase",
+        "D": "amylase"
+      },
+      "answer": "D",
+      "explanation": "Amylase.",
+      "id": "biology-enzymes-q6"
+    },
+    {
+      "text": "The specificity of enzymes is best explained by the:",
+      "options": {
+        "A": "shape of the active site",
+        "B": "colour of the enzyme",
+        "C": "size of the cell",
+        "D": "amount of water"
+      },
+      "answer": "A",
+      "explanation": "Lock and key.",
+      "id": "biology-enzymes-q7"
+    },
+    {
+      "text": "Lipase breaks down fats into:",
+      "options": {
+        "A": "amino acids",
+        "B": "fatty acids and glycerol",
+        "C": "glucose",
+        "D": "maltose"
+      },
+      "answer": "B",
+      "explanation": "Lipids.",
+      "id": "biology-enzymes-q8"
+    },
+    {
+      "text": "Enzymes that work inside cells are called:",
+      "options": {
+        "A": "extracellular",
+        "B": "digestive",
+        "C": "hormones",
+        "D": "intracellular"
+      },
+      "answer": "D",
+      "explanation": "Intracellular.",
+      "id": "biology-enzymes-q9"
+    },
+    {
+      "id": "biology-enzymes-q10",
+      "text": "An enzyme speeds up a reaction by",
+      "options": {
+        "A": "Lowering activation energy",
+        "B": "Raising the activation energy",
+        "C": "Releasing energy",
+        "D": "Absorbing energy"
+      },
+      "answer": "A",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-enzymes-q11",
+      "text": "In a chemical reaction, a reactant binds to an enzyme at a region known as",
+      "options": {
+        "A": "Catalyst",
+        "B": "Product",
+        "C": "Substrate",
+        "D": "Active site"
+      },
+      "answer": "D",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-enzymes-q12",
+      "text": "The elements or compounds that enter into a chemical reaction are called",
+      "options": {
+        "A": "Catalyst",
+        "B": "Product",
+        "C": "Substrate",
+        "D": "Active site"
+      },
+      "answer": "C",
+      "source": "Biology University Entrance Question Collection",
+      "answerSource": "worked"
+    },
+    {
+      "id": "biology-enzymes-q13",
+      "text": "Which one of the following is true about enzymes?",
+      "options": {
+        "A": "Enzymes consumed in the reaction they catalyzed.",
+        "B": "Enzymes increase the rate by increasing activation energy.",
+        "C": "Enzymes are highly specific for their substrates.",
+        "D": "Enzymes can function in wide range of temperature and pH."
+      },
+      "answer": "C",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-enzymes-q14",
+      "text": "What is the key feature of the lock and key model of enzyme-substrate interaction?",
+      "options": {
+        "A": "Enzyme active sites fill-in with a substrate to interact through covalent interactions.",
+        "B": "The enzyme changes shape to better fit the substrate after binding.",
+        "C": "The substrate fits perfectly into the enzyme's active site from the start.",
+        "D": "The enzyme does not bind to the substrate at all until the reaction is complete."
+      },
+      "answer": "C",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "biology-enzymes-q15",
+      "text": "A scientist is trying to remove a fatty stain from a delicate silk garment. Which enzyme should be included in the detergent?",
+      "options": {
+        "A": "Protease",
+        "B": "Pectinase",
+        "C": "Lipase",
+        "D": "Amylase"
+      },
+      "answer": "C",
+      "source": "Biology Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

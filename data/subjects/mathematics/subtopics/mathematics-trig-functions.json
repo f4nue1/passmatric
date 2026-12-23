@@ -1,0 +1,397 @@
+{
+  "id": "mathematics-trig-functions",
+  "summary": "Trigonometric functions of any angle, the unit circle, signs in each quadrant, reference angles, and graphs of sine, cosine and tangent.",
+  "keyPoints": [
+    "On the unit circle, a point at angle θ is (cos θ, sin θ).",
+    "Signs: All positive in Q I, Sine in Q II, Tangent in Q III, Cosine in Q IV (ASTC).",
+    "Reference angle: the acute angle between the terminal side and the x-axis.",
+    "y = sin x and y = cos x have period 2π, amplitude 1, range [−1, 1]; y = tan x has period π and asymptotes at x = π/2 + kπ.",
+    "y = a sin(bx + c) + d: amplitude |a|, period 2π/|b|, phase shift −c/b, vertical shift d."
+  ],
+  "notes": [
+    {
+      "heading": "Using reference angles",
+      "body": "sin 210° = −sin 30° = −½ (Q III, sine negative). cos 300° = cos 60° = ½ (Q IV, cosine positive). tan 135° = −tan 45° = −1."
+    },
+    {
+      "heading": "Reciprocal functions",
+      "body": "csc θ = 1/sin θ, sec θ = 1/cos θ, cot θ = 1/tan θ.\nsin(−θ) = −sin θ (odd), cos(−θ) = cos θ (even)."
+    },
+    {
+      "heading": "Signs in the four quadrants (CAST / ASTC)",
+      "body": "- **Quadrant I**: **A**ll positive.\n- **Quadrant II**: **S**in (and cosec) positive.\n- **Quadrant III**: **T**an (and cot) positive.\n- **Quadrant IV**: **C**os (and sec) positive.\n\nMemory: '**A**ll **S**tudents **T**ake **C**alculus'.\n\nTo evaluate: find the reference angle, use the special value, attach the sign.\n- sin 150° = +sin 30° = 1/2\n- cos 240° = −cos 60° = −1/2\n- tan 315° = −tan 45° = −1\n- sin(−30°) = −1/2 (sine is odd); cos(−θ) = cos θ (even)."
+    },
+    {
+      "heading": "Graphs of sine, cosine and tangent",
+      "body": "**y = sin x**: period 360° (2π), amplitude 1, range [−1, 1], passes through (0, 0), max at 90°.\n**y = cos x**: period 2π, amplitude 1, range [−1, 1], starts at (0, 1).\n**y = tan x**: period 180° (π), range all reals, vertical asymptotes at x = 90° + 180°k.\n\n**Transformations** of y = a sin(bx + c) + d:\n- **amplitude** = |a|\n- **period** = 360°/|b| (or 2π/|b|)\n- **phase shift** = −c/b\n- **vertical shift** = d (range [d − |a|, d + |a|])\n\nExample: y = 3 sin 2x − 1 → amplitude 3, period 180°, range [−4, 2]."
+    },
+    {
+      "heading": "Amplitude, period and phase shift",
+      "body": "For **y = a sin(b(x − c)) + d** (and the same for cosine):\n- **Amplitude** = |a| — half the distance between max and min.\n- **Period** = 2π/|b| (or 360°/|b|).\n- **Phase (horizontal) shift** = c (to the right if c > 0).\n- **Vertical shift** = d; the midline is y = d.\n- Maximum = d + |a|; minimum = d − |a|; range [d − |a|, d + |a|].\n\nFor **y = a tan(bx)**, the period is **π/|b|** and there is no amplitude.\n\n**Examples**:\n- y = 3 sin 2x: amplitude 3, period π, range [−3, 3].\n- y = −2 cos(x/2) + 1: amplitude 2, period 4π, reflected, range [−1, 3].\n- y = sin(x − π/4): the sine curve shifted π/4 right.\n- y = 4 sin(3x + π) = 4 sin 3(x + π/3): period 2π/3, shift π/3 to the **left**.\n\n**Writing an equation from a graph**: a cosine curve with maximum 5, minimum −1 and period 8: amplitude 3, midline y = 2, b = 2π/8 = π/4 → y = 3 cos(πx/4) + 2.\n\n**Modelling periodic phenomena**: the depth of water in a harbour, day length through the year, or a Ferris wheel.\nA Ferris wheel of radius 10 m with its centre 12 m above the ground makes one turn every 60 s; starting at the lowest point, height h(t) = 12 − 10 cos(πt/30). At t = 15 s, h = 12 − 10 cos(π/2) = 12 m."
+    },
+    {
+      "heading": "Key properties of the six functions",
+      "body": "**Sine** y = sin x: domain ℝ, range [−1, 1], period 2π, odd function, zeros at x = kπ, maximum 1 at π/2 + 2kπ.\n**Cosine** y = cos x: domain ℝ, range [−1, 1], period 2π, even function, zeros at π/2 + kπ, maximum at 2kπ. cos x = sin(x + π/2) — the cosine graph is the sine graph shifted π/2 to the left.\n**Tangent** y = tan x: domain x ≠ π/2 + kπ (vertical asymptotes there), range ℝ, period π, odd, zeros at kπ.\n\n**Reciprocal functions**:\n- csc x = 1/sin x — undefined where sin x = 0; range (−∞, −1] ∪ [1, ∞).\n- sec x = 1/cos x — undefined where cos x = 0.\n- cot x = 1/tan x = cos x/sin x — period π.\n\n**Signs by quadrant (CAST)**: I all positive; II sin (and csc) positive; III tan (and cot) positive; IV cos (and sec) positive.\n\n**Evaluating from a point**: if the terminal side of θ passes through (−3, 4), r = 5: sin θ = 4/5, cos θ = −3/5, tan θ = −4/3, csc θ = 5/4, sec θ = −5/3, cot θ = −3/4.\n\n**Given one ratio and the quadrant**: tan θ = −5/12 with θ in quadrant IV → x = 12, y = −5, r = 13 → sin θ = −5/13, cos θ = 12/13.\n\n**Inverse trig functions** give principal values: sin⁻¹ in [−π/2, π/2], cos⁻¹ in [0, π], tan⁻¹ in (−π/2, π/2). sin⁻¹(½) = π/6; cos⁻¹(−½) = 2π/3.\n\n**Number of solutions**: sin x = 0.4 has two solutions in [0, 2π) — one in quadrant I and one in quadrant II."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "General sine",
+      "formula": "y = a sin(bx + c) + d",
+      "where": "amplitude |a|, period 2π/|b|"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Find the exact value of cos 330° and tan 135°.",
+      "solution": "330° is in QIV (cos +): cos 330° = cos 30° = √3/2.\n135° is in QII (tan −): tan 135° = −tan 45° = −1."
+    },
+    {
+      "question": "State the amplitude, period and range of y = 2 cos(x/2) + 3.",
+      "solution": "Amplitude 2; period 360°/(1/2) = 720°; range [1, 5]."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-trig-functions-fc1",
+      "front": "Point on unit circle at angle θ",
+      "back": "(cos θ, sin θ)."
+    },
+    {
+      "id": "mathematics-trig-functions-fc2",
+      "front": "ASTC rule",
+      "back": "All, Sine, Tangent, Cosine positive in quadrants I–IV."
+    },
+    {
+      "id": "mathematics-trig-functions-fc3",
+      "front": "Period of sin x",
+      "back": "2π."
+    },
+    {
+      "id": "mathematics-trig-functions-fc4",
+      "front": "Period of tan x",
+      "back": "π."
+    },
+    {
+      "id": "mathematics-trig-functions-fc5",
+      "front": "Amplitude of y = 3 sin 2x",
+      "back": "3."
+    },
+    {
+      "id": "mathematics-trig-functions-fc6",
+      "front": "Period of y = cos 4x",
+      "back": "π/2."
+    },
+    {
+      "id": "mathematics-trig-functions-fc7",
+      "front": "sec θ",
+      "back": "1/cos θ."
+    },
+    {
+      "id": "mathematics-trig-functions-fc8",
+      "front": "CAST rule QII",
+      "back": "Sine positive."
+    },
+    {
+      "id": "mathematics-trig-functions-fc9",
+      "front": "Period of sin bx",
+      "back": "360°/|b|."
+    },
+    {
+      "id": "mathematics-trig-functions-fc10",
+      "front": "cos(−θ)",
+      "back": "cos θ (cosine is even)."
+    }
+  ],
+  "questions": [
+    {
+      "text": "cos 120° =",
+      "options": {
+        "A": "½",
+        "B": "−½",
+        "C": "√3/2",
+        "D": "−√3/2"
+      },
+      "answer": "B",
+      "explanation": "Q II, reference 60°, cosine negative.",
+      "id": "mathematics-trig-functions-q1"
+    },
+    {
+      "text": "In which quadrant are sine and cosine both negative?",
+      "options": {
+        "A": "III",
+        "B": "I",
+        "C": "II",
+        "D": "IV"
+      },
+      "answer": "A",
+      "explanation": "Only tangent is positive there.",
+      "id": "mathematics-trig-functions-q2"
+    },
+    {
+      "text": "The period of y = 2 sin(3x) is:",
+      "options": {
+        "A": "2π",
+        "B": "3π",
+        "C": "6π",
+        "D": "2π/3"
+      },
+      "answer": "D",
+      "explanation": "2π/3.",
+      "id": "mathematics-trig-functions-q3"
+    },
+    {
+      "text": "The maximum value of y = 4 cos x − 1 is:",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "3",
+        "D": "−1"
+      },
+      "answer": "C",
+      "explanation": "4(1) − 1.",
+      "id": "mathematics-trig-functions-q4"
+    },
+    {
+      "text": "tan 225° =",
+      "options": {
+        "A": "−1",
+        "B": "√3",
+        "C": "0",
+        "D": "1"
+      },
+      "answer": "D",
+      "explanation": "Q III, tangent positive, reference 45°.",
+      "id": "mathematics-trig-functions-q5"
+    },
+    {
+      "text": "sin(−π/6) =",
+      "options": {
+        "A": "½",
+        "B": "−½",
+        "C": "√3/2",
+        "D": "−√3/2"
+      },
+      "answer": "B",
+      "explanation": "Sine is odd.",
+      "id": "mathematics-trig-functions-q6"
+    },
+    {
+      "text": "sin 210° =",
+      "options": {
+        "A": "1/2",
+        "B": "−1/2",
+        "C": "√3/2",
+        "D": "−√3/2"
+      },
+      "answer": "B",
+      "explanation": "QIII, ref 30°.",
+      "id": "mathematics-trig-functions-q7"
+    },
+    {
+      "text": "The period of y = sin 3x is:",
+      "options": {
+        "A": "360°",
+        "B": "1080°",
+        "C": "60°",
+        "D": "120°"
+      },
+      "answer": "D",
+      "explanation": "360/3.",
+      "id": "mathematics-trig-functions-q8"
+    },
+    {
+      "text": "The amplitude of y = −4 cos x is:",
+      "options": {
+        "A": "4",
+        "B": "−4",
+        "C": "1",
+        "D": "8"
+      },
+      "answer": "A",
+      "explanation": "|a|.",
+      "id": "mathematics-trig-functions-q9"
+    },
+    {
+      "text": "In which quadrant are both sin and tan negative?",
+      "options": {
+        "A": "IV",
+        "B": "I",
+        "C": "II",
+        "D": "III"
+      },
+      "answer": "A",
+      "explanation": "Only cos positive.",
+      "id": "mathematics-trig-functions-q10"
+    },
+    {
+      "text": "The range of y = 2 sin x + 1 is:",
+      "options": {
+        "A": "[−2, 2]",
+        "B": "[1, 3]",
+        "C": "[−1, 3]",
+        "D": "[−3, 1]"
+      },
+      "answer": "C",
+      "explanation": "1 ± 2.",
+      "id": "mathematics-trig-functions-q11"
+    },
+    {
+      "text": "tan 120° =",
+      "options": {
+        "A": "√3",
+        "B": "−√3",
+        "C": "1/√3",
+        "D": "−1/√3"
+      },
+      "answer": "B",
+      "explanation": "QII.",
+      "id": "mathematics-trig-functions-q12"
+    },
+    {
+      "id": "mathematics-trig-functions-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q26.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-functions-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part2-haramaya-q20.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 2 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-functions-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q22.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-functions-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q36.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-functions-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part4-haramaya-q55.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "explanation": "f(θ) = 1 + sin θ equals 0 at θ = 3π/2, so it is not positive for every θ. The other statements are true.",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 4 (Haramaya Ifa Boru worksheet)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "mathematics-trig-functions-q18",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q1.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-functions-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q2.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-functions-q20",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q4.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-functions-q21",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q16.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-functions-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q19.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-functions-q23",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q22.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    }
+  ]
+}

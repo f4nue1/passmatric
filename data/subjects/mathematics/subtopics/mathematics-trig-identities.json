@@ -1,0 +1,332 @@
+{
+  "id": "mathematics-trig-identities",
+  "summary": "Pythagorean, reciprocal and quotient identities, sum and double-angle formulas, solving trigonometric equations, and the sine and cosine rules.",
+  "keyPoints": [
+    "sin²θ + cos²θ = 1; 1 + tan²θ = sec²θ; 1 + cot²θ = csc²θ.",
+    "sin(A ± B) = sin A cos B ± cos A sin B; cos(A ± B) = cos A cos B ∓ sin A sin B.",
+    "sin 2A = 2 sin A cos A; cos 2A = cos²A − sin²A = 1 − 2 sin²A = 2 cos²A − 1.",
+    "Sine rule: a/sin A = b/sin B = c/sin C; cosine rule: a² = b² + c² − 2bc cos A.",
+    "Area of a triangle = ½ab sin C."
+  ],
+  "notes": [
+    {
+      "heading": "Solving equations",
+      "body": "2 sin x − 1 = 0 for 0 ≤ x < 2π: sin x = ½ → x = π/6 or 5π/6.\ncos²x − cos x = 0 → cos x(cos x − 1) = 0 → x = π/2, 3π/2, 0."
+    },
+    {
+      "heading": "Using the rules",
+      "body": "Sine rule: two angles and a side, or two sides and a non-included angle. Cosine rule: two sides and the included angle, or three sides."
+    },
+    {
+      "heading": "Fundamental identities",
+      "body": "- **Pythagorean**: sin²θ + cos²θ = 1; 1 + tan²θ = sec²θ; 1 + cot²θ = cosec²θ.\n- **Quotient**: tan θ = sin θ/cos θ; cot θ = cos θ/sin θ.\n- **Reciprocal**: sec θ = 1/cos θ; cosec θ = 1/sin θ; cot θ = 1/tan θ.\n\n**Proving identities**: start from the more complicated side, convert to sin and cos, use algebra (common denominators, factorising), and work towards the other side.\n\nExample: (1 − cos²θ)/sin θ = sin²θ/sin θ = **sin θ**."
+    },
+    {
+      "heading": "Compound and double angle formulas",
+      "body": "- sin(A ± B) = sin A cos B ± cos A sin B\n- cos(A ± B) = cos A cos B ∓ sin A sin B\n- tan(A ± B) = (tan A ± tan B)/(1 ∓ tan A tan B)\n\n**Double angle**:\n- sin 2A = 2 sin A cos A\n- cos 2A = cos²A − sin²A = 2cos²A − 1 = 1 − 2sin²A\n- tan 2A = 2 tan A/(1 − tan²A)\n\nExample: sin 75° = sin(45° + 30°) = (√2/2)(√3/2) + (√2/2)(1/2) = **(√6 + √2)/4**.\n\n**Solving equations**: 2 sin x − 1 = 0 on [0°, 360°] → sin x = 1/2 → **x = 30°, 150°**."
+    },
+    {
+      "heading": "Proving identities: strategies",
+      "body": "**Fundamental identities**:\n- Reciprocal: csc θ = 1/sin θ, sec θ = 1/cos θ, cot θ = 1/tan θ.\n- Quotient: tan θ = sin θ/cos θ, cot θ = cos θ/sin θ.\n- Pythagorean: sin²θ + cos²θ = 1; 1 + tan²θ = sec²θ; 1 + cot²θ = csc²θ.\n- Even/odd: cos(−θ) = cos θ; sin(−θ) = −sin θ; tan(−θ) = −tan θ.\n\n**Strategies**:\n1. Work on the **more complicated side** and transform it into the other.\n2. Rewrite everything in **sin and cos**.\n3. Combine fractions; factorise; use Pythagorean identities.\n4. Multiply by a conjugate when you see 1 ± sin θ or 1 ± cos θ.\n\n**Example 1**: prove tan θ + cot θ = sec θ csc θ.\nLHS = sin/cos + cos/sin = (sin² + cos²)/(sin cos) = 1/(sin cos) = sec θ csc θ ✓.\n\n**Example 2**: prove (1 − cos θ)(1 + cos θ) = sin²θ. LHS = 1 − cos²θ = sin²θ ✓.\n\n**Example 3**: prove cos θ/(1 − sin θ) = (1 + sin θ)/cos θ.\nMultiply LHS by (1 + sin θ)/(1 + sin θ): cos θ(1 + sin θ)/(1 − sin²θ) = cos θ(1 + sin θ)/cos²θ = (1 + sin θ)/cos θ ✓.\n\n**Example 4**: simplify sin⁴θ − cos⁴θ = (sin² − cos²)(sin² + cos²) = sin²θ − cos²θ = −cos 2θ.\n\n**Do not** treat an identity like an equation by doing the same thing to both sides; transform one side until it matches the other."
+    },
+    {
+      "heading": "Compound angles and solving trig equations",
+      "body": "**Compound angle formulas**:\n- sin(A ± B) = sin A cos B ± cos A sin B\n- cos(A ± B) = cos A cos B ∓ sin A sin B\n- tan(A ± B) = (tan A ± tan B)/(1 ∓ tan A tan B)\n\n**Exact value**: sin 75° = sin(45° + 30°) = (√2/2)(√3/2) + (√2/2)(½) = **(√6 + √2)/4**. cos 15° gives the same value.\n\n**Double angle**: sin 2A = 2 sin A cos A; cos 2A = cos²A − sin²A = 2cos²A − 1 = 1 − 2sin²A; tan 2A = 2 tan A/(1 − tan²A).\nIf sin A = 3/5 (A acute): cos A = 4/5 → sin 2A = 24/25, cos 2A = 7/25.\n\n**Solving equations** — find all solutions in the given interval:\n1. **Basic**: 2 sin x = 1 on [0°, 360°) → sin x = ½ → x = 30°, 150°.\n2. **Factoring**: 2 cos²x − cos x = 0 → cos x(2 cos x − 1) = 0 → cos x = 0 or ½ → x = 60°, 90°, 270°, 300°.\n3. **Quadratic using an identity**: 2 sin²x + 3 cos x − 3 = 0 → 2(1 − cos²x) + 3 cos x − 3 = 0 → 2cos²x − 3 cos x + 1 = 0 → cos x = 1 or ½ → x = 0°, 60°, 300°.\n4. **Multiple angles**: sin 2x = √3/2 on [0°, 360°) → 2x = 60°, 120°, 420°, 480° → x = 30°, 60°, 210°, 240°. (Double the interval for 2x.)\n5. **Using double angle**: sin 2x = sin x → 2 sin x cos x − sin x = 0 → sin x(2 cos x − 1) = 0 → x = 0°, 60°, 180°, 300°.\n\n**General solutions**: sin x = sin α → x = α + 360°k or 180° − α + 360°k; cos x = cos α → x = ±α + 360°k; tan x = tan α → x = α + 180°k.\n\n**Trap**: never divide by sin x or cos x — you lose the solutions where they equal zero."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Pythagorean",
+      "formula": "sin²θ + cos²θ = 1",
+      "where": ""
+    },
+    {
+      "name": "Double angle",
+      "formula": "sin 2A = 2 sin A cos A",
+      "where": ""
+    },
+    {
+      "name": "Sine rule",
+      "formula": "a/sin A = b/sin B = c/sin C",
+      "where": ""
+    },
+    {
+      "name": "Cosine rule",
+      "formula": "a² = b² + c² − 2bc cos A",
+      "where": ""
+    },
+    {
+      "name": "Triangle area",
+      "formula": "½ab sin C",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "If sin A = 3/5 (A acute), find sin 2A and cos 2A.",
+      "solution": "cos A = 4/5. sin 2A = 2 × 3/5 × 4/5 = 24/25. cos 2A = 1 − 2(9/25) = 7/25."
+    },
+    {
+      "question": "Solve 2cos²x − cos x − 1 = 0 for 0° ≤ x < 360°.",
+      "solution": "(2cos x + 1)(cos x − 1) = 0 → cos x = −1/2 or cos x = 1.\ncos x = 1 → x = 0°. cos x = −1/2 → x = 120°, 240°.\nSolutions: 0°, 120°, 240°."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-trig-identities-fc1",
+      "front": "Pythagorean identity",
+      "back": "sin²θ + cos²θ = 1."
+    },
+    {
+      "id": "mathematics-trig-identities-fc2",
+      "front": "1 + tan²θ",
+      "back": "sec²θ."
+    },
+    {
+      "id": "mathematics-trig-identities-fc3",
+      "front": "sin 2A",
+      "back": "2 sin A cos A."
+    },
+    {
+      "id": "mathematics-trig-identities-fc4",
+      "front": "cos 2A (in sin)",
+      "back": "1 − 2 sin²A."
+    },
+    {
+      "id": "mathematics-trig-identities-fc5",
+      "front": "Sine rule",
+      "back": "a/sin A = b/sin B = c/sin C."
+    },
+    {
+      "id": "mathematics-trig-identities-fc6",
+      "front": "Cosine rule",
+      "back": "a² = b² + c² − 2bc cos A."
+    },
+    {
+      "id": "mathematics-trig-identities-fc7",
+      "front": "Area of triangle using sine",
+      "back": "½ab sin C."
+    },
+    {
+      "id": "mathematics-trig-identities-fc8",
+      "front": "sin²θ + cos²θ",
+      "back": "1."
+    },
+    {
+      "id": "mathematics-trig-identities-fc9",
+      "front": "cos 2A (in terms of sin)",
+      "back": "1 − 2sin²A."
+    }
+  ],
+  "questions": [
+    {
+      "text": "If sin θ = 3/5 and θ is acute, then cos θ =",
+      "options": {
+        "A": "3/4",
+        "B": "5/4",
+        "C": "4/5",
+        "D": "2/5"
+      },
+      "answer": "C",
+      "explanation": "cos²θ = 1 − 9/25.",
+      "id": "mathematics-trig-identities-q1"
+    },
+    {
+      "text": "sin 75° = sin(45° + 30°) =",
+      "options": {
+        "A": "(√6 + √2)/4",
+        "B": "(√6 − √2)/4",
+        "C": "√3/2",
+        "D": "(√3 + 1)/2"
+      },
+      "answer": "A",
+      "explanation": "sin45cos30 + cos45sin30.",
+      "id": "mathematics-trig-identities-q2"
+    },
+    {
+      "text": "(1 − cos²x)/sin x simplifies to:",
+      "options": {
+        "A": "sin x",
+        "B": "cos x",
+        "C": "tan x",
+        "D": "1"
+      },
+      "answer": "A",
+      "explanation": "sin²x / sin x.",
+      "id": "mathematics-trig-identities-q3"
+    },
+    {
+      "text": "Triangle with b = 5, c = 8 and A = 60°. Then a =",
+      "options": {
+        "A": "√89",
+        "B": "7",
+        "C": "√129",
+        "D": "13"
+      },
+      "answer": "B",
+      "explanation": "a² = 25 + 64 − 40 = 49.",
+      "id": "mathematics-trig-identities-q4"
+    },
+    {
+      "text": "Area of a triangle with sides 6 and 10 and included angle 30°:",
+      "options": {
+        "A": "30",
+        "B": "60",
+        "C": "15√3",
+        "D": "15"
+      },
+      "answer": "D",
+      "explanation": "½ × 6 × 10 × ½.",
+      "id": "mathematics-trig-identities-q5"
+    },
+    {
+      "text": "Solve 2cos x = √3 for 0° ≤ x < 360°.",
+      "options": {
+        "A": "30°, 150°",
+        "B": "60°, 300°",
+        "C": "30°, 330°",
+        "D": "150°, 210°"
+      },
+      "answer": "C",
+      "explanation": "cos x = √3/2 in Q I and Q IV.",
+      "id": "mathematics-trig-identities-q6"
+    },
+    {
+      "text": "If cos θ = 0.6 (acute), sin θ =",
+      "options": {
+        "A": "0.4",
+        "B": "0.36",
+        "C": "0.64",
+        "D": "0.8"
+      },
+      "answer": "D",
+      "explanation": "√(1 − 0.36).",
+      "id": "mathematics-trig-identities-q7"
+    },
+    {
+      "text": "sin²40° + cos²40° =",
+      "options": {
+        "A": "1",
+        "B": "0",
+        "C": "2",
+        "D": "sin 80°"
+      },
+      "answer": "A",
+      "explanation": "Identity.",
+      "id": "mathematics-trig-identities-q8"
+    },
+    {
+      "text": "cos 75° equals:",
+      "options": {
+        "A": "(√6 + √2)/4",
+        "B": "√3/2",
+        "C": "(√6 − √2)/4",
+        "D": "1/2"
+      },
+      "answer": "C",
+      "explanation": "cos(45° + 30°).",
+      "id": "mathematics-trig-identities-q9"
+    },
+    {
+      "text": "Solve sin x = √3/2 for 0° ≤ x < 360°.",
+      "options": {
+        "A": "30°, 150°",
+        "B": "60°, 120°",
+        "C": "60°, 240°",
+        "D": "120°, 240°"
+      },
+      "answer": "B",
+      "explanation": "QI and QII.",
+      "id": "mathematics-trig-identities-q10"
+    },
+    {
+      "text": "2 sin 15° cos 15° =",
+      "options": {
+        "A": "√3/2",
+        "B": "1",
+        "C": "1/4",
+        "D": "1/2"
+      },
+      "answer": "D",
+      "explanation": "sin 30°.",
+      "id": "mathematics-trig-identities-q11"
+    },
+    {
+      "text": "(sin θ)/(tan θ) simplifies to:",
+      "options": {
+        "A": "cos θ",
+        "B": "sin²θ",
+        "C": "sec θ",
+        "D": "1"
+      },
+      "answer": "A",
+      "explanation": "sin θ × cos θ/sin θ.",
+      "id": "mathematics-trig-identities-q12"
+    },
+    {
+      "id": "mathematics-trig-identities-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q3.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-identities-q14",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part1-haramaya-q25.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 1 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-identities-q15",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q1.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-identities-q16",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part3-haramaya-q2.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 3 (Haramaya Ifa Boru worksheet)"
+    },
+    {
+      "id": "mathematics-trig-identities-q17",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-g9-10-national-part5-haramaya-q20.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Mathematics Grade 9–10 National Exam Questions, Part 5 (Haramaya Ifa Boru worksheet)"
+    }
+  ]
+}

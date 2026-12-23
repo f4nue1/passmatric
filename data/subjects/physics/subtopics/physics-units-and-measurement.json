@@ -1,0 +1,518 @@
+{
+  "id": "physics-units-and-measurement",
+  "summary": "Measuring scales, why we need standard units, the seven SI base quantities, prefixes, scientific notation, measuring instruments and lab safety.",
+  "keyPoints": [
+    "There are four measuring scales: nominal, ordinal, interval and ratio.",
+    "A standard unit must be the same everywhere and for everyone; body parts (palm, footstep) are not standard.",
+    "The SI system has seven base quantities: length (m), mass (kg), time (s), temperature (K), current (A), amount of substance (mol), luminous intensity (cd).",
+    "A measurement has a number and a unit: '3 m' means 3 times the unit metre.",
+    "Prefixes scale units by powers of ten: k = 10³, M = 10⁶, c = 10⁻², m = 10⁻³, μ = 10⁻⁶, n = 10⁻⁹."
+  ],
+  "notes": [
+    {
+      "heading": "Measuring scales",
+      "body": "• Nominal: names or labels with no order (blood group, eye colour).\n• Ordinal: an order or rank, but the gaps are not equal (class rank 1st, 2nd, 3rd).\n• Interval: equal gaps but no true zero, so you can add and subtract but not multiply or divide (temperature in °C or °F; 20 °C is not 'twice as hot' as 10 °C).\n• Ratio: equal gaps and a true zero, so all arithmetic works (length, mass, time, temperature in kelvin).\n\nPhysics mostly uses ratio scales."
+    },
+    {
+      "heading": "Standards and SI units",
+      "body": "To compare measurements, everyone must use the same standard. A palm or footstep varies from person to person, so it gives different results; this is why traditional units cause unfairness in markets.\n\nA good standard is accessible, does not change with time or place, and gives the same result when anyone measures with it.\n\nThe International System of Units (SI) is built on seven base quantities:\n• length: metre (m)\n• mass: kilogram (kg)\n• time: second (s)\n• temperature: kelvin (K)\n• electric current: ampere (A)\n• amount of substance: mole (mol)\n• luminous intensity: candela (cd)\n\nModern definitions use constants of nature. The metre is the distance light travels in a vacuum in 1/299 792 458 of a second. The second is based on the vibration of caesium-133 atoms. Since 2019 the kilogram is defined using the Planck constant."
+    },
+    {
+      "heading": "Prefixes and scientific notation",
+      "body": "Prefixes:\n• giga G 10⁹ • mega M 10⁶ • kilo k 10³\n• centi c 10⁻² • milli m 10⁻³ • micro μ 10⁻⁶ • nano n 10⁻⁹ • pico p 10⁻¹²\n\nScientific notation writes a number as d × 10ⁿ, with 1 ≤ d < 10 and n a whole number.\n• 3240 = 3.24 × 10³ (decimal point moved 3 places left)\n• 0.00324 = 3.24 × 10⁻³ (moved 3 places right)\n\nSignificant figures: all non-zero digits count; zeros between non-zero digits count (405 has 3); leading zeros do not count (0.0052 has 2); trailing zeros after a decimal point count (2.50 has 3)."
+    },
+    {
+      "heading": "Measuring instruments",
+      "body": "Measurement is comparing an unknown quantity with a standard unit of the same kind.\n• Length: metre rule (to 1 mm), tape measure, vernier caliper (to 0.1 mm), micrometer screw gauge (to 0.01 mm).\n• Mass: beam balance or electronic balance. (A spring balance measures weight, which is a force.)\n• Time: stopwatch, clock. A sundial (shadows) is not standard or precise.\n• Volume of a liquid: measuring cylinder; read at the bottom of the curved surface (meniscus) with your eye level with it.\n\nAvoid parallax error by looking straight at the scale, at right angles to it."
+    },
+    {
+      "heading": "Laboratory safety",
+      "body": "• Wear safety goggles; tie back hair and avoid loose clothing or jewellery.\n• Never work alone, and only do experiments your teacher has approved.\n• Read the procedure before starting.\n• Never eat, drink or taste anything in the lab.\n• Keep only the books you need on the bench.\n• Report every accident, however small, to the teacher straight away."
+    },
+    {
+      "heading": "Accuracy, precision and uncertainty",
+      "body": "**Accuracy**: how close a measurement is to the **true value**. **Precision**: how close repeated measurements are to **each other** (and the smallest division the instrument can show).\n- Readings 5.01, 5.02, 5.00 cm when the true value is 6.00 cm are precise but **not accurate** (likely a systematic error).\n\n**Types of error**:\n- **Random errors**: unpredictable scatter (reaction time when using a stopwatch, fluctuating readings) — reduced by **repeating and averaging**.\n- **Systematic errors**: consistent shift in one direction (**zero error**, a wrongly calibrated instrument, parallax always from the same side) — reduced by calibration and correct technique; averaging does **not** remove them.\n\n**Uncertainty**: usually ± half the smallest division for an analogue scale (a ruler marked in mm: ±0.5 mm) or ±1 in the last digit for digital meters.\n- **Percentage uncertainty** = (uncertainty ÷ measured value) × 100. A length of 20.0 ± 0.1 cm has 0.5% uncertainty.\n- Adding or subtracting quantities: **add absolute uncertainties**. Multiplying or dividing: **add percentage uncertainties**.\n\n**Significant figures**: give answers to the same number of significant figures as the least precise data. 3.2 × 1.256 = 4.0 (2 s.f.).\n\n**Timing tips**: time **20 oscillations** of a pendulum and divide by 20 — this reduces the effect of reaction-time error."
+    }
+  ],
+  "examples": [
+    {
+      "question": "A vernier caliper's main scale reads 2.3 cm just before the zero of the vernier, and the 6th vernier division lines up with a main-scale mark. The least count is 0.01 cm. Find the reading.",
+      "solution": "Reading = 2.3 + 6 × 0.01 = 2.36 cm."
+    },
+    {
+      "question": "A micrometer shows 5.5 mm on the sleeve and the 28th thimble division on the reference line (least count 0.01 mm). Find the reading.",
+      "solution": "Reading = 5.5 + 28 × 0.01 = 5.78 mm."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-units-and-measurement-fc1",
+      "front": "Four measuring scales",
+      "back": "Nominal (labels), ordinal (rank), interval (equal gaps, no true zero), ratio (equal gaps + true zero)."
+    },
+    {
+      "id": "physics-units-and-measurement-fc2",
+      "front": "Is temperature in °C an interval or ratio scale?",
+      "back": "Interval: it has no true zero. Kelvin is a ratio scale."
+    },
+    {
+      "id": "physics-units-and-measurement-fc3",
+      "front": "The seven SI base quantities",
+      "back": "Length (m), mass (kg), time (s), temperature (K), current (A), amount of substance (mol), luminous intensity (cd)."
+    },
+    {
+      "id": "physics-units-and-measurement-fc4",
+      "front": "SI unit of electric current",
+      "back": "Ampere (A)."
+    },
+    {
+      "id": "physics-units-and-measurement-fc5",
+      "front": "SI unit of temperature",
+      "back": "Kelvin (K)."
+    },
+    {
+      "id": "physics-units-and-measurement-fc6",
+      "front": "micro (μ)",
+      "back": "10⁻⁶"
+    },
+    {
+      "id": "physics-units-and-measurement-fc7",
+      "front": "mega (M)",
+      "back": "10⁶"
+    },
+    {
+      "id": "physics-units-and-measurement-fc8",
+      "front": "nano (n)",
+      "back": "10⁻⁹"
+    },
+    {
+      "id": "physics-units-and-measurement-fc9",
+      "front": "Write 0.00052 in scientific notation",
+      "back": "5.2 × 10⁻⁴"
+    },
+    {
+      "id": "physics-units-and-measurement-fc10",
+      "front": "What is parallax error?",
+      "back": "A reading error caused by not looking at the scale straight on."
+    },
+    {
+      "id": "physics-units-and-measurement-fc11",
+      "front": "Why is a palm not a good unit?",
+      "back": "It differs between people, so measurements are not the same everywhere."
+    },
+    {
+      "id": "physics-units-and-measurement-fc12",
+      "front": "Least count of a vernier caliper",
+      "back": "0.1 mm (0.01 cm)."
+    },
+    {
+      "id": "physics-units-and-measurement-fc13",
+      "front": "Least count of a micrometer screw gauge",
+      "back": "0.01 mm."
+    },
+    {
+      "id": "physics-units-and-measurement-fc14",
+      "front": "Parallax error",
+      "back": "Error from reading a scale at an angle."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which of the following is NOT an SI base quantity?",
+      "options": {
+        "A": "Force",
+        "B": "Mass",
+        "C": "Electric current",
+        "D": "Luminous intensity"
+      },
+      "answer": "A",
+      "explanation": "Force is derived (kg·m/s²). The seven base quantities are length, mass, time, temperature, current, amount of substance and luminous intensity.",
+      "id": "physics-units-and-measurement-q1"
+    },
+    {
+      "text": "The SI unit of temperature is the:",
+      "options": {
+        "A": "degree Celsius",
+        "B": "kelvin",
+        "C": "degree Fahrenheit",
+        "D": "joule"
+      },
+      "answer": "B",
+      "explanation": "The kelvin (K) is the SI base unit. °C is commonly used but is not the base unit.",
+      "id": "physics-units-and-measurement-q2"
+    },
+    {
+      "text": "A student's rank in class (1st, 2nd, 3rd) is an example of which scale?",
+      "options": {
+        "A": "Nominal",
+        "B": "Interval",
+        "C": "Ordinal",
+        "D": "Ratio"
+      },
+      "answer": "C",
+      "explanation": "Ranks have order but unequal gaps, so the scale is ordinal.",
+      "id": "physics-units-and-measurement-q3"
+    },
+    {
+      "text": "Temperature measured in degrees Celsius is on an interval scale because:",
+      "options": {
+        "A": "it cannot be measured",
+        "B": "it has no order",
+        "C": "it has no true zero",
+        "D": "it uses whole numbers only"
+      },
+      "answer": "C",
+      "explanation": "0 °C does not mean 'no temperature', so ratios are meaningless; you can only add and subtract.",
+      "id": "physics-units-and-measurement-q4"
+    },
+    {
+      "text": "4.5 μm is equal to:",
+      "options": {
+        "A": "4.5 × 10⁻⁶ m",
+        "B": "4.5 × 10⁻³ m",
+        "C": "4.5 × 10⁻⁹ m",
+        "D": "4.5 × 10⁶ m"
+      },
+      "answer": "A",
+      "explanation": "The prefix micro (μ) means 10⁻⁶.",
+      "id": "physics-units-and-measurement-q5"
+    },
+    {
+      "text": "How many significant figures are in 0.04050?",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "3",
+        "D": "5"
+      },
+      "answer": "B",
+      "explanation": "Leading zeros don't count. The 4, the zero between 4 and 5, the 5, and the trailing zero after the decimal point count: 4 significant figures.",
+      "id": "physics-units-and-measurement-q6"
+    },
+    {
+      "text": "Which instrument would measure the diameter of a thin wire most precisely?",
+      "options": {
+        "A": "Metre rule",
+        "B": "Tape measure",
+        "C": "Vernier caliper",
+        "D": "Micrometer screw gauge"
+      },
+      "answer": "D",
+      "explanation": "A micrometer reads to 0.01 mm, the finest of these.",
+      "id": "physics-units-and-measurement-q7"
+    },
+    {
+      "text": "When reading a measuring cylinder, your eye should be:",
+      "options": {
+        "A": "above the liquid surface",
+        "B": "below the cylinder",
+        "C": "level with the bottom of the meniscus",
+        "D": "at any angle"
+      },
+      "answer": "C",
+      "explanation": "Looking level with the meniscus avoids parallax error.",
+      "id": "physics-units-and-measurement-q8"
+    },
+    {
+      "text": "3 400 000 written in scientific notation is:",
+      "options": {
+        "A": "34 × 10⁵",
+        "B": "3.4 × 10⁶",
+        "C": "0.34 × 10⁷",
+        "D": "3.4 × 10⁵"
+      },
+      "answer": "B",
+      "explanation": "The first factor must be between 1 and 10: 3.4 × 10⁶.",
+      "id": "physics-units-and-measurement-q9"
+    },
+    {
+      "text": "The most suitable instrument to measure the diameter of a thin wire is a:",
+      "options": {
+        "A": "metre rule",
+        "B": "micrometer screw gauge",
+        "C": "vernier caliper",
+        "D": "measuring tape"
+      },
+      "answer": "B",
+      "explanation": "0.01 mm.",
+      "id": "physics-units-and-measurement-q10"
+    },
+    {
+      "text": "A zero error of +0.02 mm on a micrometer means readings should be:",
+      "options": {
+        "A": "increased by 0.02 mm",
+        "B": "doubled",
+        "C": "decreased by 0.02 mm",
+        "D": "left unchanged"
+      },
+      "answer": "C",
+      "explanation": "Subtract positive zero error.",
+      "id": "physics-units-and-measurement-q11"
+    },
+    {
+      "text": "Reading a measuring cylinder from above the eye level causes:",
+      "options": {
+        "A": "zero error",
+        "B": "parallax error",
+        "C": "random error only",
+        "D": "no error"
+      },
+      "answer": "B",
+      "explanation": "Parallax.",
+      "id": "physics-units-and-measurement-q12"
+    },
+    {
+      "text": "The least count of a metre rule is usually:",
+      "options": {
+        "A": "1 cm",
+        "B": "0.1 mm",
+        "C": "0.01 mm",
+        "D": "1 mm"
+      },
+      "answer": "D",
+      "explanation": "mm divisions.",
+      "id": "physics-units-and-measurement-q13"
+    },
+    {
+      "text": "Repeating a measurement and averaging reduces:",
+      "options": {
+        "A": "random error",
+        "B": "systematic error",
+        "C": "zero error",
+        "D": "parallax always"
+      },
+      "answer": "A",
+      "explanation": "Random.",
+      "id": "physics-units-and-measurement-q14"
+    },
+    {
+      "id": "physics-units-and-measurement-q15",
+      "text": "Which can be measured in electronvolts?",
+      "options": {
+        "A": "Energy",
+        "B": "Potential difference",
+        "C": "Charge",
+        "D": "Electromagnetic intensity"
+      },
+      "answer": "A",
+      "source": "Physics Entrance Exam Questions 2000–2011 E.C.: Electromagnetic Induction, a.c. and Modern Physics",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-units-and-measurement-q16",
+      "text": "A student wants to measure the length and height of the school laboratory. There are Vernier calipers, meter stick, micrometer screw gauge and meter tape measuring instruments in the laboratory. Which one of the following measuring instrument and unit is appropriate for the measurement?",
+      "options": {
+        "A": "Meter tape and meter",
+        "B": "Vernier calipers and millimeter",
+        "C": "Micrometer screw gauge and millimeter",
+        "D": "Meter stick and centimeter"
+      },
+      "answer": "A",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-units-and-measurement-q17",
+      "text": "ln reporting an experimental result the collected data has to be clearly tabulated with appropriate units. Which of the following table correctly represents a data collected during an experiment?",
+      "options": {
+        "A": "Voltage: 4V, 6V, 8V, 12V, 16V | Current: 0.5 I, 0.75 I, 1 I, 1.5 I, 2.0 I",
+        "B": "Voltage (V): 4, 6, 8, 12, 16 | Current (C): 0.5, 0.75, 1, 1.5, 2.0",
+        "C": "Voltage (V): 4, 6, 8, 12, 16 | Current (A): 0.5, 0.75, 1, 1.5, 2.0",
+        "D": "Voltage: 4 V, 6 V, 8 V, 12 V, 16 V | Current: 0.5 C, 0.75 C, 1 C, 1.5 C, 2.0 C"
+      },
+      "answer": "C",
+      "source": "Physics ESSLCE 2006 E.C. (November 2013/14, booklet 21)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-units-and-measurement-q18",
+      "text": "The basic SI units are:",
+      "options": {
+        "A": "m, kg, s, A, K, mol, cd",
+        "B": "m, kg, s, V, °C, mmol, rad",
+        "C": "cm, g, s, N, R, mmol, sr",
+        "D": "mm, kg, s, °C, °K, mol, rad"
+      },
+      "answer": "A",
+      "source": "Physics Grade 10 Practice Questions, First Semester 2016 E.C. (Chercher Secondary School)"
+    },
+    {
+      "id": "physics-units-and-measurement-q19",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2012-aaeb-q1.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "explanation": "KE = ½mv², so the relative uncertainty in KE is twice that in v: 2 × 10% = 20%.",
+      "source": "Physics Model Exam 2012 E.C. (Addis Ababa, code 03)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-units-and-measurement-q20",
+      "text": "Which of the following numbers has only three significant figures?",
+      "options": {
+        "A": "0.008",
+        "B": "5.02",
+        "C": "5.0305",
+        "D": "2.015"
+      },
+      "answer": "B",
+      "explanation": "0.008 has one significant figure, 5.0305 has five and 2.015 has four.",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-units-and-measurement-q21",
+      "text": "A voltmeter reads 0.8 V before the measurement has begun. What kind of error does this cause?",
+      "options": {
+        "A": "Random error",
+        "B": "Parallax error",
+        "C": "Zero error",
+        "D": "None of the above"
+      },
+      "answer": "C",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-units-and-measurement-q22",
+      "text": "Students measured a resistance and got 3.5 Ω, 5.4 Ω, 1.2 Ω, 6.5 Ω and 7.8 Ω. The true value is 3.4 Ω. Their measurement is:",
+      "options": {
+        "A": "accurate and precise",
+        "B": "accurate and imprecise",
+        "C": "inaccurate and imprecise",
+        "D": "inaccurate and precise"
+      },
+      "answer": "C",
+      "explanation": "The readings are widely spread (imprecise) and their average, about 4.9 Ω, is far from 3.4 Ω (inaccurate).",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-units-and-measurement-q23",
+      "text": "Which combination of fundamental quantities can be used to express force?",
+      "options": {
+        "A": "Acceleration and mass",
+        "B": "Mass, time and velocity",
+        "C": "Time, length and mass",
+        "D": "Acceleration, time and length"
+      },
+      "answer": "C",
+      "explanation": "1 N = 1 kg·m/s², which uses only mass, length and time (fundamental quantities).",
+      "source": "Physics Model Exam 2012 E.C. (Gulele sub-city, Addis Ababa)"
+    },
+    {
+      "id": "physics-units-and-measurement-q24",
+      "text": "A rectangular strip measures 32.30 m by 21 m. Taking significant figures into account, what is its area?",
+      "options": {
+        "A": "6.783 × 10² m²",
+        "B": "6.78 × 10² m²",
+        "C": "6.7 × 10² m²",
+        "D": "6.8 × 10² m²"
+      },
+      "answer": "D",
+      "explanation": "32.30 × 21 = 678.3 m². 21 has only 2 significant figures, so the answer is 6.8 × 10² m². (The printed paper labels the last two options both 'C'.)",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-units-and-measurement-q25",
+      "text": "Using the rules for significant figures, 21.4 + 15 + 17.17 + 4.003 = ?",
+      "options": {
+        "A": "57.573",
+        "B": "57.57",
+        "C": "57.6",
+        "D": "58"
+      },
+      "answer": "D",
+      "explanation": "In addition, round to the fewest decimal places: 15 has none, so 57.573 rounds to 58.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-units-and-measurement-q26",
+      "text": "A measurement is recorded as 56.47 ± 0.02 mm. To three significant figures, what is the percentage uncertainty?",
+      "options": {
+        "A": "0.035417%",
+        "B": "0.0354%",
+        "C": "0.035%",
+        "D": "0.35%"
+      },
+      "answer": "B",
+      "explanation": "0.02/56.47 × 100 = 0.0354%. (The printed paper had 'all of the above' as option D and asked for no particular precision; PassMatric reworded it so only one answer fits.)",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-units-and-measurement-q27",
+      "text": "Which statement about accuracy and precision is NOT true?",
+      "options": {
+        "A": "Accuracy is how close a reading is to the true value.",
+        "B": "Precision is how close repeated measurements are to each other.",
+        "C": "The more precise a reading, the smaller its uncertainty.",
+        "D": "If a measurement is precise, it must also be accurate."
+      },
+      "answer": "D",
+      "explanation": "Readings can agree closely with each other yet all be off from the true value.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-units-and-measurement-q28",
+      "text": "A systematic error caused by a badly calibrated instrument can be corrected by:",
+      "options": {
+        "A": "Taking several readings",
+        "B": "Replacing (or recalibrating) the instrument",
+        "C": "Taking the mean of the values",
+        "D": "Taking the median of the values"
+      },
+      "answer": "B",
+      "explanation": "Repeating readings and averaging reduce random error only; a calibration error shifts every reading the same way.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-units-and-measurement-q29",
+      "text": "Using M, L and T for mass, length and time, the dimensions of power are:",
+      "options": {
+        "A": "[ML²T³]",
+        "B": "[ML²T⁻³]",
+        "C": "[ML⁻²T⁻²]",
+        "D": "[MLT²]"
+      },
+      "answer": "B",
+      "explanation": "Power = energy/time = ML²T⁻²/T.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-units-and-measurement-q30",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q1.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-units-and-measurement-q31",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q2.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    }
+  ]
+}

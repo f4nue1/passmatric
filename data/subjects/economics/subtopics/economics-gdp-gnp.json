@@ -1,0 +1,282 @@
+{
+  "id": "economics-gdp-gnp",
+  "summary": "Gross Domestic Product (GDP), Gross National Product (GNP), net measures, and the components of GDP.",
+  "keyPoints": [
+    "GDP is the market value of all final goods and services produced within a country in a given period.",
+    "GNP (or GNI) = GDP + net factor income from abroad (income earned by citizens abroad minus income earned by foreigners domestically).",
+    "NNP = GNP − depreciation; national income (NI) = NNP at factor cost.",
+    "Components of GDP (expenditure): consumption (C), investment (I), government purchases (G) and net exports (X − M).",
+    "Only final goods are counted to avoid double counting; transfer payments and second-hand sales are excluded."
+  ],
+  "notes": [
+    {
+      "heading": "Example",
+      "body": "C = 600, I = 200, G = 150, X = 100, M = 130 → GDP = 600 + 200 + 150 + (100 − 130) = 920.\nIf net factor income from abroad = −20, GNP = 900."
+    },
+    {
+      "heading": "Per capita income",
+      "body": "GDP per capita = GDP ÷ population; it is used to compare living standards."
+    },
+    {
+      "heading": "What is and is not counted in GDP",
+      "body": "**Counted**:\n- final goods and services sold in markets\n- new houses and capital goods (investment)\n- government services (at cost)\n- **imputed** values for owner-occupied housing and some farm output kept for own use\n\n**Not counted**:\n- intermediate goods (to avoid double counting)\n- **second-hand** goods (already counted when new) — but the dealer's commission is counted\n- **transfer payments** (pensions, scholarships, gifts) — no production\n- **financial transactions** (buying shares, bonds)\n- illegal activities and most **household work**"
+    },
+    {
+      "heading": "Domestic vs national",
+      "body": "- **GDP**: production **within** the country's borders, by anyone (citizens or foreigners).\n- **GNP/GNI**: production by the country's **citizens/residents**, anywhere in the world.\n\nGNP = GDP + factor income received from abroad − factor income paid abroad.\n\nFor Ethiopia, profits sent home by foreign firms are subtracted; wages earned by Ethiopians abroad are added. (Remittances that are gifts are transfers, not factor income.)"
+    },
+    {
+      "heading": "From GDP to personal income",
+      "body": "- **NNP at market prices** = GNP − depreciation\n- **NNP at factor cost (National Income)** = NNP at market prices − indirect taxes + subsidies\n- **Personal income** = National income − undistributed profits − corporate taxes − social security contributions + transfer payments\n- **Disposable income** = Personal income − personal direct taxes\n\nDisposable income is what households can spend or save."
+    },
+    {
+      "heading": "GDP, GNP, NNP and national income: definitions and links",
+      "body": "**Gross Domestic Product (GDP)**: the total **market value** of all **final** goods and services produced **within a country's borders** during a given period (usually a year), regardless of who owns the factors of production.\n- Includes production by **foreign-owned firms** operating in Ethiopia (e.g. a Chinese-owned factory in an industrial park).\n- Excludes production by Ethiopians abroad.\n\n**Gross National Product (GNP)** (also called **Gross National Income, GNI**): the total market value of final goods and services produced by a country's **nationals (citizens and their resources)**, whether at home or abroad.\n\n**GNP = GDP + Net Factor Income from Abroad (NFIA)**\n\n- **NFIA** = factor income earned by nationals abroad (wages, profits, interest, rent) – factor income earned by foreigners in the country.\n- If foreign firms in a country repatriate large profits, GNP < GDP (common in developing countries with much foreign investment). If many citizens work abroad and earn factor incomes, GNP can be > GDP.\n- **Note**: personal **remittances** sent home by migrants are usually recorded as **current transfers**, not factor income, in the balance of payments — they increase **gross national disposable income** rather than GNI.\n\n**Net National Product (NNP)** = GNP – **depreciation** (capital consumption allowance — the value of capital worn out during the year).\n\n**Market prices vs factor cost**:\n- **At market prices**: valued at the prices buyers pay, which include **indirect taxes** (VAT, excise) and are reduced by **subsidies**.\n- **At factor cost**: valued by the payments to factors of production.\n- **Factor cost = Market price – Indirect taxes + Subsidies**.\n- **National Income (NI)** = **NNP at factor cost**.\n\n**From national income to disposable income**:\n- **Personal income (PI)** = NI – undistributed corporate profits – corporate taxes – social security contributions + transfer payments.\n- **Personal disposable income (PDI)** = PI – direct personal taxes (income tax). PDI is divided between **consumption** and **saving**."
+    },
+    {
+      "heading": "Worked example: from GDP to disposable income",
+      "body": "**Data (billion birr)** for an imaginary economy:\n\n- GDP at market prices: 5 000\n- Factor income received from abroad: 80\n- Factor income paid to foreigners: 230\n- Depreciation: 400\n- Indirect taxes: 600\n- Subsidies: 100\n- Undistributed corporate profits: 150\n- Corporate taxes: 120\n- Social security contributions: 80\n- Transfer payments (pensions, safety net): 200\n- Personal income taxes: 350\n\n**Step 1 — NFIA** = 80 – 230 = **–150**.\n\n**Step 2 — GNP at market prices** = GDP + NFIA = 5 000 – 150 = **4 850**.\n\n**Step 3 — NNP at market prices** = GNP – depreciation = 4 850 – 400 = **4 450**.\n\n**Step 4 — National income (NNP at factor cost)** = NNP at market prices – indirect taxes + subsidies = 4 450 – 600 + 100 = **3 950**.\n\n**Step 5 — Personal income** = NI – undistributed profits – corporate taxes – social security contributions + transfer payments = 3 950 – 150 – 120 – 80 + 200 = **3 800**.\n\n**Step 6 — Personal disposable income** = PI – personal income taxes = 3 800 – 350 = **3 450**.\n\n**Per capita income**: if the population is 120 million, GDP per capita = 5 000 billion ÷ 120 million ≈ **41 667 birr** per person per year.\n\n**Interpretation tips**:\n- A **negative NFIA** (GNP < GDP) usually means foreigners earn more income in the country (profits of foreign firms, interest on foreign loans) than nationals earn abroad.\n- **GDP per capita** is a rough indicator of average living standards, but it hides **inequality**, ignores non-market production (subsistence farming, household work) and the informal sector (often partly estimated), and does not measure well-being, leisure or environmental damage.\n- To compare across countries, economists use **purchasing power parity (PPP)** exchange rates, which adjust for differences in price levels; Ethiopia's GDP per capita in PPP terms is several times higher than at market exchange rates because many goods and services are cheaper there.\n- **GDP at constant prices (real GDP)** is needed to compare output over time."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "GDP (expenditure)",
+      "formula": "GDP = C + I + G + (X − M)",
+      "where": ""
+    },
+    {
+      "name": "GNP",
+      "formula": "GNP = GDP + NFIA",
+      "where": "NFIA: net factor income from abroad"
+    },
+    {
+      "name": "NNP",
+      "formula": "NNP = GNP − depreciation",
+      "where": ""
+    },
+    {
+      "name": "National income",
+      "formula": "NI = NNP at market prices − indirect taxes + subsidies",
+      "where": ""
+    },
+    {
+      "name": "Disposable income",
+      "formula": "Yd = Personal income − direct taxes",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "GDP = 5000, factor income from abroad = 300, factor income paid abroad = 450, depreciation = 400, indirect taxes = 350, subsidies = 50. Find GNP, NNP at market prices and national income.",
+      "solution": "NFIA = 300 − 450 = −150.\nGNP = 5000 − 150 = 4850.\nNNP (MP) = 4850 − 400 = 4450.\nNational income (NNP at factor cost) = 4450 − 350 + 50 = 4150."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "economics-gdp-gnp-fc1",
+      "front": "GDP",
+      "back": "Value of final goods and services produced within a country."
+    },
+    {
+      "id": "economics-gdp-gnp-fc2",
+      "front": "GNP",
+      "back": "GDP plus net factor income from abroad."
+    },
+    {
+      "id": "economics-gdp-gnp-fc3",
+      "front": "NNP",
+      "back": "GNP minus depreciation."
+    },
+    {
+      "id": "economics-gdp-gnp-fc4",
+      "front": "GDP expenditure formula",
+      "back": "C + I + G + (X − M)."
+    },
+    {
+      "id": "economics-gdp-gnp-fc5",
+      "front": "Why only final goods?",
+      "back": "To avoid double counting."
+    },
+    {
+      "id": "economics-gdp-gnp-fc6",
+      "front": "Transfer payments in GDP?",
+      "back": "Excluded."
+    },
+    {
+      "id": "economics-gdp-gnp-fc7",
+      "front": "GDP per capita",
+      "back": "GDP ÷ population."
+    },
+    {
+      "id": "economics-gdp-gnp-fc8",
+      "front": "Is a second-hand car sale counted in GDP?",
+      "back": "No (only the dealer's commission)."
+    },
+    {
+      "id": "economics-gdp-gnp-fc9",
+      "front": "Imputed rent",
+      "back": "Estimated value of housing services of owner-occupied homes."
+    },
+    {
+      "id": "economics-gdp-gnp-fc10",
+      "front": "National income (factor cost)",
+      "back": "NNP at market prices − indirect taxes + subsidies."
+    },
+    {
+      "id": "economics-gdp-gnp-fc11",
+      "front": "Disposable income",
+      "back": "Personal income − direct taxes."
+    },
+    {
+      "id": "economics-gdp-gnp-fc12",
+      "front": "GDP vs GNP",
+      "back": "GDP: within borders; GNP: by citizens anywhere."
+    }
+  ],
+  "questions": [
+    {
+      "text": "C = 500, I = 100, G = 200, X = 80, M = 60. GDP is:",
+      "options": {
+        "A": "800",
+        "B": "940",
+        "C": "820",
+        "D": "780"
+      },
+      "answer": "C",
+      "explanation": "500+100+200+20.",
+      "id": "economics-gdp-gnp-q1"
+    },
+    {
+      "text": "GNP equals GDP plus:",
+      "options": {
+        "A": "net factor income from abroad",
+        "B": "depreciation",
+        "C": "indirect taxes",
+        "D": "transfer payments"
+      },
+      "answer": "A",
+      "explanation": "Net factor income.",
+      "id": "economics-gdp-gnp-q2"
+    },
+    {
+      "text": "Which is excluded from GDP?",
+      "options": {
+        "A": "Government purchases",
+        "B": "Investment",
+        "C": "Exports",
+        "D": "Pensions (transfer payments)"
+      },
+      "answer": "D",
+      "explanation": "Transfers.",
+      "id": "economics-gdp-gnp-q3"
+    },
+    {
+      "text": "NNP equals GNP minus:",
+      "options": {
+        "A": "taxes",
+        "B": "depreciation",
+        "C": "subsidies",
+        "D": "imports"
+      },
+      "answer": "B",
+      "explanation": "Capital consumption.",
+      "id": "economics-gdp-gnp-q4"
+    },
+    {
+      "text": "Intermediate goods are excluded from GDP to avoid:",
+      "options": {
+        "A": "inflation",
+        "B": "double counting",
+        "C": "deflation",
+        "D": "taxation"
+      },
+      "answer": "B",
+      "explanation": "Double counting.",
+      "id": "economics-gdp-gnp-q5"
+    },
+    {
+      "text": "GDP = 2000, NFIA = −100. GNP is:",
+      "options": {
+        "A": "2100",
+        "B": "2000",
+        "C": "100",
+        "D": "1900"
+      },
+      "answer": "D",
+      "explanation": "2000 − 100.",
+      "id": "economics-gdp-gnp-q6"
+    },
+    {
+      "text": "Which is counted in GDP?",
+      "options": {
+        "A": "A newly built house",
+        "B": "Buying shares",
+        "C": "A pension payment",
+        "D": "A second-hand phone"
+      },
+      "answer": "A",
+      "explanation": "New production.",
+      "id": "economics-gdp-gnp-q7"
+    },
+    {
+      "text": "Profits sent home by a foreign firm operating in Ethiopia are:",
+      "options": {
+        "A": "added to Ethiopia's GNP",
+        "B": "excluded from GDP",
+        "C": "included in Ethiopia's GDP but subtracted for GNP",
+        "D": "transfer payments"
+      },
+      "answer": "C",
+      "explanation": "Produced here, owned abroad.",
+      "id": "economics-gdp-gnp-q8"
+    },
+    {
+      "text": "NNP at market prices = 900, indirect taxes = 120, subsidies = 20. National income is:",
+      "options": {
+        "A": "800",
+        "B": "1000",
+        "C": "1040",
+        "D": "760"
+      },
+      "answer": "A",
+      "explanation": "900 − 120 + 20.",
+      "id": "economics-gdp-gnp-q9"
+    },
+    {
+      "text": "Disposable income equals personal income minus:",
+      "options": {
+        "A": "indirect taxes",
+        "B": "depreciation",
+        "C": "direct taxes",
+        "D": "subsidies"
+      },
+      "answer": "C",
+      "explanation": "Direct taxes.",
+      "id": "economics-gdp-gnp-q10"
+    },
+    {
+      "id": "economics-gdp-gnp-q11",
+      "text": "GDP measures the market value of all final goods and services produced",
+      "options": {
+        "A": "By a country's citizens anywhere in the world",
+        "B": "Within a country's borders in a given period",
+        "C": "By the government only",
+        "D": "Including intermediate goods"
+      },
+      "answer": "B",
+      "explanation": "GDP is based on location. GNP is based on ownership by citizens."
+    },
+    {
+      "id": "economics-gdp-gnp-q12",
+      "text": "GNP equals GDP plus",
+      "options": {
+        "A": "Depreciation",
+        "B": "Indirect taxes",
+        "C": "Net factor income from abroad",
+        "D": "Transfer payments"
+      },
+      "answer": "C",
+      "explanation": "GNP adds income earned by citizens abroad and subtracts income earned by foreigners at home."
+    }
+  ]
+}

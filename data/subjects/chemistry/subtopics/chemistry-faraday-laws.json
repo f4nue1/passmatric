@@ -1,0 +1,354 @@
+{
+  "id": "chemistry-faraday-laws",
+  "summary": "Faraday's laws of electrolysis, quantitative calculations, and industrial uses: electroplating, refining and extraction.",
+  "keyPoints": [
+    "Faraday's first law: the mass of substance produced is proportional to the charge passed (m ∝ Q = It).",
+    "Faraday's second law: for the same charge, masses are proportional to molar mass ÷ number of electrons per ion.",
+    "1 faraday (F) = charge on 1 mole of electrons = 96 500 C.",
+    "m = (I × t × M) ÷ (n × F).",
+    "Uses: electroplating, refining copper, extracting aluminium and sodium, and producing chlorine and NaOH."
+  ],
+  "notes": [
+    {
+      "heading": "Calculations",
+      "body": "How much copper forms when 2 A passes for 965 s through CuSO₄?\nQ = 2 × 965 = 1930 C → moles e⁻ = 1930 ÷ 96 500 = 0.02 → Cu²⁺ needs 2 e⁻ → 0.01 mol Cu = 0.635 g."
+    },
+    {
+      "heading": "Electroplating",
+      "body": "The object to be plated is the cathode; the plating metal is the anode; the electrolyte contains ions of the plating metal. Used for chrome on car parts, silver on cutlery and gold on jewellery, to prevent corrosion and improve appearance."
+    },
+    {
+      "heading": "Industrial electrolysis",
+      "body": "• Aluminium: from bauxite (Al₂O₃) dissolved in molten cryolite; Al at the carbon cathode, O₂ at the carbon anodes (which burn away).\n• Sodium: Downs cell, molten NaCl.\n• Chlor-alkali: brine → Cl₂, H₂, NaOH.\n• Copper refining: impure anode, pure cathode; impurities fall as anode sludge."
+    },
+    {
+      "heading": "Faraday's laws and the calculation method",
+      "body": "**Faraday's first law**: the mass of substance produced at an electrode is **proportional to the quantity of charge** passed.\n**Faraday's second law**: for the same charge, the masses of different substances produced are proportional to their **molar mass ÷ charge on the ion** (equivalent mass).\n\n**Key relationships**:\n- **Q = I × t** (charge in coulombs = current in amperes × time in **seconds**).\n- **1 Faraday (F) = 96 500 C** = charge of 1 mole of electrons.\n- Moles of electrons = Q/F.\n- Moles of substance = moles of electrons ÷ (electrons per ion).\n- **m = (I × t × M) / (n × F)**, where n = number of electrons in the half-equation.\n\nExample: mass of copper deposited by 2.0 A for 30 min (Cu²⁺ + 2e⁻ → Cu; M = 63.5):\nQ = 2.0 × 1 800 = 3 600 C → mol e⁻ = 3 600/96 500 = 0.0373 → mol Cu = 0.01865 → m = **1.18 g**."
+    },
+    {
+      "heading": "More electrolysis calculations",
+      "body": "**Finding time or current**: rearrange m = ItM/(nF).\nExample: how long to deposit 5.40 g of silver (Ag⁺ + e⁻ → Ag; M = 108) using 1.50 A?\nmol Ag = 0.0500 → mol e⁻ = 0.0500 → Q = 0.0500 × 96 500 = 4 825 C → t = 4 825/1.50 = **3 217 s ≈ 53.6 min**.\n\n**Gas volumes**: 2H⁺ + 2e⁻ → H₂ (2 mol e⁻ per mol H₂); 4OH⁻ → O₂ + 2H₂O + 4e⁻ (4 mol e⁻ per mol O₂).\nExample: 0.20 mol e⁻ gives 0.10 mol H₂ (2.24 L at STP) and 0.05 mol O₂ (1.12 L).\n\n**Cells in series**: the same charge flows through each; moles deposited are in the ratio of 1/n.\nExample: if 0.10 mol Ag (n = 1) is deposited, the same charge deposits 0.050 mol Cu (n = 2) and 0.033 mol Al (n = 3).\n\n**Determining Avogadro's constant**: F = N_A × e → N_A = 96 500 / 1.602 × 10⁻¹⁹ = **6.02 × 10²³**."
+    },
+    {
+      "heading": "Electroplating and series-cell calculations",
+      "body": "**Key relationships**: Q = It (coulombs); 1 mole of electrons = **96 500 C** (1 faraday, F); n(e⁻) = It/F; moles of product = n(e⁻) ÷ electrons per ion.\n\n**Example 1 — chromium plating**: what mass of chromium is deposited from a Cr³⁺ solution by 5.0 A for 1 hour? Q = 18 000 C → n(e⁻) = 0.1865 mol → n(Cr) = 0.0622 mol → mass = 0.0622 × 52 ≈ **3.23 g**.\n\n**Example 2 — time needed**: how long does a current of 2.0 A take to deposit 1.08 g of silver (Ag⁺ + e⁻ → Ag)? n(Ag) = 0.0100 mol = n(e⁻) → Q = 965 C → t = 965/2.0 ≈ **483 s (about 8 minutes)**.\n\n**Example 3 — finding the charge on an ion**: 0.10 F deposits 3.27 g of zinc (Aᵣ = 65.4). n(Zn) = 0.0500 mol; electrons 0.10 mol → 2 electrons per atom → **Zn²⁺**.\n\n**Example 4 — cells in series** (same current, same charge passes through each): one faraday deposits 108 g Ag (1 mol), 31.75 g Cu (½ mol), 9 g Al (⅓ mol) and releases 1 g H₂ (½ mol) and 8 g O₂ (¼ mol).\n- If 2.16 g of silver is deposited in one cell, the copper cell in series gains 2.16 × 31.75/108 = **0.635 g**.\n\n**Example 5 — gas volume**: electrolysis of dilute H₂SO₄ with 0.50 A for 30 minutes. Q = 900 C → n(e⁻) = 9.33 × 10⁻³ mol → H₂ = 4.66 × 10⁻³ mol → V(STP) ≈ **0.104 L**; O₂ = half that, **0.052 L**.\n\n**Electroplating set-up**: the **object to be plated is the cathode**; the **anode is the plating metal**; the electrolyte contains ions of the plating metal. Uses: chromium on taps and bicycle parts (shiny, corrosion-resistant), silver and gold on jewellery and cutlery, zinc on iron (galvanising alternative), tin on steel cans, nickel under chromium.\n\n**For good plating**: clean and degrease the object, use a low current for an even, adherent coat, and keep the object turning."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Charge",
+      "formula": "Q = It",
+      "where": "C"
+    },
+    {
+      "name": "Mass deposited",
+      "formula": "m = I t M ÷ (n F)",
+      "where": "F = 96 500 C/mol"
+    }
+  ],
+  "examples": [
+    {
+      "question": "A current of 5.0 A is passed through molten Al₂O₃ for 1 hour. Find the mass of aluminium produced. (Al³⁺ + 3e⁻ → Al; Al = 27)",
+      "solution": "Q = 5.0 × 3 600 = 18 000 C. mol e⁻ = 18 000/96 500 = 0.1865. mol Al = 0.0622. Mass = 0.0622 × 27 ≈ 1.68 g."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-faraday-laws-fc1",
+      "front": "Faraday's first law",
+      "back": "Mass deposited ∝ quantity of charge passed."
+    },
+    {
+      "id": "chemistry-faraday-laws-fc2",
+      "front": "Faraday's second law",
+      "back": "For the same charge, mass deposited ∝ M ÷ n."
+    },
+    {
+      "id": "chemistry-faraday-laws-fc3",
+      "front": "1 faraday",
+      "back": "96 500 C (charge of 1 mol of electrons)."
+    },
+    {
+      "id": "chemistry-faraday-laws-fc4",
+      "front": "Charge formula",
+      "back": "Q = It."
+    },
+    {
+      "id": "chemistry-faraday-laws-fc5",
+      "front": "Mass deposited formula",
+      "back": "m = ItM ÷ nF."
+    },
+    {
+      "id": "chemistry-faraday-laws-fc6",
+      "front": "In electroplating, the object is the…",
+      "back": "Cathode."
+    },
+    {
+      "id": "chemistry-faraday-laws-fc7",
+      "front": "Electrolyte for extracting aluminium",
+      "back": "Alumina dissolved in molten cryolite."
+    },
+    {
+      "id": "chemistry-faraday-laws-fc8",
+      "front": "1 Faraday",
+      "back": "96 500 C = charge on 1 mol of electrons."
+    },
+    {
+      "id": "chemistry-faraday-laws-fc9",
+      "front": "Moles of electrons per mole of O₂ at the anode",
+      "back": "4."
+    }
+  ],
+  "questions": [
+    {
+      "text": "How many coulombs pass when 5 A flows for 10 minutes?",
+      "options": {
+        "A": "3000 C",
+        "B": "50 C",
+        "C": "300 C",
+        "D": "500 C"
+      },
+      "answer": "A",
+      "explanation": "Q = It = 5 × 600 = 3000 C.",
+      "id": "chemistry-faraday-laws-q1"
+    },
+    {
+      "text": "How many moles of electrons are in 9650 C?",
+      "options": {
+        "A": "0.01",
+        "B": "0.1",
+        "C": "1",
+        "D": "10"
+      },
+      "answer": "B",
+      "explanation": "9650 ÷ 96 500 = 0.1 mol.",
+      "id": "chemistry-faraday-laws-q2"
+    },
+    {
+      "text": "The same charge deposits 1 mol of silver (Ag⁺). How many moles of copper (Cu²⁺) would it deposit?",
+      "options": {
+        "A": "2",
+        "B": "0.5",
+        "C": "1",
+        "D": "0.25"
+      },
+      "answer": "B",
+      "explanation": "Cu²⁺ needs twice as many electrons.",
+      "id": "chemistry-faraday-laws-q3"
+    },
+    {
+      "text": "To silver-plate a spoon, the spoon should be the:",
+      "options": {
+        "A": "cathode",
+        "B": "anode",
+        "C": "electrolyte",
+        "D": "salt bridge"
+      },
+      "answer": "A",
+      "explanation": "Silver ions are reduced onto the cathode.",
+      "id": "chemistry-faraday-laws-q4"
+    },
+    {
+      "text": "Aluminium is extracted by electrolysis rather than reduction with carbon because:",
+      "options": {
+        "A": "carbon is expensive",
+        "B": "aluminium is a non-metal",
+        "C": "aluminium is more reactive than carbon",
+        "D": "bauxite is liquid"
+      },
+      "answer": "C",
+      "explanation": "Carbon cannot reduce Al₂O₃.",
+      "id": "chemistry-faraday-laws-q5"
+    },
+    {
+      "text": "The charge passed by 2 A for 100 s is:",
+      "options": {
+        "A": "200 C",
+        "B": "50 C",
+        "C": "100 C",
+        "D": "2 C"
+      },
+      "answer": "A",
+      "explanation": "Q = It.",
+      "id": "chemistry-faraday-laws-q6"
+    },
+    {
+      "text": "How many moles of electrons are needed to deposit 1 mol of Cu from Cu²⁺?",
+      "options": {
+        "A": "1",
+        "B": "0.5",
+        "C": "4",
+        "D": "2"
+      },
+      "answer": "D",
+      "explanation": "Cu²⁺ + 2e⁻.",
+      "id": "chemistry-faraday-laws-q7"
+    },
+    {
+      "text": "96 500 C deposits how many moles of Ag (Ag⁺ + e⁻ → Ag)?",
+      "options": {
+        "A": "0.5",
+        "B": "1",
+        "C": "2",
+        "D": "96.5"
+      },
+      "answer": "B",
+      "explanation": "1 F.",
+      "id": "chemistry-faraday-laws-q8"
+    },
+    {
+      "text": "The same charge deposits 0.2 mol Ag. How many moles of Cu (from Cu²⁺) in series?",
+      "options": {
+        "A": "0.2",
+        "B": "0.4",
+        "C": "0.1",
+        "D": "0.05"
+      },
+      "answer": "C",
+      "explanation": "Half.",
+      "id": "chemistry-faraday-laws-q9"
+    },
+    {
+      "text": "0.4 mol of electrons produces how much H₂ at STP?",
+      "options": {
+        "A": "2.24 L",
+        "B": "4.48 L",
+        "C": "8.96 L",
+        "D": "1.12 L"
+      },
+      "answer": "B",
+      "explanation": "0.2 mol H₂.",
+      "id": "chemistry-faraday-laws-q10"
+    },
+    {
+      "text": "Doubling the current for the same time makes the mass deposited:",
+      "options": {
+        "A": "double",
+        "B": "half",
+        "C": "the same",
+        "D": "four times"
+      },
+      "answer": "A",
+      "explanation": "Proportional.",
+      "id": "chemistry-faraday-laws-q11"
+    },
+    {
+      "id": "chemistry-faraday-laws-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q37.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-faraday-laws-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit3-worksheet-q44.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Chemistry Grade 11 Unit 3 Worksheet: Physical States of Matter (100 questions)"
+    },
+    {
+      "id": "chemistry-faraday-laws-q14",
+      "text": "A silver electrode is placed in a solution of AgNO₃, and a current of 1.5 A is passed for 20 minutes. Given that the molar mass of Ag is 108 g/mol, how much silver is deposited?",
+      "options": {
+        "A": "0.42 g",
+        "B": "1.01 g",
+        "C": "2.0 g",
+        "D": "3.8 g"
+      },
+      "answer": "C",
+      "explanation": "Charge Q = I × t = 1.5 A × 1200 s = 1800 C. Moles of electrons = 1800 ÷ 96 500 ≈ 0.0187 mol. Ag⁺ + e⁻ → Ag, so mass = 0.0187 × 108 ≈ 2.0 g.",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-faraday-laws-q15",
+      "text": "A copper and zinc strip are connected to a battery and placed in separate solutions of their sulfates. If equal currents pass through both solutions, which of the following metal will deposit is correct (Assume the molar mass of Cu and Zn is almost equal?",
+      "options": {
+        "A": "Zinc, because its atomic mass is higher",
+        "B": "Zinc, because its sulfate is more soluble",
+        "C": "Copper that requires fewer electrons per ion to deposit",
+        "D": "They will deposit equally"
+      },
+      "answer": "D",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-faraday-laws-q16",
+      "text": "What is Faraday's first law of electrolysis?",
+      "options": {
+        "A": "The amount of substance deposited is directly proportional to the voltage",
+        "B": "The amount of substance deposited is inversely proportional to the time taken",
+        "C": "The amount of substance deposited is inversely proportional to the charge",
+        "D": "Amount of substance deposited is directly proportional to the charge passed through the cell"
+      },
+      "answer": "D",
+      "source": "Chemistry Model Exam 2017 E.C. (Oromia, round 1)"
+    },
+    {
+      "id": "chemistry-faraday-laws-q17",
+      "text": "What mass of copper (Cu) would be deposited at the cathode if a current of 1.50 amperes flows through an aqueous solution of CuSO4 for 14400 seconds?",
+      "options": {
+        "A": "0.89 g",
+        "B": "3.56 g",
+        "C": "7.10 g",
+        "D": "14.24 g"
+      },
+      "answer": "C",
+      "explanation": "Q = 1.50 A × 14,400 s = 21,600 C = 0.224 mol of electrons. Cu²⁺ needs 2 electrons, so 0.112 mol Cu × 63.5 g/mol ≈ 7.10 g.",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-faraday-laws-q18",
+      "text": "Which of the following quantities is directly proportional to the mass of substance deposited or liberated during electrolysis according to Faraday's Second Law?",
+      "options": {
+        "A": "Chemical equivalents",
+        "B": "Current",
+        "C": "Voltage",
+        "D": "Quantity of electricity passed"
+      },
+      "answer": "A",
+      "explanation": "Faraday's second law: when the same quantity of electricity passes through different electrolytes, the masses deposited are proportional to their chemical equivalents.",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-faraday-laws-q19",
+      "text": "How long must a current of 4.0 amperes be maintained to electroplate 40 g of calcium from molten CaCl2?",
+      "options": {
+        "A": "1608 second",
+        "B": "39600 second",
+        "C": "660 second",
+        "D": "48250 second"
+      },
+      "answer": "D",
+      "explanation": "40 g Ca = 1 mol, which needs 2 mol of electrons = 2 × 96,500 = 193,000 C. Time = 193,000 ÷ 4.0 = 48,250 s.",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "chemistry-faraday-laws-q20",
+      "text": "To deposit one mole of aluminum (Al) from an Al3+ solution requires three times the amount of charge compared to depositing one mole of silver (Ag) from an Ag+ solution. This difference is best explained by:",
+      "options": {
+        "A": "Aluminum having a higher atomic mass than silver.",
+        "B": "The difference in the charge (valency) of the ions involved.",
+        "C": "Aluminum being a more reactive metal than silver.",
+        "D": "The differing densities of aluminum and silver."
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 12 First Semester Final Exam 2018 E.C. (Oromia)",
+      "answerSource": "worked"
+    }
+  ]
+}

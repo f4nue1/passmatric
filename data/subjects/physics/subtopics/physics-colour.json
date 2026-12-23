@@ -1,0 +1,244 @@
+{
+  "id": "physics-colour",
+  "summary": "Colour of light and objects: primary and secondary colours, mixing light and pigments, and filters.",
+  "keyPoints": [
+    "White light is a mixture of the spectrum colours.",
+    "Primary colours of light: red, green, blue. Secondary: yellow (R+G), cyan (G+B), magenta (R+B). All three give white.",
+    "An object's colour is the colour of light it reflects; it absorbs the rest.",
+    "A filter transmits its own colour and absorbs others.",
+    "Pigments mix by subtraction: their primaries are cyan, magenta and yellow."
+  ],
+  "notes": [
+    {
+      "heading": "Adding coloured light",
+      "body": "Red + green = yellow; green + blue = cyan; red + blue = magenta; red + green + blue = white. Complementary colours add to white (e.g. blue + yellow). TV and phone screens make all colours from red, green and blue pixels."
+    },
+    {
+      "heading": "Why objects have colour",
+      "body": "A red shirt reflects red light and absorbs the others. In blue light it looks black, since there is no red to reflect. A white object reflects all colours; a black one absorbs all, which is why black objects get hotter in sunshine."
+    },
+    {
+      "heading": "Filters and pigments",
+      "body": "A green filter lets only green through. Red light through a green filter: nothing passes (black).\nPaints and dyes absorb (subtract) colours. Yellow paint reflects red and green; cyan paint reflects green and blue; mixed, only green is reflected by both, so the mixture looks green."
+    },
+    {
+      "heading": "Mixing light and pigments in practice",
+      "body": "**Primary colours of light**: **red, green, blue** (RGB). Adding light (**additive mixing**):\n- red + green = **yellow**\n- red + blue = **magenta**\n- green + blue = **cyan**\n- red + green + blue = **white**\n- **Complementary colours** add to white: red + cyan, green + magenta, blue + yellow.\nUsed in TV, phone and computer screens (pixels of R, G and B) and stage lighting.\n\n**Pigments (paints, inks, dyes)** work by **subtraction** — they absorb some colours and reflect the rest.\n- Primary pigments: **cyan, magenta, yellow** (CMY, plus black K in printers).\n- yellow + cyan paint = **green** (only green is reflected by both); yellow + magenta = red; cyan + magenta = blue; all three = black.\n\n**Colour of objects**: an object appears the colour of the light it **reflects** (opaque) or **transmits** (transparent).\n- A red shirt in white light: reflects red, absorbs others → red.\n- A red shirt in **green light**: no red to reflect → appears **black**.\n- White objects reflect all colours; black objects absorb all.\n- A green leaf under blue light appears black.\n\n**Filters** transmit only their own colour: white light through a red filter → red; red light through a blue filter → nothing (black)."
+    },
+    {
+      "heading": "The spectrum, wavelengths and why the sky is blue",
+      "body": "**Dispersion**: white light splits into the **spectrum** — red, orange, yellow, green, blue, indigo, violet (**ROYGBIV**) — because each colour travels at a slightly different speed in glass and refracts by a different amount. **Violet bends most**, **red least**. Newton showed a second, inverted prism recombines the colours into white light.\n\n**Approximate wavelengths**: red ≈ 700 nm, orange ≈ 620 nm, yellow ≈ 580 nm, green ≈ 530 nm, blue ≈ 470 nm, violet ≈ 400 nm. Shorter wavelength = higher frequency = more energetic photons.\n\n**Rainbows**: sunlight enters raindrops, refracts, reflects off the back of the drop and refracts again as it leaves; each colour emerges at a slightly different angle (about 40°–42°), so you see red on the outside and violet on the inside. You must have the Sun **behind** you — rainbows over the Blue Nile Falls (*Tis Abay*) spray are a famous sight.\n\n**Why the sky is blue**: air molecules **scatter** short wavelengths (blue) much more than long ones (red) — Rayleigh scattering ∝ 1/λ⁴. Blue light is scattered all over the sky into our eyes.\n\n**Why sunsets are red/orange**: at sunrise and sunset sunlight passes through much more atmosphere; most blue light is scattered away, leaving red and orange. Dust and smoke make sunsets redder.\n\n**Why clouds are white**: water droplets are much larger than the wavelength of light and scatter all colours equally.\n\n**On the Moon**, with no atmosphere, the sky is black even in daytime."
+    },
+    {
+      "heading": "Colour vision, coloured objects and practical uses",
+      "body": "**Colour vision**: the retina has three types of **cone cells**, most sensitive to **red, green and blue** light. The brain combines their signals to perceive all colours. **Colour blindness** (most often red–green) happens when one type of cone is missing or faulty; it is inherited (sex-linked) and much more common in males.\n\n**Coloured objects under different lights**:\n- A red shirt in white light reflects red and absorbs other colours → looks **red**.\n- The same red shirt in **blue** light: no red to reflect, blue absorbed → looks **black**.\n- A white paper in **green** light reflects green → looks **green**.\n- A green leaf in **red** light → looks **black** (dark).\n- A yellow object reflects red and green (and yellow); in red light it looks **red**, in green light **green**, in blue light **black**.\n\n**Filters**: a red filter transmits only red. White light → red filter → red light. Red filter followed by a green filter → **no light** (black). Stage lighting and photography use filters to create effects.\n\n**Additive mixing (light)**: red + green = yellow; red + blue = magenta; green + blue = cyan; all three = white. TV, phone and computer screens use tiny red, green and blue pixels (RGB).\n\n**Subtractive mixing (paints, inks, dyes)**: each pigment absorbs some colours. Yellow + cyan paint = green; magenta + yellow = red; cyan + magenta = blue; all three ≈ black. Printers use cyan, magenta, yellow and black (**CMYK**).\n\n**Practical uses**: traffic lights (red has the longest wavelength and scatters least — visible from far away); warning signs in red and yellow; white roofs and clothing reflect sunlight and stay cooler; dark clothes absorb more radiation; plants look green because chlorophyll absorbs red and blue light for photosynthesis and reflects green."
+    }
+  ],
+  "examples": [
+    {
+      "question": "What colour does a yellow banana appear under (a) red light, (b) blue light? (A yellow pigment reflects red and green.)",
+      "solution": "(a) Red light is reflected → the banana appears red. (b) Blue is absorbed and there is no red or green to reflect → it appears black."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-colour-fc1",
+      "front": "Primary colours of light",
+      "back": "Red, green, blue."
+    },
+    {
+      "id": "physics-colour-fc2",
+      "front": "Red + green light",
+      "back": "Yellow."
+    },
+    {
+      "id": "physics-colour-fc3",
+      "front": "Red + green + blue light",
+      "back": "White."
+    },
+    {
+      "id": "physics-colour-fc4",
+      "front": "Why does a leaf look green?",
+      "back": "It reflects green light and absorbs the other colours."
+    },
+    {
+      "id": "physics-colour-fc5",
+      "front": "A red object in blue light appears",
+      "back": "Black."
+    },
+    {
+      "id": "physics-colour-fc6",
+      "front": "What does a red filter do?",
+      "back": "Transmits red light and absorbs other colours."
+    },
+    {
+      "id": "physics-colour-fc7",
+      "front": "Complementary colour of blue",
+      "back": "Yellow."
+    },
+    {
+      "id": "physics-colour-fc8",
+      "front": "Primary colours of pigments",
+      "back": "Cyan, magenta, yellow."
+    },
+    {
+      "id": "physics-colour-fc9",
+      "front": "Primary pigment colours",
+      "back": "Cyan, magenta, yellow."
+    },
+    {
+      "id": "physics-colour-fc10",
+      "front": "Red object in green light",
+      "back": "Appears black."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Red light and blue light are mixed on a screen. The result is:",
+      "options": {
+        "A": "yellow",
+        "B": "cyan",
+        "C": "magenta",
+        "D": "white"
+      },
+      "answer": "C",
+      "explanation": "Red + blue = magenta.",
+      "id": "physics-colour-q1"
+    },
+    {
+      "text": "A white flag with red stripes is seen in red light. It looks:",
+      "options": {
+        "A": "white and red",
+        "B": "black and red",
+        "C": "red all over",
+        "D": "black all over"
+      },
+      "answer": "C",
+      "explanation": "The white parts reflect red too, so the whole flag looks red.",
+      "id": "physics-colour-q2"
+    },
+    {
+      "text": "A green leaf is seen through a red filter. It appears:",
+      "options": {
+        "A": "green",
+        "B": "black",
+        "C": "red",
+        "D": "yellow"
+      },
+      "answer": "B",
+      "explanation": "The leaf reflects only green, which the red filter blocks.",
+      "id": "physics-colour-q3"
+    },
+    {
+      "text": "Which pair of lights gives white when mixed?",
+      "options": {
+        "A": "Blue and yellow",
+        "B": "Red and green",
+        "C": "Red and magenta",
+        "D": "Green and cyan"
+      },
+      "answer": "A",
+      "explanation": "Blue and yellow are complementary (yellow = red + green).",
+      "id": "physics-colour-q4"
+    },
+    {
+      "text": "Black clothes feel hotter in sunlight because black:",
+      "options": {
+        "A": "reflects all colours",
+        "B": "emits light",
+        "C": "is denser",
+        "D": "absorbs all colours"
+      },
+      "answer": "D",
+      "explanation": "All the light energy is absorbed and becomes heat.",
+      "id": "physics-colour-q5"
+    },
+    {
+      "text": "Red light + blue light gives:",
+      "options": {
+        "A": "magenta",
+        "B": "yellow",
+        "C": "cyan",
+        "D": "white"
+      },
+      "answer": "A",
+      "explanation": "Additive.",
+      "id": "physics-colour-q6"
+    },
+    {
+      "text": "A white shirt seen in red light appears:",
+      "options": {
+        "A": "white",
+        "B": "red",
+        "C": "black",
+        "D": "blue"
+      },
+      "answer": "B",
+      "explanation": "Reflects red.",
+      "id": "physics-colour-q7"
+    },
+    {
+      "text": "A blue object seen through a red filter appears:",
+      "options": {
+        "A": "blue",
+        "B": "red",
+        "C": "purple",
+        "D": "black"
+      },
+      "answer": "D",
+      "explanation": "No blue transmitted.",
+      "id": "physics-colour-q8"
+    },
+    {
+      "text": "Mixing yellow and cyan paints gives:",
+      "options": {
+        "A": "red",
+        "B": "blue",
+        "C": "green",
+        "D": "white"
+      },
+      "answer": "C",
+      "explanation": "Subtractive.",
+      "id": "physics-colour-q9"
+    },
+    {
+      "text": "The complementary colour of red is:",
+      "options": {
+        "A": "green",
+        "B": "cyan",
+        "C": "blue",
+        "D": "yellow"
+      },
+      "answer": "B",
+      "explanation": "Red + cyan = white.",
+      "id": "physics-colour-q10"
+    },
+    {
+      "text": "A black object appears black because it:",
+      "options": {
+        "A": "absorbs all colours",
+        "B": "reflects all colours",
+        "C": "emits black light",
+        "D": "transmits all light"
+      },
+      "answer": "A",
+      "explanation": "Absorbs.",
+      "id": "physics-colour-q11"
+    },
+    {
+      "id": "physics-colour-q12",
+      "text": "A beam of red, green and blue light falls on a right-angled prism as shown. The prism's refractive indices for red, green and blue are 1.39, 1.44 and 1.47. The prism will:",
+      "image": "assets/images/questions/physics/physics-g12-practice-2014-oda-q11.png",
+      "options": {
+        "A": "Separate the red colour from the green and blue colours",
+        "B": "Separate the blue colour from the red and green colours",
+        "C": "Separate all three colours from one another",
+        "D": "Not separate any colour from the other two"
+      },
+      "answer": "A",
+      "explanation": "The light meets the slanted face at 45°. Critical angles: red 46°, green 44°, blue 43°. Green and blue are totally reflected; red passes through.",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    }
+  ]
+}

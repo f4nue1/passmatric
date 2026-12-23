@@ -1,0 +1,241 @@
+{
+  "id": "biology-breathing-system",
+  "summary": "The respiratory system: structure, breathing mechanism, gas exchange in the alveoli, and respiratory diseases.",
+  "keyPoints": [
+    "Air passes: nose → pharynx → larynx → trachea → bronchi → bronchioles → alveoli.",
+    "Inhalation: diaphragm contracts and flattens, intercostal muscles raise the ribs, chest volume increases, pressure falls, air rushes in.",
+    "Exhalation: diaphragm relaxes and domes up, ribs fall, volume decreases, air is pushed out.",
+    "Gas exchange happens by diffusion in the alveoli: O₂ into blood, CO₂ out.",
+    "Diseases: asthma, bronchitis, pneumonia, tuberculosis, lung cancer, emphysema."
+  ],
+  "notes": [
+    {
+      "heading": "Adaptations of alveoli",
+      "body": "Huge total surface area, walls one cell thick, moist lining, rich capillary network, and constant ventilation that keeps a steep concentration gradient."
+    },
+    {
+      "heading": "Protecting the airways",
+      "body": "The nose filters, warms and moistens air. Mucus traps dust and microbes; cilia sweep it up to the throat. Cartilage rings keep the trachea open. The epiglottis stops food entering the trachea.\nInhaled air: about 21% O₂, 0.04% CO₂. Exhaled air: about 16% O₂, 4% CO₂, more water vapour.\nAt high altitude (e.g. Addis Ababa) air pressure is lower, so people adapt with more red blood cells."
+    },
+    {
+      "heading": "Structure of the respiratory system and breathing mechanism",
+      "body": "**Pathway of air**: nose/mouth → **pharynx** → **larynx** (voice box) → **trachea** (C-shaped cartilage rings keep it open) → **bronchi** → **bronchioles** → **alveoli** (air sacs).\n\n**Inhalation (inspiration)**:\n- **Intercostal muscles contract** → ribs move **up and out**.\n- **Diaphragm contracts** → flattens (moves down).\n- Chest volume **increases** → pressure **decreases** → air rushes in.\n\n**Exhalation (expiration)**:\n- Intercostal muscles **relax** → ribs move down and in.\n- Diaphragm **relaxes** → dome shape (moves up).\n- Volume decreases → pressure increases → air pushed out.\n\nBreathing rate is controlled by the **medulla** of the brain, mainly responding to **CO₂ levels** in the blood.",
+      "image": "assets/images/notes/biology/respiratory-system.svg"
+    },
+    {
+      "heading": "Gas exchange, inhaled vs exhaled air and lung diseases",
+      "body": "**At the alveoli**: O₂ diffuses from alveolar air into the blood (binds to haemoglobin); CO₂ diffuses from blood into the alveoli.\n\n**Composition (approximate)**:\n- Oxygen: inhaled **21%**, exhaled **16%**\n- Carbon dioxide: inhaled **0.04%**, exhaled **4%**\n- Nitrogen: **78%** (unchanged)\n- Water vapour: more in exhaled air; exhaled air is warmer.\n\n**Lung volumes**: tidal volume (normal breath ~0.5 L); vital capacity (maximum breath ~4–5 L).\n\n**High altitude** (much of Ethiopia is above 2 000 m): lower air pressure → less O₂; people adapt with more red blood cells and larger lung capacity — one reason Ethiopian long-distance runners perform well.\n\n**Diseases**: **asthma** (narrowed bronchioles), **pneumonia** (fluid in alveoli), **TB**, **bronchitis**, **emphysema** (damaged alveolar walls — smoking), **lung cancer** (smoking). Indoor smoke from cooking fires is a major risk factor."
+    },
+    {
+      "heading": "Breathing mechanics and lung volumes",
+      "body": "**Ventilation (breathing)** moves air in and out of the lungs by changing the volume and pressure inside the **thorax**.\n\n**Inspiration (inhaling)** — active:\n- **External intercostal muscles contract**, moving the ribs **up and out**.\n- The **diaphragm contracts** and **flattens**.\n- Thorax **volume increases**, so pressure in the lungs **falls** below atmospheric pressure → air rushes in.\n\n**Expiration (exhaling)** — mostly passive at rest:\n- External intercostals and diaphragm **relax**; ribs move **down and in**; the diaphragm **domes upwards**.\n- The elastic lungs recoil; thorax volume **decreases**, pressure **rises** → air is pushed out.\n- In forced expiration (coughing, exercise), the **internal intercostal muscles** and abdominal muscles contract.\n\n**Bell-jar model**: the rubber sheet represents the diaphragm, the balloons the lungs, and the jar the thorax; pulling the sheet down inflates the balloons. (Limitation: it has no ribs or intercostal muscles.)\n\n**Lung volumes**:\n- **Tidal volume**: air breathed in or out in a normal breath — about **0.5 L**.\n- **Vital capacity**: the maximum volume breathed out after the deepest breath — about **4–5 L** (larger in athletes).\n- **Residual volume**: air that always remains (about 1.5 L) — keeps alveoli open.\n- **Breathing rate**: about 12–16 breaths per minute at rest. Minute ventilation = tidal volume × rate (0.5 × 12 = 6 L/min).\n\n**Control**: the **medulla** in the brain detects rising **CO₂** (falling pH) in the blood and increases breathing rate and depth — e.g. during exercise.\n\n**High altitude** (Addis Ababa ~2 400 m, Simien over 4 000 m): lower air pressure means less O₂ per breath; people living there have more red blood cells and larger lung capacity — one reason Ethiopian distance runners excel."
+    },
+    {
+      "heading": "Exercise, oxygen debt and protecting the lungs",
+      "body": "**Effects of exercise**: muscles respire faster and need more O₂ and produce more CO₂ → breathing rate and depth increase, heart rate increases, and blood flow to muscles increases.\n\n**Anaerobic respiration in muscles**: during intense exercise O₂ supply can't keep up, so muscles respire anaerobically: glucose → **lactic acid** + a little energy. Lactic acid causes **muscle fatigue** and cramp.\n- **Oxygen debt**: after exercise, heavy breathing continues to supply the extra O₂ needed to break down the lactic acid in the liver (to CO₂ and water, or back to glucose).\n- **Training** improves fitness: larger heart and stroke volume, more capillaries and mitochondria in muscles, larger vital capacity, lower resting heart rate.\n\n**Comparing inhaled and exhaled air**:\n- Oxygen: about **21%** → about **16%**.\n- Carbon dioxide: about **0.04%** → about **4%**.\n- Nitrogen: about 78% → about 78% (unchanged).\n- Water vapour: variable → **saturated**.\n- Temperature: air temperature → about body temperature.\n\n**Diseases and damage**:\n- **Smoking**: tar coats the airways, paralyses **cilia**; mucus builds up → **chronic bronchitis**; alveolar walls break down → **emphysema** (smaller surface area, breathlessness); **lung cancer**.\n- **Asthma**: airways narrow and produce mucus in response to triggers (dust, pollen, smoke, cold) — treated with inhalers.\n- **Pneumonia** (bacterial or viral infection of alveoli, a major killer of young children), **TB**, **COVID-19**.\n- **Indoor air pollution** from cooking with wood, dung and charcoal in poorly ventilated kitchens — use improved stoves and ventilation.\n- **Occupational dust** (silicosis in miners, stone crushers, textile workers) — wear masks."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "biology-breathing-system-fc1",
+      "front": "Pathway of air",
+      "back": "Nose, pharynx, larynx, trachea, bronchi, bronchioles, alveoli."
+    },
+    {
+      "id": "biology-breathing-system-fc2",
+      "front": "Site of gas exchange",
+      "back": "Alveoli."
+    },
+    {
+      "id": "biology-breathing-system-fc3",
+      "front": "Diaphragm during inhalation",
+      "back": "Contracts and flattens."
+    },
+    {
+      "id": "biology-breathing-system-fc4",
+      "front": "Function of cilia in the airways",
+      "back": "Sweep mucus and trapped particles out."
+    },
+    {
+      "id": "biology-breathing-system-fc5",
+      "front": "Function of the epiglottis",
+      "back": "Covers the trachea when swallowing."
+    },
+    {
+      "id": "biology-breathing-system-fc6",
+      "front": "Percentage of CO₂ in exhaled air",
+      "back": "About 4%."
+    },
+    {
+      "id": "biology-breathing-system-fc7",
+      "front": "Two adaptations of alveoli",
+      "back": "Thin walls and large surface area (also moist, many capillaries)."
+    },
+    {
+      "id": "biology-breathing-system-fc8",
+      "front": "Oxygen in exhaled air",
+      "back": "About 16%."
+    },
+    {
+      "id": "biology-breathing-system-fc9",
+      "front": "CO₂ in exhaled air",
+      "back": "About 4%."
+    },
+    {
+      "id": "biology-breathing-system-fc10",
+      "front": "Why the trachea has cartilage rings",
+      "back": "To keep it open."
+    },
+    {
+      "id": "biology-breathing-system-fc11",
+      "front": "Brain region controlling breathing",
+      "back": "Medulla."
+    }
+  ],
+  "questions": [
+    {
+      "text": "During inhalation the diaphragm:",
+      "options": {
+        "A": "relaxes and domes up",
+        "B": "does not move",
+        "C": "moves sideways",
+        "D": "contracts and flattens"
+      },
+      "answer": "D",
+      "explanation": "This increases chest volume.",
+      "id": "biology-breathing-system-q1"
+    },
+    {
+      "text": "Gas exchange in the lungs occurs by:",
+      "options": {
+        "A": "diffusion",
+        "B": "active transport",
+        "C": "osmosis",
+        "D": "filtration"
+      },
+      "answer": "A",
+      "explanation": "Down concentration gradients.",
+      "id": "biology-breathing-system-q2"
+    },
+    {
+      "text": "Exhaled air contains more ___ than inhaled air.",
+      "options": {
+        "A": "oxygen",
+        "B": "nitrogen only",
+        "C": "carbon dioxide",
+        "D": "argon"
+      },
+      "answer": "C",
+      "explanation": "About 4% compared with 0.04%.",
+      "id": "biology-breathing-system-q3"
+    },
+    {
+      "text": "Smoking damages cilia, so:",
+      "options": {
+        "A": "more oxygen is absorbed",
+        "B": "mucus and dirt build up in the lungs",
+        "C": "the heart slows",
+        "D": "alveoli increase"
+      },
+      "answer": "B",
+      "explanation": "Leads to smoker's cough and infections.",
+      "id": "biology-breathing-system-q4"
+    },
+    {
+      "text": "Which disease narrows the airways with attacks of wheezing?",
+      "options": {
+        "A": "Asthma",
+        "B": "Tuberculosis",
+        "C": "Malaria",
+        "D": "Typhoid"
+      },
+      "answer": "A",
+      "explanation": "Asthma causes bronchial constriction.",
+      "id": "biology-breathing-system-q5"
+    },
+    {
+      "text": "During inhalation, the diaphragm:",
+      "options": {
+        "A": "relaxes and domes up",
+        "B": "contracts and flattens",
+        "C": "does not move",
+        "D": "pushes air out"
+      },
+      "answer": "B",
+      "explanation": "Contracts.",
+      "id": "biology-breathing-system-q6"
+    },
+    {
+      "text": "Exhaled air contains about how much CO₂?",
+      "options": {
+        "A": "0.04%",
+        "B": "16%",
+        "C": "4%",
+        "D": "21%"
+      },
+      "answer": "C",
+      "explanation": "4%.",
+      "id": "biology-breathing-system-q7"
+    },
+    {
+      "text": "Gas exchange takes place in the:",
+      "options": {
+        "A": "alveoli",
+        "B": "trachea",
+        "C": "bronchi",
+        "D": "larynx"
+      },
+      "answer": "A",
+      "explanation": "Alveoli.",
+      "id": "biology-breathing-system-q8"
+    },
+    {
+      "text": "The breathing rate is mainly triggered by an increase in blood:",
+      "options": {
+        "A": "oxygen",
+        "B": "glucose",
+        "C": "nitrogen",
+        "D": "carbon dioxide"
+      },
+      "answer": "D",
+      "explanation": "CO₂.",
+      "id": "biology-breathing-system-q9"
+    },
+    {
+      "text": "Emphysema, caused mainly by smoking, damages the:",
+      "options": {
+        "A": "trachea rings",
+        "B": "diaphragm",
+        "C": "alveolar walls",
+        "D": "larynx"
+      },
+      "answer": "C",
+      "explanation": "Alveoli.",
+      "id": "biology-breathing-system-q10"
+    },
+    {
+      "text": "People living at high altitude adapt by producing more:",
+      "options": {
+        "A": "white blood cells",
+        "B": "platelets",
+        "C": "bile",
+        "D": "red blood cells"
+      },
+      "answer": "D",
+      "explanation": "Carry O₂.",
+      "id": "biology-breathing-system-q11"
+    },
+    {
+      "id": "biology-breathing-system-q12",
+      "text": "A group of grade 9 students is studying the effect of smoking on lung function. They find that smokers have reduced lung capacity compared to non-smokers. What conclusion can they draw from this data?",
+      "options": {
+        "A": "Smoking has no effect on lung capacity",
+        "B": "Lung capacity can be improved with exercise, regardless of smoking history",
+        "C": "Smoking is likely a contributing factor to reduced lung capacity",
+        "D": "All smokers will have the same lung capacity regardless of other factors"
+      },
+      "answer": "C",
+      "source": "Biology Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}

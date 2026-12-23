@@ -1,0 +1,235 @@
+{
+  "id": "chemistry-periodic-history",
+  "summary": "How scientists arranged the elements: Döbereiner, Newlands, Mendeleev and Moseley.",
+  "keyPoints": [
+    "Döbereiner's triads: groups of three similar elements where the middle atomic mass is about the average of the other two (Li, Na, K).",
+    "Newlands' law of octaves: properties repeated every eighth element when arranged by atomic mass.",
+    "Mendeleev (1869) arranged elements by atomic mass and similar properties, left gaps, and predicted undiscovered elements.",
+    "Moseley showed that atomic number, not atomic mass, is the true basis of the table.",
+    "Modern periodic law: properties of elements are periodic functions of their atomic numbers."
+  ],
+  "notes": [
+    {
+      "heading": "Early attempts",
+      "body": "Döbereiner (1829): triads such as Ca, Sr, Ba and Cl, Br, I. Newlands (1864): octaves, like musical notes, but it failed beyond calcium."
+    },
+    {
+      "heading": "Mendeleev's table",
+      "body": "Strengths: grouped similar elements, left gaps for unknown elements and predicted their properties (eka-aluminium = gallium, eka-silicon = germanium), corrected some atomic masses.\nWeaknesses: some pairs out of mass order (Te and I, Ar and K), no place for isotopes, hydrogen's position unclear."
+    },
+    {
+      "heading": "Moseley",
+      "body": "Using X-ray spectra (1913), Moseley found that each element has a unique atomic number. Arranging by atomic number fixed Mendeleev's problem pairs."
+    },
+    {
+      "heading": "Döbereiner, Newlands and Meyer",
+      "body": "- **Döbereiner's triads (1829)**: groups of three similar elements where the middle element's atomic mass ≈ the average of the other two.\n  - Li (7), Na (23), K (39): (7 + 39)/2 = **23**.\n  - Cl (35.5), Br (80), I (127): (35.5 + 127)/2 ≈ 81.\n  - Limitation: only a few triads found.\n- **Newlands' law of octaves (1864)**: arranged by atomic mass; every **eighth element** had similar properties (like musical notes). Worked only up to calcium; forced unrelated elements together.\n- **Lothar Meyer (1869)**: plotted atomic volume against atomic mass, showing **periodicity** — similar elements at similar positions on the curve.\n- **Mendeleev (1869)**: arranged ~63 known elements by atomic mass **and** properties, leaving gaps."
+    },
+    {
+      "heading": "Strengths and limitations of Mendeleev's table",
+      "body": "**Strengths**:\n- **Left gaps** for undiscovered elements and **predicted their properties**: eka-aluminium (**gallium**, found 1875), eka-boron (**scandium**, 1879), eka-silicon (**germanium**, 1886). Predictions matched closely (e.g. germanium: predicted mass 72, found 72.6).\n- **Corrected** some atomic masses (e.g. beryllium).\n- Placed elements by properties even when this broke the mass order (tellurium 127.6 before iodine 126.9).\n- Noble gases, discovered later, fitted in as a new group.\n\n**Limitations**:\n- No fixed position for **hydrogen**.\n- **Isotopes** (same element, different masses) did not fit a mass-based system.\n- Some **anomalous pairs** (Ar/K, Co/Ni, Te/I) out of mass order.\n- No explanation of why periodicity occurs.\n\n**Moseley (1913)** used X-ray spectra to show that **atomic number** is the fundamental property → **Modern periodic law**: properties of elements are periodic functions of their **atomic numbers**. This resolved the anomalous pairs."
+    },
+    {
+      "heading": "Mendeleev's predictions tested",
+      "body": "**Mendeleev's boldest step (1869)** was leaving **gaps** for undiscovered elements and predicting their properties from their neighbours in the table.\n\n**Eka-silicon → germanium** (discovered by Winkler, 1886):\n- Predicted atomic mass ≈ 72; actual **72.6**.\n- Predicted density ≈ 5.5 g/cm³; actual **5.35**.\n- Predicted a high melting point, a grey colour, an oxide EsO₂ of density 4.7 and a volatile chloride EsCl₄ boiling below 100°C; actual GeO₂ (density 4.2) and GeCl₄ (boiling point 86°C).\n\n**Eka-aluminium → gallium** (Lecoq de Boisbaudran, 1875): predicted mass 68, actual 69.7; predicted low melting point — gallium melts at **29.8°C** (in your hand). When the measured density first disagreed, Mendeleev insisted it was wrong — remeasurement proved him right.\n\n**Eka-boron → scandium** (Nilson, 1879).\n\n**Order reversals**: Mendeleev placed **tellurium (Aᵣ 127.6) before iodine (126.9)** because iodine's properties clearly matched the halogens (F, Cl, Br). Similarly Co/Ni and Ar/K are out of mass order. Moseley's discovery of **atomic number** (1913) explained these: Te has Z = 52 and I has Z = 53.\n\n**The noble gases** were unknown to Mendeleev; when Ramsay and Rayleigh discovered them (1894–1898), a whole new group (Group 0/18) fitted neatly between the halogens and the alkali metals — a strong confirmation of the periodic idea.\n\n**Lesson for science**: a good theory doesn't just organise known facts — it makes **testable predictions**."
+    },
+    {
+      "heading": "Modern periodic law and later additions",
+      "body": "**Modern periodic law** (Moseley, 1913): the properties of elements are a **periodic function of their atomic numbers**.\n\n**Moseley's experiment**: he measured the frequencies of X-rays emitted by different elements and found √f increases in regular steps with position in the table — each step corresponds to one more proton. This:\n- Gave every element a definite atomic number.\n- Solved the order reversals (Te/I, Ar/K, Co/Ni).\n- Showed exactly which elements were still missing between hydrogen and uranium (Z = 43, 61, 72, 75, 85, 87 and 91 were all later discovered or made).\n\n**Later additions**:\n- **Glenn Seaborg (1940s)** moved the actinides (Th onwards) into a separate row below the table alongside the lanthanides, and synthesised several transuranium elements (plutonium, americium...). Element 106 is named **seaborgium** in his honour.\n- **Synthetic elements** beyond uranium (Z > 92) are made in nuclear reactors and particle accelerators. The 7th period was completed in 2016 with the naming of nihonium (113), moscovium (115), tennessine (117) and oganesson (118).\n- **118 elements** are now known; about 90 occur naturally.\n\n**Why the table's shape matches electron configurations**: each period starts a new shell; the s-block is 2 columns wide (s holds 2 electrons), the p-block 6, the d-block 10, the f-block 14. Elements in a group have the same outer configuration and so similar chemistry.\n\n**IUPAC** (International Union of Pure and Applied Chemistry) now numbers groups **1–18** and approves names and symbols for new elements."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-periodic-history-fc1",
+      "front": "Döbereiner's triads",
+      "back": "Groups of 3 similar elements; middle mass ≈ average of the other two."
+    },
+    {
+      "id": "chemistry-periodic-history-fc2",
+      "front": "Newlands' law of octaves",
+      "back": "Every eighth element has similar properties (arranged by mass)."
+    },
+    {
+      "id": "chemistry-periodic-history-fc3",
+      "front": "Basis of Mendeleev's table",
+      "back": "Atomic mass and similar properties."
+    },
+    {
+      "id": "chemistry-periodic-history-fc4",
+      "front": "Mendeleev's greatest success",
+      "back": "Leaving gaps and predicting undiscovered elements (e.g. gallium, germanium)."
+    },
+    {
+      "id": "chemistry-periodic-history-fc5",
+      "front": "Basis of the modern periodic table",
+      "back": "Atomic number (Moseley)."
+    },
+    {
+      "id": "chemistry-periodic-history-fc6",
+      "front": "Modern periodic law",
+      "back": "Properties of elements are periodic functions of their atomic numbers."
+    },
+    {
+      "id": "chemistry-periodic-history-fc7",
+      "front": "Element Mendeleev called eka-silicon",
+      "back": "Germanium."
+    },
+    {
+      "id": "chemistry-periodic-history-fc8",
+      "front": "Modern periodic law basis",
+      "back": "Atomic number (Moseley)."
+    },
+    {
+      "id": "chemistry-periodic-history-fc9",
+      "front": "Anomalous pair example",
+      "back": "Tellurium and iodine (or Ar/K)."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Li (7), Na (23), K (39) form a:",
+      "options": {
+        "A": "law of octaves",
+        "B": "Döbereiner triad",
+        "C": "period",
+        "D": "noble gas group"
+      },
+      "answer": "B",
+      "explanation": "(7 + 39)/2 = 23.",
+      "id": "chemistry-periodic-history-q1"
+    },
+    {
+      "text": "Mendeleev arranged elements mainly by:",
+      "options": {
+        "A": "atomic number",
+        "B": "electron configuration",
+        "C": "atomic mass",
+        "D": "date of discovery"
+      },
+      "answer": "C",
+      "explanation": "Atomic number was not known yet.",
+      "id": "chemistry-periodic-history-q2"
+    },
+    {
+      "text": "Which element did Mendeleev predict as 'eka-silicon'?",
+      "options": {
+        "A": "Gallium",
+        "B": "Scandium",
+        "C": "Silicon",
+        "D": "Germanium"
+      },
+      "answer": "D",
+      "explanation": "Germanium was discovered in 1886 with the predicted properties.",
+      "id": "chemistry-periodic-history-q3"
+    },
+    {
+      "text": "Who showed that atomic number is the basis of the periodic table?",
+      "options": {
+        "A": "Moseley",
+        "B": "Mendeleev",
+        "C": "Newlands",
+        "D": "Dalton"
+      },
+      "answer": "A",
+      "explanation": "Moseley used X-ray spectra.",
+      "id": "chemistry-periodic-history-q4"
+    },
+    {
+      "text": "Newlands' law failed because it:",
+      "options": {
+        "A": "worked only for light elements up to calcium",
+        "B": "used atomic numbers",
+        "C": "included noble gases",
+        "D": "predicted new elements"
+      },
+      "answer": "A",
+      "explanation": "The octave pattern broke down for heavier elements.",
+      "id": "chemistry-periodic-history-q5"
+    },
+    {
+      "text": "In the triad Ca (40), Sr (?), Ba (137), Sr's predicted mass is about:",
+      "options": {
+        "A": "97",
+        "B": "77",
+        "C": "88.5",
+        "D": "177"
+      },
+      "answer": "C",
+      "explanation": "(40 + 137)/2.",
+      "id": "chemistry-periodic-history-q6"
+    },
+    {
+      "text": "Mendeleev's eka-aluminium is now known as:",
+      "options": {
+        "A": "germanium",
+        "B": "gallium",
+        "C": "scandium",
+        "D": "silicon"
+      },
+      "answer": "B",
+      "explanation": "Gallium.",
+      "id": "chemistry-periodic-history-q7"
+    },
+    {
+      "text": "The modern periodic table is arranged by:",
+      "options": {
+        "A": "atomic number",
+        "B": "atomic mass",
+        "C": "density",
+        "D": "date of discovery"
+      },
+      "answer": "A",
+      "explanation": "Moseley.",
+      "id": "chemistry-periodic-history-q8"
+    },
+    {
+      "text": "Newlands' law worked well only up to:",
+      "options": {
+        "A": "uranium",
+        "B": "iron",
+        "C": "argon",
+        "D": "calcium"
+      },
+      "answer": "D",
+      "explanation": "Limitation.",
+      "id": "chemistry-periodic-history-q9"
+    },
+    {
+      "text": "A key strength of Mendeleev's table was:",
+      "options": {
+        "A": "predicting undiscovered elements",
+        "B": "fixing hydrogen's position",
+        "C": "explaining isotopes",
+        "D": "using atomic number"
+      },
+      "answer": "A",
+      "explanation": "Gaps.",
+      "id": "chemistry-periodic-history-q10"
+    },
+    {
+      "text": "Who showed that atomic number is the basis of periodicity?",
+      "options": {
+        "A": "Mendeleev",
+        "B": "Moseley",
+        "C": "Newlands",
+        "D": "Döbereiner"
+      },
+      "answer": "B",
+      "explanation": "X-ray spectra.",
+      "id": "chemistry-periodic-history-q11"
+    },
+    {
+      "id": "chemistry-periodic-history-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit1-worksheet-q81.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 1 Worksheet: Atomic Structure & Periodic Properties (100 questions)"
+    }
+  ]
+}

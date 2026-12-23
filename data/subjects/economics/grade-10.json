@@ -1,0 +1,199 @@
+{
+  "subject": "economics",
+  "grade": 10,
+  "book": "Economics Student Textbook, Grade 10 (new curriculum)",
+  "units": [
+    {
+      "number": 1,
+      "title": "Theory of Consumer Behaviour",
+      "sections": [
+        {
+          "number": "1.1",
+          "title": "The Concept of Utility"
+        },
+        {
+          "number": "1.2",
+          "title": "The Cardinal Utility Theory"
+        },
+        {
+          "number": "1.3",
+          "title": "The Consumer Maximization Problem"
+        },
+        {
+          "number": "1.4",
+          "title": "Introduction to the Ordinal Utility Theory"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Theories of Demand and Supply",
+      "sections": [
+        {
+          "number": "2.1",
+          "title": "Theory of Demand"
+        },
+        {
+          "number": "2.2",
+          "title": "Theory of Supply"
+        },
+        {
+          "number": "2.3",
+          "title": "Market Equilibrium"
+        },
+        {
+          "number": "2.4",
+          "title": "Elasticities of Demand and Supply"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Theories of Production and Cost",
+      "sections": [
+        {
+          "number": "3.1",
+          "title": "Theory of Production"
+        },
+        {
+          "number": "3.2",
+          "title": "Theory of Cost"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Market Structure",
+      "sections": [
+        {
+          "number": "4.1",
+          "title": "Perfectly Competitive Markets"
+        },
+        {
+          "number": "4.2",
+          "title": "Pure Monopoly"
+        },
+        {
+          "number": "4.3",
+          "title": "Monopolistic Competition"
+        },
+        {
+          "number": "4.4",
+          "title": "Oligopoly"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Banking and Finance",
+      "sections": [
+        {
+          "number": "5.1",
+          "title": "Financial Intermediaries"
+        },
+        {
+          "number": "5.2",
+          "title": "Financial Markets"
+        },
+        {
+          "number": "5.3",
+          "title": "Financial Institutions"
+        },
+        {
+          "number": "5.4",
+          "title": "Historical Development of Banks in Ethiopia"
+        },
+        {
+          "number": "5.5",
+          "title": "Micro-finance Institutions"
+        },
+        {
+          "number": "5.6",
+          "title": "Electronic Banking (e-banking)"
+        },
+        {
+          "number": "5.7",
+          "title": "Indigenous Financial Institutions"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Economic Growth",
+      "sections": [
+        {
+          "number": "6.1",
+          "title": "Review of Macroeconomic Variables"
+        },
+        {
+          "number": "6.2",
+          "title": "Definition and Measurement of Economic Growth"
+        },
+        {
+          "number": "6.3",
+          "title": "Sources of Economic Growth"
+        },
+        {
+          "number": "6.4",
+          "title": "Weaknesses of Using GDP and GDP per Capita"
+        },
+        {
+          "number": "6.5",
+          "title": "The Business Cycle and Its Phases"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "The Ethiopian Economy",
+      "sections": [
+        {
+          "number": "7.1",
+          "title": "Components of Gross Domestic Product (GDP)"
+        },
+        {
+          "number": "7.2",
+          "title": "Real GDP versus Nominal GDP"
+        },
+        {
+          "number": "7.3",
+          "title": "The Agricultural Sector in the Ethiopian Economy"
+        },
+        {
+          "number": "7.4",
+          "title": "The Industrial Sector in the Ethiopian Economy"
+        },
+        {
+          "number": "7.5",
+          "title": "The Service Sector in the Ethiopian Economy"
+        },
+        {
+          "number": "7.6",
+          "title": "Agricultural versus Industrial Development"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Business Start-ups and Innovation",
+      "sections": [
+        {
+          "number": "8.1",
+          "title": "Innovation"
+        },
+        {
+          "number": "8.2",
+          "title": "Business Start-ups"
+        },
+        {
+          "number": "8.3",
+          "title": "Types of Business Organizations"
+        },
+        {
+          "number": "8.4",
+          "title": "Business Feasibility Analysis"
+        }
+      ]
+    }
+  ]
+}

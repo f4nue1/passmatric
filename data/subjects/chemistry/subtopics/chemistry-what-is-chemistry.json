@@ -1,0 +1,248 @@
+{
+  "id": "chemistry-what-is-chemistry",
+  "summary": "What chemistry studies, its main branches, and how it connects with other sciences.",
+  "keyPoints": [
+    "Chemistry is the study of matter: its composition, structure, properties and the changes it undergoes.",
+    "Matter is anything that has mass and occupies space.",
+    "Main branches: organic, inorganic, physical, analytical and biochemistry.",
+    "Chemistry links to biology (biochemistry), physics (physical chemistry), geology (geochemistry), medicine and agriculture.",
+    "Physical changes do not make new substances; chemical changes do."
+  ],
+  "notes": [
+    {
+      "heading": "What chemistry is",
+      "body": "Chemistry is sometimes called the 'central science' because it connects physics with biology, medicine, agriculture and earth science. Chemists study what substances are made of, how they behave and how they change into other substances."
+    },
+    {
+      "heading": "Branches of chemistry",
+      "body": "• Organic: compounds of carbon (fuels, plastics, food, medicines).\n• Inorganic: compounds of other elements (metals, minerals, salts).\n• Physical: energy, rates and equilibrium in reactions.\n• Analytical: finding what and how much is in a sample.\n• Biochemistry: chemistry of living things."
+    },
+    {
+      "heading": "Physical and chemical changes",
+      "body": "Physical change: no new substance, often reversible (melting ice, dissolving sugar, crushing chalk).\nChemical change: a new substance forms; signs include colour change, gas given off, heat or light, or a precipitate (burning wood, rusting iron, souring milk, cooking injera)."
+    },
+    {
+      "heading": "Matter and its classification",
+      "body": "**Matter** is anything that has **mass** and occupies **space** (volume).\n\n**Classification of matter**:\n- **Pure substances** (fixed composition, sharp melting/boiling points):\n  - **Elements**: one kind of atom (Fe, O₂, Au). About 118 known.\n  - **Compounds**: two or more elements **chemically combined** in a fixed ratio (H₂O, NaCl, CO₂); properties differ from their elements; separated only by chemical means.\n- **Mixtures** (variable composition, separated by physical means):\n  - **Homogeneous** (solutions — uniform): salt water, air, brass.\n  - **Heterogeneous** (not uniform): sand and water, soil, salad.\n\n**Separation techniques**: filtration (insoluble solid from liquid), evaporation/crystallisation (dissolved solid), simple distillation (liquid from solution), fractional distillation (miscible liquids — crude oil, air), chromatography (dyes, inks), separating funnel (immiscible liquids — oil and water), magnetism (iron), sublimation (iodine, ammonium chloride), decantation, centrifugation."
+    },
+    {
+      "heading": "Physical and chemical properties; why study chemistry",
+      "body": "**Physical properties**: observed without changing the substance — colour, density, melting and boiling point, solubility, conductivity, hardness.\n**Chemical properties**: describe how a substance reacts — flammability, reactivity with acids/water/oxygen, tendency to rust.\n\n**Signs of a chemical change**: new substance formed, colour change, gas evolved (bubbles), precipitate formed, energy change (heat/light), usually **irreversible**.\nExamples: burning, rusting, cooking food, fermentation (*tella*, injera batter), digestion.\n**Physical changes**: melting, boiling, dissolving, cutting, magnetising — no new substance; usually reversible.\n\n**Chemistry in Ethiopia**: fertilisers for agriculture, medicines (EPHARM), cement (Mugher, Dangote), soap and detergents, water treatment (chlorination, fluoride removal in the Rift Valley), leather tanning, sugar and ethanol, potash from Danakil, and mining (gold, tantalum)."
+    },
+    {
+      "heading": "Chemistry as the central science, with Ethiopian examples",
+      "body": "Chemistry is called the **central science** because it connects physics (the behaviour of atoms and energy) with biology (the molecules of life), geology (minerals and rocks), medicine, agriculture and engineering.\n\n**Chemistry around you in Ethiopia**:\n- **Making injera**: fermenting teff batter is a chemical change — yeasts and bacteria convert sugars into carbon dioxide (the bubbles, or *ayen*, 'eyes') and acids that give the sour taste.\n- **Coffee ceremony**: roasting coffee beans triggers hundreds of reactions (caramelisation and the Maillard reaction) that create aroma and brown colour; brewing dissolves caffeine and flavour compounds — a physical process.\n- **Tella and tej**: fermentation turns sugars into ethanol and CO₂.\n- **Butter (*kibe*) and spices**: clarifying butter separates fats from water and milk solids; berbere contains capsaicin, which gives the heat.\n- **Soap and detergents**: break up grease by emulsification.\n- **Fertilisers** (urea, NPS) supply nitrogen, phosphorus and sulfur to crops.\n- **Cement** from Mugher, Derba and Dangote plants — made by heating limestone and clay.\n- **Water treatment**: chlorine, aluminium sulfate and filtration make water safe to drink.\n- **Medicines**: Ethiopian pharmaceutical factories produce tablets and syrups; traditional medicines contain active plant chemicals.\n\n**Physical vs chemical changes — quick tests**:\n- **Physical**: no new substance; usually easily reversed; changes of state (melting butter, boiling water), dissolving salt, grinding coffee, cutting firewood.\n- **Chemical**: new substances form; usually hard to reverse; signs include gas given off, colour change, a precipitate, energy released or absorbed (heat or light), and a change in smell — burning charcoal, rusting iron, souring milk, baking bread, cooking eggs.\n\n**Pure substances vs mixtures**: elements (one type of atom — gold, oxygen) and compounds (fixed proportions, chemically combined — water, salt) are pure; mixtures (air, sea water, soil, *shiro* powder) can be separated by physical methods."
+    },
+    {
+      "heading": "Separating mixtures: choosing a method",
+      "body": "- **Filtration**: insoluble solid from liquid (sand from water).\n- **Evaporation/crystallisation**: dissolved solid from solution (salt from brine — as at the Danakil salt flats, where the Sun evaporates water).\n- **Simple distillation**: solvent from solution (pure water from salt water).\n- **Fractional distillation**: miscible liquids with different boiling points (ethanol from water; crude oil fractions; *areki* distilling).\n- **Separating funnel**: immiscible liquids (oil and water).\n- **Chromatography**: dyes or pigments in inks and food colourings.\n- **Magnetism**: iron filings from sulfur.\n- **Winnowing and sieving**: chaff from teff grain; stones from flour."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "chemistry-what-is-chemistry-fc1",
+      "front": "Chemistry",
+      "back": "The study of the composition, structure, properties and changes of matter."
+    },
+    {
+      "id": "chemistry-what-is-chemistry-fc2",
+      "front": "Matter",
+      "back": "Anything that has mass and takes up space."
+    },
+    {
+      "id": "chemistry-what-is-chemistry-fc3",
+      "front": "Organic chemistry",
+      "back": "The chemistry of carbon compounds."
+    },
+    {
+      "id": "chemistry-what-is-chemistry-fc4",
+      "front": "Analytical chemistry",
+      "back": "Identifying substances and measuring how much is present."
+    },
+    {
+      "id": "chemistry-what-is-chemistry-fc5",
+      "front": "Physical vs chemical change",
+      "back": "Physical: no new substance. Chemical: a new substance forms."
+    },
+    {
+      "id": "chemistry-what-is-chemistry-fc6",
+      "front": "Signs of a chemical change",
+      "back": "Colour change, gas, heat/light, precipitate, new smell."
+    },
+    {
+      "id": "chemistry-what-is-chemistry-fc7",
+      "front": "Compound vs mixture",
+      "back": "Compound: chemically combined, fixed ratio; mixture: physically mixed, variable."
+    },
+    {
+      "id": "chemistry-what-is-chemistry-fc8",
+      "front": "Technique to separate dyes in ink",
+      "back": "Chromatography."
+    },
+    {
+      "id": "chemistry-what-is-chemistry-fc9",
+      "front": "Separating immiscible liquids",
+      "back": "Separating funnel."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Which is a chemical change?",
+      "options": {
+        "A": "Melting butter",
+        "B": "Rusting of iron",
+        "C": "Dissolving salt in water",
+        "D": "Breaking glass"
+      },
+      "answer": "B",
+      "explanation": "Rust (iron oxide) is a new substance.",
+      "id": "chemistry-what-is-chemistry-q1"
+    },
+    {
+      "text": "The branch of chemistry that studies carbon compounds is:",
+      "options": {
+        "A": "organic",
+        "B": "inorganic",
+        "C": "physical",
+        "D": "analytical"
+      },
+      "answer": "A",
+      "explanation": "Organic chemistry deals with carbon compounds.",
+      "id": "chemistry-what-is-chemistry-q2"
+    },
+    {
+      "text": "Which branch finds out what a sample contains and how much?",
+      "options": {
+        "A": "Physical",
+        "B": "Organic",
+        "C": "Biochemistry",
+        "D": "Analytical"
+      },
+      "answer": "D",
+      "explanation": "Analytical chemistry identifies and measures substances.",
+      "id": "chemistry-what-is-chemistry-q3"
+    },
+    {
+      "text": "Which is NOT matter?",
+      "options": {
+        "A": "Air",
+        "B": "Water",
+        "C": "Light",
+        "D": "Sand"
+      },
+      "answer": "C",
+      "explanation": "Light has no mass and does not take up space.",
+      "id": "chemistry-what-is-chemistry-q4"
+    },
+    {
+      "text": "Chemistry is called the 'central science' because it:",
+      "options": {
+        "A": "is the oldest science",
+        "B": "uses no mathematics",
+        "C": "connects physics with life and earth sciences",
+        "D": "studies only the centre of atoms"
+      },
+      "answer": "C",
+      "explanation": "It links many other sciences together.",
+      "id": "chemistry-what-is-chemistry-q5"
+    },
+    {
+      "text": "Which is a compound?",
+      "options": {
+        "A": "Air",
+        "B": "Brass",
+        "C": "Water",
+        "D": "Oxygen"
+      },
+      "answer": "C",
+      "explanation": "H₂O.",
+      "id": "chemistry-what-is-chemistry-q6"
+    },
+    {
+      "text": "Rusting of iron is a:",
+      "options": {
+        "A": "physical change",
+        "B": "chemical change",
+        "C": "mixture",
+        "D": "separation"
+      },
+      "answer": "B",
+      "explanation": "New substance.",
+      "id": "chemistry-what-is-chemistry-q7"
+    },
+    {
+      "text": "Salt can be recovered from salt water by:",
+      "options": {
+        "A": "filtration",
+        "B": "magnetism",
+        "C": "decantation",
+        "D": "evaporation"
+      },
+      "answer": "D",
+      "explanation": "Evaporation.",
+      "id": "chemistry-what-is-chemistry-q8"
+    },
+    {
+      "text": "Which is a physical property?",
+      "options": {
+        "A": "Density",
+        "B": "Flammability",
+        "C": "Reactivity with acid",
+        "D": "Rusting"
+      },
+      "answer": "A",
+      "explanation": "No change.",
+      "id": "chemistry-what-is-chemistry-q9"
+    },
+    {
+      "text": "A mixture of ethanol and water is separated by:",
+      "options": {
+        "A": "fractional distillation",
+        "B": "filtration",
+        "C": "separating funnel",
+        "D": "magnet"
+      },
+      "answer": "A",
+      "explanation": "Different boiling points.",
+      "id": "chemistry-what-is-chemistry-q10"
+    },
+    {
+      "text": "Air is an example of a:",
+      "options": {
+        "A": "compound",
+        "B": "homogeneous mixture",
+        "C": "element",
+        "D": "heterogeneous mixture"
+      },
+      "answer": "B",
+      "explanation": "Uniform.",
+      "id": "chemistry-what-is-chemistry-q11"
+    },
+    {
+      "id": "chemistry-what-is-chemistry-q12",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit4-worksheet-q3.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 4 Worksheet: Chemical Kinetics (100 questions)"
+    },
+    {
+      "id": "chemistry-what-is-chemistry-q13",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/chemistry/chemistry-g11-unit5-worksheet-q24.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "source": "Chemistry Grade 11 Unit 5 Worksheet: Chemical Equilibrium & Ionic Equilibria (100 questions)"
+    }
+  ]
+}

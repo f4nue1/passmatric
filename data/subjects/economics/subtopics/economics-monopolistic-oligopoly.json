@@ -1,0 +1,244 @@
+{
+  "id": "economics-monopolistic-oligopoly",
+  "summary": "Monopolistic competition and oligopoly: features, product differentiation, advertising, interdependence, kinked demand and collusion.",
+  "keyPoints": [
+    "Monopolistic competition: many firms, differentiated products, free entry and exit (e.g. restaurants, hair salons, clothing shops).",
+    "Firms have some control over price; they compete through branding, quality and advertising; long-run profit is normal.",
+    "Oligopoly: a few large firms dominate the market; high barriers; firms are interdependent.",
+    "The kinked demand curve explains price rigidity in oligopoly: rivals match price cuts but not price increases.",
+    "Collusion (cartels like OPEC) lets firms act like a monopoly; it is often illegal."
+  ],
+  "notes": [
+    {
+      "heading": "Non-price competition",
+      "body": "Advertising, packaging, after-sales service, loyalty schemes and product innovation."
+    },
+    {
+      "heading": "Game theory",
+      "body": "Oligopolists consider rivals' reactions. The prisoner's dilemma shows why cooperation is hard to maintain even when it benefits all."
+    },
+    {
+      "heading": "Monopolistic competition equilibrium",
+      "body": "- Each firm has a **downward-sloping** demand curve (differentiated product, some loyal customers).\n- Profit maximised where **MR = MC**.\n- **Short run**: can make supernormal profit.\n- **Long run**: new firms enter (free entry) → each firm's demand falls → **normal profit**: P = ATC, but at a point where ATC is **not** at its minimum.\n- Result: **excess capacity** — firms produce less than the lowest-cost output; prices are slightly higher than in perfect competition, but consumers get **variety**."
+    },
+    {
+      "heading": "Oligopoly behaviour",
+      "body": "Features: few large firms, high barriers (economies of scale, brand loyalty, licences), interdependence, non-price competition.\n\n**Kinked demand curve** (Sweezy):\n- If a firm **raises** its price, rivals do **not** follow → it loses many customers (elastic upper part).\n- If it **cuts** its price, rivals **follow** → it gains few customers (inelastic lower part).\n- So prices tend to stay **stable (rigid)**.\n\nForms of cooperation:\n- **Formal collusion**: cartels (OPEC) — fix prices or quotas.\n- **Tacit collusion**: price leadership (others follow the leader's price).\n\nExamples in Ethiopia: cement, beer, banking and telecom have relatively few major firms."
+    },
+    {
+      "heading": "Comparing market structures",
+      "body": "- **Number of firms**: perfect competition (very many) > monopolistic competition (many) > oligopoly (few) > monopoly (one).\n- **Product**: identical → differentiated → identical or differentiated → unique.\n- **Entry**: free → free → difficult → blocked.\n- **Price control**: none → some → considerable (interdependent) → great.\n- **Long-run profit**: normal → normal → can be supernormal → supernormal."
+    },
+    {
+      "heading": "Monopolistic competition in detail",
+      "body": "**Monopolistic competition** (theory developed by **Edward Chamberlin** and **Joan Robinson** in the 1930s) combines features of monopoly and perfect competition.\n\n**Characteristics**:\n- **Many sellers** and many buyers.\n- **Differentiated products** — similar but not identical (by brand, quality, design, location, service). Examples: restaurants, cafés, hairdressers, clothing shops, bakeries, private schools, soap and toothpaste brands.\n- **Free entry and exit** in the long run.\n- Each firm has **some control over its price** (a small monopoly over its own brand), so its demand curve **slopes downward** but is **fairly elastic** because there are many close substitutes.\n- **Non-price competition**: advertising, branding, packaging, after-sales service, loyalty schemes, location.\n\n**Short run**: like a monopolist, the firm produces where **MR = MC** and can earn **supernormal profits** (or losses).\n\n**Long run**: supernormal profits **attract new firms** offering similar products; each existing firm's demand curve shifts **left** and becomes more elastic until it is **tangent to the ATC curve** — firms earn only **normal profit** (P = ATC), but P > MC (the **Chamberlin tangency solution**).\n\n**Efficiency**:\n- **Excess capacity**: in the long run, firms produce **less than the output at minimum ATC** — there are 'too many' firms, each too small (e.g. many half-empty cafés).\n- **Allocative inefficiency**: P > MC.\n- **But**: consumers benefit from **variety and choice**, and competition encourages quality improvements and innovation.\n- **Advertising** can inform consumers, but it also raises costs and may create artificial brand differences."
+    },
+    {
+      "heading": "Oligopoly: interdependence, cartels and kinked demand",
+      "body": "**Oligopoly**: a market dominated by **a few large firms**.\n\n**Characteristics**:\n- **Few sellers**, each with a large market share (measured by **concentration ratios** — e.g. the four-firm concentration ratio).\n- **Interdependence**: each firm's decisions on price and output affect rivals, so firms must consider rivals' reactions — the defining feature.\n- **High barriers to entry** (economies of scale, high capital costs, brand loyalty, licences).\n- Products may be **homogeneous** (cement, steel, fuel) or **differentiated** (cars, smartphones, beer, airlines).\n- **Price rigidity** and emphasis on **non-price competition**.\n- Examples: telecoms (Ethio Telecom and Safaricom in Ethiopia), banking, breweries (a few large brewers dominate Ethiopia's beer market), cement, airlines, soft drinks (Coca-Cola and Pepsi bottlers).\n\n**Kinked demand curve model** (Sweezy, 1939) — explains **price rigidity**:\n- If a firm **raises** its price, rivals **do not follow** → it loses many customers → demand is **elastic** above the current price.\n- If a firm **cuts** its price, rivals **follow** to protect market share → it gains few customers → demand is **inelastic** below the current price.\n- The demand curve has a **kink** at the current price, and the MR curve has a **vertical gap**; MC can shift within this gap without changing price or output — so prices stay stable.\n- **Limitation**: it explains why prices are sticky but not how the initial price was set.\n\n**Collusion**: firms may cooperate to act like a monopoly — fixing prices, limiting output, dividing markets.\n- **Cartel**: a formal collusive agreement — e.g. **OPEC** in oil. Cartels tend to be unstable because each member has an incentive to **cheat** (secretly produce more).\n- **Tacit collusion / price leadership**: firms follow the price set by a dominant firm without a formal agreement.\n- Collusion is **illegal** in most countries under competition law — in Ethiopia, the **Trade Competition and Consumer Protection Proclamation (No. 813/2013)** prohibits anti-competitive agreements and abuse of dominance.\n\n**Game theory and the prisoner's dilemma**: two firms each choose to 'cooperate' (keep prices high) or 'compete' (cut prices). Each firm's best individual strategy is to cut prices whatever the other does, so both end up cutting and earn less than if they had cooperated — illustrating why cartels break down and why oligopolies may engage in **price wars**."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "economics-monopolistic-oligopoly-fc1",
+      "front": "Monopolistic competition",
+      "back": "Many firms selling differentiated products."
+    },
+    {
+      "id": "economics-monopolistic-oligopoly-fc2",
+      "front": "Oligopoly",
+      "back": "Market dominated by a few interdependent firms."
+    },
+    {
+      "id": "economics-monopolistic-oligopoly-fc3",
+      "front": "Product differentiation",
+      "back": "Making products different by brand, quality or design."
+    },
+    {
+      "id": "economics-monopolistic-oligopoly-fc4",
+      "front": "Kinked demand curve",
+      "back": "Explains price rigidity in oligopoly."
+    },
+    {
+      "id": "economics-monopolistic-oligopoly-fc5",
+      "front": "Cartel",
+      "back": "Group of firms that collude to fix prices or output."
+    },
+    {
+      "id": "economics-monopolistic-oligopoly-fc6",
+      "front": "Long-run profit in monopolistic competition",
+      "back": "Normal profit."
+    },
+    {
+      "id": "economics-monopolistic-oligopoly-fc7",
+      "front": "Excess capacity",
+      "back": "Producing less than the minimum-ATC output (monopolistic competition)."
+    },
+    {
+      "id": "economics-monopolistic-oligopoly-fc8",
+      "front": "Who developed the kinked demand model?",
+      "back": "Paul Sweezy."
+    },
+    {
+      "id": "economics-monopolistic-oligopoly-fc9",
+      "front": "Tacit collusion",
+      "back": "Informal coordination such as price leadership."
+    },
+    {
+      "id": "economics-monopolistic-oligopoly-fc10",
+      "front": "Barrier to entry in oligopoly",
+      "back": "Economies of scale or brand loyalty."
+    },
+    {
+      "id": "economics-monopolistic-oligopoly-fc11",
+      "front": "Long-run profit in oligopoly",
+      "back": "Can be supernormal."
+    }
+  ],
+  "questions": [
+    {
+      "text": "Hair salons in a town are an example of:",
+      "options": {
+        "A": "monopolistic competition",
+        "B": "perfect competition",
+        "C": "monopoly",
+        "D": "oligopoly"
+      },
+      "answer": "A",
+      "explanation": "Many differentiated sellers.",
+      "id": "economics-monopolistic-oligopoly-q1"
+    },
+    {
+      "text": "A market dominated by a few large firms is:",
+      "options": {
+        "A": "monopoly",
+        "B": "perfect competition",
+        "C": "monopolistic competition",
+        "D": "oligopoly"
+      },
+      "answer": "D",
+      "explanation": "Oligopoly.",
+      "id": "economics-monopolistic-oligopoly-q2"
+    },
+    {
+      "text": "OPEC is an example of a:",
+      "options": {
+        "A": "cartel",
+        "B": "monopoly",
+        "C": "perfectly competitive market",
+        "D": "public good"
+      },
+      "answer": "A",
+      "explanation": "Cartel.",
+      "id": "economics-monopolistic-oligopoly-q3"
+    },
+    {
+      "text": "The kinked demand curve explains:",
+      "options": {
+        "A": "price discrimination",
+        "B": "price rigidity in oligopoly",
+        "C": "perfect competition",
+        "D": "shutdown"
+      },
+      "answer": "B",
+      "explanation": "Sticky prices.",
+      "id": "economics-monopolistic-oligopoly-q4"
+    },
+    {
+      "text": "Which is a feature of oligopoly?",
+      "options": {
+        "A": "Many small firms",
+        "B": "No barriers to entry",
+        "C": "Identical products always",
+        "D": "Interdependence among firms"
+      },
+      "answer": "D",
+      "explanation": "Interdependence.",
+      "id": "economics-monopolistic-oligopoly-q5"
+    },
+    {
+      "text": "In monopolistic competition, long-run equilibrium shows:",
+      "options": {
+        "A": "productive efficiency",
+        "B": "excess capacity",
+        "C": "supernormal profit",
+        "D": "a horizontal demand curve"
+      },
+      "answer": "B",
+      "explanation": "Not at minimum ATC.",
+      "id": "economics-monopolistic-oligopoly-q6"
+    },
+    {
+      "text": "Price leadership is an example of:",
+      "options": {
+        "A": "tacit collusion",
+        "B": "formal cartel",
+        "C": "perfect competition",
+        "D": "price discrimination"
+      },
+      "answer": "A",
+      "explanation": "Tacit.",
+      "id": "economics-monopolistic-oligopoly-q7"
+    },
+    {
+      "text": "In the kinked demand model, if a firm cuts its price, rivals:",
+      "options": {
+        "A": "ignore it",
+        "B": "raise their prices",
+        "C": "leave the market",
+        "D": "follow"
+      },
+      "answer": "D",
+      "explanation": "Match cuts.",
+      "id": "economics-monopolistic-oligopoly-q8"
+    },
+    {
+      "text": "Which market structure has free entry and differentiated products?",
+      "options": {
+        "A": "Oligopoly",
+        "B": "Monopolistic competition",
+        "C": "Monopoly",
+        "D": "Perfect competition"
+      },
+      "answer": "B",
+      "explanation": "Monopolistic competition.",
+      "id": "economics-monopolistic-oligopoly-q9"
+    },
+    {
+      "text": "Which market structure typically has the most interdependence among firms?",
+      "options": {
+        "A": "Oligopoly",
+        "B": "Perfect competition",
+        "C": "Monopoly",
+        "D": "Monopolistic competition"
+      },
+      "answer": "A",
+      "explanation": "Few firms.",
+      "id": "economics-monopolistic-oligopoly-q10"
+    },
+    {
+      "id": "economics-monopolistic-oligopoly-q11",
+      "text": "A market with a few large firms whose decisions depend on each other is",
+      "options": {
+        "A": "Perfect competition",
+        "B": "Monopoly",
+        "C": "Monopolistic competition",
+        "D": "Oligopoly"
+      },
+      "answer": "D",
+      "explanation": "Oligopolists are interdependent: each must consider how rivals will react."
+    },
+    {
+      "id": "economics-monopolistic-oligopoly-q12",
+      "text": "Many sellers offering differentiated products is a feature of",
+      "options": {
+        "A": "Pure monopoly",
+        "B": "Monopolistic competition",
+        "C": "Perfect competition",
+        "D": "Monopsony"
+      },
+      "answer": "B",
+      "explanation": "Examples are restaurants and clothing shops, which sell similar but not identical products."
+    }
+  ]
+}

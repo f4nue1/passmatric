@@ -1,0 +1,418 @@
+{
+  "id": "physics-reflection-refraction",
+  "summary": "Laws of reflection and refraction, refractive index, Snell's law, total internal reflection and dispersion.",
+  "keyPoints": [
+    "Law of reflection: the angle of incidence equals the angle of reflection; both rays and the normal lie in one plane.",
+    "Refraction is the bending of light as it changes speed between media.",
+    "Refractive index n = c ÷ v = sin i ÷ sin r (Snell's law: n₁ sin θ₁ = n₂ sin θ₂).",
+    "Total internal reflection happens when light goes from a denser to a less dense medium at an angle greater than the critical angle: sin C = 1 ÷ n.",
+    "A prism disperses white light into a spectrum because different colours refract by different amounts."
+  ],
+  "notes": [
+    {
+      "heading": "Reflection",
+      "body": "Regular reflection (smooth mirror) gives clear images; diffuse reflection (rough paper) scatters light in all directions. Angles are measured from the normal."
+    },
+    {
+      "heading": "Refraction",
+      "body": "Light bends towards the normal when it enters a denser medium (slows down) and away from the normal when it leaves. Effects: a pool looks shallower than it is; a straw looks bent in water.\nReal depth ÷ apparent depth = n.\nGlass n ≈ 1.5; water n ≈ 1.33."
+    },
+    {
+      "heading": "Total internal reflection",
+      "body": "For glass (n = 1.5), C ≈ 42°. Uses: optical fibres for internet and endoscopes, prism periscopes and binoculars, the sparkle of diamonds. Mirages are caused by refraction and total internal reflection in hot air."
+    },
+    {
+      "heading": "Dispersion",
+      "body": "White light passing through a prism splits into red, orange, yellow, green, blue, indigo and violet. Violet bends most, red least. Rainbows form when sunlight is refracted, reflected and dispersed in raindrops."
+    },
+    {
+      "heading": "Snell's law and refractive index calculations",
+      "body": "**Refraction** occurs because light changes speed when entering a different medium.\n- Entering a **denser** medium (slower): bends **towards the normal**.\n- Entering a **less dense** medium: bends **away from the normal**.\n- Along the normal (i = 0°): no bending.\n\n**Snell's law**: n₁ sin θ₁ = n₂ sin θ₂.\n**Refractive index**: n = c/v = sin i/sin r (from air/vacuum).\n- Water n = 1.33; glass ~1.5; diamond 2.42.\n- Speed of light in glass = 3 × 10⁸/1.5 = **2 × 10⁸ m/s**.\n- **Real depth / apparent depth = n**: a pool 2 m deep looks 2/1.33 ≈ **1.5 m** deep — objects in water appear raised; a stick appears bent.\n\n**Critical angle (c)**: the angle of incidence (in the denser medium) for which the refraction angle is 90°: **sin c = 1/n** (n₂ = 1 for air).\n- Glass (n = 1.5): c ≈ **41.8°**. Water: c ≈ 48.8°. Diamond: c ≈ 24.4° (why diamonds sparkle).\n\n**Total internal reflection (TIR)** occurs when light travels from denser to less dense medium **and** i > c. Uses: **optical fibres** (internet, endoscopes), prismatic periscopes and binoculars, cat's-eye road reflectors, mirages (hot road looks wet)."
+    },
+    {
+      "heading": "Dispersion and laws of reflection",
+      "body": "**Laws of reflection**:\n1. The angle of incidence equals the angle of reflection.\n2. The incident ray, reflected ray and normal lie in the same plane.\n- **Regular (specular)** reflection from smooth surfaces (mirrors) forms images; **diffuse** reflection from rough surfaces scatters light (lets us see objects from all directions).\n\n**Dispersion**: white light is split into its colours (**ROYGBIV**) by a prism because the refractive index is slightly **different for each wavelength** — **violet bends most**, **red least** (violet travels slowest in glass).\n- **Rainbows**: sunlight is refracted, internally reflected and dispersed by raindrops; seen with the Sun behind you.\n- Newton recombined the spectrum into white light using a second inverted prism.\n\n**Lateral displacement** through a parallel-sided glass block: the emerging ray is parallel to the incident ray but shifted sideways."
+    },
+    {
+      "heading": "Critical angle, optical fibres and apparent depth",
+      "body": "**Critical angle c**: the angle of incidence in the denser medium for which the angle of refraction is **90°**. **sin c = 1/n** (for light going from the medium into air).\n- Glass (n = 1.5): c = sin⁻¹(0.667) ≈ **42°**. Water (n = 1.33): c ≈ **49°**. Diamond (n = 2.42): c ≈ **24°** — the small critical angle traps light inside a cut diamond, making it sparkle.\n\n**Total internal reflection (TIR)** happens when: (1) light travels from a **denser** to a **less dense** medium, and (2) the angle of incidence is **greater than the critical angle**. All the light is reflected — no light is lost (unlike a mirror, which absorbs some).\n\n**Optical fibres**: thin glass or plastic fibres with a dense core and a less dense cladding; light travels along by repeated TIR, even round bends.\n- **Communications**: carry huge amounts of data as light pulses with little loss — Ethiopia's national fibre-optic backbone links regional cities, and undersea cables via Djibouti connect the country to the global internet.\n- **Endoscopes**: doctors see inside the stomach or knee without major surgery (keyhole surgery).\n\n**Other TIR uses**: **prisms** in binoculars and periscopes (45° prisms turn light through 90° or 180°), road reflectors and 'cat's eyes', bicycle reflectors.\n\n**Mirages**: on hot days, air near the road is hotter and less dense; light from the sky bends upwards and is totally internally reflected, so the road looks wet — common on lowland roads in the Afar.\n\n**Apparent depth**: a pool looks shallower than it is because light from the bottom bends away from the normal as it leaves the water. **n = real depth/apparent depth**. A pool 2.0 m deep looks only 2.0/1.33 ≈ **1.5 m** deep — a hazard for swimmers. A coin under a 6 cm glass block (n = 1.5) appears raised by 2 cm.\n\n**Speed of light in a medium**: n = c/v. In glass (n = 1.5), v = **2 × 10⁸ m/s**. Frequency stays the same; wavelength shortens."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Snell's law",
+      "formula": "n₁ sin θ₁ = n₂ sin θ₂",
+      "where": ""
+    },
+    {
+      "name": "Refractive index",
+      "formula": "n = c ÷ v = real depth ÷ apparent depth",
+      "where": ""
+    },
+    {
+      "name": "Critical angle",
+      "formula": "sin C = 1 ÷ n",
+      "where": ""
+    }
+  ],
+  "examples": [
+    {
+      "question": "Light enters glass (n = 1.5) from air at an angle of incidence of 30°. Find the angle of refraction.",
+      "solution": "sin r = sin 30°/1.5 = 0.5/1.5 = 0.333 → r ≈ 19.5°."
+    },
+    {
+      "question": "Find the critical angle for a material with refractive index 1.25.",
+      "solution": "sin c = 1/1.25 = 0.8 → c ≈ 53.1°."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "physics-reflection-refraction-fc1",
+      "front": "Law of reflection",
+      "back": "Angle of incidence = angle of reflection."
+    },
+    {
+      "id": "physics-reflection-refraction-fc2",
+      "front": "Refraction",
+      "back": "Change in direction of light due to a change of speed between media."
+    },
+    {
+      "id": "physics-reflection-refraction-fc3",
+      "front": "Snell's law",
+      "back": "n₁ sin θ₁ = n₂ sin θ₂."
+    },
+    {
+      "id": "physics-reflection-refraction-fc4",
+      "front": "Refractive index",
+      "back": "n = c ÷ v."
+    },
+    {
+      "id": "physics-reflection-refraction-fc5",
+      "front": "Critical angle",
+      "back": "sin C = 1 ÷ n."
+    },
+    {
+      "id": "physics-reflection-refraction-fc6",
+      "front": "Two conditions for total internal reflection",
+      "back": "Light travels from denser to less dense medium, and angle of incidence > critical angle."
+    },
+    {
+      "id": "physics-reflection-refraction-fc7",
+      "front": "Uses of total internal reflection",
+      "back": "Optical fibres, endoscopes, prism periscopes."
+    },
+    {
+      "id": "physics-reflection-refraction-fc8",
+      "front": "Which colour is refracted most by a prism?",
+      "back": "Violet."
+    },
+    {
+      "id": "physics-reflection-refraction-fc9",
+      "front": "Refractive index from speeds",
+      "back": "n = c/v."
+    },
+    {
+      "id": "physics-reflection-refraction-fc10",
+      "front": "Critical angle formula",
+      "back": "sin c = 1/n."
+    },
+    {
+      "id": "physics-reflection-refraction-fc11",
+      "front": "Conditions for TIR",
+      "back": "Dense to less dense medium, and i > c."
+    },
+    {
+      "id": "physics-reflection-refraction-fc12",
+      "front": "Colour bent most by a prism",
+      "back": "Violet."
+    }
+  ],
+  "questions": [
+    {
+      "text": "A ray strikes a mirror at 35° to the normal. Angle of reflection?",
+      "options": {
+        "A": "55°",
+        "B": "35°",
+        "C": "70°",
+        "D": "145°"
+      },
+      "answer": "B",
+      "explanation": "Angle of reflection = angle of incidence.",
+      "id": "physics-reflection-refraction-q1"
+    },
+    {
+      "text": "Light travels at 2 × 10⁸ m/s in a glass. Refractive index? (c = 3 × 10⁸ m/s)",
+      "options": {
+        "A": "0.67",
+        "B": "6",
+        "C": "1.33",
+        "D": "1.5"
+      },
+      "answer": "D",
+      "explanation": "n = c ÷ v = 3 ÷ 2 = 1.5.",
+      "id": "physics-reflection-refraction-q2"
+    },
+    {
+      "text": "The critical angle for a material with n = 2 is:",
+      "options": {
+        "A": "45°",
+        "B": "60°",
+        "C": "30°",
+        "D": "90°"
+      },
+      "answer": "C",
+      "explanation": "sin C = 1/2, so C = 30°.",
+      "id": "physics-reflection-refraction-q3"
+    },
+    {
+      "text": "Optical fibres carry light by:",
+      "options": {
+        "A": "diffraction",
+        "B": "total internal reflection",
+        "C": "dispersion",
+        "D": "absorption"
+      },
+      "answer": "B",
+      "explanation": "Light reflects totally off the inside walls of the fibre.",
+      "id": "physics-reflection-refraction-q4"
+    },
+    {
+      "text": "A pool looks shallower than it really is because of:",
+      "options": {
+        "A": "refraction",
+        "B": "reflection",
+        "C": "diffraction",
+        "D": "interference"
+      },
+      "answer": "A",
+      "explanation": "Light bends away from the normal as it leaves the water.",
+      "id": "physics-reflection-refraction-q5"
+    },
+    {
+      "text": "When light passes from air into glass, it:",
+      "options": {
+        "A": "speeds up and bends away from the normal",
+        "B": "does not change",
+        "C": "only reflects",
+        "D": "slows down and bends towards the normal"
+      },
+      "answer": "D",
+      "explanation": "Glass is optically denser.",
+      "id": "physics-reflection-refraction-q6"
+    },
+    {
+      "text": "Light travelling from air into water bends:",
+      "options": {
+        "A": "away from the normal",
+        "B": "not at all",
+        "C": "towards the normal",
+        "D": "back"
+      },
+      "answer": "C",
+      "explanation": "Slower.",
+      "id": "physics-reflection-refraction-q7"
+    },
+    {
+      "text": "The speed of light in a medium with n = 2 is:",
+      "options": {
+        "A": "6 × 10⁸ m/s",
+        "B": "1.5 × 10⁸ m/s",
+        "C": "3 × 10⁸ m/s",
+        "D": "2 × 10⁸ m/s"
+      },
+      "answer": "B",
+      "explanation": "c/n.",
+      "id": "physics-reflection-refraction-q8"
+    },
+    {
+      "text": "Optical fibres work by:",
+      "options": {
+        "A": "total internal reflection",
+        "B": "refraction only",
+        "C": "diffraction",
+        "D": "dispersion"
+      },
+      "answer": "A",
+      "explanation": "TIR.",
+      "id": "physics-reflection-refraction-q9"
+    },
+    {
+      "text": "A pool 4 m deep (n = 4/3) appears to be:",
+      "options": {
+        "A": "4 m deep",
+        "B": "5.3 m deep",
+        "C": "2 m deep",
+        "D": "3 m deep"
+      },
+      "answer": "D",
+      "explanation": "4 ÷ 4/3.",
+      "id": "physics-reflection-refraction-q10"
+    },
+    {
+      "text": "Rainbows are formed by:",
+      "options": {
+        "A": "reflection only",
+        "B": "diffraction only",
+        "C": "interference only",
+        "D": "dispersion, refraction and internal reflection in raindrops"
+      },
+      "answer": "D",
+      "explanation": "Raindrops.",
+      "id": "physics-reflection-refraction-q11"
+    },
+    {
+      "text": "The critical angle of glass (n = 1.5) is about:",
+      "options": {
+        "A": "42°",
+        "B": "30°",
+        "C": "48°",
+        "D": "60°"
+      },
+      "answer": "A",
+      "explanation": "sin⁻¹(0.667).",
+      "id": "physics-reflection-refraction-q12"
+    },
+    {
+      "id": "physics-reflection-refraction-q13",
+      "text": "Some materials made in laboratories have a negative refractive index. Which diagram shows the path of a ray going from air (medium 1) into such a material (medium 2)?",
+      "image": "assets/images/questions/physics/physics-g12-practice-2014-oda-q1.png",
+      "options": {
+        "A": "Diagram A",
+        "B": "Diagram B",
+        "C": "Diagram C",
+        "D": "Diagram D"
+      },
+      "answer": "A",
+      "explanation": "With a negative index the refracted ray bends to the same side of the normal as the incident ray, as in A.",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-reflection-refraction-q14",
+      "text": "The figure shows a ray of light travelling from medium A to medium B. What is the refractive index of B relative to A?",
+      "image": "assets/images/questions/physics/physics-g12-practice-2014-oda-q6.png",
+      "options": {
+        "A": "√3/√2",
+        "B": "√2/√3",
+        "C": "√3/2",
+        "D": "1/√3"
+      },
+      "answer": "A",
+      "explanation": "In A the ray makes 60° with the normal, in B 45°. n_B/n_A = sin 60°/sin 45° = √3/√2.",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-reflection-refraction-q15",
+      "text": "Which of the following is NOT due to total internal reflection?",
+      "options": {
+        "A": "The working of an optical fibre",
+        "B": "The difference between the apparent and real depth of a pond",
+        "C": "A mirage on hot days",
+        "D": "The brilliance of a diamond"
+      },
+      "answer": "B",
+      "explanation": "Apparent depth is caused by ordinary refraction.",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-reflection-refraction-q16",
+      "text": "A ray in a denser medium strikes the boundary with a rarer medium at angle of incidence i. The reflected and refracted rays are at 90° to each other. If the angles of reflection and refraction are r and r′, the critical angle is:",
+      "image": "assets/images/questions/physics/physics-g12-practice-2014-oda-q8.png",
+      "options": {
+        "A": "sin⁻¹(tan r)",
+        "B": "sin⁻¹(cot i)",
+        "C": "sin⁻¹(tan r′)",
+        "D": "tan⁻¹(sin i)"
+      },
+      "answer": "A",
+      "explanation": "r + r′ = 90°, so sin r′ = cos r. sin C = 1/n = sin i/sin r′ = sin r/cos r = tan r.",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-reflection-refraction-q17",
+      "text": "Beams of red and violet light pass separately through a prism of angle 60°. At minimum deviation, the angle of refraction inside the prism is:",
+      "options": {
+        "A": "30° for both colours",
+        "B": "Greater for red",
+        "C": "Greater for violet",
+        "D": "Equal, but not 30°, for both"
+      },
+      "answer": "A",
+      "explanation": "At minimum deviation r = A/2 = 30°, whatever the colour.",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-reflection-refraction-q18",
+      "text": "When a ray of light enters a glass slab from air:",
+      "options": {
+        "A": "Its wavelength decreases",
+        "B": "Its wavelength increases",
+        "C": "Its frequency increases",
+        "D": "Neither its wavelength nor its frequency changes"
+      },
+      "answer": "A",
+      "explanation": "The frequency stays the same and the speed falls, so the wavelength decreases.",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-reflection-refraction-q19",
+      "text": "A ray of light in water meets the water surface at angle of incidence θ, less than the critical angle. Then there will be:",
+      "options": {
+        "A": "Only a reflected ray and no refracted ray",
+        "B": "Only a refracted ray and no reflected ray",
+        "C": "A reflected and a refracted ray, with the angle between them less than 180° − 2θ",
+        "D": "A reflected and a refracted ray, with the angle between them greater than 180° − 2θ"
+      },
+      "answer": "C",
+      "explanation": "Angle between them = 180° − θ − r, and r > θ going into air, so it is less than 180° − 2θ.",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-reflection-refraction-q20",
+      "text": "A plane mirror reflecting a ray of light is turned through an angle θ about an axis through the point of incidence (in the plane of the mirror, perpendicular to the plane of incidence). The reflected ray:",
+      "options": {
+        "A": "Turns through 2θ",
+        "B": "Turns through θ",
+        "C": "Does not turn",
+        "D": "None of the above"
+      },
+      "answer": "A",
+      "source": "Physics Grade 12 Practice Questions from Grade 10 Topics (ODA Special Boarding School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-reflection-refraction-q21",
+      "text": "Glass has refractive index 1.5 for light of wavelength 6000 Å in vacuum. What is the wavelength in glass?",
+      "options": {
+        "A": "2000 Å",
+        "B": "4000 Å",
+        "C": "1000 Å",
+        "D": "3000 Å"
+      },
+      "answer": "B",
+      "explanation": "6000/1.5 = 4000 Å.",
+      "source": "Physics Grade 12 Open-Book Model Exam 2012 E.C. (Millennium Secondary and Preparatory School)",
+      "answerSource": "worked"
+    },
+    {
+      "id": "physics-reflection-refraction-q22",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/physics/physics-model-2013-yeka-q43.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "source": "Physics Model Exam 2013 E.C. (Yeka sub-city, Addis Ababa)",
+      "answerSource": "worked"
+    }
+  ]
+}

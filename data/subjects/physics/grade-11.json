@@ -1,0 +1,197 @@
+{
+  "subject": "physics",
+  "grade": 11,
+  "book": "Physics Student Textbook, Grade 11 (new curriculum)",
+  "units": [
+    {
+      "number": 1,
+      "title": "Physics and Human Society",
+      "sections": [
+        {
+          "number": "1.1",
+          "title": "Importance of Physics to Society"
+        },
+        {
+          "number": "1.2",
+          "title": "Physics Communities and Their Roles"
+        },
+        {
+          "number": "1.3",
+          "title": "Making of Physics Knowledge"
+        },
+        {
+          "number": "1.4",
+          "title": "The Mission of Physics and Career Awareness"
+        },
+        {
+          "number": "1.5",
+          "title": "Current Status of Physics"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Vectors",
+      "sections": [
+        {
+          "number": "2.1",
+          "title": "Vectors and Types of Vectors"
+        },
+        {
+          "number": "2.2",
+          "title": "Graphical Method of Vector Addition in 2-D"
+        },
+        {
+          "number": "2.3",
+          "title": "Algebraic Method of Addition of Vectors in 2-D"
+        },
+        {
+          "number": "2.4",
+          "title": "Product of Vectors"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Motion in One and Two Dimensions",
+      "sections": [
+        {
+          "number": "3.1",
+          "title": "Uniformly Accelerated Motion in 1-D"
+        },
+        {
+          "number": "3.2",
+          "title": "Equations of Uniformly Accelerated Motion in 1-D"
+        },
+        {
+          "number": "3.3",
+          "title": "Graphical Representation of Uniformly Accelerated Motion in 1-D"
+        },
+        {
+          "number": "3.4",
+          "title": "Vertical Motion"
+        },
+        {
+          "number": "3.5",
+          "title": "Uniform Circular Motion"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Dynamics",
+      "sections": [
+        {
+          "number": "4.1",
+          "title": "The Concept of Force and Newton's Laws of Motion"
+        },
+        {
+          "number": "4.2",
+          "title": "Frictional Force"
+        },
+        {
+          "number": "4.3",
+          "title": "The First Condition of Equilibrium"
+        },
+        {
+          "number": "4.4",
+          "title": "Work, Energy and Power"
+        },
+        {
+          "number": "4.5",
+          "title": "Conservation of Mechanical Energy"
+        },
+        {
+          "number": "4.6",
+          "title": "Impulse and Linear Momentum"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Heat Conduction and Calorimetry",
+      "sections": [
+        {
+          "number": "5.1",
+          "title": "The Concept of Heat"
+        },
+        {
+          "number": "5.2",
+          "title": "Heat Transfer Mechanisms"
+        },
+        {
+          "number": "5.3",
+          "title": "Heat Capacity and Specific Heat Capacity"
+        },
+        {
+          "number": "5.4",
+          "title": "Thermal Expansion"
+        },
+        {
+          "number": "5.5",
+          "title": "Change of Phase"
+        },
+        {
+          "number": "5.6",
+          "title": "Calorimetry"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Electric Current and Circuits",
+      "sections": [
+        {
+          "number": "6.1",
+          "title": "Coulomb's Law"
+        },
+        {
+          "number": "6.2",
+          "title": "Electric Fields"
+        },
+        {
+          "number": "6.3",
+          "title": "Electric Potential"
+        },
+        {
+          "number": "6.4",
+          "title": "Electric Current, Resistance and Ohm's Law"
+        },
+        {
+          "number": "6.5",
+          "title": "Capacitors and Capacitance"
+        },
+        {
+          "number": "6.6",
+          "title": "Electric Circuits in Our Surroundings"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Nuclear Physics",
+      "sections": [
+        {
+          "number": "7.1",
+          "title": "The Nucleus"
+        },
+        {
+          "number": "7.2",
+          "title": "Radioactivity"
+        },
+        {
+          "number": "7.3",
+          "title": "Use of Nuclear Radiation"
+        },
+        {
+          "number": "7.4",
+          "title": "Nuclear Reaction and Energy Production"
+        },
+        {
+          "number": "7.5",
+          "title": "Safety Rules against Hazards of Nuclear Radiation"
+        }
+      ]
+    }
+  ]
+}

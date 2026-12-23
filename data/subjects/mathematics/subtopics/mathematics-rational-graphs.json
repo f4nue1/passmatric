@@ -1,0 +1,234 @@
+{
+  "id": "mathematics-rational-graphs",
+  "summary": "Rational functions and their graphs: domain, intercepts, vertical, horizontal and oblique asymptotes, and holes.",
+  "keyPoints": [
+    "Vertical asymptotes occur at zeros of the denominator that do not cancel with the numerator.",
+    "A common factor that cancels gives a hole, not an asymptote.",
+    "Horizontal asymptote: deg N < deg D → y = 0; deg N = deg D → y = ratio of leading coefficients; deg N > deg D → none.",
+    "If deg N = deg D + 1 there is an oblique (slant) asymptote, found by division.",
+    "x-intercepts are zeros of the numerator; y-intercept is f(0)."
+  ],
+  "notes": [
+    {
+      "heading": "Example",
+      "body": "f(x) = (2x + 1)/(x − 3): vertical asymptote x = 3, horizontal asymptote y = 2, x-intercept −½, y-intercept −⅓."
+    },
+    {
+      "heading": "Basic graph",
+      "body": "f(x) = 1/x has asymptotes x = 0 and y = 0, with branches in quadrants I and III. f(x) = 1/(x − h) + k shifts the asymptotes to x = h and y = k."
+    },
+    {
+      "heading": "Asymptotes of rational functions",
+      "body": "For f(x) = P(x)/Q(x) in lowest terms:\n- **Vertical asymptotes**: zeros of Q(x).\n- **Horizontal asymptote** (compare degrees n of P, m of Q):\n  - n < m: **y = 0**\n  - n = m: **y = (leading coeff of P)/(leading coeff of Q)**\n  - n = m + 1: no horizontal asymptote; an **oblique (slant)** asymptote found by division\n- **Holes**: if a factor cancels, there is a hole (not an asymptote) at that x.\n\nExample: f(x) = (2x + 1)/(x − 3): VA x = 3, HA y = 2."
+    },
+    {
+      "heading": "Sketching a rational function",
+      "body": "Sketch f(x) = (x − 1)/(x + 2):\n1. **Domain**: x ≠ −2.\n2. **VA**: x = −2. **HA**: y = 1 (degrees equal, 1/1).\n3. **x-intercept**: numerator = 0 → x = 1. **y-intercept**: f(0) = −1/2.\n4. **Test points**: f(−3) = (−4)/(−1) = 4 (above HA on the left); f(2) = 1/4.\n5. Draw two branches approaching the asymptotes.\n\nBasic graph: y = 1/x has branches in quadrants I and III; y = −1/x in II and IV."
+    },
+    {
+      "heading": "Finding asymptotes and holes",
+      "body": "For f(x) = P(x)/Q(x) in lowest terms:\n\n**Vertical asymptotes**: x = a where **Q(a) = 0** (after cancelling). The graph shoots to ±∞ near them.\n\n**Holes**: if a factor cancels from top and bottom, the graph has a **hole** (a missing point), not an asymptote. f(x) = (x² − 4)/(x − 2) = x + 2 (x ≠ 2) is a straight line with a hole at (2, 4).\n\n**Horizontal asymptote** — compare degrees n (numerator) and m (denominator):\n- n < m → y = 0.\n- n = m → y = (leading coefficient of P)/(leading coefficient of Q).\n- n > m → no horizontal asymptote; if n = m + 1 there is an **oblique (slant) asymptote** found by long division.\n\n**Examples**:\n- f(x) = 3/(x − 1): VA x = 1, HA y = 0.\n- f(x) = (2x + 1)/(x − 3): VA x = 3, HA y = 2.\n- f(x) = (x² + 1)/(x − 1): divide → x + 1 + 2/(x − 1) → slant asymptote **y = x + 1**, VA x = 1.\n- f(x) = x/(x² + 1): no VA (denominator never zero), HA y = 0.\n\n**A graph can cross a horizontal asymptote** (in the middle), but never a vertical asymptote.\n\n**Transformations of y = 1/x**: y = a/(x − h) + k has VA x = h and HA y = k. y = 2/(x + 3) − 1 has VA x = −3, HA y = −1.\n\n**Domain and range**: for y = 2/(x + 3) − 1, domain x ≠ −3, range y ≠ −1."
+    },
+    {
+      "heading": "Complete sketching procedure",
+      "body": "**Sketch f(x) = (x − 1)/(x² − x − 6).**\n1. **Factorise**: (x − 1)/[(x − 3)(x + 2)]. No common factors → no holes.\n2. **Domain**: x ≠ 3, −2.\n3. **Vertical asymptotes**: x = 3 and x = −2.\n4. **Horizontal asymptote**: degree 1 < degree 2 → y = 0.\n5. **Intercepts**: x-intercept where the numerator is 0 → (1, 0). y-intercept f(0) = −1/−6 = 1/6 → (0, 1/6).\n6. **Sign chart** using critical values −2, 1, 3:\n- x < −2: (−)/[(−)(−)] = − → below the axis, approaching y = 0 from below on the far left.\n- −2 < x < 1: (−)/[(−)(+)] = + → above.\n- 1 < x < 3: (+)/[(−)(+)] = − → below.\n- x > 3: (+)/[(+)(+)] = + → above, approaching y = 0 from above on the far right.\n7. **Behaviour near asymptotes**: just right of x = −2 the function is positive and large → goes to +∞; just left of x = 3 it is negative → goes to −∞.\n8. Draw three branches respecting signs and asymptotes.\n\n**Using the graph to solve inequalities**: f(x) > 0 for **−2 < x < 1 or x > 3**.\n\n**Second example**: f(x) = (2x² − 8)/(x² − 1) = 2(x − 2)(x + 2)/[(x − 1)(x + 1)]: VAs x = ±1, HA y = 2, x-intercepts ±2, y-intercept 8, even function (symmetric about the y-axis).\n\n**Checklist**: factorise → holes → VAs → HA/slant → intercepts → signs → sketch. Label asymptotes as dashed lines."
+    }
+  ],
+  "examples": [
+    {
+      "question": "Find all asymptotes of f(x) = 3x²/(x² − 4).",
+      "solution": "VA: x² − 4 = 0 → x = ±2. Degrees equal → HA y = 3/1 = 3."
+    },
+    {
+      "question": "Find the slant asymptote of f(x) = (x² + 1)/x.",
+      "solution": "f(x) = x + 1/x → slant asymptote y = x (VA x = 0)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mathematics-rational-graphs-fc1",
+      "front": "Vertical asymptote",
+      "back": "x = a where the denominator is zero (and does not cancel)."
+    },
+    {
+      "id": "mathematics-rational-graphs-fc2",
+      "front": "Horizontal asymptote when degrees are equal",
+      "back": "y = ratio of leading coefficients."
+    },
+    {
+      "id": "mathematics-rational-graphs-fc3",
+      "front": "Horizontal asymptote when deg N < deg D",
+      "back": "y = 0."
+    },
+    {
+      "id": "mathematics-rational-graphs-fc4",
+      "front": "Hole",
+      "back": "A point removed where a common factor cancels."
+    },
+    {
+      "id": "mathematics-rational-graphs-fc5",
+      "front": "Oblique asymptote",
+      "back": "Occurs when deg N = deg D + 1."
+    },
+    {
+      "id": "mathematics-rational-graphs-fc6",
+      "front": "Asymptotes of y = 1/(x − 2) + 3",
+      "back": "x = 2 and y = 3."
+    },
+    {
+      "id": "mathematics-rational-graphs-fc7",
+      "front": "Vertical asymptotes",
+      "back": "Zeros of the denominator (after cancelling)."
+    },
+    {
+      "id": "mathematics-rational-graphs-fc8",
+      "front": "HA when degree of top < bottom",
+      "back": "y = 0."
+    },
+    {
+      "id": "mathematics-rational-graphs-fc9",
+      "front": "HA when degrees are equal",
+      "back": "Ratio of leading coefficients."
+    },
+    {
+      "id": "mathematics-rational-graphs-fc10",
+      "front": "Cancelled factor creates",
+      "back": "A hole."
+    }
+  ],
+  "questions": [
+    {
+      "text": "The vertical asymptote of f(x) = (x + 1)/(x − 4) is:",
+      "options": {
+        "A": "x = −1",
+        "B": "y = 1",
+        "C": "x = 4",
+        "D": "y = 4"
+      },
+      "answer": "C",
+      "explanation": "Denominator zero at x = 4.",
+      "id": "mathematics-rational-graphs-q1"
+    },
+    {
+      "text": "The horizontal asymptote of f(x) = (3x² + 1)/(x² − 5) is:",
+      "options": {
+        "A": "y = 3",
+        "B": "y = 0",
+        "C": "y = −1/5",
+        "D": "none"
+      },
+      "answer": "A",
+      "explanation": "Equal degrees: 3/1.",
+      "id": "mathematics-rational-graphs-q2"
+    },
+    {
+      "text": "f(x) = (x² − 1)/(x − 1) has:",
+      "options": {
+        "A": "a vertical asymptote at x = 1",
+        "B": "a horizontal asymptote y = 1",
+        "C": "no domain restriction",
+        "D": "a hole at x = 1"
+      },
+      "answer": "D",
+      "explanation": "(x − 1) cancels, leaving a hole at (1, 2).",
+      "id": "mathematics-rational-graphs-q3"
+    },
+    {
+      "text": "The horizontal asymptote of y = 5/(x² + 1) is:",
+      "options": {
+        "A": "y = 0",
+        "B": "y = 5",
+        "C": "y = 1",
+        "D": "none"
+      },
+      "answer": "A",
+      "explanation": "deg N < deg D.",
+      "id": "mathematics-rational-graphs-q4"
+    },
+    {
+      "text": "The oblique asymptote of y = (x² + 1)/x is:",
+      "options": {
+        "A": "y = 1",
+        "B": "y = 0",
+        "C": "y = x",
+        "D": "x = 0"
+      },
+      "answer": "C",
+      "explanation": "(x² + 1)/x = x + 1/x.",
+      "id": "mathematics-rational-graphs-q5"
+    },
+    {
+      "text": "The vertical asymptote of y = 5/(x − 7) is:",
+      "options": {
+        "A": "x = 5",
+        "B": "y = 7",
+        "C": "x = 7",
+        "D": "y = 0"
+      },
+      "answer": "C",
+      "explanation": "Denominator zero.",
+      "id": "mathematics-rational-graphs-q6"
+    },
+    {
+      "text": "The horizontal asymptote of y = (4x − 1)/(2x + 3) is:",
+      "options": {
+        "A": "y = 4",
+        "B": "y = −1/3",
+        "C": "y = 0",
+        "D": "y = 2"
+      },
+      "answer": "D",
+      "explanation": "4/2.",
+      "id": "mathematics-rational-graphs-q7"
+    },
+    {
+      "text": "The horizontal asymptote of y = (x + 1)/(x² + 1) is:",
+      "options": {
+        "A": "y = 0",
+        "B": "y = 1",
+        "C": "x = 0",
+        "D": "none"
+      },
+      "answer": "A",
+      "explanation": "Lower degree on top.",
+      "id": "mathematics-rational-graphs-q8"
+    },
+    {
+      "text": "f(x) = (x² − 1)/(x − 1) has a hole at:",
+      "options": {
+        "A": "x = −1",
+        "B": "x = 0",
+        "C": "x = 1",
+        "D": "no hole"
+      },
+      "answer": "C",
+      "explanation": "Cancelled factor.",
+      "id": "mathematics-rational-graphs-q9"
+    },
+    {
+      "text": "The x-intercept of y = (x − 3)/(x + 1) is:",
+      "options": {
+        "A": "x = −1",
+        "B": "x = 3",
+        "C": "x = 0",
+        "D": "x = −3"
+      },
+      "answer": "B",
+      "explanation": "Numerator zero.",
+      "id": "mathematics-rational-graphs-q10"
+    },
+    {
+      "id": "mathematics-rational-graphs-q11",
+      "text": "Answer the question shown in the picture.",
+      "image": "assets/images/questions/mathematics/mathematics-model-2017-oeb-q38.png",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "source": "Mathematics Model Exam 2017 E.C. (Oromia, round 1)"
+    }
+  ]
+}
