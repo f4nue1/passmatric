@@ -31,9 +31,13 @@ This creates:
   **only their own** progress, and
 - the password **recovery codes**: a `recovery_codes` table (students can't read it) and
   three functions the website calls to make a code, check for one, and reset a password.
+  Making a code needs the student's current password; a small `recovery_password_checks`
+  table counts wrong tries (students can't read it either).
 
 The file is safe to run again. If you set up Supabase before recovery codes were added,
-run the whole file once more to add them.
+run the whole file once more to add them. If you set it up before new codes needed the
+current password, run it again **and** publish the site (`bash tools/deploy.sh`) straight
+after: until both are done, students can't make new codes.
 
 ## 3. Turn off email confirmation
 
@@ -43,6 +47,11 @@ must not ask them to confirm one.
 1. Open **Authentication** → **Sign In / Providers** → **Email**.
 2. Make sure **Enable Email provider** is on.
 3. Turn **Confirm email** **off** and save.
+4. Turn on the setting that **requires the current password** when changing a password, and
+   leave **Secure email change** on. Without them, someone holding a signed-in phone could
+   go around the website and change the account's password or email. If your site is already
+   live, publish it first (`bash tools/deploy.sh`): older versions of the site don't send the
+   current password, so changing a password would fail.
 
 ## 4. Connect the website
 
@@ -78,7 +87,8 @@ account and mark a subtopic as done. In Supabase you should now see:
   **Forgot password?** lets them set a new password with that code; they then get a new
   code. After 5 wrong codes, reset is locked for 15 minutes. Students who signed up
   earlier are reminded on the home page to make a code (also under **Account and password**
-  in the account menu). Only a scrambled (hashed) copy of each code is stored.
+  in the account menu). Making a code there needs the current password, and 5 wrong
+  passwords lock it for 15 minutes. Only a scrambled (hashed) copy of each code is stored.
 - **A student lost their recovery code too.** Open **Authentication** → **Users**, find
   them (a phone number shows as `251…@phone.passmatric.com`) and set a new password for them.
   Then ask them to make a new recovery code from the account menu.

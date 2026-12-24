@@ -168,22 +168,26 @@ export async function signOut() {
 /**
  * Changes the password of the signed-in student. Asks for the current password first,
  * so someone using a phone that was left signed in can't take over the account.
+ * The current password is also sent with the change, so Supabase itself can check it when
+ * "Require current password" is on (see docs/supabase-setup.md); that can't be skipped.
  */
 export async function changePassword({ currentPassword, newPassword }) {
   const session = getSession();
   if (!session) throw new Error('Sign in again, then try once more.');
+  const wrongPassword = () => Object.assign(new Error('Your current password is wrong.'), { friendly: true });
   try {
     const supabase = await getClient();
     const { data: { user } } = await supabase.auth.getUser();
     const check = await supabase.auth.signInWithPassword({ email: user?.email, password: currentPassword });
     if (check.error) {
       if (check.error.code === 'invalid_credentials' || /invalid login credentials/i.test(check.error.message)) {
-        throw Object.assign(new Error('Your current password is wrong.'), { friendly: true });
+        throw wrongPassword();
       }
       throw check.error;
     }
-    const { error } = await supabase.auth.updateUser({ password: newPassword });
+    const { error } = await supabase.auth.updateUser({ password: newPassword, current_password: currentPassword });
     if (error) {
+      if (error.code === 'current_password_invalid') throw wrongPassword();
       if (error.code === 'same_password') {
         throw Object.assign(new Error('Your new password must be different from the old one.'), { friendly: true });
       }
@@ -212,17 +216,26 @@ export function knownToHaveRecoveryCode() {
   try { return localStorage.getItem(codeKey()) === '1'; } catch { return false; }
 }
 
-/** Makes a new recovery code for the signed-in student and returns it, e.g. "K7QM-2XPA-9RTE". */
-export async function createRecoveryCode() {
+/**
+ * Makes a new recovery code for the signed-in student and returns it, e.g. "K7QM-2XPA-9RTE".
+ * The database checks the current password, so someone using a phone that was left signed
+ * in can't make a code and take over the account.
+ */
+export async function createRecoveryCode(currentPassword) {
+  let result;
   try {
     const supabase = await getClient();
-    const { data, error } = await supabase.rpc('new_recovery_code');
+    const { data, error } = await supabase.rpc('new_recovery_code', { current_password: currentPassword });
     if (error) throw error;
-    noteHasCode();
-    return data;
+    result = data;
   } catch (err) {
     throw recoveryError(err);
   }
+  if (result === 'invalid') throw Object.assign(new Error('Your current password is wrong.'), { wrongPassword: true });
+  if (result === 'locked') throw new Error('Too many wrong passwords. Wait 15 minutes, then try again.');
+  if (!result) throw new Error('Something went wrong. Please try again.');
+  noteHasCode();
+  return result;
 }
 
 /** true or false, or null if it couldn't be checked (no internet, or not set up). */

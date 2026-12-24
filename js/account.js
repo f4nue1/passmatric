@@ -62,7 +62,17 @@ async function main() {
           <p class="hint" data-copy-status role="status"></p>
           <p><strong>Write it down now and keep it somewhere safe. You won’t see it again.</strong></p>
         </div>
-        <button class="btn btn--secondary" type="button" data-new-code hidden>${icon('key')} <span>Make a recovery code</span></button>
+        <form data-code-form novalidate hidden>
+          <div class="field">
+            <label class="label" for="code-password">Current password</label>
+            <div class="input-wrap">
+              <input class="input" id="code-password" name="current" type="password" autocomplete="current-password" aria-describedby="code-password-error">
+              <button class="input-toggle" type="button" data-toggle-password aria-controls="code-password" aria-pressed="false">Show</button>
+            </div>
+            <p class="field-error" id="code-password-error" role="alert" data-code-error></p>
+          </div>
+          <button class="btn btn--secondary" type="submit">${icon('key')} <span>Make a recovery code</span></button>
+        </form>
       </section>
     </div>`;
 
@@ -127,7 +137,10 @@ function setUpPasswordForm(form) {
 async function setUpRecovery(section) {
   const status = section.querySelector('[data-code-status]');
   const box = section.querySelector('[data-code-box]');
-  const button = section.querySelector('[data-new-code]');
+  const form = section.querySelector('[data-code-form]');
+  const input = form.elements.current;
+  const error = section.querySelector('[data-code-error]');
+  const button = form.querySelector('[type="submit"]');
   const has = await hasRecoveryCode();
 
   if (has === null) {
@@ -135,7 +148,7 @@ async function setUpRecovery(section) {
     return;
   }
   setStatus(has);
-  button.hidden = false;
+  form.hidden = false;
 
   function setStatus(hasCode) {
     status.textContent = hasCode
@@ -144,17 +157,32 @@ async function setUpRecovery(section) {
     button.querySelector('span').textContent = hasCode ? 'Make a new recovery code' : 'Make a recovery code';
   }
 
-  button.addEventListener('click', async () => {
+  function showError(message, { atInput = true } = {}) {
+    error.textContent = message;
+    if (!atInput) return;
+    input.setAttribute('aria-invalid', 'true');
+    input.focus();
+  }
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    error.textContent = '';
+    input.removeAttribute('aria-invalid');
+    if (!input.value) {
+      showError('Enter your current password.');
+      return;
+    }
     button.disabled = true;
     try {
-      const code = await createRecoveryCode();
+      const code = await createRecoveryCode(input.value);
+      form.reset();
       showRecoveryCode(box, code);
       box.hidden = false;
       status.textContent = 'Here is your new recovery code. Any older code no longer works.';
-      button.hidden = true;
+      form.hidden = true;
     } catch (err) {
-      status.textContent = err.message;
       button.disabled = false;
+      showError(err.message, { atInput: Boolean(err.wrongPassword) });
     }
   });
 }

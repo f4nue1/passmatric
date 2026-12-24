@@ -183,7 +183,7 @@ forms.signup.addEventListener('submit', async (e) => {
       password: form.elements.password.value,
     });
     setStream(stream);
-    await offerRecoveryCode();
+    await offerRecoveryCode(form.elements.password.value);
   } catch (err) {
     sessionStorage.removeItem('passmatric.showingCode');
     showAlert(form, err.message);
@@ -211,7 +211,7 @@ forms.reset.addEventListener('submit', async (e) => {
       code: form.elements.code.value,
       password: form.elements.password.value,
     });
-    await offerRecoveryCode('Your password has been changed and your old recovery code is used up. Here is your new one: write it down and keep it somewhere safe.');
+    await offerRecoveryCode(form.elements.password.value, 'Your password has been changed and your old recovery code is used up. Here is your new one: write it down and keep it somewhere safe.');
   } catch (err) {
     sessionStorage.removeItem('passmatric.showingCode');
     showAlert(form, err.message);
@@ -224,10 +224,10 @@ forms.reset.addEventListener('submit', async (e) => {
  * If recovery isn't set up yet (or there's no connection), just carry on; the student
  * can make a code later on the Account page.
  */
-async function offerRecoveryCode(intro) {
+async function offerRecoveryCode(password, intro) {
   let code;
   try {
-    code = await createRecoveryCode();
+    code = await createRecoveryCode(password);
   } catch (err) {
     console.warn('No recovery code made; the student can make one on the Account page.', err);
   }

@@ -65,9 +65,26 @@ create table if not exists public.recovery_codes (
 alter table public.recovery_codes enable row level security;
 revoke all on public.recovery_codes from anon, authenticated;
 
+-- Counts wrong passwords typed when asking for a new recovery code. Separate from
+-- recovery_codes, so wrong passwords here never lock a student's "Forgot password?".
+create table if not exists public.recovery_password_checks (
+  user_id         uuid primary key references auth.users (id) on delete cascade,
+  failed_attempts int not null default 0,
+  locked_until    timestamptz
+);
+
+alter table public.recovery_password_checks enable row level security;
+revoke all on public.recovery_password_checks from anon, authenticated;
+
+-- The first version didn't ask for the password, so anyone holding a signed-in phone
+-- could make a code and take over the account. Remove it.
+drop function if exists public.new_recovery_code();
+
 -- Makes a new recovery code for the signed-in student and returns it (shown once).
--- Any older code stops working.
-create or replace function public.new_recovery_code()
+-- Any older code stops working. Needs the student's current password.
+-- Returns 'invalid' for a wrong password, or 'locked' for 15 minutes after 5 wrong ones.
+-- (It returns a word instead of raising an error so that counting wrong tries is saved.)
+create or replace function public.new_recovery_code(current_password text)
 returns text
 language plpgsql
 security definer
@@ -78,10 +95,30 @@ declare
   alphabet constant text := 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';  -- no 0/O or 1/I
   bytes    bytea := extensions.gen_random_bytes(12);
   code     text := '';
+  pw_hash  text;
+  checks   public.recovery_password_checks%rowtype;
 begin
   if uid is null then
     raise exception 'Not signed in' using errcode = '42501';
   end if;
+
+  -- Lock this student's row, so many guesses sent at once are still counted one by one.
+  insert into public.recovery_password_checks (user_id) values (uid) on conflict (user_id) do nothing;
+  select * into checks from public.recovery_password_checks where user_id = uid for update;
+  if checks.locked_until is not null and checks.locked_until > now() then
+    return 'locked';
+  end if;
+
+  select encrypted_password into pw_hash from auth.users where id = uid;
+  if coalesce(extensions.crypt(current_password, pw_hash) = pw_hash, false) is not true then
+    update public.recovery_password_checks
+      set failed_attempts = case when checks.failed_attempts + 1 >= 5 then 0 else checks.failed_attempts + 1 end,
+          locked_until    = case when checks.failed_attempts + 1 >= 5 then now() + interval '15 minutes' else null end
+      where user_id = uid;
+    return case when checks.failed_attempts + 1 >= 5 then 'locked' else 'invalid' end;
+  end if;
+  delete from public.recovery_password_checks where user_id = uid;
+
   for i in 0..11 loop
     code := code || substr(alphabet, get_byte(bytes, i) % 32 + 1, 1);
   end loop;
@@ -149,13 +186,14 @@ begin
     where id = uid;
   delete from auth.sessions where user_id = uid;
   delete from public.recovery_codes where user_id = uid;
+  delete from public.recovery_password_checks where user_id = uid;
   return 'ok';
 end;
 $$;
 
-revoke all on function public.new_recovery_code() from public, anon, authenticated;
+revoke all on function public.new_recovery_code(text) from public, anon, authenticated;
 revoke all on function public.has_recovery_code() from public, anon, authenticated;
 revoke all on function public.reset_password_with_code(text, text, text) from public, anon, authenticated;
-grant execute on function public.new_recovery_code() to authenticated;
+grant execute on function public.new_recovery_code(text) to authenticated;
 grant execute on function public.has_recovery_code() to authenticated;
 grant execute on function public.reset_password_with_code(text, text, text) to anon, authenticated;
